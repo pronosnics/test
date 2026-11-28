@@ -102,6 +102,8 @@
 
 | 16E.11 | Collaudo finale navigazione e SEO | Famiglie: PHP/CSS esatti del tema in fixture, 70 nomi/18 gruppi, 5 viewport, 90/90 attivazioni ancore. Footer e template confermano percorso di rendering backlink; tre tentativi HTTP MCP 403 tunnel, non certificazione pubblica. Yoast 9/9 canonical e metadata coerenti; Search Console 2/9 indicizzate, incluso nuovo indice. Breadcrumb home segnalato nel crawl storico 24/11, schema live non acquisito. | 16E.12: chiusura riserve tramite collaudo visivo campionato sul dispositivo utente e test Google live, poi verbale conclusivo; ottimizzazione avanzata e aggiornamento core in manutenzione separata. |
 
+| 16F.1 | Restyling professionale 1.1.2 | Utente conferma 3 test visivi 1.1.1. Nuova richiesta UX: card verticali <=720px, tabella desktop, palette bosco/bronzo/avorio. 20 tabelle/133 righe/420 celle compatibili; 140/140 test Chromium fixture, ruoli AX conservati, fallback no-JS/complesso. ZIP 28 file, 24 originali identici, 19/19 PHP lint, CRC e JS syntax OK. Delta esatti Git e report. | Installazione controllata come nuovo tema, preview, conferma tabelle reali smartphone/desktop, menu/logo e regressioni. Nessuna modifica scientifica. Schema live e manutenzione core separati. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
