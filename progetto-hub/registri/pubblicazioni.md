@@ -85,3 +85,6 @@ Pubblicazione autorizzata dopo backup confermato. Verifica API: {"id":8776,"url"
 
 ## 16D.3 — otto hub pubblici (28/11/2026)
 Tre ultimi hub pubblicati e verificati singolarmente. Primo crawl HTTP 200 per tutti e tre; #8776 indicizzabile ma sitemap non rilevata, da verificare. Indice #8767 ancora draft; shortcode unico e filtro pubblicazione controllati nei sorgenti. Procedere indice ultimo, senza modifiche a monografie, relazioni o tema.
+
+## 16D.4 — indice pubblicato (28/11/2026)
+Preflight 8/8 hub publish, slug manifest corrispondenti e cover associate. #8767 pubblicato ultimo, verifica API {"id":8767,"status":"publish","url":"https://piantedellabibbia.altervista.org/percorsi-tematici/","modified_gmt":"2026-11-28 20:18:43","preserved":true,"seoPreserved":true,"canonical":"https://piantedellabibbia.altervista.org/percorsi-tematici/","schema":"CollectionPage"}. Shortcode unico preservato; collaudo pubblico e card/backlink da completare.
