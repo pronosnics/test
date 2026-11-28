@@ -56,6 +56,7 @@
 | 16A.5 | Audit scientifico-editoriale alberi da frutto | 15 monografie, 9 citazioni, 1 lemma e 3 fonti archeobotaniche confrontati per estratti; tre precisazioni (mandorle, archeobotanica, carrubo) applicate e rilette esattamente, sorgente Git sincronizzato; 9 H2, 5/6/4 righe, href, draft/slug/featured invariati. | 16A.6 identificazioni controverse. |
 | 16A.6 | Audit scientifico-editoriale identificazioni controverse | 26 lemmi confrontati; quattro precisazioni (boṭnîm, H174, galgal, rōʾš) applicate e rilette esattamente; sorgente Git sincronizzato; 7 H2, 6/7/8/5 righe, href, draft/slug/featured invariati. | 16A.7 nomi e lingue antiche. |
 | 16A.7 | Audit filologico nomi e lingue antiche | 32 lemmi confrontati (18 ebraici, 14 greci); 5 precisazioni applicate e rilette esattamente; sorgente Git sincronizzato; 7 H2, 11/9/7/5 righe, forme originali e attributi direzionali, href, draft/slug/featured invariati. | 16A.8 medicina storica. |
+| 16A.8 | Audit scientifico-editoriale medicina storica | 16 schede medicinali e 1 citazione confrontate per estratti; riconfermati abstract Dafni–Böck 2019 e pagine EMA; 3 precisazioni applicate e rilette esattamente; sorgente Git sincronizzato; 8 H2, 4/5/7 righe, href, draft/slug/featured invariati. | Revisione individuale 8/8 conclusa; audit trasversale finale 16A, poi 16B SEO. |
 
 ## Registri
 
