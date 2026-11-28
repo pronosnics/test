@@ -93,3 +93,6 @@ Backup screenshot, anteprima utente accettata con riserva tabelle mobile; stato 
 
 ## 16D.4 — indice generale pubblico (28/11/2026)
 Preflight 8/8 hub publish, slug manifest e media associati. #8767 pubblicato ultimo, confronto pre/post corpo e SEO positivo. Crawl pubblico 20/20 HTTP 200 include 8 hub, indice e home. Indice 8 immagini, 17 link interni, H1 unico; home 15 immagini e 98 link interni. Non prova puntuale di ciascun link, layout o backlink: QA visiva e DOM ancora aperta. Medicina sitemap verificata al secondo crawl.
+
+## 16E.1–2 — verifica modifiche (28/11/2026)
+#2035 rilettura esatta e invarianti titolo/slug/stato/excerpt/media/Yoast. #8772/#8774/#8775 confronto esatto WP/Git prima, inversione modifica identica al corpo precedente, rilettura esatta dopo, ancore 9/7/7, Yoast e altri campi preservati. Interazione details e comportamento scroll nel browser pubblico non ancora collaudati.
