@@ -59,3 +59,6 @@ Lotto 15C.1 — attivazione confermata da ewpa/get-active-plugins: pdb-hub 0.2.0
 
 ## Lotto 15C.2 — 28 novembre 2026
 Lotto 15C.2 — screenshot amministrativo fornito dall'utente, 28/11/2026 ore 17:01:25 (nome del file): Strumenti > Percorsi Atlante. Tutti gli 8 hub risolti: #778 15/15 publish; #8770 15/15, #8771 26/26, #8772 33/33, #8773 25/25, #8774 26/26, #8775 32/32, #8776 17/17, tutti draft. Totale 189/189, nessuna destinazione mancante segnalata. Collaudo reale risoluzione WordPress positivo; non equivale a test HTTP, rendering frontend, shortcode indice o rimandi inversi effettivi.
+
+## 15E.1 — test locali layout hub
+5/5 fixture PHP: hub con cover, indice senza cover, pagina protetta senza cover, pagina senza immagine, link indice pubblico. Lint hub.php OK. 12/12 verifiche Chromium per hub e indice a sei viewport (320,390,600,768,1024,1440 px): griglia attesa, nessun overflow globale, immagini caricate. Screenshot osservati desktop e mobile. CSS e PHP del template byte-identici ai blob Git indicati nel registro tema. Fixture sintetica, non test WordPress, non include tema base, shortcode effettivo, menu/header/footer, interazioni tastiera o audit prestazioni. Quota WPVibe esaurita: sincronizzazione, collaudo live draft e lint degli altri PHP ancora da fare.
