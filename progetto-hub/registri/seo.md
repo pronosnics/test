@@ -51,3 +51,6 @@ OpenSEO crawl home f5f397d9-ac25-450c-81d5-d9dc1a6e4e87 e #778 c8f8c22d-3b33-470
 
 ## 16D.1 — SEO pilota #8770 (28/11/2026)
 Yoast post_status publish, titolo, descrizione e focus preservati, canonical_rendered identico al permalink, noindex null/nofollow false, WebPage. Crawl pubblico OpenSEO bd9913d8-9878-4e4a-aa9a-1443f0366ec6: 10/10 HTTP 200, #8770 H1 1, indexable, inSitemap, 1 immagine con ALT, 29 link interni. Info titolo 61 caratteri vs soglia indicativa 60; mantenuto per chiarezza. Crawl limitato 10 URL, 622 non visitati. Non certifica indicizzazione Google né schema completo.
+
+## 16D.2 — crawl pubblico dei tre nuovi hub (28/11/2026)
+Audit OpenSEO cereali 13ea1a01-06e0-4890-969a-f57874642f43, spezie 01b0aa4e-add6-447e-89aa-2d6ab4a6b4ef, fruttiferi 88831d72-db5e-4c06-9230-1e2d5b1c3c3d: completati, 10/10 HTTP 200 ciascuno (campioni potenzialmente sovrapposti). Tutti e tre gli hub HTTP 200, H1 unico, 1 immagine e 0 ALT mancanti, isIndexable/inSitemap true, title/meta presenti, link interni 37/44/39. Canonical Yoast renderizzato corrispondente; non prova indicizzazione Google o schema completo. #8771/#8772 confronto pre/post SEO esatto; #8773 metadati riletti corretti ma confronto esatto non conservato per limite chiamate.
