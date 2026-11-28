@@ -1,0 +1,8 @@
+--- a/progetto-hub/prototipo-home/front-page.php
++++ b/progetto-hub/prototipo-home/front-page.php
+@@ -48,1 +48,1 @@
+-<div><dt><?php echo esc_html($label); ?></dt><dd><a aria-label="<?php echo esc_attr($label); ?>" href="<?php echo esc_url(add_query_arg('atlas_area',$type,$atlas)); ?>"><?php echo esc_html(number_format_i18n((int)($counts->publish??0))); ?> <span aria-hidden="true">↗</span></a></dd></div>
++<div><dt><?php echo esc_html($label); ?></dt><dd><a aria-label="<?php echo esc_attr(number_format_i18n((int)($counts->publish??0)).' '.$label); ?>" href="<?php echo esc_url(add_query_arg('atlas_area',$type,$atlas)); ?>"><?php echo esc_html(number_format_i18n((int)($counts->publish??0))); ?> <span aria-hidden="true">↗</span></a></dd></div>
+@@ -50,1 +50,1 @@
+-<div><dt>Famiglie con schede</dt><dd><a href="<?php echo esc_url($family_terms ? home_url('/#famiglie') : (get_post_type_archive_link('pdb_plant')?:$atlas)); ?>" aria-label="Famiglie con schede: consulta il catalogo"><?php echo esc_html(number_format_i18n((int)$families)); ?> <span aria-hidden="true">↗</span></a></dd></div>
++<div><dt>Famiglie con schede</dt><dd><a href="<?php echo esc_url($family_terms ? home_url('/#famiglie') : (get_post_type_archive_link('pdb_plant')?:$atlas)); ?>" aria-label="<?php echo esc_attr(number_format_i18n((int)$families).' famiglie con schede: consulta il catalogo'); ?>"><?php echo esc_html(number_format_i18n((int)$families)); ?> <span aria-hidden="true">↗</span></a></dd></div>
