@@ -62,6 +62,8 @@
 
 | 16B.1 | Audit e metadati SEO nove pagine | Yoast 9/9 verificato, focus distinti, tre descrizioni e due titoli precisati; stati/canonical/robots invariati. GSC home/Atlante/#778 indicizzati, breadcrumb home storico da verificare. Sitemap e HTML pubblico non accessibili. | 16C QA e verifiche pubbliche residue, poi pubblicazione controllata. |
 
+| 16C.1 | QA pubblico, prestazioni e accessibilità | Tema 1.1.0, menu #3, conteggi e 8 cover confermati. Due crawl reali 10/10 HTTP 200 ciascuno, 18/18 Lighthouse; home desktop/mobile performance 100/92 e #778 100/90; CLS 0. Sei contatori con mismatch aria-label: patch proposta non applicata; contrasto banner cookie da verificare. Sei registri aggiornati. Nessuna nuova pubblicazione. | 16C.2: backup pre-pubblicazione verificato, anteprime riservate degli hub e indice, QA manuale mobile/tastiera/RTL e patch accessibilità con procedura autorizzata. Poi 16D pubblicazione graduale e controlli URL/schema/sitemap/backlink. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
