@@ -76,6 +76,8 @@
 
 | 16D.4 | Indice generale e collaudo pubblico | #8767 pubblicato ultimo, contenuto/SEO invariati; 8/8 hub e indice online. Crawl 20/20 HTTP 200, tutte nove pagine indicizzabili e in sitemap; indice 8 immagini e 17 link interni. Secondo crawl medicina sitemap true: riserva risolta. Registri aggiornati. | 16E: QA finale navigazione, backlink reali, metodologia, tabelle responsive, contatori, famiglie, ricerca, schema e regressioni. |
 
+| 16E.1–3 | Metodologia, indici interni e candidato responsive | #2035 aggiunta sezione 7 e link indice, corpo precedente e SEO preservati; #8772/#8774/#8775 indici richiudibili 23/23 ancore, testo scientifico invariato, sorgenti sincronizzati. CSS candidato con 15/15 tabelle fixture contenute a 5 viewport, 5/5 interazioni indice e focus su fixture. Non distribuito. Sei registrazioni verificate. | 16E.4: markup accessibile 20 tabelle, navigazione alfabetica famiglie, pacchetto grafico autorizzato e collaudo browser pubblico; poi ricerca, filtri, backlink, schema e regressioni. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
