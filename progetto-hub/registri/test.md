@@ -120,3 +120,6 @@ Altre tre aree /atlante/?atlas_area=pdb_term, pdb_medicine e pdb_source: tre aud
 
 ## 16E.9b — plugin 0.2.15 assemblato
 Archivio originale acquisito come allegato. 44 file, 38/43 originali identici; 16/16 lint PHP, 32/32 test fixture, CRC OK. Report [BUILD-ATLANTE-0.2.15](../lotto-16e-qa/BUILD-ATLANTE-0.2.15.md). Nessuna integrazione WP/MySQL verificata o installazione eseguita.
+
+## 16E.9c — collaudo dopo attivazione 0.2.15 (28/11/2026)
+Health e plugin attivi confermano 0.2.15, MCP opt-in e sette tavole bundled presenti. Tema 1.1.1. Conteggi CPT invariati 243/363/189/198/2057; 70 famiglie. Coverage attuale con fonti 243/362/174/198/2056: lacune da valutare scientificamente, non prova perdita/creazione di relazioni. Quattro audit pubblici completati 10/10 HTTP200 ciascuno (campioni sovrapposti): catalogo, piante pagina 2, fonti pagina 172, ricerca Olea. Risposte aggregate 6/12/0/12 immagini, H1 unico; ricerca non indicizzabile, catalogo indicizzabile e in sitemap. 8/8 Lighthouse. Report post-attivazione-atlante-0.2.15.json, commit d8083228727b038b639e5291e316ec53e721f654. Mancano verifica semantica risultati/ultima pagina, canonical HTML, DOM backlink, RTL, interazione manuale e confronto completo relazioni. Nessuna ulteriore modifica.
