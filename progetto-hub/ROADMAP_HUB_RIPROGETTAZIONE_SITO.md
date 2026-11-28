@@ -39,6 +39,7 @@
 | 15D.7 | Copertina nomi biblici e lingue antiche | #8792→#8775 draft, 21 blocchi, 494514 byte, SHA identico, titolo/ALT/didascalia verificati, ponte rimosso; composizione botanico-filologica senza pseudo-iscrizioni; 7/8 completate. | 15D.8 medicina storica. |
 | 15D.8 | Copertina medicina storica | #8793→#8776 draft, 23 blocchi, 534160 byte, SHA identico, titolo/ALT/didascalia verificati, sei monografie confrontate, ponte rimosso. | Audit chiusura 15D. |
 | 15D-chiusura | Otto copertine associate | 8/8 rilettura live positiva; #778 publish, sette hub draft; sei upload automatici, 125 blocchi e SHA verificati. Prime due didascalie da rileggere, SHA remoto non verificato; QA frontend e residui DB pendenti. | 15E integrazione grafica controllata, nessuna pubblicazione anticipata. |
+| 15E.1 | Integrazione grafica sui sorgenti GitHub | Sei file aggiornati, cover in testata, griglia 4/2/1, indice/nav condizionati allo stato pubblico; lint template hub e 5/5 fixture, 12/12 viewport test locali. Screenshot Libreria. Bozza WPVibe non sincronizzata (quota esaurita), tema live invariato. | 15E.2 sincronizzare bozza e verificare anteprima reale, PHP altri file, srcset, menu, tabelle e accessibilità. |
 
 ## Registri
 
