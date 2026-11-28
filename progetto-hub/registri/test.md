@@ -81,3 +81,6 @@ Due crawl OpenSEO reali, 10/10 HTTP 200 per ciascuno, 1 H1/pagina, nessun ALT ma
 
 ## 16C.2a — preflight strutturale (28/11/2026)
 Riletti 9 corpi WP: 20 tabelle, 133 righe dati, colonne coerenti, wrapper scroll presenti, tag campionati bilanciati, zero link diretti alle bozze, 0 H1 nel corpo (template genera H1), 18 span he RTL e 14 grc LTR, indice 1 shortcode. Report JSON versionato. 8/8 cover WebP/ALT e metadata varianti verticali verificati; non test rendering/srcset o didascalia prime due. Gate manuali ancora aperti: backup recente completo e anteprime riservate. Nessuna pubblicazione.
+
+## 16D.1 — collaudo pilota (28/11/2026)
+Backup screenshot, anteprima utente accettata con riserva tabelle mobile; stato WP post-pubblicazione e corpo invariato verificati. Crawl pubblico 10/10 HTTP 200, #8770 unico H1, immagine ALT e sitemap. Rendering locale #525 H1 1, 4 immagini, 0 ALT mancanti, nessuna nota interna; non contiene backlink Sukkot, contesto local_atlas_main non certifica filtri richiesta pubblica. Verifiche homepage/backlink pubblici e fix responsive restano aperte.
