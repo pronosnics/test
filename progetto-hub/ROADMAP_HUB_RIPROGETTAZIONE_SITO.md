@@ -58,6 +58,8 @@
 | 16A.7 | Audit filologico nomi e lingue antiche | 32 lemmi confrontati (18 ebraici, 14 greci); 5 precisazioni applicate e rilette esattamente; sorgente Git sincronizzato; 7 H2, 11/9/7/5 righe, forme originali e attributi direzionali, href, draft/slug/featured invariati. | 16A.8 medicina storica. |
 | 16A.8 | Audit scientifico-editoriale medicina storica | 16 schede medicinali e 1 citazione confrontate per estratti; riconfermati abstract Dafni–Böck 2019 e pagine EMA; 3 precisazioni applicate e rilette esattamente; sorgente Git sincronizzato; 8 H2, 4/5/7 righe, href, draft/slug/featured invariati. | Revisione individuale 8/8 conclusa; audit trasversale finale 16A, poi 16B SEO. |
 
+| 16A finale | Audit trasversale degli otto hub e indice | Rilettura live 9/9; due precisazioni su gad e Salvadora verificate in WP e Git; 189/189 associazioni presenti, 167 destinazioni distinte, 8/8 cover e stati attesi. Riserve apparati preservate; non nuova collazione integrale delle fonti. | 16B audit SEO dedicato Yoast, poi QA e pubblicazione controllata. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
