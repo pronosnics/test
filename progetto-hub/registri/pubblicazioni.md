@@ -55,3 +55,6 @@ Nessuna nuova pagina pubblicata. #778 resta pubblico; #8770–8776 e indice #876
 
 ## 16C.2a — preflight 28/11/2026
 Nove stati preservati; #778 publish, sette hub e indice draft. [Gate e sequenza proposta](../lotto-16c-qa/COLLAUDO_E_RILASCIO.md). Pilota #8770, poi gruppi tematici e indice ultimo. Backup completo pre-pubblicazione e anteprime amministrative non verificabili tramite ability corrente; nessun rilascio anticipato.
+
+## 16C.2b — backup confermato (28/11/2026)
+L'utente conferma l'esecuzione di un nuovo backup e fornisce screenshot UpdraftPlus con log «Il backup è riuscito e ora è completo (Nov 28 21:08:05)». Evidenza visiva del completamento, non verifica indipendente dei singoli archivi né prova di ripristino. Nessun backup programmato nello screenshot. Rimangono verifiche anteprime e collaudo; preservare il tema precedente.
