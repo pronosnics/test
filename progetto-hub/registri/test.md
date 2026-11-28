@@ -102,3 +102,6 @@ Chromium/Playwright su fixture, 5 viewport, 15/15 tabelle contenute; 5/5 indice 
 
 ## 16E.4 — verifiche markup e candidato (28/11/2026)
 Rilettura 8/8 pagine, wrapper 1/1/1/3/3/4/4/3 = 20, trasformazione inversa esatta, SEO preservato. Candidati 4 file verificati Git. Simulazione JS raggruppamento 70/70, 18 iniziali. Non lint completo o browser live. Tema attivo non modificato. Archivio integrale necessario per pacchetto installabile.
+
+## 16E.5 — rilettura finale pre-pacchetto (28/11/2026)
+Report lotto-16e-qa/preflight-live-2026-11-28.json commit 10363885318468e3f176b6c89bbef8c8ab32d057: 9/9 pagine publish, 20/20 wrapper nominati e focusabili, 23/23 link interni con target. Rilettura API, non DOM pubblico. Archivio completo 1.1.0 non presente in runtime; precedente accesso ai byte da Libreria non autorizzato; discovery plugin proprietario conferma solo staging, non export del tema attivo. Non aggirato blocco, non consumato reset WPVibe. Serve allegato ZIP integrale per assemblaggio verificabile; nessun tema modificato.
