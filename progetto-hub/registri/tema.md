@@ -61,3 +61,6 @@ Archivio utente 1.1.0 acquisito; quattro basi Git esatte, quattro candidati esat
 
 ## 16E.7 — attivazione 1.1.1 verificata (28/11/2026)
 Utente conferma attivazione; API conferma tema PDB Erbario Biblico 1.1.1 slug pdb-erbario-biblico-1-1-1. CSS home 1.1.1 effettivamente richiesto dal browser Lighthouse. Menu #3 intatto 7 voci e primary=3; footer=0, nessuna assegnazione effettuata. Logo e resa visiva footer da controllare. Conteggi CPT invariati 243/363/189/198/2057; 11 pagine pubblicate, 289 media. Plugin Atlante 0.2.14, hub 0.2.0 e Yoast 28.9 attivi. Nessuna modifica aggiuntiva.
+
+## 16F.1 — ZIP 1.1.2 pronto
+Pacchetto completo da ZIP 1.1.1 verificato, 28 file (24 originali immutati, 3 modificati, 1 aggiunto), SHA256 9b0ac9459a5983c9c65126657331528af95a705db15cdfdaacdebe52446c1fbf, nuovo slug. Delta JS/CSS verificati Git. Nessuna modifica alle didascalie, al footer o al catalogo. Non attivo; preview e rollback 1.1.1.
