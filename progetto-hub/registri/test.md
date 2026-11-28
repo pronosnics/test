@@ -65,3 +65,6 @@ Lotto 15C.2 — screenshot amministrativo fornito dall'utente, 28/11/2026 ore 17
 
 ## 15E.2a — PDB Theme Manager 0.1.0
 PHP lint OK, 36/36 test con stub WordPress: registrazione sei ability, nessuna ability build, permessi, tema autorizzato, inventario, lettura, path traversal, symlink, hash e drift, proprietà sessione, idempotenza, staging non modifica live, approvazione stantia, policy file, clone separato, asset preservati, tema originale immutato, consumo sessione, abort, scadenza e pulizia. ZIP integrità OK. Test PHP 8.4, non WordPress reale; PHP 8.0 e DB/lock reali, nonce/admin POST, preview, tema clone e impostazioni da collaudare.
+
+## 15E.2d — verifica pacchetto completo
+Desktop.zip: 22/22 SHA live dopo normalizzazione CRLF→LF; overlay 8/8 Git blob al checkpoint; 27 file finali, 19/19 lint PHP 8.4.24, ZIP integro. Test sintattico non equivale a collaudo PHP 8.0/WordPress; tema non installato, anteprima e impostazioni pendenti.
