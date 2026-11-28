@@ -94,6 +94,8 @@
 
 | 16E.9c | Plugin 0.2.15 attivo e collaudo pubblico | Health conferma versione/MCP, 3050 schede e 70 famiglie con conteggi invariati, quattro crawl 10/10 HTTP200, fonti pagina 172 raggiungibile, ricerca Olea non indicizzabile, catalogo in sitemap. 8/8 Lighthouse; catalogo mobile P83 LCP4280ms contro P76–78 prima, senza prova causale. | 16E.10: verifica semantica ricerca/paginazione, canonical/robots, backlink DOM, QA visivo e diagnosi LCP mobile residuo; completare audit senza alterare dati scientifici. |
 
+| 16E.10a | Collaudo pagine finali e ricerca negativa | Ultime pagine previste 21/31/16/17/172 HTTP200; cinque nuovi crawl 10/10 HTTP200; query sintetica senza corrispondenze attese HTTP200, 0 immagini e non indicizzabile. Report e registri verificati; LCP mobile residuo 4.28 s, stime Lighthouse cache 237 KiB, immagini 146 KiB, JS 279 KiB. | 16E.10b: verifica visiva e semantica risultati/paginazione, backlink e canonical; test fuori intervallo non certificato, accesso DOM diretto non disponibile. Valutare ottimizzazione immagini/cache senza nuova release prematura. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
