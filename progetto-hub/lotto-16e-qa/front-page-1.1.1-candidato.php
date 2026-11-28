@@ -67,18 +67,18 @@ foreach($family_terms as $family){
     if(is_wp_error($url)) continue;
     $name=(string)$family->name;
     $letter=strtoupper(substr(remove_accents(trim($name)),0,1));
-    if(!preg_match('/^[A-Z]$/',$letter)) $letter='0';
+    if(!preg_match('/^[A-Z]$/',$letter)) $letter='other';
     $family_groups[$letter][]=array('name'=>$name,'url'=>$url,'count'=>(int)$family->count);
 }
 ksort($family_groups,SORT_STRING);
 ?>
 <details class="pdbh-family-directory"><summary>Tutte le famiglie botaniche (<?php echo esc_html(number_format_i18n(count($family_terms))); ?>)</summary>
 <nav class="pdbh-family-alphabet" aria-label="Indice alfabetico delle famiglie botaniche">
-<?php foreach($family_groups as $letter=>$items): ?><a href="#pdbh-family-<?php echo esc_attr($letter); ?>"><?php echo esc_html($letter==='0'?'Altro':$letter); ?></a><?php endforeach; ?>
+<?php foreach($family_groups as $letter=>$items): ?><a href="#pdbh-family-<?php echo esc_attr($letter); ?>"><?php echo esc_html($letter==='other'?'Altro':$letter); ?></a><?php endforeach; ?>
 </nav>
 <div class="pdbh-family-groups">
 <?php foreach($family_groups as $letter=>$items): ?>
-<section class="pdbh-family-group" id="pdbh-family-<?php echo esc_attr($letter); ?>"><h3><?php echo esc_html($letter==='0'?'Altre famiglie':$letter); ?></h3>
+<section class="pdbh-family-group" id="pdbh-family-<?php echo esc_attr($letter); ?>"><h3><?php echo esc_html($letter==='other'?'Altre famiglie':$letter); ?></h3>
 <ul class="pdbh-family-list"><?php foreach($items as $item): ?><li><a href="<?php echo esc_url($item['url']); ?>"><?php echo esc_html($item['name']); ?></a> <span>(<?php echo esc_html(number_format_i18n($item['count'])); ?>)</span></li><?php endforeach; ?></ul></section>
 <?php endforeach; ?>
 </div></details><?php endif; ?></div></section><?php endif; ?>
