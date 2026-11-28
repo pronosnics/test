@@ -52,3 +52,6 @@ Utente conferma tre test visivi 1.1.1 e richiede card mobile invece di scroll e 
 
 ## 16F.2 — Restyling pubblicato
 Tema 1.1.2 attivo e asset CSS versione 1.1.2 verificato Lighthouse. Invarianti contenuti e copertine confermate via API. Collaudo grafico smartphone delle card e scritture antiche ancora da confermare; senza difetti non proporre nuova release.
+
+## 16F.3 — Approvazione visiva mobile 1.1.2
+Screenshot utente 1000120111.jpg: card del percorso Nomi e lingue antiche con etichette dei campi, forme greche ed ebraiche, link e testo leggibili, senza scorrimento laterale necessario nel campione. Utente conferma maggiore leggibilità e comodità e accetta design corrente. Possibile futura differenziazione cromatica per area tematica, da valutare senza usare il solo colore per comunicare categorie o certezza scientifica. Nessuna nuova release richiesta.
