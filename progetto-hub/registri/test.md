@@ -99,3 +99,6 @@ Preflight 8/8 hub publish, slug manifest e media associati. #8767 pubblicato ult
 
 ## 16E.3 — QA locale CSS (28/11/2026)
 Chromium/Playwright su fixture, 5 viewport, 15/15 tabelle contenute; 5/5 indice Enter/ancora; 5/5 focus con tabindex fixture. Report lotto-16e-qa/TEST-RESPONSIVE.md, non sito pubblico. Installazione e collaudo del CSS attivo ancora aperti.
+
+## 16E.4 — verifiche markup e candidato (28/11/2026)
+Rilettura 8/8 pagine, wrapper 1/1/1/3/3/4/4/3 = 20, trasformazione inversa esatta, SEO preservato. Candidati 4 file verificati Git. Simulazione JS raggruppamento 70/70, 18 iniziali. Non lint completo o browser live. Tema attivo non modificato. Archivio integrale necessario per pacchetto installabile.
