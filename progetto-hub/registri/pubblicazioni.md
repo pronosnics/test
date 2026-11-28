@@ -82,3 +82,6 @@ Pubblicazione autorizzata dopo backup confermato. Verifica API: {"id":8775,"url"
 
 ### 16D.3 — #8776 (28/11/2026)
 Pubblicazione autorizzata dopo backup confermato. Verifica API: {"id":8776,"url":"https://piantedellabibbia.altervista.org/medicina-storica-piante-bibbia/","status":"publish","modified_gmt":"2026-11-28 20:17:09","preserved":true,"seoPreserved":true,"canonical":"https://piantedellabibbia.altervista.org/medicina-storica-piante-bibbia/","media":8793}. Anteprima browser individuale non verificata; riserva tabelle mobile trasversale. Crawl pubblico da completare.
+
+## 16D.3 — otto hub pubblici (28/11/2026)
+Tre ultimi hub pubblicati e verificati singolarmente. Primo crawl HTTP 200 per tutti e tre; #8776 indicizzabile ma sitemap non rilevata, da verificare. Indice #8767 ancora draft; shortcode unico e filtro pubblicazione controllati nei sorgenti. Procedere indice ultimo, senza modifiche a monografie, relazioni o tema.
