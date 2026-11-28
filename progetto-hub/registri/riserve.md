@@ -58,3 +58,6 @@ Riserve apparati preservate; nessuna riclassificazione automatica o nuova collaz
 
 ## 16E.10c — Diagnostica amministrativa finale
 Screenshot fornito dall'utente nella chat, 28/11/2026, 1000120108.jpg: otto hub in stato publish, risoluzione destinazioni 15/15, 15/15, 26/26, 33/33, 25/25, 26/26, 32/32, 17/17 = 189/189. Nessuna destinazione mancante segnalata. Chiusa riserva di risoluzione del manifesto per tutti i CPT; non equivale a verifica HTTP individuale o backlink nel DOM pubblico. Nessuna modifica a contenuti o relazioni. Avviso aggiornamento WordPress visibile: rinviato a manutenzione separata, non aggiornato contestualmente al collaudo.
+
+## 16E.11 — riserve residue circoscritte
+Struttura hub pubblicata e risoluzione manifesto 189/189 chiuse. Navigazione famiglie test locale positiva; collaudo visuale reale tabelle/famiglie e backlink campionati ancora aperti. Google 2/9 indicizzate; home breadcrumb storico non ancora verificabile live. LCP mobile Atlante 4.28 s e contrasto Iubenda da trattare separatamente. Nessuna release ulteriore o aggiornamento core oggi.
