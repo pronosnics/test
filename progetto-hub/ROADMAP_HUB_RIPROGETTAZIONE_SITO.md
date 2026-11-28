@@ -43,6 +43,7 @@
 | 15E.2a | Modulo proprietario PDB Theme Manager 0.1.0 | ZIP installabile in Libreria, 6 ability per inventario e staging, clone inattivo solo con approvazione admin; 36/36 fixture e lint OK, sorgenti/test GitHub. Tema pubblico e WPVibe invariati. | Installare, collaudare inventory e staging reali, confronto degli otto file, clone e preview; verificare theme_mods, menu, backup e compatibilità. |
 | 15E.2b | Collaudo live Theme Manager | 6/6 ability, inventario 22 file, lettura e start OK; staging di front-page.php con SHA verificato. Invio successivo bloccato dai controlli di sicurezza, interrotto; revisione incompleta annullata; tema originale invariato. | Completare con modalità autorizzata, collaudo clone e anteprima senza attivazione. |
 | 15E.2c | Preparazione ZIP tema offline | Archivio storico non materializzabile; preservare 22 file originali. Assemblatore con manifesto 22 SHA live e 8 blob Git, 11/11 test fixture; ZIP assemblatore in Libreria. Nessuna modifica sito. | Ottenere ZIP cartella tema attivo, assemblare 27 file e lint; installare inattivo e collaudare. |
+| 15E.2d | Assemblaggio tema completo 1.1.0 | Desktop.zip recuperato; 22/22 SHA base live, 8/8 blob Git overlay, 27 file, 19/19 lint PHP, ZIP e audit in Libreria. Escluse modifiche WPVibe non versionate e incomplete. | Installare inattivo, collaudare anteprima, impostazioni, compatibilità e rollback. |
 
 ## Registri
 
