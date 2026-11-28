@@ -106,6 +106,8 @@
 
 | 16F.2 | Tema 1.1.2 attivo e collaudo pubblico | API conferma tema e plugin; dati, menu principale, 9 pagine, 20 tabelle/133 righe/420 celle e copertine invariati. CSS 1.1.2 richiesto da Lighthouse. Due audit 10/10 HTTP200, 12/12 Lighthouse, SEO100; mobile Sukkot P92 A97, Nomi antichi P95 A97, CLS0. | Conferma visiva delle card su smartphone e leggibilità ebraico/greco, desktop se disponibile; poi chiusura restyling. Contrasto Iubenda, schema live e manutenzione core separati. |
 
+| 16F.3 | Approvazione finale restyling mobile | Screenshot utente Nomi e lingue antiche: card leggibili con greco/ebraico ed etichette, maggiore comodità confermata. Utente accetta 1.1.2; differenziazione cromatica tematica rinviata come miglioria facoltativa. | Chiusura fase restyling approvata; riserve non bloccanti desktop/altri browser, schema live, indicizzazione, Iubenda e manutenzione core separate. Nessuna nuova release. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
