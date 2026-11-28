@@ -43,3 +43,6 @@ Utente ha copiato la sezione effettivamente visualizzata nella monografia olivo:
 
 ## 16E.8 — navigazione catalogo
 #131 introduzione obsoleta «prime specie» sostituita da guida alle cinque aree atlas_area e link a indice #8767 e metodologia #2035, avvertenze mediche e Diodati conservate. Ricerca e filtri mantengono shortcode [pdb_atlante]. Link bidirezionali delle monografie nel DOM pubblico ancora aperti.
+
+## 16E.10b — riconciliazione finale manifesto e corpo pubblicato
+Manifesto blob 1f5bed2fc61d7586ed44b8ca6bd92c8eb5b58a42: 189 associazioni, 167 destinazioni distinte, 72 associazioni botaniche (59 piante distinte), 31 passi, 70 termini, 16 medicina. Rilettura 8/8 hub publish e slug corretto, 189/189 slug destinazione presenti negli href del corpo. Inventario live completo 243/243 piante, tutte 72 associazioni botaniche risolte. API pdb/list-content non ammette altri CPT; non ripetuta verifica live integrale delle altre 117 associazioni né protezione password. Diagnostica admin precedente 189/189 rimane riferimento storico, da rinnovare. DOM pubblico backlink non certificato. Nessuna modifica.
