@@ -64,6 +64,8 @@
 
 | 16C.1 | QA pubblico, prestazioni e accessibilità | Tema 1.1.0, menu #3, conteggi e 8 cover confermati. Due crawl reali 10/10 HTTP 200 ciascuno, 18/18 Lighthouse; home desktop/mobile performance 100/92 e #778 100/90; CLS 0. Sei contatori con mismatch aria-label: patch proposta non applicata; contrasto banner cookie da verificare. Sei registri aggiornati. Nessuna nuova pubblicazione. | 16C.2: backup pre-pubblicazione verificato, anteprime riservate degli hub e indice, QA manuale mobile/tastiera/RTL e patch accessibilità con procedura autorizzata. Poi 16D pubblicazione graduale e controlli URL/schema/sitemap/backlink. |
 
+| 16C.2a | Preflight strutturale e preparazione rilascio | 9/9 corpi riletti, 20 tabelle/133 righe dati coerenti, nessun link alle bozze, shortcode indice e RTL/LTR verificati; 8/8 cover con varianti verticali e ALT. Candidato patch completo con due righe modificate e 7/7 fixture isolate; non distribuito. Report e quattro registri aggiornati. | 16C.2b: confermare backup recente, anteprime amministrative e QA manuale; poi 16D pilota #8770, lotti e indice ultimo. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
