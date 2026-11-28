@@ -40,3 +40,6 @@ Lotto 15A: manifesto esplicito 8 hub, 189 associazioni su 168 coppie tipo/slug d
 
 ## Lotto 15B — 28 novembre 2026
 Matrice completa verificata e allineata dopo correzioni di tre permalink lessicali; 189 associazioni, 167 destinazioni effettive distinte. Nessun cambio scientifico. Sorgenti tre hub aggiornati. 8 fonti esterne alla matrice verificate tramite API.
+
+## 16A.1 — audit editoriale finale sette specie #778
+Riletto corpo live, registri e matrice riserve apparati; confrontati estratti di #5747/#3953/#6177/#6254, #308, lemmi #5750/#6178, citazioni #218/#195/#243. Distinzione frumento/taxa, ploidia, miele/datteri e apicoltura, sette prodotti, tradizione delle primizie coerenti con il dossier precedente; non nuova collazione facsimili. Unica modifica puntuale al paragrafo Numeri 13:23–24: esplicitata numerazione 13:24–25 della Diodati 1821 adottata in #195. Search-replace 1, rilettura corpo esattamente attesa, #778 publish, slug e featured #8782 invariati. Nessuna modifica alle monografie/relazioni, nessuna nuova certificazione scientifica. Riserve generali mantengono validità. Prossimo #8770 Sukkot.
