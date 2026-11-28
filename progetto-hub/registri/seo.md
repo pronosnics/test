@@ -54,3 +54,6 @@ Yoast post_status publish, titolo, descrizione e focus preservati, canonical_ren
 
 ## 16D.2 — crawl pubblico dei tre nuovi hub (28/11/2026)
 Audit OpenSEO cereali 13ea1a01-06e0-4890-969a-f57874642f43, spezie 01b0aa4e-add6-447e-89aa-2d6ab4a6b4ef, fruttiferi 88831d72-db5e-4c06-9230-1e2d5b1c3c3d: completati, 10/10 HTTP 200 ciascuno (campioni potenzialmente sovrapposti). Tutti e tre gli hub HTTP 200, H1 unico, 1 immagine e 0 ALT mancanti, isIndexable/inSitemap true, title/meta presenti, link interni 37/44/39. Canonical Yoast renderizzato corrispondente; non prova indicizzazione Google o schema completo. #8771/#8772 confronto pre/post SEO esatto; #8773 metadati riletti corretti ma confronto esatto non conservato per limite chiamate.
+
+## 16D.3 — crawl pubblico ultimi tre hub (28/11/2026)
+Audit OpenSEO #8774 74c004b4-a296-4acc-90a5-52281d4dbeb9, #8775 770bb613-b48d-4f98-970f-bdff88cbc490, #8776 20943cf8-7ccb-4958-899b-1bd31a9fd7e3. Tre URL HTTP 200, H1 1, ALT presente, indicizzabili, title/meta presenti; link interni 39/45/30. Sitemap true per #8774/#8775, false per #8776 al primo crawl. Ability sitemap diretta bloccata 403 tunnel; da ricontrollare dopo indice, nessuna conclusione sull'indicizzazione Google. Canonical Yoast coerente, metadati preservati.
