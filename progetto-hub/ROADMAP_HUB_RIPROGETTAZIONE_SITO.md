@@ -92,6 +92,8 @@
 
 | 16E.9b | Plugin 0.2.15 assemblato | ZIP completo da 0.2.14 allegato, paginazione 12 schede, ricerca SQL senza cap 100 nel renderer (fallback normalizzato limitato), link indice/metodo visibili, sizes catalogo e noindex circoscritto alla ricerca. 38/43 file originali invariati, 16/16 lint PHP, 32/32 fixture, CRC OK. | Installazione controllata stesso slug dopo backup, conservare ZIP 0.2.14; verificare health, archivi, paginazione, query, robots/canonical, backlink e Lighthouse live. |
 
+| 16E.9c | Plugin 0.2.15 attivo e collaudo pubblico | Health conferma versione/MCP, 3050 schede e 70 famiglie con conteggi invariati, quattro crawl 10/10 HTTP200, fonti pagina 172 raggiungibile, ricerca Olea non indicizzabile, catalogo in sitemap. 8/8 Lighthouse; catalogo mobile P83 LCP4280ms contro P76–78 prima, senza prova causale. | 16E.10: verifica semantica ricerca/paginazione, canonical/robots, backlink DOM, QA visivo e diagnosi LCP mobile residuo; completare audit senza alterare dati scientifici. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
