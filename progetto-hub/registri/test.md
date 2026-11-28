@@ -62,3 +62,6 @@ Lotto 15C.2 — screenshot amministrativo fornito dall'utente, 28/11/2026 ore 17
 
 ## 15E.1 — test locali layout hub
 5/5 fixture PHP: hub con cover, indice senza cover, pagina protetta senza cover, pagina senza immagine, link indice pubblico. Lint hub.php OK. 12/12 verifiche Chromium per hub e indice a sei viewport (320,390,600,768,1024,1440 px): griglia attesa, nessun overflow globale, immagini caricate. Screenshot osservati desktop e mobile. CSS e PHP del template byte-identici ai blob Git indicati nel registro tema. Fixture sintetica, non test WordPress, non include tema base, shortcode effettivo, menu/header/footer, interazioni tastiera o audit prestazioni. Quota WPVibe esaurita: sincronizzazione, collaudo live draft e lint degli altri PHP ancora da fare.
+
+## 15E.2a — PDB Theme Manager 0.1.0
+PHP lint OK, 36/36 test con stub WordPress: registrazione sei ability, nessuna ability build, permessi, tema autorizzato, inventario, lettura, path traversal, symlink, hash e drift, proprietà sessione, idempotenza, staging non modifica live, approvazione stantia, policy file, clone separato, asset preservati, tema originale immutato, consumo sessione, abort, scadenza e pulizia. ZIP integrità OK. Test PHP 8.4, non WordPress reale; PHP 8.0 e DB/lock reali, nonce/admin POST, preview, tema clone e impostazioni da collaudare.
