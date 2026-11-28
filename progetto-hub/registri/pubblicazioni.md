@@ -73,3 +73,6 @@ Pubblicato ore 21:14:35 CET. Limite chiamate interrotto dopo scrittura; rilettur
 
 ## 16D.2 — esito complessivo (28/11/2026)
 Tre nuovi hub pubblici #8771/#8772/#8773; tre crawl positivi (10/10 ciascuno), ciascun hub con H1 unico, immagine ALT, sitemap, indexability. Audit ID in registro SEO. Indice e altri tre hub rimangono in bozza. Prossimo lotto 16D.3: identificazioni controverse, lingue antiche, medicina storica; indice ultimo. Collaudo visivo e backlink non certificati.
+
+### 16D.3 — #8774 (28/11/2026)
+Pubblicazione autorizzata dopo backup confermato. Verifica API: {"id":8774,"url":"https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/","status":"publish","modified_gmt":"2026-11-28 20:16:42","preserved":true,"seoPreserved":true,"canonical":"https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/","media":8791}. Anteprima browser individuale non verificata; riserva tabelle mobile trasversale. Crawl pubblico da completare.
