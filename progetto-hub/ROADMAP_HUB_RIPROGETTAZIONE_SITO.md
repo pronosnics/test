@@ -88,6 +88,8 @@
 
 | 16E.8 | Catalogo Atlante: introduzione e test HTTP dei filtri | #131 aggiornato con guida alle cinque aree, indice e metodologia; avvertenze e shortcode preservati, meta description aggiornata e verificata nel crawl. Tre audit 10/10 HTTP200 ciascuno; ricerca Olea e filtro passi producono output aggregati differenti, non prova semantica dei risultati. Diagnosi mobile: stime 279 KiB JS, 168 KiB cache, 96 KiB immagini. | 16E.9: acquisire sorgente esatto pdb-atlante 0.2.14 per audit renderer/paginazione/immagini, verificare canonical parametri e backlink reali; QA visiva tabelle/famiglie e banner Iubenda. |
 
+| 16E.9a | Cinque aree raggiungibili e sorgente plugin identificato | Tre ulteriori crawl 10/10 HTTP200, totale cinque aree raggiungibili; report Git verificato. ZIP pdb-atlante-0.2.14-riconciliazione-lemmi.zip individuato in Libreria ma materializzazione raw non autorizzata. | Acquisire allegato ZIP integrale, audit renderer, ricerca/paginazione, immagini, canonical; nessuna modifica alla cieca. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
