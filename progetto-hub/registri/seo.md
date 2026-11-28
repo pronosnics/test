@@ -75,3 +75,6 @@ Noindex circoscritto alle ricerche testuali non vuote /atlante/ tramite Yoast/co
 
 ## 16E.9c — verifica ricerca post-rilascio
 Crawler conferma ricerca testuale Olea isIndexable=false, non in sitemap; catalogo base isIndexable=true/inSitemap=true; piante pagina 2 e fonti pagina 172 indicizzabili ma non in sitemap. Non certifica canonical effettivo o direttiva robots precisa; verificare HTML e strategia pagine faceted. SEO Lighthouse 100 su home, catalogo, indice e fruttiferi (desktop/mobile).
+
+## 16E.10a — parametri e ricerca
+Le ultime pagine delle cinque aree risultano indicizzabili secondo crawler e non in sitemap. Query sintetica isIndexable false, come Olea. Non prova canonical e robots effettivi nel DOM: accesso web diretto non disponibile. Nessuna modifica SEO.
