@@ -1,0 +1,452 @@
+{
+  "method": "API WordPress e audit HTTP/Lighthouse pubblici; non verifica DOM delle card",
+  "theme": "1.1.2",
+  "plugin": "0.2.15",
+  "counts": {
+    "plants": 243,
+    "quotes": 363,
+    "terms": 189,
+    "medicine": 198,
+    "sources": 2057,
+    "media": 289,
+    "pages": 11
+  },
+  "hubTables": {
+    "tables": 20,
+    "rows": 133,
+    "cells": 420,
+    "focusable": 20,
+    "publishedPages": 9
+  },
+  "menu": {
+    "primary": 3,
+    "footer": 0
+  },
+  "audits": [
+    {
+      "status": {
+        "id": "0b27b9d4-d009-43de-b927-ad0b170a3117",
+        "startUrl": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+        "status": "completed",
+        "pagesCrawled": 10,
+        "pagesTotal": 10,
+        "lighthouseTotal": 6,
+        "lighthouseCompleted": 6,
+        "lighthouseFailed": 0,
+        "currentPhase": "completed",
+        "excludePaths": [],
+        "errorCode": null,
+        "startedAt": "2026-11-28T21:43:13.349Z",
+        "completedAt": "2026-11-28T21:43:42.483Z",
+        "crawlStop": "crawl-page-limit"
+      },
+      "pages": [
+        {
+          "url": "https://piantedellabibbia.altervista.org/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/aceto-bibbia-batteri-acetici-acetobacter-moldenke/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/alberi-da-frutto-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/spezie-aromi-resine-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        }
+      ],
+      "lighthouse": [
+        {
+          "url": "https://piantedellabibbia.altervista.org/",
+          "device": "desktop",
+          "performanceScore": 100,
+          "accessibilityScore": 97,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 563.894,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 415,
+          "error": null
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/",
+          "device": "mobile",
+          "performanceScore": 93,
+          "accessibilityScore": 96,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 2252.022,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 410,
+          "error": null
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "device": "desktop",
+          "performanceScore": 100,
+          "accessibilityScore": 97,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 531.856,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 404,
+          "error": null
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "device": "mobile",
+          "performanceScore": 96,
+          "accessibilityScore": 96,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 1300.59,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 141,
+          "error": null
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+          "device": "desktop",
+          "performanceScore": 99,
+          "accessibilityScore": 97,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 705.5905,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 400,
+          "error": null
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+          "device": "mobile",
+          "performanceScore": 92,
+          "accessibilityScore": 97,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 1354.7946,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 148,
+          "error": null
+        }
+      ],
+      "detail": [
+        {
+          "key": "unused-javascript",
+          "items": []
+        },
+        {
+          "key": "unused-css-rules",
+          "items": []
+        },
+        {
+          "key": "cache-insight",
+          "items": []
+        },
+        {
+          "key": "color-contrast",
+          "items": [
+            "{\"node\":{\"type\":\"node\",\"lhId\":\"1-0-SPAN\",\"path\":\"1,HTML,1,BODY,18,DIV,0,DIV,3,BUTTON,0,SPAN\",\"selector\":\"div#iubenda-cs-banner > div.iubenda-cs-rationale > button.iubenda-cs-accept-btn > span\",\"bound…",
+            "{\"node\":{\"type\":\"node\",\"lhId\":\"1-2-SPAN\",\"path\":\"1,HTML,1,BODY,18,DIV,0,DIV,5,BUTTON,0,SPAN\",\"selector\":\"div#iubenda-cs-banner > div.iubenda-cs-rationale > button.iubenda-cs-customize-btn > span\",\"bo…"
+          ]
+        },
+        {
+          "key": "image-delivery-insight",
+          "items": []
+        },
+        {
+          "key": "render-blocking-insight",
+          "items": [
+            "{\"url\":\"https://piantedellabibbia.altervista.org/wp-content/themes/pdb-erbario-biblico-1-1-2/assets/site.css?ver=1.0.3\",\"totalBytes\":4224}",
+            "{\"url\":\"https://piantedellabibbia.altervista.org/wp-content/themes/pdb-erbario-biblico-1-1-2/assets/hub-editorial.css?ver=1.1.2\",\"totalBytes\":2435}",
+            "{\"url\":\"https://piantedellabibbia.altervista.org/wp-content/themes/pdb-erbario-biblico-1-1-2/assets/editorial-shell.css?ver=1.1.0-draft2\",\"totalBytes\":917}"
+          ]
+        }
+      ]
+    },
+    {
+      "status": {
+        "id": "19001910-5aee-44aa-981d-45de771409e0",
+        "startUrl": "https://piantedellabibbia.altervista.org/nomi-lingue-antiche-piante-bibbia/",
+        "status": "completed",
+        "pagesCrawled": 10,
+        "pagesTotal": 10,
+        "lighthouseTotal": 6,
+        "lighthouseCompleted": 6,
+        "lighthouseFailed": 0,
+        "currentPhase": "completed",
+        "excludePaths": [],
+        "errorCode": null,
+        "startedAt": "2026-11-28T21:43:15.536Z",
+        "completedAt": "2026-11-28T21:43:44.049Z",
+        "crawlStop": "crawl-page-limit"
+      },
+      "pages": [
+        {
+          "url": "https://piantedellabibbia.altervista.org/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/alberi-da-frutto-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/nomi-lingue-antiche-piante-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/spezie-aromi-resine-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true
+        }
+      ],
+      "lighthouse": [
+        {
+          "url": "https://piantedellabibbia.altervista.org/",
+          "device": "desktop",
+          "performanceScore": 100,
+          "accessibilityScore": 97,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 690.9535,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 153,
+          "error": null
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/",
+          "device": "mobile",
+          "performanceScore": 91,
+          "accessibilityScore": 96,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 2254.0305,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 162,
+          "error": null
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/nomi-lingue-antiche-piante-bibbia/",
+          "device": "desktop",
+          "performanceScore": 100,
+          "accessibilityScore": 97,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 518.513,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 382,
+          "error": null
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/nomi-lingue-antiche-piante-bibbia/",
+          "device": "mobile",
+          "performanceScore": 95,
+          "accessibilityScore": 97,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 1964.971,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 374,
+          "error": null
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "device": "desktop",
+          "performanceScore": 100,
+          "accessibilityScore": 97,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 720.4365,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 384,
+          "error": null
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "device": "mobile",
+          "performanceScore": 91,
+          "accessibilityScore": 96,
+          "bestPracticesScore": 100,
+          "seoScore": 100,
+          "lcpMs": 1721.251,
+          "cls": 0,
+          "inpMs": null,
+          "ttfbMs": 376,
+          "error": null
+        }
+      ],
+      "detail": [
+        {
+          "key": "unused-javascript",
+          "items": []
+        },
+        {
+          "key": "unused-css-rules",
+          "items": []
+        },
+        {
+          "key": "cache-insight",
+          "items": []
+        },
+        {
+          "key": "image-delivery-insight",
+          "items": []
+        },
+        {
+          "key": "color-contrast",
+          "items": [
+            "{\"node\":{\"type\":\"node\",\"lhId\":\"1-0-SPAN\",\"path\":\"1,HTML,1,BODY,18,DIV,0,DIV,3,BUTTON,0,SPAN\",\"selector\":\"div#iubenda-cs-banner > div.iubenda-cs-rationale > button.iubenda-cs-accept-btn > span\",\"bound…",
+            "{\"node\":{\"type\":\"node\",\"lhId\":\"1-2-SPAN\",\"path\":\"1,HTML,1,BODY,18,DIV,0,DIV,5,BUTTON,0,SPAN\",\"selector\":\"div#iubenda-cs-banner > div.iubenda-cs-rationale > button.iubenda-cs-customize-btn > span\",\"bo…"
+          ]
+        },
+        {
+          "key": "render-blocking-insight",
+          "items": [
+            "{\"url\":\"https://piantedellabibbia.altervista.org/wp-content/themes/pdb-erbario-biblico-1-1-2/assets/site.css?ver=1.0.3\",\"totalBytes\":4224}",
+            "{\"url\":\"https://piantedellabibbia.altervista.org/wp-content/themes/pdb-erbario-biblico-1-1-2/assets/hub-editorial.css?ver=1.1.2\",\"totalBytes\":2435}"
+          ]
+        }
+      ]
+    }
+  ]
+}
