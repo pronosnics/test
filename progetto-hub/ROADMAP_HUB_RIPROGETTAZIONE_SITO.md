@@ -60,6 +60,8 @@
 
 | 16A finale | Audit trasversale degli otto hub e indice | Rilettura live 9/9; due precisazioni su gad e Salvadora verificate in WP e Git; 189/189 associazioni presenti, 167 destinazioni distinte, 8/8 cover e stati attesi. Riserve apparati preservate; non nuova collazione integrale delle fonti. | 16B audit SEO dedicato Yoast, poi QA e pubblicazione controllata. |
 
+| 16B.1 | Audit e metadati SEO nove pagine | Yoast 9/9 verificato, focus distinti, tre descrizioni e due titoli precisati; stati/canonical/robots invariati. GSC home/Atlante/#778 indicizzati, breadcrumb home storico da verificare. Sitemap e HTML pubblico non accessibili. | 16C QA e verifiche pubbliche residue, poi pubblicazione controllata. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
