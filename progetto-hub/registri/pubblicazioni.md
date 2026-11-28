@@ -61,3 +61,6 @@ L'utente conferma l'esecuzione di un nuovo backup e fornisce screenshot UpdraftP
 
 ## 16D.1 — pilota Sukkot (28/11/2026)
 Anteprima accettata dall'utente, con riserva sulla responsività della tabella («Non completamente responsive l tabella ma va bene»). Backup già confermato. Pubblicato solo #8770 ore 21:10:56 CET tramite pdb/update-content con expected_modified_gmt; rilettura conferma publish e identità di corpo, titolo, excerpt, slug, media #8783. OpenSEO audit bd9913d8-9878-4e4a-aa9a-1443f0366ec6: URL pubblico HTTP 200, H1 1, 1 immagine/0 ALT mancanti, indexable, inSitemap, 29 link interni. Mirto #525: renderer MCP locale esclude filtri completi; backlink non certificato. Verifica visiva homepage e backlink ancora aperta. Altri hub e indice non modificati.
+
+### 16D.2 — #8771 (28/11/2026)
+Pubblicazione autorizzata nel lotto successivo al pilota, dopo backup confermato. Verifica API: {"id":8771,"url":"https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/","status":"publish","modified_gmt":"2026-11-28 20:14:08","preserved":true,"seoPreserved":true,"canonical":"https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/","media":8788}. Anteprima individuale non verificata nel browser, riserva tabelle mobile trasversale accettata per il pilota; crawl pubblico da completare.
