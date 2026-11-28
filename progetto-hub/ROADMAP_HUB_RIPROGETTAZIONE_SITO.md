@@ -51,6 +51,7 @@
 | 15F.2 | Primo collaudo reale dei collegamenti inversi | Utente conferma sezione e unico backlink corretto #778 sulla monografia olivo; nessun rimando a bozze. | Altri backlink da controllare durante pubblicazione progressiva. |
 | 16A.1 | Audit scientifico-editoriale sette specie | Rilettura #778, 10 schede di confronto e riserve; precisata numerazione Diodati 1821 Numeri 13:24–25, 1 sostituzione esatta verificata. Stato/slug/featured invariati; non nuova collazione integrale facsimili. | 16A.2 Sukkot. |
 | 16A.2 | Audit scientifico-editoriale Sukkot | 10 monografie, 2 citazioni, 3 lemmi, 5 fonti confrontate per estratti; distinzione rito/testo e riserve archeobotaniche confermate. Precisato ʿēṣ šemen in Ne 8:15, 1 sostituzione esatta verificata e sorgente Git sincronizzato; draft/slug/featured invariati. | 16A.3 cereali e legumi. |
+| 16A.3 | Audit scientifico-editoriale cereali e legumi | 11 monografie, 7 lemmi (6 collegati + #1041), 9 citazioni confrontati; 3 precisazioni verificate (greco κέγχρον, Dafni–Böck 2025, rimozione gergo). Testo WP e sorgente Git sincronizzati, 8 H2 e link invariati; draft/slug/featured preservati. | 16A.4 spezie, aromi e resine. |
 
 ## Registri
 
