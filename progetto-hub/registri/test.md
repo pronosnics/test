@@ -135,3 +135,6 @@ Screenshot fornito dall'utente nella chat, 28/11/2026, 1000120108.jpg: otto hub 
 
 ## 16E.11 — navigazione e backlink
 Fixture locale con esatto blocco PHP e CSS tema ZIP 1.1.1, 70 nomi live già enumerati (URL/conteggi simulati), 5 viewport, 18 gruppi, 90/90 attivazioni tastiera, controlli >=44 px, nessun overflow globale. Sorgente footer verifica generazione backlink fuori main, template single e override tavole chiamano footer. HTTP MCP tre campioni 403 tunnel, non prova di errore pagina. Test visivo reale e schema live aperti; report COLLAUDO-16E11-2026-11-28.md.
+
+## 16F.1 — test restyling
+20 tabelle WP/133 righe/420 celle strutturalmente compatibili. Chromium fixture 140/140 a 7 viewport, markup e href preservati, 420 label, albero AX con ruoli table/columnheader/cell, fallback no-JS/complesso; PHP 19/19, JS syntax e CRC OK. Non live WP, Safari o screen reader. Utente confermava tre test visivi della 1.1.1, non ancora della 1.1.2.
