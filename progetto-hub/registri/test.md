@@ -96,3 +96,6 @@ Preflight 8/8 hub publish, slug manifest e media associati. #8767 pubblicato ult
 
 ## 16E.1–2 — verifica modifiche (28/11/2026)
 #2035 rilettura esatta e invarianti titolo/slug/stato/excerpt/media/Yoast. #8772/#8774/#8775 confronto esatto WP/Git prima, inversione modifica identica al corpo precedente, rilettura esatta dopo, ancore 9/7/7, Yoast e altri campi preservati. Interazione details e comportamento scroll nel browser pubblico non ancora collaudati.
+
+## 16E.3 — QA locale CSS (28/11/2026)
+Chromium/Playwright su fixture, 5 viewport, 15/15 tabelle contenute; 5/5 indice Enter/ancora; 5/5 focus con tabindex fixture. Report lotto-16e-qa/TEST-RESPONSIVE.md, non sito pubblico. Installazione e collaudo del CSS attivo ancora aperti.
