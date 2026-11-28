@@ -49,3 +49,6 @@ Lotto 15C.1 — utente conferma attivazione, verificata via API. Tema attivo pia
 
 ## Lotto 15C.2 — 28 novembre 2026
 Lotto 15C.2 — screenshot conferma #778 publish e sette hub draft; nessuna nuova pubblicazione. Backup pre-installazione confermato dall'utente. Prossimi passi: anteprima shortcode e rimandi inversi con tema bozza, tavole tematiche, collaudo grafico e pubblicazione graduale.
+
+## 16C.1 — 28 novembre 2026
+Nessuna nuova pagina pubblicata. #778 resta pubblico; #8770–8776 e indice #8767 conservati in draft. Aggiornamenti editoriali 16A e SEO 16B verificati, tema/plugin non modificati. Gate pubblicazione: backup pre-pubblicazione verificato (precedente conferma utente relativa a pre-installazione), anteprime riservate e QA mobile/manuale. Patch contatori predisposta ma non distribuita. Pagina metodo #2035 riletta; spiegazione/collegamento all'indice da integrare quando questo sia pubblico.
