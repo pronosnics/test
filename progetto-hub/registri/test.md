@@ -126,3 +126,6 @@ Health e plugin attivi confermano 0.2.15, MCP opt-in e sette tavole bundled pres
 
 ## 16E.10a — pagine finali
 Ultime pagine previste di cinque archivi raggiungibili (21/31/16/17/172), query sintetica HTTP200 e isIndexable false. Cinque nuovi crawl completati 50/50 HTTP200. Report COLLAUDO-PAGINAZIONE-0.2.15.md. Mancano verifica DOM del numero e identità dei risultati, messaggio zero risultati, canonical e backlink; test fuori intervallo senza auditId. Nessuna modifica.
+
+## 16E.10b — riconciliazione hub
+Report lotto-16e-qa/inventario-destinazioni-hub-finale.json commit dc08b0ba32c70364dd38f15e0b0b04518cdba185. Prima lettura parziale per cap effettivo 50 API, poi completate tutte 5 pagine: 243/243 piante e 72/72 associazioni botaniche; 189/189 href per 8 hub. Tentativo inventario altri CPT respinto, non sono link rotti. Restano diagnostica risoluzione pubblica di tutti i tipi, DOM backlink, visiva mobile.
