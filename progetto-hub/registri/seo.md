@@ -69,3 +69,6 @@ Ispezione 9 URL tramite proprietà Search Console collegata: #778 PASS, «Inviat
 
 ## 16E.9a — ulteriori filtri
 Nomi antichi, medicina e fonti HTTP200, H1 unico, meta description catalogo corretta, non in sitemap ma isIndexable true nel crawler. Rimane verifica canonical/robots effettivi e politica URL parametrici distinta dalle schede canoniche. Non modificato SEO o robots.
+
+## 16E.9b — candidato SEO ricerca
+Noindex circoscritto alle ricerche testuali non vuote /atlante/ tramite Yoast/core; canonical e aree invariati. Da verificare HTML pubblico post-installazione, evitare noindex generalizzato del catalogo.
