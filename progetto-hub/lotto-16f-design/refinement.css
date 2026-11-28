@@ -1,0 +1,40 @@
+/* 16F / 1.1.2: editorial table palette and responsive rows. */
+.pdbhub {
+  --hub-ink: #263a35;
+  --hub-forest: #24463f;
+  --hub-line: #cfd8d0;
+  --hub-paper: #faf9f5;
+  --hub-accent: #99713b;
+}
+.pdbhub .pdb-table-scroll table { display: table; overflow: visible; }
+.pdbhub .pdb-table-scroll th,
+.pdbhub .pdb-table-scroll td { border-color: var(--hub-line); color: var(--hub-ink); padding: .8rem .9rem; line-height: 1.6; }
+.pdbhub .pdb-table-scroll thead th { background: var(--hub-forest); color: #fff; font-weight: 650; font-size: .92rem; vertical-align: middle; }
+.pdbhub .pdb-table-scroll thead th a { color: #fff; }
+.pdbhub .pdb-table-scroll tbody tr:nth-child(even) td { background: var(--hub-paper); }
+.pdbhub .pdb-table-scroll tbody td:first-child { font-weight: 600; }
+.pdbhub .pdb-table-scroll td a { color: #21564a; text-decoration: underline; text-underline-offset: .17em; }
+.pdbhub .pdbhub-field-label { display: none; }
+.pdbhub .pdbhub-toc details { background: #f5f7f3; border-color: var(--hub-line); border-inline-start: 3px solid var(--hub-accent); border-radius: 6px; }
+.pdbhub .pdbhub-toc summary { color: var(--hub-forest); }
+.pdbhub .pdbhub-card { border-color: var(--hub-line); background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(36,70,63,.055); }
+.pdbhub .pdbhub-card h3 a { color: var(--hub-forest); }
+@media screen and (min-width: 721px) {
+  .pdbhub .pdb-table-scroll table.pdbhub-table-cards { table-layout: fixed; }
+  .pdbhub .pdbhub-table-cards[data-pdbhub-columns="2"] th:first-child { width: 35%; }
+  .pdbhub .pdbhub-table-cards[data-pdbhub-columns="3"] th:first-child { width: 24%; }
+  .pdbhub .pdbhub-table-cards[data-pdbhub-columns="3"] th:nth-child(2) { width: 30%; }
+  .pdbhub .pdbhub-table-cards[data-pdbhub-columns="4"] th:nth-child(-n+2) { width: 23%; }
+}
+@media screen and (max-width: 720px) {
+  .pdbhub .pdb-table-enhanced { overflow: visible; overscroll-behavior-x: auto; }
+  .pdbhub .pdb-table-scroll.pdbhub-table-enhanced table.pdbhub-table-cards { display: block; position: relative; width: 100%; min-width: 0; max-width: 100%; border: 0; }
+  /* Keep the native column headers available to assistive technology. */
+  .pdbhub .pdbhub-table-cards thead { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+  .pdbhub .pdbhub-table-cards tbody { display: grid; gap: .9rem; width: 100%; min-width: 0; }
+  .pdbhub .pdbhub-table-cards tbody tr { display: block; min-width: 0; border: 1px solid var(--hub-line); border-radius: 8px; background: #fff; box-shadow: 0 2px 6px rgba(36,70,63,.05); }
+  .pdbhub .pdb-table-scroll .pdbhub-table-cards tbody td { display: block; min-width: 0; width: auto; max-width: 100%; padding: .75rem .9rem; border: 0; border-block-end: 1px solid #e4e9e3; background: #fff; font-size: .98rem; line-height: 1.6; overflow-wrap: anywhere; }
+  .pdbhub .pdb-table-scroll .pdbhub-table-cards tbody tr td:first-child { background: #edf2ed; color: var(--hub-forest); font-size: 1.06rem; font-weight: 650; border-radius: 7px 7px 0 0; border-inline-start: 3px solid var(--hub-accent); }
+  .pdbhub .pdb-table-scroll .pdbhub-table-cards tbody tr td:last-child { border-block-end: 0; border-radius: 0 0 7px 7px; }
+  .pdbhub .pdbhub-table-cards .pdbhub-field-label { display: block; font-size: .75rem; line-height: 1.4; font-weight: 700; letter-spacing: .025em; color: #4a655b; margin-block-end: .3rem; text-align: start; }
+}
