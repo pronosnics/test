@@ -90,3 +90,6 @@ Backup screenshot, anteprima utente accettata con riserva tabelle mobile; stato 
 
 ## 16D.3 — ultimi tre hub (28/11/2026)
 #8774/#8775/#8776 pubblicati, rilettura esatta pre/post corpo/excerpt/titolo/slug/media e SEO. Tre crawl: URL principali HTTP 200, H1 unico, 1 immagine con ALT, indicizzabili. #8776 non in sitemap al primo crawl; da ricontrollare. Anteprime individuali, tabelle mobile e backlink pubblici non certificati.
+
+## 16D.4 — indice generale pubblico (28/11/2026)
+Preflight 8/8 hub publish, slug manifest e media associati. #8767 pubblicato ultimo, confronto pre/post corpo e SEO positivo. Crawl pubblico 20/20 HTTP 200 include 8 hub, indice e home. Indice 8 immagini, 17 link interni, H1 unico; home 15 immagini e 98 link interni. Non prova puntuale di ciascun link, layout o backlink: QA visiva e DOM ancora aperta. Medicina sitemap verificata al secondo crawl.
