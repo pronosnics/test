@@ -141,3 +141,6 @@ Fixture locale con esatto blocco PHP e CSS tema ZIP 1.1.1, 70 nomi live già enu
 
 ## 16F.2 — Collaudo pubblico dopo attivazione
 Nove pagine publish, copertine originali, 20/20 wrapper focusabili, 133 righe e 420 celle. Conteggi CPT 243/363/189/198/2057 invariati, 289 media, 11 pagine. Audit 0b27b9d4-d009-43de-b927-ad0b170a3117 e 19001910-5aee-44aa-981d-45de771409e0: 20/20 HTTP200 (campioni sovrapposti), H1 unico, zero ALT mancanti, tutte campionate indicizzabili e in sitemap. 12/12 Lighthouse. Report post-attivazione-1.1.2.json commit e3d1eb56965b08503cbf76653afa10b46881f373. Non ispezione DOM delle nuove card o verifica Safari/lettori schermo. Richiesta conferma visiva Sukkot e Nomi antichi.
+
+## 16F.3 — Conferma utente
+Screenshot reale su smartphone del percorso Nomi e lingue antiche conferma visualizzazione a card e leggibilità delle scritture antiche nel campione. Design accettato dall'utente. Non estendere il risultato a tutti i browser o a un collaudo visivo desktop della 1.1.2. Nessuna modifica al sito.
