@@ -49,3 +49,6 @@ Tema 1.1.0 confermato via list-templates e homepage HTTP 200 via OpenSEO. Sorgen
 
 ## 16C.2a — candidato patch completo (28/11/2026)
 Sorgente base Git 6725d80244fd9d677b5a6368ebf35e5620645e60 (checkpoint assemblaggio), candidato 14b534e8ee3171c3da99b60fd5009c3c6c1d56f4, ../lotto-16c-qa/front-page-accessibilita.php. Due righe, reversibilità e rilettura esatta; 7/7 fixture espressioni isolate, non lint integrale del candidato. ZIP originale individuato in Libreria ma bytes non autorizzati alla materializzazione. Nessuna modifica tema live; distribuzione solo con normale procedura autorizzata, backup e controllo hash.
+
+## 16E.3 — correzione responsive candidata (28/11/2026)
+Sorgente base hub-editorial.css 6ee83af39b32a42d07d02917a373e3c5803fcb8d. Candidato additivo [CSS](../lotto-16e-qa/pdb-hub-responsive.css), commit e7913a714bea4d5bbcc02efd3d7f82ec31b62683. Non altera card o CPT; limita overflow delle tabelle e veste gli indici. Non distribuito. Front-page già ordina famiglie per nome ma non presenta gruppi A–Z; prevista navigazione per iniziali realmente presenti, senza alterare tassonomie.
