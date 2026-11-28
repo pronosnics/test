@@ -60,3 +60,6 @@ Audit OpenSEO #8774 74c004b4-a296-4acc-90a5-52281d4dbeb9, #8775 770bb613-b48d-4f
 
 ## 16D.4 — collaudo indice e sitemap (28/11/2026)
 Audit pubblico 3633ab2d-dba0-4086-8640-a296b7190d20 completato 20/20 HTTP 200: tutti gli 8 hub + indice e homepage inclusi, H1 unico, nessun ALT mancante, isIndexable/inSitemap true. Indice 8 immagini e 17 link interni. Nuovo crawl medicina 1d7a770d-1a3c-4a63-9917-e30c3cd05801 completato 10/10 HTTP 200: #8776 sitemap true, riserva precedente risolta. Canonical indice Yoast coerente, CollectionPage configurato, non verifica del JSON-LD completo. Indicizzabilità non equivale a indicizzazione Google.
+
+## 16E.5 — baseline Search Console (28/11/2026)
+Ispezione 9 URL tramite proprietà Search Console collegata: #778 PASS, «Inviata e indicizzata», crawl mobile 28/11/2026 19:16:07 UTC, canonical Google e dichiarato identici. #8770–8776 e #8767: NEUTRAL, URL sconosciuto a Google, nessun crawl registrato. È una lettura dello stato storico, non test live o richiesta di indicizzazione. Le otto pagine appena pubblicate risultavano tutte in sitemap e indicizzabili nel crawl precedente. Ricontrollare dopo acquisizione Google.
