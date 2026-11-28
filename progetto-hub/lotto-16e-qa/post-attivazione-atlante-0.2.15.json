@@ -1,0 +1,648 @@
+{
+  "method": "API WordPress e audit HTTP pubblici; non verifica DOM integrale o confronto di ogni relazione.",
+  "version": "0.2.15",
+  "theme": "1.1.1",
+  "counts": {
+    "plants": 243,
+    "quotes": 363,
+    "terms": 189,
+    "medicine": 198,
+    "sources": 2057,
+    "families": 70
+  },
+  "sourceCoverage": {
+    "plants": 243,
+    "quotes": 362,
+    "terms": 174,
+    "medicine": 198,
+    "sources": 2056
+  },
+  "audits": [
+    {
+      "status": {
+        "id": "ca984a30-2f96-4cce-a230-ea27d356172c",
+        "startUrl": "https://piantedellabibbia.altervista.org/atlante/",
+        "status": "completed",
+        "pagesCrawled": 10,
+        "pagesTotal": 10,
+        "lighthouseTotal": 8,
+        "lighthouseCompleted": 8,
+        "lighthouseFailed": 0,
+        "currentPhase": "completed",
+        "excludePaths": [],
+        "errorCode": null,
+        "startedAt": "2026-11-28T21:15:11.513Z",
+        "completedAt": "2026-11-28T21:15:42.027Z",
+        "crawlStop": "crawl-page-limit"
+      },
+      "pages": [
+        {
+          "url": "https://piantedellabibbia.altervista.org/",
+          "code": 200,
+          "h1": 1,
+          "images": 15,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 98,
+          "words": 831
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/alberi-da-frutto-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 40,
+          "words": 1289
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/atlante/",
+          "code": 200,
+          "h1": 1,
+          "images": 6,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 20,
+          "words": 605
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 38,
+          "words": 1143
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 0,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 15,
+          "words": 841
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 40,
+          "words": 1345
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "code": 200,
+          "h1": 1,
+          "images": 8,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 17,
+          "words": 398
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 30,
+          "words": 1136
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 26,
+          "words": 1130
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/spezie-aromi-resine-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 45,
+          "words": 1267
+        }
+      ]
+    },
+    {
+      "status": {
+        "id": "4d1b0add-1cd1-409b-87c3-2586dbe5a9b9",
+        "startUrl": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant&atlas_page=2",
+        "status": "completed",
+        "pagesCrawled": 10,
+        "pagesTotal": 10,
+        "lighthouseTotal": 0,
+        "lighthouseCompleted": 0,
+        "lighthouseFailed": 0,
+        "currentPhase": "completed",
+        "excludePaths": [],
+        "errorCode": null,
+        "startedAt": "2026-11-28T21:15:13.407Z",
+        "completedAt": "2026-11-28T21:15:27.206Z",
+        "crawlStop": "crawl-page-limit"
+      },
+      "pages": [
+        {
+          "url": "https://piantedellabibbia.altervista.org/",
+          "code": 200,
+          "h1": 1,
+          "images": 15,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 98,
+          "words": 831
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/alberi-da-frutto-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 40,
+          "words": 1289
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant&atlas_page=2",
+          "code": 200,
+          "h1": 1,
+          "images": 12,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": false,
+          "links": 25,
+          "words": 565
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 38,
+          "words": 1143
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 0,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 15,
+          "words": 841
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 40,
+          "words": 1345
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "code": 200,
+          "h1": 1,
+          "images": 8,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 17,
+          "words": 398
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 30,
+          "words": 1136
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 26,
+          "words": 1130
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/spezie-aromi-resine-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 45,
+          "words": 1267
+        }
+      ]
+    },
+    {
+      "status": {
+        "id": "278b5bd1-0b67-49f6-8276-c431517a42b3",
+        "startUrl": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source&atlas_page=172",
+        "status": "completed",
+        "pagesCrawled": 10,
+        "pagesTotal": 10,
+        "lighthouseTotal": 0,
+        "lighthouseCompleted": 0,
+        "lighthouseFailed": 0,
+        "currentPhase": "completed",
+        "excludePaths": [],
+        "errorCode": null,
+        "startedAt": "2026-11-28T21:15:15.012Z",
+        "completedAt": "2026-11-28T21:15:28.711Z",
+        "crawlStop": "crawl-page-limit"
+      },
+      "pages": [
+        {
+          "url": "https://piantedellabibbia.altervista.org/",
+          "code": 200,
+          "h1": 1,
+          "images": 15,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 98,
+          "words": 831
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/alberi-da-frutto-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 40,
+          "words": 1289
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source&atlas_page=172",
+          "code": 200,
+          "h1": 1,
+          "images": 0,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": false,
+          "links": 17,
+          "words": 410
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 38,
+          "words": 1143
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 0,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 15,
+          "words": 841
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 40,
+          "words": 1345
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "code": 200,
+          "h1": 1,
+          "images": 8,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 17,
+          "words": 398
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 30,
+          "words": 1136
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 26,
+          "words": 1130
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/spezie-aromi-resine-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 45,
+          "words": 1267
+        }
+      ]
+    },
+    {
+      "status": {
+        "id": "2d6f6546-9ad6-4ff8-b471-07bf3864410c",
+        "startUrl": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant&atlas_q=Olea",
+        "status": "completed",
+        "pagesCrawled": 10,
+        "pagesTotal": 10,
+        "lighthouseTotal": 0,
+        "lighthouseCompleted": 0,
+        "lighthouseFailed": 0,
+        "currentPhase": "completed",
+        "excludePaths": [],
+        "errorCode": null,
+        "startedAt": "2026-11-28T21:15:16.678Z",
+        "completedAt": "2026-11-28T21:15:30.610Z",
+        "crawlStop": "crawl-page-limit"
+      },
+      "pages": [
+        {
+          "url": "https://piantedellabibbia.altervista.org/",
+          "code": 200,
+          "h1": 1,
+          "images": 15,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 98,
+          "words": 831
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/alberi-da-frutto-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 40,
+          "words": 1289
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant&atlas_q=Olea",
+          "code": 200,
+          "h1": 1,
+          "images": 12,
+          "missingAlt": 0,
+          "indexable": false,
+          "sitemap": false,
+          "links": 23,
+          "words": 593
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 38,
+          "words": 1143
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 0,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 15,
+          "words": 841
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 40,
+          "words": 1345
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "code": 200,
+          "h1": 1,
+          "images": 8,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 17,
+          "words": 398
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 30,
+          "words": 1136
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 26,
+          "words": 1130
+        },
+        {
+          "url": "https://piantedellabibbia.altervista.org/spezie-aromi-resine-bibbia/",
+          "code": 200,
+          "h1": 1,
+          "images": 1,
+          "missingAlt": 0,
+          "indexable": true,
+          "sitemap": true,
+          "links": 45,
+          "words": 1267
+        }
+      ]
+    }
+  ],
+  "lighthouse": [
+    {
+      "url": "https://piantedellabibbia.altervista.org/",
+      "device": "desktop",
+      "performanceScore": 100,
+      "accessibilityScore": 97,
+      "bestPracticesScore": 100,
+      "seoScore": 100,
+      "lcpMs": 402.5695,
+      "cls": 0,
+      "inpMs": null,
+      "ttfbMs": 427,
+      "error": null
+    },
+    {
+      "url": "https://piantedellabibbia.altervista.org/",
+      "device": "mobile",
+      "performanceScore": 94,
+      "accessibilityScore": 96,
+      "bestPracticesScore": 100,
+      "seoScore": 100,
+      "lcpMs": 2288.385,
+      "cls": 0,
+      "inpMs": null,
+      "ttfbMs": 441,
+      "error": null
+    },
+    {
+      "url": "https://piantedellabibbia.altervista.org/alberi-da-frutto-bibbia/",
+      "device": "desktop",
+      "performanceScore": 100,
+      "accessibilityScore": 97,
+      "bestPracticesScore": 100,
+      "seoScore": 100,
+      "lcpMs": 496.159,
+      "cls": 0,
+      "inpMs": null,
+      "ttfbMs": 134,
+      "error": null
+    },
+    {
+      "url": "https://piantedellabibbia.altervista.org/alberi-da-frutto-bibbia/",
+      "device": "mobile",
+      "performanceScore": 90,
+      "accessibilityScore": 97,
+      "bestPracticesScore": 100,
+      "seoScore": 100,
+      "lcpMs": 2152.632,
+      "cls": 0,
+      "inpMs": null,
+      "ttfbMs": 415,
+      "error": null
+    },
+    {
+      "url": "https://piantedellabibbia.altervista.org/atlante/",
+      "device": "desktop",
+      "performanceScore": 98,
+      "accessibilityScore": 97,
+      "bestPracticesScore": 100,
+      "seoScore": 100,
+      "lcpMs": 486.715,
+      "cls": 0.09837968,
+      "inpMs": null,
+      "ttfbMs": 146,
+      "error": null
+    },
+    {
+      "url": "https://piantedellabibbia.altervista.org/atlante/",
+      "device": "mobile",
+      "performanceScore": 83,
+      "accessibilityScore": 96,
+      "bestPracticesScore": 100,
+      "seoScore": 100,
+      "lcpMs": 4280.037,
+      "cls": 0,
+      "inpMs": null,
+      "ttfbMs": 441,
+      "error": null
+    },
+    {
+      "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+      "device": "desktop",
+      "performanceScore": 100,
+      "accessibilityScore": 97,
+      "bestPracticesScore": 100,
+      "seoScore": 100,
+      "lcpMs": 499.472,
+      "cls": 0,
+      "inpMs": null,
+      "ttfbMs": 405,
+      "error": null
+    },
+    {
+      "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+      "device": "mobile",
+      "performanceScore": 97,
+      "accessibilityScore": 96,
+      "bestPracticesScore": 100,
+      "seoScore": 100,
+      "lcpMs": 1699.743,
+      "cls": 0,
+      "inpMs": null,
+      "ttfbMs": 408,
+      "error": null
+    }
+  ]
+}
