@@ -40,3 +40,6 @@ Audit ca984a30-2f96-4cce-a230-ea27d356172c completato. Catalogo desktop P98 A97 
 
 ## 16E.10a — LCP residuo
 Rilettura Lighthouse /atlante/ mobile P83 LCP4280ms, stime 279 KiB JS, 237 KiB cache, 146 KiB immagini, 11 KiB CSS. Contrasto Iubenda residuo. Risparmi stimati non misurati; prossimo audit immagini responsive e cache, non alterare servizi consenso/Analytics.
+
+## 16F.2 — Lighthouse tema 1.1.2
+Home desktop 100 mobile 91–93, indice desktop 100 mobile 91–96, Sukkot desktop 99 mobile 92, Nomi antichi desktop 100 mobile 95. Accessibilità hub Sukkot e Nomi antichi 97/97, SEO e best practices 100 per tutti i campioni, CLS 0 in tutti i 12 test; LCP mobile Sukkot 1355 ms, Nomi 1965 ms. Resta contrasto Iubenda 2 elementi, nessun altro problema accessibilità segnalato nei due audit mobile hub; non certificazione WCAG. Nessun aggiornamento servizi consenso o core.
