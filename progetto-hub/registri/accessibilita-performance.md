@@ -19,3 +19,6 @@ OpenSEO audit f5f397d9-ac25-450c-81d5-d9dc1a6e4e87 (home) e c8f8c22d-3b33-4701-9
 
 ## 16D.1 — riserva mobile tabelle (28/11/2026)
 L'utente ha accettato anteprima Sukkot ma riferisce tabella non completamente responsive. Correzione trasversale da isolare nel CSS del template comune: contenimento overflow, leggibilità, scroll orizzontale accessibile, test smartphone/tablet/desktop. Nessuna correzione dichiarata applicata; nessun cambiamento ai dati scientifici. Patch contatori resta non distribuita.
+
+## 16E.3 — candidato tabelle responsive (28/11/2026)
+CSS circoscritto a .pdbhub e indici interni, file lotto-16e-qa/pdb-hub-responsive.css e TEST-RESPONSIVE.md. Chromium locale con fixture 2/3/4 colonne e RTL: 15/15 tabelle entro viewport a 320/390/600/768/1280 px, overflow confinato allo scroll wrapper; 5/5 apertura indice Enter e navigazione ancora. Focus wrapper 5/5 con tabindex nella fixture, non ancora nel markup live. Test iniziale a 600px aveva assert eccessivo per 3 colonne già contenute; corretto test, non CSS. Non installato né testato sul tema completo attivo. Prossimo: markup accessibile tabelle, normale distribuzione CSS insieme a patch contatori, collaudo reale.
