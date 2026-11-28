@@ -63,3 +63,6 @@ Audit pubblico 3633ab2d-dba0-4086-8640-a296b7190d20 completato 20/20 HTTP 200: t
 
 ## 16E.5 — baseline Search Console (28/11/2026)
 Ispezione 9 URL tramite proprietà Search Console collegata: #778 PASS, «Inviata e indicizzata», crawl mobile 28/11/2026 19:16:07 UTC, canonical Google e dichiarato identici. #8770–8776 e #8767: NEUTRAL, URL sconosciuto a Google, nessun crawl registrato. È una lettura dello stato storico, non test live o richiesta di indicizzazione. Le otto pagine appena pubblicate risultavano tutte in sitemap e indicizzabili nel crawl precedente. Ricontrollare dopo acquisizione Google.
+
+## 16E.8 — catalogo Atlante e parametri (28/11/2026)
+#131 introduzione aggiornata, meta description attuale (schede botaniche, passi, nomi, fonti, usi storici e percorsi); title/focus/canonical/robots/schema invariati, shortcode unico. Snapshot prima/dopo in lotto-16e-qa. Crawl 222a28c0-8967-4d80-bf7e-e0b1042f38a9 conferma nuova description pubblica, HTTP200/H1 unico/indicizzabilità/sitemap. Varianti ?atlas_area=pdb_plant&atlas_q=Olea e ?atlas_area=pdb_quote rispondono 200 con contenuti aggregati differenti, indicate come indicizzabili ma non in sitemap. Da verificare canonical/noindex effettivi nel DOM e strategia faceted search; nessuna modifica robots o canonical applicata.
