@@ -58,3 +58,6 @@ Quattro file sostitutivi integrati e riletti in lotto-16e-qa: front-page-1.1.1-c
 
 ## 16E.6 — ZIP integrale 1.1.1 assemblato
 Archivio utente 1.1.0 acquisito; quattro basi Git esatte, quattro candidati esatti, style.css aggiornato. 27 file, 22 invariati incluse didascalie. ZIP completo 33676 byte, distinto slug. Lint 19/19 e CRC positivo. Report [BUILD-1.1.1](../lotto-16e-qa/BUILD-1.1.1-2026-11-28.md). Installazione/anteprima utente e collaudo live ancora aperti.
+
+## 16E.7 — attivazione 1.1.1 verificata (28/11/2026)
+Utente conferma attivazione; API conferma tema PDB Erbario Biblico 1.1.1 slug pdb-erbario-biblico-1-1-1. CSS home 1.1.1 effettivamente richiesto dal browser Lighthouse. Menu #3 intatto 7 voci e primary=3; footer=0, nessuna assegnazione effettuata. Logo e resa visiva footer da controllare. Conteggi CPT invariati 243/363/189/198/2057; 11 pagine pubblicate, 289 media. Plugin Atlante 0.2.14, hub 0.2.0 e Yoast 28.9 attivi. Nessuna modifica aggiuntiva.
