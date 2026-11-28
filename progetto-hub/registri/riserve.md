@@ -43,3 +43,6 @@ Confermate riserve lotto 10 e cap.6. Amomo variante testuale e candidatura non e
 
 ## 16A.5 — alberi da frutto
 Confermate riserve lotto 11: tappûaḥ non determinato a specie, Genesi 3 non nomina il frutto proibito; boṭnîm distinto da ʾegōz; sicamino distinto da sicomoro, carrubo non equivalente alle locuste; etrog tradizionale non prova del referente originario. Reperti archeobotanici non dimostrano necessariamente coltivazione locale o assenza anteriore; dono non prova assenza della coltura in Egitto. Nessuna nuova collazione integrale facsimili; QA pubblico/mobile e riserve documentali originarie preservati.
+
+## 16A.6 — identificazioni controverse
+Confermate riserve lotto 12. Sorokin propone terebinti selvatici per boṭnîm senza identificazione esclusiva; H174 richiede valutazione per contesto; galgal non necessariamente fitonimo; rōʾš non nome scientifico di cicuta, distinta voce H7218. Menorah è oggetto rituale, analogie vegetali non identificazioni. Mandragore distinte secondo trattamento Kew documentato, non attribuibili con certezza a specie. Non nuova collazione integrale facsimili né nuova verifica indipendente degli studi citati; riserve originarie e QA pubblico/mobile preservati.
