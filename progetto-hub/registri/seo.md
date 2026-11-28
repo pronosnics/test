@@ -57,3 +57,6 @@ Audit OpenSEO cereali 13ea1a01-06e0-4890-969a-f57874642f43, spezie 01b0aa4e-add6
 
 ## 16D.3 — crawl pubblico ultimi tre hub (28/11/2026)
 Audit OpenSEO #8774 74c004b4-a296-4acc-90a5-52281d4dbeb9, #8775 770bb613-b48d-4f98-970f-bdff88cbc490, #8776 20943cf8-7ccb-4958-899b-1bd31a9fd7e3. Tre URL HTTP 200, H1 1, ALT presente, indicizzabili, title/meta presenti; link interni 39/45/30. Sitemap true per #8774/#8775, false per #8776 al primo crawl. Ability sitemap diretta bloccata 403 tunnel; da ricontrollare dopo indice, nessuna conclusione sull'indicizzazione Google. Canonical Yoast coerente, metadati preservati.
+
+## 16D.4 — collaudo indice e sitemap (28/11/2026)
+Audit pubblico 3633ab2d-dba0-4086-8640-a296b7190d20 completato 20/20 HTTP 200: tutti gli 8 hub + indice e homepage inclusi, H1 unico, nessun ALT mancante, isIndexable/inSitemap true. Indice 8 immagini e 17 link interni. Nuovo crawl medicina 1d7a770d-1a3c-4a63-9917-e30c3cd05801 completato 10/10 HTTP 200: #8776 sitemap true, riserva precedente risolta. Canonical indice Yoast coerente, CollectionPage configurato, non verifica del JSON-LD completo. Indicizzabilità non equivale a indicizzazione Google.
