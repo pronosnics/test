@@ -64,3 +64,6 @@ Anteprima accettata dall'utente, con riserva sulla responsività della tabella (
 
 ### 16D.2 — #8771 (28/11/2026)
 Pubblicazione autorizzata nel lotto successivo al pilota, dopo backup confermato. Verifica API: {"id":8771,"url":"https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/","status":"publish","modified_gmt":"2026-11-28 20:14:08","preserved":true,"seoPreserved":true,"canonical":"https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/","media":8788}. Anteprima individuale non verificata nel browser, riserva tabelle mobile trasversale accettata per il pilota; crawl pubblico da completare.
+
+### 16D.2 — #8772 (28/11/2026)
+Pubblicazione autorizzata nel lotto successivo al pilota, dopo backup confermato. Verifica API: {"id":8772,"url":"https://piantedellabibbia.altervista.org/spezie-aromi-resine-bibbia/","status":"publish","modified_gmt":"2026-11-28 20:14:25","preserved":true,"seoPreserved":true,"canonical":"https://piantedellabibbia.altervista.org/spezie-aromi-resine-bibbia/","media":8789}. Anteprima individuale non verificata nel browser, riserva tabelle mobile trasversale accettata per il pilota; crawl pubblico da completare.
