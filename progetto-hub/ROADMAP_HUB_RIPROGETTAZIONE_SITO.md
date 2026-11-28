@@ -41,6 +41,7 @@
 | 15D-chiusura | Otto copertine associate | 8/8 rilettura live positiva; #778 publish, sette hub draft; sei upload automatici, 125 blocchi e SHA verificati. Prime due didascalie da rileggere, SHA remoto non verificato; QA frontend e residui DB pendenti. | 15E integrazione grafica controllata, nessuna pubblicazione anticipata. |
 | 15E.1 | Integrazione grafica sui sorgenti GitHub | Sei file aggiornati, cover in testata, griglia 4/2/1, indice/nav condizionati allo stato pubblico; lint template hub e 5/5 fixture, 12/12 viewport test locali. Screenshot Libreria. Bozza WPVibe non sincronizzata (quota esaurita), tema live invariato. | 15E.2 sincronizzare bozza e verificare anteprima reale, PHP altri file, srcset, menu, tabelle e accessibilità. |
 | 15E.2a | Modulo proprietario PDB Theme Manager 0.1.0 | ZIP installabile in Libreria, 6 ability per inventario e staging, clone inattivo solo con approvazione admin; 36/36 fixture e lint OK, sorgenti/test GitHub. Tema pubblico e WPVibe invariati. | Installare, collaudare inventory e staging reali, confronto degli otto file, clone e preview; verificare theme_mods, menu, backup e compatibilità. |
+| 15E.2b | Collaudo live Theme Manager | 6/6 ability, inventario 22 file, lettura e start OK; staging di front-page.php con SHA verificato. Invio successivo bloccato dai controlli di sicurezza, interrotto; revisione incompleta annullata; tema originale invariato. | Completare con modalità autorizzata, collaudo clone e anteprima senza attivazione. |
 
 ## Registri
 
