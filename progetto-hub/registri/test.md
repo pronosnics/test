@@ -123,3 +123,6 @@ Archivio originale acquisito come allegato. 44 file, 38/43 originali identici; 1
 
 ## 16E.9c — collaudo dopo attivazione 0.2.15 (28/11/2026)
 Health e plugin attivi confermano 0.2.15, MCP opt-in e sette tavole bundled presenti. Tema 1.1.1. Conteggi CPT invariati 243/363/189/198/2057; 70 famiglie. Coverage attuale con fonti 243/362/174/198/2056: lacune da valutare scientificamente, non prova perdita/creazione di relazioni. Quattro audit pubblici completati 10/10 HTTP200 ciascuno (campioni sovrapposti): catalogo, piante pagina 2, fonti pagina 172, ricerca Olea. Risposte aggregate 6/12/0/12 immagini, H1 unico; ricerca non indicizzabile, catalogo indicizzabile e in sitemap. 8/8 Lighthouse. Report post-attivazione-atlante-0.2.15.json, commit d8083228727b038b639e5291e316ec53e721f654. Mancano verifica semantica risultati/ultima pagina, canonical HTML, DOM backlink, RTL, interazione manuale e confronto completo relazioni. Nessuna ulteriore modifica.
+
+## 16E.10a — pagine finali
+Ultime pagine previste di cinque archivi raggiungibili (21/31/16/17/172), query sintetica HTTP200 e isIndexable false. Cinque nuovi crawl completati 50/50 HTTP200. Report COLLAUDO-PAGINAZIONE-0.2.15.md. Mancano verifica DOM del numero e identità dei risultati, messaggio zero risultati, canonical e backlink; test fuori intervallo senza auditId. Nessuna modifica.
