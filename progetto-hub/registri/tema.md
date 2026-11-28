@@ -52,3 +52,6 @@ Sorgente base Git 6725d80244fd9d677b5a6368ebf35e5620645e60 (checkpoint assemblag
 
 ## 16E.3 — correzione responsive candidata (28/11/2026)
 Sorgente base hub-editorial.css 6ee83af39b32a42d07d02917a373e3c5803fcb8d. Candidato additivo [CSS](../lotto-16e-qa/pdb-hub-responsive.css), commit e7913a714bea4d5bbcc02efd3d7f82ec31b62683. Non altera card o CPT; limita overflow delle tabelle e veste gli indici. Non distribuito. Front-page già ordina famiglie per nome ma non presenta gruppi A–Z; prevista navigazione per iniziali realmente presenti, senza alterare tassonomie.
+
+## 16E.4 — candidato unico 1.1.1 (28/11/2026)
+Quattro file sostitutivi integrati e riletti in lotto-16e-qa: front-page-1.1.1-candidato.php, hub-template-1.1.1-candidato.php, home-atlas-1.1.1-candidato.css, hub-editorial-1.1.1-candidato.css. README-RILASCIO-1.1.1.md descrive mapping e vincoli. Non ZIP installabile: manca acquisizione archivio completo attivo, precedente materializzazione non autorizzata. Nessun aggiornamento tema live; preservare 1.1.0 e didascalie, confronto basi e lint completo prima del rilascio.
