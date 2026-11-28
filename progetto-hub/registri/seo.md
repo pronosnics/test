@@ -66,3 +66,6 @@ Ispezione 9 URL tramite proprietà Search Console collegata: #778 PASS, «Inviat
 
 ## 16E.8 — catalogo Atlante e parametri (28/11/2026)
 #131 introduzione aggiornata, meta description attuale (schede botaniche, passi, nomi, fonti, usi storici e percorsi); title/focus/canonical/robots/schema invariati, shortcode unico. Snapshot prima/dopo in lotto-16e-qa. Crawl 222a28c0-8967-4d80-bf7e-e0b1042f38a9 conferma nuova description pubblica, HTTP200/H1 unico/indicizzabilità/sitemap. Varianti ?atlas_area=pdb_plant&atlas_q=Olea e ?atlas_area=pdb_quote rispondono 200 con contenuti aggregati differenti, indicate come indicizzabili ma non in sitemap. Da verificare canonical/noindex effettivi nel DOM e strategia faceted search; nessuna modifica robots o canonical applicata.
+
+## 16E.9a — ulteriori filtri
+Nomi antichi, medicina e fonti HTTP200, H1 unico, meta description catalogo corretta, non in sitemap ma isIndexable true nel crawler. Rimane verifica canonical/robots effettivi e politica URL parametrici distinta dalle schede canoniche. Non modificato SEO o robots.
