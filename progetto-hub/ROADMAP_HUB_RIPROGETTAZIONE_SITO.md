@@ -50,6 +50,7 @@
 | 15F.1 | Audit matrice e destinazioni | 189/189 associazioni coerenti, 167 destinazioni distinte pubblicate (59 piante: slug live; 108 altri CPT: ID/tipo/stato da audit 15B riconfermati). 3 permalink corretti e 8 fonti riletti esattamente. Codice inversi e protezione bozze verificati; HTTP tunnel 403, rendering non verificato. | 15F.2 collaudo visivo backlink, poi audit 16A. |
 | 15F.2 | Primo collaudo reale dei collegamenti inversi | Utente conferma sezione e unico backlink corretto #778 sulla monografia olivo; nessun rimando a bozze. | Altri backlink da controllare durante pubblicazione progressiva. |
 | 16A.1 | Audit scientifico-editoriale sette specie | Rilettura #778, 10 schede di confronto e riserve; precisata numerazione Diodati 1821 Numeri 13:24–25, 1 sostituzione esatta verificata. Stato/slug/featured invariati; non nuova collazione integrale facsimili. | 16A.2 Sukkot. |
+| 16A.2 | Audit scientifico-editoriale Sukkot | 10 monografie, 2 citazioni, 3 lemmi, 5 fonti confrontate per estratti; distinzione rito/testo e riserve archeobotaniche confermate. Precisato ʿēṣ šemen in Ne 8:15, 1 sostituzione esatta verificata e sorgente Git sincronizzato; draft/slug/featured invariati. | 16A.3 cereali e legumi. |
 
 ## Registri
 
