@@ -37,3 +37,6 @@ Riletti 8 corpi pagina live e manifest blob 1f5bed2fc61d7586ed44b8ca6bd92c8eb5b5
 
 ## 15F.2 — primo collaudo reale dei backlink (28/11/2026)
 Utente ha copiato la sezione effettivamente visualizzata nella monografia olivo: «Percorsi tematici correlati», avvertenza editoriale e unico link al percorso #778. Esito positivo per questa monografia; nessun link a hub draft. Non prova universale di rendering o HTTP. Verifica progressiva degli altri percorsi dopo pubblicazione; preservate relazioni scientifiche.
+
+## 16E.1–2 — collegamenti navigazione (28/11/2026)
+#2035 link esplicito a /percorsi-tematici/; indice già collega metodologia. #8772/#8774/#8775: 23 nuovi link a frammenti interni, non nuove associazioni tematiche; matrice 189 invariata. Rilettura API conferma target univoci e sorgenti Git sincronizzati. Backlink delle monografie nel DOM pubblico ancora non certificati.
