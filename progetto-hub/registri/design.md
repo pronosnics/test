@@ -49,3 +49,6 @@ Rilettura live di otto pagine: #778→8782 publish; #8770→8783, #8771→8788, 
 
 ## 16F.1 — restyling 1.1.2
 Utente conferma tre test visivi 1.1.1 e richiede card mobile invece di scroll e colori più professionali. Nuova palette verde bosco/bronzo/avorio/antracite; tabelle desktop con righe alternate, card mobile <=720px, indici/card hub raffinati. Sorgenti esatti e report in lotto-16f-design.
+
+## 16F.2 — Restyling pubblicato
+Tema 1.1.2 attivo e asset CSS versione 1.1.2 verificato Lighthouse. Invarianti contenuti e copertine confermate via API. Collaudo grafico smartphone delle card e scritture antiche ancora da confermare; senza difetti non proporre nuova release.
