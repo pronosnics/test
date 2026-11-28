@@ -64,3 +64,6 @@ Struttura hub pubblicata e risoluzione manifesto 189/189 chiuse. Navigazione fam
 
 ## 16F.1 — aggiornamento riserve
 Utente conferma visivamente i tre punti 16E.11 (famiglie, tabelle Sukkot con scroll, backlink mirto). Riserva visiva campionata 1.1.1 chiusa. Schema live/Breadcrumb storico, ottimizzazione avanzata e manutenzione core separati. Nuova richiesta UX mobile implica nuova verifica 1.1.2 dopo attivazione.
+
+## 16F.3 — Chiusura del restyling accettato
+Versione 1.1.2 accettata dall'utente dopo screenshot mobile. Differenziazione cromatica tematica rinviata come miglioria facoltativa, non difetto bloccante. Restano separati: eventuale verifica visiva desktop e altri browser, schema live/Breadcrumb storico, indicizzazione dei nuovi hub, contrasto Iubenda, prestazioni avanzate catalogo e manutenzione core.
