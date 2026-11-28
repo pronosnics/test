@@ -61,3 +61,6 @@ Screenshot fornito dall'utente nella chat, 28/11/2026, 1000120108.jpg: otto hub 
 
 ## 16E.11 — riserve residue circoscritte
 Struttura hub pubblicata e risoluzione manifesto 189/189 chiuse. Navigazione famiglie test locale positiva; collaudo visuale reale tabelle/famiglie e backlink campionati ancora aperti. Google 2/9 indicizzate; home breadcrumb storico non ancora verificabile live. LCP mobile Atlante 4.28 s e contrasto Iubenda da trattare separatamente. Nessuna release ulteriore o aggiornamento core oggi.
+
+## 16F.1 — aggiornamento riserve
+Utente conferma visivamente i tre punti 16E.11 (famiglie, tabelle Sukkot con scroll, backlink mirto). Riserva visiva campionata 1.1.1 chiusa. Schema live/Breadcrumb storico, ottimizzazione avanzata e manutenzione core separati. Nuova richiesta UX mobile implica nuova verifica 1.1.2 dopo attivazione.
