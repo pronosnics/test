@@ -78,6 +78,8 @@
 
 | 16E.1–3 | Metodologia, indici interni e candidato responsive | #2035 aggiunta sezione 7 e link indice, corpo precedente e SEO preservati; #8772/#8774/#8775 indici richiudibili 23/23 ancore, testo scientifico invariato, sorgenti sincronizzati. CSS candidato con 15/15 tabelle fixture contenute a 5 viewport, 5/5 interazioni indice e focus su fixture. Non distribuito. Sei registrazioni verificate. | 16E.4: markup accessibile 20 tabelle, navigazione alfabetica famiglie, pacchetto grafico autorizzato e collaudo browser pubblico; poi ricerca, filtri, backlink, schema e regressioni. |
 
+| 16E.4 | Tabelle accessibili e candidato unico 1.1.1 | 20/20 wrapper su 8 hub live aggiornati, corpo scientifico e SEO invariati, snapshot Git. Directory alfabetica dinamica candidata: simulazione 70/70 famiglie in 18 iniziali. Quattro file integrati versionati e verificati in lotto-16e-qa con README rilascio. | Acquisire ZIP completo esatto 1.1.0, confrontare basi, lint e assemblare ZIP 1.1.1 preservando didascalie; collaudo e attivazione autorizzata. Poi ricerca, filtri, backlink, schema e regressioni. Nessun CSS separato da installare. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
