@@ -108,3 +108,6 @@ Report lotto-16e-qa/preflight-live-2026-11-28.json commit 10363885318468e3f176b6
 
 ## 16E.6 — QA pacchetto 1.1.1
 19/19 PHP lint, 27 file ZIP CRC OK, 22 byte-identici. Chromium su fixture con CSS assemblati site.css/hub-editorial.css: 15/15 tabelle contenute a 5 viewport, 5/5 interazioni indice e focus. Non prova runtime WordPress o resa pubblica. Verificare menu/logo con nuovo slug.
+
+## 16E.7 — collaudo dopo attivazione
+Tema confermato, menu primary #3, dati e plugin conservati. Due crawl 10/10 HTTP 200 ciascuno, URL campionati sovrapposti, tutti H1 unico, indicizzabili e in sitemap. 16/16 Lighthouse completati. Report JSON commit 7739e37deaaabb33d6f45f4b5abaece5df8a109a. Mancano collaudo visivo su dispositivi reali, navigazione interattiva A-Z, tabelle, logo, backlink e ricerca/filtri. Non modificato tema o impostazioni.
