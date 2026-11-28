@@ -1,6 +1,6 @@
 {
   "method": "Confronto href nel corpo WP, inventario live piante; gli altri CPT non ammessi da pdb/list-content; non verifica DOM o password",
-  "inventoryPlants": 150,
+  "inventoryPlants": 243,
   "total": 189,
   "unique": 167,
   "uniquePlants": 59,
@@ -19,13 +19,8 @@
       "hrefMatched": 15,
       "missing": [],
       "plantMembers": 10,
-      "plantLive": 9,
-      "plantMissing": [
-        {
-          "type": "pdb_plant",
-          "slug": "triticum-turgidum-subsp-durum-desf-husn-grano-duro-nella-bibbia"
-        }
-      ]
+      "plantLive": 10,
+      "plantMissing": []
     },
     {
       "id": 8770,
@@ -35,33 +30,8 @@
       "hrefMatched": 15,
       "missing": [],
       "plantMembers": 10,
-      "plantLive": 4,
-      "plantMissing": [
-        {
-          "type": "pdb_plant",
-          "slug": "mirto-myrtus-communis"
-        },
-        {
-          "type": "pdb_plant",
-          "slug": "salix-alba-salice-bianco-bibbia"
-        },
-        {
-          "type": "pdb_plant",
-          "slug": "salix-acmophylla-salice-orientale-bibbia"
-        },
-        {
-          "type": "pdb_plant",
-          "slug": "salix-babylonica-salice-piangente-bibbia"
-        },
-        {
-          "type": "pdb_plant",
-          "slug": "salix-x-fragilis-salice-fragile-ibrido-bibbia"
-        },
-        {
-          "type": "pdb_plant",
-          "slug": "salix-mucronata-salice-safsaf-bibbia"
-        }
-      ]
+      "plantLive": 10,
+      "plantMissing": []
     },
     {
       "id": 8771,
@@ -71,13 +41,8 @@
       "hrefMatched": 26,
       "missing": [],
       "plantMembers": 11,
-      "plantLive": 10,
-      "plantMissing": [
-        {
-          "type": "pdb_plant",
-          "slug": "triticum-turgidum-subsp-durum-desf-husn-grano-duro-nella-bibbia"
-        }
-      ]
+      "plantLive": 11,
+      "plantMissing": []
     },
     {
       "id": 8772,
@@ -87,21 +52,8 @@
       "hrefMatched": 33,
       "missing": [],
       "plantMembers": 26,
-      "plantLive": 23,
-      "plantMissing": [
-        {
-          "type": "pdb_plant",
-          "slug": "boswellia-papyrifera-incenso-africano-bibbia"
-        },
-        {
-          "type": "pdb_plant",
-          "slug": "boswellia-serrata-incenso-indiano-bibbia"
-        },
-        {
-          "type": "pdb_plant",
-          "slug": "styrax-benzoin-dryand-benzoino-di-sumatra-e-onice-biblico"
-        }
-      ]
+      "plantLive": 26,
+      "plantMissing": []
     },
     {
       "id": 8773,
@@ -111,13 +63,8 @@
       "hrefMatched": 25,
       "missing": [],
       "plantMembers": 15,
-      "plantLive": 14,
-      "plantMissing": [
-        {
-          "type": "pdb_plant",
-          "slug": "albicocco-prunus-armeniaca-l-il-tappua%e1%b8%a5-biblico-tra-tradizione-e-archeobotanica"
-        }
-      ]
+      "plantLive": 15,
+      "plantMissing": []
     },
     {
       "id": 8774,
@@ -152,5 +99,7 @@
       "plantLive": 0,
       "plantMissing": []
     }
-  ]
+  ],
+  "inventoryPages": 5,
+  "correction": "Prima lettura parziale: limite API effettivo 50, recuperate tutte le pagine dichiarate; assenze apparenti del primo campione non sono collegamenti rotti."
 }
