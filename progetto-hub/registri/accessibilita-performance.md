@@ -10,3 +10,6 @@ Aggiunto tabindex=-1 al target skip link, label ricerca, menu mobile details, fo
 
 ## Lotto 5 — 28 novembre 2026
 Icone SVG decorative aria-hidden, link contatori espliciti, immagini hero con sizes responsive, nessuna libreria aggiuntiva. Focus preesistente conservato. Verifica visiva reale della nuova revisione, tastiera e performance non completate.
+
+## 16C.1 — 28 novembre 2026
+OpenSEO audit f5f397d9-ac25-450c-81d5-d9dc1a6e4e87 (home) e c8f8c22d-3b33-4701-9c27-b1b120bfcb94 (#778), entrambi completati. Home desktop/mobile: Performance 100/92, Accessibilità 97/96, SEO 100/100, LCP 404/1830 ms, CLS 0/0. #778 desktop/mobile: 100/90, 97/96, 100/100, LCP 664/1954 ms, CLS 0/0. Misure laboratorio, non CWV sul campo; INP non disponibile. Mobile archivio nomi LCP 4864 ms, scheda agmon 4545 ms. Rilevati mismatch nome visibile/accessibile sei contatori e contrasto banner Iubenda (2 nodi). Stime Lighthouse home: immagini 105 KiB, cache 196 KiB, JS inutilizzato 277 KiB; non risparmi misurati. Patch contatori proposta separatamente, non applicata. Non alterato consenso. Test manuali smartphone, tastiera, zoom, RTL, scroll tabelle e anteprime draft ancora pendenti.
