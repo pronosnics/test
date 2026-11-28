@@ -64,3 +64,6 @@ Utente conferma attivazione; API conferma tema PDB Erbario Biblico 1.1.1 slug pd
 
 ## 16F.1 — ZIP 1.1.2 pronto
 Pacchetto completo da ZIP 1.1.1 verificato, 28 file (24 originali immutati, 3 modificati, 1 aggiunto), SHA256 9b0ac9459a5983c9c65126657331528af95a705db15cdfdaacdebe52446c1fbf, nuovo slug. Delta JS/CSS verificati Git. Nessuna modifica alle didascalie, al footer o al catalogo. Non attivo; preview e rollback 1.1.1.
+
+## 16F.2 — Tema 1.1.2 attivo
+Utente conferma attivazione, API list-templates conferma slug pdb-erbario-biblico-1-1-2. CSS hub-editorial.css?ver=1.1.2 richiesto nei due audit Lighthouse mobile. Plugin Atlante 0.2.15 e abilità MCP disponibili, primary=3 (7 voci), footer=0 invariato; logo e resa card live da confermare visivamente. Nessuna ulteriore modifica.
