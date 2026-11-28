@@ -46,3 +46,6 @@ Confermate riserve lotto 11: tappûaḥ non determinato a specie, Genesi 3 non n
 
 ## 16A.6 — identificazioni controverse
 Confermate riserve lotto 12. Sorokin propone terebinti selvatici per boṭnîm senza identificazione esclusiva; H174 richiede valutazione per contesto; galgal non necessariamente fitonimo; rōʾš non nome scientifico di cicuta, distinta voce H7218. Menorah è oggetto rituale, analogie vegetali non identificazioni. Mandragore distinte secondo trattamento Kew documentato, non attribuibili con certezza a specie. Non nuova collazione integrale facsimili né nuova verifica indipendente degli studi citati; riserve originarie e QA pubblico/mobile preservati.
+
+## 16A.7 — nomi e lingue antiche
+Confermate riserve lotto 13: forme flesse distinte da lemma, codici concordanze non identificativi botanici, omografi e nomi propri non attestazioni vegetali. Amomo variante testuale e codici divergenti; gad candidatura tradizionale non certezza; lino e steli voci distinte. Aramaico e latino non dichiarati repertori autonomi completi. Non nuova collazione integrale dei testimoni né verifica indipendente di ogni concordanza; QA pubblico/mobile e riserve documentali originarie preservati.
