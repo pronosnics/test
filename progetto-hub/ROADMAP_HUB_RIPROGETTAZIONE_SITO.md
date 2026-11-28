@@ -80,6 +80,8 @@
 
 | 16E.4 | Tabelle accessibili e candidato unico 1.1.1 | 20/20 wrapper su 8 hub live aggiornati, corpo scientifico e SEO invariati, snapshot Git. Directory alfabetica dinamica candidata: simulazione 70/70 famiglie in 18 iniziali. Quattro file integrati versionati e verificati in lotto-16e-qa con README rilascio. | Acquisire ZIP completo esatto 1.1.0, confrontare basi, lint e assemblare ZIP 1.1.1 preservando didascalie; collaudo e attivazione autorizzata. Poi ricerca, filtri, backlink, schema e regressioni. Nessun CSS separato da installare. |
 
+| 16E.5 | Preflight e baseline Google | 9/9 pubblicate, 20/20 wrapper e 23/23 ancore confermate via API. Search Console #778 indicizzata, 8 nuovi URL ancora sconosciuti. | ZIP originale integrale 1.1.0 da acquisire come allegato, confronto/lint/assemblaggio 1.1.1. Poi collaudo reale e ricontrollo Google. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
