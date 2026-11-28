@@ -1,6 +1,7 @@
 <?php if (!defined('ABSPATH')) exit;
 $atlas=get_post_status(131)==='publish'?get_permalink(131):pdb_theme_archive_url();
-$paths=home_url('/#percorsi');
+$index_page=get_post(8767);
+$paths=$index_page && $index_page->post_type==='page' && $index_page->post_name==='percorsi-tematici' && $index_page->post_status==='publish' && $index_page->post_password==='' ? get_permalink(8767) : home_url('/#percorsi');
 $method=get_post_status(2035)==='publish'?get_permalink(2035):'';
 wp_enqueue_style('pdb-editorial-shell',get_theme_file_uri('/assets/editorial-shell.css'),array('erbario-biblico'),'1.1.0-draft2');
 ?>
