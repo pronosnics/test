@@ -31,3 +31,6 @@ Tavole originali non realizzate, nessuna nuova certificazione scientifica. 168 d
 
 ## Lotto 15B — 28 novembre 2026
 Risolti i 3 errori di codifica, non riserve scientifiche. Tutti i 167 membri e 8 fonti distinte risolti via API, non HTTP pubblico. Backup reale, installazione, diagnostica WP, tavole tematiche, grafica e SEO/sitemap restano da collaudare. Nessun reset WPVibe consumato.
+
+## 16A.2 — Sukkot
+Confermate riserve lotto 8: identificazione rituale del cedro non prova del referente originario, Ramat Rahel periodo persiano non Esodo, salice non esclusivo, Populus non quinta specie, Neemia distinto da Levitico. Esplicitate proposte concorrenti per ʿēṣ šemen senza scegliere una specie. Non nuova collazione facsimili; restano riserve scientifiche delle monografie e QA pubblico/mobile.
