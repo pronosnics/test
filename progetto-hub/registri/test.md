@@ -84,3 +84,6 @@ Riletti 9 corpi WP: 20 tabelle, 133 righe dati, colonne coerenti, wrapper scroll
 
 ## 16D.1 — collaudo pilota (28/11/2026)
 Backup screenshot, anteprima utente accettata con riserva tabelle mobile; stato WP post-pubblicazione e corpo invariato verificati. Crawl pubblico 10/10 HTTP 200, #8770 unico H1, immagine ALT e sitemap. Rendering locale #525 H1 1, 4 immagini, 0 ALT mancanti, nessuna nota interna; non contiene backlink Sukkot, contesto local_atlas_main non certifica filtri richiesta pubblica. Verifiche homepage/backlink pubblici e fix responsive restano aperte.
+
+## 16D.2 — collaudo dei tre hub (28/11/2026)
+#8771 e #8772 pubblicati, corpo/excerpt/titolo/slug/media e metadati verificati invariati. #8773 scrittura riuscita prima del limite chiamate; rilettura separata, nessuna ripetizione della scrittura, corpo identico al sorgente Git e dimensione preflight, slug e media corretti. Tre crawl pubblici conclusi, 30 fetch HTTP 200 su 30 (URL non necessariamente distinti). Anteprime individuali, rendering mobile delle tabelle, backlink pubblici, card homepage e schema completo non verificati. Riserva mobile del pilota mantenuta.
