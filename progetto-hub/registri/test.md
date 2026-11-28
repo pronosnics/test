@@ -87,3 +87,6 @@ Backup screenshot, anteprima utente accettata con riserva tabelle mobile; stato 
 
 ## 16D.2 — collaudo dei tre hub (28/11/2026)
 #8771 e #8772 pubblicati, corpo/excerpt/titolo/slug/media e metadati verificati invariati. #8773 scrittura riuscita prima del limite chiamate; rilettura separata, nessuna ripetizione della scrittura, corpo identico al sorgente Git e dimensione preflight, slug e media corretti. Tre crawl pubblici conclusi, 30 fetch HTTP 200 su 30 (URL non necessariamente distinti). Anteprime individuali, rendering mobile delle tabelle, backlink pubblici, card homepage e schema completo non verificati. Riserva mobile del pilota mantenuta.
+
+## 16D.3 — ultimi tre hub (28/11/2026)
+#8774/#8775/#8776 pubblicati, rilettura esatta pre/post corpo/excerpt/titolo/slug/media e SEO. Tre crawl: URL principali HTTP 200, H1 unico, 1 immagine con ALT, indicizzabili. #8776 non in sitemap al primo crawl; da ricontrollare. Anteprime individuali, tabelle mobile e backlink pubblici non certificati.
