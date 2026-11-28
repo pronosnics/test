@@ -74,6 +74,8 @@
 
 | 16D.3 | Pubblicazione ultimi tre hub | #8774/#8775/#8776 pubblicati, contenuti e SEO invariati, otto hub online. Crawl pubblici HTTP 200, H1 unico, ALT, indicizzabilità; #8776 sitemap non rilevata al primo crawl, riserva aperta. Registri aggiornati. | 16D.4: pubblicare indice #8767, verificare sitemap medicina e indice, navigazione e backlink, poi QA finale. |
 
+| 16D.4 | Indice generale e collaudo pubblico | #8767 pubblicato ultimo, contenuto/SEO invariati; 8/8 hub e indice online. Crawl 20/20 HTTP 200, tutte nove pagine indicizzabili e in sitemap; indice 8 immagini e 17 link interni. Secondo crawl medicina sitemap true: riserva risolta. Registri aggiornati. | 16E: QA finale navigazione, backlink reali, metodologia, tabelle responsive, contatori, famiglie, ricerca, schema e regressioni. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
