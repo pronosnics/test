@@ -84,6 +84,8 @@
 
 | 16E.6 | Assemblaggio ZIP 1.1.1 | Archivio originale allegato e verificato; quattro sorgenti base e quattro candidati identici a Git. ZIP completo 27 file, 22 invariati incluse didascalie, lint PHP 19/19, CRC OK, Chromium fixture CSS assemblati 15/15 tabelle e 5/5 interazioni indice/focus. | Installare nuovo tema in anteprima, controllare assegnazione menu/logo per slug distinto, attivare su approvazione, collaudo live; rollback riattivando 1.1.0. |
 
+| 16E.7 | Tema 1.1.1 attivo e collaudo pubblico | Attivazione confermata API; primary #3 conservato, conteggi CPT e plugin invariati. Due crawl 10/10 HTTP 200, 16/16 Lighthouse, SEO100 per quattro URL testati. Home CSS 1.1.1 confermato, mismatch contatori non più segnalato; contrasto banner Iubenda residuo. | 16E.8: QA visiva tabelle e A-Z, logo/footer, backlink, ricerca e filtri; ottimizzazione catalogo mobile (LCP 4.34–5.16 s), schema e regressioni. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
