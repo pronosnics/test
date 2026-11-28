@@ -132,3 +132,6 @@ Report lotto-16e-qa/inventario-destinazioni-hub-finale.json commit dc08b0ba32c70
 
 ## 16E.10c — Diagnostica amministrativa finale
 Screenshot fornito dall'utente nella chat, 28/11/2026, 1000120108.jpg: otto hub in stato publish, risoluzione destinazioni 15/15, 15/15, 26/26, 33/33, 25/25, 26/26, 32/32, 17/17 = 189/189. Nessuna destinazione mancante segnalata. Chiusa riserva di risoluzione del manifesto per tutti i CPT; non equivale a verifica HTTP individuale o backlink nel DOM pubblico. Nessuna modifica a contenuti o relazioni. Avviso aggiornamento WordPress visibile: rinviato a manutenzione separata, non aggiornato contestualmente al collaudo.
+
+## 16E.11 — navigazione e backlink
+Fixture locale con esatto blocco PHP e CSS tema ZIP 1.1.1, 70 nomi live già enumerati (URL/conteggi simulati), 5 viewport, 18 gruppi, 90/90 attivazioni tastiera, controlli >=44 px, nessun overflow globale. Sorgente footer verifica generazione backlink fuori main, template single e override tavole chiamano footer. HTTP MCP tre campioni 403 tunnel, non prova di errore pagina. Test visivo reale e schema live aperti; report COLLAUDO-16E11-2026-11-28.md.
