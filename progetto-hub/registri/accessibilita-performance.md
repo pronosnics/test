@@ -31,3 +31,6 @@ Due audit d0487d7d-bb26-488d-aa1f-a155bbeefe48 e 2ee8e24c-654c-43fb-b410-510b050
 
 ## 16E.8 — diagnosi catalogo mobile
 Lighthouse audit 2ee8e24c-654c-43fb-b410-510b0502334e, /atlante/ mobile P76, LCP5163 ms: stime 279 KiB JS inutilizzato (Analytics/Iubenda fra risorse principali), 168 KiB cache, 96 KiB immagini, 11 KiB CSS, script atlas-home-compact.js e CSS tra richieste bloccanti. Non sono risparmi effettivi. Priorità: verificare immagini responsive, dimensioni renderizzate, strategia cache e caricamento script compatibile con consenso. Nessuna disattivazione servizi, nessuna modifica plugin/tema/immagini. Per intervenire nel renderer acquisire sorgente esatto pdb-atlante 0.2.14.
+
+## 16E.9b — candidato catalogo
+Paginazione 12 card, caricamento dei soli oggetti correnti, anteprima sei post completi, sizes e decoding async sulle immagini catalogo. Non quantificati risparmi o prestazioni live. Nessuna modifica a servizi consenso/Analytics, tavole o tema.
