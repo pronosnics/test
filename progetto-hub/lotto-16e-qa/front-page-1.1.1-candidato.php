@@ -1,6 +1,6 @@
 <?php
 if (!defined('ABSPATH')) exit;
-wp_enqueue_style('pdb-home-editorial',get_theme_file_uri('/assets/home-atlas.css'),array('erbario-biblico'),'1.1.0-draft6');
+wp_enqueue_style('pdb-home-editorial',get_theme_file_uri('/assets/home-atlas.css'),array('erbario-biblico'),'1.1.1');
 get_header();
 $opts=pdb_theme_settings();
 $atlas=get_post_status(131)==='publish' ? get_permalink(131) : pdb_theme_archive_url();
