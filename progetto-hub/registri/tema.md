@@ -46,3 +46,6 @@ Screenshot fornito dall'utente (18:47, desktop, barra admin presente): nuovo lay
 
 ## 16C.1 — 28 novembre 2026
 Tema 1.1.0 confermato via list-templates e homepage HTTP 200 via OpenSEO. Sorgenti Git esaminati: front-page, header/footer, template hub, CSS e modulo. Indice dinamico, filtro pubblicati, griglia 4/2/1, cover 2:3 e navigazione condizionata già previsti; non occorre aggiungere voce duplicata al menu. Patch proposta per nome accessibile dei sei contatori (numero visibile incluso in aria-label): ../lotto-16c-qa/contatori-accessibilita.patch, commit 4566d6121aa587dd7c8f979b8a612bac8a6d4cf4. Non applicata né collaudata su tema live; manager limitato allo staging del tema precedente. Nessuna modifica tema.
+
+## 16C.2a — candidato patch completo (28/11/2026)
+Sorgente base Git 6725d80244fd9d677b5a6368ebf35e5620645e60 (checkpoint assemblaggio), candidato 14b534e8ee3171c3da99b60fd5009c3c6c1d56f4, ../lotto-16c-qa/front-page-accessibilita.php. Due righe, reversibilità e rilettura esatta; 7/7 fixture espressioni isolate, non lint integrale del candidato. ZIP originale individuato in Libreria ma bytes non autorizzati alla materializzazione. Nessuna modifica tema live; distribuzione solo con normale procedura autorizzata, backup e controllo hash.
