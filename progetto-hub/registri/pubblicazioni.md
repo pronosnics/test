@@ -70,3 +70,6 @@ Pubblicazione autorizzata nel lotto successivo al pilota, dopo backup confermato
 
 ### 16D.2 — #8773 (28/11/2026)
 Pubblicato ore 21:14:35 CET. Limite chiamate interrotto dopo scrittura; rilettura separata senza ripetere scrittura: publish, slug alberi-da-frutto-bibbia, media #8790, corpo 11136 caratteri identico al sorgente Git lotto-11-alberi-da-frutto/alberi-da-frutto.html (blob 0de24ef1e288be073c2542c3d5480d151d033d51). Yoast titolo, descrizione, focus, canonical_rendered e robots corretti; confronto esatto pre/post SEO non conservato per interruzione, non dichiarato. Anteprima browser individuale non verificata. Crawl pubblico avviato 88831d72-db5e-4c06-9230-1e2d5b1c3c3d.
+
+## 16D.2 — esito complessivo (28/11/2026)
+Tre nuovi hub pubblici #8771/#8772/#8773; tre crawl positivi (10/10 ciascuno), ciascun hub con H1 unico, immagine ALT, sitemap, indexability. Audit ID in registro SEO. Indice e altri tre hub rimangono in bozza. Prossimo lotto 16D.3: identificazioni controverse, lingue antiche, medicina storica; indice ultimo. Collaudo visivo e backlink non certificati.
