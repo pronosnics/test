@@ -68,6 +68,8 @@
 
 | 16C.2b | Backup pre-rilascio | Utente conferma backup; screenshot UpdraftPlus con log di riuscita 28/11/2026 ore 21:08:05. Non verificati singoli archivi o ripristino. Registro pubblicazioni aggiornato. | Anteprima riservata #8770 e collaudo pilota; procedere al rilascio dopo autorizzazione esplicita, senza anticipare indice o altri hub. |
 
+| 16D.1 | Pubblicazione pilota Sukkot | #8770 pubblicato ore 21:10:56 CET dopo backup e anteprima accettata con riserva tabella mobile. Corpo, excerpt, titolo, slug e media invariati. Crawl pubblico 10/10 HTTP 200; #8770 H1 unico, 1 immagine con ALT, indexable/inSitemap, 29 link interni. Yoast preservato. Quattro registri aggiornati. | Controllare card homepage e backlink reali (mirto/palma), riserva responsive trasversale, poi lotto cereali/spezie/alberi da frutto. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
