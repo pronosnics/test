@@ -129,3 +129,6 @@ Ultime pagine previste di cinque archivi raggiungibili (21/31/16/17/172), query 
 
 ## 16E.10b — riconciliazione hub
 Report lotto-16e-qa/inventario-destinazioni-hub-finale.json commit dc08b0ba32c70364dd38f15e0b0b04518cdba185. Prima lettura parziale per cap effettivo 50 API, poi completate tutte 5 pagine: 243/243 piante e 72/72 associazioni botaniche; 189/189 href per 8 hub. Tentativo inventario altri CPT respinto, non sono link rotti. Restano diagnostica risoluzione pubblica di tutti i tipi, DOM backlink, visiva mobile.
+
+## 16E.10c — Diagnostica amministrativa finale
+Screenshot fornito dall'utente nella chat, 28/11/2026, 1000120108.jpg: otto hub in stato publish, risoluzione destinazioni 15/15, 15/15, 26/26, 33/33, 25/25, 26/26, 32/32, 17/17 = 189/189. Nessuna destinazione mancante segnalata. Chiusa riserva di risoluzione del manifesto per tutti i CPT; non equivale a verifica HTTP individuale o backlink nel DOM pubblico. Nessuna modifica a contenuti o relazioni. Avviso aggiornamento WordPress visibile: rinviato a manutenzione separata, non aggiornato contestualmente al collaudo.
