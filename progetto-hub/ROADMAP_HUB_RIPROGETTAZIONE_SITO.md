@@ -82,6 +82,8 @@
 
 | 16E.5 | Preflight e baseline Google | 9/9 pubblicate, 20/20 wrapper e 23/23 ancore confermate via API. Search Console #778 indicizzata, 8 nuovi URL ancora sconosciuti. | ZIP originale integrale 1.1.0 da acquisire come allegato, confronto/lint/assemblaggio 1.1.1. Poi collaudo reale e ricontrollo Google. |
 
+| 16E.6 | Assemblaggio ZIP 1.1.1 | Archivio originale allegato e verificato; quattro sorgenti base e quattro candidati identici a Git. ZIP completo 27 file, 22 invariati incluse didascalie, lint PHP 19/19, CRC OK, Chromium fixture CSS assemblati 15/15 tabelle e 5/5 interazioni indice/focus. | Installare nuovo tema in anteprima, controllare assegnazione menu/logo per slug distinto, attivare su approvazione, collaudo live; rollback riattivando 1.1.0. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
