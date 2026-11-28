@@ -100,6 +100,8 @@
 
 | 16E.10c | Diagnostica amministrativa conclusiva | Screenshot utente: otto hub publish, 189/189 destinazioni pubbliche risolte dal modulo. Riserva risoluzione manifesto chiusa. Registri collegamenti/test/riserve riletti. | 16E.11: collaudo visivo mobile tabelle, navigazione alfabetica, backlink pubblico campionato e verifica schema; manutenzione WordPress separata. |
 
+| 16E.11 | Collaudo finale navigazione e SEO | Famiglie: PHP/CSS esatti del tema in fixture, 70 nomi/18 gruppi, 5 viewport, 90/90 attivazioni ancore. Footer e template confermano percorso di rendering backlink; tre tentativi HTTP MCP 403 tunnel, non certificazione pubblica. Yoast 9/9 canonical e metadata coerenti; Search Console 2/9 indicizzate, incluso nuovo indice. Breadcrumb home segnalato nel crawl storico 24/11, schema live non acquisito. | 16E.12: chiusura riserve tramite collaudo visivo campionato sul dispositivo utente e test Google live, poi verbale conclusivo; ottimizzazione avanzata e aggiornamento core in manutenzione separata. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
