@@ -1,0 +1,156 @@
+{
+  "method": "Confronto href nel corpo WP, inventario live piante; gli altri CPT non ammessi da pdb/list-content; non verifica DOM o password",
+  "inventoryPlants": 150,
+  "total": 189,
+  "unique": 167,
+  "uniquePlants": 59,
+  "types": {
+    "pdb_quote": 31,
+    "pdb_plant": 72,
+    "pdb_term": 70,
+    "pdb_medicine": 16
+  },
+  "rows": [
+    {
+      "id": 778,
+      "status": "publish",
+      "slugMatch": true,
+      "expected": 15,
+      "hrefMatched": 15,
+      "missing": [],
+      "plantMembers": 10,
+      "plantLive": 9,
+      "plantMissing": [
+        {
+          "type": "pdb_plant",
+          "slug": "triticum-turgidum-subsp-durum-desf-husn-grano-duro-nella-bibbia"
+        }
+      ]
+    },
+    {
+      "id": 8770,
+      "status": "publish",
+      "slugMatch": true,
+      "expected": 15,
+      "hrefMatched": 15,
+      "missing": [],
+      "plantMembers": 10,
+      "plantLive": 4,
+      "plantMissing": [
+        {
+          "type": "pdb_plant",
+          "slug": "mirto-myrtus-communis"
+        },
+        {
+          "type": "pdb_plant",
+          "slug": "salix-alba-salice-bianco-bibbia"
+        },
+        {
+          "type": "pdb_plant",
+          "slug": "salix-acmophylla-salice-orientale-bibbia"
+        },
+        {
+          "type": "pdb_plant",
+          "slug": "salix-babylonica-salice-piangente-bibbia"
+        },
+        {
+          "type": "pdb_plant",
+          "slug": "salix-x-fragilis-salice-fragile-ibrido-bibbia"
+        },
+        {
+          "type": "pdb_plant",
+          "slug": "salix-mucronata-salice-safsaf-bibbia"
+        }
+      ]
+    },
+    {
+      "id": 8771,
+      "status": "publish",
+      "slugMatch": true,
+      "expected": 26,
+      "hrefMatched": 26,
+      "missing": [],
+      "plantMembers": 11,
+      "plantLive": 10,
+      "plantMissing": [
+        {
+          "type": "pdb_plant",
+          "slug": "triticum-turgidum-subsp-durum-desf-husn-grano-duro-nella-bibbia"
+        }
+      ]
+    },
+    {
+      "id": 8772,
+      "status": "publish",
+      "slugMatch": true,
+      "expected": 33,
+      "hrefMatched": 33,
+      "missing": [],
+      "plantMembers": 26,
+      "plantLive": 23,
+      "plantMissing": [
+        {
+          "type": "pdb_plant",
+          "slug": "boswellia-papyrifera-incenso-africano-bibbia"
+        },
+        {
+          "type": "pdb_plant",
+          "slug": "boswellia-serrata-incenso-indiano-bibbia"
+        },
+        {
+          "type": "pdb_plant",
+          "slug": "styrax-benzoin-dryand-benzoino-di-sumatra-e-onice-biblico"
+        }
+      ]
+    },
+    {
+      "id": 8773,
+      "status": "publish",
+      "slugMatch": true,
+      "expected": 25,
+      "hrefMatched": 25,
+      "missing": [],
+      "plantMembers": 15,
+      "plantLive": 14,
+      "plantMissing": [
+        {
+          "type": "pdb_plant",
+          "slug": "albicocco-prunus-armeniaca-l-il-tappua%e1%b8%a5-biblico-tra-tradizione-e-archeobotanica"
+        }
+      ]
+    },
+    {
+      "id": 8774,
+      "status": "publish",
+      "slugMatch": true,
+      "expected": 26,
+      "hrefMatched": 26,
+      "missing": [],
+      "plantMembers": 0,
+      "plantLive": 0,
+      "plantMissing": []
+    },
+    {
+      "id": 8775,
+      "status": "publish",
+      "slugMatch": true,
+      "expected": 32,
+      "hrefMatched": 32,
+      "missing": [],
+      "plantMembers": 0,
+      "plantLive": 0,
+      "plantMissing": []
+    },
+    {
+      "id": 8776,
+      "status": "publish",
+      "slugMatch": true,
+      "expected": 17,
+      "hrefMatched": 17,
+      "missing": [],
+      "plantMembers": 0,
+      "plantLive": 0,
+      "plantMissing": []
+    }
+  ]
+}
