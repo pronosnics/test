@@ -98,6 +98,8 @@
 
 | 16E.10b | Riconciliazione finale manifesto e collegamenti | 8/8 hub pubblicati con slug attesi, 189/189 destinazioni presenti negli href; inventario 243/243 piante e 72/72 associazioni botaniche risolte (59 distinte). API generica non ammette altri CPT; report Git verificato. | 16E.10c: rinnovare diagnostica amministrativa 189 destinazioni, collaudo visivo tabelle/famiglie e backlink pubblico. Non dichiarare chiusura totale senza questi test. |
 
+| 16E.10c | Diagnostica amministrativa conclusiva | Screenshot utente: otto hub publish, 189/189 destinazioni pubbliche risolte dal modulo. Riserva risoluzione manifesto chiusa. Registri collegamenti/test/riserve riletti. | 16E.11: collaudo visivo mobile tabelle, navigazione alfabetica, backlink pubblico campionato e verifica schema; manutenzione WordPress separata. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
