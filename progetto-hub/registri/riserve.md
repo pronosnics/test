@@ -37,3 +37,6 @@ Confermate riserve lotto 8: identificazione rituale del cedro non prova del refe
 
 ## 16A.3 — cereali e legumi
 Riserve lotto 9 confermate. Dōḥan non specie esclusiva, pannag distinto; cece non certo né in Is 30:24 né in 2Re 6:25, proposta P. farcta attribuita a Dafni–Böck (2025) senza certezza. Lens/Vicia stessa coltura; non riclassificare automaticamente la monografia. Non identificare cultivar dai versetti, non presentare Ezechiele 4:9 come ricetta terapeutica, loglio escluso dagli alimenti. Piano #170 non modificato. Permangono le riserve delle monografie, facsimili e QA pubblico/mobile.
+
+## 16A.4 — spezie, aromi e resine
+Confermate riserve lotto 10 e cap.6. Amomo variante testuale e candidatura non esclusiva; onice anche ipotesi zoologica, benzoino asiatico controverso; ṣŏrî prodotto di attribuzione variabile per passo. Non equiparare lōṭ a mirra, Aquilaria ad Aloe, incenso a una sola specie, né testi cultuali a prescrizioni domestiche o terapeutiche. Nessuna nuova collazione integrale facsimili; QA pubblico/mobile e riserve documentali originarie preservati.
