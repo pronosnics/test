@@ -117,3 +117,6 @@ Tema confermato, menu primary #3, dati e plugin conservati. Due crawl 10/10 HTTP
 
 ## 16E.9a — completamento test HTTP aree e reperimento plugin (28/11/2026)
 Altre tre aree /atlante/?atlas_area=pdb_term, pdb_medicine e pdb_source: tre audit completati 10/10 HTTP200 ciascuno, H1 unico, output aggregati differenti (2803/1975/2754 parole); indicizzabili secondo crawler, non in sitemap. Report lotto-16e-qa/catalogo-test-aree-restanti-2026-11-28.json commit 8435659e6d32ece6377196d36ff39c3399bd97a3. Sommati ai test precedenti, cinque aree raggiungibili, non prova dei singoli risultati/paginazione o canonical. Plugin 0.2.14 reperito nella Libreria come pdb-atlante-0.2.14-riconciliazione-lemmi.zip, 3808775 byte; estrazione raw-file negata (nessun percorso autorizzato). Serve allegato diretto per audit renderer; non aggirato blocco, nessuna modifica al codice o sito.
+
+## 16E.9b — plugin 0.2.15 assemblato
+Archivio originale acquisito come allegato. 44 file, 38/43 originali identici; 16/16 lint PHP, 32/32 test fixture, CRC OK. Report [BUILD-ATLANTE-0.2.15](../lotto-16e-qa/BUILD-ATLANTE-0.2.15.md). Nessuna integrazione WP/MySQL verificata o installazione eseguita.
