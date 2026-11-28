@@ -48,3 +48,6 @@ Meta description #778 esplicita interpretazione tradizionale del miele; titolo/d
 
 ## 16C.1 — integrazione audit pubblico
 OpenSEO crawl home f5f397d9-ac25-450c-81d5-d9dc1a6e4e87 e #778 c8f8c22d-3b33-4701-9c27-b1b120bfcb94: campioni 10/10 HTTP 200, H1 singolo, ALT presenti, indexable e inSitemap per pagine campionate; #778 meta description pubblica corrispondente al valore aggiornato. Accesso pubblico disponibile tramite questo crawler autorizzato, non via precedente MCP HTTP. Sitemap integrale, canonical/robots/schema nel DOM corrente e URL futuri delle bozze non verificati. GSC breadcrumb storico da riverificare dopo crawl nuovo tema.
+
+## 16D.1 — SEO pilota #8770 (28/11/2026)
+Yoast post_status publish, titolo, descrizione e focus preservati, canonical_rendered identico al permalink, noindex null/nofollow false, WebPage. Crawl pubblico OpenSEO bd9913d8-9878-4e4a-aa9a-1443f0366ec6: 10/10 HTTP 200, #8770 H1 1, indexable, inSitemap, 1 immagine con ALT, 29 link interni. Info titolo 61 caratteri vs soglia indicativa 60; mantenuto per chiarezza. Crawl limitato 10 URL, 622 non visitati. Non certifica indicizzazione Google né schema completo.
