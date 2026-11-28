@@ -75,3 +75,6 @@ Riletti integralmente via pdb/get-content gli otto corpi e indice #8767; metodol
 
 ## 16B.1 — 28/11/2026
 Yoast 9/9 riletture positive, stati/canonical/robots/schema immutati; GSC tre URL pubblici indicizzati, non live crawl; home breadcrumb errore riferito al 24/11. Sitemap MCP 403 e web non accessibile, da collaudare dopo pubblicazione.
+
+## 16C.1 — 28 novembre 2026
+Due crawl OpenSEO reali, 10/10 HTTP 200 per ciascuno, 1 H1/pagina, nessun ALT mancante nel campione; unico warning limite di scansione, non audit completo. Home audit f5f397d9-ac25-450c-81d5-d9dc1a6e4e87: 8/8 Lighthouse; #778 audit c8f8c22d-3b33-4701-9c27-b1b120bfcb94: 10/10 Lighthouse. 8/8 media WebP e ALT verificati via API; didascalie #8782/#8783 non rileggibili con ability disponibile. Confermati menu #3 e tema. Sorgenti e test precedenti non equivalgono a rendering delle otto bozze. Mancano anteprime autenticata/mobile, verifica backup fresco, test manuali e schema corrente. Nessuna pubblicazione anticipata.
