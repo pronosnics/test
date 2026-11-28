@@ -52,3 +52,6 @@ Confermate riserve lotto 13: forme flesse distinte da lemma, codici concordanze 
 
 ## 16A.8 — medicina storica
 Confermate riserve lotto 14: testimonianze antiche e preclinica non provano efficacia clinica; EMA riguarda preparazioni/indicazioni circoscritte; specie e parti non intercambiabili; fava non sostituisce levodopa. Mantenute avvertenze tossicologiche, emergenza e divieto di preparazioni domestiche per piante velenose. Riconfermati abstract Dafni–Böck e pagine EMA per mirra, vite, edera e lino; non nuova revisione sistematica clinica o collazione integrale facsimili. Le riserve originarie e QA pubblico/mobile restano aperti.
+
+## 16A finale — 28/11/2026
+Riserve apparati preservate; nessuna riclassificazione automatica o nuova collazione integrale delle fonti. Le precisazioni su gad e Salvadora sono circoscritte agli hub. QA HTTP, mobile, backlink completi e verifica bibliografica indipendente dei singoli riferimenti rimangono distinti dall’audit editoriale.
