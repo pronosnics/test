@@ -49,3 +49,6 @@ Confermate riserve lotto 12. Sorokin propone terebinti selvatici per boṭnîm s
 
 ## 16A.7 — nomi e lingue antiche
 Confermate riserve lotto 13: forme flesse distinte da lemma, codici concordanze non identificativi botanici, omografi e nomi propri non attestazioni vegetali. Amomo variante testuale e codici divergenti; gad candidatura tradizionale non certezza; lino e steli voci distinte. Aramaico e latino non dichiarati repertori autonomi completi. Non nuova collazione integrale dei testimoni né verifica indipendente di ogni concordanza; QA pubblico/mobile e riserve documentali originarie preservati.
+
+## 16A.8 — medicina storica
+Confermate riserve lotto 14: testimonianze antiche e preclinica non provano efficacia clinica; EMA riguarda preparazioni/indicazioni circoscritte; specie e parti non intercambiabili; fava non sostituisce levodopa. Mantenute avvertenze tossicologiche, emergenza e divieto di preparazioni domestiche per piante velenose. Riconfermati abstract Dafni–Böck e pagine EMA per mirra, vite, edera e lino; non nuova revisione sistematica clinica o collazione integrale facsimili. Le riserve originarie e QA pubblico/mobile restano aperti.
