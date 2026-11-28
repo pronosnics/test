@@ -45,6 +45,7 @@
 | 15E.2c | Preparazione ZIP tema offline | Archivio storico non materializzabile; preservare 22 file originali. Assemblatore con manifesto 22 SHA live e 8 blob Git, 11/11 test fixture; ZIP assemblatore in Libreria. Nessuna modifica sito. | Ottenere ZIP cartella tema attivo, assemblare 27 file e lint; installare inattivo e collaudare. |
 | 15E.2d | Assemblaggio tema completo 1.1.0 | Desktop.zip recuperato; 22/22 SHA base live, 8/8 blob Git overlay, 27 file, 19/19 lint PHP, ZIP e audit in Libreria. Escluse modifiche WPVibe non versionate e incomplete. | Installare inattivo, collaudare anteprima, impostazioni, compatibilità e rollback. |
 | 15E.2e | Preflight dopo installazione dichiarata | Tema originale ancora attivo, hash invariato, menu #3 e impostazioni rilevati, 8/8 copertine e stati verificati. Presenza tema inattivo non verificabile via MCP 0.1.0. | Anteprima WordPress riservata e verifica menu/logo/layout prima di attivare. |
+| 15E.2f | Attivazione manuale e preflight post-attivazione | Utente conferma attivazione 1.1.0; inventory rifiuta tema diverso dalla base, API/Atlante operative, menu #3 e impostazioni intatti, 8/8 copertine. HTTP pubblico non accessibile alla verifica, frontend e slug non verificati indipendentemente. | Collaudo visivo reale e diagnostica tema, prima della pubblicazione degli hub. |
 
 ## Registri
 
