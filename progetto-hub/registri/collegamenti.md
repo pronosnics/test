@@ -40,3 +40,6 @@ Utente ha copiato la sezione effettivamente visualizzata nella monografia olivo:
 
 ## 16E.1–2 — collegamenti navigazione (28/11/2026)
 #2035 link esplicito a /percorsi-tematici/; indice già collega metodologia. #8772/#8774/#8775: 23 nuovi link a frammenti interni, non nuove associazioni tematiche; matrice 189 invariata. Rilettura API conferma target univoci e sorgenti Git sincronizzati. Backlink delle monografie nel DOM pubblico ancora non certificati.
+
+## 16E.8 — navigazione catalogo
+#131 introduzione obsoleta «prime specie» sostituita da guida alle cinque aree atlas_area e link a indice #8767 e metodologia #2035, avvertenze mediche e Diodati conservate. Ricerca e filtri mantengono shortcode [pdb_atlante]. Link bidirezionali delle monografie nel DOM pubblico ancora aperti.
