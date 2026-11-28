@@ -40,3 +40,6 @@ Riserve lotto 9 confermate. Dōḥan non specie esclusiva, pannag distinto; cece
 
 ## 16A.4 — spezie, aromi e resine
 Confermate riserve lotto 10 e cap.6. Amomo variante testuale e candidatura non esclusiva; onice anche ipotesi zoologica, benzoino asiatico controverso; ṣŏrî prodotto di attribuzione variabile per passo. Non equiparare lōṭ a mirra, Aquilaria ad Aloe, incenso a una sola specie, né testi cultuali a prescrizioni domestiche o terapeutiche. Nessuna nuova collazione integrale facsimili; QA pubblico/mobile e riserve documentali originarie preservati.
+
+## 16A.5 — alberi da frutto
+Confermate riserve lotto 11: tappûaḥ non determinato a specie, Genesi 3 non nomina il frutto proibito; boṭnîm distinto da ʾegōz; sicamino distinto da sicomoro, carrubo non equivalente alle locuste; etrog tradizionale non prova del referente originario. Reperti archeobotanici non dimostrano necessariamente coltivazione locale o assenza anteriore; dono non prova assenza della coltura in Egitto. Nessuna nuova collazione integrale facsimili; QA pubblico/mobile e riserve documentali originarie preservati.
