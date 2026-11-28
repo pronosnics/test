@@ -55,3 +55,6 @@ Sorgente base hub-editorial.css 6ee83af39b32a42d07d02917a373e3c5803fcb8d. Candid
 
 ## 16E.4 — candidato unico 1.1.1 (28/11/2026)
 Quattro file sostitutivi integrati e riletti in lotto-16e-qa: front-page-1.1.1-candidato.php, hub-template-1.1.1-candidato.php, home-atlas-1.1.1-candidato.css, hub-editorial-1.1.1-candidato.css. README-RILASCIO-1.1.1.md descrive mapping e vincoli. Non ZIP installabile: manca acquisizione archivio completo attivo, precedente materializzazione non autorizzata. Nessun aggiornamento tema live; preservare 1.1.0 e didascalie, confronto basi e lint completo prima del rilascio.
+
+## 16E.6 — ZIP integrale 1.1.1 assemblato
+Archivio utente 1.1.0 acquisito; quattro basi Git esatte, quattro candidati esatti, style.css aggiornato. 27 file, 22 invariati incluse didascalie. ZIP completo 33676 byte, distinto slug. Lint 19/19 e CRC positivo. Report [BUILD-1.1.1](../lotto-16e-qa/BUILD-1.1.1-2026-11-28.md). Installazione/anteprima utente e collaudo live ancora aperti.
