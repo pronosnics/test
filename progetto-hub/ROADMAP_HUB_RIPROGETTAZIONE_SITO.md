@@ -70,6 +70,8 @@
 
 | 16D.1 | Pubblicazione pilota Sukkot | #8770 pubblicato ore 21:10:56 CET dopo backup e anteprima accettata con riserva tabella mobile. Corpo, excerpt, titolo, slug e media invariati. Crawl pubblico 10/10 HTTP 200; #8770 H1 unico, 1 immagine con ALT, indexable/inSitemap, 29 link interni. Yoast preservato. Quattro registri aggiornati. | Controllare card homepage e backlink reali (mirto/palma), riserva responsive trasversale, poi lotto cereali/spezie/alberi da frutto. |
 
+| 16D.2 | Pubblicazione cereali, spezie e fruttiferi | #8771/#8772/#8773 pubblicati e riletti; primi due confronto esatto pre/post, terzo corpo identico al sorgente Git e SEO riletto corretto dopo limite chiamate. Tre crawl pubblici 10/10 HTTP 200 ciascuno, H1 unico, ALT, sitemap e indexability per tutti e tre. Registri aggiornati. | 16D.3: identificazioni controverse, lingue antiche, medicina storica; indice ultimo. Restano collaudo visivo, backlink pubblici, schema e fix tabelle/contatori. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
