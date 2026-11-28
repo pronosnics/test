@@ -1,0 +1,14 @@
+/* 16E.4 — directory alfabetica famiglie, solo homepage. */
+.pdbh-family-directory { margin-top: 1.5rem; border: 1px solid var(--line); border-radius: 6px; padding: 1rem; background: #fffefa; }
+.pdbh-family-directory > summary { cursor: pointer; font-weight: 700; }
+.pdbh-family-alphabet { display: flex; flex-wrap: wrap; gap: .45rem; margin-block: 1rem; }
+.pdbh-family-alphabet a { display: inline-flex; min-width: 44px; min-height: 44px; padding: .35rem; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 4px; background: #fff; font-weight: 700; text-decoration: none; }
+.pdbh-family-alphabet a:hover { background: #edf1e9; }
+.pdbh-family-groups { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,220px),1fr)); gap: 1rem; align-items: start; }
+.pdbh-family-group { min-width: 0; scroll-margin-top: 6rem; padding: .7rem; border-top: 2px solid #72896f; }
+.pdbh-family-group h3 { margin: 0 0 .45rem; font-family: Georgia,serif; font-size: 1.3rem; }
+.pdbh-family-group .pdbh-family-list { display: block; columns: auto; margin: 0; padding-inline-start: 1.2rem; }
+.pdbh-family-group li { margin-block: .35rem; overflow-wrap: anywhere; }
+.pdbh-family-group li span { color: var(--muted); }
+.pdbh-family-directory > summary:focus-visible { outline: 3px solid #8a581e; outline-offset: 3px; }
+@media(max-width:480px){ .pdbh-family-groups { grid-template-columns: 1fr; } }
