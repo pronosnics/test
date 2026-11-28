@@ -46,3 +46,6 @@ Utente ha copiato la sezione effettivamente visualizzata nella monografia olivo:
 
 ## 16E.10b — riconciliazione finale manifesto e corpo pubblicato
 Manifesto blob 1f5bed2fc61d7586ed44b8ca6bd92c8eb5b58a42: 189 associazioni, 167 destinazioni distinte, 72 associazioni botaniche (59 piante distinte), 31 passi, 70 termini, 16 medicina. Rilettura 8/8 hub publish e slug corretto, 189/189 slug destinazione presenti negli href del corpo. Inventario live completo 243/243 piante, tutte 72 associazioni botaniche risolte. API pdb/list-content non ammette altri CPT; non ripetuta verifica live integrale delle altre 117 associazioni né protezione password. Diagnostica admin precedente 189/189 rimane riferimento storico, da rinnovare. DOM pubblico backlink non certificato. Nessuna modifica.
+
+## 16E.10c — Diagnostica amministrativa finale
+Screenshot fornito dall'utente nella chat, 28/11/2026, 1000120108.jpg: otto hub in stato publish, risoluzione destinazioni 15/15, 15/15, 26/26, 33/33, 25/25, 26/26, 32/32, 17/17 = 189/189. Nessuna destinazione mancante segnalata. Chiusa riserva di risoluzione del manifesto per tutti i CPT; non equivale a verifica HTTP individuale o backlink nel DOM pubblico. Nessuna modifica a contenuti o relazioni. Avviso aggiornamento WordPress visibile: rinviato a manutenzione separata, non aggiornato contestualmente al collaudo.
