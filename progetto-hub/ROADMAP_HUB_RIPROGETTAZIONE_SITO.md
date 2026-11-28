@@ -90,6 +90,8 @@
 
 | 16E.9a | Cinque aree raggiungibili e sorgente plugin identificato | Tre ulteriori crawl 10/10 HTTP200, totale cinque aree raggiungibili; report Git verificato. ZIP pdb-atlante-0.2.14-riconciliazione-lemmi.zip individuato in Libreria ma materializzazione raw non autorizzata. | Acquisire allegato ZIP integrale, audit renderer, ricerca/paginazione, immagini, canonical; nessuna modifica alla cieca. |
 
+| 16E.9b | Plugin 0.2.15 assemblato | ZIP completo da 0.2.14 allegato, paginazione 12 schede, ricerca SQL senza cap 100 nel renderer (fallback normalizzato limitato), link indice/metodo visibili, sizes catalogo e noindex circoscritto alla ricerca. 38/43 file originali invariati, 16/16 lint PHP, 32/32 fixture, CRC OK. | Installazione controllata stesso slug dopo backup, conservare ZIP 0.2.14; verificare health, archivi, paginazione, query, robots/canonical, backlink e Lighthouse live. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
