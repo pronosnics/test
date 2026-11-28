@@ -28,3 +28,20 @@ Configurati su #8767 titolo Percorsi tematici | Piante della Bibbia, descrizione
 
 ## Lotto 14 — 28 novembre 2026
 #8776 title/description Yoast e schema WebPage impostati, title e description verificati tramite lettura dedicata; canonical personalizzato non impostato.
+
+## 16B.1 — Audit SEO delle nove pagine (28/11/2026)
+
+Yoast dedicato 9/9 verificato. Il get-content generico restituisce SEO vuoto sulle bozze e valori discordanti per #778: non usare tale campo come prova dei valori Yoast. Tutti i titoli e le descrizioni dedicati presenti dopo l'intervento; 8 focus nuovi via ewpa/update-post-meta (_yoast_wpseo_focuskw), uno preesistente conservato, 9/9 riletture Yoast positive. Intenti editoriali:
+| ID | Focus | Intento |
+|---|---|---|
+| 778 | sette piante della Terra Promessa | elenco Dt8:8 e tradizione |
+| 8770 | quattro specie di Sukkot | rituale e testo Lv23:40 |
+| 8771 | cereali e legumi nella Bibbia | colture alimentari |
+| 8772 | spezie e resine nella Bibbia | aromi, merci, culto |
+| 8773 | alberi da frutto nella Bibbia | frutteti e prodotti |
+| 8774 | identificazioni botaniche controverse nella Bibbia | alternative e criteri |
+| 8775 | nomi delle piante nella Bibbia | lessico e forme antiche |
+| 8776 | medicina storica delle piante della Bibbia | storia, evidenze, sicurezza |
+| 8767 | percorsi tematici delle piante della Bibbia | indice di navigazione |
+
+Meta description #778 esplicita interpretazione tradizionale del miele; titolo/description #8774 precisati (dicocco/spelta); titolo/description #8767 aggiornati. Rilettura 9/9 verificata; canonical personalizzati null, noindex null (default), nofollow false, stati e permalink invariati; bozze non pubblicate e nessun cambio indicizzazione. Open Graph title/description renderizzati via Yoast per 9/9, valori custom null; X renderizzato null, output pubblico non verificato. Schema WebPage per 7 hub draft, default per #778, CollectionPage per indice. Non introdotto markup duplicato. Nessuna certificazione di score: Yoast restituisce na. HTTP web home/sitemap/#778 non accessibili; sitemap MCP cURL tunnel 403; atlas-public-audit #778 non supporta pagina. Non verificati HTML meta, OG image, JSON-LD attuale, sitemap effettiva. Search Console collegato via OpenSEO, proprietà selezionata e siteOwner; ispezione 3/3 URL indicizzati e canonical Google=utente: home crawl 24/11 16:32:37 UTC, Atlante 22/11 04:42:58 UTC, #778 28/11 19:16:07 UTC. Home rich results Breadcrumb FAIL: itemListElement mancante, crawl precedente all'attivazione nuovo tema; da verificare output attuale, non attribuire automaticamente al nuovo tema. Nessun test live GSC né richiesta indicizzazione effettuata. Mobile verdict non specificato. Prossimo: QA sorgenti e live 16C, verifica post-pubblicazione 16D.
