@@ -72,3 +72,6 @@ Nomi antichi, medicina e fonti HTTP200, H1 unico, meta description catalogo corr
 
 ## 16E.9b — candidato SEO ricerca
 Noindex circoscritto alle ricerche testuali non vuote /atlante/ tramite Yoast/core; canonical e aree invariati. Da verificare HTML pubblico post-installazione, evitare noindex generalizzato del catalogo.
+
+## 16E.9c — verifica ricerca post-rilascio
+Crawler conferma ricerca testuale Olea isIndexable=false, non in sitemap; catalogo base isIndexable=true/inSitemap=true; piante pagina 2 e fonti pagina 172 indicizzabili ma non in sitemap. Non certifica canonical effettivo o direttiva robots precisa; verificare HTML e strategia pagine faceted. SEO Lighthouse 100 su home, catalogo, indice e fruttiferi (desktop/mobile).
