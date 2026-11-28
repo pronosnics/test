@@ -1,0 +1,80 @@
+{
+  "method": "Crawl HTTP aggregato OpenSEO, non verifica DOM o correttezza semantica dei risultati",
+  "rows": [
+    {
+      "auditId": "222a28c0-8967-4d80-bf7e-e0b1042f38a9",
+      "status": "completed",
+      "total": 10,
+      "ok": 10,
+      "main": {
+        "id": "d47dbded8ec83d380bb697794d014c6fd00c",
+        "url": "https://piantedellabibbia.altervista.org/atlante/",
+        "statusCode": 200,
+        "redirectUrl": null,
+        "title": "Atlante delle piante della Bibbia: botanica e citazioni",
+        "metaDescription": "Consulta l’Atlante delle piante della Bibbia: cerca schede botaniche, passi biblici, nomi antichi, fonti e usi storici. Esplora i percorsi tematici.",
+        "h1Count": 1,
+        "wordCount": 569,
+        "imagesTotal": 6,
+        "imagesMissingAlt": 0,
+        "fetchClass": "ok",
+        "responseTimeMs": 500,
+        "isIndexable": true,
+        "crawlDepth": 0,
+        "inSitemap": true,
+        "internalLinkCount": 20,
+        "missingTitle": false
+      }
+    },
+    {
+      "auditId": "9974516e-5b95-4045-94ec-0522c027876b",
+      "status": "completed",
+      "total": 10,
+      "ok": 10,
+      "main": {
+        "id": "f2a7acad89afd6e9ae29a370853f31467bea",
+        "url": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant&atlas_q=Olea",
+        "statusCode": 200,
+        "redirectUrl": null,
+        "title": "Atlante delle piante della Bibbia: botanica e citazioni",
+        "metaDescription": "Consulta l’Atlante delle piante della Bibbia: cerca schede botaniche, passi biblici, nomi antichi, fonti e usi storici. Esplora i percorsi tematici.",
+        "h1Count": 1,
+        "wordCount": 736,
+        "imagesTotal": 18,
+        "imagesMissingAlt": 0,
+        "fetchClass": "ok",
+        "responseTimeMs": 609,
+        "isIndexable": true,
+        "crawlDepth": 0,
+        "inSitemap": false,
+        "internalLinkCount": 28,
+        "missingTitle": false
+      }
+    },
+    {
+      "auditId": "5b70ec52-67ef-45dd-90ed-ca3f7025ba8e",
+      "status": "completed",
+      "total": 10,
+      "ok": 10,
+      "main": {
+        "id": "52f29a40cf8c7a6988fe58e5ef7d4a942f6e",
+        "url": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+        "statusCode": 200,
+        "redirectUrl": null,
+        "title": "Atlante delle piante della Bibbia: botanica e citazioni",
+        "metaDescription": "Consulta l’Atlante delle piante della Bibbia: cerca schede botaniche, passi biblici, nomi antichi, fonti e usi storici. Esplora i percorsi tematici.",
+        "h1Count": 1,
+        "wordCount": 2149,
+        "imagesTotal": 0,
+        "imagesMissingAlt": 0,
+        "fetchClass": "ok",
+        "responseTimeMs": 235,
+        "isIndexable": true,
+        "crawlDepth": 0,
+        "inSitemap": false,
+        "internalLinkCount": 70,
+        "missingTitle": false
+      }
+    }
+  ]
+}
