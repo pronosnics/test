@@ -72,6 +72,8 @@
 
 | 16D.2 | Pubblicazione cereali, spezie e fruttiferi | #8771/#8772/#8773 pubblicati e riletti; primi due confronto esatto pre/post, terzo corpo identico al sorgente Git e SEO riletto corretto dopo limite chiamate. Tre crawl pubblici 10/10 HTTP 200 ciascuno, H1 unico, ALT, sitemap e indexability per tutti e tre. Registri aggiornati. | 16D.3: identificazioni controverse, lingue antiche, medicina storica; indice ultimo. Restano collaudo visivo, backlink pubblici, schema e fix tabelle/contatori. |
 
+| 16D.3 | Pubblicazione ultimi tre hub | #8774/#8775/#8776 pubblicati, contenuti e SEO invariati, otto hub online. Crawl pubblici HTTP 200, H1 unico, ALT, indicizzabilità; #8776 sitemap non rilevata al primo crawl, riserva aperta. Registri aggiornati. | 16D.4: pubblicare indice #8767, verificare sitemap medicina e indice, navigazione e backlink, poi QA finale. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
