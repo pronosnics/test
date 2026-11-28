@@ -34,3 +34,6 @@ Lighthouse audit 2ee8e24c-654c-43fb-b410-510b0502334e, /atlante/ mobile P76, LCP
 
 ## 16E.9b — candidato catalogo
 Paginazione 12 card, caricamento dei soli oggetti correnti, anteprima sei post completi, sizes e decoding async sulle immagini catalogo. Non quantificati risparmi o prestazioni live. Nessuna modifica a servizi consenso/Analytics, tavole o tema.
+
+## 16E.9c — prestazioni dopo 0.2.15
+Audit ca984a30-2f96-4cce-a230-ea27d356172c completato. Catalogo desktop P98 A97 SEO100 LCP487ms CLS0.0984; mobile P83 A96 SEO100 LCP4280ms CLS0 (prima P76–78 LCP4340–5163ms, confronto misure di laboratorio non prova causale). Home P100/94; indice P100/97; fruttiferi P100/90. 8 misure concluse, INP non disponibile. LCP mobile catalogo resta >4s: ulteriore diagnosi dimensioni immagini e script/consenso/cache, non disattivare Iubenda o Analytics. QA visivo ancora aperto.
