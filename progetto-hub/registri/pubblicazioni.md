@@ -52,3 +52,6 @@ Lotto 15C.2 — screenshot conferma #778 publish e sette hub draft; nessuna nuov
 
 ## 16C.1 — 28 novembre 2026
 Nessuna nuova pagina pubblicata. #778 resta pubblico; #8770–8776 e indice #8767 conservati in draft. Aggiornamenti editoriali 16A e SEO 16B verificati, tema/plugin non modificati. Gate pubblicazione: backup pre-pubblicazione verificato (precedente conferma utente relativa a pre-installazione), anteprime riservate e QA mobile/manuale. Patch contatori predisposta ma non distribuita. Pagina metodo #2035 riletta; spiegazione/collegamento all'indice da integrare quando questo sia pubblico.
+
+## 16C.2a — preflight 28/11/2026
+Nove stati preservati; #778 publish, sette hub e indice draft. [Gate e sequenza proposta](../lotto-16c-qa/COLLAUDO_E_RILASCIO.md). Pilota #8770, poi gruppi tematici e indice ultimo. Backup completo pre-pubblicazione e anteprime amministrative non verificabili tramite ability corrente; nessun rilascio anticipato.
