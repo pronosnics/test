@@ -16,3 +16,6 @@ OpenSEO audit f5f397d9-ac25-450c-81d5-d9dc1a6e4e87 (home) e c8f8c22d-3b33-4701-9
 
 ## 16C.2a — preflight accessibilità (28/11/2026)
 286/289 immagini con ALT, mancanti #522/#69/#27 fuori hub. 8/8 cover con ALT e metadata 1024×1536, varianti 320×480, 768×1152, 960×1440. Sorgente completo candidato front-page-accessibilita.php riletto, due sole righe modificate e reversibilità esatta, 7/7 fixture espressioni isolate PHP 8.4.24 e lint fixture OK; non lint integrale né distribuzione. Test visivi, tastiera, zoom, RTL e contrasto Iubenda pendenti.
+
+## 16D.1 — riserva mobile tabelle (28/11/2026)
+L'utente ha accettato anteprima Sukkot ma riferisce tabella non completamente responsive. Correzione trasversale da isolare nel CSS del template comune: contenimento overflow, leggibilità, scroll orizzontale accessibile, test smartphone/tablet/desktop. Nessuna correzione dichiarata applicata; nessun cambiamento ai dati scientifici. Patch contatori resta non distribuita.
