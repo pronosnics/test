@@ -66,6 +66,8 @@
 
 | 16C.2a | Preflight strutturale e preparazione rilascio | 9/9 corpi riletti, 20 tabelle/133 righe dati coerenti, nessun link alle bozze, shortcode indice e RTL/LTR verificati; 8/8 cover con varianti verticali e ALT. Candidato patch completo con due righe modificate e 7/7 fixture isolate; non distribuito. Report e quattro registri aggiornati. | 16C.2b: confermare backup recente, anteprime amministrative e QA manuale; poi 16D pilota #8770, lotti e indice ultimo. |
 
+| 16C.2b | Backup pre-rilascio | Utente conferma backup; screenshot UpdraftPlus con log di riuscita 28/11/2026 ore 21:08:05. Non verificati singoli archivi o ripristino. Registro pubblicazioni aggiornato. | Anteprima riservata #8770 e collaudo pilota; procedere al rilascio dopo autorizzazione esplicita, senza anticipare indice o altri hub. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
