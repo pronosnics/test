@@ -58,3 +58,6 @@ Nove stati preservati; #778 publish, sette hub e indice draft. [Gate e sequenza 
 
 ## 16C.2b — backup confermato (28/11/2026)
 L'utente conferma l'esecuzione di un nuovo backup e fornisce screenshot UpdraftPlus con log «Il backup è riuscito e ora è completo (Nov 28 21:08:05)». Evidenza visiva del completamento, non verifica indipendente dei singoli archivi né prova di ripristino. Nessun backup programmato nello screenshot. Rimangono verifiche anteprime e collaudo; preservare il tema precedente.
+
+## 16D.1 — pilota Sukkot (28/11/2026)
+Anteprima accettata dall'utente, con riserva sulla responsività della tabella («Non completamente responsive l tabella ma va bene»). Backup già confermato. Pubblicato solo #8770 ore 21:10:56 CET tramite pdb/update-content con expected_modified_gmt; rilettura conferma publish e identità di corpo, titolo, excerpt, slug, media #8783. OpenSEO audit bd9913d8-9878-4e4a-aa9a-1443f0366ec6: URL pubblico HTTP 200, H1 1, 1 immagine/0 ALT mancanti, indexable, inSitemap, 29 link interni. Mirto #525: renderer MCP locale esclude filtri completi; backlink non certificato. Verifica visiva homepage e backlink ancora aperta. Altri hub e indice non modificati.
