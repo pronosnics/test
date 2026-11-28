@@ -78,3 +78,6 @@ Crawler conferma ricerca testuale Olea isIndexable=false, non in sitemap; catalo
 
 ## 16E.10a — parametri e ricerca
 Le ultime pagine delle cinque aree risultano indicizzabili secondo crawler e non in sitemap. Query sintetica isIndexable false, come Olea. Non prova canonical e robots effettivi nel DOM: accesso web diretto non disponibile. Nessuna modifica SEO.
+
+## 16E.11 — nuova ispezione Search Console e schema
+2/9 indicizzate: #778 e indice #8767, acquisito 28/11 21:22:32 UTC; 7 nuove ancora sconosciute. Canonical dichiarati e Google coincidenti per le due. Home, Atlante e mirto indicizzati con crawl storici. Home Breadcrumb FAIL itemListElement del 24/11 prima del tema attuale; nessuna prova di persistenza. Yoast 9/9 canonical_rendered corretti, noindex default, nofollow false, descrizioni presenti, indice CollectionPage, sette WebPage, #778 default. JSON-LD live non acquisito; nessuna modifica. Report search-console-finale-2026-11-28.json e COLLAUDO-16E11-2026-11-28.md.
