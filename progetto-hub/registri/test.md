@@ -111,3 +111,6 @@ Report lotto-16e-qa/preflight-live-2026-11-28.json commit 10363885318468e3f176b6
 
 ## 16E.7 — collaudo dopo attivazione
 Tema confermato, menu primary #3, dati e plugin conservati. Due crawl 10/10 HTTP 200 ciascuno, URL campionati sovrapposti, tutti H1 unico, indicizzabili e in sitemap. 16/16 Lighthouse completati. Report JSON commit 7739e37deaaabb33d6f45f4b5abaece5df8a109a. Mancano collaudo visivo su dispositivi reali, navigazione interattiva A-Z, tabelle, logo, backlink e ricerca/filtri. Non modificato tema o impostazioni.
+
+## 16E.8 — catalogo e test HTTP dei filtri
+#131 aggiornato e riletto esattamente; titolo, stato, slug, media, excerpt e shortcode preservati. Tre crawl da 10 pagine, 30/30 HTTP200 (campioni sovrapposti), URL base e due query rispondono con 569/736/2149 parole e 6/18/0 immagini rispettivamente. Report lotto-16e-qa/catalogo-test-2026-11-28.json commit b25aff30a9685e4fbda5b8f317894489db5853dd. Differenza aggregata non certifica pertinenza delle singole risposte, paginazione, filtri rimanenti o backlink pubblici. Cache oggetti WP pulita per #131, nessun plugin page-cache rilevato; cache server non verificata.
