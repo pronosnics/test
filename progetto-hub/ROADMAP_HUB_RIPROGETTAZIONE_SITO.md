@@ -96,6 +96,8 @@
 
 | 16E.10a | Collaudo pagine finali e ricerca negativa | Ultime pagine previste 21/31/16/17/172 HTTP200; cinque nuovi crawl 10/10 HTTP200; query sintetica senza corrispondenze attese HTTP200, 0 immagini e non indicizzabile. Report e registri verificati; LCP mobile residuo 4.28 s, stime Lighthouse cache 237 KiB, immagini 146 KiB, JS 279 KiB. | 16E.10b: verifica visiva e semantica risultati/paginazione, backlink e canonical; test fuori intervallo non certificato, accesso DOM diretto non disponibile. Valutare ottimizzazione immagini/cache senza nuova release prematura. |
 
+| 16E.10b | Riconciliazione finale manifesto e collegamenti | 8/8 hub pubblicati con slug attesi, 189/189 destinazioni presenti negli href; inventario 243/243 piante e 72/72 associazioni botaniche risolte (59 distinte). API generica non ammette altri CPT; report Git verificato. | 16E.10c: rinnovare diagnostica amministrativa 189 destinazioni, collaudo visivo tabelle/famiglie e backlink pubblico. Non dichiarare chiusura totale senza questi test. |
+
 ## Registri
 
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
