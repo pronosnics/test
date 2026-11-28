@@ -76,3 +76,6 @@ Tre nuovi hub pubblici #8771/#8772/#8773; tre crawl positivi (10/10 ciascuno), c
 
 ### 16D.3 — #8774 (28/11/2026)
 Pubblicazione autorizzata dopo backup confermato. Verifica API: {"id":8774,"url":"https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/","status":"publish","modified_gmt":"2026-11-28 20:16:42","preserved":true,"seoPreserved":true,"canonical":"https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/","media":8791}. Anteprima browser individuale non verificata; riserva tabelle mobile trasversale. Crawl pubblico da completare.
+
+### 16D.3 — #8775 (28/11/2026)
+Pubblicazione autorizzata dopo backup confermato. Verifica API: {"id":8775,"url":"https://piantedellabibbia.altervista.org/nomi-lingue-antiche-piante-bibbia/","status":"publish","modified_gmt":"2026-11-28 20:16:52","preserved":true,"seoPreserved":true,"canonical":"https://piantedellabibbia.altervista.org/nomi-lingue-antiche-piante-bibbia/","media":8792}. Anteprima browser individuale non verificata; riserva tabelle mobile trasversale. Crawl pubblico da completare.
