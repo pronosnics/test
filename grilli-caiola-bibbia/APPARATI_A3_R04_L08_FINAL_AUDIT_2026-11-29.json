@@ -1,0 +1,453 @@
+{
+  "phase": "R04-L08",
+  "verified": true,
+  "totals": {
+    "monographs": 10,
+    "existingSourceUpdated": 1,
+    "newSources": 11,
+    "originalRelations": 100,
+    "finalRelations": 124,
+    "newLinks": 24
+  },
+  "checks": [
+    {
+      "id": 2164,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 0,
+      "total": 0,
+      "duplicatesUnchanged": true,
+      "duplicates": []
+    },
+    {
+      "id": 2159,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 10,
+      "total": 13,
+      "duplicatesUnchanged": true,
+      "duplicates": []
+    },
+    {
+      "id": 2171,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 2,
+      "total": 5,
+      "duplicatesUnchanged": true,
+      "duplicates": []
+    },
+    {
+      "id": 849,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 9,
+      "total": 10,
+      "duplicatesUnchanged": true,
+      "duplicates": []
+    },
+    {
+      "id": 850,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 12,
+      "total": 14,
+      "duplicatesUnchanged": true,
+      "duplicates": []
+    },
+    {
+      "id": 855,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 3,
+      "total": 4,
+      "duplicatesUnchanged": true,
+      "duplicates": []
+    },
+    {
+      "id": 856,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 6,
+      "total": 8,
+      "duplicatesUnchanged": true,
+      "duplicates": []
+    },
+    {
+      "id": 2689,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 23,
+      "total": 25,
+      "duplicatesUnchanged": true,
+      "duplicates": []
+    },
+    {
+      "id": 2690,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 15,
+      "total": 17,
+      "duplicatesUnchanged": true,
+      "duplicates": []
+    },
+    {
+      "id": 1791,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 16,
+      "total": 21,
+      "duplicatesUnchanged": true,
+      "duplicates": [
+        {
+          "source_id": "1796",
+          "object_type": "pdb_plant",
+          "object_id": "1791",
+          "row_count": "2",
+          "first_id": "995",
+          "last_id": "4161"
+        }
+      ]
+    },
+    {
+      "id": 1795,
+      "html": true,
+      "meta": true,
+      "identity": true,
+      "relations": true,
+      "original": true,
+      "originalCount": 4,
+      "total": 7,
+      "duplicatesUnchanged": true,
+      "duplicates": []
+    }
+  ],
+  "sources": [
+    {
+      "id": 9037,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    },
+    {
+      "id": 9038,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    },
+    {
+      "id": 9039,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    },
+    {
+      "id": 9046,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    },
+    {
+      "id": 9047,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    },
+    {
+      "id": 9048,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    },
+    {
+      "id": 9056,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    },
+    {
+      "id": 9057,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    },
+    {
+      "id": 9062,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    },
+    {
+      "id": 9063,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    },
+    {
+      "id": 9064,
+      "published": true,
+      "html": true,
+      "meta": true,
+      "identity": true
+    }
+  ],
+  "audit": {
+    "success": true,
+    "data": {
+      "mode": "local",
+      "items": [
+        {
+          "id": 2159,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 2160,
+            "plate_id": 2160,
+            "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/atl-0151-paliurus-spina-christi-tavola-botanica.webp",
+            "featured_alt": "Tavola botanica originale di Paliurus spina-christi: arbusto spinoso con foglie a tre nervature, fiori giallo-verdi, frutti alati a disco e due spine stipolari diseguali."
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 4,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 2171,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 849,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 859,
+            "plate_id": 859,
+            "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/tavola-botanica_buxus-balearica-original.webp",
+            "featured_alt": "Tavola botanica di Buxus balearica (sinonimo Buxus longifolia) con arbusto, foglie opposte allungate, minuscoli fiori, capsule a tre cornetti, semi e legno."
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 4,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 850,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 873,
+            "plate_id": 873,
+            "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/tavola-botanica_buxus-sempervirens-revisione.webp",
+            "featured_alt": "Tavola botanica originale di Buxus sempervirens con arbusto sempreverde, foglie ovali opposte, piccoli fiori giallo-verdastri, capsule a tre cornetti, semi e legno."
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 4,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 855,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 856,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 2689,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 2696,
+            "plate_id": 2696,
+            "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/atl-0179-rt-rubia-tinctorum-tavola-botanica.webp",
+            "featured_alt": "Rubia tinctorum L.: fusti scabri, foglie verticillate, piccoli fiori gialli, frutti scuri e radici tintorie rosse"
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 1,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 2690,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 1791,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 1792,
+            "plate_id": 1792,
+            "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/tavola-botanica_gossypium-herbaceum-atl-0108.webp",
+            "featured_alt": "Tavola botanica originale di Gossypium herbaceum: foglie palmato-lobate, fiori gialli con centro purpureo, tre brattee dell'epicalice e capsule aperte con semi cotonosi."
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 3,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 1795,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        }
+      ],
+      "count": 10,
+      "public_http_verified": false
+    }
+  },
+  "existingSourceAudit": {
+    "success": true,
+    "data": {
+      "mode": "local",
+      "items": [
+        {
+          "id": 2164,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        }
+      ],
+      "count": 1,
+      "public_http_verified": false
+    }
+  },
+  "reservations": "Preexisting group #995/#4161 preserved; normalization href #2171 documented; source access limitations per individual journals; HTTP pubblico not certified; R05/R06 reserved."
+}
