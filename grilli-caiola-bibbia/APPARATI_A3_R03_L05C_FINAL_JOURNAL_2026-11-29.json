@@ -1,0 +1,477 @@
+{
+  "lot": "A.3-R03-L05C",
+  "verified": true,
+  "snapshot_sha": "4d80d30fdbe8d7e23054206f51482a415e64ab69",
+  "preview_sha": "96711b96412a376edd2da783c23573ed4d1a2e27",
+  "metadata_journal_sha": "6f9e2ee727f79cd12f4f48d1a77edbea4c5a707a",
+  "journal": {
+    "journal": {
+      "status": "applied",
+      "plan": {
+        "id": "ad3a1546-f762-40ed-ba87-6fa955ca0921",
+        "status": "pending",
+        "created": "2026-11-29 08:53:36",
+        "reason": "A.3-R03-L05C: relazione #918 medicina Curcuma longa #1578, passare dalla fonte composita #1579 alla fonte NCCIH specifica #5291 già pubblicata, con metadati verificati. Conservare il dossier composito e tutte le altre relazioni; snapshot 4d80d30fdbe8d7e23054206f51482a415e64ab69.",
+        "operations": [
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "918",
+              "source_id": "1579",
+              "object_type": "pdb_medicine",
+              "object_id": "1578",
+              "page_start": "",
+              "page_end": "",
+              "locator": "NCCIH 2025-2026 Turmeric usefulness and safety",
+              "claim_summary": "Segnalazioni rare di danno epatico con integratori, distinte da impiego culinario.",
+              "checked_at": "2026-11-19 18:43:46"
+            },
+            "after": {
+              "id": "918",
+              "source_id": "5291",
+              "object_type": "pdb_medicine",
+              "object_id": "1578",
+              "page_start": "",
+              "page_end": "",
+              "locator": "NCCIH — Turmeric: Usefulness and Safety; aggiornamento aprile 2025, What Do We Know About Safety?",
+              "claim_summary": "Segnalazioni di danno epatico in persone che hanno assunto formulazioni di curcumina ad alta biodisponibilità; non equiparare gli integratori all'impiego culinario. La fonte non dimostra efficacia terapeutica generalizzata.",
+              "checked_at": "2026-11-19 18:43:46"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "22c4d571ba1beeb42724390495562970de7f7517da4dde09441079c64f616824",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          }
+        ]
+      },
+      "approved_by": 1,
+      "approved_at": "2026-11-29 09:21:12",
+      "completed_at": "2026-11-29 09:21:12"
+    }
+  },
+  "medicine_relations": {
+    "kind": "source_citations",
+    "total": 2,
+    "items": [
+      {
+        "id": "917",
+        "source_id": "136",
+        "object_type": "pdb_medicine",
+        "object_id": "1578",
+        "page_start": "162",
+        "page_end": "168",
+        "locator": "Duke 2008 Turmeric Dosages Downsides Extracts pp167-168",
+        "claim_summary": "Distinguere medicina tradizionale e studi clinici; cautele per calcoli biliari ed estratti concentrati.",
+        "checked_at": "2026-11-19 18:43:44"
+      },
+      {
+        "id": "918",
+        "source_id": "5291",
+        "object_type": "pdb_medicine",
+        "object_id": "1578",
+        "page_start": "",
+        "page_end": "",
+        "locator": "NCCIH — Turmeric: Usefulness and Safety; aggiornamento aprile 2025, What Do We Know About Safety?",
+        "claim_summary": "Segnalazioni di danno epatico in persone che hanno assunto formulazioni di curcumina ad alta biodisponibilità; non equiparare gli integratori all'impiego culinario. La fonte non dimostra efficacia terapeutica generalizzata.",
+        "checked_at": "2026-11-29 10:21:12"
+      }
+    ],
+    "next_after_id": null,
+    "possible_duplicates": [],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "plant_relations": {
+    "kind": "source_citations",
+    "total": 9,
+    "items": [
+      {
+        "id": "913",
+        "source_id": "1554",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "206",
+        "page_end": "207",
+        "locator": "Zohary Plants of the Bible: Turmeric, Saffron Crocus, Safflower pp206-207",
+        "claim_summary": "Karkom H3750 discusso fra Curcuma longa, Crocus sativus e Carthamus tinctorius senza risoluzione tassonomica certa.",
+        "checked_at": "2026-11-19 18:43:37"
+      },
+      {
+        "id": "914",
+        "source_id": "136",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "162",
+        "page_end": "168",
+        "locator": "Duke 2008 Turmeric fig1.40 p163, Notes, Activities, Indications, Dosages, Downsides, Extracts",
+        "claim_summary": "Curcuma botanica e fonte medicinale con confronto Zohary e cautele per estratti.",
+        "checked_at": "2026-11-19 18:43:39"
+      },
+      {
+        "id": "915",
+        "source_id": "135",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "87",
+        "page_end": "87",
+        "locator": "Moldenke 1952 Crocus sativus voce85 p87",
+        "claim_summary": "Confronto dell'identificazione tradizionale dello zafferano biblico con prodotto degli stimmi, differente dal rizoma di Curcuma.",
+        "checked_at": "2026-11-19 18:43:41"
+      },
+      {
+        "id": "916",
+        "source_id": "1579",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Kew POWO Curcuma longa L, World Flora Online, NCCIH",
+        "claim_summary": "Taxon Curcuma longa accettato, organi botanici rizoma/pseudofusto/brattee e sicurezza aggiornata.",
+        "checked_at": "2026-11-19 18:43:42"
+      },
+      {
+        "id": "4198",
+        "source_id": "5288",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Kew POWO Curcuma longa",
+        "claim_summary": "Specie accettata, cultigen sud-occidentale indiano",
+        "checked_at": "2026-11-24 16:56:08"
+      },
+      {
+        "id": "4199",
+        "source_id": "5291",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "NCCIH Turmeric",
+        "claim_summary": "Limiti clinici e sicurezza degli integratori",
+        "checked_at": "2026-11-24 16:56:09"
+      },
+      {
+        "id": "4200",
+        "source_id": "1579",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Dossier Curcuma Zohary Duke Moldenke",
+        "claim_summary": "Differenti identificazioni storiche del karkôm",
+        "checked_at": "2026-11-24 16:56:11"
+      },
+      {
+        "id": "4201",
+        "source_id": "1436",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "BDB H3750, karkôm e krókos",
+        "claim_summary": "Cantico 4:14: zafferano e alternative non dimostrate",
+        "checked_at": "2026-11-24 16:56:13"
+      },
+      {
+        "id": "4202",
+        "source_id": "2069",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Dafni e Böck 2019",
+        "claim_summary": "Crocus sativus proposto per karkôm in tabella 2",
+        "checked_at": "2026-11-24 16:56:14"
+      }
+    ],
+    "next_after_id": null,
+    "possible_duplicates": [
+      {
+        "source_id": "1579",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "row_count": "2",
+        "first_id": "916",
+        "last_id": "4200"
+      }
+    ],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "incoming": [
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "918",
+          "source_id": "5291",
+          "object_type": "pdb_medicine",
+          "object_id": "1578",
+          "page_start": "",
+          "page_end": "",
+          "locator": "NCCIH — Turmeric: Usefulness and Safety; aggiornamento aprile 2025, What Do We Know About Safety?",
+          "claim_summary": "Segnalazioni di danno epatico in persone che hanno assunto formulazioni di curcumina ad alta biodisponibilità; non equiparare gli integratori all'impiego culinario. La fonte non dimostra efficacia terapeutica generalizzata.",
+          "checked_at": "2026-11-29 10:21:12"
+        },
+        {
+          "id": "4199",
+          "source_id": "5291",
+          "object_type": "pdb_plant",
+          "object_id": "1575",
+          "page_start": "",
+          "page_end": "",
+          "locator": "NCCIH Turmeric",
+          "claim_summary": "Limiti clinici e sicurezza degli integratori",
+          "checked_at": "2026-11-24 16:56:09"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 1,
+      "items": [
+        {
+          "id": "510",
+          "source_id": "909",
+          "object_type": "pdb_medicine",
+          "object_id": "911",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Bai et al. 2025, PMID40918514",
+          "claim_summary": "Revisione di fitochimica, farmacologia e applicazioni cliniche con limiti di evidenza.",
+          "checked_at": "2026-11-18 14:34:53"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "761",
+          "source_id": "1295",
+          "object_type": "pdb_plant",
+          "object_id": "1287",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Review The Genus Commiphora 2024 PMC11597752",
+          "claim_summary": "Evidenze etnobotaniche e farmacologiche soprattutto precliniche, attenzione a specie diverse.",
+          "checked_at": "2026-11-19 09:20:35"
+        },
+        {
+          "id": "766",
+          "source_id": "1295",
+          "object_type": "pdb_medicine",
+          "object_id": "1296",
+          "page_start": "",
+          "page_end": "",
+          "locator": "2024 Genus Commiphora review",
+          "claim_summary": "Evidenza preclinica del genere non estrapolabile a specie ed efficacia clinica.",
+          "checked_at": "2026-11-19 09:20:45"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "1212",
+          "source_id": "2164",
+          "object_type": "pdb_plant",
+          "object_id": "2159",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Molecules 2026 31(1),87; abstract e conclusioni online",
+          "claim_summary": "Studio fitochimico di semi/oli ed HCN; nessuna evidenza clinica o sicurezza alimentare convalidata.",
+          "checked_at": "2026-11-21 10:22:35"
+        },
+        {
+          "id": "1220",
+          "source_id": "2164",
+          "object_type": "pdb_medicine",
+          "object_id": "2171",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Molecules 2026 31(1), articolo 87",
+          "claim_summary": "Dati chimici su semi, oli e HCN, senza validazione clinica.",
+          "checked_at": "2026-11-21 10:23:04"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "1226",
+          "source_id": "2190",
+          "object_type": "pdb_plant",
+          "object_id": "2187",
+          "page_start": "",
+          "page_end": "",
+          "locator": "PubMed PMID 35448871, studio 2022, abstract consultato",
+          "claim_summary": "Identificazione di alcaloidi da Pancratium maritimum e attività citotossiche/antivirale sperimentali, non studi clinici.",
+          "checked_at": "2026-11-21 10:48:23"
+        },
+        {
+          "id": "1233",
+          "source_id": "2190",
+          "object_type": "pdb_medicine",
+          "object_id": "2194",
+          "page_start": "",
+          "page_end": "",
+          "locator": "PubMed PMID 35448871 (2022)",
+          "claim_summary": "Alcaloidi isolati studiati in laboratorio, senza efficacia clinica accertata.",
+          "checked_at": "2026-11-21 10:48:40"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "1227",
+          "source_id": "2191",
+          "object_type": "pdb_plant",
+          "object_id": "2187",
+          "page_start": "",
+          "page_end": "",
+          "locator": "NC State Extension Plant Toolbox, Pancratium maritimum, consultato 2026-11-21",
+          "claim_summary": "Bulbo potenzialmente tossico, sintomi gastrointestinali e habitat dunale; raccomandazione cautelativa.",
+          "checked_at": "2026-11-21 10:48:24"
+        },
+        {
+          "id": "1234",
+          "source_id": "2191",
+          "object_type": "pdb_medicine",
+          "object_id": "2194",
+          "page_start": "",
+          "page_end": "",
+          "locator": "NC State Extension scheda Pancratium maritimum",
+          "claim_summary": "Segnalati effetti gastrointestinali dopo ingestione del bulbo.",
+          "checked_at": "2026-11-21 10:48:41"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 3,
+      "items": [
+        {
+          "id": "916",
+          "source_id": "1579",
+          "object_type": "pdb_plant",
+          "object_id": "1575",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO Curcuma longa L, World Flora Online, NCCIH",
+          "claim_summary": "Taxon Curcuma longa accettato, organi botanici rizoma/pseudofusto/brattee e sicurezza aggiornata.",
+          "checked_at": "2026-11-19 18:43:42"
+        },
+        {
+          "id": "920",
+          "source_id": "1579",
+          "object_type": "pdb_term",
+          "object_id": "910",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Cantico 4:14 H3750, Zohary pp206-207, Duke Turmeric",
+          "claim_summary": "Curcuma quale candidato storico, non equivalenza esclusiva al nome ebraico.",
+          "checked_at": "2026-11-19 18:43:50"
+        },
+        {
+          "id": "4200",
+          "source_id": "1579",
+          "object_type": "pdb_plant",
+          "object_id": "1575",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Dossier Curcuma Zohary Duke Moldenke",
+          "claim_summary": "Differenti identificazioni storiche del karkôm",
+          "checked_at": "2026-11-24 16:56:11"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [
+        {
+          "source_id": "1579",
+          "object_type": "pdb_plant",
+          "object_id": "1575",
+          "row_count": "2",
+          "first_id": "916",
+          "last_id": "4200"
+        }
+      ],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  ],
+  "incomingChecks": [
+    {
+      "id": 5291,
+      "total": 2,
+      "ok": true
+    },
+    {
+      "id": 909,
+      "total": 1,
+      "ok": true
+    },
+    {
+      "id": 1295,
+      "total": 2,
+      "ok": true
+    },
+    {
+      "id": 2164,
+      "total": 2,
+      "ok": true
+    },
+    {
+      "id": 2190,
+      "total": 2,
+      "ok": true
+    },
+    {
+      "id": 2191,
+      "total": 2,
+      "ok": true
+    },
+    {
+      "id": 1579,
+      "total": 3,
+      "ok": true
+    }
+  ],
+  "medicine_unchanged": true,
+  "sources_checked_in_prior_call": true
+}
