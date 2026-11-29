@@ -1,0 +1,201 @@
+{
+  "lot": "A.3-R03-L05C",
+  "verified": true,
+  "snapshot_sha": "4d80d30fdbe8d7e23054206f51482a415e64ab69",
+  "metadata_journal_sha": "6f9e2ee727f79cd12f4f48d1a77edbea4c5a707a",
+  "status": {
+    "success": true,
+    "data": {
+      "pending": {
+        "id": "ad3a1546-f762-40ed-ba87-6fa955ca0921",
+        "status": "pending",
+        "created": "2026-11-29 08:53:36",
+        "reason": "A.3-R03-L05C: relazione #918 medicina Curcuma longa #1578, passare dalla fonte composita #1579 alla fonte NCCIH specifica #5291 già pubblicata, con metadati verificati. Conservare il dossier composito e tutte le altre relazioni; snapshot 4d80d30fdbe8d7e23054206f51482a415e64ab69.",
+        "operations": [
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "918",
+              "source_id": "1579",
+              "object_type": "pdb_medicine",
+              "object_id": "1578",
+              "page_start": "",
+              "page_end": "",
+              "locator": "NCCIH 2025-2026 Turmeric usefulness and safety",
+              "claim_summary": "Segnalazioni rare di danno epatico con integratori, distinte da impiego culinario.",
+              "checked_at": "2026-11-19 18:43:46"
+            },
+            "after": {
+              "id": "918",
+              "source_id": "5291",
+              "object_type": "pdb_medicine",
+              "object_id": "1578",
+              "page_start": "",
+              "page_end": "",
+              "locator": "NCCIH — Turmeric: Usefulness and Safety; aggiornamento aprile 2025, What Do We Know About Safety?",
+              "claim_summary": "Segnalazioni di danno epatico in persone che hanno assunto formulazioni di curcumina ad alta biodisponibilità; non equiparare gli integratori all'impiego culinario. La fonte non dimostra efficacia terapeutica generalizzata.",
+              "checked_at": "2026-11-19 18:43:46"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "22c4d571ba1beeb42724390495562970de7f7517da4dde09441079c64f616824",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          }
+        ]
+      }
+    }
+  },
+  "medicine_relations": {
+    "kind": "source_citations",
+    "total": 2,
+    "items": [
+      {
+        "id": "917",
+        "source_id": "136",
+        "object_type": "pdb_medicine",
+        "object_id": "1578",
+        "page_start": "162",
+        "page_end": "168",
+        "locator": "Duke 2008 Turmeric Dosages Downsides Extracts pp167-168",
+        "claim_summary": "Distinguere medicina tradizionale e studi clinici; cautele per calcoli biliari ed estratti concentrati.",
+        "checked_at": "2026-11-19 18:43:44"
+      },
+      {
+        "id": "918",
+        "source_id": "1579",
+        "object_type": "pdb_medicine",
+        "object_id": "1578",
+        "page_start": "",
+        "page_end": "",
+        "locator": "NCCIH 2025-2026 Turmeric usefulness and safety",
+        "claim_summary": "Segnalazioni rare di danno epatico con integratori, distinte da impiego culinario.",
+        "checked_at": "2026-11-19 18:43:46"
+      }
+    ],
+    "next_after_id": null,
+    "possible_duplicates": [],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "plant_relations": {
+    "kind": "source_citations",
+    "total": 9,
+    "items": [
+      {
+        "id": "913",
+        "source_id": "1554",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "206",
+        "page_end": "207",
+        "locator": "Zohary Plants of the Bible: Turmeric, Saffron Crocus, Safflower pp206-207",
+        "claim_summary": "Karkom H3750 discusso fra Curcuma longa, Crocus sativus e Carthamus tinctorius senza risoluzione tassonomica certa.",
+        "checked_at": "2026-11-19 18:43:37"
+      },
+      {
+        "id": "914",
+        "source_id": "136",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "162",
+        "page_end": "168",
+        "locator": "Duke 2008 Turmeric fig1.40 p163, Notes, Activities, Indications, Dosages, Downsides, Extracts",
+        "claim_summary": "Curcuma botanica e fonte medicinale con confronto Zohary e cautele per estratti.",
+        "checked_at": "2026-11-19 18:43:39"
+      },
+      {
+        "id": "915",
+        "source_id": "135",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "87",
+        "page_end": "87",
+        "locator": "Moldenke 1952 Crocus sativus voce85 p87",
+        "claim_summary": "Confronto dell'identificazione tradizionale dello zafferano biblico con prodotto degli stimmi, differente dal rizoma di Curcuma.",
+        "checked_at": "2026-11-19 18:43:41"
+      },
+      {
+        "id": "916",
+        "source_id": "1579",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Kew POWO Curcuma longa L, World Flora Online, NCCIH",
+        "claim_summary": "Taxon Curcuma longa accettato, organi botanici rizoma/pseudofusto/brattee e sicurezza aggiornata.",
+        "checked_at": "2026-11-19 18:43:42"
+      },
+      {
+        "id": "4198",
+        "source_id": "5288",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Kew POWO Curcuma longa",
+        "claim_summary": "Specie accettata, cultigen sud-occidentale indiano",
+        "checked_at": "2026-11-24 16:56:08"
+      },
+      {
+        "id": "4199",
+        "source_id": "5291",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "NCCIH Turmeric",
+        "claim_summary": "Limiti clinici e sicurezza degli integratori",
+        "checked_at": "2026-11-24 16:56:09"
+      },
+      {
+        "id": "4200",
+        "source_id": "1579",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Dossier Curcuma Zohary Duke Moldenke",
+        "claim_summary": "Differenti identificazioni storiche del karkôm",
+        "checked_at": "2026-11-24 16:56:11"
+      },
+      {
+        "id": "4201",
+        "source_id": "1436",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "BDB H3750, karkôm e krókos",
+        "claim_summary": "Cantico 4:14: zafferano e alternative non dimostrate",
+        "checked_at": "2026-11-24 16:56:13"
+      },
+      {
+        "id": "4202",
+        "source_id": "2069",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Dafni e Böck 2019",
+        "claim_summary": "Crocus sativus proposto per karkôm in tabella 2",
+        "checked_at": "2026-11-24 16:56:14"
+      }
+    ],
+    "next_after_id": null,
+    "possible_duplicates": [
+      {
+        "source_id": "1579",
+        "object_type": "pdb_plant",
+        "object_id": "1575",
+        "row_count": "2",
+        "first_id": "916",
+        "last_id": "4200"
+      }
+    ],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "medicine_unchanged": true,
+  "decision": "Reindirizzare una relazione NCCIH. Preservare dossier 1579 e due relazioni botaniche complementari; non fondere in automatico. Nessuna modifica evidence, sicurezza o data scientifica."
+}
