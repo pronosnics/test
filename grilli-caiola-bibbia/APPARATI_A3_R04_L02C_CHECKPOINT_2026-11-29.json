@@ -1,0 +1,145 @@
+{
+  "phase": "R04-L02C",
+  "draft": {
+    "id": 8897,
+    "type": "pdb_source",
+    "title": "Mantelli et al. (2023) — Intossicazione da oleandro scambiato per alloro",
+    "body_text": "Caso clinico italiano di intossicazione accidentale da Nerium oleander, scambiato per Laurus nobilis. Documenta il rischio di confusione fra specie ornamentali tossiche e piante alimentari. Gli autori discutono l'importanza dei Centri Antiveleni e i limiti dei comuni saggi immunologici nella valutazione dei glicosidi cardioattivi dell'oleandro. Un singolo caso non consente stime di frequenza o di sicurezza.Verifica: metadati e abstract indicizzati PubMed, PMID 37885923, archivio istituzionale Università di Verona e testo indicizzato PMC10598396. Lettura integrale diretta non certificata.",
+    "body_html_base64": "PHA+Q2FzbyBjbGluaWNvIGl0YWxpYW5vIGRpIGludG9zc2ljYXppb25lIGFjY2lkZW50YWxlIGRhIDxlbT5OZXJpdW0gb2xlYW5kZXI8L2VtPiwgc2NhbWJpYXRvIHBlciA8ZW0+TGF1cnVzIG5vYmlsaXM8L2VtPi4gRG9jdW1lbnRhIGlsIHJpc2NoaW8gZGkgY29uZnVzaW9uZSBmcmEgc3BlY2llIG9ybmFtZW50YWxpIHRvc3NpY2hlIGUgcGlhbnRlIGFsaW1lbnRhcmkuIEdsaSBhdXRvcmkgZGlzY3V0b25vIGwnaW1wb3J0YW56YSBkZWkgQ2VudHJpIEFudGl2ZWxlbmkgZSBpIGxpbWl0aSBkZWkgY29tdW5pIHNhZ2dpIGltbXVub2xvZ2ljaSBuZWxsYSB2YWx1dGF6aW9uZSBkZWkgZ2xpY29zaWRpIGNhcmRpb2F0dGl2aSBkZWxsJ29sZWFuZHJvLiBVbiBzaW5nb2xvIGNhc28gbm9uIGNvbnNlbnRlIHN0aW1lIGRpIGZyZXF1ZW56YSBvIGRpIHNpY3VyZXp6YS48L3A+PHA+VmVyaWZpY2E6IG1ldGFkYXRpIGUgYWJzdHJhY3QgaW5kaWNpenphdGkgUHViTWVkLCBQTUlEIDM3ODg1OTIzLCBhcmNoaXZpbyBpc3RpdHV6aW9uYWxlIFVuaXZlcnNpdMOgIGRpIFZlcm9uYSBlIHRlc3RvIGluZGljaXp6YXRvIFBNQzEwNTk4Mzk2LiBMZXR0dXJhIGludGVncmFsZSBkaXJldHRhIG5vbiBjZXJ0aWZpY2F0YS48L3A+",
+    "excerpt_text": "",
+    "status": "draft",
+    "modified_gmt": "0000-00-00 00:00:00",
+    "url": "https://piantedellabibbia.altervista.org/?post_type=pdb_source&p=8897",
+    "meta": {
+      "pdb_authors": "Giovanni Mantelli; Massimo Carollo; Lorenzo Losso; Ilaria Costantini; Elia Morando; Matilde Bacchion; Mauro Pizzuto; Letizia Spagnuolo; Giorgio Ricci",
+      "pdb_title_full": "Laurel but Hardy: unintended poisoning, a case report of oleander misidentification as bay laurel",
+      "pdb_year": "2023",
+      "pdb_source_type": "caso clinico",
+      "pdb_publisher": "Toxicology Reports 11:385–388",
+      "pdb_edition": "",
+      "pdb_isbn": "",
+      "pdb_doi": "10.1016/j.toxrep.2023.10.010",
+      "pdb_url": "https://doi.org/10.1016/j.toxrep.2023.10.010",
+      "pdb_rights": "",
+      "pdb_editorial_notes": "",
+      "pdb_editorial_status": ""
+    }
+  },
+  "reconcile": {
+    "pending": {
+      "id": "4b3327ba-c888-4512-9693-c2846d288d09",
+      "status": "pending",
+      "created": "2026-11-29 11:41:58",
+      "reason": "R04-L02: allineamento delle due relazioni composite alla rettifica scientifica della fonte #877; preservare fonte, oggetti e relazioni, senza fusioni o cancellazioni.",
+      "operations": [
+        {
+          "kind": "source_citations",
+          "before": {
+            "id": "485",
+            "source_id": "877",
+            "object_type": "pdb_plant",
+            "object_id": "874",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID 33110881; PMID 19384022",
+            "claim_summary": "Rischi clinici cardiaci e oculari della calotropide",
+            "checked_at": "2026-11-18 13:38:23"
+          },
+          "after": {
+            "id": "485",
+            "source_id": "877",
+            "object_type": "pdb_plant",
+            "object_id": "874",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID 33110881 (specie incerta); PMID 19384022 (C. procera)",
+            "claim_summary": "Iyadurai et al. 2020: cardiotossicità del genere Calotropis, identificazione specifica contraddittoria nel testo. Basak et al. 2009: danno oculare da lattice di C. procera in 29 occhi. Non prova di efficacia.",
+            "checked_at": "2026-11-18 13:38:23"
+          },
+          "merge": null,
+          "merge_mode": "preserve",
+          "fingerprint": "6b5965c946958f606ad860c35f8d655f0d46b3ac42e75bfe166aff61e2824129",
+          "merge_fingerprint": null,
+          "passage_term_snapshot": null
+        },
+        {
+          "kind": "source_citations",
+          "before": {
+            "id": "490",
+            "source_id": "877",
+            "object_type": "pdb_medicine",
+            "object_id": "878",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID 33110881; PMID 19384022",
+            "claim_summary": "Articoli clinici su cardiotossicità e lesioni oculari",
+            "checked_at": "2026-11-18 13:38:31"
+          },
+          "after": {
+            "id": "490",
+            "source_id": "877",
+            "object_type": "pdb_medicine",
+            "object_id": "878",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID 33110881 (specie incerta); PMID 19384022 (C. procera)",
+            "claim_summary": "Iyadurai et al. 2020: cardiotossicità del genere Calotropis, identificazione specifica contraddittoria nel testo. Basak et al. 2009: danno oculare da lattice di C. procera in 29 occhi. Non prova di efficacia.",
+            "checked_at": "2026-11-18 13:38:31"
+          },
+          "merge": null,
+          "merge_mode": "preserve",
+          "fingerprint": "df8ef56676abc193972ed518c8eac03b34dd800ec8c4e28574cca3b490a39d6d",
+          "merge_fingerprint": null,
+          "passage_term_snapshot": null
+        }
+      ]
+    }
+  },
+  "audit": [
+    {
+      "id": 2038,
+      "local": true,
+      "h1": 1,
+      "main": true,
+      "missing_alt": 0,
+      "notes": [],
+      "warnings": [],
+      "sha": "a482239e660e1e268b36eb5c7abcf348b6bb73626f1eba0deeceee8d93e50dd0"
+    },
+    {
+      "id": 2055,
+      "local": true,
+      "h1": 1,
+      "main": true,
+      "missing_alt": 0,
+      "notes": [],
+      "warnings": [],
+      "sha": "ba9c0e28c77e53810f0b05527dab395a720e35b7f67928f13ecf8e3fd8adc5e4"
+    },
+    {
+      "id": 874,
+      "local": true,
+      "h1": 1,
+      "main": true,
+      "missing_alt": 0,
+      "notes": [],
+      "warnings": [],
+      "sha": "9893c06ed67915e57b2de7993a9edb35dcce546daa6f4a823c6e8492eeb07af4"
+    },
+    {
+      "id": 878,
+      "local": true,
+      "h1": 1,
+      "main": true,
+      "missing_alt": 0,
+      "notes": [],
+      "warnings": [],
+      "sha": "ac4878b76df445122d714c716c97319ba36b804d92c50599592f1fcd97a66496"
+    }
+  ],
+  "proposed_links": [
+    2038,
+    2055
+  ],
+  "note": "Mantelli draft pending explicit publication; reconciliation requires wp-admin. Local renderer not HTTP. Basak 2009 abstract indexed, direct PMC CAPTCHA; 17/23 eyes with reduced endothelial cell count at 3 months, not generalizable."
+}
