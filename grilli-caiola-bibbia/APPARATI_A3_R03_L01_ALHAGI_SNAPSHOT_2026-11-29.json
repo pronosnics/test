@@ -1,0 +1,410 @@
+{
+  "lot": "A.3-R03-L01",
+  "date": "2026-11-29",
+  "scope": "Consolidamento di relazioni stessa fonte/scheda, non fusione fonti. Conservare integralmente le 12 annotazioni e tutti i localizzatori; nessuna promozione di evidenza. Identificativo minore conservato per stabilità, data originale delle righe in snapshot.",
+  "source_access": "Kew POWO 473473-1 pagina diretta; Duke PDF Libreria testo estratto pp13–15 (titolo, Notes, Activities/Indications, non facsimile integrale); Abu Dhabi DOH pagina diretta, usi tradizionali e dati fitochimici, include dati preclinici non pubblicati; Shemesh 2021 DOI 10.4102/hts.v77i4.6342 titolo e testo indicizzato editore, DOI redirect non accessibile; review 2017 PMID28446826 abstract indicizzato, pagina PubMed diretta non espone abstract; Rameshk et al. Heliyon 2023 9:e22976 DOI10.1016/j.heliyon.2023.e22976 PMC10703725 bibliografia e abstract diretti. Nessuna collazione integrale dei due articoli moderni. UBS Baruc 1:10 citato nel testo senza relazione diretta, riserva. Metadati bibliografici incompleti delle fonti da trattare separatamente.",
+  "pairs": [
+    [
+      3609,
+      3629,
+      4570
+    ],
+    [
+      3610,
+      3630,
+      4574
+    ],
+    [
+      3611,
+      3631,
+      4576
+    ],
+    [
+      3612,
+      3632,
+      4577
+    ],
+    [
+      3613,
+      3633,
+      4579
+    ],
+    [
+      3614,
+      3634,
+      4580
+    ]
+  ],
+  "relations": {
+    "kind": "source_citations",
+    "total": 12,
+    "items": [
+      {
+        "id": "3609",
+        "source_id": "4570",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Kew POWO473473-1",
+        "claim_summary": "Scientific identity for medicine and manna products",
+        "checked_at": "2026-11-23 21:56:12"
+      },
+      {
+        "id": "3610",
+        "source_id": "4574",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Duke2008 pp13–15",
+        "claim_summary": "Documented folk uses, not proved therapies",
+        "checked_at": "2026-11-23 21:56:13"
+      },
+      {
+        "id": "3611",
+        "source_id": "4576",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Abu Dhabi DOH",
+        "claim_summary": "UAE phytochemistry and uses",
+        "checked_at": "2026-11-23 21:56:14"
+      },
+      {
+        "id": "3612",
+        "source_id": "4577",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Shemesh2021",
+        "claim_summary": "Taranjebin in historical botanical and exegetical debate",
+        "checked_at": "2026-11-23 21:56:16"
+      },
+      {
+        "id": "3613",
+        "source_id": "4579",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Review2017 PMID28446826",
+        "claim_summary": "Mechanisms and safety limitations",
+        "checked_at": "2026-11-23 21:56:17"
+      },
+      {
+        "id": "3614",
+        "source_id": "4580",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Mannas Review2023",
+        "claim_summary": "Insect-plant manna products",
+        "checked_at": "2026-11-23 21:56:19"
+      },
+      {
+        "id": "3629",
+        "source_id": "4570",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Kew POWO473473-1",
+        "claim_summary": "Kew taxon for ethnobotanical source",
+        "checked_at": "2026-11-23 21:56:59"
+      },
+      {
+        "id": "3630",
+        "source_id": "4574",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Duke2008 pp13–15",
+        "claim_summary": "Ethnomedicinal traditions and caveats",
+        "checked_at": "2026-11-23 21:57:00"
+      },
+      {
+        "id": "3631",
+        "source_id": "4576",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Abu Dhabi DOH",
+        "claim_summary": "UAE phytochemistry and ethnomedicine",
+        "checked_at": "2026-11-23 21:57:02"
+      },
+      {
+        "id": "3632",
+        "source_id": "4577",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Shemesh2021",
+        "claim_summary": "Taranjebin historical review",
+        "checked_at": "2026-11-23 21:57:03"
+      },
+      {
+        "id": "3633",
+        "source_id": "4579",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Review2017 PMID28446826",
+        "claim_summary": "Experimental studies and clinical limits",
+        "checked_at": "2026-11-23 21:57:05"
+      },
+      {
+        "id": "3634",
+        "source_id": "4580",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Review2023",
+        "claim_summary": "Sweet secretion source and insect interactions",
+        "checked_at": "2026-11-23 21:57:06"
+      }
+    ],
+    "next_after_id": null,
+    "possible_duplicates": [
+      {
+        "source_id": "4570",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "row_count": "2",
+        "first_id": "3609",
+        "last_id": "3629"
+      },
+      {
+        "source_id": "4574",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "row_count": "2",
+        "first_id": "3610",
+        "last_id": "3630"
+      },
+      {
+        "source_id": "4576",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "row_count": "2",
+        "first_id": "3611",
+        "last_id": "3631"
+      },
+      {
+        "source_id": "4577",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "row_count": "2",
+        "first_id": "3612",
+        "last_id": "3632"
+      },
+      {
+        "source_id": "4579",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "row_count": "2",
+        "first_id": "3613",
+        "last_id": "3633"
+      },
+      {
+        "source_id": "4580",
+        "object_type": "pdb_medicine",
+        "object_id": "4569",
+        "row_count": "2",
+        "first_id": "3614",
+        "last_id": "3634"
+      }
+    ],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "medicine": {
+    "id": 4569,
+    "type": "pdb_medicine",
+    "title": "Alhagi maurorum — Etnobotanica, taranjebin e sicurezza",
+    "body_text": "Identità, fonti e limitiAlhagi maurorum Medik. (Fabaceae) è una pianta perenne spinosa, spesso denominata camelthorn. I suoi rami, foglie e radici sono oggetto di tradizioni fitoterapiche in Asia e nel Medio Oriente. Alcune piante di Alhagi ospitano insetti da cui deriva una secrezione dolce chiamata taranjebin. Usare gli stessi nomi comuni per specie e preparazioni differenti complica la valutazione farmacologica.\nDuke: Camel's Thorn, pp.13–15James A. Duke, Handbook of Medicinal Plants of the Bible (2008), pp. 13–15, elenca numerosi usi tradizionali per Alhagi maurorum, inclusi impieghi diuretici, lassativi, espettoranti, tonici e per disturbi urinari. Queste voci raccolgono storie locali e letteratura secondaria eterogenea: non sono raccomandazioni terapeutiche moderne né provano l'uso medico della pianta nella Bibbia.\nIdentificazione botanica e variabilità delle fontiLa classificazione di Kew distingue Alhagi maurorum da A. pseudalhagi, A. graecorum e altre specie. Molti lavori etnobotanici impiegano nomi più ampi o sinonimie non aggiornate, come A. camelorum. Un esperimento effettuato su una specie o su un estratto senza voucher botanico non va trasferito automaticamente alla specie accettata qui descritta.\nTaranjebin, origine biologicaLa cosiddetta manna persiana può consistere in una sostanza zuccherina che si raccoglie sulle parti aeree di alcune specie di Alhagi. Le ricerche moderne descrivono un'interazione fra la pianta ospite e insetti fitofagi, nella cui alimentazione e secrezione si produce melata. In alcuni studi viene citato Poophilus nebulosus; le vecchie attribuzioni entomologiche non sono sempre concordi. Il prodotto va distinto dai tessuti vegetali, da un estratto di radice e dalla manna ricca di mannitolo dei frassini.\nSostanze fitochimiche riportateLa monografia delle piante medicinali degli Emirati Arabi Uniti e la revisione del 2017 segnalano flavonoidi, glicosidi, composti fenolici, tannini, terpenoidi e altri metaboliti in estratti di parti aeree e radici. La composizione varia in funzione della specie, della stagione, del solvente e dell'organo prelevato. Le etichette «manna di Alhagi» e «estratto di Alhagi» non definiscono un preparato farmacologicamente uniforme.\nAttività sperimentaliDiversi studi analizzati nella revisione farmacologica del 2017 descrivono effetti antiossidanti, antinfiammatori, antimicrobici, diuretici o antinocicettivi in sistemi in vitro o modelli animali. La qualità metodologica e l'identificazione tassonomica sono variabili. La presenza di risultati sperimentali non certifica il trattamento di infezioni, dolori, patologie renali o tumori nell'uomo.\nTradizioni sulle vie urinarie e i calcoliL'alhagi è impiegato storicamente in alcune regioni per problemi delle vie urinarie, inclusa la calcolosi. Le revisioni recenti discutono possibili meccanismi e dati clinici disomogenei. Non è giustificato dichiarare la pianta una terapia efficace della calcolosi o consigliarne l'uso al posto di valutazione medica: diagnosi, ostruzioni e infezioni urinarie sono condizioni che richiedono percorsi clinici appropriati.\nSicurezza, tossicologia e qualitàGli estratti vegetali possono avere composizione e dosaggi molto diversi e possono essere contaminati o confusi con prodotti di altre specie. Gli studi sperimentali di farmacologia non stabiliscono la sicurezza a lungo termine, né le interazioni con farmaci diuretici o altri trattamenti. Le fonti consultate non forniscono uno standard clinico che permetta di suggerire quantità domestiche sicure. Particolare prudenza è necessaria in gravidanza, allattamento e per i bambini.\nDistinzione fra mangime e prodotto medicoIn alcune regioni i cammelli e altri animali brucano i rami e il fogliame dell'alhagi; questo impiego pastorale non dimostra che l'assunzione di estratti concentrati sia innocua per l'uomo. Analogamente, la raccolta storica di taranjebin come alimento o dolcificante non convalida usi farmacologici specifici.\nInterpretazione biblica e cronologiaIl confronto di Moldenke e Duke con la «manna» di Baruc 1:10 segue una tradizione di traduzione antica. La filologia moderna spiega invece la forma greca manna/manaa come riferimento a minḥāh, offerta di cereali, e la traduzione CEI2008 non menziona una manna vegetale. Per il Siracide 24:15 l'aspálathos aromatico rimane di identificazione discussa, mentre Esodo 16 descrive un alimento senza una diagnosi botanica di Alhagi. Nessun versetto documenta una prescrizione medicinale di questa specie.\nConclusioneAlhagi maurorum è rilevante per l'etnobotanica e per lo studio delle secrezioni dolci prodotte nell'interazione pianta-insetti. Le evidenze farmacologiche sono eterogenee e non giustificano dosi, indicazioni cliniche generali o equivalenze fra specie differenti. Le proposte botaniche bibliche restano storiche e non possono sostituire i risultati della critica testuale.\nCollegamento alla botanicaPer verificare i caratteri botanici, le varianti tassonomiche e i testi della manna si veda la scheda botanica di Alhagi maurorum. Il confronto fra manna commerciale, frassino e tamerice è approfondito nella scheda filologica di Baruc 1:10.\nBibliografiaKew, Plants of the World Online, Alhagi maurorum Medik., IPNI473473-1, e Alhagi pseudalhagi (taxon distinto).J.A. Duke (2008), Handbook of Medicinal Plants of the Bible, «Camel's Thorn», pp. 13–15.Abu Dhabi Department of Health, Encyclopedia of Medicinal Plants of UAE, Alhagi maurorum.«A Systematic and Mechanistic Review on the Phytopharmacological Properties of Alhagi Species» (2017), PMID28446826.«Mannas, unique products of a dynamic insect-plant interaction» (2023), revisione sulle melate ed essudati.A.O. Shemesh (2021), «He said that the manna is that called taranjebin», DOI10.4102/hts.v77i4.6342.United Bible Societies, Translation Commentary on Baruch 1:10, critica testuale.",
+    "body_html_base64": "PGgyPklkZW50aXTDoCwgZm9udGkgZSBsaW1pdGk8L2gyPjxwPjxlbT5BbGhhZ2kgbWF1cm9ydW08L2VtPiBNZWRpay4gKEZhYmFjZWFlKSDDqCB1bmEgcGlhbnRhIHBlcmVubmUgc3Bpbm9zYSwgc3Blc3NvIGRlbm9taW5hdGEgPGVtPmNhbWVsdGhvcm48L2VtPi4gSSBzdW9pIHJhbWksIGZvZ2xpZSBlIHJhZGljaSBzb25vIG9nZ2V0dG8gZGkgdHJhZGl6aW9uaSBmaXRvdGVyYXBpY2hlIGluIEFzaWEgZSBuZWwgTWVkaW8gT3JpZW50ZS4gQWxjdW5lIHBpYW50ZSBkaSA8ZW0+QWxoYWdpPC9lbT4gb3NwaXRhbm8gaW5zZXR0aSBkYSBjdWkgZGVyaXZhIHVuYSBzZWNyZXppb25lIGRvbGNlIGNoaWFtYXRhIDxzdHJvbmc+dGFyYW5qZWJpbjwvc3Ryb25nPi4gVXNhcmUgZ2xpIHN0ZXNzaSBub21pIGNvbXVuaSBwZXIgc3BlY2llIGUgcHJlcGFyYXppb25pIGRpZmZlcmVudGkgY29tcGxpY2EgbGEgdmFsdXRhemlvbmUgZmFybWFjb2xvZ2ljYS48L3A+CjxoMj5EdWtlOiBDYW1lbCdzIFRob3JuLCBwcC4xM+KAkzE1PC9oMj48cD5KYW1lcyBBLiBEdWtlLCA8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMjAwOCksIHBwLiAxM+KAkzE1LCBlbGVuY2EgbnVtZXJvc2kgdXNpIHRyYWRpemlvbmFsaSBwZXIgPGVtPkFsaGFnaSBtYXVyb3J1bTwvZW0+LCBpbmNsdXNpIGltcGllZ2hpIGRpdXJldGljaSwgbGFzc2F0aXZpLCBlc3BldHRvcmFudGksIHRvbmljaSBlIHBlciBkaXN0dXJiaSB1cmluYXJpLiBRdWVzdGUgdm9jaSByYWNjb2xnb25vIHN0b3JpZSBsb2NhbGkgZSBsZXR0ZXJhdHVyYSBzZWNvbmRhcmlhIGV0ZXJvZ2VuZWE6IG5vbiBzb25vIHJhY2NvbWFuZGF6aW9uaSB0ZXJhcGV1dGljaGUgbW9kZXJuZSBuw6kgcHJvdmFubyBsJ3VzbyBtZWRpY28gZGVsbGEgcGlhbnRhIG5lbGxhIEJpYmJpYS48L3A+CjxoMj5JZGVudGlmaWNhemlvbmUgYm90YW5pY2EgZSB2YXJpYWJpbGl0w6AgZGVsbGUgZm9udGk8L2gyPjxwPkxhIGNsYXNzaWZpY2F6aW9uZSBkaSBLZXcgZGlzdGluZ3VlIDxlbT5BbGhhZ2kgbWF1cm9ydW08L2VtPiBkYSA8ZW0+QS4gcHNldWRhbGhhZ2k8L2VtPiwgPGVtPkEuIGdyYWVjb3J1bTwvZW0+IGUgYWx0cmUgc3BlY2llLiBNb2x0aSBsYXZvcmkgZXRub2JvdGFuaWNpIGltcGllZ2FubyBub21pIHBpw7kgYW1waSBvIHNpbm9uaW1pZSBub24gYWdnaW9ybmF0ZSwgY29tZSA8ZW0+QS4gY2FtZWxvcnVtPC9lbT4uIFVuIGVzcGVyaW1lbnRvIGVmZmV0dHVhdG8gc3UgdW5hIHNwZWNpZSBvIHN1IHVuIGVzdHJhdHRvIHNlbnphIHZvdWNoZXIgYm90YW5pY28gbm9uIHZhIHRyYXNmZXJpdG8gYXV0b21hdGljYW1lbnRlIGFsbGEgc3BlY2llIGFjY2V0dGF0YSBxdWkgZGVzY3JpdHRhLjwvcD4KPGgyPlRhcmFuamViaW4sIG9yaWdpbmUgYmlvbG9naWNhPC9oMj48cD5MYSBjb3NpZGRldHRhIG1hbm5hIHBlcnNpYW5hIHB1w7IgY29uc2lzdGVyZSBpbiB1bmEgc29zdGFuemEgenVjY2hlcmluYSBjaGUgc2kgcmFjY29nbGllIHN1bGxlIHBhcnRpIGFlcmVlIGRpIGFsY3VuZSBzcGVjaWUgZGkgPGVtPkFsaGFnaTwvZW0+LiBMZSByaWNlcmNoZSBtb2Rlcm5lIGRlc2NyaXZvbm8gdW4naW50ZXJhemlvbmUgZnJhIGxhIHBpYW50YSBvc3BpdGUgZSBpbnNldHRpIGZpdG9mYWdpLCBuZWxsYSBjdWkgYWxpbWVudGF6aW9uZSBlIHNlY3JlemlvbmUgc2kgcHJvZHVjZSBtZWxhdGEuIEluIGFsY3VuaSBzdHVkaSB2aWVuZSBjaXRhdG8gPGVtPlBvb3BoaWx1cyBuZWJ1bG9zdXM8L2VtPjsgbGUgdmVjY2hpZSBhdHRyaWJ1emlvbmkgZW50b21vbG9naWNoZSBub24gc29ubyBzZW1wcmUgY29uY29yZGkuIElsIHByb2RvdHRvIHZhIGRpc3RpbnRvIGRhaSB0ZXNzdXRpIHZlZ2V0YWxpLCBkYSB1biBlc3RyYXR0byBkaSByYWRpY2UgZSBkYWxsYSBtYW5uYSByaWNjYSBkaSBtYW5uaXRvbG8gZGVpIGZyYXNzaW5pLjwvcD4KPGgyPlNvc3RhbnplIGZpdG9jaGltaWNoZSByaXBvcnRhdGU8L2gyPjxwPkxhIG1vbm9ncmFmaWEgZGVsbGUgcGlhbnRlIG1lZGljaW5hbGkgZGVnbGkgRW1pcmF0aSBBcmFiaSBVbml0aSBlIGxhIHJldmlzaW9uZSBkZWwgMjAxNyBzZWduYWxhbm8gZmxhdm9ub2lkaSwgZ2xpY29zaWRpLCBjb21wb3N0aSBmZW5vbGljaSwgdGFubmluaSwgdGVycGVub2lkaSBlIGFsdHJpIG1ldGFib2xpdGkgaW4gZXN0cmF0dGkgZGkgcGFydGkgYWVyZWUgZSByYWRpY2kuIExhIGNvbXBvc2l6aW9uZSB2YXJpYSBpbiBmdW56aW9uZSBkZWxsYSBzcGVjaWUsIGRlbGxhIHN0YWdpb25lLCBkZWwgc29sdmVudGUgZSBkZWxsJ29yZ2FubyBwcmVsZXZhdG8uIExlIGV0aWNoZXR0ZSDCq21hbm5hIGRpIEFsaGFnacK7IGUgwqtlc3RyYXR0byBkaSBBbGhhZ2nCuyBub24gZGVmaW5pc2Nvbm8gdW4gcHJlcGFyYXRvIGZhcm1hY29sb2dpY2FtZW50ZSB1bmlmb3JtZS48L3A+CjxoMj5BdHRpdml0w6Agc3BlcmltZW50YWxpPC9oMj48cD5EaXZlcnNpIHN0dWRpIGFuYWxpenphdGkgbmVsbGEgcmV2aXNpb25lIGZhcm1hY29sb2dpY2EgZGVsIDIwMTcgZGVzY3Jpdm9ubyBlZmZldHRpIGFudGlvc3NpZGFudGksIGFudGluZmlhbW1hdG9yaSwgYW50aW1pY3JvYmljaSwgZGl1cmV0aWNpIG8gYW50aW5vY2ljZXR0aXZpIGluIHNpc3RlbWkgaW4gdml0cm8gbyBtb2RlbGxpIGFuaW1hbGkuIExhIHF1YWxpdMOgIG1ldG9kb2xvZ2ljYSBlIGwnaWRlbnRpZmljYXppb25lIHRhc3Nvbm9taWNhIHNvbm8gdmFyaWFiaWxpLiBMYSBwcmVzZW56YSBkaSByaXN1bHRhdGkgc3BlcmltZW50YWxpIG5vbiBjZXJ0aWZpY2EgaWwgdHJhdHRhbWVudG8gZGkgaW5mZXppb25pLCBkb2xvcmksIHBhdG9sb2dpZSByZW5hbGkgbyB0dW1vcmkgbmVsbCd1b21vLjwvcD4KPGgyPlRyYWRpemlvbmkgc3VsbGUgdmllIHVyaW5hcmllIGUgaSBjYWxjb2xpPC9oMj48cD5MJ2FsaGFnaSDDqCBpbXBpZWdhdG8gc3RvcmljYW1lbnRlIGluIGFsY3VuZSByZWdpb25pIHBlciBwcm9ibGVtaSBkZWxsZSB2aWUgdXJpbmFyaWUsIGluY2x1c2EgbGEgY2FsY29sb3NpLiBMZSByZXZpc2lvbmkgcmVjZW50aSBkaXNjdXRvbm8gcG9zc2liaWxpIG1lY2NhbmlzbWkgZSBkYXRpIGNsaW5pY2kgZGlzb21vZ2VuZWkuIE5vbiDDqCBnaXVzdGlmaWNhdG8gZGljaGlhcmFyZSBsYSBwaWFudGEgdW5hIHRlcmFwaWEgZWZmaWNhY2UgZGVsbGEgY2FsY29sb3NpIG8gY29uc2lnbGlhcm5lIGwndXNvIGFsIHBvc3RvIGRpIHZhbHV0YXppb25lIG1lZGljYTogZGlhZ25vc2ksIG9zdHJ1emlvbmkgZSBpbmZlemlvbmkgdXJpbmFyaWUgc29ubyBjb25kaXppb25pIGNoZSByaWNoaWVkb25vIHBlcmNvcnNpIGNsaW5pY2kgYXBwcm9wcmlhdGkuPC9wPgo8aDI+U2ljdXJlenphLCB0b3NzaWNvbG9naWEgZSBxdWFsaXTDoDwvaDI+PHA+R2xpIGVzdHJhdHRpIHZlZ2V0YWxpIHBvc3Nvbm8gYXZlcmUgY29tcG9zaXppb25lIGUgZG9zYWdnaSBtb2x0byBkaXZlcnNpIGUgcG9zc29ubyBlc3NlcmUgY29udGFtaW5hdGkgbyBjb25mdXNpIGNvbiBwcm9kb3R0aSBkaSBhbHRyZSBzcGVjaWUuIEdsaSBzdHVkaSBzcGVyaW1lbnRhbGkgZGkgZmFybWFjb2xvZ2lhIG5vbiBzdGFiaWxpc2Nvbm8gbGEgc2ljdXJlenphIGEgbHVuZ28gdGVybWluZSwgbsOpIGxlIGludGVyYXppb25pIGNvbiBmYXJtYWNpIGRpdXJldGljaSBvIGFsdHJpIHRyYXR0YW1lbnRpLiBMZSBmb250aSBjb25zdWx0YXRlIG5vbiBmb3JuaXNjb25vIHVubyBzdGFuZGFyZCBjbGluaWNvIGNoZSBwZXJtZXR0YSBkaSBzdWdnZXJpcmUgcXVhbnRpdMOgIGRvbWVzdGljaGUgc2ljdXJlLiBQYXJ0aWNvbGFyZSBwcnVkZW56YSDDqCBuZWNlc3NhcmlhIGluIGdyYXZpZGFuemEsIGFsbGF0dGFtZW50byBlIHBlciBpIGJhbWJpbmkuPC9wPgo8aDI+RGlzdGluemlvbmUgZnJhIG1hbmdpbWUgZSBwcm9kb3R0byBtZWRpY288L2gyPjxwPkluIGFsY3VuZSByZWdpb25pIGkgY2FtbWVsbGkgZSBhbHRyaSBhbmltYWxpIGJydWNhbm8gaSByYW1pIGUgaWwgZm9nbGlhbWUgZGVsbCdhbGhhZ2k7IHF1ZXN0byBpbXBpZWdvIHBhc3RvcmFsZSBub24gZGltb3N0cmEgY2hlIGwnYXNzdW56aW9uZSBkaSBlc3RyYXR0aSBjb25jZW50cmF0aSBzaWEgaW5ub2N1YSBwZXIgbCd1b21vLiBBbmFsb2dhbWVudGUsIGxhIHJhY2NvbHRhIHN0b3JpY2EgZGkgdGFyYW5qZWJpbiBjb21lIGFsaW1lbnRvIG8gZG9sY2lmaWNhbnRlIG5vbiBjb252YWxpZGEgdXNpIGZhcm1hY29sb2dpY2kgc3BlY2lmaWNpLjwvcD4KPGgyPkludGVycHJldGF6aW9uZSBiaWJsaWNhIGUgY3Jvbm9sb2dpYTwvaDI+PHA+SWwgY29uZnJvbnRvIGRpIE1vbGRlbmtlIGUgRHVrZSBjb24gbGEgwqttYW5uYcK7IGRpIEJhcnVjIDE6MTAgc2VndWUgdW5hIHRyYWRpemlvbmUgZGkgdHJhZHV6aW9uZSBhbnRpY2EuIExhIGZpbG9sb2dpYSBtb2Rlcm5hIHNwaWVnYSBpbnZlY2UgbGEgZm9ybWEgZ3JlY2EgPGVtPm1hbm5hL21hbmFhPC9lbT4gY29tZSByaWZlcmltZW50byBhIDxlbT5taW7huKXEgWg8L2VtPiwgb2ZmZXJ0YSBkaSBjZXJlYWxpLCBlIGxhIHRyYWR1emlvbmUgQ0VJMjAwOCBub24gbWVuemlvbmEgdW5hIG1hbm5hIHZlZ2V0YWxlLiBQZXIgaWwgU2lyYWNpZGUgMjQ6MTUgbCc8ZW0+YXNww6FsYXRob3M8L2VtPiBhcm9tYXRpY28gcmltYW5lIGRpIGlkZW50aWZpY2F6aW9uZSBkaXNjdXNzYSwgbWVudHJlIEVzb2RvIDE2IGRlc2NyaXZlIHVuIGFsaW1lbnRvIHNlbnphIHVuYSBkaWFnbm9zaSBib3RhbmljYSBkaSA8ZW0+QWxoYWdpPC9lbT4uIE5lc3N1biB2ZXJzZXR0byBkb2N1bWVudGEgdW5hIHByZXNjcml6aW9uZSBtZWRpY2luYWxlIGRpIHF1ZXN0YSBzcGVjaWUuPC9wPgo8aDI+Q29uY2x1c2lvbmU8L2gyPjxwPjxlbT5BbGhhZ2kgbWF1cm9ydW08L2VtPiDDqCByaWxldmFudGUgcGVyIGwnZXRub2JvdGFuaWNhIGUgcGVyIGxvIHN0dWRpbyBkZWxsZSBzZWNyZXppb25pIGRvbGNpIHByb2RvdHRlIG5lbGwnaW50ZXJhemlvbmUgcGlhbnRhLWluc2V0dGkuIExlIGV2aWRlbnplIGZhcm1hY29sb2dpY2hlIHNvbm8gZXRlcm9nZW5lZSBlIG5vbiBnaXVzdGlmaWNhbm8gZG9zaSwgaW5kaWNhemlvbmkgY2xpbmljaGUgZ2VuZXJhbGkgbyBlcXVpdmFsZW56ZSBmcmEgc3BlY2llIGRpZmZlcmVudGkuIExlIHByb3Bvc3RlIGJvdGFuaWNoZSBiaWJsaWNoZSByZXN0YW5vIHN0b3JpY2hlIGUgbm9uIHBvc3Nvbm8gc29zdGl0dWlyZSBpIHJpc3VsdGF0aSBkZWxsYSBjcml0aWNhIHRlc3R1YWxlLjwvcD4KPGgyPkNvbGxlZ2FtZW50byBhbGxhIGJvdGFuaWNhPC9oMj48cD5QZXIgdmVyaWZpY2FyZSBpIGNhcmF0dGVyaSBib3RhbmljaSwgbGUgdmFyaWFudGkgdGFzc29ub21pY2hlIGUgaSB0ZXN0aSBkZWxsYSBtYW5uYSBzaSB2ZWRhIGxhIDxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvcGlhbnRlL2FsaGFnaS1tYXVyb3J1bS1zcGluYS1kaS1jYW1tZWxsby1tYW5uYS1iaWJiaWEvIj5zY2hlZGEgYm90YW5pY2EgZGkgPGVtPkFsaGFnaSBtYXVyb3J1bTwvZW0+PC9hPi4gSWwgY29uZnJvbnRvIGZyYSBtYW5uYSBjb21tZXJjaWFsZSwgZnJhc3Npbm8gZSB0YW1lcmljZSDDqCBhcHByb2ZvbmRpdG8gbmVsbGEgPGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9jaXRhemlvbmkvYmFydWMtMTEwLWxhLW1hbm5hLWNvbWUtYmVuZS1hY3F1aXN0YWJpbGUtcGVyLWxvZmZlcnRhLyI+c2NoZWRhIGZpbG9sb2dpY2EgZGkgQmFydWMgMToxMDwvYT4uPC9wPgo8aDI+QmlibGlvZ3JhZmlhPC9oMj48dWw+PGxpPktldywgPGVtPlBsYW50cyBvZiB0aGUgV29ybGQgT25saW5lPC9lbT4sIDxlbT5BbGhhZ2kgbWF1cm9ydW08L2VtPiBNZWRpay4sIElQTkk0NzM0NzMtMSwgZSA8ZW0+QWxoYWdpIHBzZXVkYWxoYWdpPC9lbT4gKHRheG9uIGRpc3RpbnRvKS48L2xpPjxsaT5KLkEuIER1a2UgKDIwMDgpLCA8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiwgwqtDYW1lbCdzIFRob3JuwrssIHBwLiAxM+KAkzE1LjwvbGk+PGxpPkFidSBEaGFiaSBEZXBhcnRtZW50IG9mIEhlYWx0aCwgPGVtPkVuY3ljbG9wZWRpYSBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIFVBRTwvZW0+LCBBbGhhZ2kgbWF1cm9ydW0uPC9saT48bGk+wqtBIFN5c3RlbWF0aWMgYW5kIE1lY2hhbmlzdGljIFJldmlldyBvbiB0aGUgUGh5dG9waGFybWFjb2xvZ2ljYWwgUHJvcGVydGllcyBvZiBBbGhhZ2kgU3BlY2llc8K7ICgyMDE3KSwgUE1JRDI4NDQ2ODI2LjwvbGk+PGxpPsKrTWFubmFzLCB1bmlxdWUgcHJvZHVjdHMgb2YgYSBkeW5hbWljIGluc2VjdC1wbGFudCBpbnRlcmFjdGlvbsK7ICgyMDIzKSwgcmV2aXNpb25lIHN1bGxlIG1lbGF0ZSBlZCBlc3N1ZGF0aS48L2xpPjxsaT5BLk8uIFNoZW1lc2ggKDIwMjEpLCDCq0hlIHNhaWQgdGhhdCB0aGUgbWFubmEgaXMgdGhhdCBjYWxsZWQgdGFyYW5qZWJpbsK7LCBET0kxMC40MTAyL2h0cy52NzdpNC42MzQyLjwvbGk+PGxpPlVuaXRlZCBCaWJsZSBTb2NpZXRpZXMsIDxlbT5UcmFuc2xhdGlvbiBDb21tZW50YXJ5IG9uIEJhcnVjaCAxOjEwPC9lbT4sIGNyaXRpY2EgdGVzdHVhbGUuPC9saT48L3VsPg==",
+    "excerpt_text": "Spina di cammello: usi tradizionali, manna persiana da pianta e insetti, flavonoidi, studi preclinici e cautele su efficacia e sicurezza.",
+    "status": "publish",
+    "modified_gmt": "2026-11-23 20:53:06",
+    "url": "https://piantedellabibbia.altervista.org/usi-medicinali/alhagi-maurorum-etnobotanica-taranjebin-e-sicurezza/",
+    "meta": {
+      "pdb_plant_id": "4568",
+      "pdb_part": "Rami, foglie, radici e prodotto dolce taranjebin; prodotti diversi con identificazioni e composizioni non sovrapponibili.",
+      "pdb_tradition": "Duke2008 pp13–15 descrive impieghi popolari di Alhagi maurorum, soprattutto per vie urinarie, digestione e come prodotto dolce; non terapie bibliche dimostrate.",
+      "pdb_preparation_historical": "Preparazioni tradizionali di radici/parti aeree e raccolta di taranjebin; nessuna ricetta, concentrazione o dose suggerita.",
+      "pdb_historical_claim": "Usi storici diuretici, lassativi, espettoranti e per disurìa; livello di prova prevalentemente etnobotanico e sperimentale.",
+      "pdb_reported_activity": "Flavonoidi, fenoli, glicosidi; risultati antinfiammatori, diuretici e antimicrobici per estratti in vitro o animali non equivalgono a validazione clinica.",
+      "pdb_reported_indication": "Non dimostrate indicazioni cliniche standardizzate per prodotto Alhagi maurorum.",
+      "pdb_duke_score_original": "",
+      "pdb_evidence_level": "",
+      "pdb_evidence_summary": "Duke2008 Camel's Thorn pp13–15; Abu Dhabi DOH botanica e farmacognosia; revisione 2017 PMID28446826 dei vari Alhagi; review manna-insetto 2023; studio storico-filologico Shemesh2021.",
+      "pdb_compounds": "Flavonoidi, fenoli, glicosidi, tannini, terpenoidi e frazioni zuccherine del taranjebin; distinguere componenti di estratti vegetali da melata prodotta da insetti.",
+      "pdb_side_effects": "Dati clinici su sicurezza e uso prolungato non sufficienti; contaminazioni e variabilità delle identificazioni botaniche possibili.",
+      "pdb_contraindications": "Non sostituire terapia medica per calcolosi, infezioni o ostruzioni urinarie; prudenza per gravidanza, allattamento, bambini e pazienti fragili.",
+      "pdb_interactions": "Non documentate adeguatamente interazioni cliniche specie-specifiche; potenziale interferenza con trattamenti per equilibrio idrico e renale da valutare.",
+      "pdb_last_science_review": "2026-11-23",
+      "pdb_editorial_status": "revisionata"
+    }
+  },
+  "sources": [
+    {
+      "id": 4570,
+      "type": "pdb_source",
+      "title": "Kew POWO — Alhagi maurorum Medik., IPNI 473473-1",
+      "body_text": "Kew POWO: nome accettato Alhagi maurorum Medik., pubblicato nel 1787 2:398; native range SE European Russia–Xinjiang e India settentrionale, comprende Libano–Siria, Palestina e Cipro; sinonimia omotipica Hedysarum alhagi L. e due varietà accettate maurorum e turcorum.",
+      "body_html_base64": "PHA+S2V3IFBPV086IG5vbWUgYWNjZXR0YXRvIEFsaGFnaSBtYXVyb3J1bSBNZWRpay4sIHB1YmJsaWNhdG8gbmVsIDE3ODcgMjozOTg7IG5hdGl2ZSByYW5nZSBTRSBFdXJvcGVhbiBSdXNzaWHigJNYaW5qaWFuZyBlIEluZGlhIHNldHRlbnRyaW9uYWxlLCBjb21wcmVuZGUgTGliYW5v4oCTU2lyaWEsIFBhbGVzdGluYSBlIENpcHJvOyBzaW5vbmltaWEgb21vdGlwaWNhIEhlZHlzYXJ1bSBhbGhhZ2kgTC4gZSBkdWUgdmFyaWV0w6AgYWNjZXR0YXRlIG1hdXJvcnVtIGUgdHVyY29ydW0uPC9wPg==",
+      "excerpt_text": "",
+      "status": "publish",
+      "modified_gmt": "2026-11-23 20:52:50",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/kew-powo-alhagi-maurorum-medik-ipni-473473-1/",
+      "meta": {
+        "pdb_authors": "Royal Botanic Gardens, Kew",
+        "pdb_title_full": "Plants of the World Online — Alhagi maurorum Medik.",
+        "pdb_year": 0,
+        "pdb_source_type": "database",
+        "pdb_publisher": "",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "",
+        "pdb_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:473473-1",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": ""
+      }
+    },
+    {
+      "id": 4574,
+      "type": "pdb_source",
+      "title": "Duke 2008 — Camel&#8217;s Thorn, Alhagi maurorum pp.13–15",
+      "body_text": "James A. Duke, Duke's Handbook of Medicinal Plants of the Bible, 2008, Camel's Thorn Alhagi maurorum Medik., pp13–15. Riprende Baruc1:10 nella versione KJV che usa manna, documenta nomi popolari, attività e usi etnobotanici; non considera la possibile derivazione manna/manaa da minḥāh. Gli elenchi non dimostrano efficacia clinica, e il passo non identifica la specie.",
+      "body_html_base64": "PHA+SmFtZXMgQS4gRHVrZSwgRHVrZSdzIEhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlLCAyMDA4LCBDYW1lbCdzIFRob3JuIEFsaGFnaSBtYXVyb3J1bSBNZWRpay4sIHBwMTPigJMxNS4gUmlwcmVuZGUgQmFydWMxOjEwIG5lbGxhIHZlcnNpb25lIEtKViBjaGUgdXNhIG1hbm5hLCBkb2N1bWVudGEgbm9taSBwb3BvbGFyaSwgYXR0aXZpdMOgIGUgdXNpIGV0bm9ib3RhbmljaTsgbm9uIGNvbnNpZGVyYSBsYSBwb3NzaWJpbGUgZGVyaXZhemlvbmUgbWFubmEvbWFuYWEgZGEgbWlu4bilxIFoLiBHbGkgZWxlbmNoaSBub24gZGltb3N0cmFubyBlZmZpY2FjaWEgY2xpbmljYSwgZSBpbCBwYXNzbyBub24gaWRlbnRpZmljYSBsYSBzcGVjaWUuPC9wPg==",
+      "excerpt_text": "",
+      "status": "publish",
+      "modified_gmt": "2026-11-23 20:52:56",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/duke-2008-camels-thorn-alhagi-maurorum-pp-13-15/",
+      "meta": {
+        "pdb_authors": "James A. Duke",
+        "pdb_title_full": "Duke's Handbook of Medicinal Plants of the Bible — Camel's Thorn",
+        "pdb_year": "2008",
+        "pdb_source_type": "monografia",
+        "pdb_publisher": "",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "",
+        "pdb_url": "",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": ""
+      }
+    },
+    {
+      "id": 4576,
+      "type": "pdb_source",
+      "title": "Abu Dhabi DOH — Alhagi maurorum, farmacognosia e usi regionali",
+      "body_text": "Abu Dhabi Department of Health, Encyclopedia of Medicinal Plants of UAE: Alhagi maurorum, subarbusto spinoso 60(-100)cm, foglie semplici fino a 2cm, fiori papilionacei rosso-purpura, baccelli 1–3cm con strozzature e semi lisci; anatomia di foglie e fusti, usi tradizionali locali. Non studi clinici.",
+      "body_html_base64": "PHA+QWJ1IERoYWJpIERlcGFydG1lbnQgb2YgSGVhbHRoLCBFbmN5Y2xvcGVkaWEgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiBVQUU6IEFsaGFnaSBtYXVyb3J1bSwgc3ViYXJidXN0byBzcGlub3NvIDYwKC0xMDApY20sIGZvZ2xpZSBzZW1wbGljaSBmaW5vIGEgMmNtLCBmaW9yaSBwYXBpbGlvbmFjZWkgcm9zc28tcHVycHVyYSwgYmFjY2VsbGkgMeKAkzNjbSBjb24gc3Ryb3p6YXR1cmUgZSBzZW1pIGxpc2NpOyBhbmF0b21pYSBkaSBmb2dsaWUgZSBmdXN0aSwgdXNpIHRyYWRpemlvbmFsaSBsb2NhbGkuIE5vbiBzdHVkaSBjbGluaWNpLjwvcD4=",
+      "excerpt_text": "",
+      "status": "publish",
+      "modified_gmt": "2026-11-23 20:52:59",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/abu-dhabi-doh-alhagi-maurorum-farmacognosia-e-usi-regionali/",
+      "meta": {
+        "pdb_authors": "Abu Dhabi Department of Health",
+        "pdb_title_full": "Encyclopedia of Medicinal Plants of UAE — Alhagi maurorum",
+        "pdb_year": 0,
+        "pdb_source_type": "database",
+        "pdb_publisher": "",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "",
+        "pdb_url": "https://www.medicinalplants.doh.gov.ae/Encyclopedia-of-medicine-plant-of-UAE/Alhagi-maurorum",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": ""
+      }
+    },
+    {
+      "id": 4577,
+      "type": "pdb_source",
+      "title": "Shemesh 2021 — Ibn Ezra e la manna taranjebin",
+      "body_text": "A.O. Shemesh, 2021, He said that the manna is that called taranjebin: Ibn Ezra against Hiwi al-Balkhi's interpretation of the biblical story of the manna, HTS Teologiese Studies 77(4), DOI10.4102/hts.v77i4.6342. Differenze fra racconto Esodo16 e prodotto stagionale prodotto dall'interazione di Alhagi e insetti; dibattito medievale, limiti del confronto geografico e cronologico.",
+      "body_html_base64": "PHA+QS5PLiBTaGVtZXNoLCAyMDIxLCBIZSBzYWlkIHRoYXQgdGhlIG1hbm5hIGlzIHRoYXQgY2FsbGVkIHRhcmFuamViaW46IElibiBFenJhIGFnYWluc3QgSGl3aSBhbC1CYWxraGkncyBpbnRlcnByZXRhdGlvbiBvZiB0aGUgYmlibGljYWwgc3Rvcnkgb2YgdGhlIG1hbm5hLCBIVFMgVGVvbG9naWVzZSBTdHVkaWVzIDc3KDQpLCBET0kxMC40MTAyL2h0cy52NzdpNC42MzQyLiBEaWZmZXJlbnplIGZyYSByYWNjb250byBFc29kbzE2IGUgcHJvZG90dG8gc3RhZ2lvbmFsZSBwcm9kb3R0byBkYWxsJ2ludGVyYXppb25lIGRpIEFsaGFnaSBlIGluc2V0dGk7IGRpYmF0dGl0byBtZWRpZXZhbGUsIGxpbWl0aSBkZWwgY29uZnJvbnRvIGdlb2dyYWZpY28gZSBjcm9ub2xvZ2ljby48L3A+",
+      "excerpt_text": "",
+      "status": "publish",
+      "modified_gmt": "2026-11-23 20:53:00",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/shemesh-2021-ibn-ezra-e-la-manna-taranjebin/",
+      "meta": {
+        "pdb_authors": "Abraham O. Shemesh",
+        "pdb_title_full": "He said that the manna is that called taranjebin",
+        "pdb_year": "2021",
+        "pdb_source_type": "articolo",
+        "pdb_publisher": "",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "",
+        "pdb_url": "https://doi.org/10.4102/hts.v77i4.6342",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": ""
+      }
+    },
+    {
+      "id": 4579,
+      "type": "pdb_source",
+      "title": "Review 2017 — Phytopharmacological Properties of Alhagi Species",
+      "body_text": "A Systematic and Mechanistic Review on the Phytopharmacological Properties of Alhagi Species, 2017, PMID28446826, confronta studi fitochimici e preclinici di Alhagi maurorum, camelorum, persarum, pseudalhagi e kirgisorum. Risultati eterogenei, ulteriori studi necessari su qualità, sicurezza e conferma clinica.",
+      "body_html_base64": "PHA+QSBTeXN0ZW1hdGljIGFuZCBNZWNoYW5pc3RpYyBSZXZpZXcgb24gdGhlIFBoeXRvcGhhcm1hY29sb2dpY2FsIFByb3BlcnRpZXMgb2YgQWxoYWdpIFNwZWNpZXMsIDIwMTcsIFBNSUQyODQ0NjgyNiwgY29uZnJvbnRhIHN0dWRpIGZpdG9jaGltaWNpIGUgcHJlY2xpbmljaSBkaSBBbGhhZ2kgbWF1cm9ydW0sIGNhbWVsb3J1bSwgcGVyc2FydW0sIHBzZXVkYWxoYWdpIGUga2lyZ2lzb3J1bS4gUmlzdWx0YXRpIGV0ZXJvZ2VuZWksIHVsdGVyaW9yaSBzdHVkaSBuZWNlc3Nhcmkgc3UgcXVhbGl0w6AsIHNpY3VyZXp6YSBlIGNvbmZlcm1hIGNsaW5pY2EuPC9wPg==",
+      "excerpt_text": "",
+      "status": "publish",
+      "modified_gmt": "2026-11-23 20:53:02",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/review-2017-phytopharmacological-properties-of-alhagi-species/",
+      "meta": {
+        "pdb_authors": "Autori della revisione 2017",
+        "pdb_title_full": "A Systematic and Mechanistic Review on the Phytopharmacological Properties of Alhagi Species",
+        "pdb_year": "2017",
+        "pdb_source_type": "articolo",
+        "pdb_publisher": "",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "",
+        "pdb_url": "https://pubmed.ncbi.nlm.nih.gov/28446826/",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": ""
+      }
+    },
+    {
+      "id": 4580,
+      "type": "pdb_source",
+      "title": "Review 2023 — Mannas: interazione pianta-insetti",
+      "body_text": "Mannas, unique products of a dynamic insect-plant interaction: Biodiversity, conservation and ethnopharmacological considerations (2023), review disponibile su PubMed Central, PMCID PMC10703725. Esamina prodotti detti manna, insetti produttori di melata e specie ospiti incluse Alhagi e Tamarix; non equivale alla prova del racconto biblico di Esodo.",
+      "body_html_base64": "PHA+TWFubmFzLCB1bmlxdWUgcHJvZHVjdHMgb2YgYSBkeW5hbWljIGluc2VjdC1wbGFudCBpbnRlcmFjdGlvbjogQmlvZGl2ZXJzaXR5LCBjb25zZXJ2YXRpb24gYW5kIGV0aG5vcGhhcm1hY29sb2dpY2FsIGNvbnNpZGVyYXRpb25zICgyMDIzKSwgcmV2aWV3IGRpc3BvbmliaWxlIHN1IFB1Yk1lZCBDZW50cmFsLCBQTUNJRCBQTUMxMDcwMzcyNS4gRXNhbWluYSBwcm9kb3R0aSBkZXR0aSBtYW5uYSwgaW5zZXR0aSBwcm9kdXR0b3JpIGRpIG1lbGF0YSBlIHNwZWNpZSBvc3BpdGkgaW5jbHVzZSBBbGhhZ2kgZSBUYW1hcml4OyBub24gZXF1aXZhbGUgYWxsYSBwcm92YSBkZWwgcmFjY29udG8gYmlibGljbyBkaSBFc29kby48L3A+",
+      "excerpt_text": "",
+      "status": "publish",
+      "modified_gmt": "2026-11-23 20:53:03",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/review-2023-mannas-interazione-pianta-insetti/",
+      "meta": {
+        "pdb_authors": "Autori della rassegna 2023",
+        "pdb_title_full": "Mannas, unique products of a dynamic insect-plant interaction",
+        "pdb_year": "2023",
+        "pdb_source_type": "articolo",
+        "pdb_publisher": "",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "",
+        "pdb_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10703725/",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": ""
+      }
+    }
+  ]
+}
