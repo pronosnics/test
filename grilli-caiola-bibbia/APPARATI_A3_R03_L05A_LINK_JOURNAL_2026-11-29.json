@@ -1,0 +1,123 @@
+{
+  "lot": "A.3-R03-L05A",
+  "publish_journal_sha": "6ad155281e3b6ffa5afa792525ee8cd7261446f1",
+  "results": [
+    {
+      "object_id": 928,
+      "source_id": 8839,
+      "ok": true,
+      "write": {
+        "success": true,
+        "data": {
+          "saved": true,
+          "kind": "source_citations",
+          "id": 6385
+        }
+      },
+      "after": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "519",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "928",
+            "page_start": "87",
+            "page_end": "88",
+            "locator": "Duke 2008 Purple Star Thistle, Activities, Indications, Dosages, Downsides",
+            "claim_summary": "Usi folklorici, cautele in gravidanza e diabete; specie distinte per equini.",
+            "checked_at": "2026-11-18 15:17:17"
+          },
+          {
+            "id": "6385",
+            "source_id": "8839",
+            "object_type": "pdb_medicine",
+            "object_id": "928",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Chang et al. 2012, pp.398–402; PMID 21527781",
+            "claim_summary": "Studio neuropatologico equino riferito a C. solstitialis e A. repens; non dimostra causalità per C. calcitrapa né sicurezza di quest'ultima.",
+            "checked_at": "2026-11-29 09:17:56"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "added": [
+        {
+          "id": "6385",
+          "source_id": "8839",
+          "object_type": "pdb_medicine",
+          "object_id": "928",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Chang et al. 2012, pp.398–402; PMID 21527781",
+          "claim_summary": "Studio neuropatologico equino riferito a C. solstitialis e A. repens; non dimostra causalità per C. calcitrapa né sicurezza di quest'ultima.",
+          "checked_at": "2026-11-29 09:17:56"
+        }
+      ]
+    },
+    {
+      "object_id": 1728,
+      "source_id": 8841,
+      "ok": true,
+      "write": {
+        "success": true,
+        "data": {
+          "saved": true,
+          "kind": "source_citations",
+          "id": 6386
+        }
+      },
+      "after": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "965",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1728",
+            "page_start": "178",
+            "page_end": "181",
+            "locator": "Russian Olive, Traditional Uses",
+            "claim_summary": "Usi etnobotanici riportati storicamente, non convalida clinica.",
+            "checked_at": "2026-11-20 01:36:50"
+          },
+          {
+            "id": "6386",
+            "source_id": "8841",
+            "object_type": "pdb_medicine",
+            "object_id": "1728",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Panahi et al. 2016, pp.203–210; PMID 27330526; Methods/Results/Discussion",
+            "claim_summary": "Studio pilota randomizzato con controllo attivo, 99 assegnati, 97 completanti, sette settimane; estratto specifico, risultati sintomatici, non prova di equivalenza clinica o efficacia di tutti i preparati.",
+            "checked_at": "2026-11-29 09:18:03"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "added": [
+        {
+          "id": "6386",
+          "source_id": "8841",
+          "object_type": "pdb_medicine",
+          "object_id": "1728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Panahi et al. 2016, pp.203–210; PMID 27330526; Methods/Results/Discussion",
+          "claim_summary": "Studio pilota randomizzato con controllo attivo, 99 assegnati, 97 completanti, sette settimane; estratto specifico, risultati sintomatici, non prova di equivalenza clinica o efficacia di tutti i preparati.",
+          "checked_at": "2026-11-29 09:18:03"
+        }
+      ]
+    }
+  ],
+  "verified": true
+}
