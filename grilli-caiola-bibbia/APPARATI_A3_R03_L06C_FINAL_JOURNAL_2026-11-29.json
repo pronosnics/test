@@ -1,0 +1,403 @@
+{
+  "lot": "A.3-R03-L06C",
+  "verified": true,
+  "snapshot_sha": "9d0f699e0dc7df7194ceb10f99bd327c117bf2be",
+  "preview_sha": "f02f6f01295dc9f283e398c75aee3e06bfc4cfb5",
+  "source_journal_sha": "f2bb84c7afc8910c90bfb2c11818813eaf1092ff",
+  "journal": {
+    "journal": {
+      "status": "applied",
+      "plan": {
+        "id": "7f755b16-e2d8-4022-9cdb-8ac45c77a479",
+        "status": "pending",
+        "created": "2026-11-29 09:44:22",
+        "reason": "A.3-R03-L06C: stessa pubblicazione Sherwin 2003 DOI10.1163/156853303770558194; fonte #5170 integrata sul tema pioggia e ambiente p524, riallineare esclusivamente relazione #3088 da #4061 a #5170 senza alterare claim e locator. Conservare entrambi i post, URL, SEO, tre citazioni precedenti e identificazione #531 controversa. Snapshot 9d0f699e0dc7df7194ceb10f99bd327c117bf2be.",
+        "operations": [
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3088",
+              "source_id": "4061",
+              "object_type": "pdb_plant",
+              "object_id": "3984",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Sherwin 2003 pp514–529, pioggia Isaia44:14",
+              "claim_summary": "Lettura di gešem come pioggia con impatto contestuale; alternativa a Zohary.",
+              "checked_at": "2026-11-23 12:33:59"
+            },
+            "after": {
+              "id": "3088",
+              "source_id": "5170",
+              "object_type": "pdb_plant",
+              "object_id": "3984",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Sherwin 2003 pp514–529, pioggia Isaia44:14",
+              "claim_summary": "Lettura di gešem come pioggia con impatto contestuale; alternativa a Zohary.",
+              "checked_at": "2026-11-23 12:33:59"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "44d9a73278ba2301f9b6da404be077f692ce4bf7305695ef1e466a388d2e3126",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          }
+        ]
+      },
+      "approved_by": 1,
+      "approved_at": "2026-11-29 09:50:46",
+      "completed_at": "2026-11-29 09:50:46"
+    }
+  },
+  "plant_relations": {
+    "kind": "source_citations",
+    "total": 22,
+    "items": [
+      {
+        "id": "3080",
+        "source_id": "4053",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Kew POWO 2026, U. minor subsp. canescens accepted, U. canescens invalido",
+        "claim_summary": "Tassonomia validata, areale moderno; non prova lessicale.",
+        "checked_at": "2026-11-23 12:33:48"
+      },
+      {
+        "id": "3081",
+        "source_id": "4054",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Bartolucci e Galasso 2019 p138, validazione sottospecie",
+        "claim_summary": "Validazione nomenclaturale e tipo, senza identificazione scritturale.",
+        "checked_at": "2026-11-23 12:33:49"
+      },
+      {
+        "id": "3082",
+        "source_id": "4055",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Zohary 1982 p128, PDF p129, gešem vs nešem",
+        "claim_summary": "Emendamento ipotetico in Isaia 44:14 e olmo ripario.",
+        "checked_at": "2026-11-23 12:33:51"
+      },
+      {
+        "id": "3083",
+        "source_id": "4056",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Duke 2008 pp478–479, PDF pp504–505",
+        "claim_summary": "Riprende Zohary e riconosce carenza di dati medicinali specie-specifici.",
+        "checked_at": "2026-11-23 12:33:52"
+      },
+      {
+        "id": "3084",
+        "source_id": "4057",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Post 1896 pp728–729, PDF pp738–739",
+        "claim_summary": "Ulmus campestris senso storico, non prova di sottospecie.",
+        "checked_at": "2026-11-23 12:33:54"
+      },
+      {
+        "id": "3085",
+        "source_id": "4058",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Tristram 1867 p350, PDF p362",
+        "claim_summary": "Osea 4:13 tradotto elm, autore preferisce terebinto.",
+        "checked_at": "2026-11-23 12:33:55"
+      },
+      {
+        "id": "3086",
+        "source_id": "4059",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Moldenke 1952 pp175,179, PDF pp171,175",
+        "claim_summary": "Rigetta Ulmus campestris per Osea e tidhar; distinguere da gešem.",
+        "checked_at": "2026-11-23 12:33:56"
+      },
+      {
+        "id": "3087",
+        "source_id": "4060",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Balfour 1857 pp37–38, PDF pp65–66",
+        "claim_summary": "ʾēlāh dell'Osea: traduzioni variabili, preferenza per terebinto.",
+        "checked_at": "2026-11-23 12:33:58"
+      },
+      {
+        "id": "3088",
+        "source_id": "5170",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Sherwin 2003 pp514–529, pioggia Isaia44:14",
+        "claim_summary": "Lettura di gešem come pioggia con impatto contestuale; alternativa a Zohary.",
+        "checked_at": "2026-11-29 10:50:46"
+      },
+      {
+        "id": "5935",
+        "source_id": "775",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Grilli Caiola et al. 2013, p.126, fig.78",
+        "claim_summary": "Descrizione foglie, pubescenza, fiori e samare; Isaia 41:19, tutore della vite, nome storico.",
+        "checked_at": "2026-11-27 10:17:46"
+      },
+      {
+        "id": "5936",
+        "source_id": "4104",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "BDB H8410, Isaia 41:19 e 60:13",
+        "claim_summary": "Tidhār, possibile olmo, alternative platano e pino; non determinazione della sottospecie.",
+        "checked_at": "2026-11-27 10:17:48"
+      },
+      {
+        "id": "5937",
+        "source_id": "7961",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Iamonico e Capotorti 2025, Results and Discussion: Ulmus minor, p.1215",
+        "claim_summary": "Neotipo di U. minor subsp. minor; validazione canescens del 2019 confermata.",
+        "checked_at": "2026-11-27 10:20:01"
+      },
+      {
+        "id": "5938",
+        "source_id": "7962",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Scialabba et al. 1997, pp.493–495, metodi, tab.1, discussione",
+        "claim_summary": "Forme intermedie siciliane studiate morfologicamente; caratteri del taxon canescens ricavati da illustrazioni di Melville.",
+        "checked_at": "2026-11-27 10:20:09"
+      },
+      {
+        "id": "5939",
+        "source_id": "7963",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Zebec et al. 2016, pp.54,57–58, figg.1 e 3, tab.5",
+        "claim_summary": "96 individui, cinque popolazioni, cinque SSR; differenziazione geografica nel complesso U. minor, non prova tassonomica specifica.",
+        "checked_at": "2026-11-27 10:20:16"
+      },
+      {
+        "id": "5940",
+        "source_id": "7968",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Abstract, §3.1–3.3, discussione",
+        "claim_summary": "13 popolamenti Ebro; stress idrico, grafiosi e crescita, confronto U. minor non sottospecie-specifico.",
+        "checked_at": "2026-11-27 10:22:18"
+      },
+      {
+        "id": "5941",
+        "source_id": "7970",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Abstract, §2.1, §4.1–4.3",
+        "claim_summary": "Clone V-AD2; genoma annotato e geni candidati alla resistenza, nessuna dimostrazione per canescens.",
+        "checked_at": "2026-11-27 10:22:27"
+      },
+      {
+        "id": "5942",
+        "source_id": "4100",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Zohary 1982 p.112 (PDF113)",
+        "claim_summary": "Tidhār attribuito a Viburnum tinus, distinto dalla congettura sull'olmo p.128.",
+        "checked_at": "2026-11-27 10:26:11"
+      },
+      {
+        "id": "5943",
+        "source_id": "4102",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Moldenke 1952 pp.174–175 (PDF170–171)",
+        "claim_summary": "Critica della proposta di Tristram per tidhār; pluralità di traduzioni.",
+        "checked_at": "2026-11-27 10:26:12"
+      },
+      {
+        "id": "5944",
+        "source_id": "2069",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Dafni e Böck 2019 pp.1–2",
+        "claim_summary": "Metodo critico di identificazione e distinzione delle evidenze medicinali; non prova specifica per canescens.",
+        "checked_at": "2026-11-27 10:26:13"
+      },
+      {
+        "id": "5945",
+        "source_id": "7978",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "p. 140, voce Ulmus canescens; metodi p. 86",
+        "claim_summary": "Indagine etnobotanica basata su testimonianze locali. Alla p. 140, la voce Ulmus canescens Melville registra nel Messinese la corteccia dei rami per impieghi popolari reumatici e cutanei. Gli autori dichiarano il deposito degli exsiccata presso l'erbario di Catania; il singolo voucher non è identificato nella voce. Non sono studi di efficacia clinica.",
+        "checked_at": "2026-11-27 10:42:36"
+      },
+      {
+        "id": "5946",
+        "source_id": "7980",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Materiali e metodi, p. 28; voce Ulmus canescens",
+        "claim_summary": "Indagine mediante interviste rurali, identificazione con chiavi floristiche e confronto con erbari; una parte dei reperti è depositata presso PAL. La voce Ulmus canescens registra usi tradizionali cutanei e veterinari della corteccia, senza validazione farmacologica. Il numero di voucher specifico non è riportato nella voce.",
+        "checked_at": "2026-11-27 10:42:46"
+      },
+      {
+        "id": "5947",
+        "source_id": "7982",
+        "object_type": "pdb_plant",
+        "object_id": "3984",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Tab. 1, p. 1032; risultati e conclusioni, pp. 1033–1040",
+        "claim_summary": "Materiale denominato U. canescens raccolto a Yumurtalık, Adana, il 9 aprile 2021; voucher HUEF 21008 e AEF 30930. Osservati cristalli a drusa nel mesofillo, cristalli nel midollo dei rametti e particolari caratteri del picciolo. Gli autori non individuano caratteri anatomici costanti sufficienti per distinguere tutti i taxa. Studio anatomico, non clinico.",
+        "checked_at": "2026-11-27 10:42:56"
+      }
+    ],
+    "next_after_id": null,
+    "possible_duplicates": [],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "incoming": [
+    {
+      "kind": "source_citations",
+      "total": 4,
+      "items": [
+        {
+          "id": "3088",
+          "source_id": "5170",
+          "object_type": "pdb_plant",
+          "object_id": "3984",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Sherwin 2003 pp514–529, pioggia Isaia44:14",
+          "claim_summary": "Lettura di gešem come pioggia con impatto contestuale; alternativa a Zohary.",
+          "checked_at": "2026-11-29 10:50:46"
+        },
+        {
+          "id": "4090",
+          "source_id": "5170",
+          "object_type": "pdb_plant",
+          "object_id": "1949",
+          "page_start": "514",
+          "page_end": "529",
+          "locator": "Sherwin 2003 pp.514–529",
+          "claim_summary": "Critica filologica del nome ʾōren di Isaia 44:14",
+          "checked_at": "2026-11-24 14:55:07"
+        },
+        {
+          "id": "4263",
+          "source_id": "5170",
+          "object_type": "pdb_term",
+          "object_id": "5476",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Sherwin, «In Search of Trees: Isaiah XLIV 14 and Its Implications», Vetus Testamentum 53(4) (2003), pp.514–529",
+          "claim_summary": "Isaia 44:14 presenta un termine arboreo ʾōren la cui lettura e identificazione tassonomica sono contese; la proposta dell'alloro non è confermata in modo esclusivo.",
+          "checked_at": "2026-11-24 20:27:17"
+        },
+        {
+          "id": "4264",
+          "source_id": "5170",
+          "object_type": "pdb_quote",
+          "object_id": "1562",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Sherwin (2003), In Search of Trees: Isaiah XLIV 14, pp.514–529; Zohary (1982), p.120; Dafni e Böck (2019)",
+          "claim_summary": "L'ebraico ʾōren di Isaia 44:14 è stato attribuito da Zohary a Laurus nobilis ma è oggetto di contestazione filologica e di alternative botaniche.",
+          "checked_at": "2026-11-24 20:27:18"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 0,
+      "items": [],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "identifications",
+      "total": 1,
+      "items": [
+        {
+          "id": "531",
+          "quote_id": "1562",
+          "term_id": "5476",
+          "plant_id": "1949",
+          "status": "controversa",
+          "explanation": "In Isaia 44:14 il termine ebraico אֹרֶן (ʾōren, H766) è stato associato da Zohary (1982, p.120) a Laurus nobilis L. tramite confronti di nomi semitici. L'identificazione è contestata da Sherwin (2003, pp.514–529), dalla revisione Dafni e Böck (2019), e da altre proposte tra cui conifere come Pinus halepensis. La specie Laurus nobilis è accettata botanicamente da Kew, ma il versetto non permette di identificare il legname con certezza; relazione esclusivamente CONTROVERSA.",
+          "source_id": "5170",
+          "source_locator": "Zohary, Plants of the Bible (1982), p.120; Sherwin, «In Search of Trees», Vetus Testamentum 53(4) (2003), pp.514–529; Da",
+          "reviewed_at": "2026-11-24 20:27:22"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "identifications",
+      "total": 0,
+      "items": [],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  ],
+  "plant_unchanged": true,
+  "sources_unchanged": true,
+  "seo_unchanged": true
+}
