@@ -1,0 +1,315 @@
+{
+  "lot": "A.3-R02-L02",
+  "snapshot_sha": "c9da314091b9a7bad936c2575303a2f4289a6e6c",
+  "method": "Rilettura cumulativa post-scrittura; tutti cinque ack e readback individuali positivi. Scritture in gruppi 3+2 per limite chiamate. Timestamp invariati.",
+  "journal": [
+    {
+      "m": 1425,
+      "p": 1420,
+      "result": "VERIFIED",
+      "after": {
+        "id": 1425,
+        "type": "pdb_medicine",
+        "title": "Croco invernale — Crocus hyemalis: botanica e limiti delle prove medicinali",
+        "body_text": "La specie Crocus hyemalis Boiss. &amp; C.I.Blanche è un croco spontaneo dell'area Libano–Israele. Nei libri guida usati dall'Atlante, Moldenke (1952) la cita soltanto nel gruppo poetico dei crochi di Cantico6:4 (voci81–84 pp86–87), mentre Duke (2008) inizia a p.143 una monografia «Saffron» sul diverso taxon Crocus sativus. Non è documentata in questa verifica alcuna monografia clinica specifica di C. hyemalis. Non è corretto attribuirle le attività farmacologiche, i costituenti o i dosaggi medicinali dello zafferano commerciale, né indicarla come fonte della spezia in cucina. Attenzione anche alle somiglianze con geofite chiamate impropriamente «croco», incluse le tossiche Colchicum: non fornire ricette, preparazioni di cormi o stigmi, dosi o istruzioni di raccolta.",
+        "body_html_base64": "PHA+TGEgc3BlY2llIDxzdHJvbmc+PGVtPkNyb2N1cyBoeWVtYWxpczwvZW0+IEJvaXNzLiAmYW1wOyBDLkkuQmxhbmNoZTwvc3Ryb25nPiDDqCB1biBjcm9jbyBzcG9udGFuZW8gZGVsbCdhcmVhIExpYmFub+KAk0lzcmFlbGUuIE5laSBsaWJyaSBndWlkYSB1c2F0aSBkYWxsJ0F0bGFudGUsIE1vbGRlbmtlICgxOTUyKSBsYSBjaXRhIHNvbHRhbnRvIG5lbCBncnVwcG8gcG9ldGljbyBkZWkgY3JvY2hpIGRpIENhbnRpY282OjQgKHZvY2k4MeKAkzg0IHBwODbigJM4NyksIG1lbnRyZSBEdWtlICgyMDA4KSBpbml6aWEgYSBwLjE0MyB1bmEgbW9ub2dyYWZpYSDCq1NhZmZyb27CuyBzdWwgZGl2ZXJzbyB0YXhvbiA8ZW0+Q3JvY3VzIHNhdGl2dXM8L2VtPi4gPHN0cm9uZz5Ob24gw6ggZG9jdW1lbnRhdGEgaW4gcXVlc3RhIHZlcmlmaWNhIGFsY3VuYSBtb25vZ3JhZmlhIGNsaW5pY2Egc3BlY2lmaWNhIGRpIDxlbT5DLiBoeWVtYWxpczwvZW0+PC9zdHJvbmc+LiBOb24gw6ggY29ycmV0dG8gYXR0cmlidWlybGUgbGUgYXR0aXZpdMOgIGZhcm1hY29sb2dpY2hlLCBpIGNvc3RpdHVlbnRpIG8gaSBkb3NhZ2dpIG1lZGljaW5hbGkgZGVsbG8gemFmZmVyYW5vIGNvbW1lcmNpYWxlLCBuw6kgaW5kaWNhcmxhIGNvbWUgZm9udGUgZGVsbGEgc3BlemlhIGluIGN1Y2luYS4gQXR0ZW56aW9uZSBhbmNoZSBhbGxlIHNvbWlnbGlhbnplIGNvbiBnZW9maXRlIGNoaWFtYXRlIGltcHJvcHJpYW1lbnRlIMKrY3JvY2/CuywgaW5jbHVzZSBsZSB0b3NzaWNoZSA8ZW0+Q29sY2hpY3VtPC9lbT46IG5vbiBmb3JuaXJlIHJpY2V0dGUsIHByZXBhcmF6aW9uaSBkaSBjb3JtaSBvIHN0aWdtaSwgZG9zaSBvIGlzdHJ1emlvbmkgZGkgcmFjY29sdGEuPC9wPg==",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-19 11:43:02",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/croco-invernale-crocus-hyemalis-botanica-e-limiti-delle-prove-medicinali/",
+        "meta": {
+          "pdb_plant_id": "1420",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "850",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1425",
+            "page_start": "143",
+            "page_end": "143",
+            "locator": "Duke Saffron p143 C sativus, no monograph Crocus hyemalis",
+            "claim_summary": "Medicinal claims not transferable across taxa.",
+            "checked_at": "2026-11-19 12:44:03"
+          },
+          {
+            "id": "851",
+            "source_id": "1422",
+            "object_type": "pdb_medicine",
+            "object_id": "1425",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew accepted Crocus hyemalis distinct from C damascenus and C sativus",
+            "claim_summary": "Do not confuse plants for culinary or medical uses.",
+            "checked_at": "2026-11-19 12:44:05"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      }
+    },
+    {
+      "m": 1472,
+      "p": 1469,
+      "result": "VERIFIED",
+      "after": {
+        "id": 1472,
+        "type": "pdb_medicine",
+        "title": "Melone — Cucumis melo: usi alimentari e medicinali storici in Duke",
+        "body_text": "Cucumis melo L. è principalmente una pianta alimentare. James A. Duke, Duke's Handbook of Medicinal Plants of the Bible (2008), monografia «Melon», pp. 148–151, registra l'uso alimentare del frutto maturo e dei semi (consumati freschi, tostati o trasformati), insieme a numerose pratiche di medicina tradizionale di area mediterranea e asiatica. Questi dati descrivono tradizioni e letteratura storica e non costituiscono un'indicazione di cura.Sezioni della monografia DukeNotes: numerose traduzioni di Numeri 11:5–6 e incertezza tra melone e anguria; Duke cita Zohary per il possibile collegamento dei «cetrioli» biblici a Cucumis melo. Common Names: numerosi nomi vernacolari, non specie diverse. Activities e Indications: un elenco bibliografico di attività e impieghi attribuiti al melone, senza dimostrazione clinica omogenea. Dosages: riferisce alimenti e pratiche etnobotaniche, da non assumere come dosi terapeutiche raccomandate. Extracts: confronta studi su estratti e componenti; non esiste una sezione autonoma «Downsides» nella voce.Frutto, semi e usi storiciLa monografia documenta frutti crudi, conservati o cotti; semi alimentari, tostati o frullati; olio ricavato dai semi e il termine storico charmagaz per miscele di semi commestibili. Riporta usi etnomedici ayurvedici, unani, indiani, algerini e levantini, con utilizzi tradizionali di polpa, semi, buccia e altri preparati. Si tratta di testimonianze culturali: non prova che un simile uso sia efficace, né sicuro per ogni persona.Ricerca sperimentale del 2004: cosa dimostra e cosa non dimostraDuke (p.151) cita Vouldoukis et al. (2004), ricerca su un estratto di Cucumis melo selezionato per attività enzimatica antiossidante e studiato in modelli sperimentali. Sono descritte modificazioni della produzione di anione superossido e di mediatori immunitari; compare anche la molecola alpha-spinasterol in relazione a dati preclinici in modelli animali. Non sono risultati sufficienti per concludere che il melone come alimento tratti malattie umane. La composizione chimica varia fra cultivar e preparazioni.SicurezzaIl melone normalmente destinato all'alimentazione si consuma come cibo, rispettando igiene, freschezza, conservazione e possibili allergie individuali. Non utilizzare estratti concentrati o semi come trattamenti medicinali senza un'indicazione sanitaria; non estrapolare dal libro di Duke posologie terapeutiche. Distinguere melone commestibile da Citrullus colocynthis (coloquintide), specie amara e tossica. Questa pagina è documentazione storico-scientifica e non una prescrizione.FonteJ. A. Duke (2008), Duke's Handbook of Medicinal Plants of the Bible, «Melon (Cucumis melo L.)», pp.148–151, figura 1.36 p.149, tutte le sezioni citate. Ricerca dello studio di Vouldoukis et al. (2004).",
+        "body_html_base64": "PHA+PHN0cm9uZz48ZW0+Q3VjdW1pcyBtZWxvPC9lbT4gTC48L3N0cm9uZz4gw6ggcHJpbmNpcGFsbWVudGUgdW5hIHBpYW50YSBhbGltZW50YXJlLiBKYW1lcyBBLiBEdWtlLCA8ZW0+RHVrZSdzIEhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDIwMDgpLCBtb25vZ3JhZmlhIMKrTWVsb27CuywgPHN0cm9uZz5wcC4gMTQ44oCTMTUxPC9zdHJvbmc+LCByZWdpc3RyYSBsJ3VzbyBhbGltZW50YXJlIGRlbCBmcnV0dG8gbWF0dXJvIGUgZGVpIHNlbWkgKGNvbnN1bWF0aSBmcmVzY2hpLCB0b3N0YXRpIG8gdHJhc2Zvcm1hdGkpLCBpbnNpZW1lIGEgbnVtZXJvc2UgcHJhdGljaGUgZGkgbWVkaWNpbmEgdHJhZGl6aW9uYWxlIGRpIGFyZWEgbWVkaXRlcnJhbmVhIGUgYXNpYXRpY2EuIFF1ZXN0aSBkYXRpIGRlc2NyaXZvbm8gdHJhZGl6aW9uaSBlIGxldHRlcmF0dXJhIHN0b3JpY2EgZSBub24gY29zdGl0dWlzY29ubyB1bidpbmRpY2F6aW9uZSBkaSBjdXJhLjwvcD48aDI+U2V6aW9uaSBkZWxsYSBtb25vZ3JhZmlhIER1a2U8L2gyPjxwPjxzdHJvbmc+Tm90ZXM8L3N0cm9uZz46IG51bWVyb3NlIHRyYWR1emlvbmkgZGkgTnVtZXJpIDExOjXigJM2IGUgaW5jZXJ0ZXp6YSB0cmEgbWVsb25lIGUgYW5ndXJpYTsgRHVrZSBjaXRhIFpvaGFyeSBwZXIgaWwgcG9zc2liaWxlIGNvbGxlZ2FtZW50byBkZWkgwqtjZXRyaW9sacK7IGJpYmxpY2kgYSA8ZW0+Q3VjdW1pcyBtZWxvPC9lbT4uIDxzdHJvbmc+Q29tbW9uIE5hbWVzPC9zdHJvbmc+OiBudW1lcm9zaSBub21pIHZlcm5hY29sYXJpLCBub24gc3BlY2llIGRpdmVyc2UuIDxzdHJvbmc+QWN0aXZpdGllcyBlIEluZGljYXRpb25zPC9zdHJvbmc+OiB1biBlbGVuY28gYmlibGlvZ3JhZmljbyBkaSBhdHRpdml0w6AgZSBpbXBpZWdoaSBhdHRyaWJ1aXRpIGFsIG1lbG9uZSwgc2VuemEgZGltb3N0cmF6aW9uZSBjbGluaWNhIG9tb2dlbmVhLiA8c3Ryb25nPkRvc2FnZXM8L3N0cm9uZz46IHJpZmVyaXNjZSBhbGltZW50aSBlIHByYXRpY2hlIGV0bm9ib3RhbmljaGUsIGRhIG5vbiBhc3N1bWVyZSBjb21lIGRvc2kgdGVyYXBldXRpY2hlIHJhY2NvbWFuZGF0ZS4gPHN0cm9uZz5FeHRyYWN0czwvc3Ryb25nPjogY29uZnJvbnRhIHN0dWRpIHN1IGVzdHJhdHRpIGUgY29tcG9uZW50aTsgbm9uIGVzaXN0ZSB1bmEgc2V6aW9uZSBhdXRvbm9tYSDCq0Rvd25zaWRlc8K7IG5lbGxhIHZvY2UuPC9wPjxoMj5GcnV0dG8sIHNlbWkgZSB1c2kgc3RvcmljaTwvaDI+PHA+TGEgbW9ub2dyYWZpYSBkb2N1bWVudGEgZnJ1dHRpIGNydWRpLCBjb25zZXJ2YXRpIG8gY290dGk7IHNlbWkgYWxpbWVudGFyaSwgdG9zdGF0aSBvIGZydWxsYXRpOyBvbGlvIHJpY2F2YXRvIGRhaSBzZW1pIGUgaWwgdGVybWluZSBzdG9yaWNvIDxlbT5jaGFybWFnYXo8L2VtPiBwZXIgbWlzY2VsZSBkaSBzZW1pIGNvbW1lc3RpYmlsaS4gUmlwb3J0YSB1c2kgZXRub21lZGljaSBheXVydmVkaWNpLCB1bmFuaSwgaW5kaWFuaSwgYWxnZXJpbmkgZSBsZXZhbnRpbmksIGNvbiB1dGlsaXp6aSB0cmFkaXppb25hbGkgZGkgcG9scGEsIHNlbWksIGJ1Y2NpYSBlIGFsdHJpIHByZXBhcmF0aS4gU2kgdHJhdHRhIGRpIHRlc3RpbW9uaWFuemUgY3VsdHVyYWxpOiBub24gcHJvdmEgY2hlIHVuIHNpbWlsZSB1c28gc2lhIGVmZmljYWNlLCBuw6kgc2ljdXJvIHBlciBvZ25pIHBlcnNvbmEuPC9wPjxoMj5SaWNlcmNhIHNwZXJpbWVudGFsZSBkZWwgMjAwNDogY29zYSBkaW1vc3RyYSBlIGNvc2Egbm9uIGRpbW9zdHJhPC9oMj48cD5EdWtlIChwLjE1MSkgY2l0YSA8c3Ryb25nPlZvdWxkb3VraXMgZXQgYWwuICgyMDA0KTwvc3Ryb25nPiwgcmljZXJjYSBzdSB1biBlc3RyYXR0byBkaSA8ZW0+Q3VjdW1pcyBtZWxvPC9lbT4gc2VsZXppb25hdG8gcGVyIGF0dGl2aXTDoCBlbnppbWF0aWNhIGFudGlvc3NpZGFudGUgZSBzdHVkaWF0byBpbiBtb2RlbGxpIHNwZXJpbWVudGFsaS4gU29ubyBkZXNjcml0dGUgbW9kaWZpY2F6aW9uaSBkZWxsYSBwcm9kdXppb25lIGRpIGFuaW9uZSBzdXBlcm9zc2lkbyBlIGRpIG1lZGlhdG9yaSBpbW11bml0YXJpOyBjb21wYXJlIGFuY2hlIGxhIG1vbGVjb2xhIDxlbT5hbHBoYS1zcGluYXN0ZXJvbDwvZW0+IGluIHJlbGF6aW9uZSBhIGRhdGkgcHJlY2xpbmljaSBpbiBtb2RlbGxpIGFuaW1hbGkuIDxzdHJvbmc+Tm9uIHNvbm8gcmlzdWx0YXRpIHN1ZmZpY2llbnRpIHBlciBjb25jbHVkZXJlIGNoZSBpbCBtZWxvbmUgY29tZSBhbGltZW50byB0cmF0dGkgbWFsYXR0aWUgdW1hbmUuPC9zdHJvbmc+IExhIGNvbXBvc2l6aW9uZSBjaGltaWNhIHZhcmlhIGZyYSBjdWx0aXZhciBlIHByZXBhcmF6aW9uaS48L3A+PGgyPlNpY3VyZXp6YTwvaDI+PHA+SWwgbWVsb25lIG5vcm1hbG1lbnRlIGRlc3RpbmF0byBhbGwnYWxpbWVudGF6aW9uZSBzaSBjb25zdW1hIGNvbWUgY2libywgcmlzcGV0dGFuZG8gaWdpZW5lLCBmcmVzY2hlenphLCBjb25zZXJ2YXppb25lIGUgcG9zc2liaWxpIGFsbGVyZ2llIGluZGl2aWR1YWxpLiBOb24gdXRpbGl6emFyZSBlc3RyYXR0aSBjb25jZW50cmF0aSBvIHNlbWkgY29tZSB0cmF0dGFtZW50aSBtZWRpY2luYWxpIHNlbnphIHVuJ2luZGljYXppb25lIHNhbml0YXJpYTsgbm9uIGVzdHJhcG9sYXJlIGRhbCBsaWJybyBkaSBEdWtlIHBvc29sb2dpZSB0ZXJhcGV1dGljaGUuIERpc3Rpbmd1ZXJlIG1lbG9uZSBjb21tZXN0aWJpbGUgZGEgPGVtPkNpdHJ1bGx1cyBjb2xvY3ludGhpczwvZW0+IChjb2xvcXVpbnRpZGUpLCBzcGVjaWUgYW1hcmEgZSB0b3NzaWNhLiBRdWVzdGEgcGFnaW5hIMOoIGRvY3VtZW50YXppb25lIHN0b3JpY28tc2NpZW50aWZpY2EgZSBub24gdW5hIHByZXNjcml6aW9uZS48L3A+PGgyPkZvbnRlPC9oMj48cD5KLiBBLiBEdWtlICgyMDA4KSwgPGVtPkR1a2UncyBIYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+LCDCq01lbG9uICg8ZW0+Q3VjdW1pcyBtZWxvPC9lbT4gTC4pwrssIDxzdHJvbmc+cHAuMTQ44oCTMTUxPC9zdHJvbmc+LCBmaWd1cmEgMS4zNiBwLjE0OSwgdHV0dGUgbGUgc2V6aW9uaSBjaXRhdGUuIDxhIGhyZWY9Imh0dHBzOi8vcHVibWVkLm5jYmkubmxtLm5paC5nb3YvP3Rlcm09Vm91bGRvdWtpcysyMDA0K0N1Y3VtaXMrbWVsbyI+UmljZXJjYSBkZWxsbyBzdHVkaW8gZGkgVm91bGRvdWtpcyBldCBhbC4gKDIwMDQpPC9hPi48L3A+",
+        "excerpt_text": "Cucumis melo nella monografia Duke 2008 pp.148–151: alimentazione, semi, tradizioni etnobotaniche, ricerche precliniche e limiti terapeutici.",
+        "status": "publish",
+        "modified_gmt": "2026-11-19 14:19:34",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/melone-cucumis-melo-usi-alimentari-e-medicinali-storici-in-duke/",
+        "meta": {
+          "pdb_plant_id": "1469",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "875",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1472",
+            "page_start": "148",
+            "page_end": "151",
+            "locator": "Duke 2008 Melon, Activities/Indications/Dosages/Extracts pp148-151",
+            "claim_summary": "Impieghi alimentari ed etnobotanici distinti da prove cliniche e ricerca in vitro/animale.",
+            "checked_at": "2026-11-19 15:20:05"
+          },
+          {
+            "id": "876",
+            "source_id": "1473",
+            "object_type": "pdb_medicine",
+            "object_id": "1472",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Vouldoukis et al 2004 estratto Cucumis melo, preclinico, citato da Duke p151",
+            "claim_summary": "Modelli sperimentali non provano benefici clinici del consumo di melone.",
+            "checked_at": "2026-11-19 15:20:07"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      }
+    },
+    {
+      "m": 1578,
+      "p": 1575,
+      "result": "VERIFIED",
+      "after": {
+        "id": 1578,
+        "type": "pdb_medicine",
+        "title": "Curcuma — Curcuma longa: usi storici, curcumina e sicurezza",
+        "body_text": "La curcuma (Curcuma longa L.) fornisce dai rizomi una spezia intensamente colorata, ampiamente utilizzata come alimento e colorante. Gli impieghi medici tradizionali sono documentati in James A. Duke, Duke's Handbook of Medicinal Plants of the Bible (2008), «Turmeric», pp. 162–168. Gli impieghi storici, gli esperimenti biochimici e le eventuali prove cliniche vanno tenuti distinti: un elenco di attività non dimostra efficacia terapeutica negli esseri umani.\nIl rizoma, la spezia e la curcuminaLa curcuma alimentare contiene curcuminoidi (fra cui curcumina), polisaccaridi e componenti aromatiche dell'olio volatile. La curcumina non è sinonimo dell'intero rizoma né di tutti gli estratti; concentrazioni e biodisponibilità differiscono notevolmente fra preparazioni. Le formulazioni con piperina possono aumentare l'assorbimento e modificare il profilo delle interazioni.\nAttività e indicazioni repertoriate da DukeAlle pp. 165–167 Duke raccoglie attività e indicazioni attribuite in diverse medicine tradizionali e in studi sperimentali, inclusi modelli di infiammazione e altri processi biologici. Il loro elenco non costituisce una prova che assumere curcuma tratti tumori, diabete, infezioni o malattie epatiche. Gli studi citati variano per preparato, disegno, qualità e popolazione. La sezione Dosages contiene pratiche alimentari e quantità terapeutiche storiche: nessuna di esse viene proposta come dose raccomandata.\nDownsides: colecisti e vie biliariNella sezione Downsides (pp. 167–168) Duke presenta cautele per ostruzione delle vie biliari, calcoli e disturbi gastrointestinali. La letteratura più recente richiede ulteriore prudenza nell'impiego di integratori concentrati, soprattutto in presenza di patologie o farmaci concomitanti. È importante non trasferire automaticamente le controindicazioni dei preparati ad alto dosaggio alle piccole quantità normalmente usate in cucina.\nIntegratori e segnalazioni di danno epaticoIl National Center for Complementary and Integrative Health (NCCIH) richiama rare segnalazioni di danno epatico associate a integratori contenenti curcuma o curcumina. Formulazioni ad alta biodisponibilità possono richiedere precauzioni particolari. Sintomi come ittero, urine scure, forte nausea o stanchezza insolita durante l'assunzione di integratori richiedono la sospensione del prodotto e una valutazione sanitaria. Non utilizzare estratti concentrati senza consultare un professionista sanitario, specialmente in gravidanza, allattamento o presenza di malattie della colecisti o del fegato.\nExtracts: interpretare correttamente studi sperimentaliLa sezione Extracts di Duke (p. 168) descrive risultati su curcumina e derivati in colture cellulari, modelli animali e piccoli studi sull'uomo. La variabilità delle formulazioni e la qualità limitata di parte delle ricerche impongono di non promettere una cura o una prevenzione certa di malattie. La ricerca farmacologica attuale rimane distinta dalla valutazione storica delle spezie citate nella Bibbia.\nBibliografiaDuke, Duke's Handbook of Medicinal Plants of the Bible (2008), «Turmeric», pp. 162–168, figura 1.40 p.163; NCCIH — Turmeric: Usefulness and Safety; Kew POWO — Curcuma longa L.. Queste informazioni sono divulgative e non costituiscono istruzioni terapeutiche.",
+        "body_html_base64": "PHA+TGEgPHN0cm9uZz5jdXJjdW1hICg8ZW0+Q3VyY3VtYSBsb25nYTwvZW0+IEwuKTwvc3Ryb25nPiBmb3JuaXNjZSBkYWkgPHN0cm9uZz5yaXpvbWk8L3N0cm9uZz4gdW5hIHNwZXppYSBpbnRlbnNhbWVudGUgY29sb3JhdGEsIGFtcGlhbWVudGUgdXRpbGl6emF0YSBjb21lIGFsaW1lbnRvIGUgY29sb3JhbnRlLiBHbGkgaW1waWVnaGkgbWVkaWNpIHRyYWRpemlvbmFsaSBzb25vIGRvY3VtZW50YXRpIGluIDxzdHJvbmc+SmFtZXMgQS4gRHVrZSwgPGVtPkR1a2UncyBIYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgyMDA4KSwgwqtUdXJtZXJpY8K7LCBwcC4gMTYy4oCTMTY4PC9zdHJvbmc+LiBHbGkgaW1waWVnaGkgc3RvcmljaSwgZ2xpIGVzcGVyaW1lbnRpIGJpb2NoaW1pY2kgZSBsZSBldmVudHVhbGkgcHJvdmUgY2xpbmljaGUgdmFubm8gdGVudXRpIGRpc3RpbnRpOiA8c3Ryb25nPnVuIGVsZW5jbyBkaSBhdHRpdml0w6Agbm9uIGRpbW9zdHJhIGVmZmljYWNpYSB0ZXJhcGV1dGljYSBuZWdsaSBlc3NlcmkgdW1hbmk8L3N0cm9uZz4uPC9wPgo8aDI+SWwgcml6b21hLCBsYSBzcGV6aWEgZSBsYSBjdXJjdW1pbmE8L2gyPjxwPkxhIGN1cmN1bWEgYWxpbWVudGFyZSBjb250aWVuZSA8c3Ryb25nPmN1cmN1bWlub2lkaTwvc3Ryb25nPiAoZnJhIGN1aSBjdXJjdW1pbmEpLCBwb2xpc2FjY2FyaWRpIGUgY29tcG9uZW50aSBhcm9tYXRpY2hlIGRlbGwnb2xpbyB2b2xhdGlsZS4gTGEgPHN0cm9uZz5jdXJjdW1pbmE8L3N0cm9uZz4gbm9uIMOoIHNpbm9uaW1vIGRlbGwnaW50ZXJvIHJpem9tYSBuw6kgZGkgdHV0dGkgZ2xpIGVzdHJhdHRpOyBjb25jZW50cmF6aW9uaSBlIGJpb2Rpc3BvbmliaWxpdMOgIGRpZmZlcmlzY29ubyBub3Rldm9sbWVudGUgZnJhIHByZXBhcmF6aW9uaS4gTGUgZm9ybXVsYXppb25pIGNvbiA8c3Ryb25nPnBpcGVyaW5hPC9zdHJvbmc+IHBvc3Nvbm8gYXVtZW50YXJlIGwnYXNzb3JiaW1lbnRvIGUgbW9kaWZpY2FyZSBpbCBwcm9maWxvIGRlbGxlIGludGVyYXppb25pLjwvcD4KPGgyPkF0dGl2aXTDoCBlIGluZGljYXppb25pIHJlcGVydG9yaWF0ZSBkYSBEdWtlPC9oMj48cD5BbGxlIHBwLiAxNjXigJMxNjcgRHVrZSByYWNjb2dsaWUgYXR0aXZpdMOgIGUgaW5kaWNhemlvbmkgYXR0cmlidWl0ZSBpbiBkaXZlcnNlIG1lZGljaW5lIHRyYWRpemlvbmFsaSBlIGluIHN0dWRpIHNwZXJpbWVudGFsaSwgaW5jbHVzaSBtb2RlbGxpIGRpIGluZmlhbW1hemlvbmUgZSBhbHRyaSBwcm9jZXNzaSBiaW9sb2dpY2kuIElsIGxvcm8gZWxlbmNvIG5vbiBjb3N0aXR1aXNjZSB1bmEgcHJvdmEgY2hlIGFzc3VtZXJlIGN1cmN1bWEgdHJhdHRpIDxzdHJvbmc+dHVtb3JpLCBkaWFiZXRlLCBpbmZlemlvbmkgbyBtYWxhdHRpZSBlcGF0aWNoZTwvc3Ryb25nPi4gR2xpIHN0dWRpIGNpdGF0aSB2YXJpYW5vIHBlciBwcmVwYXJhdG8sIGRpc2Vnbm8sIHF1YWxpdMOgIGUgcG9wb2xhemlvbmUuIExhIHNlemlvbmUgPGVtPkRvc2FnZXM8L2VtPiBjb250aWVuZSBwcmF0aWNoZSBhbGltZW50YXJpIGUgcXVhbnRpdMOgIHRlcmFwZXV0aWNoZSBzdG9yaWNoZTogbmVzc3VuYSBkaSBlc3NlIHZpZW5lIHByb3Bvc3RhIGNvbWUgZG9zZSByYWNjb21hbmRhdGEuPC9wPgo8aDI+RG93bnNpZGVzOiBjb2xlY2lzdGkgZSB2aWUgYmlsaWFyaTwvaDI+PHA+TmVsbGEgc2V6aW9uZSA8ZW0+RG93bnNpZGVzPC9lbT4gKHBwLiAxNjfigJMxNjgpIER1a2UgcHJlc2VudGEgY2F1dGVsZSBwZXIgPHN0cm9uZz5vc3RydXppb25lIGRlbGxlIHZpZSBiaWxpYXJpLCBjYWxjb2xpIGUgZGlzdHVyYmkgZ2FzdHJvaW50ZXN0aW5hbGk8L3N0cm9uZz4uIExhIGxldHRlcmF0dXJhIHBpw7kgcmVjZW50ZSByaWNoaWVkZSB1bHRlcmlvcmUgcHJ1ZGVuemEgbmVsbCdpbXBpZWdvIGRpIGludGVncmF0b3JpIGNvbmNlbnRyYXRpLCBzb3ByYXR0dXR0byBpbiBwcmVzZW56YSBkaSBwYXRvbG9naWUgbyBmYXJtYWNpIGNvbmNvbWl0YW50aS4gw4ggaW1wb3J0YW50ZSBub24gdHJhc2ZlcmlyZSBhdXRvbWF0aWNhbWVudGUgbGUgY29udHJvaW5kaWNhemlvbmkgZGVpIHByZXBhcmF0aSBhZCBhbHRvIGRvc2FnZ2lvIGFsbGUgcGljY29sZSBxdWFudGl0w6Agbm9ybWFsbWVudGUgdXNhdGUgaW4gY3VjaW5hLjwvcD4KPGgyPkludGVncmF0b3JpIGUgc2VnbmFsYXppb25pIGRpIGRhbm5vIGVwYXRpY288L2gyPjxwPklsIDxhIGhyZWY9Imh0dHBzOi8vd3d3Lm5jY2loLm5paC5nb3YvaGVhbHRoL3R1cm1lcmljIj5OYXRpb25hbCBDZW50ZXIgZm9yIENvbXBsZW1lbnRhcnkgYW5kIEludGVncmF0aXZlIEhlYWx0aCAoTkNDSUgpPC9hPiByaWNoaWFtYSByYXJlIHNlZ25hbGF6aW9uaSBkaSA8c3Ryb25nPmRhbm5vIGVwYXRpY28gYXNzb2NpYXRlIGEgaW50ZWdyYXRvcmkgY29udGVuZW50aSBjdXJjdW1hIG8gY3VyY3VtaW5hPC9zdHJvbmc+LiBGb3JtdWxhemlvbmkgYWQgYWx0YSBiaW9kaXNwb25pYmlsaXTDoCBwb3Nzb25vIHJpY2hpZWRlcmUgcHJlY2F1emlvbmkgcGFydGljb2xhcmkuIFNpbnRvbWkgY29tZSBpdHRlcm8sIHVyaW5lIHNjdXJlLCBmb3J0ZSBuYXVzZWEgbyBzdGFuY2hlenphIGluc29saXRhIGR1cmFudGUgbCdhc3N1bnppb25lIGRpIGludGVncmF0b3JpIHJpY2hpZWRvbm8gbGEgc29zcGVuc2lvbmUgZGVsIHByb2RvdHRvIGUgdW5hIHZhbHV0YXppb25lIHNhbml0YXJpYS4gTm9uIHV0aWxpenphcmUgZXN0cmF0dGkgY29uY2VudHJhdGkgc2VuemEgY29uc3VsdGFyZSB1biBwcm9mZXNzaW9uaXN0YSBzYW5pdGFyaW8sIHNwZWNpYWxtZW50ZSBpbiBncmF2aWRhbnphLCBhbGxhdHRhbWVudG8gbyBwcmVzZW56YSBkaSBtYWxhdHRpZSBkZWxsYSBjb2xlY2lzdGkgbyBkZWwgZmVnYXRvLjwvcD4KPGgyPkV4dHJhY3RzOiBpbnRlcnByZXRhcmUgY29ycmV0dGFtZW50ZSBzdHVkaSBzcGVyaW1lbnRhbGk8L2gyPjxwPkxhIHNlemlvbmUgPGVtPkV4dHJhY3RzPC9lbT4gZGkgRHVrZSAocC4gMTY4KSBkZXNjcml2ZSByaXN1bHRhdGkgc3UgY3VyY3VtaW5hIGUgZGVyaXZhdGkgaW4gPHN0cm9uZz5jb2x0dXJlIGNlbGx1bGFyaSwgbW9kZWxsaSBhbmltYWxpIGUgcGljY29saSBzdHVkaSBzdWxsJ3VvbW88L3N0cm9uZz4uIExhIHZhcmlhYmlsaXTDoCBkZWxsZSBmb3JtdWxhemlvbmkgZSBsYSBxdWFsaXTDoCBsaW1pdGF0YSBkaSBwYXJ0ZSBkZWxsZSByaWNlcmNoZSBpbXBvbmdvbm8gZGkgbm9uIHByb21ldHRlcmUgdW5hIGN1cmEgbyB1bmEgcHJldmVuemlvbmUgY2VydGEgZGkgbWFsYXR0aWUuIExhIHJpY2VyY2EgZmFybWFjb2xvZ2ljYSBhdHR1YWxlIHJpbWFuZSBkaXN0aW50YSBkYWxsYSB2YWx1dGF6aW9uZSBzdG9yaWNhIGRlbGxlIHNwZXppZSBjaXRhdGUgbmVsbGEgQmliYmlhLjwvcD4KPGgyPkJpYmxpb2dyYWZpYTwvaDI+PHA+RHVrZSwgPGVtPkR1a2UncyBIYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgyMDA4KSwgwqtUdXJtZXJpY8K7LCA8c3Ryb25nPnBwLiAxNjLigJMxNjg8L3N0cm9uZz4sIGZpZ3VyYSAxLjQwIHAuMTYzOyA8YSBocmVmPSJodHRwczovL3d3dy5uY2NpaC5uaWguZ292L2hlYWx0aC90dXJtZXJpYyI+TkNDSUgg4oCUIFR1cm1lcmljOiBVc2VmdWxuZXNzIGFuZCBTYWZldHk8L2E+OyA8YSBocmVmPSJodHRwczovL3Bvd28uc2NpZW5jZS5rZXcub3JnL3RheG9uL3Vybjpsc2lkOmlwbmkub3JnOm5hbWVzOjc5NjQ1MS0xIj5LZXcgUE9XTyDigJQgPGVtPkN1cmN1bWEgbG9uZ2E8L2VtPiBMLjwvYT4uIFF1ZXN0ZSBpbmZvcm1hemlvbmkgc29ubyBkaXZ1bGdhdGl2ZSBlIG5vbiBjb3N0aXR1aXNjb25vIGlzdHJ1emlvbmkgdGVyYXBldXRpY2hlLjwvcD4=",
+        "excerpt_text": "Curcuma longa in Duke pp. 162–168: usi del rizoma, studi sulla curcumina e limiti delle prove, con sicurezza aggiornata NCCIH.",
+        "status": "publish",
+        "modified_gmt": "2026-11-19 17:43:07",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/curcuma-curcuma-longa-usi-storici-curcumina-e-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "1575",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "917",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1578",
+            "page_start": "162",
+            "page_end": "168",
+            "locator": "Duke 2008 Turmeric Dosages Downsides Extracts pp167-168",
+            "claim_summary": "Distinguere medicina tradizionale e studi clinici; cautele per calcoli biliari ed estratti concentrati.",
+            "checked_at": "2026-11-19 18:43:44"
+          },
+          {
+            "id": "918",
+            "source_id": "1579",
+            "object_type": "pdb_medicine",
+            "object_id": "1578",
+            "page_start": "",
+            "page_end": "",
+            "locator": "NCCIH 2025-2026 Turmeric usefulness and safety",
+            "claim_summary": "Segnalazioni rare di danno epatico con integratori, distinte da impiego culinario.",
+            "checked_at": "2026-11-19 18:43:46"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      }
+    },
+    {
+      "m": 1728,
+      "p": 1723,
+      "result": "VERIFIED",
+      "after": {
+        "id": 1728,
+        "type": "pdb_medicine",
+        "title": "Olivagno — frutti, fiori e foglie nella medicina tradizionale",
+        "body_text": "Testimonianze storicheNella voce «Russian Olive» di James A. Duke, Handbook of Medicinal Plants of the Bible, 2008, pp. 178–181, sono riportati usi etnobotanici dell'olivagno relativi a frutti, fiori, foglie e olio, inclusi impieghi popolari per dolori e infiammazioni. Moldenke, Plants of the Bible, p. 98, descrive la preparazione tradizionale dei frutti e un olio impiegato storicamente come medicamento.Evidenza moderna e limitiUn piccolo studio randomizzato pubblicato nel 2016 ha valutato uno specifico estratto di Elaeagnus angustifolia nell'osteoartrosi del ginocchio (PMID 27330526). È necessario distinguere il risultato dello studio da indicazioni cliniche consolidate: non tutte le preparazioni e le dosi sono equivalenti. Le indicazioni farmacologiche elencate da Duke non attestano efficacia né sicurezza per automedicazione.Questa pagina documenta storia e ricerca, non prescrive rimedi o dosaggi.",
+        "body_html_base64": "PGgyPlRlc3RpbW9uaWFuemUgc3RvcmljaGU8L2gyPjxwPk5lbGxhIHZvY2UgwqtSdXNzaWFuIE9saXZlwrsgZGkgSmFtZXMgQS4gRHVrZSwgPGVtPkhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4sIDIwMDgsIDxzdHJvbmc+cHAuIDE3OOKAkzE4MTwvc3Ryb25nPiwgc29ubyByaXBvcnRhdGkgdXNpIGV0bm9ib3RhbmljaSBkZWxsJ29saXZhZ25vIHJlbGF0aXZpIGEgZnJ1dHRpLCBmaW9yaSwgZm9nbGllIGUgb2xpbywgaW5jbHVzaSBpbXBpZWdoaSBwb3BvbGFyaSBwZXIgZG9sb3JpIGUgaW5maWFtbWF6aW9uaS4gTW9sZGVua2UsIDxlbT5QbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4sIHAuIDk4LCBkZXNjcml2ZSBsYSBwcmVwYXJhemlvbmUgdHJhZGl6aW9uYWxlIGRlaSBmcnV0dGkgZSB1biBvbGlvIGltcGllZ2F0byBzdG9yaWNhbWVudGUgY29tZSBtZWRpY2FtZW50by48L3A+PGgyPkV2aWRlbnphIG1vZGVybmEgZSBsaW1pdGk8L2gyPjxwPlVuIHBpY2NvbG8gc3R1ZGlvIHJhbmRvbWl6emF0byBwdWJibGljYXRvIG5lbCAyMDE2IGhhIHZhbHV0YXRvIHVubyBzcGVjaWZpY28gZXN0cmF0dG8gZGkgPGVtPkVsYWVhZ251cyBhbmd1c3RpZm9saWE8L2VtPiBuZWxsJ29zdGVvYXJ0cm9zaSBkZWwgZ2lub2NjaGlvIChQTUlEIDI3MzMwNTI2KS4gw4ggbmVjZXNzYXJpbyBkaXN0aW5ndWVyZSBpbCByaXN1bHRhdG8gZGVsbG8gc3R1ZGlvIGRhIGluZGljYXppb25pIGNsaW5pY2hlIGNvbnNvbGlkYXRlOiBub24gdHV0dGUgbGUgcHJlcGFyYXppb25pIGUgbGUgZG9zaSBzb25vIGVxdWl2YWxlbnRpLiBMZSBpbmRpY2F6aW9uaSBmYXJtYWNvbG9naWNoZSBlbGVuY2F0ZSBkYSBEdWtlIG5vbiBhdHRlc3Rhbm8gZWZmaWNhY2lhIG7DqSBzaWN1cmV6emEgcGVyIGF1dG9tZWRpY2F6aW9uZS48L3A+PHA+UXVlc3RhIHBhZ2luYSBkb2N1bWVudGEgc3RvcmlhIGUgcmljZXJjYSwgbm9uIHByZXNjcml2ZSByaW1lZGkgbyBkb3NhZ2dpLjwvcD4=",
+        "excerpt_text": "Usi tradizionali dell'olivagno e studio moderno: fonti Duke pp. 178–181, Moldenke p. 98, PMID 27330526, limiti clinici.",
+        "status": "publish",
+        "modified_gmt": "2026-11-20 00:36:14",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/olivagno-frutti-fiori-e-foglie-nella-medicina-tradizionale/",
+        "meta": {
+          "pdb_plant_id": "1723",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 1,
+        "items": [
+          {
+            "id": "965",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1728",
+            "page_start": "178",
+            "page_end": "181",
+            "locator": "Russian Olive, Traditional Uses",
+            "claim_summary": "Usi etnobotanici riportati storicamente, non convalida clinica.",
+            "checked_at": "2026-11-20 01:36:50"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      }
+    },
+    {
+      "m": 1748,
+      "p": 1745,
+      "result": "VERIFIED",
+      "after": {
+        "id": 1748,
+        "type": "pdb_medicine",
+        "title": "Rucola — Eruca sativa: tradizioni medicinali e limiti clinici",
+        "body_text": "Testimonianze etnobotanicheDuke, Handbook of Medicinal Plants of the Bible (2008), pp.183–185, raccoglie testimonianze su foglie, semi, succo e olio di Eruca sativa. Sono riportati usi come stimolante, diuretico, stomachico, uso cutaneo e reputazione afrodisiaca in tradizioni regionali. Sono testimonianze storiche e non dimostrazioni cliniche.Chimica dei semiI semi contengono glucosinolati, tra cui la glucoerucina, e l'olio può avere un contenuto elevato di acido erucico, secondo Duke pp.184–185. I risultati di esperimenti biochimici non equivalgono a cure autorizzate. Non confondere il consumo alimentare di foglie di rucola con l'impiego medicinale di estratti concentrati od olio non qualificato.Uso prudenteLa scheda ha valore storico ed educativo: non propone dosaggi, diagnosi o trattamenti. Evitare di sostituire le terapie mediche con rimedi tradizionali.",
+        "body_html_base64": "PGgyPlRlc3RpbW9uaWFuemUgZXRub2JvdGFuaWNoZTwvaDI+PHA+RHVrZSwgPGVtPkhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDIwMDgpLCA8c3Ryb25nPnBwLjE4M+KAkzE4NTwvc3Ryb25nPiwgcmFjY29nbGllIHRlc3RpbW9uaWFuemUgc3UgZm9nbGllLCBzZW1pLCBzdWNjbyBlIG9saW8gZGkgPGVtPkVydWNhIHNhdGl2YTwvZW0+LiBTb25vIHJpcG9ydGF0aSB1c2kgY29tZSBzdGltb2xhbnRlLCBkaXVyZXRpY28sIHN0b21hY2hpY28sIHVzbyBjdXRhbmVvIGUgcmVwdXRhemlvbmUgYWZyb2Rpc2lhY2EgaW4gdHJhZGl6aW9uaSByZWdpb25hbGkuIFNvbm8gdGVzdGltb25pYW56ZSBzdG9yaWNoZSBlIG5vbiBkaW1vc3RyYXppb25pIGNsaW5pY2hlLjwvcD48aDI+Q2hpbWljYSBkZWkgc2VtaTwvaDI+PHA+SSBzZW1pIGNvbnRlbmdvbm8gZ2x1Y29zaW5vbGF0aSwgdHJhIGN1aSBsYSBnbHVjb2VydWNpbmEsIGUgbCdvbGlvIHB1w7IgYXZlcmUgdW4gY29udGVudXRvIGVsZXZhdG8gZGkgYWNpZG8gZXJ1Y2ljbywgc2Vjb25kbyBEdWtlIHBwLjE4NOKAkzE4NS4gSSByaXN1bHRhdGkgZGkgZXNwZXJpbWVudGkgYmlvY2hpbWljaSBub24gZXF1aXZhbGdvbm8gYSBjdXJlIGF1dG9yaXp6YXRlLiBOb24gY29uZm9uZGVyZSBpbCBjb25zdW1vIGFsaW1lbnRhcmUgZGkgZm9nbGllIGRpIHJ1Y29sYSBjb24gbCdpbXBpZWdvIG1lZGljaW5hbGUgZGkgZXN0cmF0dGkgY29uY2VudHJhdGkgb2Qgb2xpbyBub24gcXVhbGlmaWNhdG8uPC9wPjxoMj5Vc28gcHJ1ZGVudGU8L2gyPjxwPkxhIHNjaGVkYSBoYSB2YWxvcmUgc3RvcmljbyBlZCBlZHVjYXRpdm86IG5vbiBwcm9wb25lIGRvc2FnZ2ksIGRpYWdub3NpIG8gdHJhdHRhbWVudGkuIEV2aXRhcmUgZGkgc29zdGl0dWlyZSBsZSB0ZXJhcGllIG1lZGljaGUgY29uIHJpbWVkaSB0cmFkaXppb25hbGkuPC9wPg==",
+        "excerpt_text": "Usi tradizionali di Eruca sativa, semi e acido erucico: Duke pp.183–185, distinzione fra tradizione e prove cliniche.",
+        "status": "publish",
+        "modified_gmt": "2026-11-20 06:33:37",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/rucola-eruca-sativa-tradizioni-medicinali-e-limiti-clinici/",
+        "meta": {
+          "pdb_plant_id": "1745",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 1,
+        "items": [
+          {
+            "id": "976",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1748",
+            "page_start": "183",
+            "page_end": "185",
+            "locator": "Activities, Dosages, Extracts of Rocket",
+            "claim_summary": "Usi etnobotanici, glucoerucina e olio ricco di acido erucico; nessuna prescrizione.",
+            "checked_at": "2026-11-20 07:34:58"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      }
+    }
+  ]
+}
