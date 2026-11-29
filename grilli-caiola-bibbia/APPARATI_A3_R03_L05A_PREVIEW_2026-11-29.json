@@ -1,0 +1,150 @@
+{
+  "lot": "A.3-R03-L05A",
+  "verified": true,
+  "snapshot_sha": "ec6656e572eb3efb08afadcbc139cbcc3172edb7",
+  "publish_journal_sha": "6ad155281e3b6ffa5afa792525ee8cd7261446f1",
+  "link_journal_sha": "bb2912215c3d4834348c42abc0bba90e33be9178",
+  "status": {
+    "success": true,
+    "data": {
+      "pending": {
+        "id": "8ff3ea2b-02b1-4648-9c96-b93b9c5002a6",
+        "status": "pending",
+        "created": "2026-11-29 08:18:33",
+        "reason": "A.3-R03-L05A: correggere attribuzione bibliografica della relazione #876 Cucumis melo #1472: sostituire la fonte composita #1473, che non contiene lo studio citato, con l'articolo originale Vouldoukis et al. 2004 #8840, pubblicato su approvazione utente. Precisare modello sperimentale; conservare fonte composita e tutti gli altri collegamenti. Snapshot ec6656e572eb3efb08afadcbc139cbcc3172edb7.",
+        "operations": [
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "876",
+              "source_id": "1473",
+              "object_type": "pdb_medicine",
+              "object_id": "1472",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Vouldoukis et al 2004 estratto Cucumis melo, preclinico, citato da Duke p151",
+              "claim_summary": "Modelli sperimentali non provano benefici clinici del consumo di melone.",
+              "checked_at": "2026-11-19 15:20:07"
+            },
+            "after": {
+              "id": "876",
+              "source_id": "8840",
+              "object_type": "pdb_medicine",
+              "object_id": "1472",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Vouldoukis et al. 2004, pp.67–75; PMID 15261965",
+              "claim_summary": "Estratto selezionato ricco di SOD, saggi cellulari e modello murino con specifica formulazione estratto-gliadina; non prova efficacia terapeutica del melone come alimento.",
+              "checked_at": "2026-11-19 15:20:07"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "a62470a1b1f8f43aaf4d7d2b74d405c0c1ba983c2f762155a9490d0ee1cade5a",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          }
+        ]
+      }
+    }
+  },
+  "live_relations": [
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "519",
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "928",
+          "page_start": "87",
+          "page_end": "88",
+          "locator": "Duke 2008 Purple Star Thistle, Activities, Indications, Dosages, Downsides",
+          "claim_summary": "Usi folklorici, cautele in gravidanza e diabete; specie distinte per equini.",
+          "checked_at": "2026-11-18 15:17:17"
+        },
+        {
+          "id": "6385",
+          "source_id": "8839",
+          "object_type": "pdb_medicine",
+          "object_id": "928",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Chang et al. 2012, pp.398–402; PMID 21527781",
+          "claim_summary": "Studio neuropatologico equino riferito a C. solstitialis e A. repens; non dimostra causalità per C. calcitrapa né sicurezza di quest'ultima.",
+          "checked_at": "2026-11-29 09:17:56"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "875",
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "1472",
+          "page_start": "148",
+          "page_end": "151",
+          "locator": "Duke 2008 Melon, Activities/Indications/Dosages/Extracts pp148-151",
+          "claim_summary": "Impieghi alimentari ed etnobotanici distinti da prove cliniche e ricerca in vitro/animale.",
+          "checked_at": "2026-11-19 15:20:05"
+        },
+        {
+          "id": "876",
+          "source_id": "1473",
+          "object_type": "pdb_medicine",
+          "object_id": "1472",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Vouldoukis et al 2004 estratto Cucumis melo, preclinico, citato da Duke p151",
+          "claim_summary": "Modelli sperimentali non provano benefici clinici del consumo di melone.",
+          "checked_at": "2026-11-19 15:20:07"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "965",
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "1728",
+          "page_start": "178",
+          "page_end": "181",
+          "locator": "Russian Olive, Traditional Uses",
+          "claim_summary": "Usi etnobotanici riportati storicamente, non convalida clinica.",
+          "checked_at": "2026-11-20 01:36:50"
+        },
+        {
+          "id": "6386",
+          "source_id": "8841",
+          "object_type": "pdb_medicine",
+          "object_id": "1728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Panahi et al. 2016, pp.203–210; PMID 27330526; Methods/Results/Discussion",
+          "claim_summary": "Studio pilota randomizzato con controllo attivo, 99 assegnati, 97 completanti, sette settimane; estratto specifico, risultati sintomatici, non prova di equivalenza clinica o efficacia di tutti i preparati.",
+          "checked_at": "2026-11-29 09:18:03"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  ],
+  "medicine_unchanged": true,
+  "old_source_unchanged": true
+}
