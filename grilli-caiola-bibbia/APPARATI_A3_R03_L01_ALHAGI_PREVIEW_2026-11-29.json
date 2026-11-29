@@ -1,0 +1,453 @@
+{
+  "lot": "A.3-R03-L01",
+  "snapshot_sha": "b155b38385645bd55cd1dd1606c8171b743e7e94",
+  "plan_id": "5e1ec976-7d5b-4293-8db5-a715eab05df4",
+  "status": {
+    "success": true,
+    "data": {
+      "pending": {
+        "id": "5e1ec976-7d5b-4293-8db5-a715eab05df4",
+        "status": "pending",
+        "created": "2026-11-29 07:26:14",
+        "reason": "A.3-R03-L01 Alhagi maurorum #4569: consolidare sei coppie con identico source_id/object_type/object_id preservando integralmente annotazioni e localizzatori; snapshot GitHub b155b38385645bd55cd1dd1606c8171b743e7e94. Nessuna eliminazione di fonti o contenuti.",
+        "operations": [
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3609",
+              "source_id": "4570",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Kew POWO473473-1",
+              "claim_summary": "Scientific identity for medicine and manna products",
+              "checked_at": "2026-11-23 21:56:12"
+            },
+            "after": {
+              "id": "3609",
+              "source_id": "4570",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Kew POWO473473-1",
+              "claim_summary": "Scientific identity for medicine and manna products\n\nKew taxon for ethnobotanical source\nRiferimento bibliografico: Kew POWO473473-1",
+              "checked_at": "2026-11-23 21:56:12"
+            },
+            "merge": {
+              "id": "3629",
+              "source_id": "4570",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Kew POWO473473-1",
+              "claim_summary": "Kew taxon for ethnobotanical source",
+              "checked_at": "2026-11-23 21:56:59"
+            },
+            "merge_mode": "preserve",
+            "fingerprint": "1fae1a59bc81d537ab243f7d359a2deda9320992a3be0a944dc5fd1236e15cda",
+            "merge_fingerprint": "f8755f7a29ea6de88b4e33c1d9ab9b6b265abc525006cd3996c912d3ba390959",
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3610",
+              "source_id": "4574",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Duke2008 pp13–15",
+              "claim_summary": "Documented folk uses, not proved therapies",
+              "checked_at": "2026-11-23 21:56:13"
+            },
+            "after": {
+              "id": "3610",
+              "source_id": "4574",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Duke2008 pp13–15",
+              "claim_summary": "Documented folk uses, not proved therapies\n\nEthnomedicinal traditions and caveats\nRiferimento bibliografico: Duke2008 pp13–15",
+              "checked_at": "2026-11-23 21:56:13"
+            },
+            "merge": {
+              "id": "3630",
+              "source_id": "4574",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Duke2008 pp13–15",
+              "claim_summary": "Ethnomedicinal traditions and caveats",
+              "checked_at": "2026-11-23 21:57:00"
+            },
+            "merge_mode": "preserve",
+            "fingerprint": "1d60362e3b27cc7dcd067ecf7d306ebd04a60259bf25d323fc6e629fcbca47e1",
+            "merge_fingerprint": "3233866a2b96d072f932f0f29f655343037b8ab7977b8b5311380e527c543c46",
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3611",
+              "source_id": "4576",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Abu Dhabi DOH",
+              "claim_summary": "UAE phytochemistry and uses",
+              "checked_at": "2026-11-23 21:56:14"
+            },
+            "after": {
+              "id": "3611",
+              "source_id": "4576",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Abu Dhabi DOH",
+              "claim_summary": "UAE phytochemistry and uses\n\nUAE phytochemistry and ethnomedicine\nRiferimento bibliografico: Abu Dhabi DOH",
+              "checked_at": "2026-11-23 21:56:14"
+            },
+            "merge": {
+              "id": "3631",
+              "source_id": "4576",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Abu Dhabi DOH",
+              "claim_summary": "UAE phytochemistry and ethnomedicine",
+              "checked_at": "2026-11-23 21:57:02"
+            },
+            "merge_mode": "preserve",
+            "fingerprint": "73a3639253211c94702976e0bf456876a3cf4e806448823908fd8dfdd8b64ab3",
+            "merge_fingerprint": "5f978efa04a54d9f91c2a9f2f93008bc40e1621865b7c23452a23596322fb8b2",
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3612",
+              "source_id": "4577",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Shemesh2021",
+              "claim_summary": "Taranjebin in historical botanical and exegetical debate",
+              "checked_at": "2026-11-23 21:56:16"
+            },
+            "after": {
+              "id": "3612",
+              "source_id": "4577",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Shemesh2021",
+              "claim_summary": "Taranjebin in historical botanical and exegetical debate\n\nTaranjebin historical review\nRiferimento bibliografico: Shemesh2021",
+              "checked_at": "2026-11-23 21:56:16"
+            },
+            "merge": {
+              "id": "3632",
+              "source_id": "4577",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Shemesh2021",
+              "claim_summary": "Taranjebin historical review",
+              "checked_at": "2026-11-23 21:57:03"
+            },
+            "merge_mode": "preserve",
+            "fingerprint": "97013056c99aafc3576d23d9073abcab7cdd4e7bb2e4a1f2d23dcdb2d2629477",
+            "merge_fingerprint": "ed1fb740f9d8eecc26ff903415ac41b71d59786fcd8c71e53ad24d895f08d184",
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3613",
+              "source_id": "4579",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Review2017 PMID28446826",
+              "claim_summary": "Mechanisms and safety limitations",
+              "checked_at": "2026-11-23 21:56:17"
+            },
+            "after": {
+              "id": "3613",
+              "source_id": "4579",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Review2017 PMID28446826",
+              "claim_summary": "Mechanisms and safety limitations\n\nExperimental studies and clinical limits\nRiferimento bibliografico: Review2017 PMID28446826",
+              "checked_at": "2026-11-23 21:56:17"
+            },
+            "merge": {
+              "id": "3633",
+              "source_id": "4579",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Review2017 PMID28446826",
+              "claim_summary": "Experimental studies and clinical limits",
+              "checked_at": "2026-11-23 21:57:05"
+            },
+            "merge_mode": "preserve",
+            "fingerprint": "8b091cff1cbc83a6dfa6b590a203476b16b10c2e707d53d0e0d2a81cb109055e",
+            "merge_fingerprint": "9b1b2f585695b71c07afe8c98dcdd46c9d9a13bad2e48eb25469c7123f402096",
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3614",
+              "source_id": "4580",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Mannas Review2023",
+              "claim_summary": "Insect-plant manna products",
+              "checked_at": "2026-11-23 21:56:19"
+            },
+            "after": {
+              "id": "3614",
+              "source_id": "4580",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Mannas Review2023",
+              "claim_summary": "Insect-plant manna products\n\nSweet secretion source and insect interactions\nRiferimento bibliografico: Mannas Review2023\nRiferimento bibliografico: Review2023",
+              "checked_at": "2026-11-23 21:56:19"
+            },
+            "merge": {
+              "id": "3634",
+              "source_id": "4580",
+              "object_type": "pdb_medicine",
+              "object_id": "4569",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Review2023",
+              "claim_summary": "Sweet secretion source and insect interactions",
+              "checked_at": "2026-11-23 21:57:06"
+            },
+            "merge_mode": "preserve",
+            "fingerprint": "f5def3684d5179e9d1f8d66f1c386869f29a4be777e27a1b1e7cc5665e5dc265",
+            "merge_fingerprint": "546ddea6c93c9cb45f0960b994a0c8b537abefc9e61b8d10ac9d285f46cd95a7",
+            "passage_term_snapshot": null
+          }
+        ]
+      }
+    }
+  },
+  "live_relations": {
+    "success": true,
+    "data": {
+      "kind": "source_citations",
+      "total": 12,
+      "items": [
+        {
+          "id": "3609",
+          "source_id": "4570",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO473473-1",
+          "claim_summary": "Scientific identity for medicine and manna products",
+          "checked_at": "2026-11-23 21:56:12"
+        },
+        {
+          "id": "3610",
+          "source_id": "4574",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Duke2008 pp13–15",
+          "claim_summary": "Documented folk uses, not proved therapies",
+          "checked_at": "2026-11-23 21:56:13"
+        },
+        {
+          "id": "3611",
+          "source_id": "4576",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Abu Dhabi DOH",
+          "claim_summary": "UAE phytochemistry and uses",
+          "checked_at": "2026-11-23 21:56:14"
+        },
+        {
+          "id": "3612",
+          "source_id": "4577",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Shemesh2021",
+          "claim_summary": "Taranjebin in historical botanical and exegetical debate",
+          "checked_at": "2026-11-23 21:56:16"
+        },
+        {
+          "id": "3613",
+          "source_id": "4579",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Review2017 PMID28446826",
+          "claim_summary": "Mechanisms and safety limitations",
+          "checked_at": "2026-11-23 21:56:17"
+        },
+        {
+          "id": "3614",
+          "source_id": "4580",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Mannas Review2023",
+          "claim_summary": "Insect-plant manna products",
+          "checked_at": "2026-11-23 21:56:19"
+        },
+        {
+          "id": "3629",
+          "source_id": "4570",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO473473-1",
+          "claim_summary": "Kew taxon for ethnobotanical source",
+          "checked_at": "2026-11-23 21:56:59"
+        },
+        {
+          "id": "3630",
+          "source_id": "4574",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Duke2008 pp13–15",
+          "claim_summary": "Ethnomedicinal traditions and caveats",
+          "checked_at": "2026-11-23 21:57:00"
+        },
+        {
+          "id": "3631",
+          "source_id": "4576",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Abu Dhabi DOH",
+          "claim_summary": "UAE phytochemistry and ethnomedicine",
+          "checked_at": "2026-11-23 21:57:02"
+        },
+        {
+          "id": "3632",
+          "source_id": "4577",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Shemesh2021",
+          "claim_summary": "Taranjebin historical review",
+          "checked_at": "2026-11-23 21:57:03"
+        },
+        {
+          "id": "3633",
+          "source_id": "4579",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Review2017 PMID28446826",
+          "claim_summary": "Experimental studies and clinical limits",
+          "checked_at": "2026-11-23 21:57:05"
+        },
+        {
+          "id": "3634",
+          "source_id": "4580",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Review2023",
+          "claim_summary": "Sweet secretion source and insect interactions",
+          "checked_at": "2026-11-23 21:57:06"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [
+        {
+          "source_id": "4570",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "row_count": "2",
+          "first_id": "3609",
+          "last_id": "3629"
+        },
+        {
+          "source_id": "4574",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "row_count": "2",
+          "first_id": "3610",
+          "last_id": "3630"
+        },
+        {
+          "source_id": "4576",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "row_count": "2",
+          "first_id": "3611",
+          "last_id": "3631"
+        },
+        {
+          "source_id": "4577",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "row_count": "2",
+          "first_id": "3612",
+          "last_id": "3632"
+        },
+        {
+          "source_id": "4579",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "row_count": "2",
+          "first_id": "3613",
+          "last_id": "3633"
+        },
+        {
+          "source_id": "4580",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "row_count": "2",
+          "first_id": "3614",
+          "last_id": "3634"
+        }
+      ],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  },
+  "decision": "Proposta pending; nessuna modifica alle relazioni, approvazione admin obbligatoria. Verificare journal e sei righe finali dopo approvazione."
+}
