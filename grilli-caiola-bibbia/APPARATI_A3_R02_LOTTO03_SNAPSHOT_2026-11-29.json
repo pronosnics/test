@@ -1,0 +1,442 @@
+{
+  "lot": "A.3-R02-L03",
+  "date": "2026-11-29",
+  "backup": "utente conferma backup prima di R02",
+  "scope": "Solo pdb_plant_id; nessuna revisione farmacologica; riserve originali mantenute",
+  "source_check": "POWO quattro pagine dirette (609128-1,536789-1,815891-1,66466-1) e Paliurus 717707-1 da risultato indicizzato (pagina diretta HTTP429): cinque taxa accettati. Oddo et al. 2002 DOI 10.1080/11263500212331358501, bibliografia e titolo indicizzati; Spadaro Raimondo 2022 DOI 10.29328/journal.afns.1001036, record UniPa e testo indicizzato, non collazione integrale. Tennessee Poison Center pagina indicizzata: irritazione bulbi di giacinto; Dafni Yaniv PMID7990499 abstract indicizzato e PMC4101135 testo indicizzato su H. aureus, non validazione clinica; Molecules 2026 DOI 10.3390/molecules31010087 titolo e abstract indicizzati; PMID35448871 abstract indicizzato e NC State Extension pagina diretta per sintomi gastrointestinali Pancratium. Duke localizzatori registrati, facsimile non ricollazionato; fonti #2164 #2190 #2191 metadati essenziali vuoti. Mancano relazioni dirette rilevate alle fonti moderne citate per #1778 #1860 #1877. Riserva P1 sicurezza, inclusa marruca; nessuna nuova attestazione biblica o terapeutica. Ricerca per genere e meta risultati affini + censimento M20, nessun altro link candidato emerso; non nuovo censimento esaustivo.",
+  "records": [
+    {
+      "medicine": {
+        "id": 1778,
+        "type": "pdb_medicine",
+        "title": "Orniello — manna da frassino: usi storici, mannitolo e sicurezza",
+        "body_text": "Pianta e prodotto non equivalentiL'orniello Fraxinus ornus (Oleaceae) produce per incisione un essudato zuccherino che viene raccolto come «manna». Il suo principale polialcol è il mannitolo, ma la manna intera comprende altri componenti e non coincide con il mannitolo purificato utilizzato in diverse preparazioni mediche.Fonti storicheMoldenke, Plants of the Bible (1952), p.32, riferisce le preparazioni commerciali «in scaglie», «comune» e «grassa» e l'impiego come blando lassativo, emolliente ed espettorante. Duke, Handbook of Medicinal Plants of the Bible (2008), pp.194–196, documenta analoghi usi tradizionali, riportando anche pratiche relative a foglie e corteccia. Questi dati sono attestazioni etnobotaniche e farmacognostiche, non conferme di efficacia clinica per tutte le patologie indicate.Ricerca moderna e prudenzaOddo, Sajeva e Bellini (2002), Plant Biosystems 136(1):29–34, hanno misurato la variazione stagionale di mannitolo e malato nelle foglie di F. ornus e F. angustifolia. Spadaro e Raimondo (2022), Archives of Food and Nutritional Science 6(1):38–48, ripercorrono la produzione siciliana della manna e il suo potenziale nell'alimentazione e nell'industria.L'uso di lassativi osmotici richiede attenzione, soprattutto in caso di ostruzione intestinale, condizioni gastrointestinali importanti o disturbi idroelettrolitici. Non vengono consigliate dosi o sostituzioni di farmaci.",
+        "body_html_base64": "PGgyPlBpYW50YSBlIHByb2RvdHRvIG5vbiBlcXVpdmFsZW50aTwvaDI+PHA+TCdvcm5pZWxsbyA8ZW0+RnJheGludXMgb3JudXM8L2VtPiAoT2xlYWNlYWUpIHByb2R1Y2UgcGVyIGluY2lzaW9uZSB1biBlc3N1ZGF0byB6dWNjaGVyaW5vIGNoZSB2aWVuZSByYWNjb2x0byBjb21lIMKrbWFubmHCuy4gSWwgc3VvIHByaW5jaXBhbGUgcG9saWFsY29sIMOoIGlsIG1hbm5pdG9sbywgbWEgbGEgbWFubmEgaW50ZXJhIGNvbXByZW5kZSBhbHRyaSBjb21wb25lbnRpIGUgbm9uIGNvaW5jaWRlIGNvbiBpbCBtYW5uaXRvbG8gcHVyaWZpY2F0byB1dGlsaXp6YXRvIGluIGRpdmVyc2UgcHJlcGFyYXppb25pIG1lZGljaGUuPC9wPjxoMj5Gb250aSBzdG9yaWNoZTwvaDI+PHA+TW9sZGVua2UsIDxlbT5QbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDE5NTIpLCBwLjMyLCByaWZlcmlzY2UgbGUgcHJlcGFyYXppb25pIGNvbW1lcmNpYWxpIMKraW4gc2NhZ2xpZcK7LCDCq2NvbXVuZcK7IGUgwqtncmFzc2HCuyBlIGwnaW1waWVnbyBjb21lIGJsYW5kbyBsYXNzYXRpdm8sIGVtb2xsaWVudGUgZWQgZXNwZXR0b3JhbnRlLiBEdWtlLCA8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMjAwOCksIHBwLjE5NOKAkzE5NiwgZG9jdW1lbnRhIGFuYWxvZ2hpIHVzaSB0cmFkaXppb25hbGksIHJpcG9ydGFuZG8gYW5jaGUgcHJhdGljaGUgcmVsYXRpdmUgYSBmb2dsaWUgZSBjb3J0ZWNjaWEuIFF1ZXN0aSBkYXRpIHNvbm8gYXR0ZXN0YXppb25pIGV0bm9ib3RhbmljaGUgZSBmYXJtYWNvZ25vc3RpY2hlLCBub24gY29uZmVybWUgZGkgZWZmaWNhY2lhIGNsaW5pY2EgcGVyIHR1dHRlIGxlIHBhdG9sb2dpZSBpbmRpY2F0ZS48L3A+PGgyPlJpY2VyY2EgbW9kZXJuYSBlIHBydWRlbnphPC9oMj48cD5PZGRvLCBTYWpldmEgZSBCZWxsaW5pICgyMDAyKSwgPGVtPlBsYW50IEJpb3N5c3RlbXM8L2VtPiAxMzYoMSk6MjnigJMzNCwgaGFubm8gbWlzdXJhdG8gbGEgdmFyaWF6aW9uZSBzdGFnaW9uYWxlIGRpIG1hbm5pdG9sbyBlIG1hbGF0byBuZWxsZSBmb2dsaWUgZGkgPGVtPkYuIG9ybnVzPC9lbT4gZSA8ZW0+Ri4gYW5ndXN0aWZvbGlhPC9lbT4uIFNwYWRhcm8gZSBSYWltb25kbyAoMjAyMiksIDxlbT5BcmNoaXZlcyBvZiBGb29kIGFuZCBOdXRyaXRpb25hbCBTY2llbmNlPC9lbT4gNigxKTozOOKAkzQ4LCByaXBlcmNvcnJvbm8gbGEgcHJvZHV6aW9uZSBzaWNpbGlhbmEgZGVsbGEgbWFubmEgZSBpbCBzdW8gcG90ZW56aWFsZSBuZWxsJ2FsaW1lbnRhemlvbmUgZSBuZWxsJ2luZHVzdHJpYS48L3A+PHA+TCd1c28gZGkgbGFzc2F0aXZpIG9zbW90aWNpIHJpY2hpZWRlIGF0dGVuemlvbmUsIHNvcHJhdHR1dHRvIGluIGNhc28gZGkgb3N0cnV6aW9uZSBpbnRlc3RpbmFsZSwgY29uZGl6aW9uaSBnYXN0cm9pbnRlc3RpbmFsaSBpbXBvcnRhbnRpIG8gZGlzdHVyYmkgaWRyb2VsZXR0cm9saXRpY2kuIE5vbiB2ZW5nb25vIGNvbnNpZ2xpYXRlIGRvc2kgbyBzb3N0aXR1emlvbmkgZGkgZmFybWFjaS48L3A+",
+        "excerpt_text": "Manna dell'orniello e mannitolo: usi storici documentati, ricerca botanico-chimica e precauzioni sui lassativi.",
+        "status": "publish",
+        "modified_gmt": "2026-11-20 07:46:03",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/orniello-manna-da-frassino-usi-storici-mannitolo-e-sicurezza/",
+        "meta": {
+          "pdb_plant_id": 0,
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "plant": {
+        "id": 1771,
+        "type": "pdb_plant",
+        "title": "Fraxinus ornus L. — Orniello, manna e Baruc 1:10",
+        "status": "publish",
+        "modified_gmt": "2026-11-24 15:18:02",
+        "url": "https://piantedellabibbia.altervista.org/piante/orniello-fraxinus-ornus-l-manna-bibbia-e-botanica/",
+        "meta": {
+          "pdb_scientific_name": "Fraxinus ornus L.",
+          "pdb_authorship": "L.",
+          "pdb_taxon_status": "accepted",
+          "pdb_taxon_authority": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609128-1",
+          "pdb_scientific_synonyms": "Fraxinus montana Salisb. e Ornus europaea Pers. compaiono fra i nomi sinonimici di Kew; Ornus ornus (L.) H.Karst. è indicato come nome non validamente pubblicato; sottospecie ornus e cilicica.",
+          "pdb_vernacular_names": "Orniello; frassino da manna; flowering ash; manna ash.",
+          "pdb_morphology": "Oleaceae, albero deciduo con foglie opposte imparipennate a 5–9 foglioline, infiorescenze bianche profumate in pannocchie, generalmente quattro petali lineari, fiori ermafroditi e maschili funzionali, frutti a samara singola.",
+          "pdb_habitat": "Boschi mediterranei, pendici asciutte collinari/montane calcaree, dal Mediterraneo europeo fino a Turchia e Levante settentrionale.",
+          "pdb_distribution": "Kew POWO: areale nativo europeo meridionale e sudorientale e levantino settentrionale, inclusa Libano-Siria; Post (1896) p.519 documenta il taxon dal Libano all'Amanus. Nessuna prova della specie nel deserto del Sinai di Esodo.",
+          "pdb_uses_nonmedical": "Essudato ricco di mannitolo ottenibile da incisioni del tronco, commercializzato con il nome manna soprattutto nella tradizione siciliana; prodotto di origine vegetale distinto dalla manna di Esodo e dalla voce testuale di Baruc. Precauzioni per gli impieghi lassativi.",
+          "pdb_history": "Moldenke e Moldenke (1952), pp.31–32, ipotesi botanica storica; UBS, Translation Commentary on Baruch 1:10, lettura come offerta cerealicola; Duke (2008), pp.194–196; Post (1896), p.519; Tristram (1867), p.362; Zohary (1982), pp.142–143; Spadaro e Raimondo (2022), manna siciliana.",
+          "pdb_biblical_overview": "Baruc 1:10 in talune tradizioni greche reca manna/manaa, ma il commentario United Bible Societies spiega la lezione come riflesso di minḥāh, offerta di cereali. L'identificazione proposta da Moldenke con essudato del frassino non è supportata dal dato filologico. Esodo 16 e Numeri 11 non nominano Fraxinus ornus.",
+          "pdb_parts": "Tronco, corteccia, foglie, fiori, infiorescenze, samare ed essudato da incisioni.",
+          "pdb_plate_media_id": "1775",
+          "pdb_image_provenance": "",
+          "pdb_botanical_reviewed_at": "2026-11-24",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 1,
+        "items": [
+          {
+            "id": "989",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1778",
+            "page_start": "194",
+            "page_end": "196",
+            "locator": "Manna, Handbook",
+            "claim_summary": "Usi tradizionali della manna e rischi dell'uso dei lassativi, non validazione terapeutica.",
+            "checked_at": "2026-11-20 08:48:07"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "taxon": "Fraxinus ornus"
+    },
+    {
+      "medicine": {
+        "id": 1860,
+        "type": "pdb_medicine",
+        "title": "Giacinto orientale: profumo, medicina popolare e tossicità del bulbo",
+        "body_text": "Fiori profumati e pratiche storicheHyacinthus orientalis L. è coltivato soprattutto per la profumazione primaverile e per il giardinaggio. Duke, Duke's Handbook of Medicinal Plants of the Bible (2008), p.210, riferisce antichi impieghi locali di preparazioni del giacinto per disturbi urinari, ittero e malattie veneree; ricorda anche l'estrazione di sostanze odorose. Le indicazioni tradizionali non costituiscono studi clinici controllati e non permettono di attribuire una terapia riconosciuta alla specie.Non confondere due pianteDuke richiama le radici di «Hyacinthus nonscriptus», oggi trattato dalla tassonomia Kew come ***Hyacinthoides non-scripta*** (bluebell): è un taxon differente dal giacinto orientale. Anche il fatto che sia stato studiato il benzaldeide come componente aromatico non prova un'attività antitumorale del bulbo o dell'essenza di *Hyacinthus orientalis* nell'uomo.Rischi e tutelaIl bulbo non è commestibile. Il contatto con linfa o bulbi può irritare pelle e mucose; la loro ingestione può determinare disturbi gastrointestinali. Il Tennessee Poison Center richiama cristalli di ossalato di calcio e rischio di irritazione. L'ASPCA segnala tossicità per cani, gatti e cavalli. Nessuna preparazione medicinale domestica è raccomandata. La Flora of Israel segnala la pianta selvatica come protetta e non comune; non incoraggiare la raccolta di bulbi spontanei.",
+        "body_html_base64": "PGgyPkZpb3JpIHByb2Z1bWF0aSBlIHByYXRpY2hlIHN0b3JpY2hlPC9oMj48cD48ZW0+SHlhY2ludGh1cyBvcmllbnRhbGlzPC9lbT4gTC4gw6ggY29sdGl2YXRvIHNvcHJhdHR1dHRvIHBlciBsYSBwcm9mdW1hemlvbmUgcHJpbWF2ZXJpbGUgZSBwZXIgaWwgZ2lhcmRpbmFnZ2lvLiBEdWtlLCA8ZW0+RHVrZSdzIEhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDIwMDgpLCA8c3Ryb25nPnAuMjEwPC9zdHJvbmc+LCByaWZlcmlzY2UgYW50aWNoaSBpbXBpZWdoaSBsb2NhbGkgZGkgcHJlcGFyYXppb25pIGRlbCBnaWFjaW50byBwZXIgZGlzdHVyYmkgdXJpbmFyaSwgaXR0ZXJvIGUgbWFsYXR0aWUgdmVuZXJlZTsgcmljb3JkYSBhbmNoZSBsJ2VzdHJhemlvbmUgZGkgc29zdGFuemUgb2Rvcm9zZS4gTGUgaW5kaWNhemlvbmkgdHJhZGl6aW9uYWxpIG5vbiBjb3N0aXR1aXNjb25vIHN0dWRpIGNsaW5pY2kgY29udHJvbGxhdGkgZSBub24gcGVybWV0dG9ubyBkaSBhdHRyaWJ1aXJlIHVuYSB0ZXJhcGlhIHJpY29ub3NjaXV0YSBhbGxhIHNwZWNpZS48L3A+PGgyPk5vbiBjb25mb25kZXJlIGR1ZSBwaWFudGU8L2gyPjxwPkR1a2UgcmljaGlhbWEgbGUgcmFkaWNpIGRpIMKrPGVtPkh5YWNpbnRodXMgbm9uc2NyaXB0dXM8L2VtPsK7LCBvZ2dpIHRyYXR0YXRvIGRhbGxhIHRhc3Nvbm9taWEgS2V3IGNvbWUgKioqSHlhY2ludGhvaWRlcyBub24tc2NyaXB0YSoqKiAoYmx1ZWJlbGwpOiDDqCB1biA8c3Ryb25nPnRheG9uIGRpZmZlcmVudGU8L3N0cm9uZz4gZGFsIGdpYWNpbnRvIG9yaWVudGFsZS4gQW5jaGUgaWwgZmF0dG8gY2hlIHNpYSBzdGF0byBzdHVkaWF0byBpbCBiZW56YWxkZWlkZSBjb21lIGNvbXBvbmVudGUgYXJvbWF0aWNvIG5vbiBwcm92YSB1bidhdHRpdml0w6AgYW50aXR1bW9yYWxlIGRlbCBidWxibyBvIGRlbGwnZXNzZW56YSBkaSAqSHlhY2ludGh1cyBvcmllbnRhbGlzKiBuZWxsJ3VvbW8uPC9wPjxoMj5SaXNjaGkgZSB0dXRlbGE8L2gyPjxwPklsIDxzdHJvbmc+YnVsYm8gbm9uIMOoIGNvbW1lc3RpYmlsZTwvc3Ryb25nPi4gSWwgY29udGF0dG8gY29uIGxpbmZhIG8gYnVsYmkgcHXDsiBpcnJpdGFyZSBwZWxsZSBlIG11Y29zZTsgbGEgbG9ybyBpbmdlc3Rpb25lIHB1w7IgZGV0ZXJtaW5hcmUgZGlzdHVyYmkgZ2FzdHJvaW50ZXN0aW5hbGkuIElsIDxhIGhyZWY9Imh0dHBzOi8vd3d3LnZ1bWMub3JnL3BvaXNvbi1jb250cm9sL3RveGljb2xvZ3ktcXVlc3Rpb24td2Vlay9tYXJjaC0yLTIwMDktYWhoaC1zcHJpbmctYWlyLWFueS10b3hpY2l0aWVzLWJ1bGJzIj5UZW5uZXNzZWUgUG9pc29uIENlbnRlcjwvYT4gcmljaGlhbWEgY3Jpc3RhbGxpIGRpIG9zc2FsYXRvIGRpIGNhbGNpbyBlIHJpc2NoaW8gZGkgaXJyaXRhemlvbmUuIEwnPGEgaHJlZj0iaHR0cHM6Ly93d3cuYXNwY2Eub3JnL3BldC1jYXJlL2FzcGNhLXBvaXNvbi1jb250cm9sL3RveGljLWFuZC1ub24tdG94aWMtcGxhbnRzL2dhcmRlbi1oeWFjaW50aCI+QVNQQ0E8L2E+IHNlZ25hbGEgdG9zc2ljaXTDoCBwZXIgY2FuaSwgZ2F0dGkgZSBjYXZhbGxpLiBOZXNzdW5hIHByZXBhcmF6aW9uZSBtZWRpY2luYWxlIGRvbWVzdGljYSDDqCByYWNjb21hbmRhdGEuIExhIDxhIGhyZWY9Imh0dHBzOi8vZmxvcmEub3JnLmlsL2VuL3BsYW50cy9oeWFvcmkvIj5GbG9yYSBvZiBJc3JhZWw8L2E+IHNlZ25hbGEgbGEgcGlhbnRhIHNlbHZhdGljYSBjb21lIHByb3RldHRhIGUgbm9uIGNvbXVuZTsgbm9uIGluY29yYWdnaWFyZSBsYSByYWNjb2x0YSBkaSBidWxiaSBzcG9udGFuZWkuPC9wPg==",
+        "excerpt_text": "Hyacinthus orientalis: profumo, tradizioni terapeutiche senza prova clinica, differenza da Hyacinthoides non-scripta e precauzioni per bulbi tossici.",
+        "status": "publish",
+        "modified_gmt": "2026-11-20 10:02:57",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/giacinto-orientale-profumo-medicina-popolare-e-tossicita-del-bulbo/",
+        "meta": {
+          "pdb_plant_id": 0,
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "plant": {
+        "id": 1855,
+        "type": "pdb_plant",
+        "title": "Hyacinthus orientalis L. — Giacinto orientale e gigli del Cantico",
+        "status": "publish",
+        "modified_gmt": "2026-11-24 14:50:20",
+        "url": "https://piantedellabibbia.altervista.org/piante/giacinto-orientale-hyacinthus-orientalis-l-il-giglio-delle-valli-nella-bibbia/",
+        "meta": {
+          "pdb_scientific_name": "Hyacinthus orientalis L.",
+          "pdb_authorship": "L.",
+          "pdb_taxon_status": "accepted",
+          "pdb_taxon_authority": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536789-1",
+          "pdb_scientific_synonyms": "Scilla coronaria Salisb., sinonimo omotipico illegittimo secondo Kew. Hyacinthus orientalis subsp. chionophilus e subsp. orientalis sono sottospecie attualmente accettate. Hyacinthoides non-scripta e Muscari sono taxa diversi, non sinonimi.",
+          "pdb_vernacular_names": "Giacinto orientale; giacinto comune; giacinto dei giardini; garden hyacinth; common hyacinth.",
+          "pdb_morphology": "Asparagaceae (sottofamiglia Scilloideae), geofita bulbosa perenne con foglie basali lineari parallelinervie, scapo senza foglie e racemo di fiori azzurri o blu nelle forme spontanee, con sei tepali saldati alla base, sei stami, ovario supero e capsula triloculare con semi.",
+          "pdb_habitat": "Pendii rocciosi, praterie montane e radure del Mediterraneo orientale; le cultivar ornamentali da giardino possono avere racemi molto più densi e colori differenti rispetto alle popolazioni spontanee.",
+          "pdb_distribution": "Kew POWO: nativo della Türkiye centro-meridionale e meridionale fino all'Israele settentrionale e all'Iraq settentrionale; regioni comprendono Libano-Siria e Palestina. Pianta introdotta e coltivata anche in Italia e in Europa occidentale. Flora of Israel la indica come specie spontanea non comune e protetta localmente.",
+          "pdb_uses_nonmedical": "Ornamentale apprezzata per fiori profumati e selezione di cultivar. Bulbi e altre parti sono irritanti e potenzialmente tossici: non equivalgono a rimedi medicinali biblici.",
+          "pdb_history": "Moldenke e Moldenke (1952), pp.114–116, confrontano Hyacinthus orientalis e Lilium candidum fra le proposte per šōšannāh del Cantico. Duke (2008), pp.210–211, esprime cautela sull'identificazione e distingue il genere storico dalle bluebell Hyacinthoides. Tristram (1867), pp.463–464, discute Muscari e altri fiori, non confermando Hyacinthus orientalis. Kew POWO attesta distribuzione e due sottospecie.",
+          "pdb_biblical_overview": "Cantico 2:1–2, 2:16, 4:5 e 6:2–3 utilizza il nome floreale ebraico šōšannāh, non una determinazione del giacinto orientale; la proposta di identificarlo con Hyacinthus orientalis è una delle interpretazioni storiche controverse. Ḥăḇaṣṣeleṯ, anche in Cantico 2:1, è parola distinta dal nome šōšannāh e non va sovrapposta. Non confondere giacinto, Lilium candidum, anemoni, iris o Muscari.",
+          "pdb_parts": "Bulbo e radici, foglie basali, scapo, fiori, tepali, stami, ovario, capsule e semi.",
+          "pdb_plate_media_id": "1856",
+          "pdb_image_provenance": "",
+          "pdb_botanical_reviewed_at": "2026-11-24",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 1,
+        "items": [
+          {
+            "id": "1025",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1860",
+            "page_start": "210",
+            "page_end": "210",
+            "locator": "Hyacinth, folkloric indications and extracts",
+            "claim_summary": "Uso popolare non significa efficacia clinica; distinguere Hyacinthoides non-scripta; tossicità bulbo.",
+            "checked_at": "2026-11-20 11:05:29"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "taxon": "Hyacinthus orientalis"
+    },
+    {
+      "medicine": {
+        "id": 1877,
+        "type": "pdb_medicine",
+        "title": "Giusquiamo dorato: alcaloidi tropanici, medicina storica e rischio di avvelenamento",
+        "body_text": "Una pianta altamente tossicaPer l'identificazione della specie e la bibliografia si veda la scheda botanica Hyoscyamus aureus.Hyoscyamus aureus L. (Solanaceae) contiene alcaloidi tropanici, in particolare iosciamina e scopolamina, che interferiscono con i recettori muscarinici. La loro quantità può variare considerevolmente fra organi, individui e condizioni di crescita. Per queste ragioni foglie, semi, fiori, radici, vapori e preparati non standardizzati vanno considerati potenzialmente pericolosi.Fonti storiche da non trasformare in prescrizioniJames A. Duke, Handbook of Medicinal Plants of the Bible (2008), p.212, raccoglie impieghi popolari per dolore e altre patologie, non sempre distinti per specie di giusquiamo. Dafni e Yaniv, «Solanaceae as medicinal plants in Israel», Journal of Ethnopharmacology 44(1), 1994, pp.11–18, analizzano le risposte di 106 guaritori locali: H. aureus è citato fra le specie utilizzate, perlopiù in pratiche esterne e localizzate. Sono testimonianze etnobotaniche, non sperimentazioni cliniche di efficacia e sicurezza. Non sono descritti dosaggi, ricette o procedure di trattamento.Ricerca biochimica moderna«Production of tropan alkaloids in the in vitro and callus cultures of Hyoscyamus aureus and their genetic stability assessment using ISSR markers» (2014; PMC4101135) documenta la presenza e la variabilità di iosciamina/scopolamina in piante spontanee e colture sperimentali. La ricerca è **chimico-biologica**, non un trattamento approvato per l'uomo. Il fatto che singoli alcaloidi purificati abbiano impieghi medicinali sotto controllo professionale non rende utilizzabile la pianta grezza.Sindrome anticolinergica e urgenza sanitariaLe intossicazioni da piante contenenti tropani possono comportare bocca secca, pupille dilatate, battito rapido, ritenzione urinaria, febbre, disorientamento, allucinazioni e forme gravi di delirium o convulsioni. Quadro descritto da California Poison Control e nelle linee guida cliniche sugli anticolinergici. I dati tossicologici pubblicati su altre specie, per esempio H. niger, servono da riferimento meccanicistico, non devono essere trasformati in misure quantitativamente specifiche di pericolosità per H. aureus. In caso di sospetta ingestione, contattare immediatamente un centro antiveleni o i soccorsi; non tentare preparati domestici.",
+        "body_html_base64": "PGgyPlVuYSBwaWFudGEgYWx0YW1lbnRlIHRvc3NpY2E8L2gyPjxwPlBlciBsJ2lkZW50aWZpY2F6aW9uZSBkZWxsYSBzcGVjaWUgZSBsYSBiaWJsaW9ncmFmaWEgc2kgdmVkYSBsYSA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL3BpYW50ZS9naXVzcXVpYW1vLWRvcmF0by1oeW9zY3lhbXVzLWF1cmV1cy1sLXNoaWtrZXJvbi1ib3RhbmljYS1lLXRvc3NpY2l0YS8iPnNjaGVkYSBib3RhbmljYSA8ZW0+SHlvc2N5YW11cyBhdXJldXM8L2VtPjwvYT4uPC9wPjxwPjxlbT5IeW9zY3lhbXVzIGF1cmV1czwvZW0+IEwuIChTb2xhbmFjZWFlKSBjb250aWVuZSBhbGNhbG9pZGkgdHJvcGFuaWNpLCBpbiBwYXJ0aWNvbGFyZSA8c3Ryb25nPmlvc2NpYW1pbmEgZSBzY29wb2xhbWluYTwvc3Ryb25nPiwgY2hlIGludGVyZmVyaXNjb25vIGNvbiBpIHJlY2V0dG9yaSBtdXNjYXJpbmljaS4gTGEgbG9ybyBxdWFudGl0w6AgcHXDsiB2YXJpYXJlIGNvbnNpZGVyZXZvbG1lbnRlIGZyYSBvcmdhbmksIGluZGl2aWR1aSBlIGNvbmRpemlvbmkgZGkgY3Jlc2NpdGEuIFBlciBxdWVzdGUgcmFnaW9uaSBmb2dsaWUsIHNlbWksIGZpb3JpLCByYWRpY2ksIHZhcG9yaSBlIHByZXBhcmF0aSBub24gc3RhbmRhcmRpenphdGkgdmFubm8gY29uc2lkZXJhdGkgPHN0cm9uZz5wb3RlbnppYWxtZW50ZSBwZXJpY29sb3NpPC9zdHJvbmc+LjwvcD48aDI+Rm9udGkgc3RvcmljaGUgZGEgbm9uIHRyYXNmb3JtYXJlIGluIHByZXNjcml6aW9uaTwvaDI+PHA+SmFtZXMgQS4gRHVrZSwgPGVtPkhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDIwMDgpLCA8c3Ryb25nPnAuMjEyPC9zdHJvbmc+LCByYWNjb2dsaWUgaW1waWVnaGkgcG9wb2xhcmkgcGVyIGRvbG9yZSBlIGFsdHJlIHBhdG9sb2dpZSwgbm9uIHNlbXByZSBkaXN0aW50aSBwZXIgc3BlY2llIGRpIGdpdXNxdWlhbW8uIDxzdHJvbmc+RGFmbmkgZSBZYW5pdjwvc3Ryb25nPiwgwqtTb2xhbmFjZWFlIGFzIG1lZGljaW5hbCBwbGFudHMgaW4gSXNyYWVswrssIDxlbT5Kb3VybmFsIG9mIEV0aG5vcGhhcm1hY29sb2d5PC9lbT4gPHN0cm9uZz40NCgxKSwgMTk5NCwgcHAuMTHigJMxODwvc3Ryb25nPiwgYW5hbGl6emFubyBsZSByaXNwb3N0ZSBkaSAxMDYgZ3Vhcml0b3JpIGxvY2FsaTogPGVtPkguIGF1cmV1czwvZW0+IMOoIGNpdGF0byBmcmEgbGUgc3BlY2llIHV0aWxpenphdGUsIHBlcmxvcGnDuSBpbiBwcmF0aWNoZSBlc3Rlcm5lIGUgbG9jYWxpenphdGUuIFNvbm8gdGVzdGltb25pYW56ZSBldG5vYm90YW5pY2hlLCA8c3Ryb25nPm5vbiBzcGVyaW1lbnRhemlvbmkgY2xpbmljaGUgZGkgZWZmaWNhY2lhIGUgc2ljdXJlenphPC9zdHJvbmc+LiBOb24gc29ubyBkZXNjcml0dGkgZG9zYWdnaSwgcmljZXR0ZSBvIHByb2NlZHVyZSBkaSB0cmF0dGFtZW50by48L3A+PGgyPlJpY2VyY2EgYmlvY2hpbWljYSBtb2Rlcm5hPC9oMj48cD7Cq1Byb2R1Y3Rpb24gb2YgdHJvcGFuIGFsa2Fsb2lkcyBpbiB0aGUgaW4gdml0cm8gYW5kIGNhbGx1cyBjdWx0dXJlcyBvZiA8ZW0+SHlvc2N5YW11cyBhdXJldXM8L2VtPiBhbmQgdGhlaXIgZ2VuZXRpYyBzdGFiaWxpdHkgYXNzZXNzbWVudCB1c2luZyBJU1NSIG1hcmtlcnPCuyAoMjAxNDsgPGEgaHJlZj0iaHR0cHM6Ly9wbWMubmNiaS5ubG0ubmloLmdvdi9hcnRpY2xlcy9QTUM0MTAxMTM1LyI+UE1DNDEwMTEzNTwvYT4pIGRvY3VtZW50YSBsYSBwcmVzZW56YSBlIGxhIHZhcmlhYmlsaXTDoCBkaSBpb3NjaWFtaW5hL3Njb3BvbGFtaW5hIGluIHBpYW50ZSBzcG9udGFuZWUgZSBjb2x0dXJlIHNwZXJpbWVudGFsaS4gTGEgcmljZXJjYSDDqCAqKmNoaW1pY28tYmlvbG9naWNhKiosIG5vbiB1biB0cmF0dGFtZW50byBhcHByb3ZhdG8gcGVyIGwndW9tby4gSWwgZmF0dG8gY2hlIHNpbmdvbGkgYWxjYWxvaWRpIHB1cmlmaWNhdGkgYWJiaWFubyBpbXBpZWdoaSBtZWRpY2luYWxpIHNvdHRvIGNvbnRyb2xsbyBwcm9mZXNzaW9uYWxlIDxzdHJvbmc+bm9uIHJlbmRlIHV0aWxpenphYmlsZSBsYSBwaWFudGEgZ3JlenphPC9zdHJvbmc+LjwvcD48aDI+U2luZHJvbWUgYW50aWNvbGluZXJnaWNhIGUgdXJnZW56YSBzYW5pdGFyaWE8L2gyPjxwPkxlIGludG9zc2ljYXppb25pIGRhIHBpYW50ZSBjb250ZW5lbnRpIHRyb3BhbmkgcG9zc29ubyBjb21wb3J0YXJlIGJvY2NhIHNlY2NhLCBwdXBpbGxlIGRpbGF0YXRlLCBiYXR0aXRvIHJhcGlkbywgcml0ZW56aW9uZSB1cmluYXJpYSwgZmViYnJlLCBkaXNvcmllbnRhbWVudG8sIGFsbHVjaW5hemlvbmkgZSBmb3JtZSBncmF2aSBkaSBkZWxpcml1bSBvIGNvbnZ1bHNpb25pLiBRdWFkcm8gZGVzY3JpdHRvIGRhIDxhIGhyZWY9Imh0dHBzOi8vY2FscG9pc29uLm9yZy9jb250ZW50L2FudGljaG9saW5lcmdpYy1wbGFudHMiPkNhbGlmb3JuaWEgUG9pc29uIENvbnRyb2w8L2E+IGUgbmVsbGUgbGluZWUgZ3VpZGEgY2xpbmljaGUgc3VnbGkgYW50aWNvbGluZXJnaWNpLiBJIGRhdGkgdG9zc2ljb2xvZ2ljaSBwdWJibGljYXRpIHN1IGFsdHJlIHNwZWNpZSwgcGVyIGVzZW1waW8gPGVtPkguIG5pZ2VyPC9lbT4sIHNlcnZvbm8gZGEgPHN0cm9uZz5yaWZlcmltZW50byBtZWNjYW5pY2lzdGljbzwvc3Ryb25nPiwgbm9uIGRldm9ubyBlc3NlcmUgdHJhc2Zvcm1hdGkgaW4gbWlzdXJlIHF1YW50aXRhdGl2YW1lbnRlIHNwZWNpZmljaGUgZGkgcGVyaWNvbG9zaXTDoCBwZXIgPGVtPkguIGF1cmV1czwvZW0+LiBJbiBjYXNvIGRpIHNvc3BldHRhIGluZ2VzdGlvbmUsIGNvbnRhdHRhcmUgaW1tZWRpYXRhbWVudGUgdW4gY2VudHJvIGFudGl2ZWxlbmkgbyBpIHNvY2NvcnNpOyBub24gdGVudGFyZSBwcmVwYXJhdGkgZG9tZXN0aWNpLjwvcD4=",
+        "excerpt_text": "Hyoscyamus aureus: alcaloidi iosciamina/scopolamina, usi storici, Dafni–Yaniv 1994, ricerca sperimentale 2014 e sindrome anticolinergica.",
+        "status": "publish",
+        "modified_gmt": "2026-11-20 10:27:57",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/giusquiamo-dorato-alcaloidi-tropanici-medicina-storica-e-rischio-di-avvelenamento/",
+        "meta": {
+          "pdb_plant_id": 0,
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "plant": {
+        "id": 1873,
+        "type": "pdb_plant",
+        "title": "Hyoscyamus aureus L. — Giusquiamo dorato e Shikkeron",
+        "status": "publish",
+        "modified_gmt": "2026-11-26 09:20:56",
+        "url": "https://piantedellabibbia.altervista.org/piante/giusquiamo-dorato-hyoscyamus-aureus-l-shikkeron-botanica-e-tossicita/",
+        "meta": {
+          "pdb_scientific_name": "Hyoscyamus aureus L.",
+          "pdb_authorship": "L.",
+          "pdb_taxon_status": "accepted",
+          "pdb_taxon_authority": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815891-1",
+          "pdb_scientific_synonyms": "Kew POWO accetta Hyoscyamus aureus L. senza elencare sinonimi nella scheda di taxon consultata. Da distinguere da Hyoscyamus muticus L., H. niger L. e altri giusquiami, che sono specie separate.",
+          "pdb_vernacular_names": "Giusquiamo dorato; giusquiamo giallo; golden henbane.",
+          "pdb_morphology": "Solanaceae, specie biennale o perenne spesso vischiosa e pubescente, con fusti ascendenti/ricadenti, foglie alterne lobate o dentate, fiori giallo-oro con gola purpurea e lobi irregolari, stami e stilo sporgenti, calici persistenti che racchiudono capsule a opercolo con semi.",
+          "pdb_habitat": "Anfratti rocciosi, muri antichi, scarpate sassose, ambienti mediterranei e semi-aridi del Mediterraneo orientale.",
+          "pdb_distribution": "Kew POWO: areale originario Mediterraneo orientale fino all'Iraq nordoccidentale, comprese Palestina, Libano-Siria, Sinai, Egitto, Cipro, Türkiye, Creta e altre regioni. La presenza non documenta un legame botanico col toponimo Shikkeron.",
+          "pdb_uses_nonmedical": "Specie tossica con alcaloidi tropanici ad attività anticolinergica. Le testimonianze d'uso medicinale tradizionale e gli studi fitochimici non forniscono basi per preparazioni o dosaggi domestici.",
+          "pdb_history": "Post (1896), p.571, descrive la specie e l'ecologia regionale; Zohary (1982), p.187, e Duke (2008), p.212, riportano l'ipotesi etimologica del nome Shikkeron per i giusquiami, ma il testo di Giosuè non presenta una pianta. Giuseppe Flavio, Antichità giudaiche III.7.6, confronta il saccharus con il genere Hyoscyamus, senza stabilire Hyoscyamus aureus. Kew POWO conferma il taxon come specie accettata.",
+          "pdb_biblical_overview": "Giosuè 15:11 menziona Shikkeron esclusivamente nel percorso di un confine territoriale. Zohary e Duke hanno proposto un nesso linguistico o storico con i nomi dei giusquiami, in particolare Hyoscyamus aureus, ma non vi sono caratteri botanici testuali che ne provino l'identificazione. Il saccharus descritto da Giuseppe Flavio è testimonianza extrabiblica, non un'identificazione a livello di specie.",
+          "pdb_parts": "Fusti, foglie, fiori, calici, capsule, semi e radici, tutti potenzialmente tossici.",
+          "pdb_plate_media_id": "1874",
+          "pdb_image_provenance": "",
+          "pdb_botanical_reviewed_at": "2026-11-24",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 1,
+        "items": [
+          {
+            "id": "1033",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1877",
+            "page_start": "212",
+            "page_end": "212",
+            "locator": "Golden Henbane, historical indications, hyoscyamine",
+            "claim_summary": "Alcaloidi e pratiche medicinali tradizionali da distinguere dalle evidenze cliniche e dalla tossicità.",
+            "checked_at": "2026-11-20 11:26:20"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "taxon": "Hyoscyamus aureus"
+    },
+    {
+      "medicine": {
+        "id": 2171,
+        "type": "pdb_medicine",
+        "title": "Marruca — Paliurus spina-christi: usi storici, studi di laboratorio e sicurezza",
+        "body_text": "Ambito delle testimonianzePaliurus spina-christi Mill. è una Rhamnaceae il cui impiego etnobotanico è attestato nella letteratura moderna. James A. Duke (Handbook of Medicinal Plants of the Bible, 2008, p. 316) raccoglie attribuzioni storiche di azioni astringenti, antinfiammatorie, diuretiche o relative a disturbi cardiovascolari, riportate da fonti secondarie. Tali elenchi non dimostrano sicurezza, efficacia clinica o indicazioni mediche e non devono essere trasformati in prescrizioni.Ricerca fitochimicaLo studio Multifaceted Evaluation of Paliurus spina-christi ..., Molecules 2026, 31(1),87, esamina ecotipi turchi e caratteristiche chimiche di semi e oli: cianuro d'idrogeno, composti fenolici, vitamina E, steroli e attività di laboratorio. Nell'abstract gli autori riportano HCN nei semi pari a 1,11–1,43 g/kg; questi valori sono concentrazioni sul materiale vegetale e non dosi di esposizione per peso corporeo. La sola comparazione di tali unità con soglie tossicologiche per kg di peso corporeo non consente di dichiarare sicuro il consumo: servono dati su quantità ingerite, trattamento e reale esposizione. La stessa ricerca sottolinea la necessità di standardizzazione e validazione clinica prima di potenziali usi alimentari. Gli esperimenti in vitro o chimici non equivalgono a risultati negli esseri umani.Distinzione alimentare e avvertenzeIl frutto di Paliurus è secco, coriaceo e alato, diverso dalla drupa carnosa di Ziziphus. Duke p.316 segnala confusione nelle affermazioni di commestibilità. Non consumare frutti o semi, non preparare tisane, estratti o tinture a scopo curativo e non trasferire i dosaggi citati nelle fonti storiche all'uso domestico. L'identificazione ipotetica con la corona di spine non ha implicazioni farmacologiche.Per la classificazione e la controversia esegetica si veda la scheda botanica ATL-0151.",
+        "body_html_base64": "PGgyPkFtYml0byBkZWxsZSB0ZXN0aW1vbmlhbnplPC9oMj48cD48ZW0+UGFsaXVydXMgc3BpbmEtY2hyaXN0aTwvZW0+IE1pbGwuIMOoIHVuYSBSaGFtbmFjZWFlIGlsIGN1aSBpbXBpZWdvIGV0bm9ib3RhbmljbyDDqCBhdHRlc3RhdG8gbmVsbGEgbGV0dGVyYXR1cmEgbW9kZXJuYS4gSmFtZXMgQS4gRHVrZSAoPGVtPkhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4sIDIwMDgsIHAuIDMxNikgcmFjY29nbGllIGF0dHJpYnV6aW9uaSBzdG9yaWNoZSBkaSBhemlvbmkgYXN0cmluZ2VudGksIGFudGluZmlhbW1hdG9yaWUsIGRpdXJldGljaGUgbyByZWxhdGl2ZSBhIGRpc3R1cmJpIGNhcmRpb3Zhc2NvbGFyaSwgcmlwb3J0YXRlIGRhIGZvbnRpIHNlY29uZGFyaWUuIFRhbGkgZWxlbmNoaSA8c3Ryb25nPm5vbiBkaW1vc3RyYW5vIHNpY3VyZXp6YSwgZWZmaWNhY2lhIGNsaW5pY2EgbyBpbmRpY2F6aW9uaSBtZWRpY2hlPC9zdHJvbmc+IGUgbm9uIGRldm9ubyBlc3NlcmUgdHJhc2Zvcm1hdGkgaW4gcHJlc2NyaXppb25pLjwvcD48aDI+UmljZXJjYSBmaXRvY2hpbWljYTwvaDI+PHA+TG8gc3R1ZGlvIDxhIGhyZWY9J2h0dHBzOi8vd3d3Lm1kcGkuY29tLzE0MjAtMzA0OS8zMS8xLzg3Jz48ZW0+TXVsdGlmYWNldGVkIEV2YWx1YXRpb24gb2YgUGFsaXVydXMgc3BpbmEtY2hyaXN0aSAuLi48L2VtPjwvYT4sIDxlbT5Nb2xlY3VsZXM8L2VtPiAyMDI2LCAzMSgxKSw4NywgZXNhbWluYSBlY290aXBpIHR1cmNoaSBlIGNhcmF0dGVyaXN0aWNoZSBjaGltaWNoZSBkaSBzZW1pIGUgb2xpOiBjaWFudXJvIGQnaWRyb2dlbm8sIGNvbXBvc3RpIGZlbm9saWNpLCB2aXRhbWluYSBFLCBzdGVyb2xpIGUgYXR0aXZpdMOgIGRpIGxhYm9yYXRvcmlvLiBOZWxsJ2Fic3RyYWN0IGdsaSBhdXRvcmkgcmlwb3J0YW5vIEhDTiBuZWkgc2VtaSBwYXJpIGEgMSwxMeKAkzEsNDMgZy9rZzsgcXVlc3RpIHZhbG9yaSBzb25vIGNvbmNlbnRyYXppb25pIHN1bCBtYXRlcmlhbGUgdmVnZXRhbGUgZSBub24gZG9zaSBkaSBlc3Bvc2l6aW9uZSBwZXIgcGVzbyBjb3Jwb3Jlby4gTGEgc29sYSBjb21wYXJhemlvbmUgZGkgdGFsaSB1bml0w6AgY29uIHNvZ2xpZSB0b3NzaWNvbG9naWNoZSBwZXIga2cgZGkgcGVzbyBjb3Jwb3JlbyBub24gY29uc2VudGUgZGkgZGljaGlhcmFyZSBzaWN1cm8gaWwgY29uc3Vtbzogc2Vydm9ubyBkYXRpIHN1IHF1YW50aXTDoCBpbmdlcml0ZSwgdHJhdHRhbWVudG8gZSByZWFsZSBlc3Bvc2l6aW9uZS4gTGEgc3Rlc3NhIHJpY2VyY2Egc290dG9saW5lYSBsYSBuZWNlc3NpdMOgIGRpIHN0YW5kYXJkaXp6YXppb25lIGUgdmFsaWRhemlvbmUgY2xpbmljYSBwcmltYSBkaSBwb3RlbnppYWxpIHVzaSBhbGltZW50YXJpLiBHbGkgZXNwZXJpbWVudGkgaW4gdml0cm8gbyBjaGltaWNpIG5vbiBlcXVpdmFsZ29ubyBhIHJpc3VsdGF0aSBuZWdsaSBlc3NlcmkgdW1hbmkuPC9wPjxoMj5EaXN0aW56aW9uZSBhbGltZW50YXJlIGUgYXZ2ZXJ0ZW56ZTwvaDI+PHA+SWwgZnJ1dHRvIGRpIDxlbT5QYWxpdXJ1czwvZW0+IMOoIHNlY2NvLCBjb3JpYWNlbyBlIGFsYXRvLCBkaXZlcnNvIGRhbGxhIGRydXBhIGNhcm5vc2EgZGkgPGVtPlppemlwaHVzPC9lbT4uIER1a2UgcC4zMTYgc2VnbmFsYSBjb25mdXNpb25lIG5lbGxlIGFmZmVybWF6aW9uaSBkaSBjb21tZXN0aWJpbGl0w6AuIDxzdHJvbmc+Tm9uIGNvbnN1bWFyZSBmcnV0dGkgbyBzZW1pLCBub24gcHJlcGFyYXJlIHRpc2FuZSwgZXN0cmF0dGkgbyB0aW50dXJlIGEgc2NvcG8gY3VyYXRpdm8gZSBub24gdHJhc2ZlcmlyZSBpIGRvc2FnZ2kgY2l0YXRpIG5lbGxlIGZvbnRpIHN0b3JpY2hlIGFsbCd1c28gZG9tZXN0aWNvLjwvc3Ryb25nPiBMJ2lkZW50aWZpY2F6aW9uZSBpcG90ZXRpY2EgY29uIGxhIGNvcm9uYSBkaSBzcGluZSBub24gaGEgaW1wbGljYXppb25pIGZhcm1hY29sb2dpY2hlLjwvcD48cD5QZXIgbGEgY2xhc3NpZmljYXppb25lIGUgbGEgY29udHJvdmVyc2lhIGVzZWdldGljYSBzaSB2ZWRhIGxhIDxhIGhyZWY9J2h0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvcGlhbnRlL3NwaW5vY3Jpc3RpLXBhbGl1cnVzLXNwaW5hLWNocmlzdGktY29yb25hLXNwaW5lLWJpYmJpYS8nPnNjaGVkYSBib3RhbmljYSBBVEwtMDE1MTwvYT4uPC9wPg==",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-21 09:36:02",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/paliurus-spina-christi-medicina-tradizionale-sicurezza/",
+        "meta": {
+          "pdb_plant_id": 0,
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "plant": {
+        "id": 2159,
+        "type": "pdb_plant",
+        "title": "Paliurus spina-christi Mill. — Spinocristi e corona di spine",
+        "status": "publish",
+        "modified_gmt": "2026-11-26 09:37:25",
+        "url": "https://piantedellabibbia.altervista.org/piante/spinocristi-paliurus-spina-christi-corona-spine-bibbia/",
+        "meta": {
+          "pdb_scientific_name": "Paliurus spina-christi",
+          "pdb_authorship": "Mill.",
+          "pdb_taxon_status": "accepted",
+          "pdb_taxon_authority": "https://powo.science.kew.org/taxon/717707-1",
+          "pdb_scientific_synonyms": "Rhamnus paliurus L. (sin. omotipico); Paliurus aculeatus Lam. (sin. eterotipico); Paliurus australis Gaertn. (nom. illeg. superfl.); Ziziphus paliurus (L.) Willd. (sin. omotipico). Da non confondere con Ziziphus spina-christi.",
+          "pdb_vernacular_names": "marruca; spinocristi; spina di Cristo; Christ's thorn; Samur (nome vernacolare storico, da non trattare come equivalente univoco)",
+          "pdb_morphology": "Arbusto deciduo spinoso, rami zigzaganti, foglie alterne subdistiche ovate 3-nervate; due spine stipolari diseguali una diritta e una uncinata; fiori piccoli giallo-verdi pentameri; frutto secco samaroide con larga ala circolare e 2–3 semi.",
+          "pdb_habitat": "Garighe, siepi e cespuglieti mediterranei asciutti del Levante, in siti soleggiati e ben drenati.",
+          "pdb_distribution": "Kew POWO: nativo Mediterraneo–Asia centrale/Afghanistan nord-occidentale, incluso Palestine e Lebanon-Syria; presenza storica presso Gerusalemme discussa in Tristram/Post/Moldenke.",
+          "pdb_uses_nonmedical": "Siepi spinosissime, ornamentale; frutti secchi non equiparabili ai frutti alimentari carnosi di Ziziphus.",
+          "pdb_history": "Tradizione storica identifica Paliurus aculeatus = P. spina-christi con possibile materia della corona di spine di Gesù; altre tradizioni preferiscono Ziziphus, Zohary propone anche Sarcopoterium. Nessuna dimostrazione di specie.",
+          "pdb_biblical_overview": "Matteo 27:29, Marco 15:17, Giovanni 19:2 e 19:5: stephanos ex akanthon, nome generico delle spine, identificazione Paliurus controversa. Ebraico shamir in Isaia 7 e atad in Giudici 9 non sono provati per Paliurus.",
+          "pdb_parts": "Rami spinosi, foglie, piccoli fiori, frutti secchi alati, semi; medicina tradizionale non convalidata clinicamente, nessuna raccomandazione alimentare.",
+          "pdb_plate_media_id": "2160",
+          "pdb_image_provenance": "Tavola botanica digitale originale, stile ottocentesco, file atl-0151-paliurus-spina-christi-tavola-botanica.webp; 1086×1448 px, 385758 byte; SHA256 30a70c2086f6874b8aa2c27deea2fe50f13d7236a4b1c45b98beb72d4fa95b14. Trasferita 21/11/2026 in 17 chunk Base64 via MCP pdb/atlas-media-start/chunk/finish; checksum server identico, attachment #2160, featured #2160. Originale WebP conservato in Libreria PIANTE DELLA BIBBIA.",
+          "pdb_botanical_reviewed_at": "2026-11-24",
+          "pdb_editorial_status": "revisionata; 9 citazioni fonti strutturate, 4 identificazioni controverse, passo/lemma e medicina collegati; QA finale"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "1219",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "2171",
+            "page_start": "316",
+            "page_end": "316",
+            "locator": "",
+            "claim_summary": "Duke elenca usi etnobotanici e segnala mancata sicurezza di commestibilità.",
+            "checked_at": "2026-11-21 10:23:03"
+          },
+          {
+            "id": "1220",
+            "source_id": "2164",
+            "object_type": "pdb_medicine",
+            "object_id": "2171",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Molecules 2026 31(1), articolo 87",
+            "claim_summary": "Dati chimici su semi, oli e HCN, senza validazione clinica.",
+            "checked_at": "2026-11-21 10:23:04"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "taxon": "Paliurus spina-christi"
+    },
+    {
+      "medicine": {
+        "id": 2194,
+        "type": "pdb_medicine",
+        "title": "Giglio di mare — Pancratium maritimum: alcaloidi, usi storici e tossicità",
+        "body_text": "Identità e quadro delle provePancratium maritimum L. appartiene alle Amaryllidaceae, famiglia di piante bulbose produttrici di differenti alcaloidi. Duke (2008, pp.316–317) raccoglie menzioni storiche ed etnobotaniche di parti del giglio di mare impiegate localmente come preparazioni tradizionali. Queste attestazioni non equivalgono a prove cliniche di efficacia o sicurezza, e alcuni resoconti antichi di commestibilità sono in tensione con i dati moderni di tossicità.Composti studiati e limitiLo studio Cytotoxicity and Antiviral Properties of Alkaloids Isolated from Pancratium maritimum (2022) identifica, in campioni calabresi, alcaloidi fra cui licorina, 9-O-demetillicorina, emantamina, emantidina, tazettina e altri. Si tratta di sostanze e bioattività esaminate con metodi di laboratorio: eventuali effetti citotossici o antivirali sperimentali non significano che bulbi, estratti o tisane siano farmaci validati.Avvertenze alimentariNC State University Extension classifica la pianta come potenzialmente tossica: il consumo dei bulbi può provocare nausea, vomito e diarrea. Non raccogliere o ingerire bulbi, semi o foglie, non preparare rimedi domestici e non imitare dosi riportate da manuali storici. La crescita sulle dune aggiunge ragioni ecologiche per evitare il prelievo spontaneo.Il legame con la «rosa di Saron» e i «gigli dei campi» è controverso e non dimostra proprietà medicinali. Approfondimento nella scheda botanica ATL-0152.",
+        "body_html_base64": "PGgyPklkZW50aXTDoCBlIHF1YWRybyBkZWxsZSBwcm92ZTwvaDI+PHA+PGVtPlBhbmNyYXRpdW0gbWFyaXRpbXVtPC9lbT4gTC4gYXBwYXJ0aWVuZSBhbGxlIEFtYXJ5bGxpZGFjZWFlLCBmYW1pZ2xpYSBkaSBwaWFudGUgYnVsYm9zZSBwcm9kdXR0cmljaSBkaSBkaWZmZXJlbnRpIGFsY2Fsb2lkaS4gRHVrZSAoMjAwOCwgcHAuMzE24oCTMzE3KSByYWNjb2dsaWUgbWVuemlvbmkgc3RvcmljaGUgZWQgZXRub2JvdGFuaWNoZSBkaSBwYXJ0aSBkZWwgZ2lnbGlvIGRpIG1hcmUgaW1waWVnYXRlIGxvY2FsbWVudGUgY29tZSBwcmVwYXJhemlvbmkgdHJhZGl6aW9uYWxpLiBRdWVzdGUgYXR0ZXN0YXppb25pIG5vbiBlcXVpdmFsZ29ubyBhIHByb3ZlIGNsaW5pY2hlIGRpIGVmZmljYWNpYSBvIHNpY3VyZXp6YSwgZSBhbGN1bmkgcmVzb2NvbnRpIGFudGljaGkgZGkgY29tbWVzdGliaWxpdMOgIHNvbm8gaW4gdGVuc2lvbmUgY29uIGkgZGF0aSBtb2Rlcm5pIGRpIHRvc3NpY2l0w6AuPC9wPjxoMj5Db21wb3N0aSBzdHVkaWF0aSBlIGxpbWl0aTwvaDI+PHA+TG8gc3R1ZGlvIDxhIGhyZWY9J2h0dHBzOi8vcHVibWVkLm5jYmkubmxtLm5paC5nb3YvMzU0NDg4NzEvJz5DeXRvdG94aWNpdHkgYW5kIEFudGl2aXJhbCBQcm9wZXJ0aWVzIG9mIEFsa2Fsb2lkcyBJc29sYXRlZCBmcm9tIDxlbT5QYW5jcmF0aXVtIG1hcml0aW11bTwvZW0+PC9hPiAoMjAyMikgaWRlbnRpZmljYSwgaW4gY2FtcGlvbmkgY2FsYWJyZXNpLCBhbGNhbG9pZGkgZnJhIGN1aSA8c3Ryb25nPmxpY29yaW5hPC9zdHJvbmc+LCA5LU8tZGVtZXRpbGxpY29yaW5hLCBlbWFudGFtaW5hLCBlbWFudGlkaW5hLCB0YXpldHRpbmEgZSBhbHRyaS4gU2kgdHJhdHRhIGRpIHNvc3RhbnplIGUgYmlvYXR0aXZpdMOgIGVzYW1pbmF0ZSBjb24gbWV0b2RpIGRpIGxhYm9yYXRvcmlvOiBldmVudHVhbGkgZWZmZXR0aSBjaXRvdG9zc2ljaSBvIGFudGl2aXJhbGkgc3BlcmltZW50YWxpIG5vbiBzaWduaWZpY2FubyBjaGUgYnVsYmksIGVzdHJhdHRpIG8gdGlzYW5lIHNpYW5vIGZhcm1hY2kgdmFsaWRhdGkuPC9wPjxoMj5BdnZlcnRlbnplIGFsaW1lbnRhcmk8L2gyPjxwPjxhIGhyZWY9J2h0dHBzOi8vcGxhbnRzLmNlcy5uY3N1LmVkdS9wbGFudHMvcGFuY3JhdGl1bS1tYXJpdGltdW0vJz5OQyBTdGF0ZSBVbml2ZXJzaXR5IEV4dGVuc2lvbjwvYT4gY2xhc3NpZmljYSBsYSBwaWFudGEgY29tZSBwb3RlbnppYWxtZW50ZSB0b3NzaWNhOiBpbCBjb25zdW1vIGRlaSA8c3Ryb25nPmJ1bGJpPC9zdHJvbmc+IHB1w7IgcHJvdm9jYXJlIG5hdXNlYSwgdm9taXRvIGUgZGlhcnJlYS4gPHN0cm9uZz5Ob24gcmFjY29nbGllcmUgbyBpbmdlcmlyZSBidWxiaSwgc2VtaSBvIGZvZ2xpZSwgbm9uIHByZXBhcmFyZSByaW1lZGkgZG9tZXN0aWNpIGUgbm9uIGltaXRhcmUgZG9zaSByaXBvcnRhdGUgZGEgbWFudWFsaSBzdG9yaWNpLjwvc3Ryb25nPiBMYSBjcmVzY2l0YSBzdWxsZSBkdW5lIGFnZ2l1bmdlIHJhZ2lvbmkgZWNvbG9naWNoZSBwZXIgZXZpdGFyZSBpbCBwcmVsaWV2byBzcG9udGFuZW8uPC9wPjxwPklsIGxlZ2FtZSBjb24gbGEgwqtyb3NhIGRpIFNhcm9uwrsgZSBpIMKrZ2lnbGkgZGVpIGNhbXBpwrsgw6ggY29udHJvdmVyc28gZSBub24gZGltb3N0cmEgcHJvcHJpZXTDoCBtZWRpY2luYWxpLiBBcHByb2ZvbmRpbWVudG8gbmVsbGEgPGEgaHJlZj0naHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9waWFudGUvZ2lnbGlvLWRpLW1hcmUtcGFuY3JhdGl1bS1tYXJpdGltdW0tcm9zYS1zYXJvbi1iaWJiaWEvJz5zY2hlZGEgYm90YW5pY2EgQVRMLTAxNTI8L2E+LjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-21 09:49:00",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/pancratium-maritimum-usi-medicinali-alcaloidi-tossicita/",
+        "meta": {
+          "pdb_plant_id": 0,
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "plant": {
+        "id": 2187,
+        "type": "pdb_plant",
+        "title": "Pancratium maritimum L. — Giglio di mare e rosa di Saron",
+        "status": "publish",
+        "modified_gmt": "2026-11-24 20:17:50",
+        "url": "https://piantedellabibbia.altervista.org/piante/giglio-di-mare-pancratium-maritimum-rosa-saron-bibbia/",
+        "meta": {
+          "pdb_scientific_name": "Pancratium maritimum",
+          "pdb_authorship": "L.",
+          "pdb_taxon_status": "accepted",
+          "pdb_taxon_authority": "https://powo.science.kew.org/taxon/66466-1",
+          "pdb_scientific_synonyms": "Hymenocallis maritima (L.) M.Roem. (sinonimo omotipico); Pancratium carolinianum L., Pancratium aegyptiacum M.Roem. (sinonimi eterotipici secondo Kew).",
+          "pdb_vernacular_names": "giglio di mare; giglio marino; sea daffodil; sea lily; susan al bahr (arabo storico secondo Zohary)",
+          "pdb_morphology": "Geofita perenne bulbosa con radici contrattili, foglie basali nastriformi glauche; scapo robusto con spata di due brattee; ombrella di 2–8 (Post) a 4–10 fiori (Zohary), bianchi e fragranti, con tubo lungo, sei tepali stretti, corona staminale membranosa; ovario infero triloculare, capsula trivalve, semi neri spugnosi galleggianti.",
+          "pdb_habitat": "Dune e sabbie litoranee mediterranee, talvolta mobili, con bulbi profondi e fioritura in tarda estate.",
+          "pdb_distribution": "Kew POWO (2026): nativo dalle Canarie (Fuerteventura) attraverso Mediterraneo fino alle coste del Mar Nero; presente naturalmente anche in Palestine, Lebanon-Syria, Sinai, Egypt, Italy e altre coste mediterranee.",
+          "pdb_uses_nonmedical": "Ornamentale; non consumare bulbi o parti selvatiche a causa di alcaloidi potenzialmente tossici.",
+          "pdb_history": "Ipotesi storiche di associazione con 'rosa di Saron' (Cantico 2:1) e 'giglio' biblico; contestate esplicitamente da Zohary 1982 e Moldenke 1952 per problemi linguistici e fenologici.",
+          "pdb_biblical_overview": "Cantico 2:1–2: ebraico ḥăḇaṣṣeleṯ e šôšannâ, due lemmi diversi, non attribuibili con certezza a Pancratium; Isaia 35:1 (ḥăḇaṣṣeleṯ); Matteo 6:28–30 e Luca 12:27–28 (greco κρίνα) descrivono genericamente fiori. Relazioni con Pancratium controverse, non identità certa.",
+          "pdb_parts": "Bulbo, radici contrattili, foglie, scapo e spata, fiori bianchi, capsule triloculari, semi galleggianti; rischio tossicologico per alcaloidi.",
+          "pdb_plate_media_id": "2188",
+          "pdb_image_provenance": "Illustrazione botanica originale realizzata per l'Atlante Piante della Bibbia e dedicata a Pancratium maritimum, con i principali caratteri di fiori, foglie e bulbo; non si tratta di un reperto storico o di una chiave diagnostica.",
+          "pdb_botanical_reviewed_at": "2026-11-24",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "1232",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "2194",
+            "page_start": "316",
+            "page_end": "317",
+            "locator": "",
+            "claim_summary": "Duke riporta tradizioni etnobotaniche e notizie di tossicità senza convalida clinica.",
+            "checked_at": "2026-11-21 10:48:38"
+          },
+          {
+            "id": "1233",
+            "source_id": "2190",
+            "object_type": "pdb_medicine",
+            "object_id": "2194",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PubMed PMID 35448871 (2022)",
+            "claim_summary": "Alcaloidi isolati studiati in laboratorio, senza efficacia clinica accertata.",
+            "checked_at": "2026-11-21 10:48:40"
+          },
+          {
+            "id": "1234",
+            "source_id": "2191",
+            "object_type": "pdb_medicine",
+            "object_id": "2194",
+            "page_start": "",
+            "page_end": "",
+            "locator": "NC State Extension scheda Pancratium maritimum",
+            "claim_summary": "Segnalati effetti gastrointestinali dopo ingestione del bulbo.",
+            "checked_at": "2026-11-21 10:48:41"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "taxon": "Pancratium maritimum"
+    }
+  ]
+}
