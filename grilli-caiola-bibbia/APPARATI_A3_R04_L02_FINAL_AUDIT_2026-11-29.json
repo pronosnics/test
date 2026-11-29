@@ -1,0 +1,138 @@
+{
+  "phase": "R04-L02",
+  "audit": [
+    {
+      "id": 2038,
+      "local": true,
+      "h1": 1,
+      "main": true,
+      "missing_alt": 0,
+      "notes": [],
+      "warnings": [],
+      "sha": "49ad46b5985141965c0b12d07eacc24416415c11bcb3bf5c98c30263c8ad4765"
+    },
+    {
+      "id": 2055,
+      "local": true,
+      "h1": 1,
+      "main": true,
+      "missing_alt": 0,
+      "notes": [],
+      "warnings": [],
+      "sha": "78dee2e4f361753dd6e1ae3fa7c1b617278cba60ef5692b13ce0d40a69be6255"
+    },
+    {
+      "id": 874,
+      "local": true,
+      "h1": 1,
+      "main": true,
+      "missing_alt": 0,
+      "notes": [],
+      "warnings": [],
+      "sha": "730414934dedd8158a1a3a7b1472290350e413482790f2f78c0cd0b0c7b69471"
+    },
+    {
+      "id": 878,
+      "local": true,
+      "h1": 1,
+      "main": true,
+      "missing_alt": 0,
+      "notes": [],
+      "warnings": [],
+      "sha": "6b07c9591267f47217360a291d315e0f86b76b30ac9595955ed21fbd66d9de66"
+    }
+  ],
+  "reconciliation": {
+    "pending": {
+      "id": "4b3327ba-c888-4512-9693-c2846d288d09",
+      "status": "pending",
+      "created": "2026-11-29 11:41:58",
+      "reason": "R04-L02: allineamento delle due relazioni composite alla rettifica scientifica della fonte #877; preservare fonte, oggetti e relazioni, senza fusioni o cancellazioni.",
+      "operations": [
+        {
+          "kind": "source_citations",
+          "before": {
+            "id": "485",
+            "source_id": "877",
+            "object_type": "pdb_plant",
+            "object_id": "874",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID 33110881; PMID 19384022",
+            "claim_summary": "Rischi clinici cardiaci e oculari della calotropide",
+            "checked_at": "2026-11-18 13:38:23"
+          },
+          "after": {
+            "id": "485",
+            "source_id": "877",
+            "object_type": "pdb_plant",
+            "object_id": "874",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID 33110881 (specie incerta); PMID 19384022 (C. procera)",
+            "claim_summary": "Iyadurai et al. 2020: cardiotossicità del genere Calotropis, identificazione specifica contraddittoria nel testo. Basak et al. 2009: danno oculare da lattice di C. procera in 29 occhi. Non prova di efficacia.",
+            "checked_at": "2026-11-18 13:38:23"
+          },
+          "merge": null,
+          "merge_mode": "preserve",
+          "fingerprint": "6b5965c946958f606ad860c35f8d655f0d46b3ac42e75bfe166aff61e2824129",
+          "merge_fingerprint": null,
+          "passage_term_snapshot": null
+        },
+        {
+          "kind": "source_citations",
+          "before": {
+            "id": "490",
+            "source_id": "877",
+            "object_type": "pdb_medicine",
+            "object_id": "878",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID 33110881; PMID 19384022",
+            "claim_summary": "Articoli clinici su cardiotossicità e lesioni oculari",
+            "checked_at": "2026-11-18 13:38:31"
+          },
+          "after": {
+            "id": "490",
+            "source_id": "877",
+            "object_type": "pdb_medicine",
+            "object_id": "878",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID 33110881 (specie incerta); PMID 19384022 (C. procera)",
+            "claim_summary": "Iyadurai et al. 2020: cardiotossicità del genere Calotropis, identificazione specifica contraddittoria nel testo. Basak et al. 2009: danno oculare da lattice di C. procera in 29 occhi. Non prova di efficacia.",
+            "checked_at": "2026-11-18 13:38:31"
+          },
+          "merge": null,
+          "merge_mode": "preserve",
+          "fingerprint": "df8ef56676abc193972ed518c8eac03b34dd800ec8c4e28574cca3b490a39d6d",
+          "merge_fingerprint": null,
+          "passage_term_snapshot": null
+        }
+      ]
+    }
+  },
+  "relations": {
+    "874": 15,
+    "878": 6,
+    "2038": 15,
+    "2055": 7,
+    "total": 43,
+    "added": 12,
+    "original": 31
+  },
+  "published_sources": [
+    8881,
+    8882,
+    8885,
+    8886,
+    8887,
+    8897
+  ],
+  "scope": "Scientific editorial review and local renderer completed; administrative reconciliation pending; public HTTP and localhost not verified; full texts not all accessible.",
+  "candidates": [
+    "PMID18434859",
+    "PMID31114124",
+    "PMID21087619 (animal toxicology, not human clinical evidence)"
+  ]
+}
