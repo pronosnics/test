@@ -1,0 +1,453 @@
+{
+  "lot": "A.3-R02-L01",
+  "date": "2026-11-29",
+  "backup": "utente conferma backup",
+  "scope": "Solo pdb_plant_id; nessuna revisione farmacologica; riserve originali mantenute",
+  "source_check": "POWO cinque specie accettate, link nei metadati botanici; PMID40918514 abstract indicizzato; PMID21527781 abstract indicizzato (C. solstitialis e Acroptilon repens, non C. calcitrapa); Oxford Plants400 testo fiori/boccioli; PMC11597752 rassegna del genere, estratti indicizzati anche C. africana; C. cancellatus s.str. accettata separatamente e sinonimia damascenus verificata. Duke record e localizzatori riletti, facsimile non ricollazionato in questo lotto; nessuna attestazione di efficacia o identità biblica. Ricerca per genere e meta dei risultati affini + censimento M20: nessun altro link candidato emerso; ricerca nominale non nuova scansione esaustiva. Precheck iniziale troppo restrittivo su C. africana abbreviato nel corpo, nessuna scrittura; corretto dopo rilettura.",
+  "records": [
+    {
+      "medicine": {
+        "id": 911,
+        "type": "pdb_medicine",
+        "title": "Cartamo — Carthamus tinctorius: impieghi storici, studi e sicurezza",
+        "body_text": "Il cartamo (Carthamus tinctorius L.) è una pianta tintoria, alimentare e oleaginosa. È fondamentale distinguere olio alimentare dei semi, fiori essiccati ed estratti floreali concentrati: non sono prodotti intercambiabili per composizione e rischi.Duke: testimonianze storiche alle pp. 82–83Duke, Handbook of Medicinal Plants of the Bible (2008), voce «Safflower», elenca molte attività e indicazioni tradizionali, soprattutto legate a dolori, febbre, ciclo mestruale, affezioni cutanee e uso storico in medicina asiatica e mediorientale. Repertori ayurvedici, unani, iraniani, libanesi e di altre aree hanno attribuito ai fiori e all'olio usi diversi. Le sigle di «Activities» e «Indications» indicano prove eterogenee, non prescrizioni o consenso clinico. La sezione «Dosages» documenta impieghi storici che non sono riprodotti come ricette.Dati sperimentali e revisione 2025Le ricerche prendono in esame soprattutto flavonoidi e pigmenti gialli del cartamo, con risultati preclinici e alcuni contesti clinici specifici: Bai, Yang e Wang (2025), PMID 40918514. L'esistenza di attività in vitro o animali, o l'utilizzo di preparati standardizzati in studi clinici, non autorizza l'uso generico di infusi casalinghi come cura cardiovascolare, oncologica o di altre patologie.Controindicazioni e precauzioniDuke, sezione «DOWNSIDES», p. 83, segnala possibili attività uterotoniche/emmenagoghe e problemi di sanguinamento, con cautela in caso di gravidanza, disturbi emorragici o ulcera peptica. È necessario considerare anche possibili interazioni con farmaci anticoagulanti o antiaggreganti. Non usare fiori o estratti concentrati come automedicazione. Il normale impiego alimentare di olio conforme agli standard nutrizionali è una questione distinta da queste preparazioni medicinali.",
+        "body_html_base64": "PHA+SWwgPHN0cm9uZz5jYXJ0YW1vPC9zdHJvbmc+ICg8ZW0+Q2FydGhhbXVzIHRpbmN0b3JpdXM8L2VtPiBMLikgw6ggdW5hIHBpYW50YSB0aW50b3JpYSwgYWxpbWVudGFyZSBlIG9sZWFnaW5vc2EuIMOIIGZvbmRhbWVudGFsZSBkaXN0aW5ndWVyZSA8c3Ryb25nPm9saW8gYWxpbWVudGFyZSBkZWkgc2VtaTwvc3Ryb25nPiwgPHN0cm9uZz5maW9yaSBlc3NpY2NhdGk8L3N0cm9uZz4gZWQgPHN0cm9uZz5lc3RyYXR0aSBmbG9yZWFsaSBjb25jZW50cmF0aTwvc3Ryb25nPjogbm9uIHNvbm8gcHJvZG90dGkgaW50ZXJjYW1iaWFiaWxpIHBlciBjb21wb3NpemlvbmUgZSByaXNjaGkuPC9wPjxoMj5EdWtlOiB0ZXN0aW1vbmlhbnplIHN0b3JpY2hlIGFsbGUgcHAuIDgy4oCTODM8L2gyPjxwPkR1a2UsIDxlbT5IYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgyMDA4KSwgdm9jZSDCq1NhZmZsb3dlcsK7LCBlbGVuY2EgbW9sdGUgYXR0aXZpdMOgIGUgaW5kaWNhemlvbmkgdHJhZGl6aW9uYWxpLCBzb3ByYXR0dXR0byBsZWdhdGUgYSBkb2xvcmksIGZlYmJyZSwgY2ljbG8gbWVzdHJ1YWxlLCBhZmZlemlvbmkgY3V0YW5lZSBlIHVzbyBzdG9yaWNvIGluIG1lZGljaW5hIGFzaWF0aWNhIGUgbWVkaW9yaWVudGFsZS4gUmVwZXJ0b3JpIGF5dXJ2ZWRpY2ksIHVuYW5pLCBpcmFuaWFuaSwgbGliYW5lc2kgZSBkaSBhbHRyZSBhcmVlIGhhbm5vIGF0dHJpYnVpdG8gYWkgZmlvcmkgZSBhbGwnb2xpbyB1c2kgZGl2ZXJzaS4gTGUgc2lnbGUgZGkgwqtBY3Rpdml0aWVzwrsgZSDCq0luZGljYXRpb25zwrsgaW5kaWNhbm8gcHJvdmUgZXRlcm9nZW5lZSwgbm9uIHByZXNjcml6aW9uaSBvIGNvbnNlbnNvIGNsaW5pY28uIExhIHNlemlvbmUgwqtEb3NhZ2VzwrsgZG9jdW1lbnRhIGltcGllZ2hpIHN0b3JpY2kgY2hlIG5vbiBzb25vIHJpcHJvZG90dGkgY29tZSByaWNldHRlLjwvcD48aDI+RGF0aSBzcGVyaW1lbnRhbGkgZSByZXZpc2lvbmUgMjAyNTwvaDI+PHA+TGUgcmljZXJjaGUgcHJlbmRvbm8gaW4gZXNhbWUgc29wcmF0dHV0dG8gZmxhdm9ub2lkaSBlIHBpZ21lbnRpIGdpYWxsaSBkZWwgY2FydGFtbywgY29uIHJpc3VsdGF0aSBwcmVjbGluaWNpIGUgYWxjdW5pIGNvbnRlc3RpIGNsaW5pY2kgc3BlY2lmaWNpOiA8YSBocmVmPSJodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzQwOTE4NTE0LyI+QmFpLCBZYW5nIGUgV2FuZyAoMjAyNSksIFBNSUQgNDA5MTg1MTQ8L2E+LiBMJ2VzaXN0ZW56YSBkaSBhdHRpdml0w6AgaW4gdml0cm8gbyBhbmltYWxpLCBvIGwndXRpbGl6em8gZGkgcHJlcGFyYXRpIHN0YW5kYXJkaXp6YXRpIGluIHN0dWRpIGNsaW5pY2ksIG5vbiBhdXRvcml6emEgbCd1c28gZ2VuZXJpY28gZGkgaW5mdXNpIGNhc2FsaW5naGkgY29tZSBjdXJhIGNhcmRpb3Zhc2NvbGFyZSwgb25jb2xvZ2ljYSBvIGRpIGFsdHJlIHBhdG9sb2dpZS48L3A+PGgyPkNvbnRyb2luZGljYXppb25pIGUgcHJlY2F1emlvbmk8L2gyPjxwPkR1a2UsIHNlemlvbmUgwqtET1dOU0lERVPCuywgcC4gODMsIHNlZ25hbGEgcG9zc2liaWxpIGF0dGl2aXTDoCA8c3Ryb25nPnV0ZXJvdG9uaWNoZS9lbW1lbmFnb2doZTwvc3Ryb25nPiBlIHByb2JsZW1pIGRpIHNhbmd1aW5hbWVudG8sIGNvbiBjYXV0ZWxhIGluIGNhc28gZGkgPHN0cm9uZz5ncmF2aWRhbnphPC9zdHJvbmc+LCA8c3Ryb25nPmRpc3R1cmJpIGVtb3JyYWdpY2k8L3N0cm9uZz4gbyA8c3Ryb25nPnVsY2VyYSBwZXB0aWNhPC9zdHJvbmc+LiDDiCBuZWNlc3NhcmlvIGNvbnNpZGVyYXJlIGFuY2hlIHBvc3NpYmlsaSBpbnRlcmF6aW9uaSBjb24gZmFybWFjaSBhbnRpY29hZ3VsYW50aSBvIGFudGlhZ2dyZWdhbnRpLiA8c3Ryb25nPk5vbiB1c2FyZSBmaW9yaSBvIGVzdHJhdHRpIGNvbmNlbnRyYXRpIGNvbWUgYXV0b21lZGljYXppb25lPC9zdHJvbmc+LiBJbCBub3JtYWxlIGltcGllZ28gYWxpbWVudGFyZSBkaSBvbGlvIGNvbmZvcm1lIGFnbGkgc3RhbmRhcmQgbnV0cml6aW9uYWxpIMOoIHVuYSBxdWVzdGlvbmUgZGlzdGludGEgZGEgcXVlc3RlIHByZXBhcmF6aW9uaSBtZWRpY2luYWxpLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-18 13:34:19",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/cartamo-carthamus-tinctorius-medicina-sicurezza/",
+        "meta": {
+          "pdb_plant_id": 0,
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "plant": {
+        "id": 905,
+        "type": "pdb_plant",
+        "title": "Carthamus tinctorius L. — Cartamo e zafferano biblico",
+        "status": "publish",
+        "modified_gmt": "2026-11-24 17:22:05",
+        "url": "https://piantedellabibbia.altervista.org/piante/cartamo-carthamus-tinctorius-bibbia-zafferano/",
+        "meta": {
+          "pdb_scientific_name": "Carthamus tinctorius",
+          "pdb_authorship": "L.",
+          "pdb_taxon_status": "accepted",
+          "pdb_taxon_authority": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324467-2",
+          "pdb_scientific_synonyms": "Cnicus indicus (sinonimo storico riportato da Duke, da non equiparare automaticamente a status moderno). Distinto da Crocus sativus, Curcuma longa, Carthamus glaucus e C. oxyacantha.",
+          "pdb_vernacular_names": "Cartamo; zafferano bastardo; zafferanone; safflower; dyer's saffron; hong hua; qurtum (nomi tradizionali).",
+          "pdb_morphology": "Pianta annuale 40–130 cm; fusto ramificato; foglie alterne lanceolate o ovate, spesso spinose; capolini terminali con fiori tubulosi giallo-arancio/rossi e brattee involucrali spinose; acheni biancastri con pappo variabile.",
+          "pdb_habitat": "Erba annua coltivata in regioni temperate calde e semiaride con radice profonda; Kew dà area nativa da Turchia centrale/orientale a Iran.",
+          "pdb_distribution": "Areale nativo indicato da Kew: Turchia centrale/orientale fino all'Iran; ampiamente coltivata in Egitto, Levante, Asia e Mediterraneo per fiori e semi oleosi.",
+          "pdb_uses_nonmedical": "Pigmenti floreali (cartamina rossa e gialli), tintura dei tessuti, colorante alimentare, olio di semi, uso alimentare storico di foglie e semi in alcune regioni.",
+          "pdb_history": "Duke Safflower pp80–83, natural history p84; Moldenke p87 sotto Crocus sativus; confronto Zohary, Kitto; Kew; Dafni/Böck 2019; review Bai et al. 2025.",
+          "pdb_biblical_overview": "Cantico dei Cantici 4:14: karkôm H3750 di solito tradotto zafferano. Cartamo è una proposta storica CONTROVERSA, alternativa a Crocus sativus e Curcuma longa; nessuna identificazione certa della specie.",
+          "pdb_parts": "Capolini, fiori tubulosi, brattee spinose, foglie, fusto, radici, acheni e semi oleosi.",
+          "pdb_plate_media_id": "906",
+          "pdb_image_provenance": "Illustrazione botanica digitale originale contemporanea nello stile di tavole ottocentesche. Non è una tavola storica; mostra portamento, foglie spinose, capolini e dettagli di fiori e acheni.",
+          "pdb_botanical_reviewed_at": "2026-11-24",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "510",
+            "source_id": "909",
+            "object_type": "pdb_medicine",
+            "object_id": "911",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Bai et al. 2025, PMID40918514",
+            "claim_summary": "Revisione di fitochimica, farmacologia e applicazioni cliniche con limiti di evidenza.",
+            "checked_at": "2026-11-18 14:34:53"
+          },
+          {
+            "id": "511",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "911",
+            "page_start": "82",
+            "page_end": "83",
+            "locator": "Duke 2008, Safflower Activities/Indications/Dosages/Downsides",
+            "claim_summary": "Usi folklorici e rischi di gravidanza e coagulazione.",
+            "checked_at": "2026-11-18 14:34:55"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "taxon": "Carthamus tinctorius"
+    },
+    {
+      "medicine": {
+        "id": 928,
+        "type": "pdb_medicine",
+        "title": "Calcatreppola — Centaurea calcitrapa: usi storici e prudenza tossicologica",
+        "body_text": "Centaurea calcitrapa L. (calcatreppola) è un cardo spinoso delle Asteraceae. Le fonti etnobotaniche riportano usi antichi o tradizionali di germogli, semi, radici, foglie e capolini, ma queste testimonianze non sono prescrizioni né dimostrazioni cliniche.Duke, Purple Star Thistle, pp. 87–88Duke registra ACTIVITIES e INDICATIONS relative a proprietà digestive, diuretiche, antipiretiche, antisettiche e altre applicazioni folkloriche, con codici di evidenza diversi. Riporta usi locali europei, libanesi, nordafricani, portoghesi e spagnoli. I germogli giovani sarebbero stati consumati in alcune comunità e i semi raccolti in pratiche beduine. La codifica alimentare FNFF = ! appartiene al repertorio, non costituisce garanzia di sicurezza o approvazione medica. Le quantità riportate in DOSAGES sono dati storici e non vengono proposte per automedicazione.Controindicazioni e attribuzioni fra specieDuke, p. 88, segnala prudenza per gravidanza, allattamento e diabete, facendo riferimento ai potenziali effetti sulla glicemia. I dati preliminari non dimostrano efficacia terapeutica nel diabete. La menzione di intossicazione neurologica nei cavalli va interpretata criticamente: studi veterinari successivi associavano l'encefalomalacia nigropallidale soprattutto a Centaurea solstitialis e Rhaponticum repens (PMID 21527781). Non estendere a C. calcitrapa causalità documentata in altre specie.Le spine rigide e gli usi tradizionali di parti diverse non autorizzano preparati concentrati, rimedi per diabete o alimentazione degli animali. In caso di patologie o farmaci consultare professionisti sanitari.",
+        "body_html_base64": "PHA+PHN0cm9uZz5DZW50YXVyZWEgY2FsY2l0cmFwYTwvc3Ryb25nPiBMLiAoY2FsY2F0cmVwcG9sYSkgw6ggdW4gY2FyZG8gc3Bpbm9zbyBkZWxsZSBBc3RlcmFjZWFlLiBMZSBmb250aSBldG5vYm90YW5pY2hlIHJpcG9ydGFubyB1c2kgYW50aWNoaSBvIHRyYWRpemlvbmFsaSBkaSBnZXJtb2dsaSwgc2VtaSwgcmFkaWNpLCBmb2dsaWUgZSBjYXBvbGluaSwgbWEgcXVlc3RlIHRlc3RpbW9uaWFuemUgbm9uIHNvbm8gcHJlc2NyaXppb25pIG7DqSBkaW1vc3RyYXppb25pIGNsaW5pY2hlLjwvcD48aDI+RHVrZSwgUHVycGxlIFN0YXIgVGhpc3RsZSwgcHAuIDg34oCTODg8L2gyPjxwPkR1a2UgcmVnaXN0cmEgPHN0cm9uZz5BQ1RJVklUSUVTPC9zdHJvbmc+IGUgPHN0cm9uZz5JTkRJQ0FUSU9OUzwvc3Ryb25nPiByZWxhdGl2ZSBhIHByb3ByaWV0w6AgZGlnZXN0aXZlLCBkaXVyZXRpY2hlLCBhbnRpcGlyZXRpY2hlLCBhbnRpc2V0dGljaGUgZSBhbHRyZSBhcHBsaWNhemlvbmkgZm9sa2xvcmljaGUsIGNvbiBjb2RpY2kgZGkgZXZpZGVuemEgZGl2ZXJzaS4gUmlwb3J0YSB1c2kgbG9jYWxpIGV1cm9wZWksIGxpYmFuZXNpLCBub3JkYWZyaWNhbmksIHBvcnRvZ2hlc2kgZSBzcGFnbm9saS4gSSBnZXJtb2dsaSBnaW92YW5pIHNhcmViYmVybyBzdGF0aSBjb25zdW1hdGkgaW4gYWxjdW5lIGNvbXVuaXTDoCBlIGkgc2VtaSByYWNjb2x0aSBpbiBwcmF0aWNoZSBiZWR1aW5lLiBMYSBjb2RpZmljYSBhbGltZW50YXJlIDxzdHJvbmc+Rk5GRiA9ICE8L3N0cm9uZz4gYXBwYXJ0aWVuZSBhbCByZXBlcnRvcmlvLCBub24gY29zdGl0dWlzY2UgZ2FyYW56aWEgZGkgc2ljdXJlenphIG8gYXBwcm92YXppb25lIG1lZGljYS4gTGUgcXVhbnRpdMOgIHJpcG9ydGF0ZSBpbiBET1NBR0VTIHNvbm8gZGF0aSBzdG9yaWNpIGUgbm9uIHZlbmdvbm8gcHJvcG9zdGUgcGVyIGF1dG9tZWRpY2F6aW9uZS48L3A+PGgyPkNvbnRyb2luZGljYXppb25pIGUgYXR0cmlidXppb25pIGZyYSBzcGVjaWU8L2gyPjxwPkR1a2UsIHAuIDg4LCBzZWduYWxhIHBydWRlbnphIHBlciA8c3Ryb25nPmdyYXZpZGFuemEsIGFsbGF0dGFtZW50byBlIGRpYWJldGU8L3N0cm9uZz4sIGZhY2VuZG8gcmlmZXJpbWVudG8gYWkgcG90ZW56aWFsaSBlZmZldHRpIHN1bGxhIGdsaWNlbWlhLiBJIGRhdGkgcHJlbGltaW5hcmkgbm9uIGRpbW9zdHJhbm8gZWZmaWNhY2lhIHRlcmFwZXV0aWNhIG5lbCBkaWFiZXRlLiBMYSBtZW56aW9uZSBkaSBpbnRvc3NpY2F6aW9uZSBuZXVyb2xvZ2ljYSBuZWkgY2F2YWxsaSB2YSBpbnRlcnByZXRhdGEgY3JpdGljYW1lbnRlOiBzdHVkaSB2ZXRlcmluYXJpIHN1Y2Nlc3NpdmkgYXNzb2NpYXZhbm8gbCdlbmNlZmFsb21hbGFjaWEgbmlncm9wYWxsaWRhbGUgc29wcmF0dHV0dG8gYSA8ZW0+Q2VudGF1cmVhIHNvbHN0aXRpYWxpczwvZW0+IGUgPGVtPlJoYXBvbnRpY3VtIHJlcGVuczwvZW0+ICg8YSBocmVmPSJodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzIxNTI3NzgxLyI+UE1JRCAyMTUyNzc4MTwvYT4pLiBOb24gZXN0ZW5kZXJlIGEgPGVtPkMuIGNhbGNpdHJhcGE8L2VtPiBjYXVzYWxpdMOgIGRvY3VtZW50YXRhIGluIGFsdHJlIHNwZWNpZS48L3A+PHA+TGUgc3BpbmUgcmlnaWRlIGUgZ2xpIHVzaSB0cmFkaXppb25hbGkgZGkgcGFydGkgZGl2ZXJzZSBub24gYXV0b3Jpenphbm8gcHJlcGFyYXRpIGNvbmNlbnRyYXRpLCByaW1lZGkgcGVyIGRpYWJldGUgbyBhbGltZW50YXppb25lIGRlZ2xpIGFuaW1hbGkuIEluIGNhc28gZGkgcGF0b2xvZ2llIG8gZmFybWFjaSBjb25zdWx0YXJlIHByb2Zlc3Npb25pc3RpIHNhbml0YXJpLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-18 14:15:36",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/calcatreppola-centaurea-calcitrapa-usi-sicurezza/",
+        "meta": {
+          "pdb_plant_id": 0,
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "plant": {
+        "id": 922,
+        "type": "pdb_plant",
+        "title": "Centaurea calcitrapa L. — Calcatreppola e cardi della Bibbia",
+        "status": "publish",
+        "modified_gmt": "2026-11-24 17:20:22",
+        "url": "https://piantedellabibbia.altervista.org/piante/calcatreppola-centaurea-calcitrapa-spine-bibbia/",
+        "meta": {
+          "pdb_scientific_name": "Centaurea calcitrapa",
+          "pdb_authorship": "L.",
+          "pdb_taxon_status": "accepted",
+          "pdb_taxon_authority": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330052-2",
+          "pdb_scientific_synonyms": "Calcitrapa vulgaris Bernh.; Rhaponticum calcitrapa (L.) Scop.; Calcitrapa stellata Lam. (sinonimo storico riportato da Duke, status da controllare). Centaurea calcitrapa M.Bieb. non è la specie linneana: Kew lo tratta come sinonimo di Centaurea iberica subsp. iberica. Distinta da Centaurea verutum, C. iberica, Silybum marianum e Tribulus terrestris.",
+          "pdb_vernacular_names": "Calcatreppola, fiordaliso stellato, cardo stellato, cardo riccio, ceceprete, purple star-thistle, red star-thistle, caltrops; nomi comuni non sempre esclusivi della specie.",
+          "pdb_morphology": "Asteracea biennale o annuale a rosetta basale; fusto ramificato; foglie basali pennatifide e superiori ridotte; capolini rosa-violacei con spine involucrali principali 1-3 cm e spine laterali corte; piccole cipsele 2-4 mm normalmente senza pappo.",
+          "pdb_habitat": "Specie mediterranea ruderale, terreni disturbati, pascoli, margini stradali e coltivi; Kew la segnala nativa anche in Libano–Siria, Sinai ed Egitto, ma diffusione non prova la citazione biblica.",
+          "pdb_distribution": "Distribuzione nativa da Macaronesia, Mediterraneo, Iran e Penisola Arabica (Kew); introdotta altrove come infestante spinosa.",
+          "pdb_uses_nonmedical": "Duke pp87-88 testimonia germogli giovani come verdura e semi raccolti in alcune pratiche regionali; dati storici non equivalenti a sicurezza di preparati medicinali e non attestano uso biblico.",
+          "pdb_history": "Moldenke Plants of the Bible 1952 pp70-72, voci 56-59 trattate insieme (richiami pp149,198,244), Duke Handbook 2008 Purple Star Thistle pp86-88, Flora Victoria/NSW, Kew POWO, lessico dardar H1863 e tribolos G5146.",
+          "pdb_biblical_overview": "Genesi 3:17-18, Osea 10:8: dardar H1863 cardi/spine, specie indeterminata. 2 Re 14:9 e 2 Cronache 25:18: favola spino/cedro, termine diverso da dardar. Matteo 7:16, 13:7, Ebrei 6:8: termini generici di cardi/rovi. Centaurea calcitrapa candidata controversa, preferenza di Zohary per C. iberica secondo Duke.",
+          "pdb_parts": "Radice, fusto, foglie, capolini, brattee involucrali con spine stellate, fiori tubulosi e frutti cipsele senza pappo.",
+          "pdb_plate_media_id": "923",
+          "pdb_image_provenance": "Illustrazione botanica digitale originale contemporanea nello stile delle tavole naturalistiche ottocentesche; non è una cromolitografia storica. Mostra rosetta, foglie, capolini rosa-violacei, spine involucrali e cipsele.",
+          "pdb_botanical_reviewed_at": "2026-11-24",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 1,
+        "items": [
+          {
+            "id": "519",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "928",
+            "page_start": "87",
+            "page_end": "88",
+            "locator": "Duke 2008 Purple Star Thistle, Activities, Indications, Dosages, Downsides",
+            "claim_summary": "Usi folklorici, cautele in gravidanza e diabete; specie distinte per equini.",
+            "checked_at": "2026-11-18 15:17:17"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "taxon": "Centaurea calcitrapa"
+    },
+    {
+      "medicine": {
+        "id": 1020,
+        "type": "pdb_medicine",
+        "title": "Cercis siliquastrum — Fiori commestibili e usi folklorici senza prove cliniche",
+        "body_text": "Parte considerata: boccioli e fiori dell'albero di Giuda (Cercis siliquastrum L.).Uso alimentare storicoDuke (Handbook of Medicinal Plants of the Bible, 2008, pp. 93–94) e University of Oxford riportano la raccolta di fiori e boccioli per insalate o conserve sottaceto. Non si tratta di una descrizione del cibo consumato da Giuda o nei Vangeli.Attribuzioni medicinaliDuke elenca i fiori come aromatici e amari e riporta usi tradizionali collegati a catarro e mal di testa. Le indicazioni provenienti da repertori storici non sono dimostrazioni di efficacia clinica né sufficienti per definire una dose terapeutica. La notazione presente sotto «Dosages» non dà una posologia medica validata. Non sono formulate raccomandazioni terapeutiche o di automedicazione.PrecauzioneLe piante ornamentali possono essere trattate con prodotti fitosanitari; non consumare parti di esemplari non correttamente identificati o di provenienza incerta. L'uso tradizionale non sostituisce una valutazione sanitaria.",
+        "body_html_base64": "PHA+PHN0cm9uZz5QYXJ0ZSBjb25zaWRlcmF0YTo8L3N0cm9uZz4gYm9jY2lvbGkgZSBmaW9yaSBkZWxsJ2FsYmVybyBkaSBHaXVkYSAoPGVtPkNlcmNpcyBzaWxpcXVhc3RydW08L2VtPiBMLikuPC9wPjxoMj5Vc28gYWxpbWVudGFyZSBzdG9yaWNvPC9oMj48cD5EdWtlICg8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiwgMjAwOCwgcHAuIDkz4oCTOTQpIGUgVW5pdmVyc2l0eSBvZiBPeGZvcmQgcmlwb3J0YW5vIGxhIHJhY2NvbHRhIGRpIGZpb3JpIGUgYm9jY2lvbGkgcGVyIGluc2FsYXRlIG8gY29uc2VydmUgc290dGFjZXRvLiBOb24gc2kgdHJhdHRhIGRpIHVuYSBkZXNjcml6aW9uZSBkZWwgY2libyBjb25zdW1hdG8gZGEgR2l1ZGEgbyBuZWkgVmFuZ2VsaS48L3A+PGgyPkF0dHJpYnV6aW9uaSBtZWRpY2luYWxpPC9oMj48cD5EdWtlIGVsZW5jYSBpIGZpb3JpIGNvbWUgYXJvbWF0aWNpIGUgYW1hcmkgZSByaXBvcnRhIHVzaSB0cmFkaXppb25hbGkgY29sbGVnYXRpIGEgY2F0YXJybyBlIG1hbCBkaSB0ZXN0YS4gTGUgaW5kaWNhemlvbmkgcHJvdmVuaWVudGkgZGEgcmVwZXJ0b3JpIHN0b3JpY2kgPHN0cm9uZz5ub24gc29ubyBkaW1vc3RyYXppb25pIGRpIGVmZmljYWNpYSBjbGluaWNhPC9zdHJvbmc+IG7DqSBzdWZmaWNpZW50aSBwZXIgZGVmaW5pcmUgdW5hIGRvc2UgdGVyYXBldXRpY2EuIExhIG5vdGF6aW9uZSBwcmVzZW50ZSBzb3R0byDCq0Rvc2FnZXPCuyBub24gZMOgIHVuYSBwb3NvbG9naWEgbWVkaWNhIHZhbGlkYXRhLiBOb24gc29ubyBmb3JtdWxhdGUgcmFjY29tYW5kYXppb25pIHRlcmFwZXV0aWNoZSBvIGRpIGF1dG9tZWRpY2F6aW9uZS48L3A+PGgyPlByZWNhdXppb25lPC9oMj48cD5MZSBwaWFudGUgb3JuYW1lbnRhbGkgcG9zc29ubyBlc3NlcmUgdHJhdHRhdGUgY29uIHByb2RvdHRpIGZpdG9zYW5pdGFyaTsgbm9uIGNvbnN1bWFyZSBwYXJ0aSBkaSBlc2VtcGxhcmkgbm9uIGNvcnJldHRhbWVudGUgaWRlbnRpZmljYXRpIG8gZGkgcHJvdmVuaWVuemEgaW5jZXJ0YS4gTCd1c28gdHJhZGl6aW9uYWxlIG5vbiBzb3N0aXR1aXNjZSB1bmEgdmFsdXRhemlvbmUgc2FuaXRhcmlhLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-18 17:41:28",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/cercis-siliquastrum-fiori-usi-tradizionali/",
+        "meta": {
+          "pdb_plant_id": 0,
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "plant": {
+        "id": 1014,
+        "type": "pdb_plant",
+        "title": "Cercis siliquastrum L. — Albero di Giuda e tradizioni bibliche",
+        "status": "publish",
+        "modified_gmt": "2026-11-24 17:18:24",
+        "url": "https://piantedellabibbia.altervista.org/piante/albero-di-giuda-cercis-siliquastrum-bibbia-tradizioni/",
+        "meta": {
+          "pdb_scientific_name": "Cercis siliquastrum",
+          "pdb_authorship": "L.",
+          "pdb_taxon_status": "accepted",
+          "pdb_taxon_authority": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:485691-1",
+          "pdb_scientific_synonyms": "Cercis florida Salisb. (sinonimo omotipico illegittimo superfluo, Kew).",
+          "pdb_vernacular_names": "Albero di Giuda; albero di Giudea; siliquastro; Judas tree; love tree; arbre de Judée; gainier; erguvan.",
+          "pdb_morphology": "Piccolo albero caducifoglio, foglie semplici alterne rotondeggianti e cordate con nervature palmate; caulifloria, fiori rosa-porpora su rami vecchi e tronco in primavera; legumi piatti violacei e poi bruni fino a 12 cm; semi duri.",
+          "pdb_habitat": "Clima mediterraneo, pendii e terreni ben drenati, suoli calcarei e asciutti, ambienti soleggiati; molto coltivato come ornamentale.",
+          "pdb_distribution": "Kew 2026: nativo dalla Francia all'Afghanistan, inclusa esplicitamente Palestina; Grecia, Italia, Siria, Turchia, Iran ecc.; introdotto in altre regioni.",
+          "pdb_uses_nonmedical": "Fiori e boccioli in insalata e sottaceto come usi alimentari tradizionali; legno ornamentale e impieghi in ebanisteria; ornamentale in giardini e viali.",
+          "pdb_history": "Moldenke Plants of the Bible 1952 voce 61 p73, confine con voce 62 a p74; Duke Handbook of Medicinal Plants of the Bible 2008 Judas Tree pp93–94. Tradizioni alternative Giuda e albero; confronto Kew, RHS e Oxford.",
+          "pdb_biblical_overview": "Matteo 27:5 non specifica albero né specie: identificazione Cercis siliquastrum soltanto tradizionale e controversa. Atti 1:18 descrive la morte di Giuda senza un taxon botanico.",
+          "pdb_parts": "Corteccia e rami vecchi con fioritura cauliflora; fiori rosa-porpora e parti fiorali; foglie semplici cordate; baccelli verdi e maturi con semi.",
+          "pdb_plate_media_id": "1021",
+          "pdb_image_provenance": "Tavola botanica originale digitale contemporanea ispirata all'illustrazione scientifica ottocentesca. Non è una tavola storica riprodotta.",
+          "pdb_botanical_reviewed_at": "2026-11-24",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "562",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1020",
+            "page_start": "93",
+            "page_end": "94",
+            "locator": "Duke Judas Tree",
+            "claim_summary": "Uso alimentare tradizionale dei fiori; catalogazione di usi folklorici senza prove cliniche.",
+            "checked_at": "2026-11-18 18:40:50"
+          },
+          {
+            "id": "563",
+            "source_id": "1017",
+            "object_type": "pdb_medicine",
+            "object_id": "1020",
+            "page_start": "",
+            "page_end": "",
+            "locator": "University of Oxford Plants 400",
+            "claim_summary": "Boccioli e fiori in insalate; nessuna terapia clinica asserita.",
+            "checked_at": "2026-11-18 18:40:52"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "taxon": "Cercis siliquastrum"
+    },
+    {
+      "medicine": {
+        "id": 1296,
+        "type": "pdb_medicine",
+        "title": "Mirra africana — Commiphora africana: usi storici e limiti clinici",
+        "body_text": "In Duke's Handbook of Medicinal Plants of the Bible (2008), voce «African Myrrh» pp126–128, vengono registrati usi etnobotanici di resina, corteccia, radici, frutti e ramoscelli in differenti comunità africane, con voci Activities, Indications, Dosages e Natural History. Si tratta di notizie di storia dei rimedi, non di validazioni cliniche. L'opera cita applicazioni tradizionali per disturbi digestivi, infezioni, parassiti, problemi oculari e anche tumori, senza prove mediche attendibili che tali pratiche siano efficaci o sicure.Non riprodurre posologie o ricette di preparati interni, lavaggi oculari, fumigazioni e applicazioni su ferite: una resina non caratterizzata può causare irritazioni o altri effetti avversi e non sostituisce un trattamento sanitario. Le revisioni moderne del genere Commiphora discutono molecole e studi preclinici spesso eseguiti su altre specie; C. africana non va confusa con C. myrrha, C. wightii o C. gileadensis. Nessuna indicazione a usare rimedi da mirra africana per l'asma, le parassitosi o il cancro può essere derivata da queste fonti.",
+        "body_html_base64": "PHA+SW4gPGVtPkR1a2UncyBIYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgyMDA4KSwgdm9jZSDCq0FmcmljYW4gTXlycmjCuyBwcDEyNuKAkzEyOCwgdmVuZ29ubyByZWdpc3RyYXRpIHVzaSBldG5vYm90YW5pY2kgZGkgcmVzaW5hLCBjb3J0ZWNjaWEsIHJhZGljaSwgZnJ1dHRpIGUgcmFtb3NjZWxsaSBpbiBkaWZmZXJlbnRpIGNvbXVuaXTDoCBhZnJpY2FuZSwgY29uIHZvY2kgPGVtPkFjdGl2aXRpZXM8L2VtPiwgPGVtPkluZGljYXRpb25zPC9lbT4sIDxlbT5Eb3NhZ2VzPC9lbT4gZSA8ZW0+TmF0dXJhbCBIaXN0b3J5PC9lbT4uIFNpIHRyYXR0YSBkaSBub3RpemllIGRpIHN0b3JpYSBkZWkgcmltZWRpLCBub24gZGkgdmFsaWRhemlvbmkgY2xpbmljaGUuIEwnb3BlcmEgY2l0YSBhcHBsaWNhemlvbmkgdHJhZGl6aW9uYWxpIHBlciBkaXN0dXJiaSBkaWdlc3RpdmksIGluZmV6aW9uaSwgcGFyYXNzaXRpLCBwcm9ibGVtaSBvY3VsYXJpIGUgYW5jaGUgdHVtb3JpLCBzZW56YSBwcm92ZSBtZWRpY2hlIGF0dGVuZGliaWxpIGNoZSB0YWxpIHByYXRpY2hlIHNpYW5vIGVmZmljYWNpIG8gc2ljdXJlLjwvcD48cD5Ob24gcmlwcm9kdXJyZSBwb3NvbG9naWUgbyByaWNldHRlIGRpIHByZXBhcmF0aSBpbnRlcm5pLCBsYXZhZ2dpIG9jdWxhcmksIGZ1bWlnYXppb25pIGUgYXBwbGljYXppb25pIHN1IGZlcml0ZTogdW5hIHJlc2luYSBub24gY2FyYXR0ZXJpenphdGEgcHXDsiBjYXVzYXJlIGlycml0YXppb25pIG8gYWx0cmkgZWZmZXR0aSBhdnZlcnNpIGUgbm9uIHNvc3RpdHVpc2NlIHVuIHRyYXR0YW1lbnRvIHNhbml0YXJpby4gTGUgcmV2aXNpb25pIG1vZGVybmUgZGVsIGdlbmVyZSBDb21taXBob3JhIGRpc2N1dG9ubyBtb2xlY29sZSBlIHN0dWRpIHByZWNsaW5pY2kgc3Blc3NvIGVzZWd1aXRpIHN1IGFsdHJlIHNwZWNpZTsgPGVtPkMuIGFmcmljYW5hPC9lbT4gbm9uIHZhIGNvbmZ1c2EgY29uIDxlbT5DLiBteXJyaGE8L2VtPiwgPGVtPkMuIHdpZ2h0aWk8L2VtPiBvIDxlbT5DLiBnaWxlYWRlbnNpczwvZW0+LiBOZXNzdW5hIGluZGljYXppb25lIGEgdXNhcmUgcmltZWRpIGRhIG1pcnJhIGFmcmljYW5hIHBlciBsJ2FzbWEsIGxlIHBhcmFzc2l0b3NpIG8gaWwgY2FuY3JvIHB1w7IgZXNzZXJlIGRlcml2YXRhIGRhIHF1ZXN0ZSBmb250aS48L3A+",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-19 08:18:02",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/mirra-africana-commiphora-africana-usi-storici-e-limiti-clinici/",
+        "meta": {
+          "pdb_plant_id": 0,
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "plant": {
+        "id": 1287,
+        "type": "pdb_plant",
+        "title": "Commiphora africana (A.Rich.) Engl. — Mirra africana e bdellio biblico",
+        "status": "publish",
+        "modified_gmt": "2026-11-24 16:44:38",
+        "url": "https://piantedellabibbia.altervista.org/piante/mirra-africana-commiphora-africana-bdellio-bibbia/",
+        "meta": {
+          "pdb_scientific_name": "Commiphora africana (A.Rich.) Engl.",
+          "pdb_authorship": "(A.Rich.) Engl.",
+          "pdb_taxon_status": "accepted",
+          "pdb_taxon_authority": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127576-1",
+          "pdb_scientific_synonyms": "Heudelotia africana A.Rich. (1831) è sinonimo omotipico di Commiphora africana (A.Rich.) Engl. nel repertorio Kew. Kew riconosce quattro varietà: var. africana, var. glaucidula (Engl.) J.B.Gillett, var. oblongifoliolata (Engl.) J.B.Gillett e var. venosa (Mattick) Govaerts. Le denominazioni storiche di Moldenke non costituiscono altre specie moderne; C. myrrha, C. gileadensis e C. wightii sono taxa distinti.",
+          "pdb_vernacular_names": "Mirra africana; bdellio africano; African myrrh; African bdellium. «Bdellio» è denominazione commerciale storica di prodotti vegetali differenti, non sinonimo certo di questa specie.",
+          "pdb_morphology": "Burseraceae, arbusto o alberello delle savane aride africane, con rami spesso spinescenti, corteccia desquamante, foglie generalmente trifogliolate, piccoli fiori e drupe con nocciolo rugoso e pseudoarillo; variabilità delle foglioline e del frutto fra le quattro varietà botaniche riconosciute.",
+          "pdb_habitat": "Savane secche, boscaglie, arbusteti semiaridi, pendii pietrosi e suoli aperti dell'Africa tropicale e meridionale.",
+          "pdb_distribution": "Kew POWO: specie nativa di molte regioni dell'Africa tropicale e australe, fra Sahel, Corno d'Africa e Africa orientale/meridionale; non classifica Palestina, Siria o Arabia come aree spontanee native di C. africana. La distribuzione moderna non individua l'origine del bedolaḥ antico.",
+          "pdb_uses_nonmedical": "Gommo-resine, legno, corteccia e frutti sono documentati in pratiche locali e tradizioni etnobotaniche africane. L'uso di resine commerciali richiede identificazione botanica e controllo della qualità; prove precliniche del genere Commiphora non dimostrano indicazioni terapeutiche della singola specie.",
+          "pdb_history": "Moldenke e Moldenke (1952), voce 76, p.81, discutono le resine africane e indiane per bedolaḥ; Duke (2008), «African Myrrh», pp.126–128 e fig.1.30, separa la specie dalle altre mirre. Wild (1963), Flora Zambesiaca, Burseraceae, pp.276–277, e Kew POWO precisano tassonomia e morfologia. Le voci lessicali BDB H916 e le rese greche di Genesi 2:12 e Numeri 11:7 mostrano l'assenza di una diagnosi specifica.",
+          "pdb_biblical_overview": "In Genesi 2:12 bedolaḥ (H916) compare fra i prodotti preziosi della terra di Avila; in Numeri 11:7 il termine è usato come confronto per l'aspetto della manna. La Settanta rende diversamente le due occorrenze, con parole vicine alla pietra preziosa o cristallo; non stabilisce la natura di una resina. L'attribuzione a Commiphora africana è ipotesi storica controversa, in concorrenza con altre fonti di bdellio e interpretazioni non botaniche. Distinguere bdellio, mōr (mirra) e ṣŏrî (balsamo).",
+          "pdb_parts": "Radici, rami spinescenti, corteccia, foglie, fiori, drupe, pseudoarillo, semi e resina.",
+          "pdb_plate_media_id": "1288",
+          "pdb_image_provenance": "",
+          "pdb_botanical_reviewed_at": "2026-11-24",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "765",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1296",
+            "page_start": "126",
+            "page_end": "128",
+            "locator": "Duke African Myrrh Activities Indications Dosages Natural History",
+            "claim_summary": "Pratiche etnobotaniche regionali, senza ricette o dosaggi, non prove cliniche.",
+            "checked_at": "2026-11-19 09:20:43"
+          },
+          {
+            "id": "766",
+            "source_id": "1295",
+            "object_type": "pdb_medicine",
+            "object_id": "1296",
+            "page_start": "",
+            "page_end": "",
+            "locator": "2024 Genus Commiphora review",
+            "claim_summary": "Evidenza preclinica del genere non estrapolabile a specie ed efficacia clinica.",
+            "checked_at": "2026-11-19 09:20:45"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "taxon": "Commiphora africana"
+    },
+    {
+      "medicine": {
+        "id": 1409,
+        "type": "pdb_medicine",
+        "title": "Croco di Damasco — Nessuna terapia attestata per Crocus damascenus",
+        "body_text": "Crocus damascenus Herb. è una geofita delle Iridaceae documentata botanicamente da Kew e dalle flore del Libano. La monografia di James A. Duke, Duke's Handbook of Medicinal Plants of the Bible (2008), «Saffron» da p. 143, si riferisce a ***Crocus sativus***, non a C. damascenus. In assenza di fonti cliniche specifiche e accertate per il croco di Damasco non si attribuiscono a questa specie proprietà ansiolitiche, antidepressive, analgesiche, antitumorali o di uso alimentare della spezia; non trasferire neppure risultati di studi su C. cancellatus sensu stricto, specie accettata distinta. Non vengono proposti dosaggi, estratti, raccolta di cormi o preparazioni di stigmi: crochi spontanei possono confondersi con geofite pericolose, fra cui Colchicum. La discussione di Cantico 6:4 è una possibilità di traduzione poetica, non attestazione di medicina biblica.",
+        "body_html_base64": "PHA+PHN0cm9uZz48ZW0+Q3JvY3VzIGRhbWFzY2VudXM8L2VtPiBIZXJiLjwvc3Ryb25nPiDDqCB1bmEgZ2VvZml0YSBkZWxsZSBJcmlkYWNlYWUgZG9jdW1lbnRhdGEgYm90YW5pY2FtZW50ZSBkYSBLZXcgZSBkYWxsZSBmbG9yZSBkZWwgTGliYW5vLiBMYSBtb25vZ3JhZmlhIGRpIEphbWVzIEEuIER1a2UsIDxlbT5EdWtlJ3MgSGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMjAwOCksIMKrU2FmZnJvbsK7IGRhIHAuIDE0Mywgc2kgcmlmZXJpc2NlIGEgKioqPGVtPkNyb2N1cyBzYXRpdnVzPC9lbT4qKiosIDxzdHJvbmc+bm9uIGEgPGVtPkMuIGRhbWFzY2VudXM8L2VtPjwvc3Ryb25nPi4gSW4gYXNzZW56YSBkaSBmb250aSBjbGluaWNoZSBzcGVjaWZpY2hlIGUgYWNjZXJ0YXRlIHBlciBpbCBjcm9jbyBkaSBEYW1hc2NvIG5vbiBzaSBhdHRyaWJ1aXNjb25vIGEgcXVlc3RhIHNwZWNpZSBwcm9wcmlldMOgIGFuc2lvbGl0aWNoZSwgYW50aWRlcHJlc3NpdmUsIGFuYWxnZXNpY2hlLCBhbnRpdHVtb3JhbGkgbyBkaSB1c28gYWxpbWVudGFyZSBkZWxsYSBzcGV6aWE7IG5vbiB0cmFzZmVyaXJlIG5lcHB1cmUgcmlzdWx0YXRpIGRpIHN0dWRpIHN1IDxlbT5DLiBjYW5jZWxsYXR1czwvZW0+IHNlbnN1IHN0cmljdG8sIHNwZWNpZSBhY2NldHRhdGEgZGlzdGludGEuIE5vbiB2ZW5nb25vIHByb3Bvc3RpIGRvc2FnZ2ksIGVzdHJhdHRpLCByYWNjb2x0YSBkaSBjb3JtaSBvIHByZXBhcmF6aW9uaSBkaSBzdGlnbWk6IGNyb2NoaSBzcG9udGFuZWkgcG9zc29ubyBjb25mb25kZXJzaSBjb24gZ2VvZml0ZSBwZXJpY29sb3NlLCBmcmEgY3VpIDxlbT5Db2xjaGljdW08L2VtPi4gTGEgZGlzY3Vzc2lvbmUgZGkgQ2FudGljbyA2OjQgw6ggdW5hIHBvc3NpYmlsaXTDoCBkaSB0cmFkdXppb25lIHBvZXRpY2EsIG5vbiBhdHRlc3RhemlvbmUgZGkgbWVkaWNpbmEgYmlibGljYS48L3A+",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-19 11:20:44",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/croco-di-damasco-nessuna-terapia-attestata-per-crocus-damascenus/",
+        "meta": {
+          "pdb_plant_id": 0,
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "plant": {
+        "id": 1401,
+        "type": "pdb_plant",
+        "title": "Crocus damascenus Herb. — Croco di Damasco e Cantico 6:4",
+        "status": "publish",
+        "modified_gmt": "2026-11-26 09:26:49",
+        "url": "https://piantedellabibbia.altervista.org/piante/croco-di-damasco-crocus-damascenus-cantico-bibbia/",
+        "meta": {
+          "pdb_scientific_name": "Crocus damascenus Herb.",
+          "pdb_authorship": "Herb.",
+          "pdb_taxon_status": "accepted",
+          "pdb_taxon_authority": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:436518-1",
+          "pdb_scientific_synonyms": "Crocus cancellatus var. damascenus (Herb.) Maw ex Boiss., Crocus cancellatus subsp. damascenus (Herb.) B.Mathew e Crocus cancellatus f. damascenus (Herb.) Mouterde sono sinonimi omotipici di Crocus damascenus Herb. in Kew. Crocus cancellatus Herb. sensu stricto è un taxon accettato distinto; Crocus edulis e Crocus dianthus figurano nella sinonimia storica di C. damascenus.",
+          "pdb_vernacular_names": "Croco di Damasco; croco damasceno; Damascus crocus (nome descrittivo).",
+          "pdb_morphology": "Iridaceae, piccola geofita autunnale a cormo con tuniche fibrose, foglie strette spesso con fascia mediana chiara, fiori chiari tendenti al grigio-lilla/azzurrino, talora striati, sei tepali e tre stami con antere gialle, stilo con rami arancio-rossi; frutti a capsula e semi in stagione successiva. Diagnosi richiede dettagli delle tuniche e del fiore.",
+          "pdb_habitat": "Prati montani e pendii pietrosi calcarei del Levante settentrionale e del Vicino Oriente, spesso ad altitudini medio-elevate, con fioritura autunnale.",
+          "pdb_distribution": "Kew POWO: nativa da Türkiye centrale e orientale a Israele e Iran occidentale, compresi Iraq e unità Lebanon-Syria e Palestine. Le combinazioni storiche sotto Crocus cancellatus non comportano identità con la specie C. cancellatus sensu stricto.",
+          "pdb_uses_nonmedical": "Specie spontanea di interesse floristico; non è la normale fonte del prodotto alimentare zafferano. Non trasferire le proprietà o le precauzioni delle preparazioni di Crocus sativus a questa specie come se fosse sinonimo; non raccogliere cormi o fiori selvatici per consumo.",
+          "pdb_history": "Moldenke e Moldenke (1952), voce 81 pp.86–87, descrive Crocus cancellatus var. damascenus nel confronto di quattro crochi levantini collegati alla congettura poetica di Moffatt. Kew POWO accetta il rango di specie Crocus damascenus, separato da C. cancellatus. Flora del Libano e Mouterde (1966) descrivono morfologia, habitat e forme. Brown–Driver–Briggs e Settanta di Cantico 6:4 documentano Tirza/eudokía, non croco.",
+          "pdb_biblical_overview": "Cantico 6:4 paragona l'amata a Tirza e Gerusalemme, senza vocabolo per croco; Moffatt propone una resa floreale congetturale ripresa come confronto floristico da Moldenke. Nessuna prova scritturale della specie Crocus damascenus. Cantico 4:14 presenta il diverso nome della spezia karkôm, reso zafferano; Cantico 2:1 contiene il termine floreale ḥăḇaṣṣeleṯ, dall'identificazione botanica incerta.",
+          "pdb_parts": "Cormo, tuniche, radici, foglie lineari, tepali, stami, stilo, capsule e semi.",
+          "pdb_plate_media_id": "1402",
+          "pdb_image_provenance": "",
+          "pdb_botanical_reviewed_at": "2026-11-24",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "839",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1409",
+            "page_start": "143",
+            "page_end": "143",
+            "locator": "Duke 2008 Saffron starts p143, refers to Crocus sativus not Crocus damascenus",
+            "claim_summary": "No medicine for this species based on Duke; never transfer saffron evidence.",
+            "checked_at": "2026-11-19 12:22:00"
+          },
+          {
+            "id": "840",
+            "source_id": "1406",
+            "object_type": "pdb_medicine",
+            "object_id": "1409",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO accepted Crocus damascenus and Crocus cancellatus distinct; Crocus sativus separate crop",
+            "claim_summary": "No medical extrapolation across unrelated Crocus species.",
+            "checked_at": "2026-11-19 12:22:02"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "taxon": "Crocus damascenus"
+    }
+  ]
+}
