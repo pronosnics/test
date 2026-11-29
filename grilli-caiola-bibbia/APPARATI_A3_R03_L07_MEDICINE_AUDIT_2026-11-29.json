@@ -1,0 +1,538 @@
+{
+  "lot": "A.3-R03-L07",
+  "scope": "Rilettura live nove medicinali interessati da R03; confronto con ultimi journal verificati",
+  "verified": true,
+  "journals": [
+    {
+      "n": "L01_ALHAGI_JOURNAL",
+      "sha": "6ea21a05d4323a027f558f5915ecc937661a636e"
+    },
+    {
+      "n": "L04_XANTHIUM_JOURNAL",
+      "sha": "3faf55f80a1a5e59443df27eb9cf4877f265d5d4"
+    },
+    {
+      "n": "L05A_FINAL_JOURNAL",
+      "sha": "1d53e22829665ed4dbeaa903f866d2131130ab15"
+    },
+    {
+      "n": "L05B_FINAL_JOURNAL",
+      "sha": "3301bac14163892a1551e2a307b87fc205486886"
+    },
+    {
+      "n": "L05C_FINAL_JOURNAL",
+      "sha": "d0deb804b32a350111bee02052dc254eabd1e12e"
+    }
+  ],
+  "checks": [
+    {
+      "id": 4569,
+      "total": 6,
+      "verified": true,
+      "duplicates": 0
+    },
+    {
+      "id": 4180,
+      "total": 9,
+      "verified": true,
+      "duplicates": 0
+    },
+    {
+      "id": 928,
+      "total": 2,
+      "verified": true,
+      "duplicates": 0
+    },
+    {
+      "id": 1472,
+      "total": 2,
+      "verified": true,
+      "duplicates": 0
+    },
+    {
+      "id": 1728,
+      "total": 2,
+      "verified": true,
+      "duplicates": 0
+    },
+    {
+      "id": 1778,
+      "total": 3,
+      "verified": true,
+      "duplicates": 0
+    },
+    {
+      "id": 1860,
+      "total": 3,
+      "verified": true,
+      "duplicates": 0
+    },
+    {
+      "id": 1877,
+      "total": 4,
+      "verified": true,
+      "duplicates": 0
+    },
+    {
+      "id": 1578,
+      "total": 2,
+      "verified": true,
+      "duplicates": 0
+    }
+  ],
+  "relations": [
+    {
+      "kind": "source_citations",
+      "total": 6,
+      "items": [
+        {
+          "id": "3609",
+          "source_id": "4570",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO473473-1",
+          "claim_summary": "Scientific identity for medicine and manna products\n\nKew taxon for ethnobotanical source\nRiferimento bibliografico: Kew POWO473473-1",
+          "checked_at": "2026-11-29 08:27:59"
+        },
+        {
+          "id": "3610",
+          "source_id": "4574",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Duke2008 pp13–15",
+          "claim_summary": "Documented folk uses, not proved therapies\n\nEthnomedicinal traditions and caveats\nRiferimento bibliografico: Duke2008 pp13–15",
+          "checked_at": "2026-11-29 08:27:59"
+        },
+        {
+          "id": "3611",
+          "source_id": "4576",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Abu Dhabi DOH",
+          "claim_summary": "UAE phytochemistry and uses\n\nUAE phytochemistry and ethnomedicine\nRiferimento bibliografico: Abu Dhabi DOH",
+          "checked_at": "2026-11-29 08:27:59"
+        },
+        {
+          "id": "3612",
+          "source_id": "4577",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Shemesh2021",
+          "claim_summary": "Taranjebin in historical botanical and exegetical debate\n\nTaranjebin historical review\nRiferimento bibliografico: Shemesh2021",
+          "checked_at": "2026-11-29 08:27:59"
+        },
+        {
+          "id": "3613",
+          "source_id": "4579",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Review2017 PMID28446826",
+          "claim_summary": "Mechanisms and safety limitations\n\nExperimental studies and clinical limits\nRiferimento bibliografico: Review2017 PMID28446826",
+          "checked_at": "2026-11-29 08:27:59"
+        },
+        {
+          "id": "3614",
+          "source_id": "4580",
+          "object_type": "pdb_medicine",
+          "object_id": "4569",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Mannas Review2023",
+          "claim_summary": "Insect-plant manna products\n\nSweet secretion source and insect interactions\nRiferimento bibliografico: Mannas Review2023\nRiferimento bibliografico: Review2023",
+          "checked_at": "2026-11-29 08:27:59"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 9,
+      "items": [
+        {
+          "id": "3285",
+          "source_id": "4184",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO IPNI260892-1",
+          "claim_summary": "Fonte tassonomica e corologica: Xanthium spinosum L. è un nome accettato; distribuzione originaria americana, Palestina e Libano-Siria fra le aree di introduzione. Non è uno studio tossicologico né farmacologico.",
+          "checked_at": "2026-11-29 09:08:17"
+        },
+        {
+          "id": "3286",
+          "source_id": "4185",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Moldenke1952 p245 PDF241",
+          "claim_summary": "Riferimento storico all'ipotesi identificativa delle spine bibliche attribuita ai Moldenke nella scheda bibliografica; Duke 2008 p.503 conferma di aver ripreso tale proposta. Nessuna evidenza terapeutica deducibile. Originale di Moldenke non ricollazionato in questo lotto.",
+          "checked_at": "2026-11-29 09:08:17"
+        },
+        {
+          "id": "3287",
+          "source_id": "4186",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Duke2008 pp502–505 PDF528–531",
+          "claim_summary": "Duke raccoglie usi popolari e dati sperimentali nei repertori storici; a p.505 riporta cautele per bambini piccoli, gravidanza e allattamento e riferimenti alla tossicità. Non costituisce validazione clinica né indicazione posologica.",
+          "checked_at": "2026-11-29 09:08:17"
+        },
+        {
+          "id": "3288",
+          "source_id": "4189",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Washington Noxious Weed Board",
+          "claim_summary": "Scheda istituzionale specifica per Xanthium spinosum: semi e plantule allo stadio cotiledonare sono velenosi; segnala rischio per persone e bestiame. Non documenta attività clinica della xanthatina.",
+          "checked_at": "2026-11-29 09:08:17"
+        },
+        {
+          "id": "3289",
+          "source_id": "4190",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Are cocklebur seeds safe to eat? — Poison Control (Lindsy Liu; s.d.)",
+          "claim_summary": "La scheda comprende X. spinosum e X. strumarium e avverte sul rischio di intossicazione da semi contenenti carboxyatractyloside, anche con lesioni epatiche gravi e sintomi ritardati. I casi clinici citati su X. strumarium non sono automaticamente trasferibili a X. spinosum. Nessuna valutazione di efficacia terapeutica.",
+          "checked_at": "2026-11-29 09:08:17"
+        },
+        {
+          "id": "3290",
+          "source_id": "4193",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Cornell Animal Science — Carboxyatractyloside",
+          "claim_summary": "Fonte veterinaria riferita ai cockleburs (Xanthium spp.): documenta pericolosità delle plantule e ipoglicemia, convulsioni e lesioni epatiche negli animali intossicati. Non stabilisce concentrazioni specifiche per tutte le popolazioni di X. spinosum né risultati clinici umani.",
+          "checked_at": "2026-11-29 09:08:17"
+        },
+        {
+          "id": "3291",
+          "source_id": "4194",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Romero et al. 2015, pp.491–496; PMID 25481815; DOI 10.1016/j.ejmech.2014.11.060",
+          "claim_summary": "Studio sperimentale sulla xanthatina isolata da X. spinosum: caratterizzazione strutturale e attività citotossica, antiangiogenica e antivirale in modelli di laboratorio. Non dimostra efficacia o sicurezza terapeutica nell'uomo, né caratterizza il rischio da semi contenenti carboxyatractyloside.",
+          "checked_at": "2026-11-29 09:08:17"
+        },
+        {
+          "id": "3292",
+          "source_id": "4195",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Yuan et al. 2018, Molecules 23(11):2840; DOI 10.3390/molecules23112840; PMC6278460",
+          "claim_summary": "Sei composti isolati dalle foglie di X. spinosum e valutati in saggi di fitotossicità su piante riceventi. I risultati riguardano crescita vegetale, non efficacia terapeutica umana né intossicazione da semi.",
+          "checked_at": "2026-11-29 09:08:17"
+        },
+        {
+          "id": "3322",
+          "source_id": "4208",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Review 2023 PMID36799406 su carbossiatrattiloside e Xanthium spp.",
+          "claim_summary": "Meccanismi tossici della carboxyatractyloside e cautela nel trasferimento dei dati fra specie.",
+          "checked_at": "2026-11-23 15:03:58"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "519",
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "928",
+          "page_start": "87",
+          "page_end": "88",
+          "locator": "Duke 2008 Purple Star Thistle, Activities, Indications, Dosages, Downsides",
+          "claim_summary": "Usi folklorici, cautele in gravidanza e diabete; specie distinte per equini.",
+          "checked_at": "2026-11-18 15:17:17"
+        },
+        {
+          "id": "6385",
+          "source_id": "8839",
+          "object_type": "pdb_medicine",
+          "object_id": "928",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Chang et al. 2012, pp.398–402; PMID 21527781",
+          "claim_summary": "Studio neuropatologico equino riferito a C. solstitialis e A. repens; non dimostra causalità per C. calcitrapa né sicurezza di quest'ultima.",
+          "checked_at": "2026-11-29 09:17:56"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "875",
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "1472",
+          "page_start": "148",
+          "page_end": "151",
+          "locator": "Duke 2008 Melon, Activities/Indications/Dosages/Extracts pp148-151",
+          "claim_summary": "Impieghi alimentari ed etnobotanici distinti da prove cliniche e ricerca in vitro/animale.",
+          "checked_at": "2026-11-19 15:20:05"
+        },
+        {
+          "id": "876",
+          "source_id": "8840",
+          "object_type": "pdb_medicine",
+          "object_id": "1472",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Vouldoukis et al. 2004, pp.67–75; PMID 15261965",
+          "claim_summary": "Estratto selezionato ricco di SOD, saggi cellulari e modello murino con specifica formulazione estratto-gliadina; non prova efficacia terapeutica del melone come alimento.",
+          "checked_at": "2026-11-29 09:20:44"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "965",
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "1728",
+          "page_start": "178",
+          "page_end": "181",
+          "locator": "Russian Olive, Traditional Uses",
+          "claim_summary": "Usi etnobotanici riportati storicamente, non convalida clinica.",
+          "checked_at": "2026-11-20 01:36:50"
+        },
+        {
+          "id": "6386",
+          "source_id": "8841",
+          "object_type": "pdb_medicine",
+          "object_id": "1728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Panahi et al. 2016, pp.203–210; PMID 27330526; Methods/Results/Discussion",
+          "claim_summary": "Studio pilota randomizzato con controllo attivo, 99 assegnati, 97 completanti, sette settimane; estratto specifico, risultati sintomatici, non prova di equivalenza clinica o efficacia di tutti i preparati.",
+          "checked_at": "2026-11-29 09:18:03"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 3,
+      "items": [
+        {
+          "id": "989",
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "1778",
+          "page_start": "194",
+          "page_end": "196",
+          "locator": "Manna, Handbook",
+          "claim_summary": "Usi tradizionali della manna e rischi dell'uso dei lassativi, non validazione terapeutica.",
+          "checked_at": "2026-11-20 08:48:07"
+        },
+        {
+          "id": "6387",
+          "source_id": "8845",
+          "object_type": "pdb_medicine",
+          "object_id": "1778",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Oddo et al. 2002, pp.29–34; abstract",
+          "claim_summary": "Studio di fisiologia fogliare delle due specie di frassino: variazione stagionale di mannitolo e malato e risposta alla siccità; non studio clinico della manna.",
+          "checked_at": "2026-11-29 09:33:00"
+        },
+        {
+          "id": "6388",
+          "source_id": "8846",
+          "object_type": "pdb_medicine",
+          "object_id": "1778",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Spadaro e Raimondo 2022, pp.38–48; composizione e tabelle 1–4",
+          "claim_summary": "Rassegna della produzione e variabilità compositiva della manna dei frassini; distingue prodotto complesso e mannitolo; non convalida terapie né identificazione biblica.",
+          "checked_at": "2026-11-29 09:33:04"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 3,
+      "items": [
+        {
+          "id": "1025",
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "1860",
+          "page_start": "210",
+          "page_end": "210",
+          "locator": "Hyacinth, folkloric indications and extracts",
+          "claim_summary": "Uso popolare non significa efficacia clinica; distinguere Hyacinthoides non-scripta; tossicità bulbo.",
+          "checked_at": "2026-11-20 11:05:29"
+        },
+        {
+          "id": "6389",
+          "source_id": "8847",
+          "object_type": "pdb_medicine",
+          "object_id": "1860",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Williams, Tennessee Poison Center, 2 marzo 2009; paragrafo sui bulbi di giacinto",
+          "claim_summary": "Cristalli di ossalato di calcio nei bulbi di giacinto e possibile irritazione cutanea; non trasferire al giacinto i dati relativi agli altri generi.",
+          "checked_at": "2026-11-29 09:33:10"
+        },
+        {
+          "id": "6390",
+          "source_id": "8848",
+          "object_type": "pdb_medicine",
+          "object_id": "1860",
+          "page_start": "",
+          "page_end": "",
+          "locator": "ASPCA, Hyacinth (Hyacinthus orientalis), s.d.; Toxicity e Clinical Signs",
+          "claim_summary": "Tossicità veterinaria specie-specifica per cani, gatti e cavalli; possibili disturbi gastrointestinali e altri sintomi, non dati clinici umani.",
+          "checked_at": "2026-11-29 09:33:15"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 4,
+      "items": [
+        {
+          "id": "1033",
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "1877",
+          "page_start": "212",
+          "page_end": "212",
+          "locator": "Golden Henbane, historical indications, hyoscyamine",
+          "claim_summary": "Alcaloidi e pratiche medicinali tradizionali da distinguere dalle evidenze cliniche e dalla tossicità.",
+          "checked_at": "2026-11-20 11:26:20"
+        },
+        {
+          "id": "6391",
+          "source_id": "8849",
+          "object_type": "pdb_medicine",
+          "object_id": "1877",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Dafni e Yaniv 1994, pp.11–18; abstract, PMID 7990499",
+          "claim_summary": "Indagine su 106 guaritori: H. aureus tra le specie di uso tradizionale documentato; testimonianze etnobotaniche, non sperimentazione clinica.",
+          "checked_at": "2026-11-29 09:33:43"
+        },
+        {
+          "id": "6392",
+          "source_id": "8850",
+          "object_type": "pdb_medicine",
+          "object_id": "1877",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Besher et al. 2014, pp.343–349; abstract, PMID 25049461",
+          "claim_summary": "Documentazione sperimentale specie-specifica di iosciamina e scopolamina e variabilità dei materiali; non prova terapeutica o definizione di sicurezza.",
+          "checked_at": "2026-11-29 09:33:49"
+        },
+        {
+          "id": "6393",
+          "source_id": "8851",
+          "object_type": "pdb_medicine",
+          "object_id": "1877",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Minns, California Poison Control, 21 dicembre 2008; Pathophysiology e Clinical presentation",
+          "claim_summary": "Quadro tossicologico generale da alcaloidi tropanici; H. niger tra gli esempi, non casistica specifica di H. aureus; nessuna estrapolazione quantitativa.",
+          "checked_at": "2026-11-29 09:33:53"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "917",
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "1578",
+          "page_start": "162",
+          "page_end": "168",
+          "locator": "Duke 2008 Turmeric Dosages Downsides Extracts pp167-168",
+          "claim_summary": "Distinguere medicina tradizionale e studi clinici; cautele per calcoli biliari ed estratti concentrati.",
+          "checked_at": "2026-11-19 18:43:44"
+        },
+        {
+          "id": "918",
+          "source_id": "5291",
+          "object_type": "pdb_medicine",
+          "object_id": "1578",
+          "page_start": "",
+          "page_end": "",
+          "locator": "NCCIH — Turmeric: Usefulness and Safety; aggiornamento aprile 2025, What Do We Know About Safety?",
+          "claim_summary": "Segnalazioni di danno epatico in persone che hanno assunto formulazioni di curcumina ad alta biodisponibilità; non equiparare gli integratori all'impiego culinario. La fonte non dimostra efficacia terapeutica generalizzata.",
+          "checked_at": "2026-11-29 10:21:12"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  ]
+}
