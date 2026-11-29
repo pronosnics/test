@@ -1,0 +1,51 @@
+{
+  "scope": "R04-L11",
+  "date": "2026-11-29",
+  "verified": true,
+  "checks": {
+    "AB_RECHECK": {
+      "path": "APPARATI_A3_R04_L11_AB_RECHECK_2026-11-29.json",
+      "sha": "63d1327d0e2025889fbf1609c87d050d6d2f69e5",
+      "readable": true
+    },
+    "C_RECHECK": {
+      "path": "APPARATI_A3_R04_L11_C_RECHECK_2026-11-29.json",
+      "sha": "93db2397306d3fd7845d708f8681944fcae753b3",
+      "readable": true
+    },
+    "D_PLANTS_RECHECK": {
+      "path": "APPARATI_A3_R04_L11_D_PLANTS_RECHECK_2026-11-29.json",
+      "sha": "7ec23f3efd64b9351b83c73fab067d568f1c1808",
+      "readable": true
+    },
+    "D_MEDICINALS_RECHECK": {
+      "path": "APPARATI_A3_R04_L11_D_MEDICINALS_RECHECK_2026-11-29.json",
+      "sha": "5a5061cc9c62e5dc42a587916955b9e04184494e",
+      "readable": true
+    },
+    "DE_RECHECK": {
+      "path": "APPARATI_A3_R04_L11_DE_RECHECK_2026-11-29.json",
+      "sha": "9d6f1627300f3422ef6b1ba907679558ea518753",
+      "readable": true
+    },
+    "FG_FINAL_AUDIT": {
+      "path": "APPARATI_A3_R04_L11FG_FINAL_AUDIT_2026-11-29.json",
+      "sha": "276554f82524a466e3f22b684779743d022970c6",
+      "readable": true
+    }
+  },
+  "totals": {
+    "monographs": 22,
+    "new_sources": 17,
+    "new_links": 53,
+    "old_relations": 286,
+    "final_relations": 339,
+    "existing_sources_completed": 5
+  },
+  "limits": [
+    "A/B/C confronto live integrale con audit finali; D/E confronto HTML prefix con snapshot, metadati, identità, relazioni originarie e ID aggiunti; non confronto byte per byte delle aggiunte D/E; FG audit finale appena eseguito",
+    "Primo tentativo ABC superato limite connettore, ripetuto AB e C senza scritture WP",
+    "Limiti documentari nei journal individuali; HTTP pubblico e asset non certificati; R05/R06/date/SEO/immagini invariati"
+  ],
+  "next": "L12 #4753 Anthemis cotula, #3125 Salsola kali, #2265 #2278 #2279 Pinus, #812 #4986 Brassica nigra, #3598 Sinapis arvensis, #3631 Styrax benzoin, #156 Ficus carica, #4800 Armoracia rusticana"
+}
