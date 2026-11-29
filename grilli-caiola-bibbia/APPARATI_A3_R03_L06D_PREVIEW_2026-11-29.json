@@ -1,0 +1,989 @@
+{
+  "lot": "A.3-R03-L06D",
+  "verified": true,
+  "snapshot_sha": "63789ffff2ec0d01eb74698ed54f68a89d8a6b53",
+  "objects_sha": "cb62b1b9c374e0a81b8d0545dad48a33a5bfbfda",
+  "source_journal_sha": "5a942b2720dd45dbc189b8aa9b3fd8131059f02d",
+  "status": {
+    "success": true,
+    "data": {
+      "pending": {
+        "id": "2d1eec94-62eb-4978-bed0-ef9ace0d481f",
+        "status": "pending",
+        "created": "2026-11-29 09:57:22",
+        "reason": "A.3-R03-L06D: stessa pubblicazione Dafni–Böck 2019 DOI10.1186/s13002-019-0338-8. Fonte #2069 integrata con berosh p11 e aneto tab2 p6, HTML originale preservato. Solo cinque source_id da #4335/#4711 a #2069, tutti claim e locator invariati; 148 citazioni canoniche e 3 identificazioni conservate, incluse quattro relazioni Ranunculus distinte. Nessuna fusione/cancellazione. Snapshot 63789ffff2ec0d01eb74698ed54f68a89d8a6b53.",
+        "operations": [
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3436",
+              "source_id": "4335",
+              "object_type": "pdb_plant",
+              "object_id": "4328",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Dafni–Böck2019 DOI10.1186/s13002-019-0338-8",
+              "claim_summary": "Revisione terminologica Brosh: Cupressus/Juniperus vs proposta Zohary Abies",
+              "checked_at": "2026-11-23 17:57:54"
+            },
+            "after": {
+              "id": "3436",
+              "source_id": "2069",
+              "object_type": "pdb_plant",
+              "object_id": "4328",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Dafni–Böck2019 DOI10.1186/s13002-019-0338-8",
+              "claim_summary": "Revisione terminologica Brosh: Cupressus/Juniperus vs proposta Zohary Abies",
+              "checked_at": "2026-11-23 17:57:54"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "9d9250e52101be01ac32611ad756fbd4f6a6616f4bdf9e682f48b06de536e201",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3449",
+              "source_id": "4335",
+              "object_type": "pdb_term",
+              "object_id": "1556",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Dafni–Böck2019 DOI10.1186/s13002-019-0338-8",
+              "claim_summary": "Revisione Brosh, Cupressus/Juniperus e limiti proposta Abies",
+              "checked_at": "2026-11-23 18:05:23"
+            },
+            "after": {
+              "id": "3449",
+              "source_id": "2069",
+              "object_type": "pdb_term",
+              "object_id": "1556",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Dafni–Böck2019 DOI10.1186/s13002-019-0338-8",
+              "claim_summary": "Revisione Brosh, Cupressus/Juniperus e limiti proposta Abies",
+              "checked_at": "2026-11-23 18:05:23"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "9f144abc17207085011fe17b6bd05136db55633e5ffd1cb67d473debadf3fc94",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "4205",
+              "source_id": "4335",
+              "object_type": "pdb_plant",
+              "object_id": "1551",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Dafni e Böck 2019, Brosh–Cupressus/Juniperus",
+              "claim_summary": "Termine ebraico ampio, con particolare importanza dei ginepri",
+              "checked_at": "2026-11-24 16:56:20"
+            },
+            "after": {
+              "id": "4205",
+              "source_id": "2069",
+              "object_type": "pdb_plant",
+              "object_id": "1551",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Dafni e Böck 2019, Brosh–Cupressus/Juniperus",
+              "claim_summary": "Termine ebraico ampio, con particolare importanza dei ginepri",
+              "checked_at": "2026-11-24 16:56:20"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "a2a4c8feafcee5df1a4d8d86589639c70beddcc5710137b64d1a37a21ccd8a98",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3709",
+              "source_id": "4711",
+              "object_type": "pdb_plant",
+              "object_id": "4727",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Dafni–Böck 2019, tabella 2 p. 6",
+              "claim_summary": "Confronto fra traduzioni e testimonianze medicinali storiche egizie (colonna E; nessun riferimento M nella riga di Anethum graveolens).",
+              "checked_at": "2026-11-26 16:18:01"
+            },
+            "after": {
+              "id": "3709",
+              "source_id": "2069",
+              "object_type": "pdb_plant",
+              "object_id": "4727",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Dafni–Böck 2019, tabella 2 p. 6",
+              "claim_summary": "Confronto fra traduzioni e testimonianze medicinali storiche egizie (colonna E; nessun riferimento M nella riga di Anethum graveolens).",
+              "checked_at": "2026-11-26 16:18:01"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "272cd1e7a531b274b8b60b7c76f329e6ef8538cb9c34025e3417b3dcbcad673f",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3715",
+              "source_id": "4711",
+              "object_type": "pdb_medicine",
+              "object_id": "4728",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Dafni–Böck 2019, p. 6",
+              "claim_summary": "Ussi medicinali storici senza validazione clinica",
+              "checked_at": "2026-11-24 09:44:33"
+            },
+            "after": {
+              "id": "3715",
+              "source_id": "2069",
+              "object_type": "pdb_medicine",
+              "object_id": "4728",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Dafni–Böck 2019, p. 6",
+              "claim_summary": "Ussi medicinali storici senza validazione clinica",
+              "checked_at": "2026-11-24 09:44:33"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "e842d9892cf23d702e13738c6273946bcf8517dbadb754e598a6e48c405964cd",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          }
+        ]
+      }
+    }
+  },
+  "object_relations": [
+    {
+      "kind": "source_citations",
+      "total": 19,
+      "items": [
+        {
+          "id": "3432",
+          "source_id": "4332",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO Abies cilicica IPNI 261491-1",
+          "claim_summary": "Taxon accettato, sinonimi, Pinaceae, nativa Turchia meridionale–Libano settentrionale",
+          "checked_at": "2026-11-23 17:57:48"
+        },
+        {
+          "id": "3433",
+          "source_id": "4333",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Duke2008 pp1–2 PDF27–28",
+          "claim_summary": "Cantico1:17 traduzioni divergenti; resina/foglie tradizioni e attività sperimentali",
+          "checked_at": "2026-11-23 17:57:50"
+        },
+        {
+          "id": "3434",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Zohary1982 pp106–107 PDF107–108",
+          "claim_summary": "bərôš possibile nome collettivo; Abies cilicica per Libano/cedro, Cupressus e Juniperus alternative",
+          "checked_at": "2026-11-23 17:57:51"
+        },
+        {
+          "id": "3435",
+          "source_id": "4334",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Lawrence2004 Bible Translator 55(1) pp102–106",
+          "claim_summary": "Critica filologica delle traduzioni e dell'accadico burāšu",
+          "checked_at": "2026-11-23 17:57:53"
+        },
+        {
+          "id": "3436",
+          "source_id": "4335",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Dafni–Böck2019 DOI10.1186/s13002-019-0338-8",
+          "claim_summary": "Revisione terminologica Brosh: Cupressus/Juniperus vs proposta Zohary Abies",
+          "checked_at": "2026-11-23 17:57:54"
+        },
+        {
+          "id": "3437",
+          "source_id": "4336",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Trees and Shrubs Online Abies cilicica 2021",
+          "claim_summary": "Morfologia aghi, coni eretti, distribuzione e foreste montane",
+          "checked_at": "2026-11-23 17:57:56"
+        },
+        {
+          "id": "3438",
+          "source_id": "4337",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Brown–Driver–Briggs Strong H1265 H1266",
+          "claim_summary": "Distinzione lessicale bərôš da bərôtîm; legnami cantico e commercio biblico",
+          "checked_at": "2026-11-23 17:57:57"
+        },
+        {
+          "id": "5668",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "112",
+          "page_end": "113",
+          "locator": "Cap. 7, pp. 112–113 (PDF 114–115), fig. 65",
+          "claim_summary": "Foreste miste con Cedrus libani; interpretazione del legname in 1 Re 6:34, Ez 27:5–6 e Is 41:19; lunghezza degli aghi nel volume da confrontare con dendrologia moderna; identificazione non esclusiva.",
+          "checked_at": "2026-11-27 02:20:33"
+        },
+        {
+          "id": "5669",
+          "source_id": "7626",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Material and Methods, Sampling Area and Plant Material; Results, genetic differentiation",
+          "claim_summary": "351 individui in 15 popolazioni libanesi; differenziazione FST 0,0536, struttura geografica e conservazione.",
+          "checked_at": "2026-11-27 02:25:01"
+        },
+        {
+          "id": "5670",
+          "source_id": "7627",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Results: Genetic diversity; Genetic differentiation and geographic patterns; AMOVA, tables 1–4",
+          "claim_summary": "192 individui in 7 popolazioni, sei loci utilizzati, FST 0,134; tre cluster geografici e differenze fra sottospecie non significative.",
+          "checked_at": "2026-11-27 02:25:02"
+        },
+        {
+          "id": "5671",
+          "source_id": "7632",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "33",
+          "page_end": "43",
+          "locator": "Metodi, tab. 1 p.33, tab. 2, tab. 3 pp.39–40 e dichiarazioni p.43",
+          "claim_summary": "Materiali distinti per taxon e organo, GC-MS e attività in vitro; discrepanza unità MIC, nessuna prova clinica.",
+          "checked_at": "2026-11-27 02:25:24"
+        },
+        {
+          "id": "5673",
+          "source_id": "2041",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "752",
+          "page_end": "752",
+          "locator": "Voce Abies cilicica, p. 752 (PDF 761)",
+          "claim_summary": "Morfologia e distribuzione storica in Libano e Amano; non prova identificazione biblica.",
+          "checked_at": "2026-11-27 02:28:21"
+        },
+        {
+          "id": "5674",
+          "source_id": "7636",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "67",
+          "page_end": "173",
+          "locator": "Tab. 1 p.67, cap.5 tab.2 p.137, allegato 5 tab.6 p.173",
+          "claim_summary": "Campione MNI015, attività antifungina in vitro e citotossicità MRC5, selettività sfavorevole.",
+          "checked_at": "2026-11-27 02:28:22"
+        },
+        {
+          "id": "5676",
+          "source_id": "7638",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Manoscritto accettato nella tesi 2016, cap.5, tab.2 p.137",
+          "claim_summary": "MIC 32–64 µg/ml verso dermatofiti, risultati sfavorevoli per altri microrganismi; non clinica.",
+          "checked_at": "2026-11-27 02:28:25"
+        },
+        {
+          "id": "5678",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "89",
+          "page_end": "91",
+          "locator": "Voce 89, Cupressus sempervirens var. horizontalis, pp.89–91",
+          "claim_summary": "Confronto storico delle conifere e dei termini biblici, non prova specifica per Abies.",
+          "checked_at": "2026-11-27 02:31:20"
+        },
+        {
+          "id": "5679",
+          "source_id": "6749",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "34",
+          "page_end": "39",
+          "locator": "Fir-tree, pp.34–39",
+          "claim_summary": "Balfour privilegia il cipresso, considera anche Pinus halepensis.",
+          "checked_at": "2026-11-27 02:31:22"
+        },
+        {
+          "id": "5680",
+          "source_id": "7643",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Sezione 1.9, Fir",
+          "claim_summary": "Bərôš nome ampio; Senir favorisce geograficamente Juniperus excelsa, pur ammettendo la resa abete.",
+          "checked_at": "2026-11-27 02:31:25"
+        },
+        {
+          "id": "6080",
+          "source_id": "8188",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "1",
+          "page_end": "7",
+          "locator": "§§2–4, tab. 1 e figg. 1–6, PDF originale",
+          "claim_summary": "109 alberi, 208 carote in due siti del Tauro; relazione crescita/precipitazioni e recupero; proposta forestale, non prova di trapianto.",
+          "checked_at": "2026-11-27 14:03:33"
+        },
+        {
+          "id": "6116",
+          "source_id": "8257",
+          "object_type": "pdb_plant",
+          "object_id": "4328",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Abstract originale; Zenodo 19912116, run_biomod.R, sezioni BIOMOD formatting e MODELING",
+          "claim_summary": "Modelli climatici SSP126/370/585 e codice pubblico con validazione incrociata; risultati non riprodotti.",
+          "checked_at": "2026-11-27 15:04:57"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 6,
+      "items": [
+        {
+          "id": "904",
+          "source_id": "1554",
+          "object_type": "pdb_term",
+          "object_id": "1556",
+          "page_start": "106",
+          "page_end": "107",
+          "locator": "Zohary berosh collective",
+          "claim_summary": "Il lemma H1265 può comprendere Cupressus sempervirens, Abies cilicica e Juniperus excelsa.",
+          "checked_at": "2026-11-19 18:16:46"
+        },
+        {
+          "id": "3447",
+          "source_id": "4337",
+          "object_type": "pdb_term",
+          "object_id": "1556",
+          "page_start": "",
+          "page_end": "",
+          "locator": "BDB H1265/H1266",
+          "claim_summary": "Distinzione bərôš e bərôtîm, parole non identificative a specie",
+          "checked_at": "2026-11-23 18:05:19"
+        },
+        {
+          "id": "3448",
+          "source_id": "4334",
+          "object_type": "pdb_term",
+          "object_id": "1556",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Lawrence2004 pp102 ss.",
+          "claim_summary": "Discussione filologica antiche traduzioni e accadico burāšu",
+          "checked_at": "2026-11-23 18:05:21"
+        },
+        {
+          "id": "3449",
+          "source_id": "4335",
+          "object_type": "pdb_term",
+          "object_id": "1556",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Dafni–Böck2019 DOI10.1186/s13002-019-0338-8",
+          "claim_summary": "Revisione Brosh, Cupressus/Juniperus e limiti proposta Abies",
+          "checked_at": "2026-11-23 18:05:23"
+        },
+        {
+          "id": "5681",
+          "source_id": "7643",
+          "object_type": "pdb_term",
+          "object_id": "1556",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Sezione 1.9, Fir",
+          "claim_summary": "Distinzione proposta traduttiva e attribuzione tassonomica; pluralità di conifere.",
+          "checked_at": "2026-11-27 02:31:27"
+        },
+        {
+          "id": "5682",
+          "source_id": "6749",
+          "object_type": "pdb_term",
+          "object_id": "1556",
+          "page_start": "34",
+          "page_end": "39",
+          "locator": "Fir-tree",
+          "claim_summary": "Interpretazioni storiche di berosh e beroth.",
+          "checked_at": "2026-11-27 02:31:30"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 18,
+      "items": [
+        {
+          "id": "900",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "106",
+          "page_end": "107",
+          "locator": "Zohary 1982, pp.106–107: Evergreen Cypress, Cilician Fir, Eastern Savin",
+          "claim_summary": "Bərôš designa un gruppo di conifere; in Libano Abies cilicica, in Senir Juniperus excelsa e in Giudea Cupressus sempervirens sono candidati contestuali, non identificazioni univoche.",
+          "checked_at": "2026-11-27 14:29:02"
+        },
+        {
+          "id": "901",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "89",
+          "page_end": "91",
+          "locator": "Moldenke 1952 voce89 Cupressus sempervirens var horizontalis, cf figura19",
+          "claim_summary": "Nomenclatura storica, legno del tempio, discussione sulle traduzioni e sul legno di gofer.",
+          "checked_at": "2026-11-19 18:16:40"
+        },
+        {
+          "id": "902",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "281",
+          "page_end": "281",
+          "locator": "Moldenke 1952 Supplementary Notes, voce89, Trevor lettera 1951",
+          "claim_summary": "Trevor propone Quercus ilex per tirzah di Isaia44:14, non cipresso.",
+          "checked_at": "2026-11-19 18:16:42"
+        },
+        {
+          "id": "903",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "160",
+          "page_end": "162",
+          "locator": "Duke 2008 Italian Cypress figura1.39 p161",
+          "claim_summary": "Confronto Zohary, impieghi storici del legno e usi etnobotanici con caveat.",
+          "checked_at": "2026-11-19 18:16:44"
+        },
+        {
+          "id": "4203",
+          "source_id": "5289",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO Cupressus sempervirens",
+          "claim_summary": "Nome accettato e sinonimia var. horizontalis",
+          "checked_at": "2026-11-24 16:56:16"
+        },
+        {
+          "id": "4204",
+          "source_id": "5290",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "748",
+          "page_end": "748",
+          "locator": "Post 1896 p.748 fig.338",
+          "claim_summary": "Distribuzione e coltivazione storica nel Levante",
+          "checked_at": "2026-11-24 16:56:19"
+        },
+        {
+          "id": "4205",
+          "source_id": "4335",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Dafni e Böck 2019, Brosh–Cupressus/Juniperus",
+          "claim_summary": "Termine ebraico ampio, con particolare importanza dei ginepri",
+          "checked_at": "2026-11-24 16:56:20"
+        },
+        {
+          "id": "5784",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "119",
+          "page_end": "119",
+          "locator": "Grilli Caiola e colleghi2013, fig71; tabelle7–8 pp183–184",
+          "claim_summary": "Descrizione del cipresso e fonti bibliche secondo gli autori; Siracide24:13 corregge il rinvio23:13 del volume.",
+          "checked_at": "2026-11-27 04:26:46"
+        },
+        {
+          "id": "5785",
+          "source_id": "2042",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "348",
+          "page_end": "349",
+          "locator": "Tristram1867, Cypress, incisione p348",
+          "claim_summary": "Cipresso coltivato nei cimiteri e identificazione incerta di tirzah; osservazioni ottocentesche.",
+          "checked_at": "2026-11-27 04:26:47"
+        },
+        {
+          "id": "5786",
+          "source_id": "2043",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "11",
+          "page_end": "12",
+          "locator": "Balfour1857, Fir-Tree; PDF27–28",
+          "claim_summary": "Proposta storica cipresso per berosh, tirzah e gofer distinti e controversi.",
+          "checked_at": "2026-11-27 04:26:48"
+        },
+        {
+          "id": "5787",
+          "source_id": "7761",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Scali etal2026, disegno sperimentale, risultati e discussione",
+          "claim_summary": "Quattro cloni e due ceppiSeiridium: risposta trascrittomica e marcatori candidati non ancora validati su ampia scala.",
+          "checked_at": "2026-11-27 04:26:48"
+        },
+        {
+          "id": "5788",
+          "source_id": "7763",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "35",
+          "page_end": "45",
+          "locator": "Liphschitz–Biger1989, abstract originale",
+          "claim_summary": "Rarità dei resti e ipotesi importazione di legname in contesti antichi; non assenza assoluta.",
+          "checked_at": "2026-11-27 04:26:48"
+        },
+        {
+          "id": "5789",
+          "source_id": "7773",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "125",
+          "page_end": "131",
+          "locator": "Lev-Yadun–Weinstein-Evron1993, abstract originale",
+          "claim_summary": "Resti natufiani di cipresso sul Carmelo come argomento di presenza naturale preistorica.",
+          "checked_at": "2026-11-27 04:26:49"
+        },
+        {
+          "id": "5790",
+          "source_id": "7779",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "391",
+          "page_end": "396",
+          "locator": "Lev-Yadun–Weinstein-Evron1994, tab1 p392, appendice pp395–396",
+          "claim_summary": "Identificazione anatomica di un carbone di cipresso nel campione di32; selezione umana limita frequenze vegetazionali.",
+          "checked_at": "2026-11-27 04:26:50"
+        },
+        {
+          "id": "5791",
+          "source_id": "7765",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "82",
+          "page_end": "90.e1",
+          "locator": "Cecchi etal2024, abstract originale, PMID37758056",
+          "claim_summary": "CrossreattivitàCup s7/Pru p7 in pazienti selezionati, senza stima di prevalenza generale.",
+          "checked_at": "2026-11-27 04:26:50"
+        },
+        {
+          "id": "5792",
+          "source_id": "7771",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "453",
+          "page_end": "461",
+          "locator": "Meunier etal1994, abstract originale, PMID7884634",
+          "claim_summary": "Oligomeri di proantocianidine ed elastasi in saggi biochimici, nessuna efficacia clinica dimostrata.",
+          "checked_at": "2026-11-27 04:26:50"
+        },
+        {
+          "id": "5793",
+          "source_id": "7767",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "",
+          "page_end": "",
+          "locator": "HortFlora, trattamentoCupressus sempervirens, Spencer1995",
+          "claim_summary": "Coni polliniferi di pochi millimetri, coni legnosi e forme della chioma; fenologia australiana contestuale.",
+          "checked_at": "2026-11-27 04:26:51"
+        },
+        {
+          "id": "5821",
+          "source_id": "5289",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "page_start": "",
+          "page_end": "",
+          "locator": "KewPOWO, General information, IUCN Categories (consultazione27novembre2026)",
+          "claim_summary": "Categoria globale LC riportata daKew; distinta da minacce locali e diversitàgenetica.",
+          "checked_at": "2026-11-27 04:29:40"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [
+        {
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "row_count": "2",
+          "first_id": "901",
+          "last_id": "902"
+        },
+        {
+          "source_id": "5289",
+          "object_type": "pdb_plant",
+          "object_id": "1551",
+          "row_count": "2",
+          "first_id": "4203",
+          "last_id": "5821"
+        }
+      ],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 17,
+      "items": [
+        {
+          "id": "3705",
+          "source_id": "4707",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Moldenke 1952, p. 46",
+          "claim_summary": "Testo di Matteo 23:23, identificazione aneto e differenza dall'anice",
+          "checked_at": "2026-11-24 09:44:16"
+        },
+        {
+          "id": "3706",
+          "source_id": "4708",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Zohary 1982, p. 88",
+          "claim_summary": "Aneto, coltivazione nel Levante, sheveth, traduzione anice e Isaia 28:27 da distinguere",
+          "checked_at": "2026-11-24 09:44:18"
+        },
+        {
+          "id": "3707",
+          "source_id": "4709",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Duke 2008, pp. 39–43",
+          "claim_summary": "Aneto evangelico, etnobotanica, fitochimica e cautele",
+          "checked_at": "2026-11-24 09:44:19"
+        },
+        {
+          "id": "3708",
+          "source_id": "4710",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tristram 1867, pp. 419–420",
+          "claim_summary": "Identificazione dell'aneto, orti del Levante e decime tradizionali",
+          "checked_at": "2026-11-24 09:44:21"
+        },
+        {
+          "id": "3709",
+          "source_id": "4711",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Dafni–Böck 2019, tabella 2 p. 6",
+          "claim_summary": "Confronto fra traduzioni e testimonianze medicinali storiche egizie (colonna E; nessun riferimento M nella riga di Anethum graveolens).",
+          "checked_at": "2026-11-26 16:18:01"
+        },
+        {
+          "id": "3710",
+          "source_id": "4712",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO IPNI 837530-1",
+          "claim_summary": "Nome accettato, sinonimi, area nativa e introdotta",
+          "checked_at": "2026-11-24 09:44:23"
+        },
+        {
+          "id": "3711",
+          "source_id": "4713",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Flora of Iraq 5(2), su Kew",
+          "claim_summary": "Caratteri morfologici di foglie, ombrelle e frutti",
+          "checked_at": "2026-11-24 09:44:25"
+        },
+        {
+          "id": "3712",
+          "source_id": "4714",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Lessico G432, Matteo 23:23",
+          "claim_summary": "ḗnēthon greco come aneto e differenza dal cumino",
+          "checked_at": "2026-11-24 09:44:26"
+        },
+        {
+          "id": "3713",
+          "source_id": "4715",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "WHO Fructus Anethi",
+          "claim_summary": "Frutti essiccati e nomenclatura farmacognostica",
+          "checked_at": "2026-11-24 09:44:28"
+        },
+        {
+          "id": "5243",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p. 87, fig. 42; tabella dei nomi p. 190",
+          "claim_summary": "Descrizione e usi; confronto critico riferimenti a decime, Catone e Plinio.",
+          "checked_at": "2026-11-26 12:44:32"
+        },
+        {
+          "id": "5244",
+          "source_id": "7013",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p. 364, PDF 374",
+          "claim_summary": "Diagnosi morfologica e segnalazione Sharon attribuita a Tristram.",
+          "checked_at": "2026-11-26 12:44:33"
+        },
+        {
+          "id": "5245",
+          "source_id": "7005",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Maʿaserot 4:5",
+          "claim_summary": "Dibattito rabbinico sulle parti soggette a decima.",
+          "checked_at": "2026-11-26 12:44:35"
+        },
+        {
+          "id": "5246",
+          "source_id": "7006",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "§§121,130",
+          "claim_summary": "Ricetta mustacei: anice, non aneto; locatore corretto.",
+          "checked_at": "2026-11-26 12:44:36"
+        },
+        {
+          "id": "5247",
+          "source_id": "7007",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "NH XX, §§147–151,196–197",
+          "claim_summary": "Anetum al §196; distinzione da menta e sagapeno.",
+          "checked_at": "2026-11-26 12:44:38"
+        },
+        {
+          "id": "5248",
+          "source_id": "7008",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Abstract, PMID 33624557",
+          "claim_summary": "Sette RCT, biomarcatori e limiti.",
+          "checked_at": "2026-11-26 12:44:39"
+        },
+        {
+          "id": "5549",
+          "source_id": "6749",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp. 133–134, Anise or Dill",
+          "claim_summary": "Balfour (1885, pp. 133–134) identifica l'anethon di Matteo 23:23 con l'aneto, usando il nome storico Peucedanum graveolens e distinguendolo da Pimpinella anisum. La descrizione come biennale non corrisponde al consueto ciclo annuale di Anethum graveolens. Luca 11:42 non nomina l'aneto.",
+          "checked_at": "2026-11-26 16:06:27"
+        },
+        {
+          "id": "5614",
+          "source_id": "7488",
+          "object_type": "pdb_plant",
+          "object_id": "4727",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Haidari et al. 2020, Methods; Results, tab. 3; Discussion",
+          "claim_summary": "Trial di otto settimane, 48 randomizzati e 42 analizzati; polvere di foglie, esiti lipidici intermedi e insulina non significativa dopo aggiustamento. Nessuna prova di prevenzione delle complicanze.",
+          "checked_at": "2026-11-26 21:32:56"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 8,
+      "items": [
+        {
+          "id": "3714",
+          "source_id": "4709",
+          "object_type": "pdb_medicine",
+          "object_id": "4728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Duke 2008, pp. 39–43",
+          "claim_summary": "Usi tradizionali e rischi",
+          "checked_at": "2026-11-24 09:44:31"
+        },
+        {
+          "id": "3715",
+          "source_id": "4711",
+          "object_type": "pdb_medicine",
+          "object_id": "4728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Dafni–Böck 2019, p. 6",
+          "claim_summary": "Ussi medicinali storici senza validazione clinica",
+          "checked_at": "2026-11-24 09:44:33"
+        },
+        {
+          "id": "3716",
+          "source_id": "4715",
+          "object_type": "pdb_medicine",
+          "object_id": "4728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "OMS, Fructus Anethi",
+          "claim_summary": "Identificazione della materia prima: frutti, non semi isolati",
+          "checked_at": "2026-11-24 09:44:34"
+        },
+        {
+          "id": "3717",
+          "source_id": "4708",
+          "object_type": "pdb_medicine",
+          "object_id": "4728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Zohary 1982, p. 88",
+          "claim_summary": "Usi carminativi e gastronomici tradizionali",
+          "checked_at": "2026-11-24 09:44:36"
+        },
+        {
+          "id": "5249",
+          "source_id": "775",
+          "object_type": "pdb_medicine",
+          "object_id": "4728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p. 87",
+          "claim_summary": "Usi storici da interpretare criticamente.",
+          "checked_at": "2026-11-26 12:44:41"
+        },
+        {
+          "id": "5250",
+          "source_id": "7007",
+          "object_type": "pdb_medicine",
+          "object_id": "4728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "NH XX §196",
+          "claim_summary": "Testimonianza medica antica, non efficacia clinica.",
+          "checked_at": "2026-11-26 12:44:43"
+        },
+        {
+          "id": "5251",
+          "source_id": "7008",
+          "object_type": "pdb_medicine",
+          "object_id": "4728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Abstract, PMID 33624557",
+          "claim_summary": "Meta-analisi 7 RCT, 330 adulti, esiti surrogati.",
+          "checked_at": "2026-11-26 12:44:45"
+        },
+        {
+          "id": "5615",
+          "source_id": "7488",
+          "object_type": "pdb_medicine",
+          "object_id": "4728",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Haidari et al. 2020, Methods; Results, tab. 3; Discussion",
+          "claim_summary": "Trial di otto settimane, 48 randomizzati e 42 analizzati; polvere di foglie, esiti lipidici intermedi e insulina non significativa dopo aggiustamento. Nessuna prova di prevenzione delle complicanze.",
+          "checked_at": "2026-11-26 21:33:00"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  ],
+  "objects_unchanged": true,
+  "decision": "Cinque source_id da riallineare, nessuna cancellazione o fusione. 148 citazioni canoniche e tre identificazioni già verificate prima della preview; mantenere quattro relazioni Ranunculus distinte."
+}
