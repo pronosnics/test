@@ -1,0 +1,149 @@
+{
+  "phase": "R04-L05A",
+  "verified": true,
+  "records": [
+    {
+      "id": 2016,
+      "status": "publish",
+      "originalRelations": 20,
+      "total": 23,
+      "originalRelationsIdentical": true,
+      "metadataIdentical": true,
+      "htmlMatchesJournal": true,
+      "duplicates": [],
+      "identityIdentical": true
+    },
+    {
+      "id": 6642,
+      "status": "publish",
+      "originalRelations": 6,
+      "total": 9,
+      "originalRelationsIdentical": true,
+      "metadataIdentical": true,
+      "htmlMatchesJournal": true,
+      "duplicates": [],
+      "identityIdentical": true
+    }
+  ],
+  "audit": {
+    "success": true,
+    "data": {
+      "mode": "local",
+      "items": [
+        {
+          "id": 2016,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 2018,
+            "plate_id": 2018,
+            "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/tavola-botanica_narcissus-tazetta-atl-0139.webp",
+            "featured_alt": "Tavola botanica ottocentesca del narciso tazzetta Narcissus tazetta L.: fiori bianchi con corona gialla, bulbo, foglie, spata, sezioni del fiore, capsule e semi."
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 4,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 6642,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        }
+      ],
+      "count": 2,
+      "public_http_verified": false
+    }
+  },
+  "sources": [
+    {
+      "id": 8951,
+      "status": "publish",
+      "meta": {
+        "pdb_authors": "Kohei Ageta; Hiromasa Yakushiji; Yoshinori Kosaki; Takafumi Obara; Tsuyoshi Nojima; Akira Gochi; Hiromichi Naito; Atsunori Nakao",
+        "pdb_title_full": "A family intoxicated by daffodil bulbs mistaken for onions",
+        "pdb_year": "2020",
+        "pdb_source_type": "articolo scientifico — lettera clinica",
+        "pdb_publisher": "Acute Medicine & Surgery 7(1):e595",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "10.1002/ams2.595",
+        "pdb_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7648252/",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": ""
+      }
+    },
+    {
+      "id": 8952,
+      "status": "publish",
+      "meta": {
+        "pdb_authors": "Petra Matulkova; Maya Gobin; Mark Evans; Phil Charles Parkyn; Casey Palmer; Isabel Oliver",
+        "pdb_title_full": "Gastro-intestinal poisoning due to consumption of daffodils mistaken for vegetables at commercial markets, Bristol, United Kingdom",
+        "pdb_year": "2012",
+        "pdb_source_type": "articolo scientifico",
+        "pdb_publisher": "Clinical Toxicology 50(8):788–790",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "10.3109/15563650.2012.718350",
+        "pdb_url": "https://pubmed.ncbi.nlm.nih.gov/22892026/",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": ""
+      }
+    },
+    {
+      "id": 8953,
+      "status": "publish",
+      "meta": {
+        "pdb_authors": "Upsher-Smith Laboratories, LLC",
+        "pdb_title_full": "Galantamine tablet, film coated — full prescribing information",
+        "pdb_year": "2026",
+        "pdb_source_type": "documentazione regolatoria di medicinale",
+        "pdb_publisher": "DailyMed — U.S. National Library of Medicine; record aggiornato 1 giugno 2026, revisione luglio 2025",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "",
+        "pdb_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10497273-d907-0514-e063-6294a90a1362",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": ""
+      }
+    },
+    {
+      "id": 5088,
+      "status": "publish",
+      "meta": {
+        "pdb_authors": "Çiğdem Karakoyun; Nehir Ünver-Somer",
+        "pdb_title_full": "Simultaneous quantitative analysis of biologically important Amaryllidaceae alkaloids in Narcissus tazetta L. subsp. tazetta by HPLC/PDA",
+        "pdb_year": "2019",
+        "pdb_source_type": "articolo scientifico",
+        "pdb_publisher": "Journal of Research in Pharmacy 23(3):498–505",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "10.12991/jrp.2019.156",
+        "pdb_url": "https://dergipark.org.tr/en/pub/jrespharm/article/1690966",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": ""
+      }
+    }
+  ],
+  "reservations": "Local renderer only; public HTTP/loopback not certified. Full texts not all collated; no exhaustive literature claim. R05/R06 reserved."
+}
