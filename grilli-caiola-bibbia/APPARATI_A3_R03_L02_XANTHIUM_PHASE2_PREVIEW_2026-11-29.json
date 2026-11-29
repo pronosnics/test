@@ -1,0 +1,369 @@
+{
+  "lot": "A.3-R03-L02",
+  "phase": "2/2",
+  "verified": true,
+  "snapshot_sha": "b9503fc8b065672920536567551b17ed79964518",
+  "status": {
+    "success": true,
+    "data": {
+      "pending": {
+        "id": "2103bd7b-bcf9-4bc0-863a-79f97cd5f217",
+        "status": "pending",
+        "created": "2026-11-29 07:43:44",
+        "reason": "A.3-R03-L02 Xanthium #4180 fase 2/2: consolidare quattro coppie ora con stessa fonte e stesso oggetto; mantenere tutte annotazioni e localizzatori, preservare otto post fonte. Snapshot b9503fc8b065672920536567551b17ed79964518; riserva scientifica sulle attribuzioni generiche mantenuta.",
+        "operations": [
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3289",
+              "source_id": "4190",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Poison Control Xanthium",
+              "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+              "checked_at": "2026-11-23 14:57:47"
+            },
+            "after": {
+              "id": "3289",
+              "source_id": "4190",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Poison Control Xanthium",
+              "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.\n\nSemi e plantule del genere Xanthium possono contenere carboxyatractyloside e causare gravi intossicazioni; dati clinici fra specie non intercambiabili.\nRiferimento bibliografico: Poison Control Xanthium\nRiferimento bibliografico: National Capital Poison Center, cocklebur seeds, 2026",
+              "checked_at": "2026-11-23 14:57:47"
+            },
+            "merge": {
+              "id": "4246",
+              "source_id": "4190",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "National Capital Poison Center, cocklebur seeds, 2026",
+              "claim_summary": "Semi e plantule del genere Xanthium possono contenere carboxyatractyloside e causare gravi intossicazioni; dati clinici fra specie non intercambiabili.",
+              "checked_at": "2026-11-29 08:42:03"
+            },
+            "merge_mode": "preserve",
+            "fingerprint": "49a4dbf2f9bad1ecd45a8114a6ea6d1f2bb2ea494fcc83063bfb7aad358a1b7a",
+            "merge_fingerprint": "f112d0949951be81bdc9ea53af3174e32e8ca4cc2f29343d3729fcd477683b19",
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3290",
+              "source_id": "4193",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Cornell Xanthium toxicagents",
+              "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+              "checked_at": "2026-11-23 14:57:48"
+            },
+            "after": {
+              "id": "3290",
+              "source_id": "4193",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Cornell Xanthium toxicagents",
+              "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.\n\nTossicità veterinaria di Xanthium spp., in particolare semi e giovani plantule; non attribuire concentrazioni universali a X. spinosum.\nRiferimento bibliografico: Cornell Xanthium toxicagents\nRiferimento bibliografico: Cornell Animal Science, Carboxyatractyloside",
+              "checked_at": "2026-11-23 14:57:48"
+            },
+            "merge": {
+              "id": "4247",
+              "source_id": "4193",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Cornell Animal Science, Carboxyatractyloside",
+              "claim_summary": "Tossicità veterinaria di Xanthium spp., in particolare semi e giovani plantule; non attribuire concentrazioni universali a X. spinosum.",
+              "checked_at": "2026-11-29 08:42:03"
+            },
+            "merge_mode": "preserve",
+            "fingerprint": "1e9bec6c49c0acec463fa32572fad23352b1067b7646b2f5f47461ddc773ac56",
+            "merge_fingerprint": "fee1ce58be7fb3026d35e863582221b32902c569f3c3acebe0a2fab5c36f288d",
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3291",
+              "source_id": "4194",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Xanthin extraction PMID25481815",
+              "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+              "checked_at": "2026-11-23 14:57:53"
+            },
+            "after": {
+              "id": "3291",
+              "source_id": "4194",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Xanthin extraction PMID25481815",
+              "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.\n\nLa xanthatina isolata da Xanthium spinosum mostra effetti sperimentali in laboratorio, non efficacia o sicurezza clinica nell'uomo.\nRiferimento bibliografico: Xanthin extraction PMID25481815\nRiferimento bibliografico: PMID 25481815, xanthatin extraction from Xanthium spinosum",
+              "checked_at": "2026-11-23 14:57:53"
+            },
+            "merge": {
+              "id": "4248",
+              "source_id": "4194",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "PMID 25481815, xanthatin extraction from Xanthium spinosum",
+              "claim_summary": "La xanthatina isolata da Xanthium spinosum mostra effetti sperimentali in laboratorio, non efficacia o sicurezza clinica nell'uomo.",
+              "checked_at": "2026-11-29 08:42:03"
+            },
+            "merge_mode": "preserve",
+            "fingerprint": "1d7061272d1a3271f9e24fa52382e3586f1657d2e4f2a68de2f447e70f42dd75",
+            "merge_fingerprint": "8b48bbf75565d6ac6b975c13557006a26b1ceb3f90a4d775f4ae5b8f97cfa4c5",
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3292",
+              "source_id": "4195",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Phytotoxic compounds PMC6278460",
+              "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+              "checked_at": "2026-11-23 14:57:54"
+            },
+            "after": {
+              "id": "3292",
+              "source_id": "4195",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Phytotoxic compounds PMC6278460",
+              "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.\n\nLattoni e altri composti di foglie di Xanthium spinosum hanno attività fitotossiche sperimentali, senza validazione terapeutica.\nRiferimento bibliografico: Phytotoxic compounds PMC6278460\nRiferimento bibliografico: Molecules 23 (2018), 2840, DOI 10.3390/molecules23112840",
+              "checked_at": "2026-11-23 14:57:54"
+            },
+            "merge": {
+              "id": "4249",
+              "source_id": "4195",
+              "object_type": "pdb_medicine",
+              "object_id": "4180",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Molecules 23 (2018), 2840, DOI 10.3390/molecules23112840",
+              "claim_summary": "Lattoni e altri composti di foglie di Xanthium spinosum hanno attività fitotossiche sperimentali, senza validazione terapeutica.",
+              "checked_at": "2026-11-29 08:42:03"
+            },
+            "merge_mode": "preserve",
+            "fingerprint": "69cda405fea11d7a4852f0ccd617fa3697c2952f432326c37005f52955e04485",
+            "merge_fingerprint": "cc44343476aa789e9b2246f3f21338cba71a2bf0c972ef7b2b9f96f45b25d09f",
+            "passage_term_snapshot": null
+          }
+        ]
+      }
+    }
+  },
+  "live": {
+    "success": true,
+    "data": {
+      "kind": "source_citations",
+      "total": 13,
+      "items": [
+        {
+          "id": "3285",
+          "source_id": "4184",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO IPNI260892-1",
+          "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+          "checked_at": "2026-11-23 14:57:41"
+        },
+        {
+          "id": "3286",
+          "source_id": "4185",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Moldenke1952 p245 PDF241",
+          "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+          "checked_at": "2026-11-23 14:57:42"
+        },
+        {
+          "id": "3287",
+          "source_id": "4186",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Duke2008 pp502–505 PDF528–531",
+          "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+          "checked_at": "2026-11-23 14:57:44"
+        },
+        {
+          "id": "3288",
+          "source_id": "4189",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Washington Noxious Weed Board",
+          "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+          "checked_at": "2026-11-23 14:57:46"
+        },
+        {
+          "id": "3289",
+          "source_id": "4190",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Poison Control Xanthium",
+          "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+          "checked_at": "2026-11-23 14:57:47"
+        },
+        {
+          "id": "3290",
+          "source_id": "4193",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Cornell Xanthium toxicagents",
+          "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+          "checked_at": "2026-11-23 14:57:48"
+        },
+        {
+          "id": "3291",
+          "source_id": "4194",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Xanthin extraction PMID25481815",
+          "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+          "checked_at": "2026-11-23 14:57:53"
+        },
+        {
+          "id": "3292",
+          "source_id": "4195",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Phytotoxic compounds PMC6278460",
+          "claim_summary": "Tossicologia e preclinica: rischio semi/plantule, xanthatina, nessuna terapia umana validata.",
+          "checked_at": "2026-11-23 14:57:54"
+        },
+        {
+          "id": "3322",
+          "source_id": "4208",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Review 2023 PMID36799406 su carbossiatrattiloside e Xanthium spp.",
+          "claim_summary": "Meccanismi tossici della carboxyatractyloside e cautela nel trasferimento dei dati fra specie.",
+          "checked_at": "2026-11-23 15:03:58"
+        },
+        {
+          "id": "4246",
+          "source_id": "4190",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "National Capital Poison Center, cocklebur seeds, 2026",
+          "claim_summary": "Semi e plantule del genere Xanthium possono contenere carboxyatractyloside e causare gravi intossicazioni; dati clinici fra specie non intercambiabili.",
+          "checked_at": "2026-11-29 08:42:03"
+        },
+        {
+          "id": "4247",
+          "source_id": "4193",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Cornell Animal Science, Carboxyatractyloside",
+          "claim_summary": "Tossicità veterinaria di Xanthium spp., in particolare semi e giovani plantule; non attribuire concentrazioni universali a X. spinosum.",
+          "checked_at": "2026-11-29 08:42:03"
+        },
+        {
+          "id": "4248",
+          "source_id": "4194",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "PMID 25481815, xanthatin extraction from Xanthium spinosum",
+          "claim_summary": "La xanthatina isolata da Xanthium spinosum mostra effetti sperimentali in laboratorio, non efficacia o sicurezza clinica nell'uomo.",
+          "checked_at": "2026-11-29 08:42:03"
+        },
+        {
+          "id": "4249",
+          "source_id": "4195",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Molecules 23 (2018), 2840, DOI 10.3390/molecules23112840",
+          "claim_summary": "Lattoni e altri composti di foglie di Xanthium spinosum hanno attività fitotossiche sperimentali, senza validazione terapeutica.",
+          "checked_at": "2026-11-29 08:42:03"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [
+        {
+          "source_id": "4190",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "row_count": "2",
+          "first_id": "3289",
+          "last_id": "4246"
+        },
+        {
+          "source_id": "4193",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "row_count": "2",
+          "first_id": "3290",
+          "last_id": "4247"
+        },
+        {
+          "source_id": "4194",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "row_count": "2",
+          "first_id": "3291",
+          "last_id": "4248"
+        },
+        {
+          "source_id": "4195",
+          "object_type": "pdb_medicine",
+          "object_id": "4180",
+          "row_count": "2",
+          "first_id": "3292",
+          "last_id": "4249"
+        }
+      ],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  },
+  "decision": "Pending; conservate otto annotazioni e otto localizzatori; nessun post fonte eliminato. Dopo approvazione verificare journal, nove relazioni e zero duplicati, ingressi e schede immutati. Le annotazioni generiche sono conservate a fini storici, non validate scientificamente."
+}
