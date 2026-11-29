@@ -1,0 +1,326 @@
+{
+  "lot": "A.3-R02-L01",
+  "snapshot_sha": "f392c047ec1610ebb592498c3c185ef713e12b4f",
+  "method": "Rilettura cumulativa post-scrittura; tutti i cinque ack e readback individuali positivi. Primo script interrotto per limite chiamate dopo tre record, stato degli ultimi due riletto prima di riprendere. Timestamp invariati.",
+  "journal": [
+    {
+      "m": 911,
+      "p": 905,
+      "result": "VERIFIED",
+      "after": {
+        "id": 911,
+        "type": "pdb_medicine",
+        "title": "Cartamo — Carthamus tinctorius: impieghi storici, studi e sicurezza",
+        "body_text": "Il cartamo (Carthamus tinctorius L.) è una pianta tintoria, alimentare e oleaginosa. È fondamentale distinguere olio alimentare dei semi, fiori essiccati ed estratti floreali concentrati: non sono prodotti intercambiabili per composizione e rischi.Duke: testimonianze storiche alle pp. 82–83Duke, Handbook of Medicinal Plants of the Bible (2008), voce «Safflower», elenca molte attività e indicazioni tradizionali, soprattutto legate a dolori, febbre, ciclo mestruale, affezioni cutanee e uso storico in medicina asiatica e mediorientale. Repertori ayurvedici, unani, iraniani, libanesi e di altre aree hanno attribuito ai fiori e all'olio usi diversi. Le sigle di «Activities» e «Indications» indicano prove eterogenee, non prescrizioni o consenso clinico. La sezione «Dosages» documenta impieghi storici che non sono riprodotti come ricette.Dati sperimentali e revisione 2025Le ricerche prendono in esame soprattutto flavonoidi e pigmenti gialli del cartamo, con risultati preclinici e alcuni contesti clinici specifici: Bai, Yang e Wang (2025), PMID 40918514. L'esistenza di attività in vitro o animali, o l'utilizzo di preparati standardizzati in studi clinici, non autorizza l'uso generico di infusi casalinghi come cura cardiovascolare, oncologica o di altre patologie.Controindicazioni e precauzioniDuke, sezione «DOWNSIDES», p. 83, segnala possibili attività uterotoniche/emmenagoghe e problemi di sanguinamento, con cautela in caso di gravidanza, disturbi emorragici o ulcera peptica. È necessario considerare anche possibili interazioni con farmaci anticoagulanti o antiaggreganti. Non usare fiori o estratti concentrati come automedicazione. Il normale impiego alimentare di olio conforme agli standard nutrizionali è una questione distinta da queste preparazioni medicinali.",
+        "body_html_base64": "PHA+SWwgPHN0cm9uZz5jYXJ0YW1vPC9zdHJvbmc+ICg8ZW0+Q2FydGhhbXVzIHRpbmN0b3JpdXM8L2VtPiBMLikgw6ggdW5hIHBpYW50YSB0aW50b3JpYSwgYWxpbWVudGFyZSBlIG9sZWFnaW5vc2EuIMOIIGZvbmRhbWVudGFsZSBkaXN0aW5ndWVyZSA8c3Ryb25nPm9saW8gYWxpbWVudGFyZSBkZWkgc2VtaTwvc3Ryb25nPiwgPHN0cm9uZz5maW9yaSBlc3NpY2NhdGk8L3N0cm9uZz4gZWQgPHN0cm9uZz5lc3RyYXR0aSBmbG9yZWFsaSBjb25jZW50cmF0aTwvc3Ryb25nPjogbm9uIHNvbm8gcHJvZG90dGkgaW50ZXJjYW1iaWFiaWxpIHBlciBjb21wb3NpemlvbmUgZSByaXNjaGkuPC9wPjxoMj5EdWtlOiB0ZXN0aW1vbmlhbnplIHN0b3JpY2hlIGFsbGUgcHAuIDgy4oCTODM8L2gyPjxwPkR1a2UsIDxlbT5IYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgyMDA4KSwgdm9jZSDCq1NhZmZsb3dlcsK7LCBlbGVuY2EgbW9sdGUgYXR0aXZpdMOgIGUgaW5kaWNhemlvbmkgdHJhZGl6aW9uYWxpLCBzb3ByYXR0dXR0byBsZWdhdGUgYSBkb2xvcmksIGZlYmJyZSwgY2ljbG8gbWVzdHJ1YWxlLCBhZmZlemlvbmkgY3V0YW5lZSBlIHVzbyBzdG9yaWNvIGluIG1lZGljaW5hIGFzaWF0aWNhIGUgbWVkaW9yaWVudGFsZS4gUmVwZXJ0b3JpIGF5dXJ2ZWRpY2ksIHVuYW5pLCBpcmFuaWFuaSwgbGliYW5lc2kgZSBkaSBhbHRyZSBhcmVlIGhhbm5vIGF0dHJpYnVpdG8gYWkgZmlvcmkgZSBhbGwnb2xpbyB1c2kgZGl2ZXJzaS4gTGUgc2lnbGUgZGkgwqtBY3Rpdml0aWVzwrsgZSDCq0luZGljYXRpb25zwrsgaW5kaWNhbm8gcHJvdmUgZXRlcm9nZW5lZSwgbm9uIHByZXNjcml6aW9uaSBvIGNvbnNlbnNvIGNsaW5pY28uIExhIHNlemlvbmUgwqtEb3NhZ2VzwrsgZG9jdW1lbnRhIGltcGllZ2hpIHN0b3JpY2kgY2hlIG5vbiBzb25vIHJpcHJvZG90dGkgY29tZSByaWNldHRlLjwvcD48aDI+RGF0aSBzcGVyaW1lbnRhbGkgZSByZXZpc2lvbmUgMjAyNTwvaDI+PHA+TGUgcmljZXJjaGUgcHJlbmRvbm8gaW4gZXNhbWUgc29wcmF0dHV0dG8gZmxhdm9ub2lkaSBlIHBpZ21lbnRpIGdpYWxsaSBkZWwgY2FydGFtbywgY29uIHJpc3VsdGF0aSBwcmVjbGluaWNpIGUgYWxjdW5pIGNvbnRlc3RpIGNsaW5pY2kgc3BlY2lmaWNpOiA8YSBocmVmPSJodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzQwOTE4NTE0LyI+QmFpLCBZYW5nIGUgV2FuZyAoMjAyNSksIFBNSUQgNDA5MTg1MTQ8L2E+LiBMJ2VzaXN0ZW56YSBkaSBhdHRpdml0w6AgaW4gdml0cm8gbyBhbmltYWxpLCBvIGwndXRpbGl6em8gZGkgcHJlcGFyYXRpIHN0YW5kYXJkaXp6YXRpIGluIHN0dWRpIGNsaW5pY2ksIG5vbiBhdXRvcml6emEgbCd1c28gZ2VuZXJpY28gZGkgaW5mdXNpIGNhc2FsaW5naGkgY29tZSBjdXJhIGNhcmRpb3Zhc2NvbGFyZSwgb25jb2xvZ2ljYSBvIGRpIGFsdHJlIHBhdG9sb2dpZS48L3A+PGgyPkNvbnRyb2luZGljYXppb25pIGUgcHJlY2F1emlvbmk8L2gyPjxwPkR1a2UsIHNlemlvbmUgwqtET1dOU0lERVPCuywgcC4gODMsIHNlZ25hbGEgcG9zc2liaWxpIGF0dGl2aXTDoCA8c3Ryb25nPnV0ZXJvdG9uaWNoZS9lbW1lbmFnb2doZTwvc3Ryb25nPiBlIHByb2JsZW1pIGRpIHNhbmd1aW5hbWVudG8sIGNvbiBjYXV0ZWxhIGluIGNhc28gZGkgPHN0cm9uZz5ncmF2aWRhbnphPC9zdHJvbmc+LCA8c3Ryb25nPmRpc3R1cmJpIGVtb3JyYWdpY2k8L3N0cm9uZz4gbyA8c3Ryb25nPnVsY2VyYSBwZXB0aWNhPC9zdHJvbmc+LiDDiCBuZWNlc3NhcmlvIGNvbnNpZGVyYXJlIGFuY2hlIHBvc3NpYmlsaSBpbnRlcmF6aW9uaSBjb24gZmFybWFjaSBhbnRpY29hZ3VsYW50aSBvIGFudGlhZ2dyZWdhbnRpLiA8c3Ryb25nPk5vbiB1c2FyZSBmaW9yaSBvIGVzdHJhdHRpIGNvbmNlbnRyYXRpIGNvbWUgYXV0b21lZGljYXppb25lPC9zdHJvbmc+LiBJbCBub3JtYWxlIGltcGllZ28gYWxpbWVudGFyZSBkaSBvbGlvIGNvbmZvcm1lIGFnbGkgc3RhbmRhcmQgbnV0cml6aW9uYWxpIMOoIHVuYSBxdWVzdGlvbmUgZGlzdGludGEgZGEgcXVlc3RlIHByZXBhcmF6aW9uaSBtZWRpY2luYWxpLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-18 13:34:19",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/cartamo-carthamus-tinctorius-medicina-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "905",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "510",
+            "source_id": "909",
+            "object_type": "pdb_medicine",
+            "object_id": "911",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Bai et al. 2025, PMID40918514",
+            "claim_summary": "Revisione di fitochimica, farmacologia e applicazioni cliniche con limiti di evidenza.",
+            "checked_at": "2026-11-18 14:34:53"
+          },
+          {
+            "id": "511",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "911",
+            "page_start": "82",
+            "page_end": "83",
+            "locator": "Duke 2008, Safflower Activities/Indications/Dosages/Downsides",
+            "claim_summary": "Usi folklorici e rischi di gravidanza e coagulazione.",
+            "checked_at": "2026-11-18 14:34:55"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      }
+    },
+    {
+      "m": 928,
+      "p": 922,
+      "result": "VERIFIED",
+      "after": {
+        "id": 928,
+        "type": "pdb_medicine",
+        "title": "Calcatreppola — Centaurea calcitrapa: usi storici e prudenza tossicologica",
+        "body_text": "Centaurea calcitrapa L. (calcatreppola) è un cardo spinoso delle Asteraceae. Le fonti etnobotaniche riportano usi antichi o tradizionali di germogli, semi, radici, foglie e capolini, ma queste testimonianze non sono prescrizioni né dimostrazioni cliniche.Duke, Purple Star Thistle, pp. 87–88Duke registra ACTIVITIES e INDICATIONS relative a proprietà digestive, diuretiche, antipiretiche, antisettiche e altre applicazioni folkloriche, con codici di evidenza diversi. Riporta usi locali europei, libanesi, nordafricani, portoghesi e spagnoli. I germogli giovani sarebbero stati consumati in alcune comunità e i semi raccolti in pratiche beduine. La codifica alimentare FNFF = ! appartiene al repertorio, non costituisce garanzia di sicurezza o approvazione medica. Le quantità riportate in DOSAGES sono dati storici e non vengono proposte per automedicazione.Controindicazioni e attribuzioni fra specieDuke, p. 88, segnala prudenza per gravidanza, allattamento e diabete, facendo riferimento ai potenziali effetti sulla glicemia. I dati preliminari non dimostrano efficacia terapeutica nel diabete. La menzione di intossicazione neurologica nei cavalli va interpretata criticamente: studi veterinari successivi associavano l'encefalomalacia nigropallidale soprattutto a Centaurea solstitialis e Rhaponticum repens (PMID 21527781). Non estendere a C. calcitrapa causalità documentata in altre specie.Le spine rigide e gli usi tradizionali di parti diverse non autorizzano preparati concentrati, rimedi per diabete o alimentazione degli animali. In caso di patologie o farmaci consultare professionisti sanitari.",
+        "body_html_base64": "PHA+PHN0cm9uZz5DZW50YXVyZWEgY2FsY2l0cmFwYTwvc3Ryb25nPiBMLiAoY2FsY2F0cmVwcG9sYSkgw6ggdW4gY2FyZG8gc3Bpbm9zbyBkZWxsZSBBc3RlcmFjZWFlLiBMZSBmb250aSBldG5vYm90YW5pY2hlIHJpcG9ydGFubyB1c2kgYW50aWNoaSBvIHRyYWRpemlvbmFsaSBkaSBnZXJtb2dsaSwgc2VtaSwgcmFkaWNpLCBmb2dsaWUgZSBjYXBvbGluaSwgbWEgcXVlc3RlIHRlc3RpbW9uaWFuemUgbm9uIHNvbm8gcHJlc2NyaXppb25pIG7DqSBkaW1vc3RyYXppb25pIGNsaW5pY2hlLjwvcD48aDI+RHVrZSwgUHVycGxlIFN0YXIgVGhpc3RsZSwgcHAuIDg34oCTODg8L2gyPjxwPkR1a2UgcmVnaXN0cmEgPHN0cm9uZz5BQ1RJVklUSUVTPC9zdHJvbmc+IGUgPHN0cm9uZz5JTkRJQ0FUSU9OUzwvc3Ryb25nPiByZWxhdGl2ZSBhIHByb3ByaWV0w6AgZGlnZXN0aXZlLCBkaXVyZXRpY2hlLCBhbnRpcGlyZXRpY2hlLCBhbnRpc2V0dGljaGUgZSBhbHRyZSBhcHBsaWNhemlvbmkgZm9sa2xvcmljaGUsIGNvbiBjb2RpY2kgZGkgZXZpZGVuemEgZGl2ZXJzaS4gUmlwb3J0YSB1c2kgbG9jYWxpIGV1cm9wZWksIGxpYmFuZXNpLCBub3JkYWZyaWNhbmksIHBvcnRvZ2hlc2kgZSBzcGFnbm9saS4gSSBnZXJtb2dsaSBnaW92YW5pIHNhcmViYmVybyBzdGF0aSBjb25zdW1hdGkgaW4gYWxjdW5lIGNvbXVuaXTDoCBlIGkgc2VtaSByYWNjb2x0aSBpbiBwcmF0aWNoZSBiZWR1aW5lLiBMYSBjb2RpZmljYSBhbGltZW50YXJlIDxzdHJvbmc+Rk5GRiA9ICE8L3N0cm9uZz4gYXBwYXJ0aWVuZSBhbCByZXBlcnRvcmlvLCBub24gY29zdGl0dWlzY2UgZ2FyYW56aWEgZGkgc2ljdXJlenphIG8gYXBwcm92YXppb25lIG1lZGljYS4gTGUgcXVhbnRpdMOgIHJpcG9ydGF0ZSBpbiBET1NBR0VTIHNvbm8gZGF0aSBzdG9yaWNpIGUgbm9uIHZlbmdvbm8gcHJvcG9zdGUgcGVyIGF1dG9tZWRpY2F6aW9uZS48L3A+PGgyPkNvbnRyb2luZGljYXppb25pIGUgYXR0cmlidXppb25pIGZyYSBzcGVjaWU8L2gyPjxwPkR1a2UsIHAuIDg4LCBzZWduYWxhIHBydWRlbnphIHBlciA8c3Ryb25nPmdyYXZpZGFuemEsIGFsbGF0dGFtZW50byBlIGRpYWJldGU8L3N0cm9uZz4sIGZhY2VuZG8gcmlmZXJpbWVudG8gYWkgcG90ZW56aWFsaSBlZmZldHRpIHN1bGxhIGdsaWNlbWlhLiBJIGRhdGkgcHJlbGltaW5hcmkgbm9uIGRpbW9zdHJhbm8gZWZmaWNhY2lhIHRlcmFwZXV0aWNhIG5lbCBkaWFiZXRlLiBMYSBtZW56aW9uZSBkaSBpbnRvc3NpY2F6aW9uZSBuZXVyb2xvZ2ljYSBuZWkgY2F2YWxsaSB2YSBpbnRlcnByZXRhdGEgY3JpdGljYW1lbnRlOiBzdHVkaSB2ZXRlcmluYXJpIHN1Y2Nlc3NpdmkgYXNzb2NpYXZhbm8gbCdlbmNlZmFsb21hbGFjaWEgbmlncm9wYWxsaWRhbGUgc29wcmF0dHV0dG8gYSA8ZW0+Q2VudGF1cmVhIHNvbHN0aXRpYWxpczwvZW0+IGUgPGVtPlJoYXBvbnRpY3VtIHJlcGVuczwvZW0+ICg8YSBocmVmPSJodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzIxNTI3NzgxLyI+UE1JRCAyMTUyNzc4MTwvYT4pLiBOb24gZXN0ZW5kZXJlIGEgPGVtPkMuIGNhbGNpdHJhcGE8L2VtPiBjYXVzYWxpdMOgIGRvY3VtZW50YXRhIGluIGFsdHJlIHNwZWNpZS48L3A+PHA+TGUgc3BpbmUgcmlnaWRlIGUgZ2xpIHVzaSB0cmFkaXppb25hbGkgZGkgcGFydGkgZGl2ZXJzZSBub24gYXV0b3Jpenphbm8gcHJlcGFyYXRpIGNvbmNlbnRyYXRpLCByaW1lZGkgcGVyIGRpYWJldGUgbyBhbGltZW50YXppb25lIGRlZ2xpIGFuaW1hbGkuIEluIGNhc28gZGkgcGF0b2xvZ2llIG8gZmFybWFjaSBjb25zdWx0YXJlIHByb2Zlc3Npb25pc3RpIHNhbml0YXJpLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-18 14:15:36",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/calcatreppola-centaurea-calcitrapa-usi-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "922",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 1,
+        "items": [
+          {
+            "id": "519",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "928",
+            "page_start": "87",
+            "page_end": "88",
+            "locator": "Duke 2008 Purple Star Thistle, Activities, Indications, Dosages, Downsides",
+            "claim_summary": "Usi folklorici, cautele in gravidanza e diabete; specie distinte per equini.",
+            "checked_at": "2026-11-18 15:17:17"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      }
+    },
+    {
+      "m": 1020,
+      "p": 1014,
+      "result": "VERIFIED",
+      "after": {
+        "id": 1020,
+        "type": "pdb_medicine",
+        "title": "Cercis siliquastrum — Fiori commestibili e usi folklorici senza prove cliniche",
+        "body_text": "Parte considerata: boccioli e fiori dell'albero di Giuda (Cercis siliquastrum L.).Uso alimentare storicoDuke (Handbook of Medicinal Plants of the Bible, 2008, pp. 93–94) e University of Oxford riportano la raccolta di fiori e boccioli per insalate o conserve sottaceto. Non si tratta di una descrizione del cibo consumato da Giuda o nei Vangeli.Attribuzioni medicinaliDuke elenca i fiori come aromatici e amari e riporta usi tradizionali collegati a catarro e mal di testa. Le indicazioni provenienti da repertori storici non sono dimostrazioni di efficacia clinica né sufficienti per definire una dose terapeutica. La notazione presente sotto «Dosages» non dà una posologia medica validata. Non sono formulate raccomandazioni terapeutiche o di automedicazione.PrecauzioneLe piante ornamentali possono essere trattate con prodotti fitosanitari; non consumare parti di esemplari non correttamente identificati o di provenienza incerta. L'uso tradizionale non sostituisce una valutazione sanitaria.",
+        "body_html_base64": "PHA+PHN0cm9uZz5QYXJ0ZSBjb25zaWRlcmF0YTo8L3N0cm9uZz4gYm9jY2lvbGkgZSBmaW9yaSBkZWxsJ2FsYmVybyBkaSBHaXVkYSAoPGVtPkNlcmNpcyBzaWxpcXVhc3RydW08L2VtPiBMLikuPC9wPjxoMj5Vc28gYWxpbWVudGFyZSBzdG9yaWNvPC9oMj48cD5EdWtlICg8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiwgMjAwOCwgcHAuIDkz4oCTOTQpIGUgVW5pdmVyc2l0eSBvZiBPeGZvcmQgcmlwb3J0YW5vIGxhIHJhY2NvbHRhIGRpIGZpb3JpIGUgYm9jY2lvbGkgcGVyIGluc2FsYXRlIG8gY29uc2VydmUgc290dGFjZXRvLiBOb24gc2kgdHJhdHRhIGRpIHVuYSBkZXNjcml6aW9uZSBkZWwgY2libyBjb25zdW1hdG8gZGEgR2l1ZGEgbyBuZWkgVmFuZ2VsaS48L3A+PGgyPkF0dHJpYnV6aW9uaSBtZWRpY2luYWxpPC9oMj48cD5EdWtlIGVsZW5jYSBpIGZpb3JpIGNvbWUgYXJvbWF0aWNpIGUgYW1hcmkgZSByaXBvcnRhIHVzaSB0cmFkaXppb25hbGkgY29sbGVnYXRpIGEgY2F0YXJybyBlIG1hbCBkaSB0ZXN0YS4gTGUgaW5kaWNhemlvbmkgcHJvdmVuaWVudGkgZGEgcmVwZXJ0b3JpIHN0b3JpY2kgPHN0cm9uZz5ub24gc29ubyBkaW1vc3RyYXppb25pIGRpIGVmZmljYWNpYSBjbGluaWNhPC9zdHJvbmc+IG7DqSBzdWZmaWNpZW50aSBwZXIgZGVmaW5pcmUgdW5hIGRvc2UgdGVyYXBldXRpY2EuIExhIG5vdGF6aW9uZSBwcmVzZW50ZSBzb3R0byDCq0Rvc2FnZXPCuyBub24gZMOgIHVuYSBwb3NvbG9naWEgbWVkaWNhIHZhbGlkYXRhLiBOb24gc29ubyBmb3JtdWxhdGUgcmFjY29tYW5kYXppb25pIHRlcmFwZXV0aWNoZSBvIGRpIGF1dG9tZWRpY2F6aW9uZS48L3A+PGgyPlByZWNhdXppb25lPC9oMj48cD5MZSBwaWFudGUgb3JuYW1lbnRhbGkgcG9zc29ubyBlc3NlcmUgdHJhdHRhdGUgY29uIHByb2RvdHRpIGZpdG9zYW5pdGFyaTsgbm9uIGNvbnN1bWFyZSBwYXJ0aSBkaSBlc2VtcGxhcmkgbm9uIGNvcnJldHRhbWVudGUgaWRlbnRpZmljYXRpIG8gZGkgcHJvdmVuaWVuemEgaW5jZXJ0YS4gTCd1c28gdHJhZGl6aW9uYWxlIG5vbiBzb3N0aXR1aXNjZSB1bmEgdmFsdXRhemlvbmUgc2FuaXRhcmlhLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-18 17:41:28",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/cercis-siliquastrum-fiori-usi-tradizionali/",
+        "meta": {
+          "pdb_plant_id": "1014",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "562",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1020",
+            "page_start": "93",
+            "page_end": "94",
+            "locator": "Duke Judas Tree",
+            "claim_summary": "Uso alimentare tradizionale dei fiori; catalogazione di usi folklorici senza prove cliniche.",
+            "checked_at": "2026-11-18 18:40:50"
+          },
+          {
+            "id": "563",
+            "source_id": "1017",
+            "object_type": "pdb_medicine",
+            "object_id": "1020",
+            "page_start": "",
+            "page_end": "",
+            "locator": "University of Oxford Plants 400",
+            "claim_summary": "Boccioli e fiori in insalate; nessuna terapia clinica asserita.",
+            "checked_at": "2026-11-18 18:40:52"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      }
+    },
+    {
+      "m": 1296,
+      "p": 1287,
+      "result": "VERIFIED",
+      "after": {
+        "id": 1296,
+        "type": "pdb_medicine",
+        "title": "Mirra africana — Commiphora africana: usi storici e limiti clinici",
+        "body_text": "In Duke's Handbook of Medicinal Plants of the Bible (2008), voce «African Myrrh» pp126–128, vengono registrati usi etnobotanici di resina, corteccia, radici, frutti e ramoscelli in differenti comunità africane, con voci Activities, Indications, Dosages e Natural History. Si tratta di notizie di storia dei rimedi, non di validazioni cliniche. L'opera cita applicazioni tradizionali per disturbi digestivi, infezioni, parassiti, problemi oculari e anche tumori, senza prove mediche attendibili che tali pratiche siano efficaci o sicure.Non riprodurre posologie o ricette di preparati interni, lavaggi oculari, fumigazioni e applicazioni su ferite: una resina non caratterizzata può causare irritazioni o altri effetti avversi e non sostituisce un trattamento sanitario. Le revisioni moderne del genere Commiphora discutono molecole e studi preclinici spesso eseguiti su altre specie; C. africana non va confusa con C. myrrha, C. wightii o C. gileadensis. Nessuna indicazione a usare rimedi da mirra africana per l'asma, le parassitosi o il cancro può essere derivata da queste fonti.",
+        "body_html_base64": "PHA+SW4gPGVtPkR1a2UncyBIYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgyMDA4KSwgdm9jZSDCq0FmcmljYW4gTXlycmjCuyBwcDEyNuKAkzEyOCwgdmVuZ29ubyByZWdpc3RyYXRpIHVzaSBldG5vYm90YW5pY2kgZGkgcmVzaW5hLCBjb3J0ZWNjaWEsIHJhZGljaSwgZnJ1dHRpIGUgcmFtb3NjZWxsaSBpbiBkaWZmZXJlbnRpIGNvbXVuaXTDoCBhZnJpY2FuZSwgY29uIHZvY2kgPGVtPkFjdGl2aXRpZXM8L2VtPiwgPGVtPkluZGljYXRpb25zPC9lbT4sIDxlbT5Eb3NhZ2VzPC9lbT4gZSA8ZW0+TmF0dXJhbCBIaXN0b3J5PC9lbT4uIFNpIHRyYXR0YSBkaSBub3RpemllIGRpIHN0b3JpYSBkZWkgcmltZWRpLCBub24gZGkgdmFsaWRhemlvbmkgY2xpbmljaGUuIEwnb3BlcmEgY2l0YSBhcHBsaWNhemlvbmkgdHJhZGl6aW9uYWxpIHBlciBkaXN0dXJiaSBkaWdlc3RpdmksIGluZmV6aW9uaSwgcGFyYXNzaXRpLCBwcm9ibGVtaSBvY3VsYXJpIGUgYW5jaGUgdHVtb3JpLCBzZW56YSBwcm92ZSBtZWRpY2hlIGF0dGVuZGliaWxpIGNoZSB0YWxpIHByYXRpY2hlIHNpYW5vIGVmZmljYWNpIG8gc2ljdXJlLjwvcD48cD5Ob24gcmlwcm9kdXJyZSBwb3NvbG9naWUgbyByaWNldHRlIGRpIHByZXBhcmF0aSBpbnRlcm5pLCBsYXZhZ2dpIG9jdWxhcmksIGZ1bWlnYXppb25pIGUgYXBwbGljYXppb25pIHN1IGZlcml0ZTogdW5hIHJlc2luYSBub24gY2FyYXR0ZXJpenphdGEgcHXDsiBjYXVzYXJlIGlycml0YXppb25pIG8gYWx0cmkgZWZmZXR0aSBhdnZlcnNpIGUgbm9uIHNvc3RpdHVpc2NlIHVuIHRyYXR0YW1lbnRvIHNhbml0YXJpby4gTGUgcmV2aXNpb25pIG1vZGVybmUgZGVsIGdlbmVyZSBDb21taXBob3JhIGRpc2N1dG9ubyBtb2xlY29sZSBlIHN0dWRpIHByZWNsaW5pY2kgc3Blc3NvIGVzZWd1aXRpIHN1IGFsdHJlIHNwZWNpZTsgPGVtPkMuIGFmcmljYW5hPC9lbT4gbm9uIHZhIGNvbmZ1c2EgY29uIDxlbT5DLiBteXJyaGE8L2VtPiwgPGVtPkMuIHdpZ2h0aWk8L2VtPiBvIDxlbT5DLiBnaWxlYWRlbnNpczwvZW0+LiBOZXNzdW5hIGluZGljYXppb25lIGEgdXNhcmUgcmltZWRpIGRhIG1pcnJhIGFmcmljYW5hIHBlciBsJ2FzbWEsIGxlIHBhcmFzc2l0b3NpIG8gaWwgY2FuY3JvIHB1w7IgZXNzZXJlIGRlcml2YXRhIGRhIHF1ZXN0ZSBmb250aS48L3A+",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-19 08:18:02",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/mirra-africana-commiphora-africana-usi-storici-e-limiti-clinici/",
+        "meta": {
+          "pdb_plant_id": "1287",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "765",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1296",
+            "page_start": "126",
+            "page_end": "128",
+            "locator": "Duke African Myrrh Activities Indications Dosages Natural History",
+            "claim_summary": "Pratiche etnobotaniche regionali, senza ricette o dosaggi, non prove cliniche.",
+            "checked_at": "2026-11-19 09:20:43"
+          },
+          {
+            "id": "766",
+            "source_id": "1295",
+            "object_type": "pdb_medicine",
+            "object_id": "1296",
+            "page_start": "",
+            "page_end": "",
+            "locator": "2024 Genus Commiphora review",
+            "claim_summary": "Evidenza preclinica del genere non estrapolabile a specie ed efficacia clinica.",
+            "checked_at": "2026-11-19 09:20:45"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      }
+    },
+    {
+      "m": 1409,
+      "p": 1401,
+      "result": "VERIFIED",
+      "after": {
+        "id": 1409,
+        "type": "pdb_medicine",
+        "title": "Croco di Damasco — Nessuna terapia attestata per Crocus damascenus",
+        "body_text": "Crocus damascenus Herb. è una geofita delle Iridaceae documentata botanicamente da Kew e dalle flore del Libano. La monografia di James A. Duke, Duke's Handbook of Medicinal Plants of the Bible (2008), «Saffron» da p. 143, si riferisce a ***Crocus sativus***, non a C. damascenus. In assenza di fonti cliniche specifiche e accertate per il croco di Damasco non si attribuiscono a questa specie proprietà ansiolitiche, antidepressive, analgesiche, antitumorali o di uso alimentare della spezia; non trasferire neppure risultati di studi su C. cancellatus sensu stricto, specie accettata distinta. Non vengono proposti dosaggi, estratti, raccolta di cormi o preparazioni di stigmi: crochi spontanei possono confondersi con geofite pericolose, fra cui Colchicum. La discussione di Cantico 6:4 è una possibilità di traduzione poetica, non attestazione di medicina biblica.",
+        "body_html_base64": "PHA+PHN0cm9uZz48ZW0+Q3JvY3VzIGRhbWFzY2VudXM8L2VtPiBIZXJiLjwvc3Ryb25nPiDDqCB1bmEgZ2VvZml0YSBkZWxsZSBJcmlkYWNlYWUgZG9jdW1lbnRhdGEgYm90YW5pY2FtZW50ZSBkYSBLZXcgZSBkYWxsZSBmbG9yZSBkZWwgTGliYW5vLiBMYSBtb25vZ3JhZmlhIGRpIEphbWVzIEEuIER1a2UsIDxlbT5EdWtlJ3MgSGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMjAwOCksIMKrU2FmZnJvbsK7IGRhIHAuIDE0Mywgc2kgcmlmZXJpc2NlIGEgKioqPGVtPkNyb2N1cyBzYXRpdnVzPC9lbT4qKiosIDxzdHJvbmc+bm9uIGEgPGVtPkMuIGRhbWFzY2VudXM8L2VtPjwvc3Ryb25nPi4gSW4gYXNzZW56YSBkaSBmb250aSBjbGluaWNoZSBzcGVjaWZpY2hlIGUgYWNjZXJ0YXRlIHBlciBpbCBjcm9jbyBkaSBEYW1hc2NvIG5vbiBzaSBhdHRyaWJ1aXNjb25vIGEgcXVlc3RhIHNwZWNpZSBwcm9wcmlldMOgIGFuc2lvbGl0aWNoZSwgYW50aWRlcHJlc3NpdmUsIGFuYWxnZXNpY2hlLCBhbnRpdHVtb3JhbGkgbyBkaSB1c28gYWxpbWVudGFyZSBkZWxsYSBzcGV6aWE7IG5vbiB0cmFzZmVyaXJlIG5lcHB1cmUgcmlzdWx0YXRpIGRpIHN0dWRpIHN1IDxlbT5DLiBjYW5jZWxsYXR1czwvZW0+IHNlbnN1IHN0cmljdG8sIHNwZWNpZSBhY2NldHRhdGEgZGlzdGludGEuIE5vbiB2ZW5nb25vIHByb3Bvc3RpIGRvc2FnZ2ksIGVzdHJhdHRpLCByYWNjb2x0YSBkaSBjb3JtaSBvIHByZXBhcmF6aW9uaSBkaSBzdGlnbWk6IGNyb2NoaSBzcG9udGFuZWkgcG9zc29ubyBjb25mb25kZXJzaSBjb24gZ2VvZml0ZSBwZXJpY29sb3NlLCBmcmEgY3VpIDxlbT5Db2xjaGljdW08L2VtPi4gTGEgZGlzY3Vzc2lvbmUgZGkgQ2FudGljbyA2OjQgw6ggdW5hIHBvc3NpYmlsaXTDoCBkaSB0cmFkdXppb25lIHBvZXRpY2EsIG5vbiBhdHRlc3RhemlvbmUgZGkgbWVkaWNpbmEgYmlibGljYS48L3A+",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-19 11:20:44",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/croco-di-damasco-nessuna-terapia-attestata-per-crocus-damascenus/",
+        "meta": {
+          "pdb_plant_id": "1401",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "",
+          "pdb_evidence_summary": "",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "839",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1409",
+            "page_start": "143",
+            "page_end": "143",
+            "locator": "Duke 2008 Saffron starts p143, refers to Crocus sativus not Crocus damascenus",
+            "claim_summary": "No medicine for this species based on Duke; never transfer saffron evidence.",
+            "checked_at": "2026-11-19 12:22:00"
+          },
+          {
+            "id": "840",
+            "source_id": "1406",
+            "object_type": "pdb_medicine",
+            "object_id": "1409",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO accepted Crocus damascenus and Crocus cancellatus distinct; Crocus sativus separate crop",
+            "claim_summary": "No medical extrapolation across unrelated Crocus species.",
+            "checked_at": "2026-11-19 12:22:02"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      }
+    }
+  ]
+}
