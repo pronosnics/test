@@ -113,3 +113,23 @@
 [Inventario](registri/inventario.md) · [Architettura](registri/architettura.md) · [Percorsi](registri/hub.md) · [Design](registri/design.md) · [Tema](registri/tema.md) · [Collegamenti](registri/collegamenti.md) · [SEO](registri/seo.md) · [Accessibilità e prestazioni](registri/accessibilita-performance.md) · [Migrazioni](registri/migrazioni.md) · [Test](registri/test.md) · [Riserve](registri/riserve.md) · [Pubblicazioni](registri/pubblicazioni.md).
 
 La revisione documentale prosegue nella [roadmap degli apparati](../grilli-caiola-bibbia/ROADMAP_APPARATI_E_AUDIT_GENERALE_2026-11-28.md). Questo progetto mantiene la responsabilità della presentazione, dell’accesso ai contenuti e dei collegamenti.
+
+
+## BIB-R05 — Revisione e valorizzazione dell’apparato bibliografico (29/11/2026)
+
+**Stato: approvata dall’utente, pianificata; nessun lotto avviato.** Fase autonoma di valorizzazione scientifica e navigazione delle fonti, coordinata con la revisione documentale in corso. Il prefisso BIB evita collisioni con A.3-R05 (livello di evidenza medicinale) e A.3-R06 (sicurezza), già previsti nel piano degli apparati; non rinumerare né interrompere R04 o le fasi scientifiche esistenti.
+
+**Prototipo:** [Moldenke & Moldenke, Plants of the Bible (1952)](https://piantedellabibbia.altervista.org/fonti-bibliografiche/moldenke-plants-of-the-bible/). Trasformare la scheda della fonte generale in un hub bibliografico con metadati verificati, inquadramento storico, metodologia, limiti, indice delle voci/pagine effettivamente collazionate e consultazione dinamica dei contenuti collegati. Eliminare riferimenti editoriali obsoleti alla fase iniziale del progetto dopo verifica del contenuto corrente. Non assumere che una relazione bibliografica equivalga a una identificazione certa, a una specie distinta o a una collazione integrale dell’opera.
+
+| Lotto | Intervento | Criteri di completamento |
+|---|---|---|
+| BIB-R05-L01 | Audit in sola lettura delle fonti principali | Inventario con ID, URL, tipo di fonte, autore, titolo, edizione, anno, localizzatori, metadati mancanti, relazioni effettive e riserve; snapshot iniziale e verifica delle fonti specifiche Moldenke. |
+| BIB-R05-L02 | Progettazione del template responsive | Prototipo coerente con tema e hub attivi, accessibilità, card e navigazione mobile; distinguere monografie, flore, articoli e banche dati; test in staging. |
+| BIB-R05-L03 | Gerarchia bibliografica e relazioni | Opera/edizione, capitolo, pagina o contributo; verifica puntuale della pertinenza e dei duplicati, conservazione di claim/localizzatori distinti, anteprima e approvazione delle eventuali riconciliazioni; nessuna fusione automatica. |
+| BIB-R05-L04 | Revisione scientifica ed editoriale | Prototipo Moldenke; metadati controllati su originale/cataloghi autorevoli, contesto e limiti, confronto critico con fonti moderne e distinzione tra ipotesi e consenso; estensione progressiva a Duke, Zohary, Grilli Caiola–Guarrera–Travaglini, Tristram, Post, Balfour, Dafni–Böck e POWO, previa identificazione delle opere effettive. |
+| BIB-R05-L05 | Consultazione dinamica | Contatori da database per tipo e ID distinto, regole esplicite per relazioni dirette e indirette, ricerca, filtri, ordinamento e paginazione; niente conteggi statici o somme fuorvianti; test con fonti ampie e piccole. |
+| BIB-R05-L06 | SEO, accessibilità e collaudo | Conservare permalink/ID, canonical e collegamenti; verifica Yoast, struttura titoli, tastiera, contrasto, mobile/desktop, prestazioni, assenza di regressioni e integrità relazionale; verbale con riserve e confronto prima/dopo. |
+
+**Protocollo:** plugin proprietario e tema compatibile, senza dipendenze operative da WPVibe; backup e rollback verificabili prima di ogni intervento, modifiche minime e tracciabili, snapshot e registri GitHub a ogni passaggio. Nessun aggiornamento scientifico, pubblicazione, alterazione di relazioni o release in produzione impliciti in questa pianificazione. Coordinare eventuali scritture con R04 e con le altre fasi della [roadmap degli apparati](../grilli-caiola-bibbia/ROADMAP_APPARATI_E_AUDIT_GENERALE_2026-11-28.md). Nessun dettaglio amministrativo nei testi pubblici. Non dichiarare concluso un lotto senza controlli e indicazione delle riserve.
+
+**Prossimo passo:** BIB-R05-L01, audit preliminare in sola lettura, a partire da Moldenke. Tutti i lotti BIB-R05-L01–L06 restano da avviare.
