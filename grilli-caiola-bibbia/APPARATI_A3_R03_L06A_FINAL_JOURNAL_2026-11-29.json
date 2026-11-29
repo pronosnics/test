@@ -1,0 +1,532 @@
+{
+  "lot": "A.3-R03-L06A",
+  "verified": true,
+  "snapshot_sha": "cd2ba338b05f314c1802b622b1379359bfb2099b",
+  "preview_sha": "f013fda6b00d463c2fe83de8b255ef7cafb1473f",
+  "source_journal_sha": "0fa435577d185b3a2716c494b41381da80dcd4bc",
+  "journal": {
+    "journal": {
+      "status": "applied",
+      "plan": {
+        "id": "3eceb480-3f2e-4830-ba6d-ca759716d07e",
+        "status": "pending",
+        "created": "2026-11-29 09:25:47",
+        "reason": "A.3-R03-L06A: stessa pubblicazione Pérez-Escobar et al. 2022 DOI10.1093/molbev/msac168; fonte di riferimento #1263 integrata e verificata, spostare sola relazione #5333 da #7098 a #1263 conservando esattamente claim, locator e pagine; #7098, URL e contenuto restano pubblicati, nessuna cancellazione o merge. Snapshot cd2ba338b05f314c1802b622b1379359bfb2099b.",
+        "operations": [
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "5333",
+              "source_id": "7098",
+              "object_type": "pdb_plant",
+              "object_id": "1227",
+              "page_start": "2",
+              "page_end": "8",
+              "locator": "Pérez-Escobar et al. 2022, pp. 2–8, figg. 1, 3, 5",
+              "claim_summary": "I genomi dei semi africani antichi mostrano affinità con forme egusi e mescolanza genetica; la filogenesi nucleare riguarda UMB-6. I marcatori di amarezza non identificano Citrullus colocynthis né i frutti di 2 Re 4.",
+              "checked_at": "2026-11-26 21:11:47"
+            },
+            "after": {
+              "id": "5333",
+              "source_id": "1263",
+              "object_type": "pdb_plant",
+              "object_id": "1227",
+              "page_start": "2",
+              "page_end": "8",
+              "locator": "Pérez-Escobar et al. 2022, pp. 2–8, figg. 1, 3, 5",
+              "claim_summary": "I genomi dei semi africani antichi mostrano affinità con forme egusi e mescolanza genetica; la filogenesi nucleare riguarda UMB-6. I marcatori di amarezza non identificano Citrullus colocynthis né i frutti di 2 Re 4.",
+              "checked_at": "2026-11-26 21:11:47"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "ed46b10adb398be727a2a45c32f16c33216a2594a07ea1672e4b9eca8bb233ca",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          }
+        ]
+      },
+      "approved_by": 1,
+      "approved_at": "2026-11-29 09:30:45",
+      "completed_at": "2026-11-29 09:30:45"
+    }
+  },
+  "plant_relations": [
+    {
+      "kind": "source_citations",
+      "total": 14,
+      "items": [
+        {
+          "id": "736",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "80",
+          "page_end": "81",
+          "locator": "Moldenke 1952 voci 74–75 (Citrullus vulgaris; Cucumis melo)",
+          "claim_summary": "Numeri 11:5, specie candidate distinte, nomi storici e incertezza del riferimento.",
+          "checked_at": "2026-11-19 08:24:32"
+        },
+        {
+          "id": "737",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "118",
+          "page_end": "121",
+          "locator": "Duke 2008, voce Watermelon",
+          "claim_summary": "Botanica, nomi, etnobotanica e cautele di interpretazione delle indicazioni e delle evidenze.",
+          "checked_at": "2026-11-19 08:24:34"
+        },
+        {
+          "id": "738",
+          "source_id": "1261",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO, Citrullus lanatus (Thunb.) Matsum. & Nakai",
+          "claim_summary": "Nome accettato, basionimo e sinonimi, areale della specie.",
+          "checked_at": "2026-11-19 08:24:35"
+        },
+        {
+          "id": "739",
+          "source_id": "1262",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "BDB/Strong H20 Numeri 11:5; LXX τοὺς πέπονας",
+          "claim_summary": "Il lemma ebraico descrive meloni, non una specie linneana certa.",
+          "checked_at": "2026-11-19 08:24:37"
+        },
+        {
+          "id": "740",
+          "source_id": "1263",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "2",
+          "page_end": "8",
+          "locator": "Pérez-Escobar et al. 2022, pp. 2–8, figg. 1, 3, 5",
+          "claim_summary": "Semi libici e sudanesi affini a forme egusi; UMB-6 ha marcatori associati a polpa amara e non rossa. La coltivazione intenzionale non è dimostrata; il campione Kew 40730 risale agli anni 1880, non all'Egitto faraonico.",
+          "checked_at": "2026-11-26 21:11:47"
+        },
+        {
+          "id": "4584",
+          "source_id": "6157",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Annals of Botany 116(2), 133–148",
+          "claim_summary": "Ricostruzione storico-botanica dell'origine nordorientale africana e della selezione per consumo della polpa; confronto tra reperti, testi e iconografia.",
+          "checked_at": "2026-11-25 14:14:56"
+        },
+        {
+          "id": "4585",
+          "source_id": "6159",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "PNAS 118(23), e2101486118",
+          "claim_summary": "Genoma del melone del Kordofan, parente prossimo e possibile progenitore del cocomero coltivato; selezione di dolcezza e colore.",
+          "checked_at": "2026-11-25 14:15:03"
+        },
+        {
+          "id": "4586",
+          "source_id": "6161",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Nature Genetics 56, 1750–1761",
+          "claim_summary": "Super-pangenoma di 27 genotipi appartenenti alle sette specie del genere; contributi genetici sia dalla forma del Kordofan sia da C. mucosospermus.",
+          "checked_at": "2026-11-25 14:15:09"
+        },
+        {
+          "id": "4587",
+          "source_id": "6163",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Nature Genetics 58, 1176–1185",
+          "claim_summary": "Super-pangenoma con 138 assemblaggi di riferimento (135 nuovi), circa un milione di varianti strutturali e 914 accessioni; variazione del numero di copie a monte di ClFCI1 associata al colore della polpa.",
+          "checked_at": "2026-11-25 14:15:16"
+        },
+        {
+          "id": "4588",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.53; tab.8 p.184",
+          "claim_summary": "Morfologia, composizione indicativa, coltivazione e origine discussa nel volume.",
+          "checked_at": "2026-11-25 14:15:24"
+        },
+        {
+          "id": "4591",
+          "source_id": "2041",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.324",
+          "claim_summary": "Denominazioni locali delle cucurbitacee coltivate nella flora ottocentesca.",
+          "checked_at": "2026-11-25 14:15:29"
+        },
+        {
+          "id": "4592",
+          "source_id": "2042",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.468",
+          "claim_summary": "Coltivazione, esportazione da Giaffa e distinzione fra melone e anguria.",
+          "checked_at": "2026-11-25 14:15:31"
+        },
+        {
+          "id": "4593",
+          "source_id": "2069",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.9",
+          "claim_summary": "Attestazioni mediche egizie, insufficienti per includere il cocomero nelle piante medicinali bibliche.",
+          "checked_at": "2026-11-25 14:15:38"
+        },
+        {
+          "id": "4595",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.85",
+          "claim_summary": "Identificazione proposta per il termine ebraico ʾăvaṭṭiḥîm.",
+          "checked_at": "2026-11-25 14:15:41"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 21,
+      "items": [
+        {
+          "id": "715",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "78",
+          "page_end": "80",
+          "locator": "Moldenke 1952, voce 73, pp. 78–80; Supplementary Notes, p. 281",
+          "claim_summary": "Frutti tossici, candidature per 2 Re 4 e vite di Sodoma; il supplemento registra Hoehne a favore della coloquintide e Schumann a favore di Calotropis per la similitudine di Deuteronomio.",
+          "checked_at": "2026-11-26 17:31:51"
+        },
+        {
+          "id": "716",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "115",
+          "page_end": "118",
+          "locator": "Duke 2008, Colocynth, pp. 115–118",
+          "claim_summary": "Usi storici, osservazioni precliniche e grave tossicità documentata nella sezione Downsides a p. 118; nessuna raccomandazione terapeutica.",
+          "checked_at": "2026-11-26 17:16:26"
+        },
+        {
+          "id": "717",
+          "source_id": "1229",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO Citrullus colocynthis",
+          "claim_summary": "Taxon accettato (L.) Schrad., Cucurbitaceae distinto da anguria.",
+          "checked_at": "2026-11-19 05:57:37"
+        },
+        {
+          "id": "718",
+          "source_id": "1230",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "78",
+          "page_end": "118",
+          "locator": "Moldenke–Duke collazione",
+          "claim_summary": "Confini delle monografie e limiti delle attribuzioni bibliche.",
+          "checked_at": "2026-11-19 05:57:38"
+        },
+        {
+          "id": "719",
+          "source_id": "1231",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "BDB H6498 vs H6497",
+          "claim_summary": "Zucche selvatiche di Eliseo e ornamenti del Tempio con diversi lemmi.",
+          "checked_at": "2026-11-19 05:57:40"
+        },
+        {
+          "id": "720",
+          "source_id": "1232",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kinowski Biblica 2026",
+          "claim_summary": "Lagenaria candidata per ornamenti, tassonomia controversa.",
+          "checked_at": "2026-11-19 05:57:41"
+        },
+        {
+          "id": "721",
+          "source_id": "1233",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "VicFlora PlantNET",
+          "claim_summary": "Tralci foglie, fiori maschili/femminili, frutti verdi/gialli.",
+          "checked_at": "2026-11-19 05:57:43"
+        },
+        {
+          "id": "722",
+          "source_id": "1234",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Case report clinici 1989–2025",
+          "claim_summary": "Grave tossicità, colite emorragica e danno multiorgano.",
+          "checked_at": "2026-11-19 05:57:45"
+        },
+        {
+          "id": "723",
+          "source_id": "1235",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Frontiers Pharmacology 2021",
+          "claim_summary": "Fitochimica e dati preclinici, non efficacia clinica.",
+          "checked_at": "2026-11-19 05:57:46"
+        },
+        {
+          "id": "5167",
+          "source_id": "6896",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p. 157, sez. E.4b",
+          "claim_summary": "Bailey e Danin riportano l'utilizzo di materiale carbonizzato dei frutti di Citrullus colocynthis come esca per l'accensione del fuoco. È una testimonianza artigianale distinta dalle utilizzazioni medicinali storiche della pianta. Non implica commestibilità: i frutti della coloquintide possono provocare gravi intossicazioni.",
+          "checked_at": "2026-11-26 11:04:39"
+        },
+        {
+          "id": "5205",
+          "source_id": "6896",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "151",
+          "page_end": "152",
+          "locator": "p. 151, sez. B.3a; p. 152, B.3d",
+          "claim_summary": "Bailey e Danin includono la coloquintide fra i rimedi tradizionali per disturbi digestivi descritti come «bile» e per la diarrea. Riferiscono anche una reazione diarroica associata a una pratica tradizionale. Queste attribuzioni non dimostrano efficacia antidiarroica: i casi clinici di colite e danno multiorgano documentano invece un rischio concreto dell'ingestione.",
+          "checked_at": "2026-11-26 11:36:20"
+        },
+        {
+          "id": "5329",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.94, fig.49",
+          "claim_summary": "Descrizione botanica e testimonianze, confronto critico con flora e identificazioni.",
+          "checked_at": "2026-11-26 13:39:31"
+        },
+        {
+          "id": "5330",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.185",
+          "claim_summary": "Candidatura per le zucche selvatiche, distinta dalla certezza botanica.",
+          "checked_at": "2026-11-26 13:39:32"
+        },
+        {
+          "id": "5331",
+          "source_id": "2069",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.11",
+          "claim_summary": "Ipotesi alternativa per laʿănāh, non identificazione definitiva.",
+          "checked_at": "2026-11-26 13:39:34"
+        },
+        {
+          "id": "5332",
+          "source_id": "7097",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "sez.3–4",
+          "claim_summary": "Microtomografia e limiti della determinazione specifica dei semi antichi.",
+          "checked_at": "2026-11-26 13:39:36"
+        },
+        {
+          "id": "5333",
+          "source_id": "1263",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "2",
+          "page_end": "8",
+          "locator": "Pérez-Escobar et al. 2022, pp. 2–8, figg. 1, 3, 5",
+          "claim_summary": "I genomi dei semi africani antichi mostrano affinità con forme egusi e mescolanza genetica; la filogenesi nucleare riguarda UMB-6. I marcatori di amarezza non identificano Citrullus colocynthis né i frutti di 2 Re 4.",
+          "checked_at": "2026-11-29 10:30:45"
+        },
+        {
+          "id": "5334",
+          "source_id": "7101",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Results; Discussion",
+          "claim_summary": "Meta-analisi: effetti glicemici non significativi e limiti.",
+          "checked_at": "2026-11-26 13:39:39"
+        },
+        {
+          "id": "5335",
+          "source_id": "7103",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "sez.2, 5.8, 10",
+          "claim_summary": "Fitochimica, adattamento, limiti clinici.",
+          "checked_at": "2026-11-26 13:39:41"
+        },
+        {
+          "id": "5554",
+          "source_id": "6749",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp. 158–161, Wild Gourd",
+          "claim_summary": "Balfour (1885, pp. 158–161) considera la coloquintide compatibile con 2 Re 4:39, ma discute anche Ecballium e Cucumis prophetarum. Il racconto di un cibo nocivo non identifica univocamente una specie.",
+          "checked_at": "2026-11-26 16:07:10"
+        },
+        {
+          "id": "5585",
+          "source_id": "2042",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp. 450–452, Gourd, Wild; pp. 482–484, Sodom, Vine of",
+          "claim_summary": "Preferenza storica per coloquintide in 2 Re, osservazioni presso il Mar Morto e distinta proposta figurativa per Dt 32:32.",
+          "checked_at": "2026-11-26 16:57:06"
+        },
+        {
+          "id": "5586",
+          "source_id": "2041",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Voce Citrullus colocynthis",
+          "claim_summary": "Diagnosi del frutto globoso e foglie lobate, habitat sabbiosi regionali, proposta storica per alcuni passi con fiele.",
+          "checked_at": "2026-11-26 16:57:09"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [
+        {
+          "source_id": "6896",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "row_count": "2",
+          "first_id": "5167",
+          "last_id": "5205"
+        }
+      ],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  ],
+  "incoming": [
+    {
+      "kind": "source_citations",
+      "total": 2,
+      "items": [
+        {
+          "id": "740",
+          "source_id": "1263",
+          "object_type": "pdb_plant",
+          "object_id": "1257",
+          "page_start": "2",
+          "page_end": "8",
+          "locator": "Pérez-Escobar et al. 2022, pp. 2–8, figg. 1, 3, 5",
+          "claim_summary": "Semi libici e sudanesi affini a forme egusi; UMB-6 ha marcatori associati a polpa amara e non rossa. La coltivazione intenzionale non è dimostrata; il campione Kew 40730 risale agli anni 1880, non all'Egitto faraonico.",
+          "checked_at": "2026-11-26 21:11:47"
+        },
+        {
+          "id": "5333",
+          "source_id": "1263",
+          "object_type": "pdb_plant",
+          "object_id": "1227",
+          "page_start": "2",
+          "page_end": "8",
+          "locator": "Pérez-Escobar et al. 2022, pp. 2–8, figg. 1, 3, 5",
+          "claim_summary": "I genomi dei semi africani antichi mostrano affinità con forme egusi e mescolanza genetica; la filogenesi nucleare riguarda UMB-6. I marcatori di amarezza non identificano Citrullus colocynthis né i frutti di 2 Re 4.",
+          "checked_at": "2026-11-29 10:30:45"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 0,
+      "items": [],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "identifications",
+      "total": 0,
+      "items": [],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "identifications",
+      "total": 0,
+      "items": [],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  ],
+  "plants_unchanged": true,
+  "sources_unchanged": true
+}
