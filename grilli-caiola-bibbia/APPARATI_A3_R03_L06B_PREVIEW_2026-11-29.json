@@ -1,0 +1,1102 @@
+{
+  "lot": "A.3-R03-L06B",
+  "verified": true,
+  "snapshot_sha": "b4ec6b76606b64500b210e80d6a87137ed13dafd",
+  "source_journal_sha": "e5fdb57f581d1f4b9fa8cf115f23da36c26720eb",
+  "status": {
+    "success": true,
+    "data": {
+      "pending": {
+        "id": "27026889-e62e-451a-b628-105e020fa9c2",
+        "status": "pending",
+        "created": "2026-11-29 09:35:04",
+        "reason": "A.3-R03-L06B: DOI identico Hansen et al. 10.1007/s00334-025-01060-9; fonte di riferimento #2424 integrata con sezioni cereali e coriandolo, verificata su editore. Riallineare esclusivamente quattro relazioni da #4035 a #2424 preservando annotazioni, localizzatori e tutti gli altri campi; cinque identificazioni e undici citazioni precedenti immutate; #4035 e URL conservati. Snapshot b4ec6b76606b64500b210e80d6a87137ed13dafd.",
+        "operations": [
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "3063",
+              "source_id": "4035",
+              "object_type": "pdb_plant",
+              "object_id": "3953",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Hansen et al. online 2025, volume 2026, attestazioni archeobotaniche nel Levante",
+              "claim_summary": "Collazione scientifica verificata; separare dato tassonomico/floristico, interpretazione biblica e prove archeobotaniche o cliniche.",
+              "checked_at": "2026-11-23 12:21:32"
+            },
+            "after": {
+              "id": "3063",
+              "source_id": "2424",
+              "object_type": "pdb_plant",
+              "object_id": "3953",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Hansen et al. online 2025, volume 2026, attestazioni archeobotaniche nel Levante",
+              "claim_summary": "Collazione scientifica verificata; separare dato tassonomico/floristico, interpretazione biblica e prove archeobotaniche o cliniche.",
+              "checked_at": "2026-11-23 12:21:32"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "620d05ecc242bbbe2ccee95958adb2d3bd294a9cb72052d6cb6731d4c29f4a5e",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "4419",
+              "source_id": "4035",
+              "object_type": "pdb_plant",
+              "object_id": "5747",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Cereals, Shiqmim",
+              "claim_summary": "Resti di rachidi di frumento tetraploide nudo, non diagnosi di subsp. durum.",
+              "checked_at": "2026-11-25 11:00:54"
+            },
+            "after": {
+              "id": "4419",
+              "source_id": "2424",
+              "object_type": "pdb_plant",
+              "object_id": "5747",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Cereals, Shiqmim",
+              "claim_summary": "Resti di rachidi di frumento tetraploide nudo, non diagnosi di subsp. durum.",
+              "checked_at": "2026-11-25 11:00:54"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "71d2904e6ec15f5b59934de16a9c60706ba080fb3da55ccbe7366644d24e6164",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "4657",
+              "source_id": "4035",
+              "object_type": "pdb_plant",
+              "object_id": "2206",
+              "page_start": "",
+              "page_end": "",
+              "locator": "sezione Cereals: millets",
+              "claim_summary": "Attestazioni sparse e identificazioni incerte nel Levante meridionale.",
+              "checked_at": "2026-11-25 15:51:39"
+            },
+            "after": {
+              "id": "4657",
+              "source_id": "2424",
+              "object_type": "pdb_plant",
+              "object_id": "2206",
+              "page_start": "",
+              "page_end": "",
+              "locator": "sezione Cereals: millets",
+              "claim_summary": "Attestazioni sparse e identificazioni incerte nel Levante meridionale.",
+              "checked_at": "2026-11-25 15:51:39"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "961e12bc1871266db75e1ff7d0123ddaede18d9cabdc8a75400fa8a78dc7ce2a",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "5343",
+              "source_id": "4035",
+              "object_type": "pdb_plant",
+              "object_id": "1383",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Sezione Herbs, spices and condiments",
+              "claim_summary": "Reperti dell'età del Ferro a Deir Alla, fonte Neef indiretta.",
+              "checked_at": "2026-11-26 13:43:50"
+            },
+            "after": {
+              "id": "5343",
+              "source_id": "2424",
+              "object_type": "pdb_plant",
+              "object_id": "1383",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Sezione Herbs, spices and condiments",
+              "claim_summary": "Reperti dell'età del Ferro a Deir Alla, fonte Neef indiretta.",
+              "checked_at": "2026-11-26 13:43:50"
+            },
+            "merge": null,
+            "merge_mode": "preserve",
+            "fingerprint": "2ddc4fbe65dd0fd9abf3b1475de781941314ea7b876fbead205ccc0bced02bc7",
+            "merge_fingerprint": null,
+            "passage_term_snapshot": null
+          }
+        ]
+      }
+    }
+  },
+  "plant_relations": [
+    {
+      "kind": "source_citations",
+      "total": 17,
+      "items": [
+        {
+          "id": "3059",
+          "source_id": "4031",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "POWO Triticum aestivum esaploide e cultigen",
+          "claim_summary": "Collazione scientifica verificata; separare dato tassonomico/floristico, interpretazione biblica e prove archeobotaniche o cliniche.",
+          "checked_at": "2026-11-23 12:21:26"
+        },
+        {
+          "id": "3060",
+          "source_id": "4032",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Moldenke 1952 pp.228–233, lessico e pratiche agricole",
+          "claim_summary": "Collazione scientifica verificata; separare dato tassonomico/floristico, interpretazione biblica e prove archeobotaniche o cliniche.",
+          "checked_at": "2026-11-23 12:21:28"
+        },
+        {
+          "id": "3061",
+          "source_id": "4033",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Zohary 1982 pp.74–75 (PDF pp.75–76), frumento duro e dicocco",
+          "claim_summary": "Collazione scientifica verificata; separare dato tassonomico/floristico, interpretazione biblica e prove archeobotaniche o cliniche.",
+          "checked_at": "2026-11-23 12:21:29"
+        },
+        {
+          "id": "3062",
+          "source_id": "4034",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Duke 2008 pp.468–472, Wheat",
+          "claim_summary": "Collazione scientifica verificata; separare dato tassonomico/floristico, interpretazione biblica e prove archeobotaniche o cliniche.",
+          "checked_at": "2026-11-23 12:21:31"
+        },
+        {
+          "id": "3063",
+          "source_id": "4035",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Hansen et al. online 2025, volume 2026, attestazioni archeobotaniche nel Levante",
+          "claim_summary": "Collazione scientifica verificata; separare dato tassonomico/floristico, interpretazione biblica e prove archeobotaniche o cliniche.",
+          "checked_at": "2026-11-23 12:21:32"
+        },
+        {
+          "id": "3064",
+          "source_id": "4036",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Lechterbeck e Kerig 2024, differenza diagnosi chicchi e rachide",
+          "claim_summary": "Collazione scientifica verificata; separare dato tassonomico/floristico, interpretazione biblica e prove archeobotaniche o cliniche.",
+          "checked_at": "2026-11-23 12:21:34"
+        },
+        {
+          "id": "4366",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "34",
+          "page_end": "34",
+          "locator": "Voce Grano (grano duro), confronto con frumento tenero",
+          "claim_summary": "Ipotesi degli autori sulla compresenza del grano duro e tenero; identificazione specifica non certa.",
+          "checked_at": "2026-11-25 09:39:50"
+        },
+        {
+          "id": "4630",
+          "source_id": "6216",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "The Plant Cell 34(7), 2549–2567",
+          "claim_summary": "Origine neolitica del frumento esaploide circa 8.500–9.000 anni fa; genitori e localizzazione precisa discussi.",
+          "checked_at": "2026-11-25 15:30:50"
+        },
+        {
+          "id": "4631",
+          "source_id": "6218",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Nature 633, 848–855",
+          "claim_summary": "Analisi delle popolazioni di Aegilops tauschii e dei loro contributi al genoma D del frumento.",
+          "checked_at": "2026-11-25 15:30:57"
+        },
+        {
+          "id": "4632",
+          "source_id": "6220",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Journal of Agricultural and Food Chemistry 61(35), 8295–8303",
+          "claim_summary": "Composizione di endosperma, farine e crusca, con amido, proteine e altri componenti.",
+          "checked_at": "2026-11-25 15:31:04"
+        },
+        {
+          "id": "4633",
+          "source_id": "6222",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Nature Plants 12, 964–977",
+          "claim_summary": "Assemblaggio della cultivar JM44 e confronto evolutivo delle regioni genomiche delle glutenine e gliadine.",
+          "checked_at": "2026-11-25 15:31:11"
+        },
+        {
+          "id": "4635",
+          "source_id": "2041",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp.898–899",
+          "claim_summary": "Descrizione del genere Triticum e varietà coltivate sotto T. vulgare.",
+          "checked_at": "2026-11-25 15:31:43"
+        },
+        {
+          "id": "4636",
+          "source_id": "2042",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp.488–493",
+          "claim_summary": "Semina, mietitura, trebbiatura, stoccaggio e commercio ottocenteschi.",
+          "checked_at": "2026-11-25 15:31:44"
+        },
+        {
+          "id": "4637",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp.74–75",
+          "claim_summary": "Frumenti tetraploidi e distinzione fra dicocco e spelta.",
+          "checked_at": "2026-11-25 15:31:46"
+        },
+        {
+          "id": "4638",
+          "source_id": "2069",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.9",
+          "claim_summary": "Riferimento al dicocco, non prova di uso medicinale specifico del tenero.",
+          "checked_at": "2026-11-25 15:31:48"
+        },
+        {
+          "id": "5149",
+          "source_id": "6805",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p. 54, figg. 40–41",
+          "claim_summary": "Danin documenta la semina beduina di frumento e orzo nelle piane alluvionali dei wadis quando le piene si verificavano all'inizio dell'inverno. Non precisa la specie, la sottospecie o la varietà del frumento (wheat). Il riferimento è pertinente al confronto agronomico con la coltivazione dei cereali nei deserti, ma non identifica il frumento tenero né le forme coltivate in epoca biblica.",
+          "checked_at": "2026-11-26 10:52:38"
+        },
+        {
+          "id": "6383",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "57",
+          "page_end": "57",
+          "locator": "Cap. 3, p. 57 (PDF 59), fig. 19",
+          "claim_summary": "Monografia del frumento tenero: cariosside nuda, esaploidia, macinazione e tradizione alimentare; Lc 6,1–2 non consente una diagnosi a specie. Le datazioni e la semplificazione della composizione della farina vanno confrontate con la ricerca moderna.",
+          "checked_at": "2026-11-28 10:24:49"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [
+        {
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "row_count": "2",
+          "first_id": "4366",
+          "last_id": "6383"
+        }
+      ],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 13,
+      "items": [
+        {
+          "id": "4365",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "34",
+          "page_end": "34",
+          "locator": "Voce Grano (grano duro)",
+          "claim_summary": "Descrizione agronomica, confronto tra frumenti e ipotesi di identificazione biblica",
+          "checked_at": "2026-11-25 09:39:48"
+        },
+        {
+          "id": "4418",
+          "source_id": "4032",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp. 228–233",
+          "claim_summary": "Trattazione storica del frumento e spelta, commercio e lavorazione; non voce autonoma del duro.",
+          "checked_at": "2026-11-25 11:00:52"
+        },
+        {
+          "id": "4419",
+          "source_id": "4035",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Cereals, Shiqmim",
+          "claim_summary": "Resti di rachidi di frumento tetraploide nudo, non diagnosi di subsp. durum.",
+          "checked_at": "2026-11-25 11:00:54"
+        },
+        {
+          "id": "4420",
+          "source_id": "5855",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Nome accettato e sinonimia",
+          "claim_summary": "Nome accettato del grano duro, Poaceae; Triticum durum Desf. sinonimo.",
+          "checked_at": "2026-11-25 11:01:01"
+        },
+        {
+          "id": "4421",
+          "source_id": "5857",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Nature Genetics 51:885–895",
+          "claim_summary": "Sequenza genomica del duro e distinzione fra domesticazione del dicocco, evoluzione sotto coltivazione e miglioramento moderno.",
+          "checked_at": "2026-11-25 11:01:09"
+        },
+        {
+          "id": "4422",
+          "source_id": "5859",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Science 357:93–97",
+          "claim_summary": "Mutazioni dei geni Btr1 associate alla perdita di fragilità del rachide del frumento tetraploide.",
+          "checked_at": "2026-11-25 11:01:16"
+        },
+        {
+          "id": "4423",
+          "source_id": "5861",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Nature Plants 5:1120–1128",
+          "claim_summary": "Genoma di dicocco egiziano di circa 3000 anni: dispersione e domesticazione, non diagnosi di grano duro.",
+          "checked_at": "2026-11-25 11:01:40"
+        },
+        {
+          "id": "4424",
+          "source_id": "4033",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp. 74–75",
+          "claim_summary": "Frumenti tetraploidi, duro e dicocco, coltura pluviale e distinzione da kussemeth.",
+          "checked_at": "2026-11-25 11:02:09"
+        },
+        {
+          "id": "4425",
+          "source_id": "4034",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp. 468–471",
+          "claim_summary": "Confronto fra frumenti e cautela nel trasferimento delle proprietà medicinali.",
+          "checked_at": "2026-11-25 11:02:11"
+        },
+        {
+          "id": "4426",
+          "source_id": "2069",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tabelle 1–4",
+          "claim_summary": "Il grano duro non è incluso come pianta medicinale esplicitamente attestata nella Bibbia.",
+          "checked_at": "2026-11-25 11:02:13"
+        },
+        {
+          "id": "4427",
+          "source_id": "5863",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp. 898–899",
+          "claim_summary": "Descrizione del genere e forme di frumento coltivato sotto il nome storico T. vulgare, senza voce distinta per il duro.",
+          "checked_at": "2026-11-25 11:02:19"
+        },
+        {
+          "id": "4428",
+          "source_id": "5865",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp. 488–493",
+          "claim_summary": "Osservazioni levantine ottocentesche su calendario, trebbiatura, conservazione, commercio e forme di frumento.",
+          "checked_at": "2026-11-25 11:02:24"
+        },
+        {
+          "id": "4429",
+          "source_id": "5868",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Abstract; Nature Plants 12:954–963",
+          "claim_summary": "Genomi antichi del Levante meridionale, origine genetica a mosaico, nessuna diagnosi di sottospecie nei testi biblici.",
+          "checked_at": "2026-11-25 11:10:16"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 15,
+      "items": [
+        {
+          "id": "1235",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "166",
+          "page_end": "167",
+          "locator": "",
+          "claim_summary": "Voce 155: dōḥan, pannag distinto, fonti storiche per Panicum/Setaria/Sorghum; morphology e usi.",
+          "checked_at": "2026-11-21 11:21:41"
+        },
+        {
+          "id": "1236",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "317",
+          "page_end": "320",
+          "locator": "",
+          "claim_summary": "Voce Millet: sinonimi storici da aggiornare, tradizioni agricole/alimentari, repertorio etnomedico non clinico.",
+          "checked_at": "2026-11-21 11:21:42"
+        },
+        {
+          "id": "1237",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "77",
+          "page_end": "77",
+          "locator": "",
+          "claim_summary": "Common Millet e Sorghum comparati per dōḥan Ez 4:9, testimonianze agrarie e archeologiche allora note.",
+          "checked_at": "2026-11-21 11:21:44"
+        },
+        {
+          "id": "1238",
+          "source_id": "2041",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "845",
+          "page_end": "845",
+          "locator": "",
+          "claim_summary": "Diagnosi floristica di Panicum miliaceum e coltivazione nel Levante; distinta dall'omonima abbreviazione Piptatherum a p.863.",
+          "checked_at": "2026-11-21 11:21:46"
+        },
+        {
+          "id": "1239",
+          "source_id": "2042",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "469",
+          "page_end": "470",
+          "locator": "",
+          "claim_summary": "Tristram: dochan, miglio e sorgo, usi alimentari e foraggeri del XIX secolo.",
+          "checked_at": "2026-11-21 11:21:47"
+        },
+        {
+          "id": "1240",
+          "source_id": "2208",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "",
+          "page_end": "",
+          "locator": "https://powo.science.kew.org/taxon/412217-1; consultazione diretta 2026-11-21",
+          "claim_summary": "Accettazione Panicum miliaceum, sinonimi; Panicum effusum R.Br. è specie separata e accettata.",
+          "checked_at": "2026-11-21 11:21:48"
+        },
+        {
+          "id": "1241",
+          "source_id": "2210",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "",
+          "page_end": "",
+          "locator": "PROTA/PlantUse Panicum miliaceum, consultazione 2026-11-21",
+          "claim_summary": "Morfologia delle graminacee, pannocchie, spighette, cariossidi; ecologia e alimenti.",
+          "checked_at": "2026-11-21 11:21:50"
+        },
+        {
+          "id": "1242",
+          "source_id": "2212",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "",
+          "page_end": "",
+          "locator": "BiblIndex LXX Ez 4:9, consultazione 2026-11-21",
+          "claim_summary": "Settanta κέγχρον traduce il nome di cereale nel testo greco.",
+          "checked_at": "2026-11-21 11:21:51"
+        },
+        {
+          "id": "1243",
+          "source_id": "2069",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "1",
+          "page_end": "3",
+          "locator": "",
+          "claim_summary": "Dafni–Böck: metodo critico per identificazioni delle piante bibliche e uso medicinale, non specificamente prova di Panicum.",
+          "checked_at": "2026-11-21 11:21:53"
+        },
+        {
+          "id": "4650",
+          "source_id": "6244",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Nature Genetics 55, 2243–2254",
+          "claim_summary": "516 genomi e 32 assemblaggi de novo: evidenze genomiche per la domesticazione cinese e caratteri agronomici selezionati.",
+          "checked_at": "2026-11-25 15:51:15"
+        },
+        {
+          "id": "4651",
+          "source_id": "6246",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Antiquity 97, 674–689",
+          "claim_summary": "Datazioni dirette di resti di miglio nell'Iran settentrionale, presenza in Asia occidentale entro circa 2050 a.C.",
+          "checked_at": "2026-11-25 15:51:22"
+        },
+        {
+          "id": "4652",
+          "source_id": "6248",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Scientific Reports 12, 60",
+          "claim_summary": "Fitoliti attribuiti al miglio comune in depositi di Khani Masi, metà del II millennio a.C.; indizi di uso foraggero.",
+          "checked_at": "2026-11-25 15:51:30"
+        },
+        {
+          "id": "4653",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.59",
+          "claim_summary": "Morfologia, decorticazione, usi alimentari, Varrone e alternative interpretative.",
+          "checked_at": "2026-11-25 15:51:32"
+        },
+        {
+          "id": "4657",
+          "source_id": "4035",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "",
+          "page_end": "",
+          "locator": "sezione Cereals: millets",
+          "claim_summary": "Attestazioni sparse e identificazioni incerte nel Levante meridionale.",
+          "checked_at": "2026-11-25 15:51:39"
+        },
+        {
+          "id": "4682",
+          "source_id": "6278",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Scientific Reports 16, 34554",
+          "claim_summary": "70 date radiocarboniche; steppa pontica occidentale e introduzione anatolica più tardiva.",
+          "checked_at": "2026-11-25 16:58:13"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 20,
+      "items": [
+        {
+          "id": "813",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "86",
+          "page_end": "86",
+          "locator": "Moldenke H.N. & A.L. Plants of the Bible 1952 voce n80 Coriandrum sativum p86; fig57 p94",
+          "claim_summary": "Esodo 16:31 e Numeri 11:7: identificazione tradizionale di gād con coriandolo; descrizione della pianta, frutti e impieghi, paragone con la manna.",
+          "checked_at": "2026-11-26 17:16:26"
+        },
+        {
+          "id": "814",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "94",
+          "page_end": "94",
+          "locator": "Moldenke 1952, fig. 57, p. 94 (rinvio da p. 86)",
+          "claim_summary": "Rinvio bibliografico all'illustrazione botanica storica del coriandolo.",
+          "checked_at": "2026-11-26 17:16:26"
+        },
+        {
+          "id": "815",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "138",
+          "page_end": "143",
+          "locator": "Duke 2008, Coriander, pp. 138–143, fig. 1.34 p. 139",
+          "claim_summary": "Riserve di Zohary sull'identificazione di gād; usi tradizionali, studi preclinici e rischio di contaminazione delle foglie da Listeria (p. 143).",
+          "checked_at": "2026-11-26 17:16:26"
+        },
+        {
+          "id": "816",
+          "source_id": "1388",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Kew POWO accepted name, Flora of Iraq and Flora Zambesiaca descriptions",
+          "claim_summary": "Taxonomy accepted, nativo Mediterraneo orientale–Pakistan occidentale; heterophyllous leaves, flowers, fruit morphology.",
+          "checked_at": "2026-11-19 11:57:05"
+        },
+        {
+          "id": "817",
+          "source_id": "1389",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "BDB H1407 and Septuagint Ex16:31 Num11:7",
+          "claim_summary": "Gad seed coriander, Greek korion, manna comparison; Num11:7 bedolah distinct.",
+          "checked_at": "2026-11-19 11:57:07"
+        },
+        {
+          "id": "818",
+          "source_id": "1390",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "2022 PubMed Central PMC9314633 edible herb phytochemistry review",
+          "claim_summary": "Coriander leaves/fruit used as food, oil linalool, research predominantly preclinical without proven human efficacy.",
+          "checked_at": "2026-11-19 11:57:09"
+        },
+        {
+          "id": "5339",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.95, fig.50",
+          "claim_summary": "Descrizione botanica, confronto foglie/frutti e fonti classiche.",
+          "checked_at": "2026-11-26 13:43:43"
+        },
+        {
+          "id": "5340",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.92",
+          "claim_summary": "Riserva sull'identificazione di gad e distinzione dalla manna.",
+          "checked_at": "2026-11-26 13:43:44"
+        },
+        {
+          "id": "5341",
+          "source_id": "2069",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.7, tab.2",
+          "claim_summary": "Testimonianze medicinali storiche distinte dal paragone biblico.",
+          "checked_at": "2026-11-26 13:43:46"
+        },
+        {
+          "id": "5342",
+          "source_id": "7108",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.8, TAA i.3.2.11",
+          "claim_summary": "Frutti nei campioni della tomba di Tutankhamon.",
+          "checked_at": "2026-11-26 13:43:48"
+        },
+        {
+          "id": "5343",
+          "source_id": "4035",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Sezione Herbs, spices and condiments",
+          "claim_summary": "Reperti dell'età del Ferro a Deir Alla, fonte Neef indiretta.",
+          "checked_at": "2026-11-26 13:43:50"
+        },
+        {
+          "id": "5344",
+          "source_id": "7109",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "XII,59",
+          "claim_summary": "Coriandolo nel moretum, correzione del locatore.",
+          "checked_at": "2026-11-26 13:43:51"
+        },
+        {
+          "id": "5345",
+          "source_id": "6730",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "NH XX §§216–218",
+          "claim_summary": "Pregio del coriandolo egiziano e medicina storica.",
+          "checked_at": "2026-11-26 13:43:53"
+        },
+        {
+          "id": "5346",
+          "source_id": "6728",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "II,31; V,18",
+          "claim_summary": "Attribuzioni diuretiche e podagra in medicina antica.",
+          "checked_at": "2026-11-26 13:43:55"
+        },
+        {
+          "id": "5347",
+          "source_id": "7110",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp.529–538, risultati e limiti",
+          "claim_summary": "Studio clinico breve su biomarcatori, nessuna prova di riduzione delle complicanze.",
+          "checked_at": "2026-11-26 13:43:56"
+        },
+        {
+          "id": "5568",
+          "source_id": "6749",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp. 139–141, Coriander",
+          "claim_summary": "Balfour (1885, pp. 139–141) interpreta gad come coriandolo, descrivendo la forma globosa del frutto composto da due mericarpi e distinguendo la similitudine della manna dall'identità della sostanza.",
+          "checked_at": "2026-11-26 16:08:56"
+        },
+        {
+          "id": "5570",
+          "source_id": "2042",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp. 439–440, Coriander",
+          "claim_summary": "Identificazione storica di gād con il coriandolo; osservazione nella valle del Giordano e impieghi dei frutti nel pane e nei dolci.",
+          "checked_at": "2026-11-26 16:48:45"
+        },
+        {
+          "id": "5571",
+          "source_id": "2041",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p. 334, Coriandrum sativum",
+          "claim_summary": "Eterofillia, ombrelle di 5–10 raggi, coste dei mericarpi e presenza nei campi di cereali in primavera.",
+          "checked_at": "2026-11-26 16:48:48"
+        },
+        {
+          "id": "5644",
+          "source_id": "7568",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Bouchaud 2015, pp.107–109,113, tabb.2–3",
+          "claim_summary": "Due resti di coriandolo a Bosra, livelli del II–III secolo d.C.; datazioni dirette su cereali, non coriandolo.",
+          "checked_at": "2026-11-27 01:38:48"
+        },
+        {
+          "id": "5645",
+          "source_id": "7569",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Diederichsen 1996, pp.21–22",
+          "claim_summary": "Nahal Hemar citato indirettamente secondo Zohary/Hopf; cronologia storica, non datazione diretta. Distinzione fra oli ed erba.",
+          "checked_at": "2026-11-27 01:38:56"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [
+        {
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "row_count": "2",
+          "first_id": "813",
+          "last_id": "814"
+        }
+      ],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  ],
+  "incoming": [
+    {
+      "kind": "source_citations",
+      "total": 11,
+      "items": [
+        {
+          "id": "1472",
+          "source_id": "2424",
+          "object_type": "pdb_plant",
+          "object_id": "2420",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Hansen et al. 2025/2026, doi:10.1007/s00334-025-01060-9, Fruit and nut trees",
+          "claim_summary": "Diffusione documentata albicocco nel Levante meridionale prevalentemente romano-bizantina, Petra IV sec. d.C., Caesarea IV–VI; endocarpo Iron Age City of David forse intrusivo.",
+          "checked_at": "2026-11-21 17:20:59"
+        },
+        {
+          "id": "4717",
+          "source_id": "2424",
+          "object_type": "pdb_plant",
+          "object_id": "1995",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Sezione Fruit and nut trees",
+          "claim_summary": "Prima attestazione del melo domestico a Kadesh Barnea nell'età del Ferro; distinzione fra conoscenza e coltivazione locale, confronto con introduzioni di albicocco e cotogno.",
+          "checked_at": "2026-11-25 17:37:47"
+        },
+        {
+          "id": "4723",
+          "source_id": "2424",
+          "object_type": "pdb_plant",
+          "object_id": "6332",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Fruit and nut trees",
+          "claim_summary": "Reperto attribuito a M. domestica, non M. sylvestris.",
+          "checked_at": "2026-11-25 17:38:17"
+        },
+        {
+          "id": "4740",
+          "source_id": "2424",
+          "object_type": "pdb_plant",
+          "object_id": "1901",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Fruit and nut trees",
+          "claim_summary": "Introduzione colturale nel Bronzo medio.",
+          "checked_at": "2026-11-25 18:01:09"
+        },
+        {
+          "id": "4786",
+          "source_id": "2424",
+          "object_type": "pdb_quote",
+          "object_id": "2430",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Fruit and nut trees",
+          "claim_summary": "Attestazione archeobotanica del melo domestico a Kadesh Barnea nell'età del Ferro; albicocco documentato più tardi. Non determina il referente del lemma.",
+          "checked_at": "2026-11-25 18:56:33"
+        },
+        {
+          "id": "4788",
+          "source_id": "2424",
+          "object_type": "pdb_quote",
+          "object_id": "2431",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Fruit and nut trees",
+          "claim_summary": "Attestazione archeobotanica del melo domestico a Kadesh Barnea nell'età del Ferro; albicocco documentato più tardi. Non determina il referente del lemma.",
+          "checked_at": "2026-11-25 18:56:36"
+        },
+        {
+          "id": "4790",
+          "source_id": "2424",
+          "object_type": "pdb_quote",
+          "object_id": "2432",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Fruit and nut trees",
+          "claim_summary": "Attestazione archeobotanica del melo domestico a Kadesh Barnea nell'età del Ferro; albicocco documentato più tardi. Non determina il referente del lemma.",
+          "checked_at": "2026-11-25 18:56:40"
+        },
+        {
+          "id": "4792",
+          "source_id": "2424",
+          "object_type": "pdb_quote",
+          "object_id": "2433",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Fruit and nut trees",
+          "claim_summary": "Attestazione archeobotanica del melo domestico a Kadesh Barnea nell'età del Ferro; albicocco documentato più tardi. Non determina il referente del lemma.",
+          "checked_at": "2026-11-25 18:56:43"
+        },
+        {
+          "id": "4794",
+          "source_id": "2424",
+          "object_type": "pdb_quote",
+          "object_id": "2434",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Fruit and nut trees",
+          "claim_summary": "Attestazione archeobotanica del melo domestico a Kadesh Barnea nell'età del Ferro; albicocco documentato più tardi. Non determina il referente del lemma.",
+          "checked_at": "2026-11-25 18:56:48"
+        },
+        {
+          "id": "4818",
+          "source_id": "2424",
+          "object_type": "pdb_plant",
+          "object_id": "2011",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Fruit and nut trees",
+          "claim_summary": "La rassegna richiama un possibile sfruttamento del legno di Morus nigra dall'età del Ferro nel Levante meridionale; non dimostra una coltivazione da frutto o un'identificazione biblica.",
+          "checked_at": "2026-11-25 20:40:00"
+        },
+        {
+          "id": "5969",
+          "source_id": "2424",
+          "object_type": "pdb_plant",
+          "object_id": "2312",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Fruit and nut trees, DOI 10.1007/s00334-025-01060-9",
+          "claim_summary": "Prime attestazioni riportate nel Levante meridionale: Ketef Jericho romana e Shivta metà VII–VIII secolo; sintesi di fonti precedenti, non cronologia assoluta dell'introduzione.",
+          "checked_at": "2026-11-27 11:27:50"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    {
+      "kind": "source_citations",
+      "total": 4,
+      "items": [
+        {
+          "id": "3063",
+          "source_id": "4035",
+          "object_type": "pdb_plant",
+          "object_id": "3953",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Hansen et al. online 2025, volume 2026, attestazioni archeobotaniche nel Levante",
+          "claim_summary": "Collazione scientifica verificata; separare dato tassonomico/floristico, interpretazione biblica e prove archeobotaniche o cliniche.",
+          "checked_at": "2026-11-23 12:21:32"
+        },
+        {
+          "id": "4419",
+          "source_id": "4035",
+          "object_type": "pdb_plant",
+          "object_id": "5747",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Cereals, Shiqmim",
+          "claim_summary": "Resti di rachidi di frumento tetraploide nudo, non diagnosi di subsp. durum.",
+          "checked_at": "2026-11-25 11:00:54"
+        },
+        {
+          "id": "4657",
+          "source_id": "4035",
+          "object_type": "pdb_plant",
+          "object_id": "2206",
+          "page_start": "",
+          "page_end": "",
+          "locator": "sezione Cereals: millets",
+          "claim_summary": "Attestazioni sparse e identificazioni incerte nel Levante meridionale.",
+          "checked_at": "2026-11-25 15:51:39"
+        },
+        {
+          "id": "5343",
+          "source_id": "4035",
+          "object_type": "pdb_plant",
+          "object_id": "1383",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Sezione Herbs, spices and condiments",
+          "claim_summary": "Reperti dell'età del Ferro a Deir Alla, fonte Neef indiretta.",
+          "checked_at": "2026-11-26 13:43:50"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  ],
+  "decision": "Riallineamento di quattro relazioni, non fusione né cancellazione. Entrambi i record e URL preservati; DOI condiviso resta nei metadati fino a eventuale trattamento editoriale/SEO distinto. Riserva claim generico #3063 da valutare separatamente."
+}
