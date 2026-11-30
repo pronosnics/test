@@ -434,3 +434,8 @@ Tre refusi confermati con CEI2008: p171 1Cr11,12 anziché 1Cr10,12 (https://www.
 ### 2026-11-30 — G05 verifica tecnica conclusa, piano applicato
 
 [Addendum verbale finale](APPARATI_A3_R04_G05_VERBALE_FINALE_2026-11-30.md), commit 7aa51f9e0b0b7bacf3099be324ac03f594834e7f, blob f7f19b61c5a5f1494ae3e52538723b4dafbe4ab7; [readback finale](APPARATI_A3_R04_G05_READBACK_FINALE_2026-11-30.json), commit 4cdb8d2917e11d4d4a5e94a84522ab0772b5baa0. Piano applied; 4/4 relazioni #2602/#6725/#6828/#6832 conformi alla preview per tutti i campi salvo checked_at aggiornato. Errore #2602 risolto, precisazioni applicate; riserve originali mantenute. Nessun nuovo sottolotto o scrittura WP. G05 pronto per approvazione finale, R05/R06 non avviati.
+
+
+### 2026-11-30 — R04 approvato definitivamente; R05 avviato
+
+Approvazione finale G05 registrata nel verbale (commit ddfbb30e43d23a7c6d47d0e618e5381da715dc25). R04 chiuso con riserve non risolte preservate. R05 normalizzazione evidence secondo R01/M20, senza riaprire R04. [R05-L01 proposta](APPARATI_A3_R05_L01_PROPOSTA_2026-11-30.md), commit 0d2f18aea79b9083bac9e537dcee5132d871f3a5; snapshot 5 medicinali/38 relazioni commit 7f4a0fe0bdb4385bb52c0b75ccda58b07df6f788. Proposte #1369 insufficient, #6600 laboratory, #1877 laboratory, #2055 insufficient, #878 preclinical; nessuna scrittura WP. Blocco R01: backup DB post-R04 e via di ripristino autorizzata necessari prima di sostituire livelli vuoti/narrativi non ripristinabili via setter standard. R06 non avviato. Criterio di arresto: perimetro finito, confronti mirati, nessuna riapertura senza nuove prove.
