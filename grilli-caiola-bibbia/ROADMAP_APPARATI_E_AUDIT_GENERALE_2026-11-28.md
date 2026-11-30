@@ -429,3 +429,8 @@ Tre refusi confermati con CEI2008: p171 1Cr11,12 anziché 1Cr10,12 (https://www.
 ### 2026-11-30 — G05 verbale finale redatto, in attesa di approvazione
 
 [Verbale finale R04](APPARATI_A3_R04_G05_VERBALE_FINALE_2026-11-30.md), commit 23d0131e10a8fb0d00bb64cc51aabc13d13d4ea3, blob 6d5f2c399d59e38f0815593ab357925a8c81fd11, riletto identico. Riconciliazione documentaria G01–G04 senza ripetere audit: 160 monografie, 196 nuove fonti, 463 relazioni, 13 lotti; tutte le riserve e limiti mantenuti. Piano relazionale 6fc5a2e0-b1eb-41a2-bf6a-5bb586a9b509 riletto live ancora pending, #2602 non corretta nella relazione, #6725/#6828/#6832 precisazioni pendenti; cinque testi già aggiornati G04. Nessuna scrittura WP in G05. Verbale pronto per approvazione, non chiusura definitiva attestata. Unica verifica residua: readback quattro relazioni dopo approvazione amministrativa; registrare esito e approvazione G05, senza altri sottolotti. R05/R06 non avviati.
+
+
+### 2026-11-30 — G05 verifica tecnica conclusa, piano applicato
+
+[Addendum verbale finale](APPARATI_A3_R04_G05_VERBALE_FINALE_2026-11-30.md), commit 7aa51f9e0b0b7bacf3099be324ac03f594834e7f, blob f7f19b61c5a5f1494ae3e52538723b4dafbe4ab7; [readback finale](APPARATI_A3_R04_G05_READBACK_FINALE_2026-11-30.json), commit 4cdb8d2917e11d4d4a5e94a84522ab0772b5baa0. Piano applied; 4/4 relazioni #2602/#6725/#6828/#6832 conformi alla preview per tutti i campi salvo checked_at aggiornato. Errore #2602 risolto, precisazioni applicate; riserve originali mantenute. Nessun nuovo sottolotto o scrittura WP. G05 pronto per approvazione finale, R05/R06 non avviati.
