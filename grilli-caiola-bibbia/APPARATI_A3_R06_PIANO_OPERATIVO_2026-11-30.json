@@ -1,0 +1,136 @@
+{
+  "matrixSha": "137d8131f4c2f6b9def0c6717de461a6677e94c7",
+  "scope": "65 schede storiche confermate live; 133 campi vuoti; nessun ricensimento dei restanti 134 record in questo preflight",
+  "lots": [
+    {
+      "lot": "R06-L01",
+      "name": "Tossicità grave e alcaloidi",
+      "ids": [
+        1369,
+        6600,
+        1877,
+        6642,
+        2194,
+        1241,
+        2240,
+        855
+      ],
+      "fields": 15
+    },
+    {
+      "lot": "R06-L02",
+      "name": "Rischi epatici, riproduttivi, emorragici e prodotti commerciali",
+      "ids": [
+        1578,
+        1116,
+        1795,
+        740,
+        8342,
+        8338,
+        812,
+        911
+      ],
+      "fields": 17
+    },
+    {
+      "lot": "R06-L03",
+      "name": "Geofite, piante irritanti e resine di pini",
+      "ids": [
+        1860,
+        710,
+        6583,
+        2265,
+        2278,
+        2279,
+        1409,
+        1425
+      ],
+      "fields": 18
+    },
+    {
+      "lot": "R06-L04",
+      "name": "Aromatiche, oli essenziali e resine",
+      "ids": [
+        711,
+        7002,
+        1313,
+        1589,
+        1279,
+        1338,
+        530,
+        7293
+      ],
+      "fields": 10
+    },
+    {
+      "lot": "R06-L05",
+      "name": "Altre aromatiche, resine e ortiche",
+      "ids": [
+        564,
+        604,
+        1296,
+        1208,
+        1391,
+        1493,
+        6659,
+        6661
+      ],
+      "fields": 12
+    },
+    {
+      "lot": "R06-L06",
+      "name": "Alimenti e ortaggi I",
+      "ids": [
+        998,
+        1040,
+        1480,
+        1068,
+        6562,
+        639,
+        1264,
+        2220
+      ],
+      "fields": 18
+    },
+    {
+      "lot": "R06-L07",
+      "name": "Alimenti e ortaggi II",
+      "ids": [
+        1840,
+        6365,
+        1091,
+        1472,
+        1748,
+        1778,
+        1728,
+        7188
+      ],
+      "fields": 21
+    },
+    {
+      "lot": "R06-L08",
+      "name": "Spontanee, palustri e altri taxa",
+      "ids": [
+        2251,
+        8332,
+        7984,
+        836,
+        928,
+        1020,
+        1604,
+        1719,
+        2171
+      ],
+      "fields": 22
+    }
+  ],
+  "protocol": [
+    "Rilettura integrale di monografia e fonti collegate; distinguere indicazione, taxon, organo, preparato, via e qualità della prova.",
+    "Priorità alla tossicità grave. Non inferire sicurezza o assenza di interazioni da assenza di dati; distinguere precauzioni ragionate da controindicazioni documentate e interazioni cliniche da ipotesi.",
+    "Completare esclusivamente i campi sicurezza vuoti; eventuali errori nei campi già valorizzati da registrare separatamente, nessuna modifica automatica.",
+    "Nessuna posologia domestica, nessuna estensione da composti purificati, altri taxa o prodotti commerciali non autenticati.",
+    "Snapshot, decisioni motivate, confronto pre-scrittura, aggiornamento specialistico, readback completo e verifica relazioni; conservare R05, stati, date e testi. Prima della prima scrittura conferma di backup attuale; nessun bypass.",
+    "Dopo otto lotti una sola riconciliazione finale dei 65 record e screening strutturale dei restanti 134, senza riaprire R04/R05; eventuali nuove lacune documentate separatamente, non chiusura fittizia."
+  ],
+  "reserves": "Riserve R04/R05 mantenute; dati storici e fonti già documentate riutilizzabili, nuova ricerca mirata solo se necessaria; R07/R08 non avviate."
+}
