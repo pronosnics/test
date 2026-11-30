@@ -1,0 +1,119 @@
+{
+  "phase": "R07-P03",
+  "date": "2026-12-01",
+  "status": "completed operationally; closure verdict subject to approval",
+  "tests": {
+    "botany_versions": true,
+    "botany_relation_counts": true,
+    "botany_relations_total": 116,
+    "sources": 17,
+    "source_records_match": true,
+    "doi_count": 16,
+    "unique_doi_count": 16,
+    "medicines": 3,
+    "medicine_records_match": true,
+    "safety": 9,
+    "relations": 29,
+    "unique_relation_ids": 29,
+    "unique_pairs": 29,
+    "census": 202,
+    "unique_medicine_ids": 202,
+    "publish": 201,
+    "draft": 1,
+    "missing_plant_ids": 0,
+    "expected_targets": true,
+    "prior_draft_preserved": true
+  },
+  "documents": [
+    {
+      "name": "APPARATI_A3_R07_P03_BOTANICA_2026-12-01.json",
+      "sha": "82ef6401653b33f0d9137568f05b46697d2fdf37"
+    },
+    {
+      "name": "APPARATI_A3_R07_P03_L02_2026-12-01.json",
+      "sha": "1168063566f38a4ae2029166531f67e91ea362ce"
+    },
+    {
+      "name": "APPARATI_A3_R07_P03_L03_2026-12-01.json",
+      "sha": "0a76d4291bb0dac907cd91a8b822358bf1142ea2"
+    },
+    {
+      "name": "APPARATI_A3_R07_P03_CENSIMENTO_MEDICINE_2026-12-01.json",
+      "sha": "01499019ebc221592d4d7607aaee00832d77a3da"
+    }
+  ],
+  "decisions": [
+    {
+      "plant_id": 1981,
+      "medicine": [],
+      "decision": "retain botanical dossier; no autonomous medicinal monograph justified in R07"
+    },
+    {
+      "plant_id": 2011,
+      "medicine": [
+        {
+          "ID": "9487",
+          "post_status": "publish",
+          "plant_id": "2011"
+        }
+      ],
+      "decision": "new critical monograph published"
+    },
+    {
+      "plant_id": 1961,
+      "medicine": [
+        {
+          "ID": "9506",
+          "post_status": "publish",
+          "plant_id": "1961"
+        }
+      ],
+      "decision": "new critical monograph published"
+    },
+    {
+      "plant_id": 3953,
+      "medicine": [
+        {
+          "ID": "9507",
+          "post_status": "publish",
+          "plant_id": "3953"
+        }
+      ],
+      "decision": "new critical monograph published"
+    },
+    {
+      "plant_id": 6177,
+      "medicine": [],
+      "decision": "retain botanical dossier; no autonomous medicinal monograph justified in R07"
+    },
+    {
+      "plant_id": 5747,
+      "medicine": [],
+      "decision": "retain botanical dossier; no autonomous medicinal monograph justified in R07"
+    },
+    {
+      "plant_id": 6254,
+      "medicine": [],
+      "decision": "retain botanical dossier; no autonomous medicinal monograph justified in R07"
+    },
+    {
+      "plant_id": 6332,
+      "medicine": [],
+      "decision": "retain botanical dossier; no autonomous medicinal monograph justified in R07"
+    },
+    {
+      "plant_id": 3962,
+      "medicine": [],
+      "decision": "retain botanical dossier; no autonomous medicinal monograph justified in R07"
+    }
+  ],
+  "limits": [
+    "R07 reconciliation of scope, records, associations, relation counts and archived contents; not new independent bibliographic review, not exhaustive duplicate/synonym search across entire atlas; DOI uniqueness within 17 new records only.",
+    "9 botanical records version timestamps and relation counts compared, not all original metadata fields or relation texts independently revalidated; L02 and L03 exact plant snapshots separately verified during their lots.",
+    "All previous R01–R06 reserves kept, including #2602, Baytop–Sütlüpınar 1977, R06 L04 missing original prewrite snapshot, spelta #6254 meta gaps and #4034 empty source meta.",
+    "Historical texts extracted from PDF, not new visual collation; selected modern studies abstract-only, incomplete voucher authentication, no systematic review, ACG erratum not re-collated.",
+    "Clinical R05 code for human research, not established therapeutic indications; wheat bran recognized physiological effect only for specified material.",
+    "Backup success reported with archive checksums, restore not tested.",
+    "No R08 started. No additional audit loop required; final verdict awaiting approval."
+  ]
+}
