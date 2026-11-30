@@ -1,0 +1,55 @@
+{
+  "phase": "R07",
+  "date": "2026-11-30",
+  "matrix": "APPARATI_A3_R07_P01_MATRICE_2026-11-30.json",
+  "matrix_blob": "092c9a32196d3ccc588abcff7f29493df9fb7bef",
+  "P01": {
+    "status": "completed operationally with documented scope limits",
+    "wordpress_writes": 0,
+    "verified_historical_absences": 9,
+    "candidates": 4,
+    "retain_botany": 5
+  },
+  "P02": {
+    "status": "not started",
+    "lots": [
+      {
+        "id": "R07-P02-L01",
+        "plant_ids": [
+          1981
+        ],
+        "focus": "Toxicology priority; compare R04 botanical dossier; decide whether separate draft adds value, else no creation."
+      },
+      {
+        "id": "R07-P02-L02",
+        "plant_ids": [
+          2011
+        ],
+        "focus": "Morus nigra, historical ethnobotany and material-specific pharmacology."
+      },
+      {
+        "id": "R07-P02-L03",
+        "plant_ids": [
+          1961,
+          3953
+        ],
+        "focus": "Food vs medicinal uses, lentil and common wheat; distinguish nutrition trials, preparations, allergies, gluten, no transfer across wheat taxa."
+      }
+    ],
+    "requirements": [
+      "For each candidate recover and collate original Grilli Caiola, Duke, and other pertinent historic sources; verify modern studies metadata, methods, taxon, organ, material, outcomes, safety and limitations. Search alternative names; do not treat negative search as absence of data.",
+      "Use R05 controlled evidence vocabulary and separate safety fields; no recipes or domestic dosing.",
+      "Check equivalence and sources again; verify current backup; archive snapshots and decisions on GitHub before WP writes; use proprietary abilities, expected_modified_gmt for updates, create only drafts, readback and journal; publication and links subject to explicit approval; no deletes.",
+      "Retain botany only for 6177,5747,6254,6332,3962 unless substantive species-specific evidence changes the decision. No extra audit loops. No new monograph for #5599."
+    ]
+  },
+  "P03": {
+    "status": "not started",
+    "one_final_reconciliation": true,
+    "checks": [
+      "Reconcile all nine decisions and any new draft/published IDs, sources and structural links, no duplication, R05/R06 fields, explicit authorizations, reservations and journal.",
+      "Final verdict subject to approval; R08 not started."
+    ]
+  },
+  "stop_rule": "Close when all nine decisions are documented, necessary dossiers verified and authorized changes reconciled once. No target of 100% medicinal monographs."
+}
