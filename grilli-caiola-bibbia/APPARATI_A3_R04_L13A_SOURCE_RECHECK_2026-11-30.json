@@ -1,0 +1,130 @@
+{
+  "scope": "R04-L13A Zilla spinosa — verifica supplementare",
+  "date": "2026-11-30",
+  "status": "awaiting approval; no WordPress writes",
+  "checkpoint": "APPARATI_A3_R04_L13A_DRAFT_JOURNAL_2026-11-30.json",
+  "live_checks": {
+    "records": [
+      4218,
+      4219,
+      4227,
+      4228,
+      4229,
+      4230,
+      4232,
+      9303,
+      9304,
+      9305
+    ],
+    "all_equal": true,
+    "drafts": [
+      9303,
+      9304,
+      9305
+    ],
+    "relations": [
+      {
+        "id": 4218,
+        "count": 16,
+        "equal": true
+      },
+      {
+        "id": 4219,
+        "count": 8,
+        "equal": true
+      }
+    ],
+    "duplicate_groups": 0
+  },
+  "verified_sources": [
+    {
+      "id": 9303,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892312/",
+      "scope": "HTML; dati umani storici sulla captazione radioiodio, composto isolato. Non trasferire soglie a Zilla; incongruenza 70/77 micromoli nel testo, non riprodurre."
+    },
+    {
+      "id": 9304,
+      "url": "https://www.mdpi.com/1422-0067/25/7/3988",
+      "scope": "HTML conclusioni; 123 articoli eterogenei, dieta ordinaria e iodio adeguato; non prova sicurezza della specie."
+    },
+    {
+      "id": 9305,
+      "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7706",
+      "scope": "HTML conclusioni: sicurezza semi interi di specifiche varietà colza non stabilita nelle condizioni proposte; non valutazione Zilla."
+    }
+  ],
+  "existing_source_metadata_proposed": [
+    {
+      "id": 4227,
+      "authors": "M. S. Karawya; G. M. Wassel; B. S. Elmenshawi",
+      "title": "Isolation of the antithyroid factor goitrin and its glucosinolate precursor from Zilla spinosa",
+      "year": 1973,
+      "publisher": "Acta Pharmaceutica Suecica 10(6):477–482",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4129701/",
+      "type": "studio fitochimico; solo metadati e titolo disponibili",
+      "limits": "Nessun abstract o integrale; non inferire concentrazioni, parte vegetale o stereochimica dal solo titolo."
+    },
+    {
+      "id": 4228,
+      "authors": "Mohamed H. A. Suleiman; Ali A. Ateeg",
+      "title": "Antimicrobial and Antioxidant Activities of Different Extracts from Different Parts of Zilla spinosa (L.) Prantl",
+      "year": 2020,
+      "publisher": "Evidence-Based Complementary and Alternative Medicine 2020:6690433",
+      "doi": "10.1155/2020/6690433",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33343678/",
+      "type": "studio sperimentale in vitro",
+      "limits": "Abstract originale e testo indicizzato; non prova clinica."
+    },
+    {
+      "id": 4229,
+      "authors": "Malek Besbes; Assia Hamdi; Mabrouk Horchani; Kaouther Majouli; Amal Dbeibia; Saoussen Jilani; Abeer Ayed Alshammari; Salwa Ahmed Lotfi; Khulood Fahad Alabbosh; Ramzi Hadj Lajimi; Hichem Ben Jannet; Jamil Kraiem; Walid Ben Selma",
+      "title": "Phytochemical profiling, antimicrobial, antibiofilm, and molecular docking of Farsetia aegyptia and Zilla spinosa from Saudi Arabia",
+      "year": 2026,
+      "publisher": "Frontiers in Pharmacology 16:1723207 (volume nominale 2025; pubblicato 3 febbraio 2026)",
+      "doi": "10.3389/fphar.2025.1723207",
+      "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1723207/full",
+      "type": "studio fitochimico e preclinico",
+      "limits": "Citazione ufficiale 2026; voucher Z.s 1 dichiarato, non verificato fisicamente."
+    },
+    {
+      "id": 4230,
+      "authors": "Malek Besbes; Assia Hamdi; Kaouther Majouli; Mabrouk Horchani; Abeer Ayed Alshammari; Saoussen Jilani; Salwa Ahmed Lotfi; Ramzi Hadj Lajimi; Hichem Ben Jannet; Jamil Kraiem",
+      "title": "Chemical Profiling, Analgesic and Anti-Inflammatory Activities of Farsetia aegyptia and Zilla spinosa: Integrated In Vitro, In Vivo, and In Silico Studies",
+      "year": 2026,
+      "publisher": "Plants 15(4):523",
+      "doi": "10.3390/plants15040523",
+      "url": "https://www.mdpi.com/2223-7747/15/4/523",
+      "type": "studio preclinico in vitro, animale e in silico",
+      "limits": "Sezioni 2.1,3,4.2–4.4: ordinamento tossicità/LD50 non coerente; discussione assenza mortalità e metodo basato su mortalità richiedono chiarimento. Via intraperitoneale murina, nessuna soglia orale umana; dati grezzi non verificati. Voucher Z.s 1 e raccolta 2022 condivisi con altro studio, indipendenza non stabilita."
+    },
+    {
+      "id": 4232,
+      "authors": "Hemmat Ibrahim Khattab; Hosny Abdelaziz Mossalam; Amal Ahmed Morsy; Zeinab Said Elmarid",
+      "title": "The Environmental Fluctuations of some Bioactive Nutraceutical Compounds in Zilla spinosa Inhabiting Arid Habitats",
+      "year": 2017,
+      "publisher": "Notulae Scientia Biologicae 9(4):494–502",
+      "doi": "10.15835/nsb9410086",
+      "url": "https://www.notulaebiologicae.ro/index.php/nsb/article/view/10086/0",
+      "type": "studio fitochimico ambientale",
+      "limits": "Abstract editore: classi di metaboliti e variazione spaziale/stagionale; non quantificazione goitrina individuale."
+    }
+  ],
+  "further_candidates": [
+    {
+      "citation": "El-Menshawi et al. 1980. Glucosinolates in the Genus Zilla (Brassicaceae). J Nat Prod 43(4):534–536.",
+      "doi": "10.1021/np50010a018",
+      "access": "Pagina ACS non accessibile; metadati e estratto bibliografico secondario trovati (https://documentsdelivered.com/source/033/286/033286729.php). Nessuna nuova bozza, priorità recupero originale.",
+      "reason": "Possibile conferma indipendente del precursore e organi vegetali; non inferire dettagli stereochimici o concentrazioni."
+    },
+    {
+      "citation": "Al-Qahtani et al. 2020. Changes in chemical composition of Zilla spinosa Forssk. medicinal plants grown in Saudi Arabia in response to spatial and seasonal variations. Saudi J Biol Sci 27:2756–2769.",
+      "doi": "10.1016/j.sjbs.2020.06.035",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32994735/",
+      "access": "Abstract indicizzato; PMC accesso CAPTCHA. Nessuna nuova bozza; verifica identità materiale e valore incrementale rispetto a Khattab prima di aggiunta."
+    }
+  ],
+  "duplicate_search": "atlas-list per DOI e titolo dei due candidati senza risultati; non certificazione globale.",
+  "proposed_links": 6,
+  "approval_scope": "Pubblicare 9303–9305; sei link; completare 4227/4228/4229/4230/4232; integrare 4218/4219, correggendo anno Frontiers e limiti tossicologici. Conservare relazioni originali; eventuale correzione claim generici separata. Proseguire con Scolymus hispanicus #3409 dopo chiusura.",
+  "limits": "Non audit pubblico, non collazione integrale 1973/2017/2020, dati grezzi e voucher non verificati. Nessun aggiornamento WP; R05/R06/date/SEO/media invariati."
+}
