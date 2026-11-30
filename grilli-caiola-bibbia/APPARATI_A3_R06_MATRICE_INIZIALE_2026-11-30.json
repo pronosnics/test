@@ -2853,7 +2853,202 @@
         "pdb_contraindications",
         "pdb_interactions"
       ]
+    },
+    {
+      "id": 1748,
+      "status": "publish",
+      "modified_gmt": "2026-11-30 09:22:48",
+      "plant_id": "1745",
+      "level": "traditional",
+      "fields": {
+        "pdb_side_effects": "",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_side_effects",
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
+    },
+    {
+      "id": 1778,
+      "status": "publish",
+      "modified_gmt": "2026-11-20 07:46:03",
+      "plant_id": "1771",
+      "level": "traditional",
+      "fields": {
+        "pdb_side_effects": "",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_side_effects",
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
+    },
+    {
+      "id": 1860,
+      "status": "publish",
+      "modified_gmt": "2026-11-29 14:43:12",
+      "plant_id": "1855",
+      "level": "insufficient",
+      "fields": {
+        "pdb_side_effects": "",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_side_effects",
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
+    },
+    {
+      "id": 1877,
+      "status": "publish",
+      "modified_gmt": "2026-11-29 10:58:24",
+      "plant_id": "1873",
+      "level": "laboratory",
+      "fields": {
+        "pdb_side_effects": "",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_side_effects",
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
+    },
+    {
+      "id": 2171,
+      "status": "publish",
+      "modified_gmt": "2026-11-29 17:22:32",
+      "plant_id": "2159",
+      "level": "laboratory",
+      "fields": {
+        "pdb_side_effects": "",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_side_effects",
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
+    },
+    {
+      "id": 2194,
+      "status": "publish",
+      "modified_gmt": "2026-11-29 14:27:56",
+      "plant_id": "2187",
+      "level": "laboratory",
+      "fields": {
+        "pdb_side_effects": "",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_side_effects",
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
+    },
+    {
+      "id": 2240,
+      "status": "publish",
+      "modified_gmt": "2026-11-29 13:26:59",
+      "plant_id": "2224",
+      "level": "insufficient",
+      "fields": {
+        "pdb_side_effects": "sedazione, overdose, dipendenza, depressione respiratoria",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
+    },
+    {
+      "id": 2265,
+      "status": "publish",
+      "modified_gmt": "2026-11-30 02:46:37",
+      "plant_id": "2260",
+      "level": "laboratory",
+      "fields": {
+        "pdb_side_effects": "irritazione e sensibilizzazione cutanea/respiratoria, possibili tossicità importanti delle trementine concentrate, specialmente se ingerite",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
+    },
+    {
+      "id": 2278,
+      "status": "publish",
+      "modified_gmt": "2026-11-30 02:46:43",
+      "plant_id": "2271",
+      "level": "traditional",
+      "fields": {
+        "pdb_side_effects": "Trementina e resina concentrate: rischio di irritazione, allergia e tossicità da ingestione",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
+    },
+    {
+      "id": 2279,
+      "status": "publish",
+      "modified_gmt": "2026-11-30 02:46:49",
+      "plant_id": "2272",
+      "level": "traditional",
+      "fields": {
+        "pdb_side_effects": "Allergia ai pinoli anche grave, irritazione e possibili tossicità da resine/essenza",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
+    },
+    {
+      "id": 6661,
+      "status": "publish",
+      "modified_gmt": "2026-11-30 10:41:26",
+      "plant_id": "4000",
+      "level": "traditional",
+      "fields": {
+        "pdb_side_effects": "Bruciore e orticaria da contatto; possibili reazioni allergiche.",
+        "pdb_contraindications": "",
+        "pdb_interactions": ""
+      },
+      "missing": [
+        "pdb_contraindications",
+        "pdb_interactions"
+      ]
     }
   ],
-  "errors": []
+  "errors": [],
+  "final": {
+    "read": 65,
+    "unique": 65,
+    "remaining": 65,
+    "counts": {
+      "pdb_side_effects": 26,
+      "pdb_contraindications": 48,
+      "pdb_interactions": 59
+    },
+    "changed": [],
+    "statusDiff": [],
+    "modifiedDiff": []
+  }
 }
