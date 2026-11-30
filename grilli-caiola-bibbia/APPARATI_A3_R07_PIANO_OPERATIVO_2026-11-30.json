@@ -11,7 +11,7 @@
     "retain_botany": 5
   },
   "P02": {
-    "status": "L01 closed; L02 source publications and links verified, medicinal draft pending approval; L03 started read-only",
+    "status": "L01 and L02 closed; L03 two medicinal and nine source drafts verified; pending authorization",
     "lots": [
       {
         "id": "R07-P02-L01",
@@ -28,7 +28,7 @@
           2011
         ],
         "focus": "Morus nigra, historical ethnobotany and material-specific pharmacology.",
-        "status": "8 sources published, 12 links verified, medicine pending final publication approval",
+        "status": "completed: monograph 9487 published, 8 sources and 12 links verified",
         "medicine_draft_id": 9487,
         "source_draft_ids": [
           9479,
@@ -56,7 +56,8 @@
           6866,
           6867,
           6868
-        ]
+        ],
+        "closure": "APPARATI_A3_R07_P02_L02_MORUS_CHIUSURA_2026-11-30.json"
       },
       {
         "id": "R07-P02-L03",
@@ -65,8 +66,47 @@
           3953
         ],
         "focus": "Food vs medicinal uses, lentil and common wheat; distinguish nutrition trials, preparations, allergies, gluten, no transfer across wheat taxa.",
-        "status": "initial read-only review begun",
-        "journal": "APPARATI_A3_R07_P02_L03_AVVIO_2026-11-30.json"
+        "status": "drafts verified, publication and links pending approval",
+        "journal": "APPARATI_A3_R07_P02_L03_JOURNAL_2026-11-30.json",
+        "medicine_draft_ids": [
+          9506,
+          9507
+        ],
+        "source_draft_ids": [
+          9497,
+          9498,
+          9499,
+          9500,
+          9501,
+          9502,
+          9503,
+          9504,
+          9505
+        ],
+        "prewrite": "APPARATI_A3_R07_P02_L03_PREWRITE_2026-11-30.json",
+        "proposed_links": {
+          "9506": [
+            9497,
+            9498,
+            9499,
+            136,
+            775,
+            5159,
+            6120
+          ],
+          "9507": [
+            9500,
+            9501,
+            9502,
+            9503,
+            9504,
+            9505,
+            136,
+            775,
+            6220,
+            2069
+          ]
+        }
       }
     ],
     "requirements": [
