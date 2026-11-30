@@ -1,0 +1,984 @@
+{
+  "date": "2026-11-30",
+  "backup": "UpdraftPlus 2026-11-30 17:06 CET, verificato nello storico L01; nessuna prova ripristino",
+  "snapshotSha": "15086178ebd68dacfc644f73ac70be64f93c9e53",
+  "journal": [
+    {
+      "id": 2095,
+      "patch": {
+        "pdb_evidence_level": "preclinical",
+        "pdb_evidence_summary": "Etnobotanica e dati preclinici, non clinici. Azab et al. 2018, pp. 50–51, tabelle 1–2: effetti regionali eterogenei, discrepanza testo/tabella per PGE2 ippocampale. Nessuna efficacia epatica dimostrata. Azab 2018, European Chemical Bulletin, tab. 2: attività antifungina moderata in vitro, non clinica. Lo studio animale #8403 documenta risposte eterogenee nel modello LPS, inclusi esiti negativi e aumenti regionali di mediatori; rimane la discordanza testo/tabella per PGE2 ippocampale. I saggi #8397/#8409 non dimostrano efficacia clinica o epatica. Non trasferire al cardo siriano i dati del cardo mariano."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 2095,
+        "type": "pdb_medicine",
+        "title": "Notobasis syriaca — impieghi popolari moderni e limiti dell&#8217;evidenza",
+        "body_text": "Questa è una scheda di storia etnobotanica, non un'indicazione terapeutica. Non esiste nella Bibbia una prescrizione che nomini con certezza Notobasis syriaca come rimedio.Un impiego riportato nella Turchia sudorientaleŞ. Arasan e İ. Kaya, «Some Important Plants Belonging to Asteraceae Family Used in Folkloric Medicine in Savur (Mardin/Turkey) Area and Their Application Areas», Journal of Food and Nutrition Research 3(5), 2015, pp. 337–340, descrivono in sezione 3.6 una pratica riferita da una persona intervistata: l'uso tradizionale di semi macinati di Notobasis contro disturbi del fegato. La sezione 4 osserva che lo stesso uso non venne ritrovato nelle altre fonti consultate. È una testimonianza locale isolata; non prova l'efficacia di semi, estratti o preparati né la loro sicurezza terapeutica.Distinzioni necessarieNon trasferire al cardo siriano le proprietà, i composti o i dati clinici attribuiti al cardo mariano (Silybum marianum): i due taxa sono differenti. Duke (2008, p. 430) menziona Notobasis soltanto nel confronto su spine bibliche entro la voce dedicata a Silybum.Cardi nella medicina antica: attribuzioni incerteGrilli Caiola, Guarrera e Travaglini (2013, p. 151) riportano un rimedio attribuito a Sereno (Liber medicinalis, capitolo sui morsi dei serpenti, XLV nella numerazione PHI, vv. 836–837) contro il veleno di vipera, citando il capitolo XLIV. Nella edizione digitale PHI il passo corrisponde al capitolo XLV, vv. 836–837: il nome latino carduus non identifica la specie moderna. Propongono inoltre un possibile riferimento al cardo siriano nella spina Arabica di Plinio, Naturalis historia XXIV, §107. Il testo latino attribuisce alla pianta antica proprietà astringenti e alla radice un'azione più forte, senza fornire caratteri sufficienti per identificare il taxon moderno. Si tratta di testimonianze storiche, non di prove di efficacia né di indicazioni terapeutiche. Un morso di vipera richiede assistenza medica urgente; non va trattato con preparati vegetali.Ricerca sperimentale specie-specificaAlshieka e Hasan Agha (2022, p. 21, figg. 2–4) hanno confrontato estratti metanolici dei frutti di cardo siriano e cardo mariano. Nel saggio DPPH le IC50 erano rispettivamente 22,1 e 67,3 µg/mL; per l'inibizione della lipossigenasi di soia 2,7 e 9,8 µg/mL, contro 1,3 µg/mL della quercetina. Lo screening qualitativo dei frutti di Notobasis ha rilevato flavonoidi e cumarine. Questi risultati dipendono da estratto e metodo di laboratorio: non dimostrano superiorità terapeutica, efficacia nell'uomo o equivalenza dei principi attivi delle due specie.Nel modello animale di Azab et al. (2018, pp. 50–51, sezioni 3.1–3.5, tabelle 1–2) sono stati studiati gli effetti di un estratto acquoso nei ratti esposti a lipopolisaccaride (LPS). Nel modello animale LPS, il pretrattamento ha attenuato l'ipotermia. Nell'ipotalamo e nell'ippocampo sono stati osservati cali di alcuni mediatori; nella corteccia frontale, invece, IL-6 e TNF-α sono aumentati significativamente rispetto al gruppo LPS. Nel plasma le differenze di IL-6, TNF-α e PGE2 rispetto al gruppo LPS non sono significative. La tabella 2 non contrassegna la diminuzione della PGE2 ippocampale come significativa rispetto a LPS, diversamente dal testo dei risultati. Il profilo è eterogeneo e non dimostra efficacia clinica o epatica.In un altro studio del 2018, Azab (European Chemical Bulletin, p. 213, tab. 2) ha confrontato estratti delle parti aeree di Notobasis syriaca e Scolymus maculatus. Nel test contro Rhizopus stolonifer il cardo siriano ha dato un'inibizione del 17,2–27,2%, variabile secondo solvente e concentrazione. L'attività moderata nel saggio non consente di raccomandare preparati per curare infezioni fungine.Sicurezza e limitiLe parti spinose possono provocare lesioni meccaniche. L'identificazione da nome comune è insufficiente per l'autoconsumo, e la mancanza di dati clinici specifici non permette di consigliare dosi, infusi o estratti. Non utilizzare la pianta per trattare malattie del fegato o altre condizioni senza assistenza medica.",
+        "body_html_base64": "PHA+PHN0cm9uZz5RdWVzdGEgw6ggdW5hIHNjaGVkYSBkaSBzdG9yaWEgZXRub2JvdGFuaWNhLCBub24gdW4naW5kaWNhemlvbmUgdGVyYXBldXRpY2EuPC9zdHJvbmc+IE5vbiBlc2lzdGUgbmVsbGEgQmliYmlhIHVuYSBwcmVzY3JpemlvbmUgY2hlIG5vbWluaSBjb24gY2VydGV6emEgPGVtPk5vdG9iYXNpcyBzeXJpYWNhPC9lbT4gY29tZSByaW1lZGlvLjwvcD48aDI+VW4gaW1waWVnbyByaXBvcnRhdG8gbmVsbGEgVHVyY2hpYSBzdWRvcmllbnRhbGU8L2gyPjxwPsWeLiBBcmFzYW4gZSDEsC4gS2F5YSwgwqs8YSBocmVmPSJodHRwczovL3B1YnMuc2NpZXB1Yi5jb20vamZuci8zLzUvOC9pbmRleC5odG1sIj5Tb21lIEltcG9ydGFudCBQbGFudHMgQmVsb25naW5nIHRvIEFzdGVyYWNlYWUgRmFtaWx5IFVzZWQgaW4gRm9sa2xvcmljIE1lZGljaW5lIGluIFNhdnVyIChNYXJkaW4vVHVya2V5KSBBcmVhIGFuZCBUaGVpciBBcHBsaWNhdGlvbiBBcmVhczwvYT7CuywgPGVtPkpvdXJuYWwgb2YgRm9vZCBhbmQgTnV0cml0aW9uIFJlc2VhcmNoPC9lbT4gMyg1KSwgMjAxNSwgcHAuIDMzN+KAkzM0MCwgZGVzY3Jpdm9ubyBpbiBzZXppb25lIDMuNiB1bmEgcHJhdGljYSByaWZlcml0YSBkYSB1bmEgcGVyc29uYSBpbnRlcnZpc3RhdGE6IGwndXNvIHRyYWRpemlvbmFsZSBkaSBzZW1pIG1hY2luYXRpIGRpIDxlbT5Ob3RvYmFzaXM8L2VtPiBjb250cm8gZGlzdHVyYmkgZGVsIGZlZ2F0by4gTGEgc2V6aW9uZSA0IG9zc2VydmEgY2hlIGxvIHN0ZXNzbyB1c28gbm9uIHZlbm5lIHJpdHJvdmF0byBuZWxsZSBhbHRyZSBmb250aSBjb25zdWx0YXRlLiDDiCB1bmEgPHN0cm9uZz50ZXN0aW1vbmlhbnphIGxvY2FsZSBpc29sYXRhPC9zdHJvbmc+OyBub24gcHJvdmEgbCdlZmZpY2FjaWEgZGkgc2VtaSwgZXN0cmF0dGkgbyBwcmVwYXJhdGkgbsOpIGxhIGxvcm8gc2ljdXJlenphIHRlcmFwZXV0aWNhLjwvcD48aDI+RGlzdGluemlvbmkgbmVjZXNzYXJpZTwvaDI+PHA+Tm9uIHRyYXNmZXJpcmUgYWwgY2FyZG8gc2lyaWFubyBsZSBwcm9wcmlldMOgLCBpIGNvbXBvc3RpIG8gaSBkYXRpIGNsaW5pY2kgYXR0cmlidWl0aSBhbCA8c3Ryb25nPmNhcmRvIG1hcmlhbm8gKDxlbT5TaWx5YnVtIG1hcmlhbnVtPC9lbT4pPC9zdHJvbmc+OiBpIGR1ZSB0YXhhIHNvbm8gZGlmZmVyZW50aS4gRHVrZSAoMjAwOCwgcC4gNDMwKSBtZW56aW9uYSA8ZW0+Tm90b2Jhc2lzPC9lbT4gc29sdGFudG8gbmVsIGNvbmZyb250byBzdSBzcGluZSBiaWJsaWNoZSBlbnRybyBsYSB2b2NlIGRlZGljYXRhIGEgPGVtPlNpbHlidW08L2VtPi48L3A+PGgyPkNhcmRpIG5lbGxhIG1lZGljaW5hIGFudGljYTogYXR0cmlidXppb25pIGluY2VydGU8L2gyPjxwPjxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvZm9udGktYmlibGlvZ3JhZmljaGUvZ3JpbGxpLWNhaW9sYS1ndWFycmVyYS10cmF2YWdsaW5pLWxlLXBpYW50ZS1uZWxsYS1iaWJiaWEvIj5HcmlsbGkgQ2Fpb2xhLCBHdWFycmVyYSBlIFRyYXZhZ2xpbmkgKDIwMTMsIHAuIDE1MSk8L2E+IHJpcG9ydGFubyB1biByaW1lZGlvIGF0dHJpYnVpdG8gYSBTZXJlbm8gKExpYmVyIG1lZGljaW5hbGlzLCBjYXBpdG9sbyBzdWkgbW9yc2kgZGVpIHNlcnBlbnRpLCBYTFYgbmVsbGEgbnVtZXJhemlvbmUgUEhJLCB2di4gODM24oCTODM3KSBjb250cm8gaWwgdmVsZW5vIGRpIHZpcGVyYSwgY2l0YW5kbyBpbCBjYXBpdG9sbyBYTElWLiBOZWxsYSA8YSBocmVmPSJodHRwczovL2xhdGluLnBhY2todW0ub3JnL2xvYy8xNTE1LzEvMCI+ZWRpemlvbmUgZGlnaXRhbGUgUEhJPC9hPiBpbCBwYXNzbyBjb3JyaXNwb25kZSBhbCBjYXBpdG9sbyBYTFYsIHZ2LiA4MzbigJM4Mzc6IGlsIG5vbWUgbGF0aW5vIDxlbT5jYXJkdXVzPC9lbT4gbm9uIGlkZW50aWZpY2EgbGEgc3BlY2llIG1vZGVybmEuIFByb3Bvbmdvbm8gaW5vbHRyZSB1biBwb3NzaWJpbGUgcmlmZXJpbWVudG8gYWwgY2FyZG8gc2lyaWFubyBuZWxsYSA8ZW0+c3BpbmEgQXJhYmljYTwvZW0+IGRpIFBsaW5pbywgPGVtPk5hdHVyYWxpcyBoaXN0b3JpYTwvZW0+IFhYSVYsIMKnMTA3LiBJbCA8YSBocmVmPSJodHRwczovL3BlbmVsb3BlLnVjaGljYWdvLmVkdS9UaGF5ZXIvTC9Sb21hbi9UZXh0cy9QbGlueV90aGVfRWxkZXIvMjQlMkEuaHRtbCI+dGVzdG8gbGF0aW5vPC9hPiBhdHRyaWJ1aXNjZSBhbGxhIHBpYW50YSBhbnRpY2EgcHJvcHJpZXTDoCBhc3RyaW5nZW50aSBlIGFsbGEgcmFkaWNlIHVuJ2F6aW9uZSBwacO5IGZvcnRlLCBzZW56YSBmb3JuaXJlIGNhcmF0dGVyaSBzdWZmaWNpZW50aSBwZXIgaWRlbnRpZmljYXJlIGlsIHRheG9uIG1vZGVybm8uIFNpIHRyYXR0YSBkaSB0ZXN0aW1vbmlhbnplIHN0b3JpY2hlLCBub24gZGkgcHJvdmUgZGkgZWZmaWNhY2lhIG7DqSBkaSBpbmRpY2F6aW9uaSB0ZXJhcGV1dGljaGUuIFVuIG1vcnNvIGRpIHZpcGVyYSByaWNoaWVkZSBhc3Npc3RlbnphIG1lZGljYSB1cmdlbnRlOyBub24gdmEgdHJhdHRhdG8gY29uIHByZXBhcmF0aSB2ZWdldGFsaS48L3A+PGgyPlJpY2VyY2Egc3BlcmltZW50YWxlIHNwZWNpZS1zcGVjaWZpY2E8L2gyPjxwPjxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvZm9udGktYmlibGlvZ3JhZmljaGUvYWxzaGlla2EtaGFzYW4tYWdoYS0yMDIyLW5vdG9iYXNpcy1zaWx5YnVtLWRwcGgtbG94LyI+QWxzaGlla2EgZSBIYXNhbiBBZ2hhICgyMDIyLCBwLiAyMSwgZmlnZy4gMuKAkzQpPC9hPiBoYW5ubyBjb25mcm9udGF0byBlc3RyYXR0aSBtZXRhbm9saWNpIGRlaSBmcnV0dGkgZGkgY2FyZG8gc2lyaWFubyBlIGNhcmRvIG1hcmlhbm8uIE5lbCBzYWdnaW8gRFBQSCBsZSBJQzUwIGVyYW5vIHJpc3BldHRpdmFtZW50ZSAyMiwxIGUgNjcsMyDCtWcvbUw7IHBlciBsJ2luaWJpemlvbmUgZGVsbGEgbGlwb3NzaWdlbmFzaSBkaSBzb2lhIDIsNyBlIDksOCDCtWcvbUwsIGNvbnRybyAxLDMgwrVnL21MIGRlbGxhIHF1ZXJjZXRpbmEuIExvIHNjcmVlbmluZyBxdWFsaXRhdGl2byBkZWkgZnJ1dHRpIGRpIDxlbT5Ob3RvYmFzaXM8L2VtPiBoYSByaWxldmF0byBmbGF2b25vaWRpIGUgY3VtYXJpbmUuIFF1ZXN0aSByaXN1bHRhdGkgZGlwZW5kb25vIGRhIGVzdHJhdHRvIGUgbWV0b2RvIGRpIGxhYm9yYXRvcmlvOiBub24gZGltb3N0cmFubyBzdXBlcmlvcml0w6AgdGVyYXBldXRpY2EsIGVmZmljYWNpYSBuZWxsJ3VvbW8gbyBlcXVpdmFsZW56YSBkZWkgcHJpbmNpcGkgYXR0aXZpIGRlbGxlIGR1ZSBzcGVjaWUuPC9wPjxwPk5lbCBtb2RlbGxvIGFuaW1hbGUgZGkgPGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS9hemFiLWV0LWFsLTIwMTgtbm90b2Jhc2lzLXJhdHRvLWxwcy8iPkF6YWIgZXQgYWwuICgyMDE4LCBwcC4gNTDigJM1MSwgc2V6aW9uaSAzLjHigJMzLjUsIHRhYmVsbGUgMeKAkzIpPC9hPiBzb25vIHN0YXRpIHN0dWRpYXRpIGdsaSBlZmZldHRpIGRpIHVuIGVzdHJhdHRvIGFjcXVvc28gbmVpIHJhdHRpIGVzcG9zdGkgYSBsaXBvcG9saXNhY2NhcmlkZSAoTFBTKS4gTmVsIG1vZGVsbG8gYW5pbWFsZSBMUFMsIGlsIHByZXRyYXR0YW1lbnRvIGhhIGF0dGVudWF0byBsJ2lwb3Rlcm1pYS4gTmVsbCdpcG90YWxhbW8gZSBuZWxsJ2lwcG9jYW1wbyBzb25vIHN0YXRpIG9zc2VydmF0aSBjYWxpIGRpIGFsY3VuaSBtZWRpYXRvcmk7IG5lbGxhIGNvcnRlY2NpYSBmcm9udGFsZSwgaW52ZWNlLCBJTC02IGUgVE5GLc6xIHNvbm8gYXVtZW50YXRpIHNpZ25pZmljYXRpdmFtZW50ZSByaXNwZXR0byBhbCBncnVwcG8gTFBTLiBOZWwgcGxhc21hIGxlIGRpZmZlcmVuemUgZGkgSUwtNiwgVE5GLc6xIGUgUEdFMiByaXNwZXR0byBhbCBncnVwcG8gTFBTIG5vbiBzb25vIHNpZ25pZmljYXRpdmUuIExhIHRhYmVsbGEgMiBub24gY29udHJhc3NlZ25hIGxhIGRpbWludXppb25lIGRlbGxhIFBHRTIgaXBwb2NhbXBhbGUgY29tZSBzaWduaWZpY2F0aXZhIHJpc3BldHRvIGEgTFBTLCBkaXZlcnNhbWVudGUgZGFsIHRlc3RvIGRlaSByaXN1bHRhdGkuIElsIHByb2ZpbG8gw6ggZXRlcm9nZW5lbyBlIG5vbiBkaW1vc3RyYSBlZmZpY2FjaWEgY2xpbmljYSBvIGVwYXRpY2EuPC9wPjxwPkluIHVuIGFsdHJvIHN0dWRpbyBkZWwgMjAxOCwgPGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS9hemFiLTIwMTgtbm90b2Jhc2lzLXNjb2x5bXVzLWFudGlmdW5naW5vLyI+QXphYiAoRXVyb3BlYW4gQ2hlbWljYWwgQnVsbGV0aW4sIHAuIDIxMywgdGFiLiAyKTwvYT4gaGEgY29uZnJvbnRhdG8gZXN0cmF0dGkgZGVsbGUgcGFydGkgYWVyZWUgZGkgPGVtPk5vdG9iYXNpcyBzeXJpYWNhPC9lbT4gZSA8ZW0+U2NvbHltdXMgbWFjdWxhdHVzPC9lbT4uIE5lbCB0ZXN0IGNvbnRybyA8ZW0+Umhpem9wdXMgc3RvbG9uaWZlcjwvZW0+IGlsIGNhcmRvIHNpcmlhbm8gaGEgZGF0byB1bidpbmliaXppb25lIGRlbCAxNywy4oCTMjcsMiUsIHZhcmlhYmlsZSBzZWNvbmRvIHNvbHZlbnRlIGUgY29uY2VudHJhemlvbmUuIEwnYXR0aXZpdMOgIG1vZGVyYXRhIG5lbCBzYWdnaW8gbm9uIGNvbnNlbnRlIGRpIHJhY2NvbWFuZGFyZSBwcmVwYXJhdGkgcGVyIGN1cmFyZSBpbmZlemlvbmkgZnVuZ2luZS48L3A+PGgyPlNpY3VyZXp6YSBlIGxpbWl0aTwvaDI+PHA+TGUgcGFydGkgc3Bpbm9zZSBwb3Nzb25vIHByb3ZvY2FyZSBsZXNpb25pIG1lY2NhbmljaGUuIEwnaWRlbnRpZmljYXppb25lIGRhIG5vbWUgY29tdW5lIMOoIGluc3VmZmljaWVudGUgcGVyIGwnYXV0b2NvbnN1bW8sIGUgbGEgbWFuY2FuemEgZGkgZGF0aSBjbGluaWNpIHNwZWNpZmljaSBub24gcGVybWV0dGUgZGkgY29uc2lnbGlhcmUgZG9zaSwgaW5mdXNpIG8gZXN0cmF0dGkuIDxzdHJvbmc+Tm9uIHV0aWxpenphcmUgbGEgcGlhbnRhIHBlciB0cmF0dGFyZSBtYWxhdHRpZSBkZWwgZmVnYXRvIG8gYWx0cmUgY29uZGl6aW9uaSBzZW56YSBhc3Npc3RlbnphIG1lZGljYS48L3N0cm9uZz48L3A+",
+        "excerpt_text": "Uno studio etnobotanico a Mardin registra un impiego popolare dei semi del cardo siriano, senza prove di efficacia clinica o uso medicinale biblico.",
+        "status": "publish",
+        "modified_gmt": "2026-11-27 17:43:46",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/notobasis-syriaca-impieghi-popolari-moderni-e-limiti-dellevidenza/",
+        "meta": {
+          "pdb_plant_id": "2080",
+          "pdb_part": "Semi, nel resoconto etnobotanico 2015; foglie e capolini fortemente spinescenti.",
+          "pdb_tradition": "Impiego popolare contemporaneo riferito in uno studio di Savur (Mardin, Turchia), non tradizione biblica attestata.",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "Arasan & Kaya 2015, sezioni 3.6 e 4: una informatrice riferisce uso dei semi macinati contro disturbi epatici, senza riscontri paralleli nelle fonti studiate. Grilli Caiola et al. 2013 p.151: Sereno, Liber medicinalis, XLV secondo PHI, vv. 836–837 (XLIV in Grilli Caiola), non identifica la specie; Plinio NH XXIV §107 spina Arabica, attribuzione incerta.",
+          "pdb_reported_activity": "Saggi DPPH e LOX in vitro; modello animale LPS con effetti antinfiammatori in alcune regioni cerebrali, aumenti significativi di IL-6 e TNF-α nella corteccia frontale, nessuna riduzione significativa dei tre mediatori plasmatici.",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "preclinical",
+          "pdb_evidence_summary": "Etnobotanica e dati preclinici, non clinici. Azab et al. 2018, pp. 50–51, tabelle 1–2: effetti regionali eterogenei, discrepanza testo/tabella per PGE2 ippocampale. Nessuna efficacia epatica dimostrata. Azab 2018, European Chemical Bulletin, tab. 2: attività antifungina moderata in vitro, non clinica. Lo studio animale #8403 documenta risposte eterogenee nel modello LPS, inclusi esiti negativi e aumenti regionali di mediatori; rimane la discordanza testo/tabella per PGE2 ippocampale. I saggi #8397/#8409 non dimostrano efficacia clinica o epatica. Non trasferire al cardo siriano i dati del cardo mariano.",
+          "pdb_compounds": "Screening qualitativo dei frutti: flavonoidi e cumarine (Alshieka e Hasan Agha 2022). Non attribuire automaticamente silimarina o altri composti di Silybum.",
+          "pdb_side_effects": "Rischio di punture e lesioni meccaniche da spine; sicurezza di estratti e alte dosi non stabilita.",
+          "pdb_contraindications": "Non utilizzare come rimedio fai-da-te, soprattutto per patologie epatiche; identificazione botanica professionale necessaria.",
+          "pdb_interactions": "Interazioni cliniche di preparati concentrati non sufficientemente documentate.",
+          "pdb_last_science_review": "2026-11-27",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 5,
+        "items": [
+          {
+            "id": "1163",
+            "source_id": "2084",
+            "object_type": "pdb_medicine",
+            "object_id": "2095",
+            "page_start": "337",
+            "page_end": "340",
+            "locator": "Arasan & Kaya 2015, sezioni 3.6 e 4, pp. 337–340",
+            "claim_summary": "Fonte etnobotanica di Savur, Mardin, sull'uso popolare riferito di semi per disturbi epatici; non è prova clinica né attestazione biblica.",
+            "checked_at": "2026-11-20 23:45:48"
+          },
+          {
+            "id": "6188",
+            "source_id": "775",
+            "object_type": "pdb_medicine",
+            "object_id": "2095",
+            "page_start": "151",
+            "page_end": "151",
+            "locator": "Capitolo 9, p. 151 (fig. 97)",
+            "claim_summary": "Grilli Caiola et al. p.151: Sereno LM XLIV secondo il volume, XLV vv.836–837 nella numerazione PHI, e Plinio NH XXIV §107; nomi carduus e spina Arabica di identità incerta, nessuna prova clinica per Notobasis.",
+            "checked_at": "2026-11-27 18:46:40"
+          },
+          {
+            "id": "6192",
+            "source_id": "8397",
+            "object_type": "pdb_medicine",
+            "object_id": "2095",
+            "page_start": "19",
+            "page_end": "23",
+            "locator": "p.21, figg. 2–4",
+            "claim_summary": "Estratti metanolici dei frutti, DPPH 22,1 e LOX di soia 2,7 µg/mL IC50; saggi in vitro, non risultati clinici.",
+            "checked_at": "2026-11-27 18:40:49"
+          },
+          {
+            "id": "6193",
+            "source_id": "8403",
+            "object_type": "pdb_medicine",
+            "object_id": "2095",
+            "page_start": "48",
+            "page_end": "52",
+            "locator": "pp. 50–51, sezioni 3.1–3.5, tabelle 1–2",
+            "claim_summary": "Modello LPS nel ratto: attenuazione ipotermia, effetti regionali eterogenei, aumenti significativi di IL-6 e TNF-α in corteccia frontale, nessuna variazione significativa dei tre mediatori plasmatici rispetto a LPS; discrepanza testo/tabella per PGE2 ippocampale. Nessuna prova clinica o epatica.",
+            "checked_at": "2026-11-27 18:46:40"
+          },
+          {
+            "id": "6194",
+            "source_id": "8409",
+            "object_type": "pdb_medicine",
+            "object_id": "2095",
+            "page_start": "210",
+            "page_end": "217",
+            "locator": "p. 213, tab. 2; p. 214, tab. 4",
+            "claim_summary": "Estratti delle parti aeree: inibizione moderata in vitro di Rhizopus stolonifer (17,2–27,2% per Notobasis), non terapia antifungina.",
+            "checked_at": "2026-11-27 18:43:48"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 1795,
+      "patch": {
+        "pdb_evidence_level": "traditional",
+        "pdb_evidence_summary": "Etnobotanica storica, studi sperimentali e dati tossicologici. Nessuna prescrizione biblica o indicazione clinica dimostrata. Le attestazioni etnomedicinali #136 non costituiscono indicazioni convalidate. Gli studi clinici #9062–9064 riguardano gossipolo isolato o AT-101, non preparati specie-specifici di G. herbaceum; rischi riproduttivi, ipokaliemia e risultati oncologici eterogenei non giustificano l'impiego terapeutico del cotone. Distinguere semi grezzi, olio raffinato e composto isolato."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 1795,
+        "type": "pdb_medicine",
+        "title": "Cotone del Levante — semi, olio, gossipolo e usi medicinali storici",
+        "body_text": "Materiali differenti della stessa piantaLa fibra di Gossypium herbaceum deriva dai tricomi del tegumento dei semi; è un materiale tessile ricco di cellulosa. I semi, l'olio ottenuto dalla loro lavorazione, le foglie, i fiori e le radici hanno composizioni, impieghi e rischi differenti. La fibra destinata a medicazioni non equivale all'assunzione di preparati ottenuti dalle parti vive.Usi etnobotanici documentatiJames A. Duke, Duke's Handbook of Medicinal Plants of the Bible, 2008, pp. 197–201, raccoglie usi storici di foglie, fiori, radici e semi come emollienti o in preparazioni per problemi cutanei e altri disturbi. Segnala esplicitamente che molti risultati citati dai repertori si riferiscono al genere Gossypium nel suo insieme, talvolta a G. hirsutum o G. barbadense, perciò non vanno attribuiti automaticamente a *G. herbaceum*.Gossipolo, evidenza moderna e precauzioniIl gossipolo è una sostanza tossica presente soprattutto nei semi e nelle ghiandole pigmentate di diverse parti del cotone. È stato studiato in laboratorio per attività biologiche, comprese quelle sulla fertilità, ma le prove sperimentali non ne fanno una terapia approvata. I panelli di semi non trattati possono causare tossicità nel bestiame (Merck Veterinary Manual, «Gossypol Poisoning in Animals»). L'olio alimentare adeguatamente raffinato è un prodotto distinto dai semi crudi e dagli estratti non controllati.Non utilizzare radici, semi grezzi o estratti come rimedi domestici, in particolare in gravidanza: molte pratiche riproduttive storiche associate al cotone comportano rischi. Questa scheda documenta fonti e rischi, senza indicare dosi.Olio, fibre e tossicologiaGrilli Caiola et al. (2013, p.54) descrivono la produzione di fibra e l'estrazione dell'olio dai semi, non un impiego terapeutico biblico. La scheda Gossypium di LactMed riassume la presenza di gossipolo nella corteccia radicale e nei semi e riferisce effetti avversi osservati nell'uomo, tra cui ipokaliemia e disturbi gastrointestinali. L'uso del cotone come galattagogo non è raccomandabile sulla base della documentazione limitata e dei rischi. EFSA (2017, EFSA Journal 15, 4850) distingue gossipolo libero e legato e valuta specificamente i mangimi per ruminanti, non l'efficacia o la sicurezza di preparazioni medicinali umane. Il tessuto e l'olio raffinato non sono equivalenti ai semi non trattati o agli estratti.\nTossicologia clinica del gossipolo: fertilità e potassioWaites, Wang e Griffin (1998) riesaminano le ragioni per cui il gossipolo non fu accettato come contraccettivo maschile sicuro e reversibile: fra i problemi emersi figurano ipokaliemia anche grave e recupero non sempre completo della spermatogenesi. Nel follow-up citato di 46 uomini in due centri, 10 erano ancora azoospermici dopo un periodo mediano di 1,9 anni. Questo dato documenta persistenza al follow-up, non necessariamente irreversibilità dimostrata in ciascun individuo. Gli autori descrivono la decisione storica del programma HRP di interrompere il sostegno allo sviluppo del composto; non si tratta di una ricognizione normativa contemporanea. La variabilità delle segnalazioni e le incertezze sui meccanismi dell'ipokaliemia richiedono cautela interpretativa. Waites et al., 1998.L'abstract indicizzato dello studio controllato di Liu e Lyle (1987) riferisce che le strategie esaminate non prevenivano o invertivano adeguatamente la riduzione del potassio sierico associata al gossipolo. Il testo integrale non è stato collazionato. Non ne derivano protocolli per prevenire o correggere autonomamente l'ipokaliemia; un'eventuale esposizione sospetta richiede valutazione sanitaria. Queste evidenze cliniche riguardano il gossipolo sperimentale, non dimostrano un'incidenza di reazioni specifica per Gossypium herbaceum né giustificano il suo uso contraccettivo.Ricerca oncologica: gossipolo isolato e AT-101Renner et al. (2022) hanno sintetizzato 17 studi clinici, comprendenti 759 partecipanti e quattro studi randomizzati, su gossipolo o AT-101 impiegati da soli o con trattamenti oncologici. I risultati erano eterogenei; alcuni studi furono interrotti per mancato raggiungimento degli obiettivi e gli autori richiedono ulteriori ricerche controllate. Nei trattamenti combinati non è possibile attribuire automaticamente gli effetti al solo AT-101, derivato enantiomerico del gossipolo. Revisione sistematica. Non si tratta di una dimostrazione di efficacia oncologica dei semi, dell'olio, della corteccia radicale o di altri preparati vegetali; non sostituire i trattamenti prescritti.Le valutazioni EFSA (2017) sui mangimi per ruminanti e LactMed sull'allattamento hanno ambiti distinti. I dati veterinari non stabiliscono soglie cliniche umane; la documentazione disponibile non giustifica l'uso del cotone come galattagogo. Evitare preparazioni non controllate di semi e radici, in particolare durante gravidanza e allattamento. La fibra tessile e l'olio alimentare adeguatamente raffinato non sono equivalenti ai semi grezzi o al gossipolo isolato. Non è proposta alcuna posologia medicinale.",
+        "body_html_base64": "PGgyPk1hdGVyaWFsaSBkaWZmZXJlbnRpIGRlbGxhIHN0ZXNzYSBwaWFudGE8L2gyPjxwPkxhIGZpYnJhIGRpIDxlbT5Hb3NzeXBpdW0gaGVyYmFjZXVtPC9lbT4gZGVyaXZhIGRhaSB0cmljb21pIGRlbCB0ZWd1bWVudG8gZGVpIHNlbWk7IMOoIHVuIG1hdGVyaWFsZSB0ZXNzaWxlIHJpY2NvIGRpIGNlbGx1bG9zYS4gSSBzZW1pLCBsJ29saW8gb3R0ZW51dG8gZGFsbGEgbG9ybyBsYXZvcmF6aW9uZSwgbGUgZm9nbGllLCBpIGZpb3JpIGUgbGUgcmFkaWNpIGhhbm5vIGNvbXBvc2l6aW9uaSwgaW1waWVnaGkgZSByaXNjaGkgZGlmZmVyZW50aS4gTGEgZmlicmEgZGVzdGluYXRhIGEgbWVkaWNhemlvbmkgbm9uIGVxdWl2YWxlIGFsbCdhc3N1bnppb25lIGRpIHByZXBhcmF0aSBvdHRlbnV0aSBkYWxsZSBwYXJ0aSB2aXZlLjwvcD48aDI+VXNpIGV0bm9ib3RhbmljaSBkb2N1bWVudGF0aTwvaDI+PHA+SmFtZXMgQS4gRHVrZSwgPGVtPkR1a2UncyBIYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+LCAyMDA4LCA8c3Ryb25nPnBwLiAxOTfigJMyMDE8L3N0cm9uZz4sIHJhY2NvZ2xpZSB1c2kgc3RvcmljaSBkaSBmb2dsaWUsIGZpb3JpLCByYWRpY2kgZSBzZW1pIGNvbWUgZW1vbGxpZW50aSBvIGluIHByZXBhcmF6aW9uaSBwZXIgcHJvYmxlbWkgY3V0YW5laSBlIGFsdHJpIGRpc3R1cmJpLiBTZWduYWxhIGVzcGxpY2l0YW1lbnRlIGNoZSBtb2x0aSByaXN1bHRhdGkgY2l0YXRpIGRhaSByZXBlcnRvcmkgc2kgcmlmZXJpc2Nvbm8gYWwgZ2VuZXJlIDxlbT5Hb3NzeXBpdW08L2VtPiBuZWwgc3VvIGluc2llbWUsIHRhbHZvbHRhIGEgPGVtPkcuIGhpcnN1dHVtPC9lbT4gbyA8ZW0+Ry4gYmFyYmFkZW5zZTwvZW0+LCBwZXJjacOyIDxzdHJvbmc+bm9uIHZhbm5vIGF0dHJpYnVpdGkgYXV0b21hdGljYW1lbnRlIGEgKkcuIGhlcmJhY2V1bSo8L3N0cm9uZz4uPC9wPjxoMj5Hb3NzaXBvbG8sIGV2aWRlbnphIG1vZGVybmEgZSBwcmVjYXV6aW9uaTwvaDI+PHA+SWwgPHN0cm9uZz5nb3NzaXBvbG88L3N0cm9uZz4gw6ggdW5hIHNvc3RhbnphIHRvc3NpY2EgcHJlc2VudGUgc29wcmF0dHV0dG8gbmVpIHNlbWkgZSBuZWxsZSBnaGlhbmRvbGUgcGlnbWVudGF0ZSBkaSBkaXZlcnNlIHBhcnRpIGRlbCBjb3RvbmUuIMOIIHN0YXRvIHN0dWRpYXRvIGluIGxhYm9yYXRvcmlvIHBlciBhdHRpdml0w6AgYmlvbG9naWNoZSwgY29tcHJlc2UgcXVlbGxlIHN1bGxhIGZlcnRpbGl0w6AsIG1hIGxlIHByb3ZlIHNwZXJpbWVudGFsaSBub24gbmUgZmFubm8gdW5hIHRlcmFwaWEgYXBwcm92YXRhLiBJIHBhbmVsbGkgZGkgc2VtaSBub24gdHJhdHRhdGkgcG9zc29ubyBjYXVzYXJlIHRvc3NpY2l0w6AgbmVsIGJlc3RpYW1lIChNZXJjayBWZXRlcmluYXJ5IE1hbnVhbCwgwqtHb3NzeXBvbCBQb2lzb25pbmcgaW4gQW5pbWFsc8K7KS4gTCdvbGlvIGFsaW1lbnRhcmUgYWRlZ3VhdGFtZW50ZSA8c3Ryb25nPnJhZmZpbmF0bzwvc3Ryb25nPiDDqCB1biBwcm9kb3R0byBkaXN0aW50byBkYWkgc2VtaSBjcnVkaSBlIGRhZ2xpIGVzdHJhdHRpIG5vbiBjb250cm9sbGF0aS48L3A+PHA+PHN0cm9uZz5Ob24gdXRpbGl6emFyZSByYWRpY2ksIHNlbWkgZ3JlenppIG8gZXN0cmF0dGkgY29tZSByaW1lZGkgZG9tZXN0aWNpPC9zdHJvbmc+LCBpbiBwYXJ0aWNvbGFyZSBpbiBncmF2aWRhbnphOiBtb2x0ZSBwcmF0aWNoZSByaXByb2R1dHRpdmUgc3RvcmljaGUgYXNzb2NpYXRlIGFsIGNvdG9uZSBjb21wb3J0YW5vIHJpc2NoaS4gUXVlc3RhIHNjaGVkYSBkb2N1bWVudGEgZm9udGkgZSByaXNjaGksIHNlbnphIGluZGljYXJlIGRvc2kuPC9wPjxoMj5PbGlvLCBmaWJyZSBlIHRvc3NpY29sb2dpYTwvaDI+PHA+R3JpbGxpIENhaW9sYSBldCBhbC4gKDIwMTMsIHAuNTQpIGRlc2NyaXZvbm8gbGEgcHJvZHV6aW9uZSBkaSBmaWJyYSBlIGwnZXN0cmF6aW9uZSBkZWxsJ29saW8gZGFpIHNlbWksIG5vbiB1biBpbXBpZWdvIHRlcmFwZXV0aWNvIGJpYmxpY28uIExhIHNjaGVkYSA8YSBocmVmPSJodHRwczovL3d3dy5uY2JpLm5sbS5uaWguZ292L2Jvb2tzL05CSzUwMDcyOS8iPkdvc3N5cGl1bSBkaSBMYWN0TWVkPC9hPiByaWFzc3VtZSBsYSBwcmVzZW56YSBkaSBnb3NzaXBvbG8gbmVsbGEgY29ydGVjY2lhIHJhZGljYWxlIGUgbmVpIHNlbWkgZSByaWZlcmlzY2UgZWZmZXR0aSBhdnZlcnNpIG9zc2VydmF0aSBuZWxsJ3VvbW8sIHRyYSBjdWkgaXBva2FsaWVtaWEgZSBkaXN0dXJiaSBnYXN0cm9pbnRlc3RpbmFsaS4gTCd1c28gZGVsIGNvdG9uZSBjb21lIGdhbGF0dGFnb2dvIG5vbiDDqCByYWNjb21hbmRhYmlsZSBzdWxsYSBiYXNlIGRlbGxhIGRvY3VtZW50YXppb25lIGxpbWl0YXRhIGUgZGVpIHJpc2NoaS4gRUZTQSAoMjAxNywgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjI5MDMvai5lZnNhLjIwMTcuNDg1MCI+RUZTQSBKb3VybmFsIDE1LCA0ODUwPC9hPikgZGlzdGluZ3VlIGdvc3NpcG9sbyBsaWJlcm8gZSBsZWdhdG8gZSB2YWx1dGEgc3BlY2lmaWNhbWVudGUgaSBtYW5naW1pIHBlciBydW1pbmFudGksIG5vbiBsJ2VmZmljYWNpYSBvIGxhIHNpY3VyZXp6YSBkaSBwcmVwYXJhemlvbmkgbWVkaWNpbmFsaSB1bWFuZS4gSWwgdGVzc3V0byBlIGwnb2xpbyByYWZmaW5hdG8gbm9uIHNvbm8gZXF1aXZhbGVudGkgYWkgc2VtaSBub24gdHJhdHRhdGkgbyBhZ2xpIGVzdHJhdHRpLjwvcD4KPGgyPlRvc3NpY29sb2dpYSBjbGluaWNhIGRlbCBnb3NzaXBvbG86IGZlcnRpbGl0w6AgZSBwb3Rhc3NpbzwvaDI+PHA+V2FpdGVzLCBXYW5nIGUgR3JpZmZpbiAoMTk5OCkgcmllc2FtaW5hbm8gbGUgcmFnaW9uaSBwZXIgY3VpIGlsIGdvc3NpcG9sbyBub24gZnUgYWNjZXR0YXRvIGNvbWUgY29udHJhY2NldHRpdm8gbWFzY2hpbGUgc2ljdXJvIGUgcmV2ZXJzaWJpbGU6IGZyYSBpIHByb2JsZW1pIGVtZXJzaSBmaWd1cmFubyBpcG9rYWxpZW1pYSBhbmNoZSBncmF2ZSBlIHJlY3VwZXJvIG5vbiBzZW1wcmUgY29tcGxldG8gZGVsbGEgc3Blcm1hdG9nZW5lc2kuIE5lbCBmb2xsb3ctdXAgY2l0YXRvIGRpIDQ2IHVvbWluaSBpbiBkdWUgY2VudHJpLCAxMCBlcmFubyBhbmNvcmEgYXpvb3NwZXJtaWNpIGRvcG8gdW4gcGVyaW9kbyBtZWRpYW5vIGRpIDEsOSBhbm5pLiBRdWVzdG8gZGF0byBkb2N1bWVudGEgcGVyc2lzdGVuemEgYWwgZm9sbG93LXVwLCBub24gbmVjZXNzYXJpYW1lbnRlIGlycmV2ZXJzaWJpbGl0w6AgZGltb3N0cmF0YSBpbiBjaWFzY3VuIGluZGl2aWR1by4gR2xpIGF1dG9yaSBkZXNjcml2b25vIGxhIGRlY2lzaW9uZSBzdG9yaWNhIGRlbCBwcm9ncmFtbWEgSFJQIGRpIGludGVycm9tcGVyZSBpbCBzb3N0ZWdubyBhbGxvIHN2aWx1cHBvIGRlbCBjb21wb3N0bzsgbm9uIHNpIHRyYXR0YSBkaSB1bmEgcmljb2duaXppb25lIG5vcm1hdGl2YSBjb250ZW1wb3JhbmVhLiBMYSB2YXJpYWJpbGl0w6AgZGVsbGUgc2VnbmFsYXppb25pIGUgbGUgaW5jZXJ0ZXp6ZSBzdWkgbWVjY2FuaXNtaSBkZWxsJ2lwb2thbGllbWlhIHJpY2hpZWRvbm8gY2F1dGVsYSBpbnRlcnByZXRhdGl2YS4gPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEwNDYvai4xMzY1LTI2MDUuMTk5OC4wMDA5Mi54Ij5XYWl0ZXMgZXQgYWwuLCAxOTk4PC9hPi48L3A+PHA+TCdhYnN0cmFjdCBpbmRpY2l6emF0byBkZWxsbyA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTAxNi9TMDAxNS0wMjgyKDE2KTU5NDE5LTkiPnN0dWRpbyBjb250cm9sbGF0byBkaSBMaXUgZSBMeWxlICgxOTg3KTwvYT4gcmlmZXJpc2NlIGNoZSBsZSBzdHJhdGVnaWUgZXNhbWluYXRlIG5vbiBwcmV2ZW5pdmFubyBvIGludmVydGl2YW5vIGFkZWd1YXRhbWVudGUgbGEgcmlkdXppb25lIGRlbCBwb3Rhc3NpbyBzaWVyaWNvIGFzc29jaWF0YSBhbCBnb3NzaXBvbG8uIElsIHRlc3RvIGludGVncmFsZSBub24gw6ggc3RhdG8gY29sbGF6aW9uYXRvLiBOb24gbmUgZGVyaXZhbm8gcHJvdG9jb2xsaSBwZXIgcHJldmVuaXJlIG8gY29ycmVnZ2VyZSBhdXRvbm9tYW1lbnRlIGwnaXBva2FsaWVtaWE7IHVuJ2V2ZW50dWFsZSBlc3Bvc2l6aW9uZSBzb3NwZXR0YSByaWNoaWVkZSB2YWx1dGF6aW9uZSBzYW5pdGFyaWEuIFF1ZXN0ZSBldmlkZW56ZSBjbGluaWNoZSByaWd1YXJkYW5vIGlsIGdvc3NpcG9sbyBzcGVyaW1lbnRhbGUsIG5vbiBkaW1vc3RyYW5vIHVuJ2luY2lkZW56YSBkaSByZWF6aW9uaSBzcGVjaWZpY2EgcGVyIEdvc3N5cGl1bSBoZXJiYWNldW0gbsOpIGdpdXN0aWZpY2FubyBpbCBzdW8gdXNvIGNvbnRyYWNjZXR0aXZvLjwvcD48aDI+UmljZXJjYSBvbmNvbG9naWNhOiBnb3NzaXBvbG8gaXNvbGF0byBlIEFULTEwMTwvaDI+PHA+UmVubmVyIGV0IGFsLiAoMjAyMikgaGFubm8gc2ludGV0aXp6YXRvIDE3IHN0dWRpIGNsaW5pY2ksIGNvbXByZW5kZW50aSA3NTkgcGFydGVjaXBhbnRpIGUgcXVhdHRybyBzdHVkaSByYW5kb21penphdGksIHN1IGdvc3NpcG9sbyBvIEFULTEwMSBpbXBpZWdhdGkgZGEgc29saSBvIGNvbiB0cmF0dGFtZW50aSBvbmNvbG9naWNpLiBJIHJpc3VsdGF0aSBlcmFubyBldGVyb2dlbmVpOyBhbGN1bmkgc3R1ZGkgZnVyb25vIGludGVycm90dGkgcGVyIG1hbmNhdG8gcmFnZ2l1bmdpbWVudG8gZGVnbGkgb2JpZXR0aXZpIGUgZ2xpIGF1dG9yaSByaWNoaWVkb25vIHVsdGVyaW9yaSByaWNlcmNoZSBjb250cm9sbGF0ZS4gTmVpIHRyYXR0YW1lbnRpIGNvbWJpbmF0aSBub24gw6ggcG9zc2liaWxlIGF0dHJpYnVpcmUgYXV0b21hdGljYW1lbnRlIGdsaSBlZmZldHRpIGFsIHNvbG8gQVQtMTAxLCBkZXJpdmF0byBlbmFudGlvbWVyaWNvIGRlbCBnb3NzaXBvbG8uIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4zMzkwL3BoMTUwMjAxNDQiPlJldmlzaW9uZSBzaXN0ZW1hdGljYTwvYT4uIE5vbiBzaSB0cmF0dGEgZGkgdW5hIGRpbW9zdHJhemlvbmUgZGkgZWZmaWNhY2lhIG9uY29sb2dpY2EgZGVpIHNlbWksIGRlbGwnb2xpbywgZGVsbGEgY29ydGVjY2lhIHJhZGljYWxlIG8gZGkgYWx0cmkgcHJlcGFyYXRpIHZlZ2V0YWxpOyBub24gc29zdGl0dWlyZSBpIHRyYXR0YW1lbnRpIHByZXNjcml0dGkuPC9wPjxwPkxlIHZhbHV0YXppb25pIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4yOTAzL2ouZWZzYS4yMDE3LjQ4NTAiPkVGU0EgKDIwMTcpPC9hPiBzdWkgbWFuZ2ltaSBwZXIgcnVtaW5hbnRpIGUgPGEgaHJlZj0iaHR0cHM6Ly93d3cubmNiaS5ubG0ubmloLmdvdi9ib29rcy9OQks1MDA3MjkvIj5MYWN0TWVkPC9hPiBzdWxsJ2FsbGF0dGFtZW50byBoYW5ubyBhbWJpdGkgZGlzdGludGkuIEkgZGF0aSB2ZXRlcmluYXJpIG5vbiBzdGFiaWxpc2Nvbm8gc29nbGllIGNsaW5pY2hlIHVtYW5lOyBsYSBkb2N1bWVudGF6aW9uZSBkaXNwb25pYmlsZSBub24gZ2l1c3RpZmljYSBsJ3VzbyBkZWwgY290b25lIGNvbWUgZ2FsYXR0YWdvZ28uIEV2aXRhcmUgcHJlcGFyYXppb25pIG5vbiBjb250cm9sbGF0ZSBkaSBzZW1pIGUgcmFkaWNpLCBpbiBwYXJ0aWNvbGFyZSBkdXJhbnRlIGdyYXZpZGFuemEgZSBhbGxhdHRhbWVudG8uIExhIGZpYnJhIHRlc3NpbGUgZSBsJ29saW8gYWxpbWVudGFyZSBhZGVndWF0YW1lbnRlIHJhZmZpbmF0byBub24gc29ubyBlcXVpdmFsZW50aSBhaSBzZW1pIGdyZXp6aSBvIGFsIGdvc3NpcG9sbyBpc29sYXRvLiBOb24gw6ggcHJvcG9zdGEgYWxjdW5hIHBvc29sb2dpYSBtZWRpY2luYWxlLjwvcD4=",
+        "excerpt_text": "Gossypium herbaceum: impieghi medicinali tradizionali e rischi di gossipolo nei semi; differenza tra fibra, olio raffinato ed estratti non sicuri.",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 17:51:04",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/cotone-del-levante-semi-olio-gossipolo-e-usi-medicinali-storici/",
+        "meta": {
+          "pdb_plant_id": "1791",
+          "pdb_part": "Semi, corteccia radicale, foglie, fiori, olio e fibra.",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Etnobotanica storica, studi sperimentali e dati tossicologici. Nessuna prescrizione biblica o indicazione clinica dimostrata. Le attestazioni etnomedicinali #136 non costituiscono indicazioni convalidate. Gli studi clinici #9062–9064 riguardano gossipolo isolato o AT-101, non preparati specie-specifici di G. herbaceum; rischi riproduttivi, ipokaliemia e risultati oncologici eterogenei non giustificano l'impiego terapeutico del cotone. Distinguere semi grezzi, olio raffinato e composto isolato.",
+          "pdb_compounds": "Gossipolo, lipidi dei semi, cellulosa delle fibre; composizione variabile per tessuto e specie.",
+          "pdb_side_effects": "Gossipolo: effetti riproduttivi, ipokaliemia e disturbi gastrointestinali; tossicità di semi non trattati.",
+          "pdb_contraindications": "Evitare preparati non controllati, in particolare in gravidanza e allattamento.",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "2026-11-25",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 7,
+        "items": [
+          {
+            "id": "998",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "199",
+            "page_end": "201",
+            "locator": "Levant Cotton: activities, medicinal uses, downsides",
+            "claim_summary": "Usi storici e problemi tossicologici del gossipolo, con rischio di dati multi-specie.",
+            "checked_at": "2026-11-20 09:06:33"
+          },
+          {
+            "id": "4603",
+            "source_id": "775",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "p.54",
+            "claim_summary": "Estrazione dell'olio e distinzione delle parti della pianta.",
+            "checked_at": "2026-11-25 14:26:54"
+          },
+          {
+            "id": "4609",
+            "source_id": "6184",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "EFSA Journal 15, 4850",
+            "claim_summary": "Valutazione del gossipolo libero nei semi di cotone destinati ai mangimi dei ruminanti, non una valutazione clinica umana.",
+            "checked_at": "2026-11-25 14:47:38"
+          },
+          {
+            "id": "4610",
+            "source_id": "6186",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Gossypium, NBK500729",
+            "claim_summary": "Informazioni sulla sicurezza del gossipolo e limitate evidenze relative all'allattamento.",
+            "checked_at": "2026-11-25 14:47:55"
+          },
+          {
+            "id": "6542",
+            "source_id": "9062",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Introduction, Hypokalaemia, Reversibility, Conclusions; Int J Androl 21:8–12",
+            "claim_summary": "Rassegna clinico-tossicologica del gossipolo isolato: ipokaliemia, recupero non sempre completo della spermatogenesi e decisione storica HRP di interrompere il sostegno alla ricerca contraccettiva; non valutazione specifica di G. herbaceum.",
+            "checked_at": "2026-11-29 18:50:07"
+          },
+          {
+            "id": "6543",
+            "source_id": "9063",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract indicizzato; Fertil Steril 48:462–465; PMID3305088",
+            "claim_summary": "Studio controllato sull’ipokaliemia associata al gossipolo; strategie sperimentate non impedirono adeguatamente la riduzione del potassio. Non indicazione di trattamento autonomo.",
+            "checked_at": "2026-11-29 18:50:09"
+          },
+          {
+            "id": "6544",
+            "source_id": "9064",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Methods, Results, Summary, Conclusions; Pharmaceuticals 15:144",
+            "claim_summary": "Revisione sistematica di 17 studi oncologici e 759 partecipanti su gossipolo/AT-101, risultati eterogenei e limiti delle associazioni terapeutiche; non prova di efficacia dei preparati vegetali.",
+            "checked_at": "2026-11-29 18:50:11"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 6583,
+      "patch": {
+        "pdb_evidence_level": "laboratory",
+        "pdb_evidence_summary": "Zaccai 2020, revisione e analisi in silico; Lupșor 2025, saggi di laboratorio. Nessuna efficacia clinica dimostrata. La rassegna #6578 e i saggi su campioni autenticati #6580 documentano fitochimica e ricerca sperimentale, non efficacia clinica. Gli idrogel selezionati nello studio del 2025 derivano da altri gigli. Le fonti storiche non convalidano applicazioni su lesioni; mantenuta l'avvertenza di grave tossicità veterinaria per i gatti."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 6583,
+        "type": "pdb_medicine",
+        "title": "Giglio bianco — Usi medicinali storici, saponine e sicurezza",
+        "body_text": "Tradizione medicinaleDuke (2008, pp. 249–250) riporta usi popolari dei bulbi e dei fiori di Lilium candidum in Europa, Libano e Perù, principalmente per disturbi cutanei, contusioni e altri disturbi. Non sono indicazioni terapeutiche convalidate. Le voci attribuite a Lilium brownii, L. lancifolium o L. martagon devono rimanere distinte. La Bibbia non documenta una prescrizione medicinale specifica del giglio bianco.Composti e studi sperimentaliZaccai et al. (2020, Plants 9:959) esaminano saponine steroidee, composti fenolici e altri metaboliti e i loro possibili bersagli biologici mediante analisi informatiche. Duke riporta attività antifungina e un'ipotesi relativa alla gamma-metilenbutirrolattone. Lupșor et al. (2025, Plants 14:1917) confrontano cinque tipi di giglio, tra cui L. candidum (LM), con bulbi autenticati e campioni depositati in erbario. I risultati sono di laboratorio: gli idrogel selezionati nello studio derivano da altri gigli, non dalla specie qui trattata. Non è documentata efficacia clinica dei rimedi tradizionali.SicurezzaNon utilizzare preparazioni casalinghe su ferite, ustioni o altre condizioni cliniche. Sicurezza e interazioni dei concentrati non sono sufficientemente caratterizzate. I veri gigli del genere Lilium sono gravemente tossici per i gatti, anche in seguito a ingestione di polline o acqua del vaso, con possibile insufficienza renale acuta. In caso di esposizione occorre assistenza veterinaria immediata. Evitare la raccolta delle popolazioni spontanee rare.Il giglio nella botanica classicaPlinio (Naturalis historia, XXI, 22–24 e 126–127) descrive gigli bianchi dal fiore svasato, con stami color zafferano, e la propagazione tramite bulbi; ricorda l’olio aromatico lilinum. Distingue anche gigli rossi, associati nella sua testimonianza alla Siria. Questa distinzione antica non consente di identificare automaticamente il giglio rosso con L. chalcedonicum. Dioscoride (De materia medica, III, 102 nell’edizione Wellmann) documenta l’impiego dei fiori del krínon per ghirlande e unguenti, ricordando anche forme purpuree e la produzione aromatica in Siria e Pisidia. Celso (De medicina, V, 27,13 e VI, 18,6) riporta impieghi storici della foglia per ustioni e della radice per infiammazioni locali. Le attribuzioni medicinali antiche non sono evidenze cliniche e non autorizzano applicazioni domestiche su lesioni. I nomi antichi non stabiliscono da soli un taxon moderno.",
+        "body_html_base64": "PGgyPlRyYWRpemlvbmUgbWVkaWNpbmFsZTwvaDI+PHA+RHVrZSAoMjAwOCwgcHAuIDI0OeKAkzI1MCkgcmlwb3J0YSB1c2kgcG9wb2xhcmkgZGVpIGJ1bGJpIGUgZGVpIGZpb3JpIGRpIDxlbT5MaWxpdW0gY2FuZGlkdW08L2VtPiBpbiBFdXJvcGEsIExpYmFubyBlIFBlcsO5LCBwcmluY2lwYWxtZW50ZSBwZXIgZGlzdHVyYmkgY3V0YW5laSwgY29udHVzaW9uaSBlIGFsdHJpIGRpc3R1cmJpLiBOb24gc29ubyBpbmRpY2F6aW9uaSB0ZXJhcGV1dGljaGUgY29udmFsaWRhdGUuIExlIHZvY2kgYXR0cmlidWl0ZSBhIDxlbT5MaWxpdW0gYnJvd25paTwvZW0+LCA8ZW0+TC4gbGFuY2lmb2xpdW08L2VtPiBvIDxlbT5MLiBtYXJ0YWdvbjwvZW0+IGRldm9ubyByaW1hbmVyZSBkaXN0aW50ZS4gTGEgQmliYmlhIG5vbiBkb2N1bWVudGEgdW5hIHByZXNjcml6aW9uZSBtZWRpY2luYWxlIHNwZWNpZmljYSBkZWwgZ2lnbGlvIGJpYW5jby48L3A+PGgyPkNvbXBvc3RpIGUgc3R1ZGkgc3BlcmltZW50YWxpPC9oMj48cD5aYWNjYWkgZXQgYWwuICgyMDIwLCA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMzM5MC9wbGFudHM5MDgwOTU5Ij5QbGFudHMgOTo5NTk8L2E+KSBlc2FtaW5hbm8gc2Fwb25pbmUgc3Rlcm9pZGVlLCBjb21wb3N0aSBmZW5vbGljaSBlIGFsdHJpIG1ldGFib2xpdGkgZSBpIGxvcm8gcG9zc2liaWxpIGJlcnNhZ2xpIGJpb2xvZ2ljaSBtZWRpYW50ZSBhbmFsaXNpIGluZm9ybWF0aWNoZS4gRHVrZSByaXBvcnRhIGF0dGl2aXTDoCBhbnRpZnVuZ2luYSBlIHVuJ2lwb3Rlc2kgcmVsYXRpdmEgYWxsYSBnYW1tYS1tZXRpbGVuYnV0aXJyb2xhdHRvbmUuIEx1cMiZb3IgZXQgYWwuICgyMDI1LCA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMzM5MC9wbGFudHMxNDEzMTkxNyI+UGxhbnRzIDE0OjE5MTc8L2E+KSBjb25mcm9udGFubyBjaW5xdWUgdGlwaSBkaSBnaWdsaW8sIHRyYSBjdWkgPGVtPkwuIGNhbmRpZHVtPC9lbT4gKExNKSwgY29uIGJ1bGJpIGF1dGVudGljYXRpIGUgY2FtcGlvbmkgZGVwb3NpdGF0aSBpbiBlcmJhcmlvLiBJIHJpc3VsdGF0aSBzb25vIGRpIGxhYm9yYXRvcmlvOiBnbGkgaWRyb2dlbCBzZWxlemlvbmF0aSBuZWxsbyBzdHVkaW8gZGVyaXZhbm8gZGEgYWx0cmkgZ2lnbGksIG5vbiBkYWxsYSBzcGVjaWUgcXVpIHRyYXR0YXRhLiBOb24gw6ggZG9jdW1lbnRhdGEgZWZmaWNhY2lhIGNsaW5pY2EgZGVpIHJpbWVkaSB0cmFkaXppb25hbGkuPC9wPjxoMj5TaWN1cmV6emE8L2gyPjxwPk5vbiB1dGlsaXp6YXJlIHByZXBhcmF6aW9uaSBjYXNhbGluZ2hlIHN1IGZlcml0ZSwgdXN0aW9uaSBvIGFsdHJlIGNvbmRpemlvbmkgY2xpbmljaGUuIFNpY3VyZXp6YSBlIGludGVyYXppb25pIGRlaSBjb25jZW50cmF0aSBub24gc29ubyBzdWZmaWNpZW50ZW1lbnRlIGNhcmF0dGVyaXp6YXRlLiBJIHZlcmkgZ2lnbGkgZGVsIGdlbmVyZSA8ZW0+TGlsaXVtPC9lbT4gc29ubyBncmF2ZW1lbnRlIHRvc3NpY2kgcGVyIGkgZ2F0dGksIGFuY2hlIGluIHNlZ3VpdG8gYSBpbmdlc3Rpb25lIGRpIHBvbGxpbmUgbyBhY3F1YSBkZWwgdmFzbywgY29uIHBvc3NpYmlsZSBpbnN1ZmZpY2llbnphIHJlbmFsZSBhY3V0YS4gSW4gY2FzbyBkaSBlc3Bvc2l6aW9uZSBvY2NvcnJlIGFzc2lzdGVuemEgdmV0ZXJpbmFyaWEgaW1tZWRpYXRhLiBFdml0YXJlIGxhIHJhY2NvbHRhIGRlbGxlIHBvcG9sYXppb25pIHNwb250YW5lZSByYXJlLjwvcD48aDI+SWwgZ2lnbGlvIG5lbGxhIGJvdGFuaWNhIGNsYXNzaWNhPC9oMj48cD48YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL2ZvbnRpLWJpYmxpb2dyYWZpY2hlL3BsaW5pby1pbC12ZWNjaGlvLW5hdHVyYWxpcy1oaXN0b3JpYS1jYXBwZXJvLWUtb3J0aWNoZS8iPlBsaW5pbyAoTmF0dXJhbGlzIGhpc3RvcmlhLCBYWEksIDIy4oCTMjQgZSAxMjbigJMxMjcpPC9hPiBkZXNjcml2ZSBnaWdsaSBiaWFuY2hpIGRhbCBmaW9yZSBzdmFzYXRvLCBjb24gc3RhbWkgY29sb3IgemFmZmVyYW5vLCBlIGxhIHByb3BhZ2F6aW9uZSB0cmFtaXRlIGJ1bGJpOyByaWNvcmRhIGzigJlvbGlvIGFyb21hdGljbyA8ZW0+bGlsaW51bTwvZW0+LiBEaXN0aW5ndWUgYW5jaGUgZ2lnbGkgcm9zc2ksIGFzc29jaWF0aSBuZWxsYSBzdWEgdGVzdGltb25pYW56YSBhbGxhIFNpcmlhLiBRdWVzdGEgZGlzdGluemlvbmUgYW50aWNhIG5vbiBjb25zZW50ZSBkaSBpZGVudGlmaWNhcmUgYXV0b21hdGljYW1lbnRlIGlsIGdpZ2xpbyByb3NzbyBjb24gPGVtPkwuIGNoYWxjZWRvbmljdW08L2VtPi4gPGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS9kaW9zY29yaWRlLWRlLW1hdGVyaWEtbWVkaWNhLWxpYnJvLWlpaS1pbC1naWdsaW8vIj5EaW9zY29yaWRlIChEZSBtYXRlcmlhIG1lZGljYSwgSUlJLCAxMDIgbmVsbOKAmWVkaXppb25lIFdlbGxtYW5uKTwvYT4gZG9jdW1lbnRhIGzigJlpbXBpZWdvIGRlaSBmaW9yaSBkZWwgPGVtPmtyw61ub248L2VtPiBwZXIgZ2hpcmxhbmRlIGUgdW5ndWVudGksIHJpY29yZGFuZG8gYW5jaGUgZm9ybWUgcHVycHVyZWUgZSBsYSBwcm9kdXppb25lIGFyb21hdGljYSBpbiBTaXJpYSBlIFBpc2lkaWEuIDxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvZm9udGktYmlibGlvZ3JhZmljaGUvY2Vsc28tZGUtbWVkaWNpbmEtaWktMjkxLW9ydGljYS1lLWNhcHBlcm8vIj5DZWxzbyAoRGUgbWVkaWNpbmEsIFYsIDI3LDEzIGUgVkksIDE4LDYpPC9hPiByaXBvcnRhIGltcGllZ2hpIHN0b3JpY2kgZGVsbGEgZm9nbGlhIHBlciB1c3Rpb25pIGUgZGVsbGEgcmFkaWNlIHBlciBpbmZpYW1tYXppb25pIGxvY2FsaS4gTGUgYXR0cmlidXppb25pIG1lZGljaW5hbGkgYW50aWNoZSBub24gc29ubyBldmlkZW56ZSBjbGluaWNoZSBlIG5vbiBhdXRvcml6emFubyBhcHBsaWNhemlvbmkgZG9tZXN0aWNoZSBzdSBsZXNpb25pLiBJIG5vbWkgYW50aWNoaSBub24gc3RhYmlsaXNjb25vIGRhIHNvbGkgdW4gdGF4b24gbW9kZXJuby48L3A+",
+        "excerpt_text": "Lilium candidum: usi popolari, fitochimica e risultati preclinici; tossicità grave per i gatti.",
+        "status": "publish",
+        "modified_gmt": "2026-11-26 07:32:34",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/giglio-bianco-usi-medicinali-storici-saponine-e-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "1966",
+          "pdb_part": "Bulbi, tepali e polline nelle testimonianze storiche; bulbi negli studi fitochimici.",
+          "pdb_tradition": "Duke 2008 pp.249–250, usi popolari europei, libanesi e peruviani.",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "Attività in vitro, analisi in silico e proprietà tradizionalmente attribuite.",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "laboratory",
+          "pdb_evidence_summary": "Zaccai 2020, revisione e analisi in silico; Lupșor 2025, saggi di laboratorio. Nessuna efficacia clinica dimostrata. La rassegna #6578 e i saggi su campioni autenticati #6580 documentano fitochimica e ricerca sperimentale, non efficacia clinica. Gli idrogel selezionati nello studio del 2025 derivano da altri gigli. Le fonti storiche non convalidano applicazioni su lesioni; mantenuta l'avvertenza di grave tossicità veterinaria per i gatti.",
+          "pdb_compounds": "Saponine steroidee, fenoli e altri metaboliti; gamma-metilenbutirrolattone citato da Duke come ipotesi.",
+          "pdb_side_effects": "Grave tossicità renale nei gatti. Sicurezza umana degli estratti non sufficientemente caratterizzata.",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "2026-11-25",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 7,
+        "items": [
+          {
+            "id": "4897",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "6583",
+            "page_start": "",
+            "page_end": "",
+            "locator": "pp.249–250",
+            "claim_summary": "Usi popolari e attività sperimentali",
+            "checked_at": "2026-11-25 21:35:45"
+          },
+          {
+            "id": "4898",
+            "source_id": "6578",
+            "object_type": "pdb_medicine",
+            "object_id": "6583",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Rassegna 2020",
+            "claim_summary": "Fitochimica e bersagli potenziali",
+            "checked_at": "2026-11-25 21:35:46"
+          },
+          {
+            "id": "4899",
+            "source_id": "6580",
+            "object_type": "pdb_medicine",
+            "object_id": "6583",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Metodi 4.2 e risultati",
+            "claim_summary": "Saggi in vitro su campioni autenticati",
+            "checked_at": "2026-11-25 21:35:48"
+          },
+          {
+            "id": "5010",
+            "source_id": "6725",
+            "object_type": "pdb_medicine",
+            "object_id": "6583",
+            "page_start": "",
+            "page_end": "",
+            "locator": "FDA, danger of true lilies for cats",
+            "claim_summary": "Rischio renale grave nei gatti dopo esposizione anche a polline e acqua del vaso; avvertenza di genere.",
+            "checked_at": "2026-11-25 23:50:36"
+          },
+          {
+            "id": "5056",
+            "source_id": "6730",
+            "object_type": "pdb_medicine",
+            "object_id": "6583",
+            "page_start": "",
+            "page_end": "",
+            "locator": "XXI, 22–24 e 126–127",
+            "claim_summary": "Descrizione dei gigli bianchi e rossi, profumeria, propagazione e usi medicinali storici.",
+            "checked_at": "2026-11-26 08:32:37"
+          },
+          {
+            "id": "5057",
+            "source_id": "6728",
+            "object_type": "pdb_medicine",
+            "object_id": "6583",
+            "page_start": "",
+            "page_end": "",
+            "locator": "V, 27,13; VI, 18,6",
+            "claim_summary": "Foglia e radice del giglio in preparazioni storiche, senza identificazione moderna certa.",
+            "checked_at": "2026-11-26 08:32:39"
+          },
+          {
+            "id": "5058",
+            "source_id": "6775",
+            "object_type": "pdb_medicine",
+            "object_id": "6583",
+            "page_start": "",
+            "page_end": "",
+            "locator": "III, 102 (Wellmann); III, 116, pp. 499–500 (trad. inglese)",
+            "claim_summary": "Ghirlande e preparazioni aromatiche; impieghi storici e limiti dell'identificazione.",
+            "checked_at": "2026-11-26 08:32:40"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 2690,
+      "patch": {
+        "pdb_evidence_level": "traditional",
+        "pdb_evidence_summary": "Westendorf 1998 e Inoue 2009: lesioni e cancerogenicità in ratti esposti a radice o colorante. IARC 2002: Gruppo 3 per radice, non prova di innocuità. FSC Giappone 2004: nessuna ADI stabilita per colorante. Jäger 2006 e Derksen 2021: mutagenicità batterica dipendente da composizione e lavorazione. Nessuna indicazione clinica validata. Livello precedentemente descritto: documentazione etnobotanica; dati tossicologici sperimentali di rilievo; evidenza clinica insufficiente Gli usi etnomedicinali storici #136/#775 non sono indicazioni convalidate. I numerosi studi animali e di mutagenicità riguardano rischi tossicologici di radice, coloranti e composti, non efficacia terapeutica; non promuovere il livello sulla base di cancerogenicità sperimentale. Gruppo 3 IARC per la radice non significa innocuità; nessuna soglia umana inferibile. Non utilizzare preparazioni orali come rimedi."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 2690,
+        "type": "pdb_medicine",
+        "title": "Robbia dei tintori — Usi medicinali storici e sicurezza",
+        "body_text": "Radici di robbia: tintura e medicina tradizionale\nLa robbia dei tintori (Rubia tinctorum L.) è conosciuta soprattutto per le radici e i rizomi che forniscono pigmenti rossi. Le stesse parti furono impiegate in alcune tradizioni medicinali del Mediterraneo, del Vicino Oriente e dell'Asia occidentale. La storia di questi usi, tuttavia, è diversa dalle prove di efficacia e sicurezza richieste alla medicina attuale.\nComposizione: alizarina, purpurina e lucidina\nLe radici contengono antrachinoni e derivati glicosidici. Fra i coloranti principali si riconoscono alizarina e purpurina, ma sono presenti anche altre molecole, tra cui lucidina e suoi precursori. I composti variano in concentrazione a seconda della pianta, dell'età, del momento di raccolta e del trattamento. Non tutte le sostanze presenti nella radice sono quindi innocue soltanto perché provengono da un vegetale tradizionalmente utilizzato come colorante.\nFonti mediche antiche\nZohary (1982, p. 191) ricorda l'uso della robbia, nell'antichità, anche per disturbi come l'ittero, citando Plinio e Dioscoride. Duke (2008, pp. 384–385) documenta ulteriori impieghi tradizionali, fra cui disturbi urinari, calcoli, problemi del ciclo mestruale e usi purgativi. Riporta pratiche locali in Siria, Algeria, Yemen, India e Russia. Alcune tradizioni comprendono effetti sulla gravidanza o sul ciclo mestruale; ciò costituisce un ulteriore motivo di cautela, non un'indicazione terapeutica.\nLe liste storiche di Duke comprendono anche richiami a tumori, infezioni e altre malattie gravi. Queste voci sono testimonianze di attribuzioni tradizionali o di attività sperimentali eterogenee e non dimostrano efficacia clinica contro tali patologie. Né la tintura della lana né il colore rosso della pianta conferiscono proprietà medicinali.\nProve farmacologiche e loro limiti\nIn passato sono state indagate proprietà diuretiche e l'eventuale azione di alcuni derivati dell'alizarina sui calcoli urinari. Le prove disponibili non giustificano l'impiego autonomo della radice come trattamento. La presenza di attività biochimiche osservate in laboratorio o in modelli animali non equivale a beneficio clinico nell'essere umano.\nMutagenicità e rischio tossicologico\nLa monografia dell'International Agency for Research on Cancer (IARC Monographs, volume 82, 2002) presenta i dati tossicologici relativi alla radice di Rubia tinctorum e ad alcuni suoi antrachinoni. La lucidina ha mostrato attività mutagena e genotossica in studi sperimentali e formazione di addotti del DNA in modelli animali. In un esperimento di lunga durata con radice di robbia sono comparsi tumori epatici e renali nei ratti esposti.\nL'IARC ha classificato la radice di robbia nel Gruppo 3, «non classificabile per la cancerogenicità nell'essere umano» per insufficienza di prove specifiche. La dicitura non significa che il preparato sia sicuro: i risultati sperimentali inducono alla prudenza. La stessa monografia colloca 1-idrossiantrachinone, un altro composto studiato, nel Gruppo 2B («possibilmente cancerogeno per l'uomo»). Queste classificazioni riguardano entità differenti e non vanno confuse.\nAvvertenze\nNon è consigliato ingerire radici, polveri, infusi o estratti artigianali di robbia come medicinale. Non esistono in queste fonti una dose orale sicura e un'indicazione terapeutica approvata da trasferire alle preparazioni domestiche. È necessario evitare l'automedicazione, in particolare in gravidanza, durante l'allattamento e nell'infanzia. I materiali destinati alla tintura di tessuti non sono prodotti alimentari né medicinali.\nUso biblico e documentazione storica\nNelle genealogie, Puah/Puvvah è un nome di persona, non una prescrizione o la descrizione di una pianta medicinale. Dafni e Böck (2019, p. 9) classificano Rubia tinctorum tra le piante con testimonianze medicinali dell'antico Egitto ma senza dati sufficienti per attribuirle lo status di pianta medicinale biblica. Le analisi tessili di Timna riguardano invece l'uso tintorio, indipendente dalle affermazioni terapeutiche.\nFonti storiche e valutazione tossicologicaGrilli Caiola, Guarrera e Travaglini (2013, p. 105) richiamano Plinio, Naturalis historia XXIV, §94, e Sereno Sammonico, Liber medicinalis, vv. 1024–1026 (PHI Latin Texts), per le attribuzioni storiche contro l'ittero. Queste testimonianze non dimostrano efficacia terapeutica. Nello studio sui ratti ACI di Westendorf, Pfau e Schulte (1998, pp. 2163–2167, tabb. I–II), l’esposizione prolungata alla radice essiccata e polverizzata era associata a lesioni epatiche e renali. Nella tabella II si osservano adenomi epatocellulari in cinque animali del gruppo a concentrazione maggiore, tre adenomi tubulari renali nello stesso gruppo e un carcinoma renale nel gruppo a concentrazione minore; nessuno di questi tumori nei controlli. Gli autori segnalano addotti del DNA e discutono il contributo della lucidina. La numerosità limitata e le anomalie renali congenite del ceppo riducono la forza statistica dello studio. La valutazione giapponese del 2004 (p. 5) precisa che le incidenze tumorali non erano statisticamente significative. Questi risultati costituiscono un segnale tossicologico sperimentale, non una stima del rischio umano o una soglia di sicurezza. Articolo originale; valutazione FSCJ. IARC (2002, vol. 82, valutazione) riporta evidenza limitata di cancerogenicità negli animali e classificazione della radice nel Gruppo 3: non classificabile per cancerogenicità umana, non innocua. La ricerca tintoria moderna non costituisce una prova di sicurezza per ingestione.Bibliografia\n\nJ. A. Duke, Duke's Handbook of Medicinal Plants of the Bible (2008), «Madder», pp. 384–385.\nM. Zohary, Plants of the Bible (1982), «Dyers Madder», p. 191.\nA. Dafni e B. Böck, «Medicinal plants of the Bible—revisited» (2019), p. 9, DOI.\nIARC, Monographs vol. 82 (2002), «Rubia tinctorum, Morinda officinalis and anthraquinones», genotossicità e dati sperimentali.\nKew, Rubia tinctorum L., identità tassonomica.\nN. Sukenik et al. (2017), analisi dei coloranti tessili di Timna, PLOS ONE 12(6): e0179014.\n\nRobbia dei tintori: botanica e storia dei colori biblici.\nValutazione del colorante alimentareIl rapporto della Food Safety Commission del Giappone (2 luglio 2004, sez. 3 e 6) conclude che per il colorante estratto dalla radice di robbia non era possibile stabilire una dose giornaliera accettabile, sulla base dei dati di genotossicità e cancerogenicità renale nei ratti. La valutazione riguarda il preparato esaminato e non costituisce una stima del rischio oncologico nell’uomo né una valutazione dei tessuti tinti. Rapporto ufficiale.Tossicologia sperimentale e ricerca sui coloranti tessiliInoue e collaboratori (2009, Food and Chemical Toxicology 47:184–191) documentano cancerogenicità renale ed epatica del colorante di robbia nei ratti in uno studio biennale. Il risultato riguarda l’estratto esaminato e non quantifica il rischio oncologico nell’uomo.Jäger e collaboratori (2006, Mutation Research 605:22–29, tab. 4) hanno osservato mutagenicità batterica in alcuni estratti di lana tinta con robbia di due provenienze; gli estratti acquosi e quelli ottenuti con sudore artificiale acido erano negativi nelle condizioni sperimentali, mentre un estratto con sudore alcalino del campione iraniano era positivo. Derksen e collaboratori (2021, Industrial Crops and Products 164:113344) hanno invece ridotto la mutagenicità degli estratti mediante lavorazioni controllate; lucidina e rubiadina erano sotto il limite di rilevabilità negli estratti di saliva e sudore artificiali dei tessuti studiati. I due lavori non sono in contraddizione: composizione e lavorazione influenzano il risultato. Non costituiscono una valutazione clinica del rischio dei tessuti né una dimostrazione di sicurezza per ingestione.Alizarina e rubiadina: confronto tossicologico sperimentaleIn un lavoro distinto dallo studio biennale sul colorante, Inoue et al. (2009, Cancer Science 100:2261–2267, metodi, risultati e discussione) hanno esaminato ratti F344 maschi previamente esposti a cancerogeni iniziatori, seguiti per 23 settimane di trattamento nei gruppi sperimentali. La rubiadina ha aumentato lesioni renali preneoplastiche e neoplastiche; l’alizarina ha mostrato attività più debole nel rene. Nel gruppo a maggiore esposizione alla rubiadina sono aumentati alcuni marcatori proliferativi epatici e le displasie intestinali, ma non significativamente gli adenomi epatici o i tumori intestinali (tabb. 3, 4 e 6). L’analisi istopatologica riguardava i sopravvissuti alla settimana 28 e la sopravvivenza differiva fra gruppi. Questo modello sensibilizzato non permette di stimare il rischio oncologico umano, stabilire soglie di sicurezza o giudicare la sicurezza dei tessuti tinti.Meccanismi sperimentali di danno al DNALa sintesi del rapporto di ricerca giapponese 200837007B (2009) distingue gli effetti osservati nei modelli animali: aumento della frequenza di mutazioni del gene gpt per il colorante, il glucoside della lucidina e la rubiadina; per l’alizarina, incremento del marcatore di danno ossidativo al DNA renale 8-OHdG senza un analogo aumento significativo delle mutazioni gpt. I risultati appartengono allo stesso programma sperimentale di Inoue e collaboratori, non costituiscono una replica indipendente e non quantificano il rischio oncologico umano o quello associato ai tessuti tinti.\nGenotossicità renale: distinzione fra addotti, mutazioni e danno ossidativoIshii et al. (2014) hanno combinato l'analisi delle modificazioni del DNA con saggi di mutazione in ratti gpt delta. I profili di addotti renali del colorante e del lucidin-3-O-primeveroside erano simili; le frequenze di mutazione gpt e Spi− aumentavano significativamente nei gruppi esposti a questi materiali, mentre il marcatore di danno ossidativo 8-OHdG aumentava con colorante e alizarina. Gli autori suggeriscono il contributo del glucoside della lucidina al meccanismo della cancerogenesi renale sperimentale. Ishii et al., 2014.Mitsumoto et al. (2023) hanno studiato ratti gpt delta per 28 giorni. L'imaging mediante spettrometria di massa ha localizzato rubiadina e metaboliti nella striscia esterna della midollare renale esterna (OSOM), associati ad alterazioni dei tubuli prossimali, marcatori di danno al DNA e mutagenesi più marcata nella midollare che nella corticale. Lo spettro mutazionale era coerente con quello precedentemente descritto per il colorante. Mitsumoto et al., 2023. Si tratta di evidenze meccanicistiche animali, non di una dimostrazione di tumori indotti nel periodo di 28 giorni. Gli abstract originali consentono queste conclusioni circoscritte; il testo integrale e i dati grezzi non sono stati verificati. La sovrapposizione di autori e istituzioni con ricerche precedenti non consente di qualificare automaticamente i lavori come repliche indipendenti.Non si può ricavare una stima quantitativa del rischio oncologico nell'uomo, una soglia di sicurezza per preparati orali o un giudizio clinico sui tessuti tinti. La valutazione IARC 2002 della radice nel Gruppo 3 non equivale a innocuità e non va confusa con il Gruppo 2B attribuito all'1-idrossiantrachinone. Non trasferire dati di specie diverse, comprese Rubia peregrina e Rubia cordifolia, alla robbia dei tintori senza documentazione pertinente. Nessuna indicazione terapeutica orale è sostenuta da questi studi; evitare l'automedicazione.",
+        "body_html_base64": "PHNlY3Rpb24gY2xhc3M9ImF0bGFudGUtbWVkaWNpbmEiIGFyaWEtbGFiZWw9IlJ1YmlhIHRpbmN0b3J1bTogc3RvcmlhIG1lZGljaW5hbGUgZGVsbGEgcm9iYmlhIGUgcmlzY2hpIj4KPGgyPlJhZGljaSBkaSByb2JiaWE6IHRpbnR1cmEgZSBtZWRpY2luYSB0cmFkaXppb25hbGU8L2gyPgo8cD5MYSA8c3Ryb25nPnJvYmJpYSBkZWkgdGludG9yaSAoPGVtPlJ1YmlhIHRpbmN0b3J1bTwvZW0+IEwuKTwvc3Ryb25nPiDDqCBjb25vc2NpdXRhIHNvcHJhdHR1dHRvIHBlciBsZSByYWRpY2kgZSBpIHJpem9taSBjaGUgZm9ybmlzY29ubyBwaWdtZW50aSByb3NzaS4gTGUgc3Rlc3NlIHBhcnRpIGZ1cm9ubyBpbXBpZWdhdGUgaW4gYWxjdW5lIHRyYWRpemlvbmkgbWVkaWNpbmFsaSBkZWwgTWVkaXRlcnJhbmVvLCBkZWwgVmljaW5vIE9yaWVudGUgZSBkZWxsJ0FzaWEgb2NjaWRlbnRhbGUuIExhIHN0b3JpYSBkaSBxdWVzdGkgdXNpLCB0dXR0YXZpYSwgw6ggZGl2ZXJzYSBkYWxsZSBwcm92ZSBkaSBlZmZpY2FjaWEgZSBzaWN1cmV6emEgcmljaGllc3RlIGFsbGEgbWVkaWNpbmEgYXR0dWFsZS48L3A+CjxoMj5Db21wb3NpemlvbmU6IGFsaXphcmluYSwgcHVycHVyaW5hIGUgbHVjaWRpbmE8L2gyPgo8cD5MZSByYWRpY2kgY29udGVuZ29ubyA8c3Ryb25nPmFudHJhY2hpbm9uaTwvc3Ryb25nPiBlIGRlcml2YXRpIGdsaWNvc2lkaWNpLiBGcmEgaSBjb2xvcmFudGkgcHJpbmNpcGFsaSBzaSByaWNvbm9zY29ubyA8c3Ryb25nPmFsaXphcmluYTwvc3Ryb25nPiBlIDxzdHJvbmc+cHVycHVyaW5hPC9zdHJvbmc+LCBtYSBzb25vIHByZXNlbnRpIGFuY2hlIGFsdHJlIG1vbGVjb2xlLCB0cmEgY3VpIDxzdHJvbmc+bHVjaWRpbmE8L3N0cm9uZz4gZSBzdW9pIHByZWN1cnNvcmkuIEkgY29tcG9zdGkgdmFyaWFubyBpbiBjb25jZW50cmF6aW9uZSBhIHNlY29uZGEgZGVsbGEgcGlhbnRhLCBkZWxsJ2V0w6AsIGRlbCBtb21lbnRvIGRpIHJhY2NvbHRhIGUgZGVsIHRyYXR0YW1lbnRvLiBOb24gdHV0dGUgbGUgc29zdGFuemUgcHJlc2VudGkgbmVsbGEgcmFkaWNlIHNvbm8gcXVpbmRpIGlubm9jdWUgc29sdGFudG8gcGVyY2jDqSBwcm92ZW5nb25vIGRhIHVuIHZlZ2V0YWxlIHRyYWRpemlvbmFsbWVudGUgdXRpbGl6emF0byBjb21lIGNvbG9yYW50ZS48L3A+CjxoMj5Gb250aSBtZWRpY2hlIGFudGljaGU8L2gyPgo8cD5ab2hhcnkgKDE5ODIsIHAuIDE5MSkgcmljb3JkYSBsJ3VzbyBkZWxsYSByb2JiaWEsIG5lbGwnYW50aWNoaXTDoCwgYW5jaGUgcGVyIGRpc3R1cmJpIGNvbWUgbCdpdHRlcm8sIGNpdGFuZG8gUGxpbmlvIGUgRGlvc2NvcmlkZS4gRHVrZSAoMjAwOCwgcHAuIDM4NOKAkzM4NSkgZG9jdW1lbnRhIHVsdGVyaW9yaSBpbXBpZWdoaSB0cmFkaXppb25hbGksIGZyYSBjdWkgZGlzdHVyYmkgdXJpbmFyaSwgY2FsY29saSwgcHJvYmxlbWkgZGVsIGNpY2xvIG1lc3RydWFsZSBlIHVzaSBwdXJnYXRpdmkuIFJpcG9ydGEgcHJhdGljaGUgbG9jYWxpIGluIFNpcmlhLCBBbGdlcmlhLCBZZW1lbiwgSW5kaWEgZSBSdXNzaWEuIEFsY3VuZSB0cmFkaXppb25pIGNvbXByZW5kb25vIGVmZmV0dGkgc3VsbGEgZ3JhdmlkYW56YSBvIHN1bCBjaWNsbyBtZXN0cnVhbGU7IGNpw7IgY29zdGl0dWlzY2UgdW4gdWx0ZXJpb3JlIG1vdGl2byBkaSBjYXV0ZWxhLCBub24gdW4naW5kaWNhemlvbmUgdGVyYXBldXRpY2EuPC9wPgo8cD5MZSBsaXN0ZSBzdG9yaWNoZSBkaSBEdWtlIGNvbXByZW5kb25vIGFuY2hlIHJpY2hpYW1pIGEgdHVtb3JpLCBpbmZlemlvbmkgZSBhbHRyZSBtYWxhdHRpZSBncmF2aS4gUXVlc3RlIHZvY2kgc29ubyB0ZXN0aW1vbmlhbnplIGRpIGF0dHJpYnV6aW9uaSB0cmFkaXppb25hbGkgbyBkaSBhdHRpdml0w6Agc3BlcmltZW50YWxpIGV0ZXJvZ2VuZWUgZSA8c3Ryb25nPm5vbiBkaW1vc3RyYW5vIGVmZmljYWNpYSBjbGluaWNhIGNvbnRybyB0YWxpIHBhdG9sb2dpZTwvc3Ryb25nPi4gTsOpIGxhIHRpbnR1cmEgZGVsbGEgbGFuYSBuw6kgaWwgY29sb3JlIHJvc3NvIGRlbGxhIHBpYW50YSBjb25mZXJpc2Nvbm8gcHJvcHJpZXTDoCBtZWRpY2luYWxpLjwvcD4KPGgyPlByb3ZlIGZhcm1hY29sb2dpY2hlIGUgbG9ybyBsaW1pdGk8L2gyPgo8cD5JbiBwYXNzYXRvIHNvbm8gc3RhdGUgaW5kYWdhdGUgcHJvcHJpZXTDoCBkaXVyZXRpY2hlIGUgbCdldmVudHVhbGUgYXppb25lIGRpIGFsY3VuaSBkZXJpdmF0aSBkZWxsJ2FsaXphcmluYSBzdWkgY2FsY29saSB1cmluYXJpLiBMZSBwcm92ZSBkaXNwb25pYmlsaSBub24gZ2l1c3RpZmljYW5vIGwnaW1waWVnbyBhdXRvbm9tbyBkZWxsYSByYWRpY2UgY29tZSB0cmF0dGFtZW50by4gTGEgcHJlc2VuemEgZGkgYXR0aXZpdMOgIGJpb2NoaW1pY2hlIG9zc2VydmF0ZSBpbiBsYWJvcmF0b3JpbyBvIGluIG1vZGVsbGkgYW5pbWFsaSBub24gZXF1aXZhbGUgYSBiZW5lZmljaW8gY2xpbmljbyBuZWxsJ2Vzc2VyZSB1bWFuby48L3A+CjxoMj5NdXRhZ2VuaWNpdMOgIGUgcmlzY2hpbyB0b3NzaWNvbG9naWNvPC9oMj4KPHA+TGEgbW9ub2dyYWZpYSBkZWxsJzxzdHJvbmc+SW50ZXJuYXRpb25hbCBBZ2VuY3kgZm9yIFJlc2VhcmNoIG9uIENhbmNlcjwvc3Ryb25nPiAoPGVtPklBUkMgTW9ub2dyYXBoczwvZW0+LCB2b2x1bWUgODIsIDIwMDIpIHByZXNlbnRhIGkgZGF0aSB0b3NzaWNvbG9naWNpIHJlbGF0aXZpIGFsbGEgcmFkaWNlIGRpIDxlbT5SdWJpYSB0aW5jdG9ydW08L2VtPiBlIGFkIGFsY3VuaSBzdW9pIGFudHJhY2hpbm9uaS4gTGEgPHN0cm9uZz5sdWNpZGluYTwvc3Ryb25nPiBoYSBtb3N0cmF0byBhdHRpdml0w6AgPHN0cm9uZz5tdXRhZ2VuYSBlIGdlbm90b3NzaWNhPC9zdHJvbmc+IGluIHN0dWRpIHNwZXJpbWVudGFsaSBlIGZvcm1hemlvbmUgZGkgYWRkb3R0aSBkZWwgRE5BIGluIG1vZGVsbGkgYW5pbWFsaS4gSW4gdW4gZXNwZXJpbWVudG8gZGkgbHVuZ2EgZHVyYXRhIGNvbiByYWRpY2UgZGkgcm9iYmlhIHNvbm8gY29tcGFyc2kgdHVtb3JpIGVwYXRpY2kgZSByZW5hbGkgbmVpIHJhdHRpIGVzcG9zdGkuPC9wPgo8cD5MJ0lBUkMgaGEgY2xhc3NpZmljYXRvIGxhIDxzdHJvbmc+cmFkaWNlIGRpIHJvYmJpYSBuZWwgR3J1cHBvIDM8L3N0cm9uZz4sIMKrbm9uIGNsYXNzaWZpY2FiaWxlIHBlciBsYSBjYW5jZXJvZ2VuaWNpdMOgIG5lbGwnZXNzZXJlIHVtYW5vwrsgcGVyIGluc3VmZmljaWVuemEgZGkgcHJvdmUgc3BlY2lmaWNoZS4gTGEgZGljaXR1cmEgbm9uIHNpZ25pZmljYSBjaGUgaWwgcHJlcGFyYXRvIHNpYSBzaWN1cm86IGkgcmlzdWx0YXRpIHNwZXJpbWVudGFsaSBpbmR1Y29ubyBhbGxhIHBydWRlbnphLiBMYSBzdGVzc2EgbW9ub2dyYWZpYSBjb2xsb2NhIDxzdHJvbmc+MS1pZHJvc3NpYW50cmFjaGlub25lPC9zdHJvbmc+LCB1biBhbHRybyBjb21wb3N0byBzdHVkaWF0bywgbmVsIEdydXBwbyAyQiAowqtwb3NzaWJpbG1lbnRlIGNhbmNlcm9nZW5vIHBlciBsJ3VvbW/CuykuIFF1ZXN0ZSBjbGFzc2lmaWNhemlvbmkgcmlndWFyZGFubyBlbnRpdMOgIGRpZmZlcmVudGkgZSBub24gdmFubm8gY29uZnVzZS48L3A+CjxoMj5BdnZlcnRlbnplPC9oMj4KPHA+PHN0cm9uZz5Ob24gw6ggY29uc2lnbGlhdG8gaW5nZXJpcmUgcmFkaWNpLCBwb2x2ZXJpLCBpbmZ1c2kgbyBlc3RyYXR0aSBhcnRpZ2lhbmFsaSBkaSByb2JiaWEgY29tZSBtZWRpY2luYWxlLjwvc3Ryb25nPiBOb24gZXNpc3Rvbm8gaW4gcXVlc3RlIGZvbnRpIHVuYSBkb3NlIG9yYWxlIHNpY3VyYSBlIHVuJ2luZGljYXppb25lIHRlcmFwZXV0aWNhIGFwcHJvdmF0YSBkYSB0cmFzZmVyaXJlIGFsbGUgcHJlcGFyYXppb25pIGRvbWVzdGljaGUuIMOIIG5lY2Vzc2FyaW8gZXZpdGFyZSBsJ2F1dG9tZWRpY2F6aW9uZSwgaW4gcGFydGljb2xhcmUgaW4gZ3JhdmlkYW56YSwgZHVyYW50ZSBsJ2FsbGF0dGFtZW50byBlIG5lbGwnaW5mYW56aWEuIEkgbWF0ZXJpYWxpIGRlc3RpbmF0aSBhbGxhIHRpbnR1cmEgZGkgdGVzc3V0aSBub24gc29ubyBwcm9kb3R0aSBhbGltZW50YXJpIG7DqSBtZWRpY2luYWxpLjwvcD4KPGgyPlVzbyBiaWJsaWNvIGUgZG9jdW1lbnRhemlvbmUgc3RvcmljYTwvaDI+CjxwPk5lbGxlIGdlbmVhbG9naWUsIDxlbT5QdWFoL1B1dnZhaDwvZW0+IMOoIHVuIDxzdHJvbmc+bm9tZSBkaSBwZXJzb25hPC9zdHJvbmc+LCBub24gdW5hIHByZXNjcml6aW9uZSBvIGxhIGRlc2NyaXppb25lIGRpIHVuYSBwaWFudGEgbWVkaWNpbmFsZS4gRGFmbmkgZSBCw7ZjayAoMjAxOSwgcC4gOSkgY2xhc3NpZmljYW5vIDxlbT5SdWJpYSB0aW5jdG9ydW08L2VtPiB0cmEgbGUgcGlhbnRlIGNvbiB0ZXN0aW1vbmlhbnplIG1lZGljaW5hbGkgZGVsbCdhbnRpY28gRWdpdHRvIG1hIHNlbnphIGRhdGkgc3VmZmljaWVudGkgcGVyIGF0dHJpYnVpcmxlIGxvIHN0YXR1cyBkaSBwaWFudGEgbWVkaWNpbmFsZSBiaWJsaWNhLiBMZSBhbmFsaXNpIHRlc3NpbGkgZGkgVGltbmEgcmlndWFyZGFubyBpbnZlY2UgbCc8c3Ryb25nPnVzbyB0aW50b3Jpbzwvc3Ryb25nPiwgaW5kaXBlbmRlbnRlIGRhbGxlIGFmZmVybWF6aW9uaSB0ZXJhcGV1dGljaGUuPC9wPgo8aDI+Rm9udGkgc3RvcmljaGUgZSB2YWx1dGF6aW9uZSB0b3NzaWNvbG9naWNhPC9oMj48cD5HcmlsbGkgQ2Fpb2xhLCBHdWFycmVyYSBlIFRyYXZhZ2xpbmkgKDIwMTMsIHAuIDEwNSkgcmljaGlhbWFubyBQbGluaW8sIE5hdHVyYWxpcyBoaXN0b3JpYSBYWElWLCDCpzk0LCBlIFNlcmVubyBTYW1tb25pY28sIExpYmVyIG1lZGljaW5hbGlzLCB2di4gMTAyNOKAkzEwMjYgKFBISSBMYXRpbiBUZXh0cyksIHBlciBsZSBhdHRyaWJ1emlvbmkgc3RvcmljaGUgY29udHJvIGwnaXR0ZXJvLiBRdWVzdGUgdGVzdGltb25pYW56ZSBub24gZGltb3N0cmFubyBlZmZpY2FjaWEgdGVyYXBldXRpY2EuIE5lbGxvIHN0dWRpbyBzdWkgcmF0dGkgQUNJIGRpIFdlc3RlbmRvcmYsIFBmYXUgZSBTY2h1bHRlICgxOTk4LCBwcC4gMjE2M+KAkzIxNjcsIHRhYmIuIEnigJNJSSksIGzigJllc3Bvc2l6aW9uZSBwcm9sdW5nYXRhIGFsbGEgcmFkaWNlIGVzc2ljY2F0YSBlIHBvbHZlcml6emF0YSBlcmEgYXNzb2NpYXRhIGEgbGVzaW9uaSBlcGF0aWNoZSBlIHJlbmFsaS4gTmVsbGEgdGFiZWxsYSBJSSBzaSBvc3NlcnZhbm8gYWRlbm9taSBlcGF0b2NlbGx1bGFyaSBpbiBjaW5xdWUgYW5pbWFsaSBkZWwgZ3J1cHBvIGEgY29uY2VudHJhemlvbmUgbWFnZ2lvcmUsIHRyZSBhZGVub21pIHR1YnVsYXJpIHJlbmFsaSBuZWxsbyBzdGVzc28gZ3J1cHBvIGUgdW4gY2FyY2lub21hIHJlbmFsZSBuZWwgZ3J1cHBvIGEgY29uY2VudHJhemlvbmUgbWlub3JlOyBuZXNzdW5vIGRpIHF1ZXN0aSB0dW1vcmkgbmVpIGNvbnRyb2xsaS4gR2xpIGF1dG9yaSBzZWduYWxhbm8gYWRkb3R0aSBkZWwgRE5BIGUgZGlzY3V0b25vIGlsIGNvbnRyaWJ1dG8gZGVsbGEgbHVjaWRpbmEuIExhIG51bWVyb3NpdMOgIGxpbWl0YXRhIGUgbGUgYW5vbWFsaWUgcmVuYWxpIGNvbmdlbml0ZSBkZWwgY2VwcG8gcmlkdWNvbm8gbGEgZm9yemEgc3RhdGlzdGljYSBkZWxsbyBzdHVkaW8uIExhIHZhbHV0YXppb25lIGdpYXBwb25lc2UgZGVsIDIwMDQgKHAuIDUpIHByZWNpc2EgY2hlIGxlIGluY2lkZW56ZSB0dW1vcmFsaSBub24gZXJhbm8gc3RhdGlzdGljYW1lbnRlIHNpZ25pZmljYXRpdmUuIFF1ZXN0aSByaXN1bHRhdGkgY29zdGl0dWlzY29ubyB1biBzZWduYWxlIHRvc3NpY29sb2dpY28gc3BlcmltZW50YWxlLCBub24gdW5hIHN0aW1hIGRlbCByaXNjaGlvIHVtYW5vIG8gdW5hIHNvZ2xpYSBkaSBzaWN1cmV6emEuIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4xMDkzL2NhcmNpbi8xOS4xMi4yMTYzIj5BcnRpY29sbyBvcmlnaW5hbGU8L2E+OyA8YSBocmVmPSJodHRwczovL3d3dy5mc2MuZ28uanAvaHlvdWthL2h5L2h5LW1hZGRlcmNvbG9yLWh5b3VrYS10cmFuc2xhdGlvbi5wZGYiPnZhbHV0YXppb25lIEZTQ0o8L2E+LiBJQVJDICgyMDAyLCB2b2wuIDgyLCA8YSBocmVmPSJodHRwczovL2luY2hlbS5vcmcvZG9jdW1lbnRzL2lhcmMvdm9sODIvODItMDIuaHRtbCI+dmFsdXRhemlvbmU8L2E+KSByaXBvcnRhIGV2aWRlbnphIGxpbWl0YXRhIGRpIGNhbmNlcm9nZW5pY2l0w6AgbmVnbGkgYW5pbWFsaSBlIGNsYXNzaWZpY2F6aW9uZSBkZWxsYSByYWRpY2UgbmVsIEdydXBwbyAzOiBub24gY2xhc3NpZmljYWJpbGUgcGVyIGNhbmNlcm9nZW5pY2l0w6AgdW1hbmEsIG5vbiBpbm5vY3VhLiBMYSByaWNlcmNhIHRpbnRvcmlhIG1vZGVybmEgbm9uIGNvc3RpdHVpc2NlIHVuYSBwcm92YSBkaSBzaWN1cmV6emEgcGVyIGluZ2VzdGlvbmUuPC9wPjxoMj5CaWJsaW9ncmFmaWE8L2gyPgo8dWw+CjxsaT5KLiBBLiBEdWtlLCA8ZW0+RHVrZSdzIEhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDIwMDgpLCDCq01hZGRlcsK7LCBwcC4gMzg04oCTMzg1LjwvbGk+CjxsaT5NLiBab2hhcnksIDxlbT5QbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDE5ODIpLCDCq0R5ZXJzIE1hZGRlcsK7LCBwLiAxOTEuPC9saT4KPGxpPkEuIERhZm5pIGUgQi4gQsO2Y2ssIMKrTWVkaWNpbmFsIHBsYW50cyBvZiB0aGUgQmlibGXigJRyZXZpc2l0ZWTCuyAoMjAxOSksIHAuIDksIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4xMTg2L3MxMzAwMi0wMTktMDMzOC04Ij5ET0k8L2E+LjwvbGk+CjxsaT48YSBocmVmPSJodHRwczovL3d3dy5uY2JpLm5sbS5uaWguZ292L2Jvb2tzL05CSzMyNjYxMy8iPklBUkMsIDxlbT5Nb25vZ3JhcGhzPC9lbT4gdm9sLiA4MiAoMjAwMiksIMKrUnViaWEgdGluY3RvcnVtLCBNb3JpbmRhIG9mZmljaW5hbGlzIGFuZCBhbnRocmFxdWlub25lc8K7PC9hPiwgZ2Vub3Rvc3NpY2l0w6AgZSBkYXRpIHNwZXJpbWVudGFsaS48L2xpPgo8bGk+PGEgaHJlZj0iaHR0cHM6Ly9wb3dvLnNjaWVuY2Uua2V3Lm9yZy90YXhvbi91cm46bHNpZDppcG5pLm9yZzpuYW1lczo3NjUzNjktMSI+S2V3LCA8ZW0+UnViaWEgdGluY3RvcnVtPC9lbT4gTC48L2E+LCBpZGVudGl0w6AgdGFzc29ub21pY2EuPC9saT4KPGxpPk4uIFN1a2VuaWsgZXQgYWwuICgyMDE3KSwgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEzNzEvam91cm5hbC5wb25lLjAxNzkwMTQiPmFuYWxpc2kgZGVpIGNvbG9yYW50aSB0ZXNzaWxpIGRpIFRpbW5hPC9hPiwgPGVtPlBMT1MgT05FPC9lbT4gMTIoNik6IGUwMTc5MDE0LjwvbGk+CjwvdWw+CjxwPjxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvcGlhbnRlL3JvYmJpYS1ydWJpYS10aW5jdG9ydW0tY29sb3JpLWJpYmJpYS8iPlJvYmJpYSBkZWkgdGludG9yaTogYm90YW5pY2EgZSBzdG9yaWEgZGVpIGNvbG9yaSBiaWJsaWNpPC9hPi48L3A+Cjwvc2VjdGlvbj48aDI+VmFsdXRhemlvbmUgZGVsIGNvbG9yYW50ZSBhbGltZW50YXJlPC9oMj48cD5JbCByYXBwb3J0byBkZWxsYSBGb29kIFNhZmV0eSBDb21taXNzaW9uIGRlbCBHaWFwcG9uZSAoMiBsdWdsaW8gMjAwNCwgc2V6LiAzIGUgNikgY29uY2x1ZGUgY2hlIHBlciBpbCBjb2xvcmFudGUgZXN0cmF0dG8gZGFsbGEgcmFkaWNlIGRpIHJvYmJpYSBub24gZXJhIHBvc3NpYmlsZSBzdGFiaWxpcmUgdW5hIGRvc2UgZ2lvcm5hbGllcmEgYWNjZXR0YWJpbGUsIHN1bGxhIGJhc2UgZGVpIGRhdGkgZGkgZ2Vub3Rvc3NpY2l0w6AgZSBjYW5jZXJvZ2VuaWNpdMOgIHJlbmFsZSBuZWkgcmF0dGkuIExhIHZhbHV0YXppb25lIHJpZ3VhcmRhIGlsIHByZXBhcmF0byBlc2FtaW5hdG8gZSBub24gY29zdGl0dWlzY2UgdW5hIHN0aW1hIGRlbCByaXNjaGlvIG9uY29sb2dpY28gbmVsbOKAmXVvbW8gbsOpIHVuYSB2YWx1dGF6aW9uZSBkZWkgdGVzc3V0aSB0aW50aS4gPGEgaHJlZj0iaHR0cHM6Ly93d3cuZnNjLmdvLmpwL2h5b3VrYS9oeS9oeS1tYWRkZXJjb2xvci1oeW91a2EtdHJhbnNsYXRpb24ucGRmIj5SYXBwb3J0byB1ZmZpY2lhbGU8L2E+LjwvcD48aDI+VG9zc2ljb2xvZ2lhIHNwZXJpbWVudGFsZSBlIHJpY2VyY2Egc3VpIGNvbG9yYW50aSB0ZXNzaWxpPC9oMj48cD5Jbm91ZSBlIGNvbGxhYm9yYXRvcmkgKDIwMDksIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4xMDE2L2ouZmN0LjIwMDguMTAuMDMxIj5Gb29kIGFuZCBDaGVtaWNhbCBUb3hpY29sb2d5IDQ3OjE4NOKAkzE5MTwvYT4pIGRvY3VtZW50YW5vIGNhbmNlcm9nZW5pY2l0w6AgcmVuYWxlIGVkIGVwYXRpY2EgZGVsIGNvbG9yYW50ZSBkaSByb2JiaWEgbmVpIHJhdHRpIGluIHVubyBzdHVkaW8gYmllbm5hbGUuIElsIHJpc3VsdGF0byByaWd1YXJkYSBs4oCZZXN0cmF0dG8gZXNhbWluYXRvIGUgbm9uIHF1YW50aWZpY2EgaWwgcmlzY2hpbyBvbmNvbG9naWNvIG5lbGzigJl1b21vLjwvcD48cD5Kw6RnZXIgZSBjb2xsYWJvcmF0b3JpICgyMDA2LCA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTAxNi9qLm1yZ2VudG94LjIwMDYuMDEuMDA3Ij5NdXRhdGlvbiBSZXNlYXJjaCA2MDU6MjLigJMyOTwvYT4sIHRhYi4gNCkgaGFubm8gb3NzZXJ2YXRvIG11dGFnZW5pY2l0w6AgYmF0dGVyaWNhIGluIGFsY3VuaSBlc3RyYXR0aSBkaSBsYW5hIHRpbnRhIGNvbiByb2JiaWEgZGkgZHVlIHByb3ZlbmllbnplOyBnbGkgZXN0cmF0dGkgYWNxdW9zaSBlIHF1ZWxsaSBvdHRlbnV0aSBjb24gc3Vkb3JlIGFydGlmaWNpYWxlIGFjaWRvIGVyYW5vIG5lZ2F0aXZpIG5lbGxlIGNvbmRpemlvbmkgc3BlcmltZW50YWxpLCBtZW50cmUgdW4gZXN0cmF0dG8gY29uIHN1ZG9yZSBhbGNhbGlubyBkZWwgY2FtcGlvbmUgaXJhbmlhbm8gZXJhIHBvc2l0aXZvLiBEZXJrc2VuIGUgY29sbGFib3JhdG9yaSAoMjAyMSwgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEwMTYvai5pbmRjcm9wLjIwMjEuMTEzMzQ0Ij5JbmR1c3RyaWFsIENyb3BzIGFuZCBQcm9kdWN0cyAxNjQ6MTEzMzQ0PC9hPikgaGFubm8gaW52ZWNlIHJpZG90dG8gbGEgbXV0YWdlbmljaXTDoCBkZWdsaSBlc3RyYXR0aSBtZWRpYW50ZSBsYXZvcmF6aW9uaSBjb250cm9sbGF0ZTsgbHVjaWRpbmEgZSBydWJpYWRpbmEgZXJhbm8gc290dG8gaWwgbGltaXRlIGRpIHJpbGV2YWJpbGl0w6AgbmVnbGkgZXN0cmF0dGkgZGkgc2FsaXZhIGUgc3Vkb3JlIGFydGlmaWNpYWxpIGRlaSB0ZXNzdXRpIHN0dWRpYXRpLiBJIGR1ZSBsYXZvcmkgbm9uIHNvbm8gaW4gY29udHJhZGRpemlvbmU6IGNvbXBvc2l6aW9uZSBlIGxhdm9yYXppb25lIGluZmx1ZW56YW5vIGlsIHJpc3VsdGF0by4gTm9uIGNvc3RpdHVpc2Nvbm8gdW5hIHZhbHV0YXppb25lIGNsaW5pY2EgZGVsIHJpc2NoaW8gZGVpIHRlc3N1dGkgbsOpIHVuYSBkaW1vc3RyYXppb25lIGRpIHNpY3VyZXp6YSBwZXIgaW5nZXN0aW9uZS48L3A+PGgyPkFsaXphcmluYSBlIHJ1YmlhZGluYTogY29uZnJvbnRvIHRvc3NpY29sb2dpY28gc3BlcmltZW50YWxlPC9oMj48cD5JbiB1biBsYXZvcm8gZGlzdGludG8gZGFsbG8gc3R1ZGlvIGJpZW5uYWxlIHN1bCBjb2xvcmFudGUsIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4xMTExL2ouMTM0OS03MDA2LjIwMDkuMDEzNDIueCI+SW5vdWUgZXQgYWwuICgyMDA5LCBDYW5jZXIgU2NpZW5jZSAxMDA6MjI2MeKAkzIyNjcsIG1ldG9kaSwgcmlzdWx0YXRpIGUgZGlzY3Vzc2lvbmUpPC9hPiBoYW5ubyBlc2FtaW5hdG8gcmF0dGkgRjM0NCBtYXNjaGkgcHJldmlhbWVudGUgZXNwb3N0aSBhIGNhbmNlcm9nZW5pIGluaXppYXRvcmksIHNlZ3VpdGkgcGVyIDIzIHNldHRpbWFuZSBkaSB0cmF0dGFtZW50byBuZWkgZ3J1cHBpIHNwZXJpbWVudGFsaS4gTGEgcnViaWFkaW5hIGhhIGF1bWVudGF0byBsZXNpb25pIHJlbmFsaSBwcmVuZW9wbGFzdGljaGUgZSBuZW9wbGFzdGljaGU7IGzigJlhbGl6YXJpbmEgaGEgbW9zdHJhdG8gYXR0aXZpdMOgIHBpw7kgZGVib2xlIG5lbCByZW5lLiBOZWwgZ3J1cHBvIGEgbWFnZ2lvcmUgZXNwb3NpemlvbmUgYWxsYSBydWJpYWRpbmEgc29ubyBhdW1lbnRhdGkgYWxjdW5pIG1hcmNhdG9yaSBwcm9saWZlcmF0aXZpIGVwYXRpY2kgZSBsZSBkaXNwbGFzaWUgaW50ZXN0aW5hbGksIG1hIG5vbiBzaWduaWZpY2F0aXZhbWVudGUgZ2xpIGFkZW5vbWkgZXBhdGljaSBvIGkgdHVtb3JpIGludGVzdGluYWxpICh0YWJiLiAzLCA0IGUgNikuIEzigJlhbmFsaXNpIGlzdG9wYXRvbG9naWNhIHJpZ3VhcmRhdmEgaSBzb3ByYXZ2aXNzdXRpIGFsbGEgc2V0dGltYW5hIDI4IGUgbGEgc29wcmF2dml2ZW56YSBkaWZmZXJpdmEgZnJhIGdydXBwaS4gUXVlc3RvIG1vZGVsbG8gc2Vuc2liaWxpenphdG8gbm9uIHBlcm1ldHRlIGRpIHN0aW1hcmUgaWwgcmlzY2hpbyBvbmNvbG9naWNvIHVtYW5vLCBzdGFiaWxpcmUgc29nbGllIGRpIHNpY3VyZXp6YSBvIGdpdWRpY2FyZSBsYSBzaWN1cmV6emEgZGVpIHRlc3N1dGkgdGludGkuPC9wPjxoMj5NZWNjYW5pc21pIHNwZXJpbWVudGFsaSBkaSBkYW5ubyBhbCBETkE8L2gyPjxwPkxhIHNpbnRlc2kgZGVsIDxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvZm9udGktYmlibGlvZ3JhZmljaGUvbmlzaGlrYXdhLTIwMDktcmFwcG9ydG8tdG9zc2ljb2xvZ2lhLWNvbG9yYW50ZS1yb2JiaWEvIj5yYXBwb3J0byBkaSByaWNlcmNhIGdpYXBwb25lc2UgMjAwODM3MDA3QiAoMjAwOSk8L2E+IGRpc3Rpbmd1ZSBnbGkgZWZmZXR0aSBvc3NlcnZhdGkgbmVpIG1vZGVsbGkgYW5pbWFsaTogYXVtZW50byBkZWxsYSBmcmVxdWVuemEgZGkgbXV0YXppb25pIGRlbCBnZW5lIDxlbT5ncHQ8L2VtPiBwZXIgaWwgY29sb3JhbnRlLCBpbCBnbHVjb3NpZGUgZGVsbGEgbHVjaWRpbmEgZSBsYSBydWJpYWRpbmE7IHBlciBs4oCZYWxpemFyaW5hLCBpbmNyZW1lbnRvIGRlbCBtYXJjYXRvcmUgZGkgZGFubm8gb3NzaWRhdGl2byBhbCBETkEgcmVuYWxlIDgtT0hkRyBzZW56YSB1biBhbmFsb2dvIGF1bWVudG8gc2lnbmlmaWNhdGl2byBkZWxsZSBtdXRhemlvbmkgPGVtPmdwdDwvZW0+LiBJIHJpc3VsdGF0aSBhcHBhcnRlbmdvbm8gYWxsbyBzdGVzc28gcHJvZ3JhbW1hIHNwZXJpbWVudGFsZSBkaSBJbm91ZSBlIGNvbGxhYm9yYXRvcmksIG5vbiBjb3N0aXR1aXNjb25vIHVuYSByZXBsaWNhIGluZGlwZW5kZW50ZSBlIG5vbiBxdWFudGlmaWNhbm8gaWwgcmlzY2hpbyBvbmNvbG9naWNvIHVtYW5vIG8gcXVlbGxvIGFzc29jaWF0byBhaSB0ZXNzdXRpIHRpbnRpLjwvcD4KPGgyPkdlbm90b3NzaWNpdMOgIHJlbmFsZTogZGlzdGluemlvbmUgZnJhIGFkZG90dGksIG11dGF6aW9uaSBlIGRhbm5vIG9zc2lkYXRpdm88L2gyPjxwPklzaGlpIGV0IGFsLiAoMjAxNCkgaGFubm8gY29tYmluYXRvIGwnYW5hbGlzaSBkZWxsZSBtb2RpZmljYXppb25pIGRlbCBETkEgY29uIHNhZ2dpIGRpIG11dGF6aW9uZSBpbiByYXR0aSBncHQgZGVsdGEuIEkgcHJvZmlsaSBkaSBhZGRvdHRpIHJlbmFsaSBkZWwgY29sb3JhbnRlIGUgZGVsIGx1Y2lkaW4tMy1PLXByaW1ldmVyb3NpZGUgZXJhbm8gc2ltaWxpOyBsZSBmcmVxdWVuemUgZGkgbXV0YXppb25lIGdwdCBlIFNwaeKIkiBhdW1lbnRhdmFubyBzaWduaWZpY2F0aXZhbWVudGUgbmVpIGdydXBwaSBlc3Bvc3RpIGEgcXVlc3RpIG1hdGVyaWFsaSwgbWVudHJlIGlsIG1hcmNhdG9yZSBkaSBkYW5ubyBvc3NpZGF0aXZvIDgtT0hkRyBhdW1lbnRhdmEgY29uIGNvbG9yYW50ZSBlIGFsaXphcmluYS4gR2xpIGF1dG9yaSBzdWdnZXJpc2Nvbm8gaWwgY29udHJpYnV0byBkZWwgZ2x1Y29zaWRlIGRlbGxhIGx1Y2lkaW5hIGFsIG1lY2NhbmlzbW8gZGVsbGEgY2FuY2Vyb2dlbmVzaSByZW5hbGUgc3BlcmltZW50YWxlLiA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTAwNy9zMDAyMTYtMDE0LTc2MjEtMiI+SXNoaWkgZXQgYWwuLCAyMDE0PC9hPi48L3A+PHA+TWl0c3Vtb3RvIGV0IGFsLiAoMjAyMykgaGFubm8gc3R1ZGlhdG8gcmF0dGkgZ3B0IGRlbHRhIHBlciAyOCBnaW9ybmkuIEwnaW1hZ2luZyBtZWRpYW50ZSBzcGV0dHJvbWV0cmlhIGRpIG1hc3NhIGhhIGxvY2FsaXp6YXRvIHJ1YmlhZGluYSBlIG1ldGFib2xpdGkgbmVsbGEgc3RyaXNjaWEgZXN0ZXJuYSBkZWxsYSBtaWRvbGxhcmUgcmVuYWxlIGVzdGVybmEgKE9TT00pLCBhc3NvY2lhdGkgYWQgYWx0ZXJhemlvbmkgZGVpIHR1YnVsaSBwcm9zc2ltYWxpLCBtYXJjYXRvcmkgZGkgZGFubm8gYWwgRE5BIGUgbXV0YWdlbmVzaSBwacO5IG1hcmNhdGEgbmVsbGEgbWlkb2xsYXJlIGNoZSBuZWxsYSBjb3J0aWNhbGUuIExvIHNwZXR0cm8gbXV0YXppb25hbGUgZXJhIGNvZXJlbnRlIGNvbiBxdWVsbG8gcHJlY2VkZW50ZW1lbnRlIGRlc2NyaXR0byBwZXIgaWwgY29sb3JhbnRlLiA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTAwNy9zMDAyMDQtMDIzLTAzNjEwLTQiPk1pdHN1bW90byBldCBhbC4sIDIwMjM8L2E+LiBTaSB0cmF0dGEgZGkgZXZpZGVuemUgbWVjY2FuaWNpc3RpY2hlIGFuaW1hbGksIG5vbiBkaSB1bmEgZGltb3N0cmF6aW9uZSBkaSB0dW1vcmkgaW5kb3R0aSBuZWwgcGVyaW9kbyBkaSAyOCBnaW9ybmkuIEdsaSBhYnN0cmFjdCBvcmlnaW5hbGkgY29uc2VudG9ubyBxdWVzdGUgY29uY2x1c2lvbmkgY2lyY29zY3JpdHRlOyBpbCB0ZXN0byBpbnRlZ3JhbGUgZSBpIGRhdGkgZ3JlenppIG5vbiBzb25vIHN0YXRpIHZlcmlmaWNhdGkuIExhIHNvdnJhcHBvc2l6aW9uZSBkaSBhdXRvcmkgZSBpc3RpdHV6aW9uaSBjb24gcmljZXJjaGUgcHJlY2VkZW50aSBub24gY29uc2VudGUgZGkgcXVhbGlmaWNhcmUgYXV0b21hdGljYW1lbnRlIGkgbGF2b3JpIGNvbWUgcmVwbGljaGUgaW5kaXBlbmRlbnRpLjwvcD48cD5Ob24gc2kgcHXDsiByaWNhdmFyZSB1bmEgc3RpbWEgcXVhbnRpdGF0aXZhIGRlbCByaXNjaGlvIG9uY29sb2dpY28gbmVsbCd1b21vLCB1bmEgc29nbGlhIGRpIHNpY3VyZXp6YSBwZXIgcHJlcGFyYXRpIG9yYWxpIG8gdW4gZ2l1ZGl6aW8gY2xpbmljbyBzdWkgdGVzc3V0aSB0aW50aS4gTGEgdmFsdXRhemlvbmUgSUFSQyAyMDAyIGRlbGxhIHJhZGljZSBuZWwgR3J1cHBvIDMgbm9uIGVxdWl2YWxlIGEgaW5ub2N1aXTDoCBlIG5vbiB2YSBjb25mdXNhIGNvbiBpbCBHcnVwcG8gMkIgYXR0cmlidWl0byBhbGwnMS1pZHJvc3NpYW50cmFjaGlub25lLiBOb24gdHJhc2ZlcmlyZSBkYXRpIGRpIHNwZWNpZSBkaXZlcnNlLCBjb21wcmVzZSBSdWJpYSBwZXJlZ3JpbmEgZSBSdWJpYSBjb3JkaWZvbGlhLCBhbGxhIHJvYmJpYSBkZWkgdGludG9yaSBzZW56YSBkb2N1bWVudGF6aW9uZSBwZXJ0aW5lbnRlLiBOZXNzdW5hIGluZGljYXppb25lIHRlcmFwZXV0aWNhIG9yYWxlIMOoIHNvc3RlbnV0YSBkYSBxdWVzdGkgc3R1ZGk7IGV2aXRhcmUgbCdhdXRvbWVkaWNhemlvbmUuPC9wPg==",
+        "excerpt_text": "Radici di Robbia: tradizioni antiche e rischi tossicologici degli antrachinoni, secondo Duke, IARC e studi scientifici.",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 17:36:29",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/robbia-rubia-tinctorum-usi-medicinali-rischi/",
+        "meta": {
+          "pdb_plant_id": "2689",
+          "pdb_part": "Radici e rizomi, ricchi di antrachinoni; non destinati all'automedicazione.",
+          "pdb_tradition": "Usi storici del colorante e impieghi medici per ittero, calcoli urinari, disturbi mestruali, purgativi e diuretici; fonte Plinio/Dioscoride tramite Zohary, Duke repertorio 2008.",
+          "pdb_preparation_historical": "Fonti antiche documentano preparati di radice, ma non ne dimostrano la sicurezza.",
+          "pdb_historical_claim": "Zohary1982 p191 Plinio e Dioscoride; Duke2008 pp384-385 su Algeria, Siria, Yemen, India, Russia, ampio repertorio medico storico non prove cliniche.",
+          "pdb_reported_activity": "Antrachinoni alizarina, purpurina, lucidina; attività sperimentali varie, lucidina mutagena genotossica; in ratti radice associata tumori fegato e rene. Non uso terapeutico dimostrato nell'essere umano.",
+          "pdb_reported_indication": "Nessuna indicazione clinica approvata ricavabile da queste fonti. Non attribuire benefici per tumori, calcoli, infezioni o ipertensione da sola tradizione.",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Westendorf 1998 e Inoue 2009: lesioni e cancerogenicità in ratti esposti a radice o colorante. IARC 2002: Gruppo 3 per radice, non prova di innocuità. FSC Giappone 2004: nessuna ADI stabilita per colorante. Jäger 2006 e Derksen 2021: mutagenicità batterica dipendente da composizione e lavorazione. Nessuna indicazione clinica validata. Livello precedentemente descritto: documentazione etnobotanica; dati tossicologici sperimentali di rilievo; evidenza clinica insufficiente Gli usi etnomedicinali storici #136/#775 non sono indicazioni convalidate. I numerosi studi animali e di mutagenicità riguardano rischi tossicologici di radice, coloranti e composti, non efficacia terapeutica; non promuovere il livello sulla base di cancerogenicità sperimentale. Gruppo 3 IARC per la radice non significa innocuità; nessuna soglia umana inferibile. Non utilizzare preparazioni orali come rimedi.",
+          "pdb_compounds": "Alizarina, purpurina, pseudopurpurina, lucidina, rubiadina, derivati glicosidici tra cui acido ruberitrico; composti e concentrazioni variano.",
+          "pdb_side_effects": "Genotossicità/mutagenicità sperimentali lucidina; ratti tumori epatici/renali con radice in esposizione cronica; rischi non escludibili nell'uomo.",
+          "pdb_contraindications": "Evitare impiego orale non supervisionato della radice e suoi estratti, soprattutto gravidanza, allattamento, bambini.",
+          "pdb_interactions": "Interazioni cliniche non caratterizzate in modo sufficiente da queste fonti; impossibile raccomandare co-somministrazione con farmaci.",
+          "pdb_last_science_review": "2026-11-26",
+          "pdb_editorial_status": "revisionata_e_pubblicata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 17,
+        "items": [
+          {
+            "id": "1811",
+            "source_id": "2686",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "IARC 2002 Monograph82, carcinogenic evaluation",
+            "claim_summary": "Lucidin genotoxicity, rat chronic tumor data, madder root Group3 not classifiable (not safe), 1-hydroxyanthraquinone Group2B.",
+            "checked_at": "2026-11-22 08:39:12"
+          },
+          {
+            "id": "1812",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Duke2008 Madder pp384-385",
+            "claim_summary": "Traditional uses including stone urinary, menstruation, jaundice, purgative; not validated; Duke explicitly Do not take.",
+            "checked_at": "2026-11-22 08:39:14"
+          },
+          {
+            "id": "1813",
+            "source_id": "1554",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Zohary1982 p191",
+            "claim_summary": "Historical Pliny Dioscorides root medicinal jaundice, postbiblical tradition.",
+            "checked_at": "2026-11-22 08:39:15"
+          },
+          {
+            "id": "1814",
+            "source_id": "2069",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Dafni Böck2019 page9",
+            "claim_summary": "Ancient Egypt evidence insufficient Biblical medicinal plant classification.",
+            "checked_at": "2026-11-22 08:39:17"
+          },
+          {
+            "id": "1815",
+            "source_id": "2683",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO Rubia tinctorum 765369-1",
+            "claim_summary": "Correct taxon for toxicology; not Rubia cordifolia or other related species.",
+            "checked_at": "2026-11-22 08:39:19"
+          },
+          {
+            "id": "5482",
+            "source_id": "775",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "p.105",
+            "claim_summary": "Impieghi storici riportati, non indicazioni cliniche.",
+            "checked_at": "2026-11-26 15:22:42"
+          },
+          {
+            "id": "5483",
+            "source_id": "7254",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "2163",
+            "page_end": "2167",
+            "locator": "Westendorf et al. 1998, metodi, risultati e discussione, pp. 2163–2167, tabb. I–II",
+            "claim_summary": "Studio cronico su radice essiccata in ratti ACI: lesioni epatiche e renali, tumori nei trattati e addotti del DNA. Numerosità limitata e anomalie renali congenite; incidenze tumorali non significative secondo FSCJ 2004. Nessuna quantificazione del rischio umano.",
+            "checked_at": "2026-11-26 21:37:00"
+          },
+          {
+            "id": "5484",
+            "source_id": "6730",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "NH XXIV §94",
+            "claim_summary": "Attribuzioni mediche antiche, non validate.",
+            "checked_at": "2026-11-26 15:22:45"
+          },
+          {
+            "id": "5486",
+            "source_id": "7257",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PHI, cap. LVII, vv. 1024–1026 (rubia al v. 1026)",
+            "claim_summary": "Attribuzione medica antica contro l’ittero, senza prova di efficacia o identificazione linneana certa.",
+            "checked_at": "2026-11-27 02:08:21"
+          },
+          {
+            "id": "5594",
+            "source_id": "7413",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "3",
+            "page_end": "6",
+            "locator": "Sez. 3 e 6, pp. 3–6",
+            "claim_summary": "Valutazione tossicologica del colorante di robbia: genotossicità e cancerogenicità renale sperimentale; impossibilità di stabilire una dose giornaliera accettabile.",
+            "checked_at": "2026-11-26 19:20:28"
+          },
+          {
+            "id": "5596",
+            "source_id": "7418",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract ed estratti dell’editore; pp. 184–191",
+            "claim_summary": "Cancerogenicità renale ed epatica del colorante in un bioassay biennale nei ratti; non stima del rischio umano.",
+            "checked_at": "2026-11-26 19:23:00"
+          },
+          {
+            "id": "5598",
+            "source_id": "7420",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Sez. 2–4, tab. 4, fig. 3; pp. 22–29",
+            "claim_summary": "Mutagenicità di alcuni estratti da lana tinta; dipendenza dal campione e dalle condizioni di estrazione; nessuna stima clinica.",
+            "checked_at": "2026-11-26 19:23:08"
+          },
+          {
+            "id": "5600",
+            "source_id": "7422",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Sez. 3–4, tab. 2; studio HPLC e Ames",
+            "claim_summary": "Riduzione sperimentale della mutagenicità mediante lavorazione e frazionamento; risultati specifici delle condizioni e dei saggi.",
+            "checked_at": "2026-11-26 19:23:16"
+          },
+          {
+            "id": "5637",
+            "source_id": "7543",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Inoue 2009, metodi, risultati, tabb.3,4,6",
+            "claim_summary": "Modello F344 previamente esposto a iniziatori: rubiadina maggiore attività renale, alizarina più debole. Non stima del rischio umano.",
+            "checked_at": "2026-11-27 01:29:14"
+          },
+          {
+            "id": "5667",
+            "source_id": "7621",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Rapporto 200837007B, sintesi, risultati e conclusioni",
+            "claim_summary": "Mutazioni gpt aumentate nel modello animale per colorante, glucoside della lucidina e rubiadina; alizarina con segnale di danno ossidativo. Stesso programma di ricerca, non replica indipendente né rischio umano quantificato.",
+            "checked_at": "2026-11-27 02:11:00"
+          },
+          {
+            "id": "6535",
+            "source_id": "9056",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract; PMID24493334; Anal Bioanal Chem 406:2467–2475",
+            "claim_summary": "Profili di addotti del DNA renale simili per colorante di robbia e lucidin-3-O-primeveroside; incremento di mutazioni gpt e Spi−; danno ossidativo distinto. Evidenza animale, non stima del rischio umano.",
+            "checked_at": "2026-11-29 18:35:43"
+          },
+          {
+            "id": "6536",
+            "source_id": "9057",
+            "object_type": "pdb_medicine",
+            "object_id": "2690",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract; PMID37794257; Arch Toxicol 97:3273–3283",
+            "claim_summary": "Modello animale di 28 giorni: localizzazione di rubiadina e metaboliti nella midollare renale esterna, alterazioni tubulari e mutagenesi sito-specifica. Non prova di tumori nel periodo sperimentale né di rischio umano.",
+            "checked_at": "2026-11-29 18:35:45"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 8679,
+      "patch": {
+        "pdb_evidence_level": "laboratory",
+        "pdb_evidence_summary": "Analisi fitochimiche e saggio in vitro. Gli studi citati non valutano il trattamento di pazienti. Gli studi #8682/#8684/#8686 documentano composizione fitochimica e saggi in vitro, con attività scarsa o assente per alcuni composti. I risultati sui composti isolati e sui campioni di olio non dimostrano efficacia o sicurezza clinica di foglie, infusi o altri preparati. Non trasferire le indicazioni di altre salvie."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 8679,
+        "type": "pdb_medicine",
+        "title": "Salvia della Palestina — Flavonoidi, terpeni e limiti delle prove",
+        "body_text": "Foglie e flavonoidiMiski, Ulubelen, Johansson e Mabry (1983) hanno identificato nelle foglie dieci agliconi e sei glicosidi di luteolina e apigenina. Nel saggio in vitro la cirsimaritina era attiva contro diversi ceppi batterici, mentre gli altri composti mostravano attività scarsa o assente. Il risultato riguarda composti isolati; non dimostra un effetto clinico della foglia o di un infuso.Terpeni delle popolazioni giordaneAl-Jaber e colleghi descrivono nel 2012 un triterpenoide seco-ursanico sia in S. palaestina sia in S. syriaca. Un lavoro distinto sull’olio essenziale delle parti aeree giordane riporta idrocarburi sesquiterpenici pari al 52,66% nell’olio da materiale fresco e al 65,98% in quello da materiale essiccato all’aria. Sono composizioni relative di due oli, non percentuali sul peso della pianta.Evidenza nell’uomoQuesti studi caratterizzano i campioni e l’attività di laboratorio. Non stabiliscono efficacia, dosi, interazioni o sicurezza clinica per la salvia della Palestina. I risultati ottenuti da altre specie di Salvia richiedono una valutazione separata.",
+        "body_html_base64": "PGgyPkZvZ2xpZSBlIGZsYXZvbm9pZGk8L2gyPjxwPk1pc2tpLCBVbHViZWxlbiwgSm9oYW5zc29uIGUgTWFicnkgKDE5ODMpIGhhbm5vIGlkZW50aWZpY2F0byBuZWxsZSBmb2dsaWUgZGllY2kgYWdsaWNvbmkgZSBzZWkgZ2xpY29zaWRpIGRpIGx1dGVvbGluYSBlIGFwaWdlbmluYS4gTmVsIHNhZ2dpbyBpbiB2aXRybyBsYSBjaXJzaW1hcml0aW5hIGVyYSBhdHRpdmEgY29udHJvIGRpdmVyc2kgY2VwcGkgYmF0dGVyaWNpLCBtZW50cmUgZ2xpIGFsdHJpIGNvbXBvc3RpIG1vc3RyYXZhbm8gYXR0aXZpdMOgIHNjYXJzYSBvIGFzc2VudGUuIElsIHJpc3VsdGF0byByaWd1YXJkYSBjb21wb3N0aSBpc29sYXRpOyBub24gZGltb3N0cmEgdW4gZWZmZXR0byBjbGluaWNvIGRlbGxhIGZvZ2xpYSBvIGRpIHVuIGluZnVzby48L3A+PGgyPlRlcnBlbmkgZGVsbGUgcG9wb2xhemlvbmkgZ2lvcmRhbmU8L2gyPjxwPkFsLUphYmVyIGUgY29sbGVnaGkgZGVzY3Jpdm9ubyBuZWwgMjAxMiB1biB0cml0ZXJwZW5vaWRlIHNlY28tdXJzYW5pY28gc2lhIGluIDxpPlMuIHBhbGFlc3RpbmE8L2k+IHNpYSBpbiA8aT5TLiBzeXJpYWNhPC9pPi4gVW4gbGF2b3JvIGRpc3RpbnRvIHN1bGzigJlvbGlvIGVzc2VuemlhbGUgZGVsbGUgcGFydGkgYWVyZWUgZ2lvcmRhbmUgcmlwb3J0YSBpZHJvY2FyYnVyaSBzZXNxdWl0ZXJwZW5pY2kgcGFyaSBhbCA1Miw2NiUgbmVsbOKAmW9saW8gZGEgbWF0ZXJpYWxlIGZyZXNjbyBlIGFsIDY1LDk4JSBpbiBxdWVsbG8gZGEgbWF0ZXJpYWxlIGVzc2ljY2F0byBhbGzigJlhcmlhLiBTb25vIGNvbXBvc2l6aW9uaSByZWxhdGl2ZSBkaSBkdWUgb2xpLCBub24gcGVyY2VudHVhbGkgc3VsIHBlc28gZGVsbGEgcGlhbnRhLjwvcD48aDI+RXZpZGVuemEgbmVsbOKAmXVvbW88L2gyPjxwPlF1ZXN0aSBzdHVkaSBjYXJhdHRlcml6emFubyBpIGNhbXBpb25pIGUgbOKAmWF0dGl2aXTDoCBkaSBsYWJvcmF0b3Jpby4gTm9uIHN0YWJpbGlzY29ubyBlZmZpY2FjaWEsIGRvc2ksIGludGVyYXppb25pIG8gc2ljdXJlenphIGNsaW5pY2EgcGVyIGxhIHNhbHZpYSBkZWxsYSBQYWxlc3RpbmEuIEkgcmlzdWx0YXRpIG90dGVudXRpIGRhIGFsdHJlIHNwZWNpZSBkaSA8aT5TYWx2aWE8L2k+IHJpY2hpZWRvbm8gdW5hIHZhbHV0YXppb25lIHNlcGFyYXRhLjwvcD4=",
+        "excerpt_text": "Dati fitochimici su Salvia palaestina e attività antibatterica in vitro della cirsimaritina.",
+        "status": "publish",
+        "modified_gmt": "2026-11-27 22:03:14",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/salvia-della-palestina-flavonoidi-terpeni-e-limiti-delle-prove/",
+        "meta": {
+          "pdb_plant_id": "8677",
+          "pdb_part": "Foglie e parti aeree dei campioni analizzati.",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "Attività antibatterica in vitro della cirsimaritina isolata.",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "laboratory",
+          "pdb_evidence_summary": "Analisi fitochimiche e saggio in vitro. Gli studi citati non valutano il trattamento di pazienti. Gli studi #8682/#8684/#8686 documentano composizione fitochimica e saggi in vitro, con attività scarsa o assente per alcuni composti. I risultati sui composti isolati e sui campioni di olio non dimostrano efficacia o sicurezza clinica di foglie, infusi o altri preparati. Non trasferire le indicazioni di altre salvie.",
+          "pdb_compounds": "Flavonoidi tra cui la cirsimaritina, triterpenoidi e componenti volatili.",
+          "pdb_side_effects": "Profilo clinico specie-specifico non definito.",
+          "pdb_contraindications": "Informazioni cliniche insufficienti per definire condizioni di impiego.",
+          "pdb_interactions": "Interazioni cliniche non caratterizzate dalle ricerche citate.",
+          "pdb_last_science_review": "2026-11-27",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "6358",
+            "source_id": "8682",
+            "object_type": "pdb_medicine",
+            "object_id": "8679",
+            "page_start": "874",
+            "page_end": "875",
+            "locator": "Abstract originale, PMID 6677714",
+            "claim_summary": "Risultati in vitro della cirsimaritina e attività scarsa o assente degli altri composti esaminati.",
+            "checked_at": "2026-11-27 23:04:59"
+          },
+          {
+            "id": "6359",
+            "source_id": "8684",
+            "object_type": "pdb_medicine",
+            "object_id": "8679",
+            "page_start": "618",
+            "page_end": "625",
+            "locator": "Abstract originale, PMID 22574636",
+            "claim_summary": "Un triterpenoide seco-ursanico è stato identificato in entrambe le specie.",
+            "checked_at": "2026-11-27 23:05:04"
+          },
+          {
+            "id": "6360",
+            "source_id": "8686",
+            "object_type": "pdb_medicine",
+            "object_id": "8679",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract originale, PMID 21861642",
+            "claim_summary": "Composizione relativa degli oli delle parti aeree fresche ed essiccate.",
+            "checked_at": "2026-11-27 23:05:13"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 911,
+      "patch": {
+        "pdb_evidence_level": "laboratory",
+        "pdb_evidence_summary": "La revisione #909 documenta fitochimica e ricerca sperimentale, con riferimenti anche a modelli animali e applicazioni cliniche. Il dossier attuale non circoscrive sufficientemente preparato, modello, indicazione ed esiti dei singoli studi per attribuire un livello preclinico o clinico specifico: classificazione prudenziale, non negazione dell'esistenza di tali ricerche. Distinguere olio alimentare, fiori, pigmenti e prodotti medicinali; mantenere cautele per gravidanza e sanguinamento."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 911,
+        "type": "pdb_medicine",
+        "title": "Cartamo — Carthamus tinctorius: impieghi storici, studi e sicurezza",
+        "body_text": "Il cartamo (Carthamus tinctorius L.) è una pianta tintoria, alimentare e oleaginosa. È fondamentale distinguere olio alimentare dei semi, fiori essiccati ed estratti floreali concentrati: non sono prodotti intercambiabili per composizione e rischi.Duke: testimonianze storiche alle pp. 82–83Duke, Handbook of Medicinal Plants of the Bible (2008), voce «Safflower», elenca molte attività e indicazioni tradizionali, soprattutto legate a dolori, febbre, ciclo mestruale, affezioni cutanee e uso storico in medicina asiatica e mediorientale. Repertori ayurvedici, unani, iraniani, libanesi e di altre aree hanno attribuito ai fiori e all'olio usi diversi. Le sigle di «Activities» e «Indications» indicano prove eterogenee, non prescrizioni o consenso clinico. La sezione «Dosages» documenta impieghi storici che non sono riprodotti come ricette.Dati sperimentali e revisione 2025Le ricerche prendono in esame soprattutto flavonoidi e pigmenti gialli del cartamo, con risultati preclinici e alcuni contesti clinici specifici: Bai, Yang e Wang (2025), PMID 40918514. L'esistenza di attività in vitro o animali, o l'utilizzo di preparati standardizzati in studi clinici, non autorizza l'uso generico di infusi casalinghi come cura cardiovascolare, oncologica o di altre patologie.Controindicazioni e precauzioniDuke, sezione «DOWNSIDES», p. 83, segnala possibili attività uterotoniche/emmenagoghe e problemi di sanguinamento, con cautela in caso di gravidanza, disturbi emorragici o ulcera peptica. È necessario considerare anche possibili interazioni con farmaci anticoagulanti o antiaggreganti. Non usare fiori o estratti concentrati come automedicazione. Il normale impiego alimentare di olio conforme agli standard nutrizionali è una questione distinta da queste preparazioni medicinali.",
+        "body_html_base64": "PHA+SWwgPHN0cm9uZz5jYXJ0YW1vPC9zdHJvbmc+ICg8ZW0+Q2FydGhhbXVzIHRpbmN0b3JpdXM8L2VtPiBMLikgw6ggdW5hIHBpYW50YSB0aW50b3JpYSwgYWxpbWVudGFyZSBlIG9sZWFnaW5vc2EuIMOIIGZvbmRhbWVudGFsZSBkaXN0aW5ndWVyZSA8c3Ryb25nPm9saW8gYWxpbWVudGFyZSBkZWkgc2VtaTwvc3Ryb25nPiwgPHN0cm9uZz5maW9yaSBlc3NpY2NhdGk8L3N0cm9uZz4gZWQgPHN0cm9uZz5lc3RyYXR0aSBmbG9yZWFsaSBjb25jZW50cmF0aTwvc3Ryb25nPjogbm9uIHNvbm8gcHJvZG90dGkgaW50ZXJjYW1iaWFiaWxpIHBlciBjb21wb3NpemlvbmUgZSByaXNjaGkuPC9wPjxoMj5EdWtlOiB0ZXN0aW1vbmlhbnplIHN0b3JpY2hlIGFsbGUgcHAuIDgy4oCTODM8L2gyPjxwPkR1a2UsIDxlbT5IYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgyMDA4KSwgdm9jZSDCq1NhZmZsb3dlcsK7LCBlbGVuY2EgbW9sdGUgYXR0aXZpdMOgIGUgaW5kaWNhemlvbmkgdHJhZGl6aW9uYWxpLCBzb3ByYXR0dXR0byBsZWdhdGUgYSBkb2xvcmksIGZlYmJyZSwgY2ljbG8gbWVzdHJ1YWxlLCBhZmZlemlvbmkgY3V0YW5lZSBlIHVzbyBzdG9yaWNvIGluIG1lZGljaW5hIGFzaWF0aWNhIGUgbWVkaW9yaWVudGFsZS4gUmVwZXJ0b3JpIGF5dXJ2ZWRpY2ksIHVuYW5pLCBpcmFuaWFuaSwgbGliYW5lc2kgZSBkaSBhbHRyZSBhcmVlIGhhbm5vIGF0dHJpYnVpdG8gYWkgZmlvcmkgZSBhbGwnb2xpbyB1c2kgZGl2ZXJzaS4gTGUgc2lnbGUgZGkgwqtBY3Rpdml0aWVzwrsgZSDCq0luZGljYXRpb25zwrsgaW5kaWNhbm8gcHJvdmUgZXRlcm9nZW5lZSwgbm9uIHByZXNjcml6aW9uaSBvIGNvbnNlbnNvIGNsaW5pY28uIExhIHNlemlvbmUgwqtEb3NhZ2VzwrsgZG9jdW1lbnRhIGltcGllZ2hpIHN0b3JpY2kgY2hlIG5vbiBzb25vIHJpcHJvZG90dGkgY29tZSByaWNldHRlLjwvcD48aDI+RGF0aSBzcGVyaW1lbnRhbGkgZSByZXZpc2lvbmUgMjAyNTwvaDI+PHA+TGUgcmljZXJjaGUgcHJlbmRvbm8gaW4gZXNhbWUgc29wcmF0dHV0dG8gZmxhdm9ub2lkaSBlIHBpZ21lbnRpIGdpYWxsaSBkZWwgY2FydGFtbywgY29uIHJpc3VsdGF0aSBwcmVjbGluaWNpIGUgYWxjdW5pIGNvbnRlc3RpIGNsaW5pY2kgc3BlY2lmaWNpOiA8YSBocmVmPSJodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzQwOTE4NTE0LyI+QmFpLCBZYW5nIGUgV2FuZyAoMjAyNSksIFBNSUQgNDA5MTg1MTQ8L2E+LiBMJ2VzaXN0ZW56YSBkaSBhdHRpdml0w6AgaW4gdml0cm8gbyBhbmltYWxpLCBvIGwndXRpbGl6em8gZGkgcHJlcGFyYXRpIHN0YW5kYXJkaXp6YXRpIGluIHN0dWRpIGNsaW5pY2ksIG5vbiBhdXRvcml6emEgbCd1c28gZ2VuZXJpY28gZGkgaW5mdXNpIGNhc2FsaW5naGkgY29tZSBjdXJhIGNhcmRpb3Zhc2NvbGFyZSwgb25jb2xvZ2ljYSBvIGRpIGFsdHJlIHBhdG9sb2dpZS48L3A+PGgyPkNvbnRyb2luZGljYXppb25pIGUgcHJlY2F1emlvbmk8L2gyPjxwPkR1a2UsIHNlemlvbmUgwqtET1dOU0lERVPCuywgcC4gODMsIHNlZ25hbGEgcG9zc2liaWxpIGF0dGl2aXTDoCA8c3Ryb25nPnV0ZXJvdG9uaWNoZS9lbW1lbmFnb2doZTwvc3Ryb25nPiBlIHByb2JsZW1pIGRpIHNhbmd1aW5hbWVudG8sIGNvbiBjYXV0ZWxhIGluIGNhc28gZGkgPHN0cm9uZz5ncmF2aWRhbnphPC9zdHJvbmc+LCA8c3Ryb25nPmRpc3R1cmJpIGVtb3JyYWdpY2k8L3N0cm9uZz4gbyA8c3Ryb25nPnVsY2VyYSBwZXB0aWNhPC9zdHJvbmc+LiDDiCBuZWNlc3NhcmlvIGNvbnNpZGVyYXJlIGFuY2hlIHBvc3NpYmlsaSBpbnRlcmF6aW9uaSBjb24gZmFybWFjaSBhbnRpY29hZ3VsYW50aSBvIGFudGlhZ2dyZWdhbnRpLiA8c3Ryb25nPk5vbiB1c2FyZSBmaW9yaSBvIGVzdHJhdHRpIGNvbmNlbnRyYXRpIGNvbWUgYXV0b21lZGljYXppb25lPC9zdHJvbmc+LiBJbCBub3JtYWxlIGltcGllZ28gYWxpbWVudGFyZSBkaSBvbGlvIGNvbmZvcm1lIGFnbGkgc3RhbmRhcmQgbnV0cml6aW9uYWxpIMOoIHVuYSBxdWVzdGlvbmUgZGlzdGludGEgZGEgcXVlc3RlIHByZXBhcmF6aW9uaSBtZWRpY2luYWxpLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-18 13:34:19",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/cartamo-carthamus-tinctorius-medicina-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "905",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "laboratory",
+          "pdb_evidence_summary": "La revisione #909 documenta fitochimica e ricerca sperimentale, con riferimenti anche a modelli animali e applicazioni cliniche. Il dossier attuale non circoscrive sufficientemente preparato, modello, indicazione ed esiti dei singoli studi per attribuire un livello preclinico o clinico specifico: classificazione prudenziale, non negazione dell'esistenza di tali ricerche. Distinguere olio alimentare, fiori, pigmenti e prodotti medicinali; mantenere cautele per gravidanza e sanguinamento.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "510",
+            "source_id": "909",
+            "object_type": "pdb_medicine",
+            "object_id": "911",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Bai et al. 2025, PMID40918514",
+            "claim_summary": "Revisione di fitochimica, farmacologia e applicazioni cliniche con limiti di evidenza.",
+            "checked_at": "2026-11-18 14:34:53"
+          },
+          {
+            "id": "511",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "911",
+            "page_start": "82",
+            "page_end": "83",
+            "locator": "Duke 2008, Safflower Activities/Indications/Dosages/Downsides",
+            "claim_summary": "Usi folklorici e rischi di gravidanza e coagulazione.",
+            "checked_at": "2026-11-18 14:34:55"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 928,
+      "patch": {
+        "pdb_evidence_level": "laboratory",
+        "pdb_evidence_summary": "Gli studi #9412–9414 documentano fitochimica, saggi antimicrobici ed enzimatici e citotossicità in vitro, non efficacia clinica o sicurezza umana. MIC elevate, voucher e limiti di accesso dichiarati. Le evidenze neuropatologiche equine #8839 riguardano altre specie, senza dimostrare causalità per C. calcitrapa né innocuità."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 928,
+        "type": "pdb_medicine",
+        "title": "Calcatreppola — Centaurea calcitrapa: usi storici e prudenza tossicologica",
+        "body_text": "Centaurea calcitrapa L. (calcatreppola) è un cardo spinoso delle Asteraceae. Le fonti etnobotaniche riportano usi antichi o tradizionali di germogli, semi, radici, foglie e capolini, ma queste testimonianze non sono prescrizioni né dimostrazioni cliniche.Duke, Purple Star Thistle, pp. 87–88Duke registra ACTIVITIES e INDICATIONS relative a proprietà digestive, diuretiche, antipiretiche, antisettiche e altre applicazioni folkloriche, con codici di evidenza diversi. Riporta usi locali europei, libanesi, nordafricani, portoghesi e spagnoli. I germogli giovani sarebbero stati consumati in alcune comunità e i semi raccolti in pratiche beduine. La codifica alimentare FNFF = ! appartiene al repertorio, non costituisce garanzia di sicurezza o approvazione medica. Le quantità riportate in DOSAGES sono dati storici e non vengono proposte per automedicazione.Controindicazioni e attribuzioni fra specieDuke, p. 88, segnala prudenza per gravidanza, allattamento e diabete, facendo riferimento ai potenziali effetti sulla glicemia. I dati preliminari non dimostrano efficacia terapeutica nel diabete. La menzione di intossicazione neurologica nei cavalli va interpretata criticamente: studi veterinari successivi associavano l'encefalomalacia nigropallidale soprattutto a Centaurea solstitialis e Rhaponticum repens (PMID 21527781). Non estendere a C. calcitrapa causalità documentata in altre specie.Le spine rigide e gli usi tradizionali di parti diverse non autorizzano preparati concentrati, rimedi per diabete o alimentazione degli animali. In caso di patologie o farmaci consultare professionisti sanitari.Fitochimica e attività sperimentali specifiche della calcatreppolaDimkić et al. (2020) hanno esaminato estratti fogliari di materiale raccolto a Sakule, Serbia, con campione d'erbario BEOU 17509 dichiarato. Le analisi hanno evidenziato numerosi costituenti fenolici e differenze fra estratti. Accanto ai saggi antimicrobici in vitro, gli autori hanno valutato la vitalità di fibroblasti polmonari umani MRC-5: alcuni estratti hanno mostrato citotossicità. La risposta di una linea cellulare non consente di definire la sicurezza nell'uomo, né una dose terapeutica. Il campione non è stato riesaminato indipendentemente e il supplemento non è stato collazionato.Mekky et al. (2024) hanno studiato estratti successivi delle parti aeree fiorite raccolte a El Dabaa, Egitto, con saggi antiossidanti e antibatterici e valutazione dei marcatori SOD1/SOD2. Il numero di voucher non è stato individuato nel testo consultato. Le misure colorimetriche dipendono dal metodo e non equivalgono a dosaggi di singole molecole; non dimostrano un beneficio clinico.Mahmoud et al. (2026, metodi e risultati, tabella 6) hanno analizzato parti aeree fiorite raccolte nel marzo 2024 in Egitto, con campione CAIM-367 dichiarato presso HRI–ARC, Dokki. La copia editoriale testuale permette di verificare le analisi GC-MS e HPLC e i saggi in vitro. Le concentrazioni minime inibenti antibatteriche riportate (62,5–125 mg/mL) sono elevate; l'inibizione di alfa-amilasi e alfa-glucosidasi non equivale al trattamento del diabete. Non si generalizzano i dati nutrizionali, ottenuti con basi di calcolo differenti, a una porzione alimentare. Il PDF non è stato collazionato visivamente e il campione non è stato riesaminato.Sicurezza e limiti delle attribuzioniQuesti studi non costituiscono sperimentazioni cliniche e non dimostrano sicurezza di preparati concentrati, efficacia antidiabetica o antimicrobica nell'uomo. Il lavoro veterinario di Chang et al. (2012) riguarda altre specie, C. solstitialis e Rhaponticum repens (già Acroptilon repens): non prova la stessa causalità per C. calcitrapa né la sua innocuità. Gli usi storici riportati da Duke rimangono testimonianze etnobotaniche; non si raccomanda automedicazione o raccolta per preparati concentrati. La presenza di composti bioattivi non costituisce un criterio di identificazione dei cardi biblici.Riferimenti: Dimkić et al. (2020); Mekky et al. (2024); Mahmoud et al. (2026).",
+        "body_html_base64": "PHA+PHN0cm9uZz5DZW50YXVyZWEgY2FsY2l0cmFwYTwvc3Ryb25nPiBMLiAoY2FsY2F0cmVwcG9sYSkgw6ggdW4gY2FyZG8gc3Bpbm9zbyBkZWxsZSBBc3RlcmFjZWFlLiBMZSBmb250aSBldG5vYm90YW5pY2hlIHJpcG9ydGFubyB1c2kgYW50aWNoaSBvIHRyYWRpemlvbmFsaSBkaSBnZXJtb2dsaSwgc2VtaSwgcmFkaWNpLCBmb2dsaWUgZSBjYXBvbGluaSwgbWEgcXVlc3RlIHRlc3RpbW9uaWFuemUgbm9uIHNvbm8gcHJlc2NyaXppb25pIG7DqSBkaW1vc3RyYXppb25pIGNsaW5pY2hlLjwvcD48aDI+RHVrZSwgUHVycGxlIFN0YXIgVGhpc3RsZSwgcHAuIDg34oCTODg8L2gyPjxwPkR1a2UgcmVnaXN0cmEgPHN0cm9uZz5BQ1RJVklUSUVTPC9zdHJvbmc+IGUgPHN0cm9uZz5JTkRJQ0FUSU9OUzwvc3Ryb25nPiByZWxhdGl2ZSBhIHByb3ByaWV0w6AgZGlnZXN0aXZlLCBkaXVyZXRpY2hlLCBhbnRpcGlyZXRpY2hlLCBhbnRpc2V0dGljaGUgZSBhbHRyZSBhcHBsaWNhemlvbmkgZm9sa2xvcmljaGUsIGNvbiBjb2RpY2kgZGkgZXZpZGVuemEgZGl2ZXJzaS4gUmlwb3J0YSB1c2kgbG9jYWxpIGV1cm9wZWksIGxpYmFuZXNpLCBub3JkYWZyaWNhbmksIHBvcnRvZ2hlc2kgZSBzcGFnbm9saS4gSSBnZXJtb2dsaSBnaW92YW5pIHNhcmViYmVybyBzdGF0aSBjb25zdW1hdGkgaW4gYWxjdW5lIGNvbXVuaXTDoCBlIGkgc2VtaSByYWNjb2x0aSBpbiBwcmF0aWNoZSBiZWR1aW5lLiBMYSBjb2RpZmljYSBhbGltZW50YXJlIDxzdHJvbmc+Rk5GRiA9ICE8L3N0cm9uZz4gYXBwYXJ0aWVuZSBhbCByZXBlcnRvcmlvLCBub24gY29zdGl0dWlzY2UgZ2FyYW56aWEgZGkgc2ljdXJlenphIG8gYXBwcm92YXppb25lIG1lZGljYS4gTGUgcXVhbnRpdMOgIHJpcG9ydGF0ZSBpbiBET1NBR0VTIHNvbm8gZGF0aSBzdG9yaWNpIGUgbm9uIHZlbmdvbm8gcHJvcG9zdGUgcGVyIGF1dG9tZWRpY2F6aW9uZS48L3A+PGgyPkNvbnRyb2luZGljYXppb25pIGUgYXR0cmlidXppb25pIGZyYSBzcGVjaWU8L2gyPjxwPkR1a2UsIHAuIDg4LCBzZWduYWxhIHBydWRlbnphIHBlciA8c3Ryb25nPmdyYXZpZGFuemEsIGFsbGF0dGFtZW50byBlIGRpYWJldGU8L3N0cm9uZz4sIGZhY2VuZG8gcmlmZXJpbWVudG8gYWkgcG90ZW56aWFsaSBlZmZldHRpIHN1bGxhIGdsaWNlbWlhLiBJIGRhdGkgcHJlbGltaW5hcmkgbm9uIGRpbW9zdHJhbm8gZWZmaWNhY2lhIHRlcmFwZXV0aWNhIG5lbCBkaWFiZXRlLiBMYSBtZW56aW9uZSBkaSBpbnRvc3NpY2F6aW9uZSBuZXVyb2xvZ2ljYSBuZWkgY2F2YWxsaSB2YSBpbnRlcnByZXRhdGEgY3JpdGljYW1lbnRlOiBzdHVkaSB2ZXRlcmluYXJpIHN1Y2Nlc3NpdmkgYXNzb2NpYXZhbm8gbCdlbmNlZmFsb21hbGFjaWEgbmlncm9wYWxsaWRhbGUgc29wcmF0dHV0dG8gYSA8ZW0+Q2VudGF1cmVhIHNvbHN0aXRpYWxpczwvZW0+IGUgPGVtPlJoYXBvbnRpY3VtIHJlcGVuczwvZW0+ICg8YSBocmVmPSJodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzIxNTI3NzgxLyI+UE1JRCAyMTUyNzc4MTwvYT4pLiBOb24gZXN0ZW5kZXJlIGEgPGVtPkMuIGNhbGNpdHJhcGE8L2VtPiBjYXVzYWxpdMOgIGRvY3VtZW50YXRhIGluIGFsdHJlIHNwZWNpZS48L3A+PHA+TGUgc3BpbmUgcmlnaWRlIGUgZ2xpIHVzaSB0cmFkaXppb25hbGkgZGkgcGFydGkgZGl2ZXJzZSBub24gYXV0b3Jpenphbm8gcHJlcGFyYXRpIGNvbmNlbnRyYXRpLCByaW1lZGkgcGVyIGRpYWJldGUgbyBhbGltZW50YXppb25lIGRlZ2xpIGFuaW1hbGkuIEluIGNhc28gZGkgcGF0b2xvZ2llIG8gZmFybWFjaSBjb25zdWx0YXJlIHByb2Zlc3Npb25pc3RpIHNhbml0YXJpLjwvcD48aDI+Rml0b2NoaW1pY2EgZSBhdHRpdml0w6Agc3BlcmltZW50YWxpIHNwZWNpZmljaGUgZGVsbGEgY2FsY2F0cmVwcG9sYTwvaDI+PHA+RGlta2nEhyBldCBhbC4gKDIwMjApIGhhbm5vIGVzYW1pbmF0byBlc3RyYXR0aSBmb2dsaWFyaSBkaSBtYXRlcmlhbGUgcmFjY29sdG8gYSBTYWt1bGUsIFNlcmJpYSwgY29uIGNhbXBpb25lIGQnZXJiYXJpbyBCRU9VIDE3NTA5IGRpY2hpYXJhdG8uIExlIGFuYWxpc2kgaGFubm8gZXZpZGVuemlhdG8gbnVtZXJvc2kgY29zdGl0dWVudGkgZmVub2xpY2kgZSBkaWZmZXJlbnplIGZyYSBlc3RyYXR0aS4gQWNjYW50byBhaSBzYWdnaSBhbnRpbWljcm9iaWNpIGluIHZpdHJvLCBnbGkgYXV0b3JpIGhhbm5vIHZhbHV0YXRvIGxhIHZpdGFsaXTDoCBkaSBmaWJyb2JsYXN0aSBwb2xtb25hcmkgdW1hbmkgTVJDLTU6IGFsY3VuaSBlc3RyYXR0aSBoYW5ubyBtb3N0cmF0byBjaXRvdG9zc2ljaXTDoC4gTGEgcmlzcG9zdGEgZGkgdW5hIGxpbmVhIGNlbGx1bGFyZSBub24gY29uc2VudGUgZGkgZGVmaW5pcmUgbGEgc2ljdXJlenphIG5lbGwndW9tbywgbsOpIHVuYSBkb3NlIHRlcmFwZXV0aWNhLiBJbCBjYW1waW9uZSBub24gw6ggc3RhdG8gcmllc2FtaW5hdG8gaW5kaXBlbmRlbnRlbWVudGUgZSBpbCBzdXBwbGVtZW50byBub24gw6ggc3RhdG8gY29sbGF6aW9uYXRvLjwvcD48cD5NZWtreSBldCBhbC4gKDIwMjQpIGhhbm5vIHN0dWRpYXRvIGVzdHJhdHRpIHN1Y2Nlc3NpdmkgZGVsbGUgcGFydGkgYWVyZWUgZmlvcml0ZSByYWNjb2x0ZSBhIEVsIERhYmFhLCBFZ2l0dG8sIGNvbiBzYWdnaSBhbnRpb3NzaWRhbnRpIGUgYW50aWJhdHRlcmljaSBlIHZhbHV0YXppb25lIGRlaSBtYXJjYXRvcmkgU09EMS9TT0QyLiBJbCBudW1lcm8gZGkgdm91Y2hlciBub24gw6ggc3RhdG8gaW5kaXZpZHVhdG8gbmVsIHRlc3RvIGNvbnN1bHRhdG8uIExlIG1pc3VyZSBjb2xvcmltZXRyaWNoZSBkaXBlbmRvbm8gZGFsIG1ldG9kbyBlIG5vbiBlcXVpdmFsZ29ubyBhIGRvc2FnZ2kgZGkgc2luZ29sZSBtb2xlY29sZTsgbm9uIGRpbW9zdHJhbm8gdW4gYmVuZWZpY2lvIGNsaW5pY28uPC9wPjxwPk1haG1vdWQgZXQgYWwuICgyMDI2LCBtZXRvZGkgZSByaXN1bHRhdGksIHRhYmVsbGEgNikgaGFubm8gYW5hbGl6emF0byBwYXJ0aSBhZXJlZSBmaW9yaXRlIHJhY2NvbHRlIG5lbCBtYXJ6byAyMDI0IGluIEVnaXR0bywgY29uIGNhbXBpb25lIENBSU0tMzY3IGRpY2hpYXJhdG8gcHJlc3NvIEhSSeKAk0FSQywgRG9ra2kuIExhIGNvcGlhIGVkaXRvcmlhbGUgdGVzdHVhbGUgcGVybWV0dGUgZGkgdmVyaWZpY2FyZSBsZSBhbmFsaXNpIEdDLU1TIGUgSFBMQyBlIGkgc2FnZ2kgaW4gdml0cm8uIExlIGNvbmNlbnRyYXppb25pIG1pbmltZSBpbmliZW50aSBhbnRpYmF0dGVyaWNoZSByaXBvcnRhdGUgKDYyLDXigJMxMjUgbWcvbUwpIHNvbm8gZWxldmF0ZTsgbCdpbmliaXppb25lIGRpIGFsZmEtYW1pbGFzaSBlIGFsZmEtZ2x1Y29zaWRhc2kgbm9uIGVxdWl2YWxlIGFsIHRyYXR0YW1lbnRvIGRlbCBkaWFiZXRlLiBOb24gc2kgZ2VuZXJhbGl6emFubyBpIGRhdGkgbnV0cml6aW9uYWxpLCBvdHRlbnV0aSBjb24gYmFzaSBkaSBjYWxjb2xvIGRpZmZlcmVudGksIGEgdW5hIHBvcnppb25lIGFsaW1lbnRhcmUuIElsIFBERiBub24gw6ggc3RhdG8gY29sbGF6aW9uYXRvIHZpc2l2YW1lbnRlIGUgaWwgY2FtcGlvbmUgbm9uIMOoIHN0YXRvIHJpZXNhbWluYXRvLjwvcD48aDI+U2ljdXJlenphIGUgbGltaXRpIGRlbGxlIGF0dHJpYnV6aW9uaTwvaDI+PHA+UXVlc3RpIHN0dWRpIG5vbiBjb3N0aXR1aXNjb25vIHNwZXJpbWVudGF6aW9uaSBjbGluaWNoZSBlIG5vbiBkaW1vc3RyYW5vIHNpY3VyZXp6YSBkaSBwcmVwYXJhdGkgY29uY2VudHJhdGksIGVmZmljYWNpYSBhbnRpZGlhYmV0aWNhIG8gYW50aW1pY3JvYmljYSBuZWxsJ3VvbW8uIElsIGxhdm9ybyB2ZXRlcmluYXJpbyBkaSBDaGFuZyBldCBhbC4gKDIwMTIpIHJpZ3VhcmRhIGFsdHJlIHNwZWNpZSwgPGVtPkMuIHNvbHN0aXRpYWxpczwvZW0+IGUgPGVtPlJoYXBvbnRpY3VtIHJlcGVuczwvZW0+IChnacOgIDxlbT5BY3JvcHRpbG9uIHJlcGVuczwvZW0+KTogbm9uIHByb3ZhIGxhIHN0ZXNzYSBjYXVzYWxpdMOgIHBlciA8ZW0+Qy4gY2FsY2l0cmFwYTwvZW0+IG7DqSBsYSBzdWEgaW5ub2N1aXTDoC4gR2xpIHVzaSBzdG9yaWNpIHJpcG9ydGF0aSBkYSBEdWtlIHJpbWFuZ29ubyB0ZXN0aW1vbmlhbnplIGV0bm9ib3RhbmljaGU7IG5vbiBzaSByYWNjb21hbmRhIGF1dG9tZWRpY2F6aW9uZSBvIHJhY2NvbHRhIHBlciBwcmVwYXJhdGkgY29uY2VudHJhdGkuIExhIHByZXNlbnphIGRpIGNvbXBvc3RpIGJpb2F0dGl2aSBub24gY29zdGl0dWlzY2UgdW4gY3JpdGVyaW8gZGkgaWRlbnRpZmljYXppb25lIGRlaSBjYXJkaSBiaWJsaWNpLjwvcD48cD5SaWZlcmltZW50aTogPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjExODYvczEzNTY4LTAyMC0wMTEyMC01Ij5EaW1racSHIGV0IGFsLiAoMjAyMCk8L2E+OyA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMzM5MC9saWZlMTQwNzA5MDAiPk1la2t5IGV0IGFsLiAoMjAyNCk8L2E+OyA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTAzOC9zNDE1OTgtMDI2LTYwOTg0LXkiPk1haG1vdWQgZXQgYWwuICgyMDI2KTwvYT4uPC9wPg==",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-30 10:03:51",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/calcatreppola-centaurea-calcitrapa-usi-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "922",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "laboratory",
+          "pdb_evidence_summary": "Gli studi #9412–9414 documentano fitochimica, saggi antimicrobici ed enzimatici e citotossicità in vitro, non efficacia clinica o sicurezza umana. MIC elevate, voucher e limiti di accesso dichiarati. Le evidenze neuropatologiche equine #8839 riguardano altre specie, senza dimostrare causalità per C. calcitrapa né innocuità.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 6,
+        "items": [
+          {
+            "id": "519",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "928",
+            "page_start": "87",
+            "page_end": "88",
+            "locator": "Duke 2008 Purple Star Thistle, Activities, Indications, Dosages, Downsides",
+            "claim_summary": "Usi folklorici, cautele in gravidanza e diabete; specie distinte per equini.",
+            "checked_at": "2026-11-18 15:17:17"
+          },
+          {
+            "id": "6385",
+            "source_id": "8839",
+            "object_type": "pdb_medicine",
+            "object_id": "928",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Chang et al. 2012, pp.398–402; PMID 21527781",
+            "claim_summary": "Studio neuropatologico equino riferito a C. solstitialis e A. repens; non dimostra causalità per C. calcitrapa né sicurezza di quest'ultima.",
+            "checked_at": "2026-11-29 09:17:56"
+          },
+          {
+            "id": "6807",
+            "source_id": "9412",
+            "object_type": "pdb_medicine",
+            "object_id": "928",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Metodi e risultati: campione BEOU 17509; saggi MRC-5",
+            "claim_summary": "Estratti fogliari, profilo fenolico e citotossicità in vitro; non prova clinica.",
+            "checked_at": "2026-11-30 11:03:09"
+          },
+          {
+            "id": "6808",
+            "source_id": "9413",
+            "object_type": "pdb_medicine",
+            "object_id": "928",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract e metodi",
+            "claim_summary": "Estratti delle parti aeree fiorite; saggi antiossidanti e antibatterici in vitro; voucher non individuato.",
+            "checked_at": "2026-11-30 11:03:11"
+          },
+          {
+            "id": "6809",
+            "source_id": "9414",
+            "object_type": "pdb_medicine",
+            "object_id": "928",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Material and methods, Results, tabella 6",
+            "claim_summary": "Campione CAIM-367 dichiarato; attività in vitro; MIC elevate; testo della copia editoriale consultato.",
+            "checked_at": "2026-11-30 11:03:12"
+          },
+          {
+            "id": "6810",
+            "source_id": "924",
+            "object_type": "pdb_medicine",
+            "object_id": "928",
+            "page_start": "",
+            "page_end": "",
+            "locator": "POWO, sottospecie nominale 77179806-1",
+            "claim_summary": "Calcitrapa stellata Lam. sinonimo di C. calcitrapa subsp. calcitrapa; omonimo M.Bieb. distinto.",
+            "checked_at": "2026-11-30 11:03:14"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 4538,
+      "patch": {
+        "pdb_evidence_level": "preclinical",
+        "pdb_evidence_summary": "Duke2008 pp11–12 documenta tradizioni. Plants2024 13:237 composizione di polveri floreali. Frontiers Pharmacology2025 DOI10.3389/fphar.2025.1595604: saggi in vitro, cellule di tumore e modelli murini, non trial clinici. Lo studio #4546 documenta saggi cellulari e modelli murini su estratti specifici, non efficacia antinfiammatoria o oncologica clinica. Lo studio compositivo #4545 non è una sperimentazione terapeutica. Non trasferire indicazioni e sicurezza di Malva sylvestris o Althaea officinalis alla malvarosa."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 4538,
+        "type": "pdb_medicine",
+        "title": "Alcea rosea — Etnobotanica, fitochimica e limiti delle prove cliniche",
+        "body_text": "Ambito e identitàLa malvarosa Alcea rosea L. (Malvaceae) è coltivata come ornamentale e descritta in fonti etnobotaniche per diversi impieghi tradizionali. Kew la classifica come cultigen originario della Turchia. Il suo confronto con Giobbe 6:6 deriva dall'incertezza sul nome ḥallāmût e non prova un rimedio biblico.\nL'uso tradizionale secondo DukeJames A. Duke, Handbook of Medicinal Plants of the Bible (2008), voce Hollyhock, pp. 11–12, registra impieghi popolari di fiori, foglie e altre parti per la gola, la tosse e vari disturbi. Il repertorio include attività e indicazioni etnobotaniche di diversa provenienza: il loro elenco non equivale a un esperimento clinico controllato né a una prescrizione di medicina biblica.\nMucillagini e azioni tradizionali emollientiIl contenuto di polisaccaridi mucillaginosi contribuisce all'interesse per i tessuti vegetali utilizzati tradizionalmente come emollienti. Tale proprietà fisica non permette però di concludere che l'ebraico ḥallāmût designasse la malvarosa moderna: il vocabolo può riferirsi anche ad altre piante vischiose o all'albume d'uovo.\nFiori, pigmenti e polifenoliLa ricerca descrive nei fiori diversi metaboliti, compresi flavonoidi, pigmenti e composti fenolici. Uno studio del 2024 su polveri di fiori ha caratterizzato componenti nutrizionali, acidi grassi e polifenoli in materiali di Alcea rosea, nel contesto di potenziali applicazioni alimentari e tecnologiche. I dati dipendono dalla cultivar e dalla preparazione, e non stabiliscono automaticamente un effetto terapeutico.\nEstratti sperimentali nel 2025Una pubblicazione del 2025 in Frontiers in Pharmacology ha esaminato estratti in metanolo ed acetato di etile con saggi in vitro, linee cellulari di tumore colorettale e modelli murini di infiammazione. Alcuni risultati suggeriscono attività biologiche sperimentali e identificano diversi metaboliti. Non si tratta di sperimentazioni cliniche nell'uomo e non dimostrano che infusi, fiori o integratori di malvarosa prevengano o curino il cancro.\nSicurezza: non trasferire i risultati da una specie all'altraAlcea rosea, Althaea officinalis e Malva sylvestris appartengono alla stessa famiglia, ma sono specie distinte. La lunga tradizione d'uso e le monografie relative alla malva o all'altea non convalidano la sicurezza di qualsiasi estratto concentrato di malvarosa. L'assenza di segnalazioni tossicologiche in un piccolo studio non dimostra innocuità universale, soprattutto in gravidanza, durante l'allattamento o in presenza di farmaci.\nPreparazioni storiche e limiti di dosaggioLe fonti citano anche infusioni, impacchi e applicazioni tradizionali; tali notizie sono presentate come documenti storici, non come ricette da seguire. Mancano dosaggi clinicamente validati per l'insieme degli impieghi di Alcea rosea. L'automedicazione con estratti concentrati e l'attribuzione di effetti antitumorali non sono giustificate.\nLa Bibbia e la malvarosaGiobbe 6:6 paragona qualcosa di insipido a una sostanza tradotta diversamente a seconda delle tradizioni. Duke riporta il confronto di Zohary fra le malve alimentari e l'ebraico ḥallāmût. Nessun versetto prescrive l'uso della malvarosa per disturbi delle mucose o altre patologie. Le proprietà studiate in epoca moderna non possono essere trasferite retroattivamente al testo antico.\nConclusioneLa malvarosa è una specie vegetale documentata e un oggetto di indagini sui metaboliti e sugli usi tradizionali. Non possiede indicazioni mediche bibliche dimostrate e non sono disponibili prove cliniche sufficienti per presentare gli estratti sperimentali come terapie. È essenziale riconoscere la specie con precisione e distinguere l'uso popolare dai dati di laboratorio.\nApprofondimento botanicoLa descrizione della morfologia, dell'origine colturale e del confronto filologico con le malve spontanee è raccolta nella scheda botanica di Alcea rosea. L'analisi di Giobbe 6:6 è distinta dalla ricerca clinica ed è sviluppata nella scheda del passo.\nBibliografiaKew, Plants of the World Online, Alcea rosea L., IPNI 558713-1.J.A. Duke (2008), Handbook of Medicinal Plants of the Bible, «Hollyhock», pp. 11–12.«Nutritional, Fatty Acids, (Poly)phenols and Technological Properties of Flower Powders from Fuchsia hybrida and Alcea rosea» (2024), Plants 13:237, PMID38254537.«Anti-inflammatory and anticancer properties of Alcea rosea extracts: Insights from in vitro and in vivo studies» (2025), Frontiers in Pharmacology, DOI 10.3389/fphar.2025.1595604.",
+        "body_html_base64": "PGgyPkFtYml0byBlIGlkZW50aXTDoDwvaDI+PHA+TGEgbWFsdmFyb3NhIDxlbT5BbGNlYSByb3NlYTwvZW0+IEwuIChNYWx2YWNlYWUpIMOoIGNvbHRpdmF0YSBjb21lIG9ybmFtZW50YWxlIGUgZGVzY3JpdHRhIGluIGZvbnRpIGV0bm9ib3RhbmljaGUgcGVyIGRpdmVyc2kgaW1waWVnaGkgdHJhZGl6aW9uYWxpLiBLZXcgbGEgY2xhc3NpZmljYSBjb21lIDxzdHJvbmc+Y3VsdGlnZW4gb3JpZ2luYXJpbyBkZWxsYSBUdXJjaGlhPC9zdHJvbmc+LiBJbCBzdW8gY29uZnJvbnRvIGNvbiBHaW9iYmUgNjo2IGRlcml2YSBkYWxsJ2luY2VydGV6emEgc3VsIG5vbWUgPGVtPuG4pWFsbMSBbcO7dDwvZW0+IGUgbm9uIHByb3ZhIHVuIHJpbWVkaW8gYmlibGljby48L3A+CjxoMj5MJ3VzbyB0cmFkaXppb25hbGUgc2Vjb25kbyBEdWtlPC9oMj48cD5KYW1lcyBBLiBEdWtlLCA8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMjAwOCksIHZvY2UgPGVtPkhvbGx5aG9jazwvZW0+LCBwcC4gMTHigJMxMiwgcmVnaXN0cmEgaW1waWVnaGkgcG9wb2xhcmkgZGkgZmlvcmksIGZvZ2xpZSBlIGFsdHJlIHBhcnRpIHBlciBsYSBnb2xhLCBsYSB0b3NzZSBlIHZhcmkgZGlzdHVyYmkuIElsIHJlcGVydG9yaW8gaW5jbHVkZSBhdHRpdml0w6AgZSBpbmRpY2F6aW9uaSBldG5vYm90YW5pY2hlIGRpIGRpdmVyc2EgcHJvdmVuaWVuemE6IGlsIGxvcm8gZWxlbmNvIG5vbiBlcXVpdmFsZSBhIHVuIGVzcGVyaW1lbnRvIGNsaW5pY28gY29udHJvbGxhdG8gbsOpIGEgdW5hIHByZXNjcml6aW9uZSBkaSBtZWRpY2luYSBiaWJsaWNhLjwvcD4KPGgyPk11Y2lsbGFnaW5pIGUgYXppb25pIHRyYWRpemlvbmFsaSBlbW9sbGllbnRpPC9oMj48cD5JbCBjb250ZW51dG8gZGkgcG9saXNhY2NhcmlkaSBtdWNpbGxhZ2lub3NpIGNvbnRyaWJ1aXNjZSBhbGwnaW50ZXJlc3NlIHBlciBpIHRlc3N1dGkgdmVnZXRhbGkgdXRpbGl6emF0aSB0cmFkaXppb25hbG1lbnRlIGNvbWUgZW1vbGxpZW50aS4gVGFsZSBwcm9wcmlldMOgIGZpc2ljYSBub24gcGVybWV0dGUgcGVyw7IgZGkgY29uY2x1ZGVyZSBjaGUgbCdlYnJhaWNvIDxlbT7huKVhbGzEgW3Du3Q8L2VtPiBkZXNpZ25hc3NlIGxhIG1hbHZhcm9zYSBtb2Rlcm5hOiBpbCB2b2NhYm9sbyBwdcOyIHJpZmVyaXJzaSBhbmNoZSBhZCBhbHRyZSBwaWFudGUgdmlzY2hpb3NlIG8gYWxsJ2FsYnVtZSBkJ3Vvdm8uPC9wPgo8aDI+RmlvcmksIHBpZ21lbnRpIGUgcG9saWZlbm9saTwvaDI+PHA+TGEgcmljZXJjYSBkZXNjcml2ZSBuZWkgZmlvcmkgZGl2ZXJzaSBtZXRhYm9saXRpLCBjb21wcmVzaSBmbGF2b25vaWRpLCBwaWdtZW50aSBlIGNvbXBvc3RpIGZlbm9saWNpLiBVbm8gc3R1ZGlvIGRlbCAyMDI0IHN1IHBvbHZlcmkgZGkgZmlvcmkgaGEgY2FyYXR0ZXJpenphdG8gY29tcG9uZW50aSBudXRyaXppb25hbGksIGFjaWRpIGdyYXNzaSBlIHBvbGlmZW5vbGkgaW4gbWF0ZXJpYWxpIGRpIDxlbT5BbGNlYSByb3NlYTwvZW0+LCBuZWwgY29udGVzdG8gZGkgcG90ZW56aWFsaSBhcHBsaWNhemlvbmkgYWxpbWVudGFyaSBlIHRlY25vbG9naWNoZS4gSSBkYXRpIGRpcGVuZG9ubyBkYWxsYSBjdWx0aXZhciBlIGRhbGxhIHByZXBhcmF6aW9uZSwgZSBub24gc3RhYmlsaXNjb25vIGF1dG9tYXRpY2FtZW50ZSB1biBlZmZldHRvIHRlcmFwZXV0aWNvLjwvcD4KPGgyPkVzdHJhdHRpIHNwZXJpbWVudGFsaSBuZWwgMjAyNTwvaDI+PHA+VW5hIHB1YmJsaWNhemlvbmUgZGVsIDIwMjUgaW4gPGVtPkZyb250aWVycyBpbiBQaGFybWFjb2xvZ3k8L2VtPiBoYSBlc2FtaW5hdG8gZXN0cmF0dGkgaW4gbWV0YW5vbG8gZWQgYWNldGF0byBkaSBldGlsZSBjb24gc2FnZ2kgaW4gdml0cm8sIGxpbmVlIGNlbGx1bGFyaSBkaSB0dW1vcmUgY29sb3JldHRhbGUgZSBtb2RlbGxpIG11cmluaSBkaSBpbmZpYW1tYXppb25lLiBBbGN1bmkgcmlzdWx0YXRpIHN1Z2dlcmlzY29ubyBhdHRpdml0w6AgYmlvbG9naWNoZSBzcGVyaW1lbnRhbGkgZSBpZGVudGlmaWNhbm8gZGl2ZXJzaSBtZXRhYm9saXRpLiA8c3Ryb25nPk5vbiBzaSB0cmF0dGEgZGkgc3BlcmltZW50YXppb25pIGNsaW5pY2hlIG5lbGwndW9tbzwvc3Ryb25nPiBlIG5vbiBkaW1vc3RyYW5vIGNoZSBpbmZ1c2ksIGZpb3JpIG8gaW50ZWdyYXRvcmkgZGkgbWFsdmFyb3NhIHByZXZlbmdhbm8gbyBjdXJpbm8gaWwgY2FuY3JvLjwvcD4KPGgyPlNpY3VyZXp6YTogbm9uIHRyYXNmZXJpcmUgaSByaXN1bHRhdGkgZGEgdW5hIHNwZWNpZSBhbGwnYWx0cmE8L2gyPjxwPjxlbT5BbGNlYSByb3NlYTwvZW0+LCA8ZW0+QWx0aGFlYSBvZmZpY2luYWxpczwvZW0+IGUgPGVtPk1hbHZhIHN5bHZlc3RyaXM8L2VtPiBhcHBhcnRlbmdvbm8gYWxsYSBzdGVzc2EgZmFtaWdsaWEsIG1hIHNvbm8gc3BlY2llIGRpc3RpbnRlLiBMYSBsdW5nYSB0cmFkaXppb25lIGQndXNvIGUgbGUgbW9ub2dyYWZpZSByZWxhdGl2ZSBhbGxhIG1hbHZhIG8gYWxsJ2FsdGVhIG5vbiBjb252YWxpZGFubyBsYSBzaWN1cmV6emEgZGkgcXVhbHNpYXNpIGVzdHJhdHRvIGNvbmNlbnRyYXRvIGRpIG1hbHZhcm9zYS4gTCdhc3NlbnphIGRpIHNlZ25hbGF6aW9uaSB0b3NzaWNvbG9naWNoZSBpbiB1biBwaWNjb2xvIHN0dWRpbyBub24gZGltb3N0cmEgaW5ub2N1aXTDoCB1bml2ZXJzYWxlLCBzb3ByYXR0dXR0byBpbiBncmF2aWRhbnphLCBkdXJhbnRlIGwnYWxsYXR0YW1lbnRvIG8gaW4gcHJlc2VuemEgZGkgZmFybWFjaS48L3A+CjxoMj5QcmVwYXJhemlvbmkgc3RvcmljaGUgZSBsaW1pdGkgZGkgZG9zYWdnaW88L2gyPjxwPkxlIGZvbnRpIGNpdGFubyBhbmNoZSBpbmZ1c2lvbmksIGltcGFjY2hpIGUgYXBwbGljYXppb25pIHRyYWRpemlvbmFsaTsgdGFsaSBub3RpemllIHNvbm8gcHJlc2VudGF0ZSBjb21lIGRvY3VtZW50aSBzdG9yaWNpLCBub24gY29tZSByaWNldHRlIGRhIHNlZ3VpcmUuIE1hbmNhbm8gZG9zYWdnaSBjbGluaWNhbWVudGUgdmFsaWRhdGkgcGVyIGwnaW5zaWVtZSBkZWdsaSBpbXBpZWdoaSBkaSA8ZW0+QWxjZWEgcm9zZWE8L2VtPi4gTCdhdXRvbWVkaWNhemlvbmUgY29uIGVzdHJhdHRpIGNvbmNlbnRyYXRpIGUgbCdhdHRyaWJ1emlvbmUgZGkgZWZmZXR0aSBhbnRpdHVtb3JhbGkgbm9uIHNvbm8gZ2l1c3RpZmljYXRlLjwvcD4KPGgyPkxhIEJpYmJpYSBlIGxhIG1hbHZhcm9zYTwvaDI+PHA+R2lvYmJlIDY6NiBwYXJhZ29uYSBxdWFsY29zYSBkaSBpbnNpcGlkbyBhIHVuYSBzb3N0YW56YSB0cmFkb3R0YSBkaXZlcnNhbWVudGUgYSBzZWNvbmRhIGRlbGxlIHRyYWRpemlvbmkuIER1a2Ugcmlwb3J0YSBpbCBjb25mcm9udG8gZGkgWm9oYXJ5IGZyYSBsZSBtYWx2ZSBhbGltZW50YXJpIGUgbCdlYnJhaWNvIDxlbT7huKVhbGzEgW3Du3Q8L2VtPi4gTmVzc3VuIHZlcnNldHRvIHByZXNjcml2ZSBsJ3VzbyBkZWxsYSBtYWx2YXJvc2EgcGVyIGRpc3R1cmJpIGRlbGxlIG11Y29zZSBvIGFsdHJlIHBhdG9sb2dpZS4gTGUgcHJvcHJpZXTDoCBzdHVkaWF0ZSBpbiBlcG9jYSBtb2Rlcm5hIG5vbiBwb3Nzb25vIGVzc2VyZSB0cmFzZmVyaXRlIHJldHJvYXR0aXZhbWVudGUgYWwgdGVzdG8gYW50aWNvLjwvcD4KPGgyPkNvbmNsdXNpb25lPC9oMj48cD5MYSBtYWx2YXJvc2Egw6ggdW5hIHNwZWNpZSB2ZWdldGFsZSBkb2N1bWVudGF0YSBlIHVuIG9nZ2V0dG8gZGkgaW5kYWdpbmkgc3VpIG1ldGFib2xpdGkgZSBzdWdsaSB1c2kgdHJhZGl6aW9uYWxpLiBOb24gcG9zc2llZGUgaW5kaWNhemlvbmkgbWVkaWNoZSBiaWJsaWNoZSBkaW1vc3RyYXRlIGUgbm9uIHNvbm8gZGlzcG9uaWJpbGkgcHJvdmUgY2xpbmljaGUgc3VmZmljaWVudGkgcGVyIHByZXNlbnRhcmUgZ2xpIGVzdHJhdHRpIHNwZXJpbWVudGFsaSBjb21lIHRlcmFwaWUuIMOIIGVzc2VuemlhbGUgcmljb25vc2NlcmUgbGEgc3BlY2llIGNvbiBwcmVjaXNpb25lIGUgZGlzdGluZ3VlcmUgbCd1c28gcG9wb2xhcmUgZGFpIGRhdGkgZGkgbGFib3JhdG9yaW8uPC9wPgo8aDI+QXBwcm9mb25kaW1lbnRvIGJvdGFuaWNvPC9oMj48cD5MYSBkZXNjcml6aW9uZSBkZWxsYSBtb3Jmb2xvZ2lhLCBkZWxsJ29yaWdpbmUgY29sdHVyYWxlIGUgZGVsIGNvbmZyb250byBmaWxvbG9naWNvIGNvbiBsZSBtYWx2ZSBzcG9udGFuZWUgw6ggcmFjY29sdGEgbmVsbGEgPGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9waWFudGUvYWxjZWEtcm9zZWEtbWFsdmFyb3NhLWJvdGFuaWNhLWdpb2JiZS02LTYvIj5zY2hlZGEgYm90YW5pY2EgZGkgPGVtPkFsY2VhIHJvc2VhPC9lbT48L2E+LiBMJ2FuYWxpc2kgZGkgR2lvYmJlIDY6NiDDqCBkaXN0aW50YSBkYWxsYSByaWNlcmNhIGNsaW5pY2EgZWQgw6ggc3ZpbHVwcGF0YSBuZWxsYSA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL2NpdGF6aW9uaS9naW9iYmUtNi02LWhhbGxhbXV0aC1zYXBvcmUtbWFsdmEvIj5zY2hlZGEgZGVsIHBhc3NvPC9hPi48L3A+CjxoMj5CaWJsaW9ncmFmaWE8L2gyPjx1bD48bGk+S2V3LCA8ZW0+UGxhbnRzIG9mIHRoZSBXb3JsZCBPbmxpbmU8L2VtPiwgPGVtPkFsY2VhIHJvc2VhPC9lbT4gTC4sIElQTkkgNTU4NzEzLTEuPC9saT48bGk+Si5BLiBEdWtlICgyMDA4KSwgPGVtPkhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4sIMKrSG9sbHlob2NrwrssIHBwLiAxMeKAkzEyLjwvbGk+PGxpPsKrTnV0cml0aW9uYWwsIEZhdHR5IEFjaWRzLCAoUG9seSlwaGVub2xzIGFuZCBUZWNobm9sb2dpY2FsIFByb3BlcnRpZXMgb2YgRmxvd2VyIFBvd2RlcnMgZnJvbSBGdWNoc2lhIGh5YnJpZGEgYW5kIEFsY2VhIHJvc2VhwrsgKDIwMjQpLCA8ZW0+UGxhbnRzPC9lbT4gMTM6MjM3LCBQTUlEMzgyNTQ1MzcuPC9saT48bGk+wqtBbnRpLWluZmxhbW1hdG9yeSBhbmQgYW50aWNhbmNlciBwcm9wZXJ0aWVzIG9mIEFsY2VhIHJvc2VhIGV4dHJhY3RzOiBJbnNpZ2h0cyBmcm9tIGluIHZpdHJvIGFuZCBpbiB2aXZvIHN0dWRpZXPCuyAoMjAyNSksIDxlbT5Gcm9udGllcnMgaW4gUGhhcm1hY29sb2d5PC9lbT4sIERPSSAxMC4zMzg5L2ZwaGFyLjIwMjUuMTU5NTYwNC48L2xpPjwvdWw+",
+        "excerpt_text": "Malvarosa: tradizioni di Duke, studi fitochimici e attività precliniche. Nessuna identificazione medicinale biblica certa o terapia antitumorale validata.",
+        "status": "publish",
+        "modified_gmt": "2026-11-23 20:30:30",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/alcea-rosea-etnobotanica-fitochimica-evidenze/",
+        "meta": {
+          "pdb_plant_id": "4537",
+          "pdb_part": "Fiori, foglie e altri organi in tradizioni regionali; gli estratti studiati non coincidono necessariamente con preparazioni tradizionali.",
+          "pdb_tradition": "Duke 2008 pp11–12: usi etnobotanici della malvarosa (Hollyhock); non attestazione di terapia biblica.",
+          "pdb_preparation_historical": "Uso storico di fiori e foglie in preparazioni emollienti, senza raccomandazioni di dosaggio.",
+          "pdb_historical_claim": "Impieghi tradizionali per gola, tosse e pelle, non evidenze cliniche consolidate.",
+          "pdb_reported_activity": "Studi fitochimici sui fiori e attività biologiche in vitro e in vivo (modelli animali), senza conferma clinica.",
+          "pdb_reported_indication": "Nessuna indicazione clinica umana convalidata dagli studi qui esaminati.",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "preclinical",
+          "pdb_evidence_summary": "Duke2008 pp11–12 documenta tradizioni. Plants2024 13:237 composizione di polveri floreali. Frontiers Pharmacology2025 DOI10.3389/fphar.2025.1595604: saggi in vitro, cellule di tumore e modelli murini, non trial clinici. Lo studio #4546 documenta saggi cellulari e modelli murini su estratti specifici, non efficacia antinfiammatoria o oncologica clinica. Lo studio compositivo #4545 non è una sperimentazione terapeutica. Non trasferire indicazioni e sicurezza di Malva sylvestris o Althaea officinalis alla malvarosa.",
+          "pdb_compounds": "Polisaccaridi mucillaginosi, flavonoidi e altri fenoli, pigmenti e metaboliti identificati in diversi materiali floreali.",
+          "pdb_side_effects": "Sicurezza clinica di estratti concentrati non definita; possibili sensibilità individuali e variabilità di preparazione.",
+          "pdb_contraindications": "Non usare estratti sperimentali come terapie oncologiche; prudenza in gravidanza, allattamento e trattamenti farmacologici.",
+          "pdb_interactions": "Non stabilite interazioni cliniche specie-specifiche con studi adeguati.",
+          "pdb_last_science_review": "2026-11-23",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 4,
+        "items": [
+          {
+            "id": "3588",
+            "source_id": "4539",
+            "object_type": "pdb_medicine",
+            "object_id": "4538",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO IPNI558713-1",
+            "claim_summary": "Identità e sicurezza della specie coltivata",
+            "checked_at": "2026-11-23 21:31:59"
+          },
+          {
+            "id": "3589",
+            "source_id": "4542",
+            "object_type": "pdb_medicine",
+            "object_id": "4538",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Duke2008 Hollyhock pp11–12",
+            "claim_summary": "Usi popolari storici, non prescrizioni bibliche",
+            "checked_at": "2026-11-23 21:32:00"
+          },
+          {
+            "id": "3590",
+            "source_id": "4545",
+            "object_type": "pdb_medicine",
+            "object_id": "4538",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Plants2024 13:237",
+            "claim_summary": "Composizione nutrizionale e fenolica dei fiori",
+            "checked_at": "2026-11-23 21:32:02"
+          },
+          {
+            "id": "3591",
+            "source_id": "4546",
+            "object_type": "pdb_medicine",
+            "object_id": "4538",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Frontiers Pharmacol2025 DOI10.3389/fphar.2025.1595604",
+            "claim_summary": "Attività biologiche sperimentali, senza conferme cliniche",
+            "checked_at": "2026-11-23 21:32:04"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    }
+  ]
+}
