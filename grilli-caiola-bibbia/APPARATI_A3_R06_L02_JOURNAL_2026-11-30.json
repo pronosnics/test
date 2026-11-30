@@ -1,0 +1,915 @@
+{
+  "date": "2026-11-30",
+  "backup": "UpdraftPlus completato 19:17:34 CET, confermato dall'utente prima di L01; ripristino non testato",
+  "snapshotSha": "c230d16f5de1376d372df4653464f5a546dc8986",
+  "externalComparison": {
+    "title": "EMA/HMPC/625788/2015, folii succus siccatus",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aloe-barbadensis-mill-and-aloe-various-species-mainly-aloe-ferox-mill-and-its-hybrids-folii-succus-siccatus_en.pdf",
+    "locator": "§4.5, p.6/9",
+    "access": "testo e screenshot",
+    "scope": "confronto di classe, non dimostrazione per A. succotrina"
+  },
+  "journal": [
+    {
+      "id": 1578,
+      "patch": {
+        "pdb_side_effects": "Possibili disturbi gastrointestinali. La serie DILIN di Halegoua-DeMarzio et al. (2023) e l'avviso TGA del 15 agosto 2023 documentano un rischio di danno epatico associato a medicinali e integratori di curcuma o curcumina, raro secondo TGA ma potenzialmente grave, forse maggiore con formulazioni ad assorbimento potenziato. La casistica non consente una stima di incidenza né attribuzione esclusiva alla piperina. Distinguere il consumo culinario abituale. In caso di ittero, urine scure o nausea persistente durante l'assunzione di integratori, sospendere il prodotto e richiedere tempestivamente assistenza sanitaria.",
+        "pdb_contraindications": "Per i preparati medicinali del rizoma definiti nella monografia EMA/HMPC/329755/2017, ipersensibilità come controindicazione; uso sconsigliato in caso di ostruzione biliare, colangite, calcoli, altre patologie biliari o epatiche, nei minori e in gravidanza/allattamento secondo le rispettive cautele della monografia. TGA raccomanda di evitare medicinali e integratori contenenti curcuma o curcumina in presenza di patologie epatiche attuali o pregresse. Queste indicazioni non costituiscono un divieto generalizzato della spezia alimentare.",
+        "pdb_interactions": "La monografia EMA del rizoma non riporta interazioni per i preparati definiti; ciò non dimostra l'assenza di interazioni per ogni integratore. L'addendum EMA/HMPC/81467/2025 richiama la necessità di approfondire il ruolo dei potenziatori della biodisponibilità. La presenza di piperina in alcuni prodotti associati a danno epatico non dimostra un'interazione causale. In caso di terapie concomitanti consultare medico o farmacista prima di utilizzare integratori concentrati; non modificare autonomamente le terapie."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 1578,
+        "type": "pdb_medicine",
+        "title": "Curcuma — Curcuma longa: usi storici, curcumina e sicurezza",
+        "body_text": "La curcuma (Curcuma longa L.) fornisce dai rizomi una spezia intensamente colorata, ampiamente utilizzata come alimento e colorante. Gli impieghi medici tradizionali sono documentati in James A. Duke, Duke's Handbook of Medicinal Plants of the Bible (2008), «Turmeric», pp. 162–168. Gli impieghi storici, gli esperimenti biochimici e le eventuali prove cliniche vanno tenuti distinti: un elenco di attività non dimostra efficacia terapeutica negli esseri umani.\nIl rizoma, la spezia e la curcuminaLa curcuma alimentare contiene curcuminoidi (fra cui curcumina), polisaccaridi e componenti aromatiche dell'olio volatile. La curcumina non è sinonimo dell'intero rizoma né di tutti gli estratti; concentrazioni e biodisponibilità differiscono notevolmente fra preparazioni. Le formulazioni con piperina possono aumentare l'assorbimento e modificare il profilo delle interazioni.\nAttività e indicazioni repertoriate da DukeAlle pp. 165–167 Duke raccoglie attività e indicazioni attribuite in diverse medicine tradizionali e in studi sperimentali, inclusi modelli di infiammazione e altri processi biologici. Il loro elenco non costituisce una prova che assumere curcuma tratti tumori, diabete, infezioni o malattie epatiche. Gli studi citati variano per preparato, disegno, qualità e popolazione. La sezione Dosages contiene pratiche alimentari e quantità terapeutiche storiche: nessuna di esse viene proposta come dose raccomandata.\nDownsides: colecisti e vie biliariNella sezione Downsides (pp. 167–168) Duke presenta cautele per ostruzione delle vie biliari, calcoli e disturbi gastrointestinali. La letteratura più recente richiede ulteriore prudenza nell'impiego di integratori concentrati, soprattutto in presenza di patologie o farmaci concomitanti. È importante non trasferire automaticamente le controindicazioni dei preparati ad alto dosaggio alle piccole quantità normalmente usate in cucina.\nIntegratori e segnalazioni di danno epaticoIl National Center for Complementary and Integrative Health (NCCIH) richiama rare segnalazioni di danno epatico associate a integratori contenenti curcuma o curcumina. Formulazioni ad alta biodisponibilità possono richiedere precauzioni particolari. Sintomi come ittero, urine scure, forte nausea o stanchezza insolita durante l'assunzione di integratori richiedono la sospensione del prodotto e una valutazione sanitaria. Non utilizzare estratti concentrati senza consultare un professionista sanitario, specialmente in gravidanza, allattamento o presenza di malattie della colecisti o del fegato.\nExtracts: interpretare correttamente studi sperimentaliLa sezione Extracts di Duke (p. 168) descrive risultati su curcumina e derivati in colture cellulari, modelli animali e piccoli studi sull'uomo. La variabilità delle formulazioni e la qualità limitata di parte delle ricerche impongono di non promettere una cura o una prevenzione certa di malattie. La ricerca farmacologica attuale rimane distinta dalla valutazione storica delle spezie citate nella Bibbia.\nBibliografiaDuke, Duke's Handbook of Medicinal Plants of the Bible (2008), «Turmeric», pp. 162–168, figura 1.40 p.163; NCCIH — Turmeric: Usefulness and Safety; Kew POWO — Curcuma longa L.. Queste informazioni sono divulgative e non costituiscono istruzioni terapeutiche.\nEvidenze cliniche e farmacovigilanza: danno epaticoHalegoua-DeMarzio e collaboratori (2023) hanno descritto dieci casi di danno epatico associato a prodotti contenenti curcuma nel registro statunitense DILIN: nove con quadro epatocellulare, cinque ricoveri e un decesso. L'associazione con HLA-B*35:01 osservata in sette pazienti suggerisce una suscettibilità individuale, ma non costituisce un test predittivo universale. Nei sette prodotti analizzati fu confermata la presenza di curcuma e tre contenevano anche piperina. Non si può attribuire ogni caso alla piperina, né stimare la frequenza del danno in tutti gli utilizzatori da questa serie. Studio DILIN.La TGA australiana (15 agosto 2023) segnala un rischio raro ma potenzialmente grave associato a medicinali e integratori contenenti curcuma o curcumina, distinto dall'esposizione culinaria abituale. In presenza di ittero, urine scure, nausea persistente o altri sintomi compatibili con danno epatico durante l'assunzione, sospendere il prodotto e richiedere tempestivamente assistenza sanitaria. Le segnalazioni di farmacovigilanza non sono stime di incidenza. Avviso TGA.Monografia EMA e limiti delle indicazioniLa monografia EMA/HMPC/329755/2017, adottata nel 2018, riconosce l'uso tradizionale di specifici preparati del rizoma per il sollievo di disturbi digestivi lievi. Non si tratta di un uso clinico consolidato (well-established use), né di un'indicazione per curcumina isolata, integratori ad assorbimento potenziato o altre patologie. La monografia indica ipersensibilità come controindicazione e sconsiglia l'uso in presenza di patologie epatiche o biliari, nei minori e in gravidanza e allattamento; per queste ultime popolazioni le riserve derivano dalla mancanza di dati adeguati.L'addendum EMA/HMPC/81467/2025, adottato nel novembre 2025 e pubblicato nel 2026, considera segnalazioni di danno epatico e studi sulle interazioni. Il comitato non ha disposto una revisione della monografia per i dati disponibili, anche per la caratterizzazione incompleta dei prodotti e le esposizioni concomitanti nei casi segnalati. Il documento propone di esplorare, nel riesame successivo, avvertenze per le interazioni con potenziatori della biodisponibilità. L'assenza di modifiche della monografia non equivale a sicurezza generalizzata o assenza di interazioni per gli integratori. Monografia e addendum EMA. Nessuna posologia viene proposta.",
+        "body_html_base64": "PHA+TGEgPHN0cm9uZz5jdXJjdW1hICg8ZW0+Q3VyY3VtYSBsb25nYTwvZW0+IEwuKTwvc3Ryb25nPiBmb3JuaXNjZSBkYWkgPHN0cm9uZz5yaXpvbWk8L3N0cm9uZz4gdW5hIHNwZXppYSBpbnRlbnNhbWVudGUgY29sb3JhdGEsIGFtcGlhbWVudGUgdXRpbGl6emF0YSBjb21lIGFsaW1lbnRvIGUgY29sb3JhbnRlLiBHbGkgaW1waWVnaGkgbWVkaWNpIHRyYWRpemlvbmFsaSBzb25vIGRvY3VtZW50YXRpIGluIDxzdHJvbmc+SmFtZXMgQS4gRHVrZSwgPGVtPkR1a2UncyBIYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgyMDA4KSwgwqtUdXJtZXJpY8K7LCBwcC4gMTYy4oCTMTY4PC9zdHJvbmc+LiBHbGkgaW1waWVnaGkgc3RvcmljaSwgZ2xpIGVzcGVyaW1lbnRpIGJpb2NoaW1pY2kgZSBsZSBldmVudHVhbGkgcHJvdmUgY2xpbmljaGUgdmFubm8gdGVudXRpIGRpc3RpbnRpOiA8c3Ryb25nPnVuIGVsZW5jbyBkaSBhdHRpdml0w6Agbm9uIGRpbW9zdHJhIGVmZmljYWNpYSB0ZXJhcGV1dGljYSBuZWdsaSBlc3NlcmkgdW1hbmk8L3N0cm9uZz4uPC9wPgo8aDI+SWwgcml6b21hLCBsYSBzcGV6aWEgZSBsYSBjdXJjdW1pbmE8L2gyPjxwPkxhIGN1cmN1bWEgYWxpbWVudGFyZSBjb250aWVuZSA8c3Ryb25nPmN1cmN1bWlub2lkaTwvc3Ryb25nPiAoZnJhIGN1aSBjdXJjdW1pbmEpLCBwb2xpc2FjY2FyaWRpIGUgY29tcG9uZW50aSBhcm9tYXRpY2hlIGRlbGwnb2xpbyB2b2xhdGlsZS4gTGEgPHN0cm9uZz5jdXJjdW1pbmE8L3N0cm9uZz4gbm9uIMOoIHNpbm9uaW1vIGRlbGwnaW50ZXJvIHJpem9tYSBuw6kgZGkgdHV0dGkgZ2xpIGVzdHJhdHRpOyBjb25jZW50cmF6aW9uaSBlIGJpb2Rpc3BvbmliaWxpdMOgIGRpZmZlcmlzY29ubyBub3Rldm9sbWVudGUgZnJhIHByZXBhcmF6aW9uaS4gTGUgZm9ybXVsYXppb25pIGNvbiA8c3Ryb25nPnBpcGVyaW5hPC9zdHJvbmc+IHBvc3Nvbm8gYXVtZW50YXJlIGwnYXNzb3JiaW1lbnRvIGUgbW9kaWZpY2FyZSBpbCBwcm9maWxvIGRlbGxlIGludGVyYXppb25pLjwvcD4KPGgyPkF0dGl2aXTDoCBlIGluZGljYXppb25pIHJlcGVydG9yaWF0ZSBkYSBEdWtlPC9oMj48cD5BbGxlIHBwLiAxNjXigJMxNjcgRHVrZSByYWNjb2dsaWUgYXR0aXZpdMOgIGUgaW5kaWNhemlvbmkgYXR0cmlidWl0ZSBpbiBkaXZlcnNlIG1lZGljaW5lIHRyYWRpemlvbmFsaSBlIGluIHN0dWRpIHNwZXJpbWVudGFsaSwgaW5jbHVzaSBtb2RlbGxpIGRpIGluZmlhbW1hemlvbmUgZSBhbHRyaSBwcm9jZXNzaSBiaW9sb2dpY2kuIElsIGxvcm8gZWxlbmNvIG5vbiBjb3N0aXR1aXNjZSB1bmEgcHJvdmEgY2hlIGFzc3VtZXJlIGN1cmN1bWEgdHJhdHRpIDxzdHJvbmc+dHVtb3JpLCBkaWFiZXRlLCBpbmZlemlvbmkgbyBtYWxhdHRpZSBlcGF0aWNoZTwvc3Ryb25nPi4gR2xpIHN0dWRpIGNpdGF0aSB2YXJpYW5vIHBlciBwcmVwYXJhdG8sIGRpc2Vnbm8sIHF1YWxpdMOgIGUgcG9wb2xhemlvbmUuIExhIHNlemlvbmUgPGVtPkRvc2FnZXM8L2VtPiBjb250aWVuZSBwcmF0aWNoZSBhbGltZW50YXJpIGUgcXVhbnRpdMOgIHRlcmFwZXV0aWNoZSBzdG9yaWNoZTogbmVzc3VuYSBkaSBlc3NlIHZpZW5lIHByb3Bvc3RhIGNvbWUgZG9zZSByYWNjb21hbmRhdGEuPC9wPgo8aDI+RG93bnNpZGVzOiBjb2xlY2lzdGkgZSB2aWUgYmlsaWFyaTwvaDI+PHA+TmVsbGEgc2V6aW9uZSA8ZW0+RG93bnNpZGVzPC9lbT4gKHBwLiAxNjfigJMxNjgpIER1a2UgcHJlc2VudGEgY2F1dGVsZSBwZXIgPHN0cm9uZz5vc3RydXppb25lIGRlbGxlIHZpZSBiaWxpYXJpLCBjYWxjb2xpIGUgZGlzdHVyYmkgZ2FzdHJvaW50ZXN0aW5hbGk8L3N0cm9uZz4uIExhIGxldHRlcmF0dXJhIHBpw7kgcmVjZW50ZSByaWNoaWVkZSB1bHRlcmlvcmUgcHJ1ZGVuemEgbmVsbCdpbXBpZWdvIGRpIGludGVncmF0b3JpIGNvbmNlbnRyYXRpLCBzb3ByYXR0dXR0byBpbiBwcmVzZW56YSBkaSBwYXRvbG9naWUgbyBmYXJtYWNpIGNvbmNvbWl0YW50aS4gw4ggaW1wb3J0YW50ZSBub24gdHJhc2ZlcmlyZSBhdXRvbWF0aWNhbWVudGUgbGUgY29udHJvaW5kaWNhemlvbmkgZGVpIHByZXBhcmF0aSBhZCBhbHRvIGRvc2FnZ2lvIGFsbGUgcGljY29sZSBxdWFudGl0w6Agbm9ybWFsbWVudGUgdXNhdGUgaW4gY3VjaW5hLjwvcD4KPGgyPkludGVncmF0b3JpIGUgc2VnbmFsYXppb25pIGRpIGRhbm5vIGVwYXRpY288L2gyPjxwPklsIDxhIGhyZWY9Imh0dHBzOi8vd3d3Lm5jY2loLm5paC5nb3YvaGVhbHRoL3R1cm1lcmljIj5OYXRpb25hbCBDZW50ZXIgZm9yIENvbXBsZW1lbnRhcnkgYW5kIEludGVncmF0aXZlIEhlYWx0aCAoTkNDSUgpPC9hPiByaWNoaWFtYSByYXJlIHNlZ25hbGF6aW9uaSBkaSA8c3Ryb25nPmRhbm5vIGVwYXRpY28gYXNzb2NpYXRlIGEgaW50ZWdyYXRvcmkgY29udGVuZW50aSBjdXJjdW1hIG8gY3VyY3VtaW5hPC9zdHJvbmc+LiBGb3JtdWxhemlvbmkgYWQgYWx0YSBiaW9kaXNwb25pYmlsaXTDoCBwb3Nzb25vIHJpY2hpZWRlcmUgcHJlY2F1emlvbmkgcGFydGljb2xhcmkuIFNpbnRvbWkgY29tZSBpdHRlcm8sIHVyaW5lIHNjdXJlLCBmb3J0ZSBuYXVzZWEgbyBzdGFuY2hlenphIGluc29saXRhIGR1cmFudGUgbCdhc3N1bnppb25lIGRpIGludGVncmF0b3JpIHJpY2hpZWRvbm8gbGEgc29zcGVuc2lvbmUgZGVsIHByb2RvdHRvIGUgdW5hIHZhbHV0YXppb25lIHNhbml0YXJpYS4gTm9uIHV0aWxpenphcmUgZXN0cmF0dGkgY29uY2VudHJhdGkgc2VuemEgY29uc3VsdGFyZSB1biBwcm9mZXNzaW9uaXN0YSBzYW5pdGFyaW8sIHNwZWNpYWxtZW50ZSBpbiBncmF2aWRhbnphLCBhbGxhdHRhbWVudG8gbyBwcmVzZW56YSBkaSBtYWxhdHRpZSBkZWxsYSBjb2xlY2lzdGkgbyBkZWwgZmVnYXRvLjwvcD4KPGgyPkV4dHJhY3RzOiBpbnRlcnByZXRhcmUgY29ycmV0dGFtZW50ZSBzdHVkaSBzcGVyaW1lbnRhbGk8L2gyPjxwPkxhIHNlemlvbmUgPGVtPkV4dHJhY3RzPC9lbT4gZGkgRHVrZSAocC4gMTY4KSBkZXNjcml2ZSByaXN1bHRhdGkgc3UgY3VyY3VtaW5hIGUgZGVyaXZhdGkgaW4gPHN0cm9uZz5jb2x0dXJlIGNlbGx1bGFyaSwgbW9kZWxsaSBhbmltYWxpIGUgcGljY29saSBzdHVkaSBzdWxsJ3VvbW88L3N0cm9uZz4uIExhIHZhcmlhYmlsaXTDoCBkZWxsZSBmb3JtdWxhemlvbmkgZSBsYSBxdWFsaXTDoCBsaW1pdGF0YSBkaSBwYXJ0ZSBkZWxsZSByaWNlcmNoZSBpbXBvbmdvbm8gZGkgbm9uIHByb21ldHRlcmUgdW5hIGN1cmEgbyB1bmEgcHJldmVuemlvbmUgY2VydGEgZGkgbWFsYXR0aWUuIExhIHJpY2VyY2EgZmFybWFjb2xvZ2ljYSBhdHR1YWxlIHJpbWFuZSBkaXN0aW50YSBkYWxsYSB2YWx1dGF6aW9uZSBzdG9yaWNhIGRlbGxlIHNwZXppZSBjaXRhdGUgbmVsbGEgQmliYmlhLjwvcD4KPGgyPkJpYmxpb2dyYWZpYTwvaDI+PHA+RHVrZSwgPGVtPkR1a2UncyBIYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgyMDA4KSwgwqtUdXJtZXJpY8K7LCA8c3Ryb25nPnBwLiAxNjLigJMxNjg8L3N0cm9uZz4sIGZpZ3VyYSAxLjQwIHAuMTYzOyA8YSBocmVmPSJodHRwczovL3d3dy5uY2NpaC5uaWguZ292L2hlYWx0aC90dXJtZXJpYyI+TkNDSUgg4oCUIFR1cm1lcmljOiBVc2VmdWxuZXNzIGFuZCBTYWZldHk8L2E+OyA8YSBocmVmPSJodHRwczovL3Bvd28uc2NpZW5jZS5rZXcub3JnL3RheG9uL3Vybjpsc2lkOmlwbmkub3JnOm5hbWVzOjc5NjQ1MS0xIj5LZXcgUE9XTyDigJQgPGVtPkN1cmN1bWEgbG9uZ2E8L2VtPiBMLjwvYT4uIFF1ZXN0ZSBpbmZvcm1hemlvbmkgc29ubyBkaXZ1bGdhdGl2ZSBlIG5vbiBjb3N0aXR1aXNjb25vIGlzdHJ1emlvbmkgdGVyYXBldXRpY2hlLjwvcD4KPGgyPkV2aWRlbnplIGNsaW5pY2hlIGUgZmFybWFjb3ZpZ2lsYW56YTogZGFubm8gZXBhdGljbzwvaDI+PHA+SGFsZWdvdWEtRGVNYXJ6aW8gZSBjb2xsYWJvcmF0b3JpICgyMDIzKSBoYW5ubyBkZXNjcml0dG8gZGllY2kgY2FzaSBkaSBkYW5ubyBlcGF0aWNvIGFzc29jaWF0byBhIHByb2RvdHRpIGNvbnRlbmVudGkgY3VyY3VtYSBuZWwgcmVnaXN0cm8gc3RhdHVuaXRlbnNlIERJTElOOiBub3ZlIGNvbiBxdWFkcm8gZXBhdG9jZWxsdWxhcmUsIGNpbnF1ZSByaWNvdmVyaSBlIHVuIGRlY2Vzc28uIEwnYXNzb2NpYXppb25lIGNvbiBITEEtQiozNTowMSBvc3NlcnZhdGEgaW4gc2V0dGUgcGF6aWVudGkgc3VnZ2VyaXNjZSB1bmEgc3VzY2V0dGliaWxpdMOgIGluZGl2aWR1YWxlLCBtYSBub24gY29zdGl0dWlzY2UgdW4gdGVzdCBwcmVkaXR0aXZvIHVuaXZlcnNhbGUuIE5laSBzZXR0ZSBwcm9kb3R0aSBhbmFsaXp6YXRpIGZ1IGNvbmZlcm1hdGEgbGEgcHJlc2VuemEgZGkgY3VyY3VtYSBlIHRyZSBjb250ZW5ldmFubyBhbmNoZSBwaXBlcmluYS4gTm9uIHNpIHB1w7IgYXR0cmlidWlyZSBvZ25pIGNhc28gYWxsYSBwaXBlcmluYSwgbsOpIHN0aW1hcmUgbGEgZnJlcXVlbnphIGRlbCBkYW5ubyBpbiB0dXR0aSBnbGkgdXRpbGl6emF0b3JpIGRhIHF1ZXN0YSBzZXJpZS4gPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEwMTYvai5hbWptZWQuMjAyMi4wOS4wMjYiPlN0dWRpbyBESUxJTjwvYT4uPC9wPjxwPkxhIFRHQSBhdXN0cmFsaWFuYSAoMTUgYWdvc3RvIDIwMjMpIHNlZ25hbGEgdW4gcmlzY2hpbyByYXJvIG1hIHBvdGVuemlhbG1lbnRlIGdyYXZlIGFzc29jaWF0byBhIG1lZGljaW5hbGkgZSBpbnRlZ3JhdG9yaSBjb250ZW5lbnRpIGN1cmN1bWEgbyBjdXJjdW1pbmEsIGRpc3RpbnRvIGRhbGwnZXNwb3NpemlvbmUgY3VsaW5hcmlhIGFiaXR1YWxlLiBJbiBwcmVzZW56YSBkaSBpdHRlcm8sIHVyaW5lIHNjdXJlLCBuYXVzZWEgcGVyc2lzdGVudGUgbyBhbHRyaSBzaW50b21pIGNvbXBhdGliaWxpIGNvbiBkYW5ubyBlcGF0aWNvIGR1cmFudGUgbCdhc3N1bnppb25lLCBzb3NwZW5kZXJlIGlsIHByb2RvdHRvIGUgcmljaGllZGVyZSB0ZW1wZXN0aXZhbWVudGUgYXNzaXN0ZW56YSBzYW5pdGFyaWEuIExlIHNlZ25hbGF6aW9uaSBkaSBmYXJtYWNvdmlnaWxhbnphIG5vbiBzb25vIHN0aW1lIGRpIGluY2lkZW56YS4gPGEgaHJlZj0iaHR0cHM6Ly93d3cudGdhLmdvdi5hdS9zYWZldHkvc2FmZXR5LW1vbml0b3JpbmctYW5kLWluZm9ybWF0aW9uL3NhZmV0eS1hbGVydHMvbWVkaWNpbmVzLWNvbnRhaW5pbmctdHVybWVyaWMtb3ItY3VyY3VtaW4tcmlzay1saXZlci1pbmp1cnkiPkF2dmlzbyBUR0E8L2E+LjwvcD48aDI+TW9ub2dyYWZpYSBFTUEgZSBsaW1pdGkgZGVsbGUgaW5kaWNhemlvbmk8L2gyPjxwPkxhIG1vbm9ncmFmaWEgRU1BL0hNUEMvMzI5NzU1LzIwMTcsIGFkb3R0YXRhIG5lbCAyMDE4LCByaWNvbm9zY2UgbCd1c28gdHJhZGl6aW9uYWxlIGRpIHNwZWNpZmljaSBwcmVwYXJhdGkgZGVsIHJpem9tYSBwZXIgaWwgc29sbGlldm8gZGkgZGlzdHVyYmkgZGlnZXN0aXZpIGxpZXZpLiBOb24gc2kgdHJhdHRhIGRpIHVuIHVzbyBjbGluaWNvIGNvbnNvbGlkYXRvICh3ZWxsLWVzdGFibGlzaGVkIHVzZSksIG7DqSBkaSB1bidpbmRpY2F6aW9uZSBwZXIgY3VyY3VtaW5hIGlzb2xhdGEsIGludGVncmF0b3JpIGFkIGFzc29yYmltZW50byBwb3RlbnppYXRvIG8gYWx0cmUgcGF0b2xvZ2llLiBMYSBtb25vZ3JhZmlhIGluZGljYSBpcGVyc2Vuc2liaWxpdMOgIGNvbWUgY29udHJvaW5kaWNhemlvbmUgZSBzY29uc2lnbGlhIGwndXNvIGluIHByZXNlbnphIGRpIHBhdG9sb2dpZSBlcGF0aWNoZSBvIGJpbGlhcmksIG5laSBtaW5vcmkgZSBpbiBncmF2aWRhbnphIGUgYWxsYXR0YW1lbnRvOyBwZXIgcXVlc3RlIHVsdGltZSBwb3BvbGF6aW9uaSBsZSByaXNlcnZlIGRlcml2YW5vIGRhbGxhIG1hbmNhbnphIGRpIGRhdGkgYWRlZ3VhdGkuPC9wPjxwPkwnYWRkZW5kdW0gRU1BL0hNUEMvODE0NjcvMjAyNSwgYWRvdHRhdG8gbmVsIG5vdmVtYnJlIDIwMjUgZSBwdWJibGljYXRvIG5lbCAyMDI2LCBjb25zaWRlcmEgc2VnbmFsYXppb25pIGRpIGRhbm5vIGVwYXRpY28gZSBzdHVkaSBzdWxsZSBpbnRlcmF6aW9uaS4gSWwgY29taXRhdG8gbm9uIGhhIGRpc3Bvc3RvIHVuYSByZXZpc2lvbmUgZGVsbGEgbW9ub2dyYWZpYSBwZXIgaSBkYXRpIGRpc3BvbmliaWxpLCBhbmNoZSBwZXIgbGEgY2FyYXR0ZXJpenphemlvbmUgaW5jb21wbGV0YSBkZWkgcHJvZG90dGkgZSBsZSBlc3Bvc2l6aW9uaSBjb25jb21pdGFudGkgbmVpIGNhc2kgc2VnbmFsYXRpLiBJbCBkb2N1bWVudG8gcHJvcG9uZSBkaSBlc3Bsb3JhcmUsIG5lbCByaWVzYW1lIHN1Y2Nlc3Npdm8sIGF2dmVydGVuemUgcGVyIGxlIGludGVyYXppb25pIGNvbiBwb3RlbnppYXRvcmkgZGVsbGEgYmlvZGlzcG9uaWJpbGl0w6AuIEwnYXNzZW56YSBkaSBtb2RpZmljaGUgZGVsbGEgbW9ub2dyYWZpYSBub24gZXF1aXZhbGUgYSBzaWN1cmV6emEgZ2VuZXJhbGl6emF0YSBvIGFzc2VuemEgZGkgaW50ZXJhemlvbmkgcGVyIGdsaSBpbnRlZ3JhdG9yaS4gPGEgaHJlZj0iaHR0cHM6Ly93d3cuZW1hLmV1cm9wYS5ldS9lbi9tZWRpY2luZXMvaGVyYmFsL2N1cmN1bWFlLWxvbmdhZS1yaGl6b21hIj5Nb25vZ3JhZmlhIGUgYWRkZW5kdW0gRU1BPC9hPi4gTmVzc3VuYSBwb3NvbG9naWEgdmllbmUgcHJvcG9zdGEuPC9wPg==",
+        "excerpt_text": "Curcuma longa in Duke pp. 162–168: usi del rizoma, studi sulla curcumina e limiti delle prove, con sicurezza aggiornata NCCIH.",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 15:56:57",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/curcuma-curcuma-longa-usi-storici-curcumina-e-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "1575",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "EMA #9003 riconosce esclusivamente l'uso tradizionale di preparati definiti del rizoma per disturbi digestivi lievi, non un uso consolidato. Gli studi clinici citati genericamente nel repertorio non consentono una classificazione superiore per un preparato specifico in questo dossier. La serie DILIN #9001, l'avviso TGA #9002 e l'addendum #9004 riguardano il rischio epatico e le incertezze sui prodotti, non efficacia; non estendere a curcumina isolata o formulazioni potenziate.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "Possibili disturbi gastrointestinali. La serie DILIN di Halegoua-DeMarzio et al. (2023) e l'avviso TGA del 15 agosto 2023 documentano un rischio di danno epatico associato a medicinali e integratori di curcuma o curcumina, raro secondo TGA ma potenzialmente grave, forse maggiore con formulazioni ad assorbimento potenziato. La casistica non consente una stima di incidenza né attribuzione esclusiva alla piperina. Distinguere il consumo culinario abituale. In caso di ittero, urine scure o nausea persistente durante l'assunzione di integratori, sospendere il prodotto e richiedere tempestivamente assistenza sanitaria.",
+          "pdb_contraindications": "Per i preparati medicinali del rizoma definiti nella monografia EMA/HMPC/329755/2017, ipersensibilità come controindicazione; uso sconsigliato in caso di ostruzione biliare, colangite, calcoli, altre patologie biliari o epatiche, nei minori e in gravidanza/allattamento secondo le rispettive cautele della monografia. TGA raccomanda di evitare medicinali e integratori contenenti curcuma o curcumina in presenza di patologie epatiche attuali o pregresse. Queste indicazioni non costituiscono un divieto generalizzato della spezia alimentare.",
+          "pdb_interactions": "La monografia EMA del rizoma non riporta interazioni per i preparati definiti; ciò non dimostra l'assenza di interazioni per ogni integratore. L'addendum EMA/HMPC/81467/2025 richiama la necessità di approfondire il ruolo dei potenziatori della biodisponibilità. La presenza di piperina in alcuni prodotti associati a danno epatico non dimostra un'interazione causale. In caso di terapie concomitanti consultare medico o farmacista prima di utilizzare integratori concentrati; non modificare autonomamente le terapie.",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 6,
+        "items": [
+          {
+            "id": "917",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1578",
+            "page_start": "162",
+            "page_end": "168",
+            "locator": "Duke 2008 Turmeric Dosages Downsides Extracts pp167-168",
+            "claim_summary": "Distinguere medicina tradizionale e studi clinici; cautele per calcoli biliari ed estratti concentrati.",
+            "checked_at": "2026-11-19 18:43:44"
+          },
+          {
+            "id": "918",
+            "source_id": "5291",
+            "object_type": "pdb_medicine",
+            "object_id": "1578",
+            "page_start": "",
+            "page_end": "",
+            "locator": "NCCIH — Turmeric: Usefulness and Safety; aggiornamento aprile 2025, What Do We Know About Safety?",
+            "claim_summary": "Segnalazioni di danno epatico in persone che hanno assunto formulazioni di curcumina ad alta biodisponibilità; non equiparare gli integratori all'impiego culinario. La fonte non dimostra efficacia terapeutica generalizzata.",
+            "checked_at": "2026-11-29 10:21:12"
+          },
+          {
+            "id": "6494",
+            "source_id": "9001",
+            "object_type": "pdb_medicine",
+            "object_id": "1578",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract; PMID 36252717; Am J Med 136(2):200–206",
+            "claim_summary": "Serie DILIN di dieci casi di danno epatico associato a prodotti di curcuma, prevalentemente epatocellulare; associazione HLA-B*35:01, non test predittivo universale. Non stima l’incidenza né dimostra causalità esclusiva della piperina.",
+            "checked_at": "2026-11-29 16:55:50"
+          },
+          {
+            "id": "6495",
+            "source_id": "9002",
+            "object_type": "pdb_medicine",
+            "object_id": "1578",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Avviso 15 agosto 2023, sezioni Information for consumers e health professionals",
+            "claim_summary": "Segnalazioni di farmacovigilanza: rischio epatico raro ma potenzialmente grave per prodotti medicinali e integratori; possibile maggior rischio con biodisponibilità aumentata. Distinguere consumo culinario abituale.",
+            "checked_at": "2026-11-29 16:55:51"
+          },
+          {
+            "id": "6496",
+            "source_id": "9003",
+            "object_type": "pdb_medicine",
+            "object_id": "1578",
+            "page_start": "",
+            "page_end": "",
+            "locator": "§§4.1, 4.3–4.6, pp. 4–5; EMA/HMPC/329755/2017",
+            "claim_summary": "Uso tradizionale di specifici preparati del rizoma per disturbi digestivi lievi, non well-established use; precauzioni epatobiliari e per gravidanza/allattamento. Non generalizzare agli integratori.",
+            "checked_at": "2026-11-29 16:55:53"
+          },
+          {
+            "id": "6497",
+            "source_id": "9004",
+            "object_type": "pdb_medicine",
+            "object_id": "1578",
+            "page_start": "",
+            "page_end": "",
+            "locator": "pp. 3, 5–6; EMA/HMPC/81467/2025",
+            "claim_summary": "Addendum adottato nel 2025: dati disponibili non sufficienti per modificare la monografia; necessità di considerare interazioni con potenziatori della biodisponibilità. Non certifica sicurezza generale degli integratori.",
+            "checked_at": "2026-11-29 16:55:54"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 1116,
+      "patch": {
+        "pdb_contraindications": "Evitare preparati concentrati non controllati, soprattutto in presenza di patologie epatiche, ipersensibilità o durante gravidanza e allattamento, per rischio o insufficienza dei dati; si tratta di precauzioni, non di controindicazioni autorizzate per un medicinale di cassia. Evitare applicazioni domestiche di oli essenziali irritanti. Il BfR valuta l'esposizione ripetuta alla cumarina, non una posologia medicinale. La monografia EMA di Cinnamomum verum non è trasferibile automaticamente alla cassia.",
+        "pdb_interactions": "Brancheau et al. (2015) descrivono epatite dopo un integratore di cannella durante terapia con statina: segnale clinico, non prova di interazione causale, specie e composizione non accertate. L'avvertenza storica di Duke sulla tetraciclina non equivale a interazione clinica verificata. Gli studi glicemici eterogenei e la cumarina naturale non dimostrano rispettivamente interazioni con antidiabetici o un effetto anticoagulante equivalente ai farmaci cumarinici. Consultare medico o farmacista prima di assumere integratori, senza interrompere i farmaci prescritti."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 1116,
+        "type": "pdb_medicine",
+        "title": "Cassia — Corteccia, cumarina, usi tradizionali e sicurezza",
+        "body_text": "La cassia cinese Cinnamomum aromaticum Nees è soprattutto un aroma alimentare da corteccia, con altri impieghi di frutti immaturi essiccati (cassia buds). Duke 2008 «Cassia» pp104–108 cataloga pratiche di medicina cinese, Unani e altre tradizioni e numerose attività o indicazioni: digestive, antidiarroiche, analgesiche, antimicrobiche e ipotesi per malattie gravi, non convalidate come cure cliniche. Nel repertorio compaiono cinnamaldeide e attività sperimentali in vitro o su animali; i dosaggi storici riportati non sono prescrizioni da seguire.Avvertenze documentateBfR segnala la cumarina spesso più elevata nella cassia rispetto alla cannella di Ceylon: TDI di riferimento 0,1 mg/kg di peso corporeo al giorno per esposizione ripetuta, non posologia suggerita. L'olio essenziale concentrato, ricco di cinnamaldeide, è irritante e potenzialmente allergenico; la cautela è maggiore in gravidanza, malattie epatiche, farmaci e sensibilità cutanea. Duke riporta un possibile problema con tetraciclina come avvertenza storica, non conclusione automaticamente applicabile a ogni alimento. La monografia EMA «Cinnamomi cortex» riguarda C. verum e non approva indiscriminatamente C. aromaticum.Prove scientificheLa rassegna del 2021 discute fitocomposti della corteccia e studi preclinici. Non emerge prova che la spezia normalmente consumata curi cancro, HIV, infezioni o diabete. L'uso tradizionale è documentato senza confondersi con indicazioni mediche moderne.Studi clinici controllati e risultati discordantiKhan et al. (2003, Diabetes Care 26:3215–3218, pp. 3215–3216, tab. 1) descrivono 60 partecipanti in sei gruppi, 40 giorni di intervento e altri 20 di osservazione senza intervento; tutti assumevano glibenclamide. Gli autori dichiarano una certificazione del materiale denominato Cinnamomum cassia da parte del servizio forestale di Peshawar, ma non indicano un codice di campione d’erbario né un profilo chimico che consenta una verifica indipendente. Le riduzioni di glicemia e lipidi dichiarate dagli autori non sono evidenza affidabile di efficacia: il 20 agosto 2025 la rivista ha pubblicato una Expression of Concern (Diabetes Care 48:1646), segnalando squilibri basali fra gruppi, randomizzazione e analisi statistiche insufficientemente documentate, possibili errori nelle misure di variabilità e assenza di accesso ai dati originali. Non è una ritrattazione, ma un’avvertenza sostanziale sull’attendibilità del lavoro.Suppapitiporn, Kanpaksi e Suppapitiporn (2006, J Med Assoc Thai 89 Suppl 3:S200–205) non osservano differenze statisticamente significative per HbA1c, glicemia a digiuno o lipidi fra cassia e placebo in 60 partecipanti in terapia con metformina o sulfoniluree per 12 settimane. Nel riassunto originale non sono riportati i criteri di autenticazione botanica del materiale; la valutazione si limita ai dati disponibili nel riassunto. Questi studi non giustificano indicazioni posologiche né la sostituzione delle terapie prescritte.Il BfR, nella FAQ sulla cumarina, riporta una concentrazione media di circa 3000 mg/kg nelle cassie commerciali monitorate, con ampia variabilità. A titolo di esempio tossicologico, 2 g di una cassia con quella concentrazione contengono 6 mg di cumarina, corrispondenti al TDI per un adulto di 60 kg (0,1 mg/kg al giorno). Non è una dose consigliata o una soglia di tossicità acuta; conta l'esposizione ripetuta, anche da altri alimenti. La composizione della spezia non coincide con quella dell'olio essenziale.Grilli Caiola et al. (2013, p.92) descrivono impieghi aromatici e medicinali tradizionali. La caratterizzazione di PROSEA per la cassia cinese indica soprattutto cinnamaldeide negli oli di foglie e corteccia, non una generica preparazione a base di canfora. Le attribuzioni di attività cardiaca e respiratoria del volume non costituiscono indicazioni cliniche.Autenticazione dei preparati nelle sperimentazioni clinicheOketch-Rabah, Marles e Brinckmann (2018, pp. 439 e 442) hanno riesaminato dieci studi clinici (577 partecipanti complessivi) già inclusi in una revisione sistematica: nella maggioranza non era confermata l’identità botanica del prodotto. Gli autori raccomandano di documentare specie, organo vegetale, preparazione, composizione chimica, lotto, metodo di autenticazione e campione d’erbario. La certificazione dichiarata nello studio di Khan del 2003 non risolve le criticità statistiche segnalate dall’ADA nel 2025. La nomenclatura delle specie utilizzata nel 2018 va confrontata con quella attuale di Kew. I risultati clinici e i dati di sicurezza non sono automaticamente trasferibili fra specie e preparazioni diverse.Cumarina: biodisponibilità e limiti delle evidenze clinicheAbraham et al. (2011, Molecular Nutrition &amp; Food Research 55:644–653, abstract) hanno confrontato quattro formulazioni in 24 volontari sani; il recupero urinario medio del metabolita 7-idrossicumarina era valutabile in 23. La matrice alimentare della cassia non impediva un assorbimento rilevante della cumarina. Il disegno di breve durata non misura l'incidenza del danno epatico né la sicurezza cronica. Il parere BfR 036/2012, sintesi inglese p.1, conferma l'applicabilità alla matrice alimentare della dose giornaliera tollerabile (TDI) della cumarina di 0,1 mg/kg di peso corporeo. Il parere riprende lo studio biocinetico e non è una replica sperimentale indipendente. La TDI riguarda l'esposizione ripetuta complessiva, non è una posologia di cannella né una soglia di tossicità acuta; il tenore di cumarina varia tra prodotti.Brancheau et al. (2015, American Journal of Case Reports 16:250–254) descrivono un caso di epatite in una donna di 73 anni dopo l'introduzione di un integratore di cannella durante una terapia con statina, con ripresa successiva della statina senza recidiva riferita. Si tratta di un segnale clinico, non della dimostrazione di un'interazione causale o della responsabilità esclusiva della cumarina. Specie e composizione del prodotto non sono accertate nei passaggi consultati: il caso non va attribuito specificamente a Cinnamomum aromaticum. In presenza di malattie epatiche o terapie concomitanti consultare il medico prima di assumere integratori concentrati; non interrompere autonomamente i farmaci prescritti.",
+        "body_html_base64": "PHA+TGEgY2Fzc2lhIGNpbmVzZSA8ZW0+Q2lubmFtb211bSBhcm9tYXRpY3VtPC9lbT4gTmVlcyDDqCBzb3ByYXR0dXR0byB1biA8c3Ryb25nPmFyb21hIGFsaW1lbnRhcmUgZGEgY29ydGVjY2lhPC9zdHJvbmc+LCBjb24gYWx0cmkgaW1waWVnaGkgZGkgZnJ1dHRpIGltbWF0dXJpIGVzc2ljY2F0aSAoY2Fzc2lhIGJ1ZHMpLiBEdWtlIDIwMDggwqtDYXNzaWHCuyBwcDEwNOKAkzEwOCBjYXRhbG9nYSBwcmF0aWNoZSBkaSBtZWRpY2luYSBjaW5lc2UsIFVuYW5pIGUgYWx0cmUgdHJhZGl6aW9uaSBlIG51bWVyb3NlIGF0dGl2aXTDoCBvIGluZGljYXppb25pOiBkaWdlc3RpdmUsIGFudGlkaWFycm9pY2hlLCBhbmFsZ2VzaWNoZSwgYW50aW1pY3JvYmljaGUgZSBpcG90ZXNpIHBlciBtYWxhdHRpZSBncmF2aSwgPHN0cm9uZz5ub24gY29udmFsaWRhdGUgY29tZSBjdXJlIGNsaW5pY2hlPC9zdHJvbmc+LiBOZWwgcmVwZXJ0b3JpbyBjb21wYWlvbm8gY2lubmFtYWxkZWlkZSBlIGF0dGl2aXTDoCBzcGVyaW1lbnRhbGkgaW4gdml0cm8gbyBzdSBhbmltYWxpOyBpIGRvc2FnZ2kgc3RvcmljaSByaXBvcnRhdGkgbm9uIHNvbm8gcHJlc2NyaXppb25pIGRhIHNlZ3VpcmUuPC9wPjxoMj5BdnZlcnRlbnplIGRvY3VtZW50YXRlPC9oMj48cD48YSBocmVmPSJodHRwczovL3d3dy5iZnIuYnVuZC5kZS9lbi9zZXJ2aWNlL2ZyZXF1ZW50bHktYXNrZWQtcXVlc3Rpb25zL3RvcGljL2ZhcS1vbi1jb3VtYXJpbi1pbi1jaW5uYW1vbi1hbmQtb3RoZXItZm9vZHMiPkJmUjwvYT4gc2VnbmFsYSBsYSA8c3Ryb25nPmN1bWFyaW5hPC9zdHJvbmc+IHNwZXNzbyBwacO5IGVsZXZhdGEgbmVsbGEgY2Fzc2lhIHJpc3BldHRvIGFsbGEgY2FubmVsbGEgZGkgQ2V5bG9uOiBUREkgZGkgcmlmZXJpbWVudG8gMCwxIG1nL2tnIGRpIHBlc28gY29ycG9yZW8gYWwgZ2lvcm5vIHBlciBlc3Bvc2l6aW9uZSByaXBldHV0YSwgbm9uIHBvc29sb2dpYSBzdWdnZXJpdGEuIEwnb2xpbyBlc3NlbnppYWxlIGNvbmNlbnRyYXRvLCByaWNjbyBkaSBjaW5uYW1hbGRlaWRlLCDDqCBpcnJpdGFudGUgZSBwb3RlbnppYWxtZW50ZSBhbGxlcmdlbmljbzsgbGEgY2F1dGVsYSDDqCBtYWdnaW9yZSBpbiBncmF2aWRhbnphLCBtYWxhdHRpZSBlcGF0aWNoZSwgZmFybWFjaSBlIHNlbnNpYmlsaXTDoCBjdXRhbmVhLiBEdWtlIHJpcG9ydGEgdW4gcG9zc2liaWxlIHByb2JsZW1hIGNvbiB0ZXRyYWNpY2xpbmEgY29tZSBhdnZlcnRlbnphIHN0b3JpY2EsIG5vbiBjb25jbHVzaW9uZSBhdXRvbWF0aWNhbWVudGUgYXBwbGljYWJpbGUgYSBvZ25pIGFsaW1lbnRvLiBMYSBtb25vZ3JhZmlhIEVNQSDCq0Npbm5hbW9taSBjb3J0ZXjCuyByaWd1YXJkYSA8ZW0+Qy4gdmVydW08L2VtPiBlIG5vbiBhcHByb3ZhIGluZGlzY3JpbWluYXRhbWVudGUgPGVtPkMuIGFyb21hdGljdW08L2VtPi48L3A+PGgyPlByb3ZlIHNjaWVudGlmaWNoZTwvaDI+PHA+TGEgPGEgaHJlZj0iaHR0cHM6Ly9wbWMubmNiaS5ubG0ubmloLmdvdi9hcnRpY2xlcy9QTUM5MDM3NzkzLyI+cmFzc2VnbmEgZGVsIDIwMjE8L2E+IGRpc2N1dGUgZml0b2NvbXBvc3RpIGRlbGxhIGNvcnRlY2NpYSBlIHN0dWRpIHByZWNsaW5pY2kuIE5vbiBlbWVyZ2UgcHJvdmEgY2hlIGxhIHNwZXppYSBub3JtYWxtZW50ZSBjb25zdW1hdGEgY3VyaSBjYW5jcm8sIEhJViwgaW5mZXppb25pIG8gZGlhYmV0ZS4gTCd1c28gdHJhZGl6aW9uYWxlIMOoIGRvY3VtZW50YXRvIHNlbnphIGNvbmZvbmRlcnNpIGNvbiBpbmRpY2F6aW9uaSBtZWRpY2hlIG1vZGVybmUuPC9wPjxoMj5TdHVkaSBjbGluaWNpIGNvbnRyb2xsYXRpIGUgcmlzdWx0YXRpIGRpc2NvcmRhbnRpPC9oMj48cD5LaGFuIGV0IGFsLiAoMjAwMywgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjIzMzcvZGlhY2FyZS4yNi4xMi4zMjE1Ij5EaWFiZXRlcyBDYXJlIDI2OjMyMTXigJMzMjE4PC9hPiwgcHAuIDMyMTXigJMzMjE2LCB0YWIuIDEpIGRlc2NyaXZvbm8gNjAgcGFydGVjaXBhbnRpIGluIHNlaSBncnVwcGksIDQwIGdpb3JuaSBkaSBpbnRlcnZlbnRvIGUgYWx0cmkgMjAgZGkgb3NzZXJ2YXppb25lIHNlbnphIGludGVydmVudG87IHR1dHRpIGFzc3VtZXZhbm8gZ2xpYmVuY2xhbWlkZS4gR2xpIGF1dG9yaSBkaWNoaWFyYW5vIHVuYSBjZXJ0aWZpY2F6aW9uZSBkZWwgbWF0ZXJpYWxlIGRlbm9taW5hdG8gPGVtPkNpbm5hbW9tdW0gY2Fzc2lhPC9lbT4gZGEgcGFydGUgZGVsIHNlcnZpemlvIGZvcmVzdGFsZSBkaSBQZXNoYXdhciwgbWEgbm9uIGluZGljYW5vIHVuIGNvZGljZSBkaSBjYW1waW9uZSBk4oCZZXJiYXJpbyBuw6kgdW4gcHJvZmlsbyBjaGltaWNvIGNoZSBjb25zZW50YSB1bmEgdmVyaWZpY2EgaW5kaXBlbmRlbnRlLiBMZSByaWR1emlvbmkgZGkgZ2xpY2VtaWEgZSBsaXBpZGkgZGljaGlhcmF0ZSBkYWdsaSBhdXRvcmkgbm9uIHNvbm8gZXZpZGVuemEgYWZmaWRhYmlsZSBkaSBlZmZpY2FjaWE6IGlsIDIwIGFnb3N0byAyMDI1IGxhIHJpdmlzdGEgaGEgcHViYmxpY2F0byB1bmEgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjIzMzcvZGMyNS1lYzA5Ij5FeHByZXNzaW9uIG9mIENvbmNlcm48L2E+IChEaWFiZXRlcyBDYXJlIDQ4OjE2NDYpLCBzZWduYWxhbmRvIHNxdWlsaWJyaSBiYXNhbGkgZnJhIGdydXBwaSwgcmFuZG9taXp6YXppb25lIGUgYW5hbGlzaSBzdGF0aXN0aWNoZSBpbnN1ZmZpY2llbnRlbWVudGUgZG9jdW1lbnRhdGUsIHBvc3NpYmlsaSBlcnJvcmkgbmVsbGUgbWlzdXJlIGRpIHZhcmlhYmlsaXTDoCBlIGFzc2VuemEgZGkgYWNjZXNzbyBhaSBkYXRpIG9yaWdpbmFsaS4gTm9uIMOoIHVuYSByaXRyYXR0YXppb25lLCBtYSB1buKAmWF2dmVydGVuemEgc29zdGFuemlhbGUgc3VsbOKAmWF0dGVuZGliaWxpdMOgIGRlbCBsYXZvcm8uPC9wPjxwPlN1cHBhcGl0aXBvcm4sIEthbnBha3NpIGUgU3VwcGFwaXRpcG9ybiAoMjAwNiwgPGEgaHJlZj0iaHR0cHM6Ly9wdWJtZWQubmNiaS5ubG0ubmloLmdvdi8xNzcxODI4OC8iPkogTWVkIEFzc29jIFRoYWkgODkgU3VwcGwgMzpTMjAw4oCTMjA1PC9hPikgbm9uIG9zc2VydmFubyBkaWZmZXJlbnplIHN0YXRpc3RpY2FtZW50ZSBzaWduaWZpY2F0aXZlIHBlciBIYkExYywgZ2xpY2VtaWEgYSBkaWdpdW5vIG8gbGlwaWRpIGZyYSBjYXNzaWEgZSBwbGFjZWJvIGluIDYwIHBhcnRlY2lwYW50aSBpbiB0ZXJhcGlhIGNvbiBtZXRmb3JtaW5hIG8gc3VsZm9uaWx1cmVlIHBlciAxMiBzZXR0aW1hbmUuIE5lbCByaWFzc3VudG8gb3JpZ2luYWxlIG5vbiBzb25vIHJpcG9ydGF0aSBpIGNyaXRlcmkgZGkgYXV0ZW50aWNhemlvbmUgYm90YW5pY2EgZGVsIG1hdGVyaWFsZTsgbGEgdmFsdXRhemlvbmUgc2kgbGltaXRhIGFpIGRhdGkgZGlzcG9uaWJpbGkgbmVsIHJpYXNzdW50by4gUXVlc3RpIHN0dWRpIG5vbiBnaXVzdGlmaWNhbm8gaW5kaWNhemlvbmkgcG9zb2xvZ2ljaGUgbsOpIGxhIHNvc3RpdHV6aW9uZSBkZWxsZSB0ZXJhcGllIHByZXNjcml0dGUuPC9wPjxwPklsIEJmUiwgbmVsbGEgRkFRIHN1bGxhIGN1bWFyaW5hLCByaXBvcnRhIHVuYSBjb25jZW50cmF6aW9uZSBtZWRpYSBkaSBjaXJjYSAzMDAwIG1nL2tnIG5lbGxlIGNhc3NpZSBjb21tZXJjaWFsaSBtb25pdG9yYXRlLCBjb24gYW1waWEgdmFyaWFiaWxpdMOgLiBBIHRpdG9sbyBkaSBlc2VtcGlvIHRvc3NpY29sb2dpY28sIDIgZyBkaSB1bmEgY2Fzc2lhIGNvbiBxdWVsbGEgY29uY2VudHJhemlvbmUgY29udGVuZ29ubyA2IG1nIGRpIGN1bWFyaW5hLCBjb3JyaXNwb25kZW50aSBhbCBUREkgcGVyIHVuIGFkdWx0byBkaSA2MCBrZyAoMCwxIG1nL2tnIGFsIGdpb3JubykuIE5vbiDDqCB1bmEgZG9zZSBjb25zaWdsaWF0YSBvIHVuYSBzb2dsaWEgZGkgdG9zc2ljaXTDoCBhY3V0YTsgY29udGEgbCdlc3Bvc2l6aW9uZSByaXBldHV0YSwgYW5jaGUgZGEgYWx0cmkgYWxpbWVudGkuIExhIGNvbXBvc2l6aW9uZSBkZWxsYSBzcGV6aWEgbm9uIGNvaW5jaWRlIGNvbiBxdWVsbGEgZGVsbCdvbGlvIGVzc2VuemlhbGUuPC9wPjxwPkdyaWxsaSBDYWlvbGEgZXQgYWwuICgyMDEzLCBwLjkyKSBkZXNjcml2b25vIGltcGllZ2hpIGFyb21hdGljaSBlIG1lZGljaW5hbGkgdHJhZGl6aW9uYWxpLiBMYSBjYXJhdHRlcml6emF6aW9uZSBkaSBQUk9TRUEgcGVyIGxhIGNhc3NpYSBjaW5lc2UgaW5kaWNhIHNvcHJhdHR1dHRvIGNpbm5hbWFsZGVpZGUgbmVnbGkgb2xpIGRpIGZvZ2xpZSBlIGNvcnRlY2NpYSwgbm9uIHVuYSBnZW5lcmljYSBwcmVwYXJhemlvbmUgYSBiYXNlIGRpIGNhbmZvcmEuIExlIGF0dHJpYnV6aW9uaSBkaSBhdHRpdml0w6AgY2FyZGlhY2EgZSByZXNwaXJhdG9yaWEgZGVsIHZvbHVtZSBub24gY29zdGl0dWlzY29ubyBpbmRpY2F6aW9uaSBjbGluaWNoZS48L3A+PGgyPkF1dGVudGljYXppb25lIGRlaSBwcmVwYXJhdGkgbmVsbGUgc3BlcmltZW50YXppb25pIGNsaW5pY2hlPC9oMj48cD48YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTAwMi9jcHQuMTE2MiI+T2tldGNoLVJhYmFoLCBNYXJsZXMgZSBCcmluY2ttYW5uICgyMDE4LCBwcC4gNDM5IGUgNDQyKTwvYT4gaGFubm8gcmllc2FtaW5hdG8gZGllY2kgc3R1ZGkgY2xpbmljaSAoNTc3IHBhcnRlY2lwYW50aSBjb21wbGVzc2l2aSkgZ2nDoCBpbmNsdXNpIGluIHVuYSByZXZpc2lvbmUgc2lzdGVtYXRpY2E6IG5lbGxhIG1hZ2dpb3JhbnphIG5vbiBlcmEgY29uZmVybWF0YSBs4oCZaWRlbnRpdMOgIGJvdGFuaWNhIGRlbCBwcm9kb3R0by4gR2xpIGF1dG9yaSByYWNjb21hbmRhbm8gZGkgZG9jdW1lbnRhcmUgc3BlY2llLCBvcmdhbm8gdmVnZXRhbGUsIHByZXBhcmF6aW9uZSwgY29tcG9zaXppb25lIGNoaW1pY2EsIGxvdHRvLCBtZXRvZG8gZGkgYXV0ZW50aWNhemlvbmUgZSBjYW1waW9uZSBk4oCZZXJiYXJpby4gTGEgY2VydGlmaWNhemlvbmUgZGljaGlhcmF0YSBuZWxsbyBzdHVkaW8gZGkgS2hhbiBkZWwgMjAwMyBub24gcmlzb2x2ZSBsZSBjcml0aWNpdMOgIHN0YXRpc3RpY2hlIHNlZ25hbGF0ZSBkYWxs4oCZQURBIG5lbCAyMDI1LiBMYSBub21lbmNsYXR1cmEgZGVsbGUgc3BlY2llIHV0aWxpenphdGEgbmVsIDIwMTggdmEgY29uZnJvbnRhdGEgY29uIHF1ZWxsYSBhdHR1YWxlIGRpIEtldy4gSSByaXN1bHRhdGkgY2xpbmljaSBlIGkgZGF0aSBkaSBzaWN1cmV6emEgbm9uIHNvbm8gYXV0b21hdGljYW1lbnRlIHRyYXNmZXJpYmlsaSBmcmEgc3BlY2llIGUgcHJlcGFyYXppb25pIGRpdmVyc2UuPC9wPjxoMj5DdW1hcmluYTogYmlvZGlzcG9uaWJpbGl0w6AgZSBsaW1pdGkgZGVsbGUgZXZpZGVuemUgY2xpbmljaGU8L2gyPjxwPkFicmFoYW0gZXQgYWwuICgyMDExLCA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTAwMi9tbmZyLjIwMTAwMDM5NCI+TW9sZWN1bGFyIE51dHJpdGlvbiAmYW1wOyBGb29kIFJlc2VhcmNoIDU1OjY0NOKAkzY1MzwvYT4sIGFic3RyYWN0KSBoYW5ubyBjb25mcm9udGF0byBxdWF0dHJvIGZvcm11bGF6aW9uaSBpbiAyNCB2b2xvbnRhcmkgc2FuaTsgaWwgcmVjdXBlcm8gdXJpbmFyaW8gbWVkaW8gZGVsIG1ldGFib2xpdGEgNy1pZHJvc3NpY3VtYXJpbmEgZXJhIHZhbHV0YWJpbGUgaW4gMjMuIExhIG1hdHJpY2UgYWxpbWVudGFyZSBkZWxsYSBjYXNzaWEgbm9uIGltcGVkaXZhIHVuIGFzc29yYmltZW50byByaWxldmFudGUgZGVsbGEgY3VtYXJpbmEuIElsIGRpc2Vnbm8gZGkgYnJldmUgZHVyYXRhIG5vbiBtaXN1cmEgbCdpbmNpZGVuemEgZGVsIGRhbm5vIGVwYXRpY28gbsOpIGxhIHNpY3VyZXp6YSBjcm9uaWNhLiBJbCA8YSBocmVmPSJodHRwczovL3d3dy5iZnIuYnVuZC5kZS9jbS8zNDkvbmV3LWluc2lnaHRzLWludG8tY291bWFyaW4tY29udGFpbmVkLWluLWNpbm5hbW9uLnBkZiI+cGFyZXJlIEJmUiAwMzYvMjAxMjwvYT4sIHNpbnRlc2kgaW5nbGVzZSBwLjEsIGNvbmZlcm1hIGwnYXBwbGljYWJpbGl0w6AgYWxsYSBtYXRyaWNlIGFsaW1lbnRhcmUgZGVsbGEgZG9zZSBnaW9ybmFsaWVyYSB0b2xsZXJhYmlsZSAoVERJKSBkZWxsYSBjdW1hcmluYSBkaSAwLDEgbWcva2cgZGkgcGVzbyBjb3Jwb3Jlby4gSWwgcGFyZXJlIHJpcHJlbmRlIGxvIHN0dWRpbyBiaW9jaW5ldGljbyBlIG5vbiDDqCB1bmEgcmVwbGljYSBzcGVyaW1lbnRhbGUgaW5kaXBlbmRlbnRlLiBMYSBUREkgcmlndWFyZGEgbCdlc3Bvc2l6aW9uZSByaXBldHV0YSBjb21wbGVzc2l2YSwgbm9uIMOoIHVuYSBwb3NvbG9naWEgZGkgY2FubmVsbGEgbsOpIHVuYSBzb2dsaWEgZGkgdG9zc2ljaXTDoCBhY3V0YTsgaWwgdGVub3JlIGRpIGN1bWFyaW5hIHZhcmlhIHRyYSBwcm9kb3R0aS48L3A+PHA+QnJhbmNoZWF1IGV0IGFsLiAoMjAxNSwgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEyNjU5L0FKQ1IuODkyODA0Ij5BbWVyaWNhbiBKb3VybmFsIG9mIENhc2UgUmVwb3J0cyAxNjoyNTDigJMyNTQ8L2E+KSBkZXNjcml2b25vIHVuIGNhc28gZGkgZXBhdGl0ZSBpbiB1bmEgZG9ubmEgZGkgNzMgYW5uaSBkb3BvIGwnaW50cm9kdXppb25lIGRpIHVuIGludGVncmF0b3JlIGRpIGNhbm5lbGxhIGR1cmFudGUgdW5hIHRlcmFwaWEgY29uIHN0YXRpbmEsIGNvbiByaXByZXNhIHN1Y2Nlc3NpdmEgZGVsbGEgc3RhdGluYSBzZW56YSByZWNpZGl2YSByaWZlcml0YS4gU2kgdHJhdHRhIGRpIHVuIHNlZ25hbGUgY2xpbmljbywgbm9uIGRlbGxhIGRpbW9zdHJhemlvbmUgZGkgdW4naW50ZXJhemlvbmUgY2F1c2FsZSBvIGRlbGxhIHJlc3BvbnNhYmlsaXTDoCBlc2NsdXNpdmEgZGVsbGEgY3VtYXJpbmEuIFNwZWNpZSBlIGNvbXBvc2l6aW9uZSBkZWwgcHJvZG90dG8gbm9uIHNvbm8gYWNjZXJ0YXRlIG5laSBwYXNzYWdnaSBjb25zdWx0YXRpOiBpbCBjYXNvIG5vbiB2YSBhdHRyaWJ1aXRvIHNwZWNpZmljYW1lbnRlIGEgQ2lubmFtb211bSBhcm9tYXRpY3VtLiBJbiBwcmVzZW56YSBkaSBtYWxhdHRpZSBlcGF0aWNoZSBvIHRlcmFwaWUgY29uY29taXRhbnRpIGNvbnN1bHRhcmUgaWwgbWVkaWNvIHByaW1hIGRpIGFzc3VtZXJlIGludGVncmF0b3JpIGNvbmNlbnRyYXRpOyBub24gaW50ZXJyb21wZXJlIGF1dG9ub21hbWVudGUgaSBmYXJtYWNpIHByZXNjcml0dGkuPC9wPg==",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 20:29:26",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/cassia-corteccia-cumarina-usi-tradizionali/",
+        "meta": {
+          "pdb_plant_id": "1104",
+          "pdb_part": "Corteccia interna, frutti immaturi, oli volatili; foglie e rametti in usi tradizionali distinti.",
+          "pdb_tradition": "Medicina cinese, Unani e repertori storici Duke Cassia pp106–108, non efficacia clinica dimostrata.",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "Duke elenca attività e indicazioni anche gravi senza validazione clinica per la spezia.",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "+++",
+          "pdb_evidence_level": "clinical",
+          "pdb_evidence_summary": "Khan 2003 e Suppapitiporn 2006, abstract originali: risultati discordanti su biomarcatori, identità del prodotto non verificata integralmente; BfR: TDI cumarina 0,1 mg/kg/die, variabilità dei campioni. Esistono studi umani su materiali dichiarati cassia (#7080/#7081), ma attribuzione botanica non verificata integralmente, Expression of Concern per Khan 2003 e risultati non significativi per Suppapitiporn 2006. Il codice descrive la ricerca clinica riferita, non una prova affidabile di efficacia specie-specifica. Biodisponibilità della cumarina e segnale epatico (#9165/#9167) riguardano il rischio; specie del caso non accertata.",
+          "pdb_compounds": "Cinnamaldeide, cumarina, acetato di cinnamile, tracce di eugenolo e altri composti; variabilità per organo e prodotto.",
+          "pdb_side_effects": "Potenziale irritazione/allergia; esposizione ripetuta elevata a cumarina associata a rischio epatico.",
+          "pdb_contraindications": "Evitare preparati concentrati non controllati, soprattutto in presenza di patologie epatiche, ipersensibilità o durante gravidanza e allattamento, per rischio o insufficienza dei dati; si tratta di precauzioni, non di controindicazioni autorizzate per un medicinale di cassia. Evitare applicazioni domestiche di oli essenziali irritanti. Il BfR valuta l'esposizione ripetuta alla cumarina, non una posologia medicinale. La monografia EMA di Cinnamomum verum non è trasferibile automaticamente alla cassia.",
+          "pdb_interactions": "Brancheau et al. (2015) descrivono epatite dopo un integratore di cannella durante terapia con statina: segnale clinico, non prova di interazione causale, specie e composizione non accertate. L'avvertenza storica di Duke sulla tetraciclina non equivale a interazione clinica verificata. Gli studi glicemici eterogenei e la cumarina naturale non dimostrano rispettivamente interazioni con antidiabetici o un effetto anticoagulante equivalente ai farmaci cumarinici. Consultare medico o farmacista prima di assumere integratori, senza interrompere i farmaci prescritti.",
+          "pdb_last_science_review": "2026-11-26",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 12,
+        "items": [
+          {
+            "id": "635",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "106",
+            "page_end": "108",
+            "locator": "Duke Cassia, Activities, Indications, Downsides, Extracts",
+            "claim_summary": "Attività tradizionali e laboratorio; sicurezza, cumarina, cautela, oli concentrati.",
+            "checked_at": "2026-11-18 20:45:13"
+          },
+          {
+            "id": "636",
+            "source_id": "1110",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "",
+            "page_end": "",
+            "locator": "BfR coumarin TDI",
+            "claim_summary": "Esposizione ripetuta e rischio di cumarina, non dosaggio medicinale.",
+            "checked_at": "2026-11-18 20:45:15"
+          },
+          {
+            "id": "637",
+            "source_id": "1111",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Rassegna Cinnamomi cortex 2021",
+            "claim_summary": "Studi preclinici, non efficacia clinica.",
+            "checked_at": "2026-11-18 20:45:36"
+          },
+          {
+            "id": "638",
+            "source_id": "1105",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO",
+            "claim_summary": "Identificazione del taxon di partenza.",
+            "checked_at": "2026-11-18 20:45:38"
+          },
+          {
+            "id": "5315",
+            "source_id": "775",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "",
+            "page_end": "",
+            "locator": "p.92",
+            "claim_summary": "Usi storici; attribuzioni medicinali non clinicamente comprovate.",
+            "checked_at": "2026-11-26 13:30:11"
+          },
+          {
+            "id": "5316",
+            "source_id": "7080",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "3215",
+            "page_end": "3218",
+            "locator": "Khan 2003, pp.3215–3218, tab.1; ADA 2025, p.1646",
+            "claim_summary": "Certificazione forestale dichiarata, senza voucher identificabile. Expression of Concern ADA 2025: squilibri basali, randomizzazione e analisi dubbie, dati originali non acquisiti. Risultati non affidabili come prova di efficacia.",
+            "checked_at": "2026-11-26 22:22:31"
+          },
+          {
+            "id": "5317",
+            "source_id": "7081",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract",
+            "claim_summary": "Studio controllato con risultati non significativi.",
+            "checked_at": "2026-11-26 13:30:14"
+          },
+          {
+            "id": "5318",
+            "source_id": "1108",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PROSEA, Properties",
+            "claim_summary": "Composizione e variabilità degli oli di cassia.",
+            "checked_at": "2026-11-26 13:30:16"
+          },
+          {
+            "id": "5633",
+            "source_id": "7542",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Oketch-Rabah 2018, pp.439,442",
+            "claim_summary": "Identità botanica non confermata nella maggioranza di dieci trial; documentare specie, preparato, composizione e voucher.",
+            "checked_at": "2026-11-27 01:28:45"
+          },
+          {
+            "id": "6614",
+            "source_id": "9165",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "",
+            "page_end": "",
+            "locator": "pp.644–653, abstract",
+            "claim_summary": "Studio crossover umano: assorbimento della cumarina dalla matrice cassia, non sicurezza cronica o efficacia clinica.",
+            "checked_at": "2026-11-29 21:28:56"
+          },
+          {
+            "id": "6615",
+            "source_id": "9166",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Parere 036/2012, sintesi inglese p.1",
+            "claim_summary": "TDI della cumarina applicabile alla matrice alimentare, non posologia né soglia di tossicità acuta.",
+            "checked_at": "2026-11-29 21:28:58"
+          },
+          {
+            "id": "6616",
+            "source_id": "9167",
+            "object_type": "pdb_medicine",
+            "object_id": "1116",
+            "page_start": "",
+            "page_end": "",
+            "locator": "pp.250–254, abstract e testo indicizzato",
+            "claim_summary": "Segnale clinico di danno epatico dopo integratore di cannella e statina; specie non accertata, non prova di interazione causale.",
+            "checked_at": "2026-11-29 21:29:00"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 1795,
+      "patch": {
+        "pdb_interactions": "Gli studi sul gossipolo isolato documentano ipokaliemia anche grave (Waites et al., 1998; Liu e Lyle, 1987). In presenza di medicinali che alterano il potassio o la funzione cardiaca, un aggravamento del rischio è plausibile, non dimostrato da studi di interazione specie-specifici su G. herbaceum. I trial oncologici con AT-101 e altre terapie non consentono di attribuire interazioni ai preparati vegetali. Evitare semi grezzi, radici ed estratti non controllati; distinguere l'olio alimentare raffinato. Non correggere autonomamente eventuali alterazioni elettrolitiche."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 1795,
+        "type": "pdb_medicine",
+        "title": "Cotone del Levante — semi, olio, gossipolo e usi medicinali storici",
+        "body_text": "Materiali differenti della stessa piantaLa fibra di Gossypium herbaceum deriva dai tricomi del tegumento dei semi; è un materiale tessile ricco di cellulosa. I semi, l'olio ottenuto dalla loro lavorazione, le foglie, i fiori e le radici hanno composizioni, impieghi e rischi differenti. La fibra destinata a medicazioni non equivale all'assunzione di preparati ottenuti dalle parti vive.Usi etnobotanici documentatiJames A. Duke, Duke's Handbook of Medicinal Plants of the Bible, 2008, pp. 197–201, raccoglie usi storici di foglie, fiori, radici e semi come emollienti o in preparazioni per problemi cutanei e altri disturbi. Segnala esplicitamente che molti risultati citati dai repertori si riferiscono al genere Gossypium nel suo insieme, talvolta a G. hirsutum o G. barbadense, perciò non vanno attribuiti automaticamente a *G. herbaceum*.Gossipolo, evidenza moderna e precauzioniIl gossipolo è una sostanza tossica presente soprattutto nei semi e nelle ghiandole pigmentate di diverse parti del cotone. È stato studiato in laboratorio per attività biologiche, comprese quelle sulla fertilità, ma le prove sperimentali non ne fanno una terapia approvata. I panelli di semi non trattati possono causare tossicità nel bestiame (Merck Veterinary Manual, «Gossypol Poisoning in Animals»). L'olio alimentare adeguatamente raffinato è un prodotto distinto dai semi crudi e dagli estratti non controllati.Non utilizzare radici, semi grezzi o estratti come rimedi domestici, in particolare in gravidanza: molte pratiche riproduttive storiche associate al cotone comportano rischi. Questa scheda documenta fonti e rischi, senza indicare dosi.Olio, fibre e tossicologiaGrilli Caiola et al. (2013, p.54) descrivono la produzione di fibra e l'estrazione dell'olio dai semi, non un impiego terapeutico biblico. La scheda Gossypium di LactMed riassume la presenza di gossipolo nella corteccia radicale e nei semi e riferisce effetti avversi osservati nell'uomo, tra cui ipokaliemia e disturbi gastrointestinali. L'uso del cotone come galattagogo non è raccomandabile sulla base della documentazione limitata e dei rischi. EFSA (2017, EFSA Journal 15, 4850) distingue gossipolo libero e legato e valuta specificamente i mangimi per ruminanti, non l'efficacia o la sicurezza di preparazioni medicinali umane. Il tessuto e l'olio raffinato non sono equivalenti ai semi non trattati o agli estratti.\nTossicologia clinica del gossipolo: fertilità e potassioWaites, Wang e Griffin (1998) riesaminano le ragioni per cui il gossipolo non fu accettato come contraccettivo maschile sicuro e reversibile: fra i problemi emersi figurano ipokaliemia anche grave e recupero non sempre completo della spermatogenesi. Nel follow-up citato di 46 uomini in due centri, 10 erano ancora azoospermici dopo un periodo mediano di 1,9 anni. Questo dato documenta persistenza al follow-up, non necessariamente irreversibilità dimostrata in ciascun individuo. Gli autori descrivono la decisione storica del programma HRP di interrompere il sostegno allo sviluppo del composto; non si tratta di una ricognizione normativa contemporanea. La variabilità delle segnalazioni e le incertezze sui meccanismi dell'ipokaliemia richiedono cautela interpretativa. Waites et al., 1998.L'abstract indicizzato dello studio controllato di Liu e Lyle (1987) riferisce che le strategie esaminate non prevenivano o invertivano adeguatamente la riduzione del potassio sierico associata al gossipolo. Il testo integrale non è stato collazionato. Non ne derivano protocolli per prevenire o correggere autonomamente l'ipokaliemia; un'eventuale esposizione sospetta richiede valutazione sanitaria. Queste evidenze cliniche riguardano il gossipolo sperimentale, non dimostrano un'incidenza di reazioni specifica per Gossypium herbaceum né giustificano il suo uso contraccettivo.Ricerca oncologica: gossipolo isolato e AT-101Renner et al. (2022) hanno sintetizzato 17 studi clinici, comprendenti 759 partecipanti e quattro studi randomizzati, su gossipolo o AT-101 impiegati da soli o con trattamenti oncologici. I risultati erano eterogenei; alcuni studi furono interrotti per mancato raggiungimento degli obiettivi e gli autori richiedono ulteriori ricerche controllate. Nei trattamenti combinati non è possibile attribuire automaticamente gli effetti al solo AT-101, derivato enantiomerico del gossipolo. Revisione sistematica. Non si tratta di una dimostrazione di efficacia oncologica dei semi, dell'olio, della corteccia radicale o di altri preparati vegetali; non sostituire i trattamenti prescritti.Le valutazioni EFSA (2017) sui mangimi per ruminanti e LactMed sull'allattamento hanno ambiti distinti. I dati veterinari non stabiliscono soglie cliniche umane; la documentazione disponibile non giustifica l'uso del cotone come galattagogo. Evitare preparazioni non controllate di semi e radici, in particolare durante gravidanza e allattamento. La fibra tessile e l'olio alimentare adeguatamente raffinato non sono equivalenti ai semi grezzi o al gossipolo isolato. Non è proposta alcuna posologia medicinale.",
+        "body_html_base64": "PGgyPk1hdGVyaWFsaSBkaWZmZXJlbnRpIGRlbGxhIHN0ZXNzYSBwaWFudGE8L2gyPjxwPkxhIGZpYnJhIGRpIDxlbT5Hb3NzeXBpdW0gaGVyYmFjZXVtPC9lbT4gZGVyaXZhIGRhaSB0cmljb21pIGRlbCB0ZWd1bWVudG8gZGVpIHNlbWk7IMOoIHVuIG1hdGVyaWFsZSB0ZXNzaWxlIHJpY2NvIGRpIGNlbGx1bG9zYS4gSSBzZW1pLCBsJ29saW8gb3R0ZW51dG8gZGFsbGEgbG9ybyBsYXZvcmF6aW9uZSwgbGUgZm9nbGllLCBpIGZpb3JpIGUgbGUgcmFkaWNpIGhhbm5vIGNvbXBvc2l6aW9uaSwgaW1waWVnaGkgZSByaXNjaGkgZGlmZmVyZW50aS4gTGEgZmlicmEgZGVzdGluYXRhIGEgbWVkaWNhemlvbmkgbm9uIGVxdWl2YWxlIGFsbCdhc3N1bnppb25lIGRpIHByZXBhcmF0aSBvdHRlbnV0aSBkYWxsZSBwYXJ0aSB2aXZlLjwvcD48aDI+VXNpIGV0bm9ib3RhbmljaSBkb2N1bWVudGF0aTwvaDI+PHA+SmFtZXMgQS4gRHVrZSwgPGVtPkR1a2UncyBIYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+LCAyMDA4LCA8c3Ryb25nPnBwLiAxOTfigJMyMDE8L3N0cm9uZz4sIHJhY2NvZ2xpZSB1c2kgc3RvcmljaSBkaSBmb2dsaWUsIGZpb3JpLCByYWRpY2kgZSBzZW1pIGNvbWUgZW1vbGxpZW50aSBvIGluIHByZXBhcmF6aW9uaSBwZXIgcHJvYmxlbWkgY3V0YW5laSBlIGFsdHJpIGRpc3R1cmJpLiBTZWduYWxhIGVzcGxpY2l0YW1lbnRlIGNoZSBtb2x0aSByaXN1bHRhdGkgY2l0YXRpIGRhaSByZXBlcnRvcmkgc2kgcmlmZXJpc2Nvbm8gYWwgZ2VuZXJlIDxlbT5Hb3NzeXBpdW08L2VtPiBuZWwgc3VvIGluc2llbWUsIHRhbHZvbHRhIGEgPGVtPkcuIGhpcnN1dHVtPC9lbT4gbyA8ZW0+Ry4gYmFyYmFkZW5zZTwvZW0+LCBwZXJjacOyIDxzdHJvbmc+bm9uIHZhbm5vIGF0dHJpYnVpdGkgYXV0b21hdGljYW1lbnRlIGEgKkcuIGhlcmJhY2V1bSo8L3N0cm9uZz4uPC9wPjxoMj5Hb3NzaXBvbG8sIGV2aWRlbnphIG1vZGVybmEgZSBwcmVjYXV6aW9uaTwvaDI+PHA+SWwgPHN0cm9uZz5nb3NzaXBvbG88L3N0cm9uZz4gw6ggdW5hIHNvc3RhbnphIHRvc3NpY2EgcHJlc2VudGUgc29wcmF0dHV0dG8gbmVpIHNlbWkgZSBuZWxsZSBnaGlhbmRvbGUgcGlnbWVudGF0ZSBkaSBkaXZlcnNlIHBhcnRpIGRlbCBjb3RvbmUuIMOIIHN0YXRvIHN0dWRpYXRvIGluIGxhYm9yYXRvcmlvIHBlciBhdHRpdml0w6AgYmlvbG9naWNoZSwgY29tcHJlc2UgcXVlbGxlIHN1bGxhIGZlcnRpbGl0w6AsIG1hIGxlIHByb3ZlIHNwZXJpbWVudGFsaSBub24gbmUgZmFubm8gdW5hIHRlcmFwaWEgYXBwcm92YXRhLiBJIHBhbmVsbGkgZGkgc2VtaSBub24gdHJhdHRhdGkgcG9zc29ubyBjYXVzYXJlIHRvc3NpY2l0w6AgbmVsIGJlc3RpYW1lIChNZXJjayBWZXRlcmluYXJ5IE1hbnVhbCwgwqtHb3NzeXBvbCBQb2lzb25pbmcgaW4gQW5pbWFsc8K7KS4gTCdvbGlvIGFsaW1lbnRhcmUgYWRlZ3VhdGFtZW50ZSA8c3Ryb25nPnJhZmZpbmF0bzwvc3Ryb25nPiDDqCB1biBwcm9kb3R0byBkaXN0aW50byBkYWkgc2VtaSBjcnVkaSBlIGRhZ2xpIGVzdHJhdHRpIG5vbiBjb250cm9sbGF0aS48L3A+PHA+PHN0cm9uZz5Ob24gdXRpbGl6emFyZSByYWRpY2ksIHNlbWkgZ3JlenppIG8gZXN0cmF0dGkgY29tZSByaW1lZGkgZG9tZXN0aWNpPC9zdHJvbmc+LCBpbiBwYXJ0aWNvbGFyZSBpbiBncmF2aWRhbnphOiBtb2x0ZSBwcmF0aWNoZSByaXByb2R1dHRpdmUgc3RvcmljaGUgYXNzb2NpYXRlIGFsIGNvdG9uZSBjb21wb3J0YW5vIHJpc2NoaS4gUXVlc3RhIHNjaGVkYSBkb2N1bWVudGEgZm9udGkgZSByaXNjaGksIHNlbnphIGluZGljYXJlIGRvc2kuPC9wPjxoMj5PbGlvLCBmaWJyZSBlIHRvc3NpY29sb2dpYTwvaDI+PHA+R3JpbGxpIENhaW9sYSBldCBhbC4gKDIwMTMsIHAuNTQpIGRlc2NyaXZvbm8gbGEgcHJvZHV6aW9uZSBkaSBmaWJyYSBlIGwnZXN0cmF6aW9uZSBkZWxsJ29saW8gZGFpIHNlbWksIG5vbiB1biBpbXBpZWdvIHRlcmFwZXV0aWNvIGJpYmxpY28uIExhIHNjaGVkYSA8YSBocmVmPSJodHRwczovL3d3dy5uY2JpLm5sbS5uaWguZ292L2Jvb2tzL05CSzUwMDcyOS8iPkdvc3N5cGl1bSBkaSBMYWN0TWVkPC9hPiByaWFzc3VtZSBsYSBwcmVzZW56YSBkaSBnb3NzaXBvbG8gbmVsbGEgY29ydGVjY2lhIHJhZGljYWxlIGUgbmVpIHNlbWkgZSByaWZlcmlzY2UgZWZmZXR0aSBhdnZlcnNpIG9zc2VydmF0aSBuZWxsJ3VvbW8sIHRyYSBjdWkgaXBva2FsaWVtaWEgZSBkaXN0dXJiaSBnYXN0cm9pbnRlc3RpbmFsaS4gTCd1c28gZGVsIGNvdG9uZSBjb21lIGdhbGF0dGFnb2dvIG5vbiDDqCByYWNjb21hbmRhYmlsZSBzdWxsYSBiYXNlIGRlbGxhIGRvY3VtZW50YXppb25lIGxpbWl0YXRhIGUgZGVpIHJpc2NoaS4gRUZTQSAoMjAxNywgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjI5MDMvai5lZnNhLjIwMTcuNDg1MCI+RUZTQSBKb3VybmFsIDE1LCA0ODUwPC9hPikgZGlzdGluZ3VlIGdvc3NpcG9sbyBsaWJlcm8gZSBsZWdhdG8gZSB2YWx1dGEgc3BlY2lmaWNhbWVudGUgaSBtYW5naW1pIHBlciBydW1pbmFudGksIG5vbiBsJ2VmZmljYWNpYSBvIGxhIHNpY3VyZXp6YSBkaSBwcmVwYXJhemlvbmkgbWVkaWNpbmFsaSB1bWFuZS4gSWwgdGVzc3V0byBlIGwnb2xpbyByYWZmaW5hdG8gbm9uIHNvbm8gZXF1aXZhbGVudGkgYWkgc2VtaSBub24gdHJhdHRhdGkgbyBhZ2xpIGVzdHJhdHRpLjwvcD4KPGgyPlRvc3NpY29sb2dpYSBjbGluaWNhIGRlbCBnb3NzaXBvbG86IGZlcnRpbGl0w6AgZSBwb3Rhc3NpbzwvaDI+PHA+V2FpdGVzLCBXYW5nIGUgR3JpZmZpbiAoMTk5OCkgcmllc2FtaW5hbm8gbGUgcmFnaW9uaSBwZXIgY3VpIGlsIGdvc3NpcG9sbyBub24gZnUgYWNjZXR0YXRvIGNvbWUgY29udHJhY2NldHRpdm8gbWFzY2hpbGUgc2ljdXJvIGUgcmV2ZXJzaWJpbGU6IGZyYSBpIHByb2JsZW1pIGVtZXJzaSBmaWd1cmFubyBpcG9rYWxpZW1pYSBhbmNoZSBncmF2ZSBlIHJlY3VwZXJvIG5vbiBzZW1wcmUgY29tcGxldG8gZGVsbGEgc3Blcm1hdG9nZW5lc2kuIE5lbCBmb2xsb3ctdXAgY2l0YXRvIGRpIDQ2IHVvbWluaSBpbiBkdWUgY2VudHJpLCAxMCBlcmFubyBhbmNvcmEgYXpvb3NwZXJtaWNpIGRvcG8gdW4gcGVyaW9kbyBtZWRpYW5vIGRpIDEsOSBhbm5pLiBRdWVzdG8gZGF0byBkb2N1bWVudGEgcGVyc2lzdGVuemEgYWwgZm9sbG93LXVwLCBub24gbmVjZXNzYXJpYW1lbnRlIGlycmV2ZXJzaWJpbGl0w6AgZGltb3N0cmF0YSBpbiBjaWFzY3VuIGluZGl2aWR1by4gR2xpIGF1dG9yaSBkZXNjcml2b25vIGxhIGRlY2lzaW9uZSBzdG9yaWNhIGRlbCBwcm9ncmFtbWEgSFJQIGRpIGludGVycm9tcGVyZSBpbCBzb3N0ZWdubyBhbGxvIHN2aWx1cHBvIGRlbCBjb21wb3N0bzsgbm9uIHNpIHRyYXR0YSBkaSB1bmEgcmljb2duaXppb25lIG5vcm1hdGl2YSBjb250ZW1wb3JhbmVhLiBMYSB2YXJpYWJpbGl0w6AgZGVsbGUgc2VnbmFsYXppb25pIGUgbGUgaW5jZXJ0ZXp6ZSBzdWkgbWVjY2FuaXNtaSBkZWxsJ2lwb2thbGllbWlhIHJpY2hpZWRvbm8gY2F1dGVsYSBpbnRlcnByZXRhdGl2YS4gPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEwNDYvai4xMzY1LTI2MDUuMTk5OC4wMDA5Mi54Ij5XYWl0ZXMgZXQgYWwuLCAxOTk4PC9hPi48L3A+PHA+TCdhYnN0cmFjdCBpbmRpY2l6emF0byBkZWxsbyA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTAxNi9TMDAxNS0wMjgyKDE2KTU5NDE5LTkiPnN0dWRpbyBjb250cm9sbGF0byBkaSBMaXUgZSBMeWxlICgxOTg3KTwvYT4gcmlmZXJpc2NlIGNoZSBsZSBzdHJhdGVnaWUgZXNhbWluYXRlIG5vbiBwcmV2ZW5pdmFubyBvIGludmVydGl2YW5vIGFkZWd1YXRhbWVudGUgbGEgcmlkdXppb25lIGRlbCBwb3Rhc3NpbyBzaWVyaWNvIGFzc29jaWF0YSBhbCBnb3NzaXBvbG8uIElsIHRlc3RvIGludGVncmFsZSBub24gw6ggc3RhdG8gY29sbGF6aW9uYXRvLiBOb24gbmUgZGVyaXZhbm8gcHJvdG9jb2xsaSBwZXIgcHJldmVuaXJlIG8gY29ycmVnZ2VyZSBhdXRvbm9tYW1lbnRlIGwnaXBva2FsaWVtaWE7IHVuJ2V2ZW50dWFsZSBlc3Bvc2l6aW9uZSBzb3NwZXR0YSByaWNoaWVkZSB2YWx1dGF6aW9uZSBzYW5pdGFyaWEuIFF1ZXN0ZSBldmlkZW56ZSBjbGluaWNoZSByaWd1YXJkYW5vIGlsIGdvc3NpcG9sbyBzcGVyaW1lbnRhbGUsIG5vbiBkaW1vc3RyYW5vIHVuJ2luY2lkZW56YSBkaSByZWF6aW9uaSBzcGVjaWZpY2EgcGVyIEdvc3N5cGl1bSBoZXJiYWNldW0gbsOpIGdpdXN0aWZpY2FubyBpbCBzdW8gdXNvIGNvbnRyYWNjZXR0aXZvLjwvcD48aDI+UmljZXJjYSBvbmNvbG9naWNhOiBnb3NzaXBvbG8gaXNvbGF0byBlIEFULTEwMTwvaDI+PHA+UmVubmVyIGV0IGFsLiAoMjAyMikgaGFubm8gc2ludGV0aXp6YXRvIDE3IHN0dWRpIGNsaW5pY2ksIGNvbXByZW5kZW50aSA3NTkgcGFydGVjaXBhbnRpIGUgcXVhdHRybyBzdHVkaSByYW5kb21penphdGksIHN1IGdvc3NpcG9sbyBvIEFULTEwMSBpbXBpZWdhdGkgZGEgc29saSBvIGNvbiB0cmF0dGFtZW50aSBvbmNvbG9naWNpLiBJIHJpc3VsdGF0aSBlcmFubyBldGVyb2dlbmVpOyBhbGN1bmkgc3R1ZGkgZnVyb25vIGludGVycm90dGkgcGVyIG1hbmNhdG8gcmFnZ2l1bmdpbWVudG8gZGVnbGkgb2JpZXR0aXZpIGUgZ2xpIGF1dG9yaSByaWNoaWVkb25vIHVsdGVyaW9yaSByaWNlcmNoZSBjb250cm9sbGF0ZS4gTmVpIHRyYXR0YW1lbnRpIGNvbWJpbmF0aSBub24gw6ggcG9zc2liaWxlIGF0dHJpYnVpcmUgYXV0b21hdGljYW1lbnRlIGdsaSBlZmZldHRpIGFsIHNvbG8gQVQtMTAxLCBkZXJpdmF0byBlbmFudGlvbWVyaWNvIGRlbCBnb3NzaXBvbG8uIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4zMzkwL3BoMTUwMjAxNDQiPlJldmlzaW9uZSBzaXN0ZW1hdGljYTwvYT4uIE5vbiBzaSB0cmF0dGEgZGkgdW5hIGRpbW9zdHJhemlvbmUgZGkgZWZmaWNhY2lhIG9uY29sb2dpY2EgZGVpIHNlbWksIGRlbGwnb2xpbywgZGVsbGEgY29ydGVjY2lhIHJhZGljYWxlIG8gZGkgYWx0cmkgcHJlcGFyYXRpIHZlZ2V0YWxpOyBub24gc29zdGl0dWlyZSBpIHRyYXR0YW1lbnRpIHByZXNjcml0dGkuPC9wPjxwPkxlIHZhbHV0YXppb25pIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4yOTAzL2ouZWZzYS4yMDE3LjQ4NTAiPkVGU0EgKDIwMTcpPC9hPiBzdWkgbWFuZ2ltaSBwZXIgcnVtaW5hbnRpIGUgPGEgaHJlZj0iaHR0cHM6Ly93d3cubmNiaS5ubG0ubmloLmdvdi9ib29rcy9OQks1MDA3MjkvIj5MYWN0TWVkPC9hPiBzdWxsJ2FsbGF0dGFtZW50byBoYW5ubyBhbWJpdGkgZGlzdGludGkuIEkgZGF0aSB2ZXRlcmluYXJpIG5vbiBzdGFiaWxpc2Nvbm8gc29nbGllIGNsaW5pY2hlIHVtYW5lOyBsYSBkb2N1bWVudGF6aW9uZSBkaXNwb25pYmlsZSBub24gZ2l1c3RpZmljYSBsJ3VzbyBkZWwgY290b25lIGNvbWUgZ2FsYXR0YWdvZ28uIEV2aXRhcmUgcHJlcGFyYXppb25pIG5vbiBjb250cm9sbGF0ZSBkaSBzZW1pIGUgcmFkaWNpLCBpbiBwYXJ0aWNvbGFyZSBkdXJhbnRlIGdyYXZpZGFuemEgZSBhbGxhdHRhbWVudG8uIExhIGZpYnJhIHRlc3NpbGUgZSBsJ29saW8gYWxpbWVudGFyZSBhZGVndWF0YW1lbnRlIHJhZmZpbmF0byBub24gc29ubyBlcXVpdmFsZW50aSBhaSBzZW1pIGdyZXp6aSBvIGFsIGdvc3NpcG9sbyBpc29sYXRvLiBOb24gw6ggcHJvcG9zdGEgYWxjdW5hIHBvc29sb2dpYSBtZWRpY2luYWxlLjwvcD4=",
+        "excerpt_text": "Gossypium herbaceum: impieghi medicinali tradizionali e rischi di gossipolo nei semi; differenza tra fibra, olio raffinato ed estratti non sicuri.",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 17:51:04",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/cotone-del-levante-semi-olio-gossipolo-e-usi-medicinali-storici/",
+        "meta": {
+          "pdb_plant_id": "1791",
+          "pdb_part": "Semi, corteccia radicale, foglie, fiori, olio e fibra.",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Etnobotanica storica, studi sperimentali e dati tossicologici. Nessuna prescrizione biblica o indicazione clinica dimostrata. Le attestazioni etnomedicinali #136 non costituiscono indicazioni convalidate. Gli studi clinici #9062–9064 riguardano gossipolo isolato o AT-101, non preparati specie-specifici di G. herbaceum; rischi riproduttivi, ipokaliemia e risultati oncologici eterogenei non giustificano l'impiego terapeutico del cotone. Distinguere semi grezzi, olio raffinato e composto isolato.",
+          "pdb_compounds": "Gossipolo, lipidi dei semi, cellulosa delle fibre; composizione variabile per tessuto e specie.",
+          "pdb_side_effects": "Gossipolo: effetti riproduttivi, ipokaliemia e disturbi gastrointestinali; tossicità di semi non trattati.",
+          "pdb_contraindications": "Evitare preparati non controllati, in particolare in gravidanza e allattamento.",
+          "pdb_interactions": "Gli studi sul gossipolo isolato documentano ipokaliemia anche grave (Waites et al., 1998; Liu e Lyle, 1987). In presenza di medicinali che alterano il potassio o la funzione cardiaca, un aggravamento del rischio è plausibile, non dimostrato da studi di interazione specie-specifici su G. herbaceum. I trial oncologici con AT-101 e altre terapie non consentono di attribuire interazioni ai preparati vegetali. Evitare semi grezzi, radici ed estratti non controllati; distinguere l'olio alimentare raffinato. Non correggere autonomamente eventuali alterazioni elettrolitiche.",
+          "pdb_last_science_review": "2026-11-25",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 7,
+        "items": [
+          {
+            "id": "998",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "199",
+            "page_end": "201",
+            "locator": "Levant Cotton: activities, medicinal uses, downsides",
+            "claim_summary": "Usi storici e problemi tossicologici del gossipolo, con rischio di dati multi-specie.",
+            "checked_at": "2026-11-20 09:06:33"
+          },
+          {
+            "id": "4603",
+            "source_id": "775",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "p.54",
+            "claim_summary": "Estrazione dell'olio e distinzione delle parti della pianta.",
+            "checked_at": "2026-11-25 14:26:54"
+          },
+          {
+            "id": "4609",
+            "source_id": "6184",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "EFSA Journal 15, 4850",
+            "claim_summary": "Valutazione del gossipolo libero nei semi di cotone destinati ai mangimi dei ruminanti, non una valutazione clinica umana.",
+            "checked_at": "2026-11-25 14:47:38"
+          },
+          {
+            "id": "4610",
+            "source_id": "6186",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Gossypium, NBK500729",
+            "claim_summary": "Informazioni sulla sicurezza del gossipolo e limitate evidenze relative all'allattamento.",
+            "checked_at": "2026-11-25 14:47:55"
+          },
+          {
+            "id": "6542",
+            "source_id": "9062",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Introduction, Hypokalaemia, Reversibility, Conclusions; Int J Androl 21:8–12",
+            "claim_summary": "Rassegna clinico-tossicologica del gossipolo isolato: ipokaliemia, recupero non sempre completo della spermatogenesi e decisione storica HRP di interrompere il sostegno alla ricerca contraccettiva; non valutazione specifica di G. herbaceum.",
+            "checked_at": "2026-11-29 18:50:07"
+          },
+          {
+            "id": "6543",
+            "source_id": "9063",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract indicizzato; Fertil Steril 48:462–465; PMID3305088",
+            "claim_summary": "Studio controllato sull’ipokaliemia associata al gossipolo; strategie sperimentate non impedirono adeguatamente la riduzione del potassio. Non indicazione di trattamento autonomo.",
+            "checked_at": "2026-11-29 18:50:09"
+          },
+          {
+            "id": "6544",
+            "source_id": "9064",
+            "object_type": "pdb_medicine",
+            "object_id": "1795",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Methods, Results, Summary, Conclusions; Pharmaceuticals 15:144",
+            "claim_summary": "Revisione sistematica di 17 studi oncologici e 759 partecipanti su gossipolo/AT-101, risultati eterogenei e limiti delle associazioni terapeutiche; non prova di efficacia dei preparati vegetali.",
+            "checked_at": "2026-11-29 18:50:11"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 740,
+      "patch": {
+        "pdb_interactions": "Non sono documentate nelle fonti esaminate interazioni cliniche specifiche di Aloe succotrina Weston. Per confronto, la monografia EMA/HMPC/625788/2015, §4.5, relativa a succo fogliare essiccato di A. barbadensis e altre aloe soprattutto A. ferox, avverte che l'ipokaliemia da abuso di lassativi può aggravare rischi con glicosidi cardiaci e antiaritmici; diuretici, corticosteroidi e liquirizia possono accentuare la perdita di potassio. Precauzione di classe, non prova specifica per A. succotrina, il cui essudato non è caratterizzato in modo equivalente. Evitare preparazioni domestiche e consultare un professionista sanitario."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 740,
+        "type": "pdb_medicine",
+        "title": "Aloe succotrina — prodotti amari storici, specie e sicurezza",
+        "body_text": "Avvertenza: gli usi storici attribuiti all'aloe socotrino non dimostrano la sicurezza o l'efficacia di preparati ottenuti da Aloe succotrina Weston. Non sono indicati automedicazione, ingestione di essudati o preparazioni domestiche.Storia del prodotto e identificazioneMoldenke (1952, p. 35) associava il farmaco amaro «aloe» alla pianta chiamata Aloë succotrina Lam. La revisione botanica SANBI (2015) corregge l'origine della specie, endemica del Western Cape, e rileva che non sono dimostrate produzioni commerciali storiche sudafricane da questo taxon. Gli aloe di Socotra sono collegati nella letteratura anche a Aloe perryi; «Cape aloes» spesso a Aloe ferox. Non ricostruire composizioni medicinali senza identificazione certa della materia vegetale.Distinzione da Duke e dal gel di Aloe veraDuke (2008, pp. 30–35) discute Aloe vera e letteratura relativa a gel e lattice, non una monografia specifica moderna su A. succotrina. Prove in vitro, studi sul gel di un'altra specie e indicazioni tradizionali non possono essere convertiti in benefici di A. succotrina. Gel, essudato giallo e succhi amari concentrati sono prodotti non equivalenti.RischiNei preparati contenenti antranoidi possono comparire effetti lassativi marcati, crampi e diarrea e possibili alterazioni idroelettrolitiche. Evitare l'uso in gravidanza, allattamento e bambini; considerare potenziali interazioni farmacologiche e la variabilità dei prodotti. Nessuna dose è raccomandata.\nIdentità della droga e limiti delle evidenze farmacologicheLa revisione di Walker, Klopper, Smith e Condy (2015, pp. 34–35) documenta la confusione fra Aloe succotrina Weston, originaria del Capo, A. perryi di Socotra e A. ferox, importante fonte di Cape Aloe. Non emerge nella revisione una prova dell'impiego commerciale di A. succotrina per produrre aloe in Sudafrica. Anche Brendler e Cock (2022) trattano le confusioni storiche dei prodotti amari, ma la loro rassegna è incentrata su A. ferox: non autorizza il trasferimento di indicazioni o dati di sicurezza a A. succotrina. Walker et al.; Brendler e Cock.Lo studio chemotassonomico di Viljoen e Van Wyk (2001) rileva differenze nei profili degli essudati fogliari: A. succotrina e A. gariepensis non presentavano i composti diagnostici del profilo con microstigmina osservato in quattro specie della serie Purpurascentes. Questa osservazione non dimostra l'assenza universale di composti antranoidi né l'innocuità degli estratti. Studio comparativo.Dhingra et al. (2014) riportano variazioni di parametri lipidici e biochimici in un modello animale di iperlipidemia, utilizzando polpa essiccata denominata Aloe succotrina proveniente da un centro ayurvedico di Jaipur. Nel §2.3 non è documentato un voucher botanico o un metodo di autenticazione della specie. L'identità del materiale non è quindi verificabile indipendentemente dal resoconto; inoltre gli endpoint animali non dimostrano benefici clinici, sicurezza umana o possibilità di sostituire medicinali ipolipemizzanti. Studio preclinico.Le cautele relative ai preparati antranoidi costituiscono precauzioni di classe, non una quantificazione della tossicità di A. succotrina. Non attribuire automaticamente alla specie i dati clinici, regolatori o tossicologici di A. vera, A. ferox o dei loro preparati. Le evidenze qui considerate non dimostrano un'indicazione clinica specifica per A. succotrina Weston. Evitare automedicazione e preparazioni domestiche di essudati non caratterizzati; nessuna posologia viene proposta.",
+        "body_html_base64": "PHA+PHN0cm9uZz5BdnZlcnRlbnphOjwvc3Ryb25nPiBnbGkgdXNpIHN0b3JpY2kgYXR0cmlidWl0aSBhbGwnYWxvZSBzb2NvdHJpbm8gbm9uIGRpbW9zdHJhbm8gbGEgc2ljdXJlenphIG8gbCdlZmZpY2FjaWEgZGkgcHJlcGFyYXRpIG90dGVudXRpIGRhIDxlbT5BbG9lIHN1Y2NvdHJpbmE8L2VtPiBXZXN0b24uIE5vbiBzb25vIGluZGljYXRpIGF1dG9tZWRpY2F6aW9uZSwgaW5nZXN0aW9uZSBkaSBlc3N1ZGF0aSBvIHByZXBhcmF6aW9uaSBkb21lc3RpY2hlLjwvcD48aDI+U3RvcmlhIGRlbCBwcm9kb3R0byBlIGlkZW50aWZpY2F6aW9uZTwvaDI+PHA+TW9sZGVua2UgKDE5NTIsIHAuIDM1KSBhc3NvY2lhdmEgaWwgZmFybWFjbyBhbWFybyDCq2Fsb2XCuyBhbGxhIHBpYW50YSBjaGlhbWF0YSA8ZW0+QWxvw6sgc3VjY290cmluYTwvZW0+IExhbS4gTGEgcmV2aXNpb25lIGJvdGFuaWNhIFNBTkJJICgyMDE1KSBjb3JyZWdnZSBsJ29yaWdpbmUgZGVsbGEgc3BlY2llLCBlbmRlbWljYSBkZWwgV2VzdGVybiBDYXBlLCBlIHJpbGV2YSBjaGUgbm9uIHNvbm8gZGltb3N0cmF0ZSBwcm9kdXppb25pIGNvbW1lcmNpYWxpIHN0b3JpY2hlIHN1ZGFmcmljYW5lIGRhIHF1ZXN0byB0YXhvbi4gR2xpIGFsb2UgZGkgU29jb3RyYSBzb25vIGNvbGxlZ2F0aSBuZWxsYSBsZXR0ZXJhdHVyYSBhbmNoZSBhIDxlbT5BbG9lIHBlcnJ5aTwvZW0+OyDCq0NhcGUgYWxvZXPCuyBzcGVzc28gYSA8ZW0+QWxvZSBmZXJveDwvZW0+LiBOb24gcmljb3N0cnVpcmUgY29tcG9zaXppb25pIG1lZGljaW5hbGkgc2VuemEgaWRlbnRpZmljYXppb25lIGNlcnRhIGRlbGxhIG1hdGVyaWEgdmVnZXRhbGUuPC9wPjxoMj5EaXN0aW56aW9uZSBkYSBEdWtlIGUgZGFsIGdlbCBkaSBBbG9lIHZlcmE8L2gyPjxwPkR1a2UgKDIwMDgsIHBwLiAzMOKAkzM1KSBkaXNjdXRlIDxlbT5BbG9lIHZlcmE8L2VtPiBlIGxldHRlcmF0dXJhIHJlbGF0aXZhIGEgZ2VsIGUgbGF0dGljZSwgbm9uIHVuYSBtb25vZ3JhZmlhIHNwZWNpZmljYSBtb2Rlcm5hIHN1IDxlbT5BLiBzdWNjb3RyaW5hPC9lbT4uIFByb3ZlIGluIHZpdHJvLCBzdHVkaSBzdWwgZ2VsIGRpIHVuJ2FsdHJhIHNwZWNpZSBlIGluZGljYXppb25pIHRyYWRpemlvbmFsaSBub24gcG9zc29ubyBlc3NlcmUgY29udmVydGl0aSBpbiBiZW5lZmljaSBkaSA8ZW0+QS4gc3VjY290cmluYTwvZW0+LiBHZWwsIGVzc3VkYXRvIGdpYWxsbyBlIHN1Y2NoaSBhbWFyaSBjb25jZW50cmF0aSBzb25vIHByb2RvdHRpIG5vbiBlcXVpdmFsZW50aS48L3A+PGgyPlJpc2NoaTwvaDI+PHA+TmVpIHByZXBhcmF0aSBjb250ZW5lbnRpIGFudHJhbm9pZGkgcG9zc29ubyBjb21wYXJpcmUgZWZmZXR0aSBsYXNzYXRpdmkgbWFyY2F0aSwgY3JhbXBpIGUgZGlhcnJlYSBlIHBvc3NpYmlsaSBhbHRlcmF6aW9uaSBpZHJvZWxldHRyb2xpdGljaGUuIEV2aXRhcmUgbCd1c28gaW4gZ3JhdmlkYW56YSwgYWxsYXR0YW1lbnRvIGUgYmFtYmluaTsgY29uc2lkZXJhcmUgcG90ZW56aWFsaSBpbnRlcmF6aW9uaSBmYXJtYWNvbG9naWNoZSBlIGxhIHZhcmlhYmlsaXTDoCBkZWkgcHJvZG90dGkuIE5lc3N1bmEgZG9zZSDDqCByYWNjb21hbmRhdGEuPC9wPgo8aDI+SWRlbnRpdMOgIGRlbGxhIGRyb2dhIGUgbGltaXRpIGRlbGxlIGV2aWRlbnplIGZhcm1hY29sb2dpY2hlPC9oMj48cD5MYSByZXZpc2lvbmUgZGkgV2Fsa2VyLCBLbG9wcGVyLCBTbWl0aCBlIENvbmR5ICgyMDE1LCBwcC4gMzTigJMzNSkgZG9jdW1lbnRhIGxhIGNvbmZ1c2lvbmUgZnJhIEFsb2Ugc3VjY290cmluYSBXZXN0b24sIG9yaWdpbmFyaWEgZGVsIENhcG8sIEEuIHBlcnJ5aSBkaSBTb2NvdHJhIGUgQS4gZmVyb3gsIGltcG9ydGFudGUgZm9udGUgZGkgQ2FwZSBBbG9lLiBOb24gZW1lcmdlIG5lbGxhIHJldmlzaW9uZSB1bmEgcHJvdmEgZGVsbCdpbXBpZWdvIGNvbW1lcmNpYWxlIGRpIEEuIHN1Y2NvdHJpbmEgcGVyIHByb2R1cnJlIGFsb2UgaW4gU3VkYWZyaWNhLiBBbmNoZSBCcmVuZGxlciBlIENvY2sgKDIwMjIpIHRyYXR0YW5vIGxlIGNvbmZ1c2lvbmkgc3RvcmljaGUgZGVpIHByb2RvdHRpIGFtYXJpLCBtYSBsYSBsb3JvIHJhc3NlZ25hIMOoIGluY2VudHJhdGEgc3UgQS4gZmVyb3g6IG5vbiBhdXRvcml6emEgaWwgdHJhc2ZlcmltZW50byBkaSBpbmRpY2F6aW9uaSBvIGRhdGkgZGkgc2ljdXJlenphIGEgQS4gc3VjY290cmluYS4gPGEgaHJlZj0iaHR0cHM6Ly93d3cuc2FuYmkub3JnL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI0LzA1LzIwMTVfRlBBNjQucGRmIj5XYWxrZXIgZXQgYWwuPC9hPjsgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEwMTYvai5zYWpiLjIwMjEuMTEuMDU0Ij5CcmVuZGxlciBlIENvY2s8L2E+LjwvcD48cD5MbyBzdHVkaW8gY2hlbW90YXNzb25vbWljbyBkaSBWaWxqb2VuIGUgVmFuIFd5ayAoMjAwMSkgcmlsZXZhIGRpZmZlcmVuemUgbmVpIHByb2ZpbGkgZGVnbGkgZXNzdWRhdGkgZm9nbGlhcmk6IEEuIHN1Y2NvdHJpbmEgZSBBLiBnYXJpZXBlbnNpcyBub24gcHJlc2VudGF2YW5vIGkgY29tcG9zdGkgZGlhZ25vc3RpY2kgZGVsIHByb2ZpbG8gY29uIG1pY3Jvc3RpZ21pbmEgb3NzZXJ2YXRvIGluIHF1YXR0cm8gc3BlY2llIGRlbGxhIHNlcmllIFB1cnB1cmFzY2VudGVzLiBRdWVzdGEgb3NzZXJ2YXppb25lIG5vbiBkaW1vc3RyYSBsJ2Fzc2VuemEgdW5pdmVyc2FsZSBkaSBjb21wb3N0aSBhbnRyYW5vaWRpIG7DqSBsJ2lubm9jdWl0w6AgZGVnbGkgZXN0cmF0dGkuIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4xMDE2L1MwMzA1LTE5NzgoMDApMDAwOTUtOCI+U3R1ZGlvIGNvbXBhcmF0aXZvPC9hPi48L3A+PHA+RGhpbmdyYSBldCBhbC4gKDIwMTQpIHJpcG9ydGFubyB2YXJpYXppb25pIGRpIHBhcmFtZXRyaSBsaXBpZGljaSBlIGJpb2NoaW1pY2kgaW4gdW4gbW9kZWxsbyBhbmltYWxlIGRpIGlwZXJsaXBpZGVtaWEsIHV0aWxpenphbmRvIHBvbHBhIGVzc2ljY2F0YSBkZW5vbWluYXRhIEFsb2Ugc3VjY290cmluYSBwcm92ZW5pZW50ZSBkYSB1biBjZW50cm8gYXl1cnZlZGljbyBkaSBKYWlwdXIuIE5lbCDCpzIuMyBub24gw6ggZG9jdW1lbnRhdG8gdW4gdm91Y2hlciBib3RhbmljbyBvIHVuIG1ldG9kbyBkaSBhdXRlbnRpY2F6aW9uZSBkZWxsYSBzcGVjaWUuIEwnaWRlbnRpdMOgIGRlbCBtYXRlcmlhbGUgbm9uIMOoIHF1aW5kaSB2ZXJpZmljYWJpbGUgaW5kaXBlbmRlbnRlbWVudGUgZGFsIHJlc29jb250bzsgaW5vbHRyZSBnbGkgZW5kcG9pbnQgYW5pbWFsaSBub24gZGltb3N0cmFubyBiZW5lZmljaSBjbGluaWNpLCBzaWN1cmV6emEgdW1hbmEgbyBwb3NzaWJpbGl0w6AgZGkgc29zdGl0dWlyZSBtZWRpY2luYWxpIGlwb2xpcGVtaXp6YW50aS4gPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjExNTUvMjAxNC8yNDM1NzUiPlN0dWRpbyBwcmVjbGluaWNvPC9hPi48L3A+PHA+TGUgY2F1dGVsZSByZWxhdGl2ZSBhaSBwcmVwYXJhdGkgYW50cmFub2lkaSBjb3N0aXR1aXNjb25vIHByZWNhdXppb25pIGRpIGNsYXNzZSwgbm9uIHVuYSBxdWFudGlmaWNhemlvbmUgZGVsbGEgdG9zc2ljaXTDoCBkaSBBLiBzdWNjb3RyaW5hLiBOb24gYXR0cmlidWlyZSBhdXRvbWF0aWNhbWVudGUgYWxsYSBzcGVjaWUgaSBkYXRpIGNsaW5pY2ksIHJlZ29sYXRvcmkgbyB0b3NzaWNvbG9naWNpIGRpIEEuIHZlcmEsIEEuIGZlcm94IG8gZGVpIGxvcm8gcHJlcGFyYXRpLiBMZSBldmlkZW56ZSBxdWkgY29uc2lkZXJhdGUgbm9uIGRpbW9zdHJhbm8gdW4naW5kaWNhemlvbmUgY2xpbmljYSBzcGVjaWZpY2EgcGVyIEEuIHN1Y2NvdHJpbmEgV2VzdG9uLiBFdml0YXJlIGF1dG9tZWRpY2F6aW9uZSBlIHByZXBhcmF6aW9uaSBkb21lc3RpY2hlIGRpIGVzc3VkYXRpIG5vbiBjYXJhdHRlcml6emF0aTsgbmVzc3VuYSBwb3NvbG9naWEgdmllbmUgcHJvcG9zdGEuPC9wPg==",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 16:28:59",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/aloe-succotrina-prodotti-amari-storici-specie-e-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "737",
+          "pdb_part": "Essudato giallo delle foglie, lattice storico condensato; gel interno distinto.",
+          "pdb_tradition": "Moldenke 1952 p.35 registra attribuzioni storiche. SANBI 2015 chiarisce i prodotti di Socotra e del Capo; nessuna identificazione commerciale certa di A. succotrina.",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "Aloe socotrino nella preparazione funeraria e nella farmacopea antica, identità botanica controversa.",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Duke Aloe pp30–35 riguarda Aloe vera; studi clinici non trasferibili ad Aloe succotrina Weston. SANBI 2015 non conferma produzione storica commerciale dalla specie del Capo.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "Possibili crampi e diarrea dovuti a preparati antranoidi, irritazione e squilibri elettrolitici.",
+          "pdb_contraindications": "Non automedicare; evitare preparati orali in gravidanza, allattamento, minori.",
+          "pdb_interactions": "Non sono documentate nelle fonti esaminate interazioni cliniche specifiche di Aloe succotrina Weston. Per confronto, la monografia EMA/HMPC/625788/2015, §4.5, relativa a succo fogliare essiccato di A. barbadensis e altre aloe soprattutto A. ferox, avverte che l'ipokaliemia da abuso di lassativi può aggravare rischi con glicosidi cardiaci e antiaritmici; diuretici, corticosteroidi e liquirizia possono accentuare la perdita di potassio. Precauzione di classe, non prova specifica per A. succotrina, il cui essudato non è caratterizzato in modo equivalente. Evitare preparazioni domestiche e consultare un professionista sanitario.",
+          "pdb_last_science_review": "2026-11-18",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 7,
+        "items": [
+          {
+            "id": "412",
+            "source_id": "739",
+            "object_type": "pdb_medicine",
+            "object_id": "740",
+            "page_start": "32",
+            "page_end": "35",
+            "locator": "SANBI 2015, storia medica",
+            "claim_summary": "Nessuna prova attribuibile a questa specie quale fonte di prodotti storici sudafricani.",
+            "checked_at": "2026-11-18 09:58:23"
+          },
+          {
+            "id": "413",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "740",
+            "page_start": "30",
+            "page_end": "35",
+            "locator": "Duke Aloe (Aloe vera)",
+            "claim_summary": "Gel e lattice descritti per altra specie: evidenze non trasferibili automaticamente.",
+            "checked_at": "2026-11-18 09:58:26"
+          },
+          {
+            "id": "6508",
+            "source_id": "9019",
+            "object_type": "pdb_medicine",
+            "object_id": "740",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract; Biochemical Systematics and Ecology 29:621–631",
+            "claim_summary": "Confronto chemotassonomico di essudati; assenza dei marcatori diagnostici del profilo microstigmina in A. succotrina non equivale ad assenza di tutti gli antranoidi o sicurezza.",
+            "checked_at": "2026-11-29 17:28:03"
+          },
+          {
+            "id": "6509",
+            "source_id": "9020",
+            "object_type": "pdb_medicine",
+            "object_id": "740",
+            "page_start": "",
+            "page_end": "",
+            "locator": "§§2.3, 2.6 e abstract; PMID24693447",
+            "claim_summary": "Studio animale su materiale dichiarato polpa essiccata di A. succotrina, senza voucher o autenticazione documentati nella descrizione. Non evidenza clinica o sicurezza specie-specifica.",
+            "checked_at": "2026-11-29 17:28:04"
+          },
+          {
+            "id": "6510",
+            "source_id": "9021",
+            "object_type": "pdb_medicine",
+            "object_id": "740",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract; sezioni 1 e 3, S Afr J Bot 147:1016–1026",
+            "claim_summary": "Storia dei prodotti Cape Aloe, centrata su A. ferox, e confusione fra denominazioni commerciali e specie; non trasferire efficacia o sicurezza a A. succotrina.",
+            "checked_at": "2026-11-29 17:28:06"
+          },
+          {
+            "id": "6511",
+            "source_id": "738",
+            "object_type": "pdb_medicine",
+            "object_id": "740",
+            "page_start": "",
+            "page_end": "",
+            "locator": "POWO 60462554-2",
+            "claim_summary": "Taxon accettato del Capo, distinto da Aloe vera (L.) Burm.f. e dagli aloe di Socotra.",
+            "checked_at": "2026-11-29 17:28:07"
+          },
+          {
+            "id": "6512",
+            "source_id": "135",
+            "object_type": "pdb_medicine",
+            "object_id": "740",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Voce 27, p.35",
+            "claim_summary": "Attribuzione storica del prodotto amaro a Aloe succotrina, con provenienza oggi corretta; non prova clinica.",
+            "checked_at": "2026-11-29 17:28:09"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 8342,
+      "patch": {
+        "pdb_side_effects": "Schimpf et al. descrivono cinque pazienti con alterazioni dello stato mentale, sedazione o disturbi percettivi dopo prodotti venduti come blue lotus. Non sono stimabili frequenza, agente causale o rischio del taxon autentico. Dosoky et al. (2023) e Poklis et al. (2017) documentano variabilità e problemi d'identità dei prodotti commerciali. Non trasferire la valutazione documentaria di fragranze topiche diluite a ingestione o inalazione. Alterazioni importanti della coscienza richiedono assistenza urgente.",
+        "pdb_contraindications": "Evitare l'automedicazione e l'uso per ingestione o inalazione di prodotti non standardizzati denominati blue lotus; identità, composizione e sicurezza non sono stabilite. Precauzione particolarmente rilevante per minori, gravidanza, allattamento e persone vulnerabili a effetti sul sistema nervoso centrale. Non è un elenco di controindicazioni clinicamente validate della ninfea autentica. L'impiego come fragranza diluita studiato da Dosoky non equivale alla sicurezza degli altri usi.",
+        "pdb_interactions": "Non sono stabilite interazioni cliniche specifiche della ninfea autentica o dei diversi prodotti commerciali. In relazione alla sedazione osservata dopo alcuni prodotti, un aggravamento degli effetti sul sistema nervoso centrale in presenza di alcol o medicinali sedativi è un rischio prudenziale, non un'interazione dimostrata nella serie Schimpf. Non dedurre interazioni da singoli alcaloidi rilevati in campioni commerciali differenti. Evitare automedicazione e riferire ai sanitari eventuali terapie in corso."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 8342,
+        "type": "pdb_medicine",
+        "title": "Ninfea azzurra d’Egitto — Prodotti «blue lotus» e segnalazioni cliniche",
+        "body_text": "La pianta e il prodotto commercialeIl nome storico Nymphaea caerulea corrisponde, nel trattamento di Kew, a Nymphaea nouchali var. caerulea. La denominazione commerciale «blue lotus» non certifica da sola l’identità botanica, la composizione o la concentrazione di un prodotto. L’iconografia floreale egizia e l’impiego di prodotti moderni sono documentazioni di natura diversa.Un segnale clinicoSchimpf e collaboratori descrivono cinque persone giunte in pronto soccorso con alterazioni dello stato mentale dopo l’impiego di prodotti venduti come «blue lotus». Fra i sintomi osservati figuravano sedazione e disturbi della percezione. La serie descrive casi selezionati: non consente di stimare la frequenza di questi effetti tra gli utilizzatori o di attribuirli con certezza a una determinata sostanza della pianta.Limiti delle proveSi tratta di osservazioni cliniche su possibili effetti avversi, senza un gruppo di confronto. Non documentano un beneficio terapeutico. La loro interpretazione richiede la composizione del prodotto effettivamente assunto.Identità dei prodotti commerciali e sicurezzaDosoky et al. (2023, Molecules 28:7014, §§2.1–2.3 e 3.4–3.5) confrontarono sei estratti floreali di riferimento con undici prodotti commerciali denominati blue lotus; nessuno dei prodotti commerciali risultò simile ai riferimenti per composizione e aroma. Negli estratti di riferimento analizzati l'apomorfina non fu rilevata e la nuciferina era presente in tracce. Il risultato è circoscritto ai materiali e ai metodi analitici dello studio e non descrive ogni organo o preparato della specie. La valutazione documentaria di sicurezza riguarda l'uso topico diluito come fragranza, non dimostra sicurezza per ingestione o inalazione. Gli autori dichiarano affiliazioni industriali.Poklis et al. (2017, Journal of Psychoactive Drugs 49:175–181, abstract) rilevarono nuciferina in cinque prodotti commerciali e apomorfina in due. Questi risultati non attestano l'identità botanica dei prodotti, non misurano la prevalenza sul mercato e non identificano la composizione dei prodotti coinvolti nella serie clinica di Schimpf. La denominazione commerciale non consente quindi di attribuire con certezza gli effetti neurologici al taxon autentico. Non sono dimostrate indicazioni terapeutiche cliniche né una soglia di sicurezza per preparati non standardizzati.",
+        "body_html_base64": "PGgyPkxhIHBpYW50YSBlIGlsIHByb2RvdHRvIGNvbW1lcmNpYWxlPC9oMj48cD5JbCBub21lIHN0b3JpY28gPGk+TnltcGhhZWEgY2FlcnVsZWE8L2k+IGNvcnJpc3BvbmRlLCBuZWwgdHJhdHRhbWVudG8gZGkgS2V3LCBhIDxpPk55bXBoYWVhIG5vdWNoYWxpPC9pPiB2YXIuIDxpPmNhZXJ1bGVhPC9pPi4gTGEgZGVub21pbmF6aW9uZSBjb21tZXJjaWFsZSDCq2JsdWUgbG90dXPCuyBub24gY2VydGlmaWNhIGRhIHNvbGEgbOKAmWlkZW50aXTDoCBib3RhbmljYSwgbGEgY29tcG9zaXppb25lIG8gbGEgY29uY2VudHJhemlvbmUgZGkgdW4gcHJvZG90dG8uIEzigJlpY29ub2dyYWZpYSBmbG9yZWFsZSBlZ2l6aWEgZSBs4oCZaW1waWVnbyBkaSBwcm9kb3R0aSBtb2Rlcm5pIHNvbm8gZG9jdW1lbnRhemlvbmkgZGkgbmF0dXJhIGRpdmVyc2EuPC9wPjxoMj5VbiBzZWduYWxlIGNsaW5pY288L2gyPjxwPlNjaGltcGYgZSBjb2xsYWJvcmF0b3JpIGRlc2NyaXZvbm8gY2lucXVlIHBlcnNvbmUgZ2l1bnRlIGluIHByb250byBzb2Njb3JzbyBjb24gYWx0ZXJhemlvbmkgZGVsbG8gc3RhdG8gbWVudGFsZSBkb3BvIGzigJlpbXBpZWdvIGRpIHByb2RvdHRpIHZlbmR1dGkgY29tZSDCq2JsdWUgbG90dXPCuy4gRnJhIGkgc2ludG9taSBvc3NlcnZhdGkgZmlndXJhdmFubyBzZWRhemlvbmUgZSBkaXN0dXJiaSBkZWxsYSBwZXJjZXppb25lLiBMYSBzZXJpZSBkZXNjcml2ZSBjYXNpIHNlbGV6aW9uYXRpOiBub24gY29uc2VudGUgZGkgc3RpbWFyZSBsYSBmcmVxdWVuemEgZGkgcXVlc3RpIGVmZmV0dGkgdHJhIGdsaSB1dGlsaXp6YXRvcmkgbyBkaSBhdHRyaWJ1aXJsaSBjb24gY2VydGV6emEgYSB1bmEgZGV0ZXJtaW5hdGEgc29zdGFuemEgZGVsbGEgcGlhbnRhLjwvcD48aDI+TGltaXRpIGRlbGxlIHByb3ZlPC9oMj48cD5TaSB0cmF0dGEgZGkgb3NzZXJ2YXppb25pIGNsaW5pY2hlIHN1IHBvc3NpYmlsaSBlZmZldHRpIGF2dmVyc2ksIHNlbnphIHVuIGdydXBwbyBkaSBjb25mcm9udG8uIE5vbiBkb2N1bWVudGFubyB1biBiZW5lZmljaW8gdGVyYXBldXRpY28uIExhIGxvcm8gaW50ZXJwcmV0YXppb25lIHJpY2hpZWRlIGxhIGNvbXBvc2l6aW9uZSBkZWwgcHJvZG90dG8gZWZmZXR0aXZhbWVudGUgYXNzdW50by48L3A+PGgyPklkZW50aXTDoCBkZWkgcHJvZG90dGkgY29tbWVyY2lhbGkgZSBzaWN1cmV6emE8L2gyPjxwPkRvc29reSBldCBhbC4gKDIwMjMsIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4zMzkwL21vbGVjdWxlczI4MjA3MDE0Ij5Nb2xlY3VsZXMgMjg6NzAxNDwvYT4sIMKnwqcyLjHigJMyLjMgZSAzLjTigJMzLjUpIGNvbmZyb250YXJvbm8gc2VpIGVzdHJhdHRpIGZsb3JlYWxpIGRpIHJpZmVyaW1lbnRvIGNvbiB1bmRpY2kgcHJvZG90dGkgY29tbWVyY2lhbGkgZGVub21pbmF0aSBibHVlIGxvdHVzOyBuZXNzdW5vIGRlaSBwcm9kb3R0aSBjb21tZXJjaWFsaSByaXN1bHTDsiBzaW1pbGUgYWkgcmlmZXJpbWVudGkgcGVyIGNvbXBvc2l6aW9uZSBlIGFyb21hLiBOZWdsaSBlc3RyYXR0aSBkaSByaWZlcmltZW50byBhbmFsaXp6YXRpIGwnYXBvbW9yZmluYSBub24gZnUgcmlsZXZhdGEgZSBsYSBudWNpZmVyaW5hIGVyYSBwcmVzZW50ZSBpbiB0cmFjY2UuIElsIHJpc3VsdGF0byDDqCBjaXJjb3Njcml0dG8gYWkgbWF0ZXJpYWxpIGUgYWkgbWV0b2RpIGFuYWxpdGljaSBkZWxsbyBzdHVkaW8gZSBub24gZGVzY3JpdmUgb2duaSBvcmdhbm8gbyBwcmVwYXJhdG8gZGVsbGEgc3BlY2llLiBMYSB2YWx1dGF6aW9uZSBkb2N1bWVudGFyaWEgZGkgc2ljdXJlenphIHJpZ3VhcmRhIGwndXNvIHRvcGljbyBkaWx1aXRvIGNvbWUgZnJhZ3JhbnphLCBub24gZGltb3N0cmEgc2ljdXJlenphIHBlciBpbmdlc3Rpb25lIG8gaW5hbGF6aW9uZS4gR2xpIGF1dG9yaSBkaWNoaWFyYW5vIGFmZmlsaWF6aW9uaSBpbmR1c3RyaWFsaS48L3A+PHA+UG9rbGlzIGV0IGFsLiAoMjAxNywgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEwODAvMDI3OTEwNzIuMjAxNy4xMjkwMzA0Ij5Kb3VybmFsIG9mIFBzeWNob2FjdGl2ZSBEcnVncyA0OToxNzXigJMxODE8L2E+LCBhYnN0cmFjdCkgcmlsZXZhcm9ubyBudWNpZmVyaW5hIGluIGNpbnF1ZSBwcm9kb3R0aSBjb21tZXJjaWFsaSBlIGFwb21vcmZpbmEgaW4gZHVlLiBRdWVzdGkgcmlzdWx0YXRpIG5vbiBhdHRlc3Rhbm8gbCdpZGVudGl0w6AgYm90YW5pY2EgZGVpIHByb2RvdHRpLCBub24gbWlzdXJhbm8gbGEgcHJldmFsZW56YSBzdWwgbWVyY2F0byBlIG5vbiBpZGVudGlmaWNhbm8gbGEgY29tcG9zaXppb25lIGRlaSBwcm9kb3R0aSBjb2ludm9sdGkgbmVsbGEgc2VyaWUgY2xpbmljYSBkaSBTY2hpbXBmLiBMYSBkZW5vbWluYXppb25lIGNvbW1lcmNpYWxlIG5vbiBjb25zZW50ZSBxdWluZGkgZGkgYXR0cmlidWlyZSBjb24gY2VydGV6emEgZ2xpIGVmZmV0dGkgbmV1cm9sb2dpY2kgYWwgdGF4b24gYXV0ZW50aWNvLiBOb24gc29ubyBkaW1vc3RyYXRlIGluZGljYXppb25pIHRlcmFwZXV0aWNoZSBjbGluaWNoZSBuw6kgdW5hIHNvZ2xpYSBkaSBzaWN1cmV6emEgcGVyIHByZXBhcmF0aSBub24gc3RhbmRhcmRpenphdGkuPC9wPg==",
+        "excerpt_text": "Segnalazioni cliniche dopo esposizione a prodotti commerciali denominati blue lotus e limiti dell’attribuzione botanica.",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 19:41:26",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/ninfea-azzurra-prodotti-blue-lotus-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "2129",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "insufficient",
+          "pdb_evidence_summary": "Serie clinica di cinque casi di alterazione dello stato mentale associati all’esposizione a prodotti commerciali. La serie clinica #8340 riguarda alterazioni dello stato mentale dopo prodotti commerciali, non beneficio terapeutico. #9110/#9111 documentano composizione e problemi di autenticità dei prodotti; non sono prove di efficacia farmacologica del taxon autentico. Nessuna indicazione terapeutica sufficientemente documentata; dati sulla fragranza non estensibili a ingestione o inalazione.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "Schimpf et al. descrivono cinque pazienti con alterazioni dello stato mentale, sedazione o disturbi percettivi dopo prodotti venduti come blue lotus. Non sono stimabili frequenza, agente causale o rischio del taxon autentico. Dosoky et al. (2023) e Poklis et al. (2017) documentano variabilità e problemi d'identità dei prodotti commerciali. Non trasferire la valutazione documentaria di fragranze topiche diluite a ingestione o inalazione. Alterazioni importanti della coscienza richiedono assistenza urgente.",
+          "pdb_contraindications": "Evitare l'automedicazione e l'uso per ingestione o inalazione di prodotti non standardizzati denominati blue lotus; identità, composizione e sicurezza non sono stabilite. Precauzione particolarmente rilevante per minori, gravidanza, allattamento e persone vulnerabili a effetti sul sistema nervoso centrale. Non è un elenco di controindicazioni clinicamente validate della ninfea autentica. L'impiego come fragranza diluita studiato da Dosoky non equivale alla sicurezza degli altri usi.",
+          "pdb_interactions": "Non sono stabilite interazioni cliniche specifiche della ninfea autentica o dei diversi prodotti commerciali. In relazione alla sedazione osservata dopo alcuni prodotti, un aggravamento degli effetti sul sistema nervoso centrale in presenza di alcol o medicinali sedativi è un rischio prudenziale, non un'interazione dimostrata nella serie Schimpf. Non dedurre interazioni da singoli alcaloidi rilevati in campioni commerciali differenti. Evitare automedicazione e riferire ai sanitari eventuali terapie in corso.",
+          "pdb_last_science_review": "2026-11-27",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "6149",
+            "source_id": "8340",
+            "object_type": "pdb_medicine",
+            "object_id": "8342",
+            "page_start": "e2689",
+            "page_end": "e2692",
+            "locator": "Serie clinica di cinque casi, PMID 34345890",
+            "claim_summary": "Alterazione dello stato mentale dopo prodotti commerciali; serie priva di denominatore e controllo dell’identità chimica in ogni caso.",
+            "checked_at": "2026-11-27 17:03:59"
+          },
+          {
+            "id": "6575",
+            "source_id": "9110",
+            "object_type": "pdb_medicine",
+            "object_id": "8342",
+            "page_start": "",
+            "page_end": "",
+            "locator": "§§2.1–2.3, 3.4–3.5, conclusioni",
+            "claim_summary": "Sei estratti floreali di riferimento e 11 prodotti commerciali dissimili; valutazione documentaria della fragranza topica, non sicurezza clinica di altri usi.",
+            "checked_at": "2026-11-29 20:40:37"
+          },
+          {
+            "id": "6576",
+            "source_id": "9111",
+            "object_type": "pdb_medicine",
+            "object_id": "8342",
+            "page_start": "",
+            "page_end": "",
+            "locator": "pp.175–181, abstract",
+            "claim_summary": "Analisi di cinque prodotti commerciali: nuciferina in tutti, apomorfina in due; non identità botanica né prevalenza di mercato.",
+            "checked_at": "2026-11-29 20:40:39"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 8338,
+      "patch": {
+        "pdb_side_effects": "Negli studi su ratti, Kameni Poumeni et al. (2017) hanno riferito lesioni epatiche istologiche nelle femmine a maggiore esposizione all'estratto acquoso dei fiori; Sharaibi et al. (2015) hanno rilevato aumento della creatinina e variazioni biochimiche ed elettrolitiche con estratto fogliare, senza lesioni istologiche attribuite al trattamento. Permane la discordanza abstract/tabella sui monociti. Sono segnali animali, non effetti indesiderati umani quantificati; non generalizzare a rizomi, altre specie o preparazioni.",
+        "pdb_contraindications": "Non utilizzare estratti o preparati domestici a scopo medicinale in assenza di dati clinici di sicurezza. I segnali animali epatici e renali motivano prudenza, soprattutto in presenza di patologie di tali organi; mancano dati adeguati per gravidanza, allattamento e minori. Non si tratta di controindicazioni clinicamente convalidate e non sono trasferibili a questa specie quelle dei prodotti blue lotus.",
+        "pdb_interactions": "Non sono documentate interazioni cliniche specie-specifiche nel dossier consultato. Le variazioni renali, epatiche ed elettrolitiche osservate in ratti non dimostrano interazioni con farmaci né consentono di quantificarne il rischio. Evitare preparazioni non controllate e consultare un professionista sanitario in presenza di terapie concomitanti. Non trasferire dati di altre ninfee."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 8338,
+        "type": "pdb_medicine",
+        "title": "Nymphaea lotus — Usi storici e tossicologia della ninfea bianca egiziana",
+        "body_text": "Quale ninfea è stata studiataNymphaea lotus è la ninfea bianca egiziana. Gli autori di uno studio camerunese descrivono usi medicinali locali all’origine della loro domanda di ricerca. La tradizione riguarda comunità e materiali determinati; le raffigurazioni egizie del fiore, da sole, documentano un altro tipo di rapporto con la pianta.Che cosa mostrano i dati animaliKameni Poumeni e collaboratori (2017) hanno valutato un estratto acquoso dei fiori in ratti Wistar. Durante l’esposizione acuta non osservarono segni evidenti di tossicità nelle condizioni studiate. Dopo 28 giorni di somministrazione ripetuta registrarono differenze dipendenti da sesso e dose, compresi danni istologici epatici nelle femmine del gruppo a esposizione maggiore. L’assenza di segni immediati e la tollerabilità nel tempo rispondono a domande diverse.Interpretazione per l’uomoLo studio non misura efficacia clinica né sicurezza nell’uomo. I risultati riguardano i fiori e l’estratto specifico. Trasferirli al rizoma, alla ninfea bianca europea o ai prodotti venduti come loto azzurro cambierebbe il materiale in esame.Usi storici distinti dalle altre ninfeeNel repertorio White Waterlily, Duke (2008, pp. 305–306) distingue alcune pratiche dell'Africa occidentale e orientale contrassegnandole espressamente come riferite a N. lotus, fra cui usi di foglie, semi e altri organi in Gabon, Nigeria e Senegal. Sono attestazioni etnobotaniche indirette, non prove di efficacia clinica né dati trasferibili agli estratti di fiori studiati nel 2017 o a N. alba.Tossicologia sperimentale delle foglieSharaibi et al. (2015, Tropical Journal of Pharmaceutical Research 14:1231–1238, pp.1232–1234, tabelle 2–3) studiarono un estratto acquoso di foglie raccolte a Badagry, Lagos, Nigeria, nel giugno 2012, con voucher LSH. 2012/6 dichiarato presso l'erbario della Lagos State University. Nei quattro gruppi di cinque ratti Wistar maschi osservati per 28 giorni, la creatinina risultò significativamente aumentata in tutti i gruppi trattati; si osservarono inoltre variazioni elettrolitiche ed ematologiche e riduzioni di alcuni enzimi epatici. La tabella 2 riporta una riduzione dei monociti nei gruppi a esposizione maggiore, diversamente dalla formulazione dell'abstract. Gli autori non attribuirono al trattamento lesioni istologiche epatiche o renali. Questi dati non dimostrano innocuità nell'uomo, né escludono segnali biochimici di rischio. Lo studio sulle foglie è distinto da quello di Kameni Poumeni sui fiori e non è direttamente trasferibile a rizomi, altre specie o altri preparati.",
+        "body_html_base64": "PGgyPlF1YWxlIG5pbmZlYSDDqCBzdGF0YSBzdHVkaWF0YTwvaDI+PHA+PGk+TnltcGhhZWEgbG90dXM8L2k+IMOoIGxhIG5pbmZlYSBiaWFuY2EgZWdpemlhbmEuIEdsaSBhdXRvcmkgZGkgdW5vIHN0dWRpbyBjYW1lcnVuZXNlIGRlc2NyaXZvbm8gdXNpIG1lZGljaW5hbGkgbG9jYWxpIGFsbOKAmW9yaWdpbmUgZGVsbGEgbG9ybyBkb21hbmRhIGRpIHJpY2VyY2EuIExhIHRyYWRpemlvbmUgcmlndWFyZGEgY29tdW5pdMOgIGUgbWF0ZXJpYWxpIGRldGVybWluYXRpOyBsZSByYWZmaWd1cmF6aW9uaSBlZ2l6aWUgZGVsIGZpb3JlLCBkYSBzb2xlLCBkb2N1bWVudGFubyB1biBhbHRybyB0aXBvIGRpIHJhcHBvcnRvIGNvbiBsYSBwaWFudGEuPC9wPjxoMj5DaGUgY29zYSBtb3N0cmFubyBpIGRhdGkgYW5pbWFsaTwvaDI+PHA+S2FtZW5pIFBvdW1lbmkgZSBjb2xsYWJvcmF0b3JpICgyMDE3KSBoYW5ubyB2YWx1dGF0byB1biBlc3RyYXR0byBhY3F1b3NvIGRlaSBmaW9yaSBpbiByYXR0aSBXaXN0YXIuIER1cmFudGUgbOKAmWVzcG9zaXppb25lIGFjdXRhIG5vbiBvc3NlcnZhcm9ubyBzZWduaSBldmlkZW50aSBkaSB0b3NzaWNpdMOgIG5lbGxlIGNvbmRpemlvbmkgc3R1ZGlhdGUuIERvcG8gMjggZ2lvcm5pIGRpIHNvbW1pbmlzdHJhemlvbmUgcmlwZXR1dGEgcmVnaXN0cmFyb25vIGRpZmZlcmVuemUgZGlwZW5kZW50aSBkYSBzZXNzbyBlIGRvc2UsIGNvbXByZXNpIGRhbm5pIGlzdG9sb2dpY2kgZXBhdGljaSBuZWxsZSBmZW1taW5lIGRlbCBncnVwcG8gYSBlc3Bvc2l6aW9uZSBtYWdnaW9yZS4gTOKAmWFzc2VuemEgZGkgc2VnbmkgaW1tZWRpYXRpIGUgbGEgdG9sbGVyYWJpbGl0w6AgbmVsIHRlbXBvIHJpc3BvbmRvbm8gYSBkb21hbmRlIGRpdmVyc2UuPC9wPjxoMj5JbnRlcnByZXRhemlvbmUgcGVyIGzigJl1b21vPC9oMj48cD5MbyBzdHVkaW8gbm9uIG1pc3VyYSBlZmZpY2FjaWEgY2xpbmljYSBuw6kgc2ljdXJlenphIG5lbGzigJl1b21vLiBJIHJpc3VsdGF0aSByaWd1YXJkYW5vIGkgZmlvcmkgZSBs4oCZZXN0cmF0dG8gc3BlY2lmaWNvLiBUcmFzZmVyaXJsaSBhbCByaXpvbWEsIGFsbGEgbmluZmVhIGJpYW5jYSBldXJvcGVhIG8gYWkgcHJvZG90dGkgdmVuZHV0aSBjb21lIGxvdG8gYXp6dXJybyBjYW1iaWVyZWJiZSBpbCBtYXRlcmlhbGUgaW4gZXNhbWUuPC9wPjxoMj5Vc2kgc3RvcmljaSBkaXN0aW50aSBkYWxsZSBhbHRyZSBuaW5mZWU8L2gyPjxwPk5lbCByZXBlcnRvcmlvIDxlbT5XaGl0ZSBXYXRlcmxpbHk8L2VtPiwgRHVrZSAoMjAwOCwgcHAuIDMwNeKAkzMwNikgZGlzdGluZ3VlIGFsY3VuZSBwcmF0aWNoZSBkZWxsJ0FmcmljYSBvY2NpZGVudGFsZSBlIG9yaWVudGFsZSBjb250cmFzc2VnbmFuZG9sZSBlc3ByZXNzYW1lbnRlIGNvbWUgcmlmZXJpdGUgYSA8ZW0+Ti4gbG90dXM8L2VtPiwgZnJhIGN1aSB1c2kgZGkgZm9nbGllLCBzZW1pIGUgYWx0cmkgb3JnYW5pIGluIEdhYm9uLCBOaWdlcmlhIGUgU2VuZWdhbC4gU29ubyBhdHRlc3RhemlvbmkgZXRub2JvdGFuaWNoZSBpbmRpcmV0dGUsIG5vbiBwcm92ZSBkaSBlZmZpY2FjaWEgY2xpbmljYSBuw6kgZGF0aSB0cmFzZmVyaWJpbGkgYWdsaSBlc3RyYXR0aSBkaSBmaW9yaSBzdHVkaWF0aSBuZWwgMjAxNyBvIGEgPGVtPk4uIGFsYmE8L2VtPi48L3A+PGgyPlRvc3NpY29sb2dpYSBzcGVyaW1lbnRhbGUgZGVsbGUgZm9nbGllPC9oMj48cD5TaGFyYWliaSBldCBhbC4gKDIwMTUsIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC40MzE0L3RqcHIudjE0aTcuMTYiPlRyb3BpY2FsIEpvdXJuYWwgb2YgUGhhcm1hY2V1dGljYWwgUmVzZWFyY2ggMTQ6MTIzMeKAkzEyMzg8L2E+LCBwcC4xMjMy4oCTMTIzNCwgdGFiZWxsZSAy4oCTMykgc3R1ZGlhcm9ubyB1biBlc3RyYXR0byBhY3F1b3NvIGRpIGZvZ2xpZSByYWNjb2x0ZSBhIEJhZGFncnksIExhZ29zLCBOaWdlcmlhLCBuZWwgZ2l1Z25vIDIwMTIsIGNvbiB2b3VjaGVyIExTSC4gMjAxMi82IGRpY2hpYXJhdG8gcHJlc3NvIGwnZXJiYXJpbyBkZWxsYSBMYWdvcyBTdGF0ZSBVbml2ZXJzaXR5LiBOZWkgcXVhdHRybyBncnVwcGkgZGkgY2lucXVlIHJhdHRpIFdpc3RhciBtYXNjaGkgb3NzZXJ2YXRpIHBlciAyOCBnaW9ybmksIGxhIGNyZWF0aW5pbmEgcmlzdWx0w7Igc2lnbmlmaWNhdGl2YW1lbnRlIGF1bWVudGF0YSBpbiB0dXR0aSBpIGdydXBwaSB0cmF0dGF0aTsgc2kgb3NzZXJ2YXJvbm8gaW5vbHRyZSB2YXJpYXppb25pIGVsZXR0cm9saXRpY2hlIGVkIGVtYXRvbG9naWNoZSBlIHJpZHV6aW9uaSBkaSBhbGN1bmkgZW56aW1pIGVwYXRpY2kuIExhIHRhYmVsbGEgMiByaXBvcnRhIHVuYSByaWR1emlvbmUgZGVpIG1vbm9jaXRpIG5laSBncnVwcGkgYSBlc3Bvc2l6aW9uZSBtYWdnaW9yZSwgZGl2ZXJzYW1lbnRlIGRhbGxhIGZvcm11bGF6aW9uZSBkZWxsJ2Fic3RyYWN0LiBHbGkgYXV0b3JpIG5vbiBhdHRyaWJ1aXJvbm8gYWwgdHJhdHRhbWVudG8gbGVzaW9uaSBpc3RvbG9naWNoZSBlcGF0aWNoZSBvIHJlbmFsaS4gUXVlc3RpIGRhdGkgbm9uIGRpbW9zdHJhbm8gaW5ub2N1aXTDoCBuZWxsJ3VvbW8sIG7DqSBlc2NsdWRvbm8gc2VnbmFsaSBiaW9jaGltaWNpIGRpIHJpc2NoaW8uIExvIHN0dWRpbyBzdWxsZSBmb2dsaWUgw6ggZGlzdGludG8gZGEgcXVlbGxvIGRpIEthbWVuaSBQb3VtZW5pIHN1aSBmaW9yaSBlIG5vbiDDqCBkaXJldHRhbWVudGUgdHJhc2ZlcmliaWxlIGEgcml6b21pLCBhbHRyZSBzcGVjaWUgbyBhbHRyaSBwcmVwYXJhdGkuPC9wPg==",
+        "excerpt_text": "Usi riferiti in Camerun e studio animale sull’estratto dei fiori della ninfea bianca egiziana.",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 19:41:32",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/nymphaea-lotus-ninfea-bianca-egiziana-tossicologia/",
+        "meta": {
+          "pdb_plant_id": "2134",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Studio tossicologico in ratti Wistar su estratto acquoso dei fiori. Le pratiche esplicitamente attribuite a N. lotus in Duke (#136) documentano tradizione medicinale, non efficacia. Gli studi animali #8336/#9112 valutano tossicità di estratti di fiori e foglie: segnali epatici e renali, discrepanza sui monociti, nessuna prova di efficacia terapeutica o sicurezza umana. Non estendere a rizomi o altre ninfee.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "Negli studi su ratti, Kameni Poumeni et al. (2017) hanno riferito lesioni epatiche istologiche nelle femmine a maggiore esposizione all'estratto acquoso dei fiori; Sharaibi et al. (2015) hanno rilevato aumento della creatinina e variazioni biochimiche ed elettrolitiche con estratto fogliare, senza lesioni istologiche attribuite al trattamento. Permane la discordanza abstract/tabella sui monociti. Sono segnali animali, non effetti indesiderati umani quantificati; non generalizzare a rizomi, altre specie o preparazioni.",
+          "pdb_contraindications": "Non utilizzare estratti o preparati domestici a scopo medicinale in assenza di dati clinici di sicurezza. I segnali animali epatici e renali motivano prudenza, soprattutto in presenza di patologie di tali organi; mancano dati adeguati per gravidanza, allattamento e minori. Non si tratta di controindicazioni clinicamente convalidate e non sono trasferibili a questa specie quelle dei prodotti blue lotus.",
+          "pdb_interactions": "Non sono documentate interazioni cliniche specie-specifiche nel dossier consultato. Le variazioni renali, epatiche ed elettrolitiche osservate in ratti non dimostrano interazioni con farmaci né consentono di quantificarne il rischio. Evitare preparazioni non controllate e consultare un professionista sanitario in presenza di terapie concomitanti. Non trasferire dati di altre ninfee.",
+          "pdb_last_science_review": "2026-11-27",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "6148",
+            "source_id": "8336",
+            "object_type": "pdb_medicine",
+            "object_id": "8338",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract, esposizione di 28 giorni ed esame istologico in ratti Wistar",
+            "claim_summary": "Estratto acquoso dei fiori: effetti diversi secondo sesso e dose e lesioni epatiche nel gruppo femminile a esposizione elevata. Evidenza animale.",
+            "checked_at": "2026-11-27 17:03:56"
+          },
+          {
+            "id": "6184",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "8338",
+            "page_start": "305",
+            "page_end": "306",
+            "locator": "PDF pp. 331–332, White Waterlily",
+            "claim_summary": "Tradizioni esplicitamente attribuite a N. lotus nella voce su N. alba; non prova clinica.",
+            "checked_at": "2026-11-27 18:15:06"
+          },
+          {
+            "id": "6578",
+            "source_id": "9112",
+            "object_type": "pdb_medicine",
+            "object_id": "8338",
+            "page_start": "",
+            "page_end": "",
+            "locator": "pp.1232–1234, tabb.2–3",
+            "claim_summary": "Foglie voucher LSH.2012/6; aumento creatinina nei ratti trattati, discrepanza monociti abstract/tabella, nessuna lesione attribuita; non sicurezza umana.",
+            "checked_at": "2026-11-29 20:40:45"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 812,
+      "patch": {
+        "pdb_interactions": "Le fonti consultate non dimostrano interazioni farmacologiche cliniche specifiche della senape nera. I casi di ustione da impacchi (PMID 22666267; Tartar, Parsi e Sharon, 2017) documentano lesione cutanea, non interazioni, e la specie dei materiali non è accertata. Non associare o applicare preparati irritanti sulla pelle lesa a scopo medicinale; evitare gli impacchi domestici. Non estendere i rischi dei preparati concentrati al normale impiego alimentare, ferma restando l'allergia individuale."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 812,
+        "type": "pdb_medicine",
+        "title": "Senape nera — impieghi folklorici e rischio di ustioni da impacchi",
+        "body_text": "La senape nera è una spezia tradizionale, ma le applicazioni medicinali non sono equivalenti agli impieghi alimentari. Duke, «Black Mustard» (2008), pp.65–69, elenca pratiche tradizionali digestive, emetiche, respiratorie e cutanee. Le sigle f e 1 indicano rispettivamente dati folklorici e sperimentali preliminari, non efficacia clinica provata.Sostanze irritantiI tessuti contengono glucosinolati trasformabili in isotiocianati, fra cui l'isotiocianato di allile: l'esposizione può irritare pelle, occhi e mucose. Duke p.69 riporta casi e avvertenze di ustioni, vesciche e lesioni da impacchi prolungati. Non applicare cataplasmi di senape come trattamento, specialmente nei bambini o sulla pelle lesa, e non usare estratti concentrati per automedicazione. I rischi renali e gastrointestinali citati storicamente vanno distinti dalla normale alimentazione.Prove e limitiNon esiste in queste fonti una dimostrazione clinica che il rimedio tradizionale curi malattie; alcuni dati sperimentali riguardano estratti o composti isolati. Non ricorrere a preparazioni cutanee domestiche.Il caso clinico PMID 22666267 documenta una lesione simile a un'ustione di secondo grado da preparato di senape. La specie impiegata non è identificata con certezza. Per il quadro farmacologico, allergologico e tossicologico complessivo si veda Senape nera: tradizione, glucosinolati e sicurezza.Ulteriore evidenza clinica di lesione cutaneaTartar, Parsi e Sharon (2017) descrivono una donna di 61 anni con ustioni di secondo grado al collo e al torace dopo un impacco domestico di polvere di senape usato per la congestione respiratoria. A tre mesi residuava iperpigmentazione postinfiammatoria. Il caso documenta un danno cutaneo, non la sua frequenza o un beneficio terapeutico; la specie della polvere non è stata accertata. Non utilizzare impacchi domestici di senape come trattamento. Tartar, Parsi e Sharon (2017), pp. 1–2 e figura 1.",
+        "body_html_base64": "PHA+TGEgc2VuYXBlIG5lcmEgw6ggdW5hIHNwZXppYSB0cmFkaXppb25hbGUsIG1hIGxlIGFwcGxpY2F6aW9uaSBtZWRpY2luYWxpIG5vbiBzb25vIGVxdWl2YWxlbnRpIGFnbGkgaW1waWVnaGkgYWxpbWVudGFyaS4gRHVrZSwgwqtCbGFjayBNdXN0YXJkwrsgKDIwMDgpLCBwcC42NeKAkzY5LCBlbGVuY2EgcHJhdGljaGUgdHJhZGl6aW9uYWxpIGRpZ2VzdGl2ZSwgZW1ldGljaGUsIHJlc3BpcmF0b3JpZSBlIGN1dGFuZWUuIExlIHNpZ2xlIDxlbT5mPC9lbT4gZSA8ZW0+MTwvZW0+IGluZGljYW5vIHJpc3BldHRpdmFtZW50ZSBkYXRpIGZvbGtsb3JpY2kgZSBzcGVyaW1lbnRhbGkgcHJlbGltaW5hcmksIG5vbiBlZmZpY2FjaWEgY2xpbmljYSBwcm92YXRhLjwvcD48aDI+U29zdGFuemUgaXJyaXRhbnRpPC9oMj48cD5JIHRlc3N1dGkgY29udGVuZ29ubyBnbHVjb3Npbm9sYXRpIHRyYXNmb3JtYWJpbGkgaW4gaXNvdGlvY2lhbmF0aSwgZnJhIGN1aSBsJ2lzb3Rpb2NpYW5hdG8gZGkgYWxsaWxlOiBsJ2VzcG9zaXppb25lIHB1w7IgaXJyaXRhcmUgcGVsbGUsIG9jY2hpIGUgbXVjb3NlLiBEdWtlIHAuNjkgcmlwb3J0YSBjYXNpIGUgYXZ2ZXJ0ZW56ZSBkaSB1c3Rpb25pLCB2ZXNjaWNoZSBlIGxlc2lvbmkgZGEgaW1wYWNjaGkgcHJvbHVuZ2F0aS4gTm9uIGFwcGxpY2FyZSBjYXRhcGxhc21pIGRpIHNlbmFwZSBjb21lIHRyYXR0YW1lbnRvLCBzcGVjaWFsbWVudGUgbmVpIGJhbWJpbmkgbyBzdWxsYSBwZWxsZSBsZXNhLCBlIG5vbiB1c2FyZSBlc3RyYXR0aSBjb25jZW50cmF0aSBwZXIgYXV0b21lZGljYXppb25lLiBJIHJpc2NoaSByZW5hbGkgZSBnYXN0cm9pbnRlc3RpbmFsaSBjaXRhdGkgc3RvcmljYW1lbnRlIHZhbm5vIGRpc3RpbnRpIGRhbGxhIG5vcm1hbGUgYWxpbWVudGF6aW9uZS48L3A+PGgyPlByb3ZlIGUgbGltaXRpPC9oMj48cD5Ob24gZXNpc3RlIGluIHF1ZXN0ZSBmb250aSB1bmEgZGltb3N0cmF6aW9uZSBjbGluaWNhIGNoZSBpbCByaW1lZGlvIHRyYWRpemlvbmFsZSBjdXJpIG1hbGF0dGllOyBhbGN1bmkgZGF0aSBzcGVyaW1lbnRhbGkgcmlndWFyZGFubyBlc3RyYXR0aSBvIGNvbXBvc3RpIGlzb2xhdGkuIE5vbiByaWNvcnJlcmUgYSBwcmVwYXJhemlvbmkgY3V0YW5lZSBkb21lc3RpY2hlLjwvcD48cD5JbCBjYXNvIGNsaW5pY28gPGEgaHJlZj0iaHR0cHM6Ly9wdWJtZWQubmNiaS5ubG0ubmloLmdvdi8yMjY2NjI2Ny8iPlBNSUQgMjI2NjYyNjc8L2E+IGRvY3VtZW50YSB1bmEgbGVzaW9uZSBzaW1pbGUgYSB1bid1c3Rpb25lIGRpIHNlY29uZG8gZ3JhZG8gZGEgcHJlcGFyYXRvIGRpIHNlbmFwZS4gTGEgc3BlY2llIGltcGllZ2F0YSBub24gw6ggaWRlbnRpZmljYXRhIGNvbiBjZXJ0ZXp6YS4gUGVyIGlsIHF1YWRybyBmYXJtYWNvbG9naWNvLCBhbGxlcmdvbG9naWNvIGUgdG9zc2ljb2xvZ2ljbyBjb21wbGVzc2l2byBzaSB2ZWRhIDxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvdXNpLW1lZGljaW5hbGkvbXV0YXJkYS1uaWdyYS1zZW5hcGUtbmVyYS1nbHVjb3Npbm9sYXRpLXNpY3VyZXp6YS8iPlNlbmFwZSBuZXJhOiB0cmFkaXppb25lLCBnbHVjb3Npbm9sYXRpIGUgc2ljdXJlenphPC9hPi48L3A+PGgyPlVsdGVyaW9yZSBldmlkZW56YSBjbGluaWNhIGRpIGxlc2lvbmUgY3V0YW5lYTwvaDI+PHA+VGFydGFyLCBQYXJzaSBlIFNoYXJvbiAoMjAxNykgZGVzY3Jpdm9ubyB1bmEgZG9ubmEgZGkgNjEgYW5uaSBjb24gdXN0aW9uaSBkaSBzZWNvbmRvIGdyYWRvIGFsIGNvbGxvIGUgYWwgdG9yYWNlIGRvcG8gdW4gaW1wYWNjbyBkb21lc3RpY28gZGkgcG9sdmVyZSBkaSBzZW5hcGUgdXNhdG8gcGVyIGxhIGNvbmdlc3Rpb25lIHJlc3BpcmF0b3JpYS4gQSB0cmUgbWVzaSByZXNpZHVhdmEgaXBlcnBpZ21lbnRhemlvbmUgcG9zdGluZmlhbW1hdG9yaWEuIElsIGNhc28gZG9jdW1lbnRhIHVuIGRhbm5vIGN1dGFuZW8sIG5vbiBsYSBzdWEgZnJlcXVlbnphIG8gdW4gYmVuZWZpY2lvIHRlcmFwZXV0aWNvOyBsYSBzcGVjaWUgZGVsbGEgcG9sdmVyZSBub24gw6ggc3RhdGEgYWNjZXJ0YXRhLiBOb24gdXRpbGl6emFyZSBpbXBhY2NoaSBkb21lc3RpY2kgZGkgc2VuYXBlIGNvbWUgdHJhdHRhbWVudG8uIDxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvZm9udGktYmlibGlvZ3JhZmljaGUvdGFydGFyLXNoYXJvbi0yMDE3LXVzdGlvbmUtc2VuYXBlLyI+VGFydGFyLCBQYXJzaSBlIFNoYXJvbiAoMjAxNyksIHBwLiAx4oCTMiBlIGZpZ3VyYSAxPC9hPi48L3A+",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-30 06:01:53",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/senape-nera-impieghi-folklorici-e-rischio-di-ustioni-da-impacchi/",
+        "meta": {
+          "pdb_plant_id": "807",
+          "pdb_part": "Semi, olio fisso, olio volatile, foglie, preparati tradizionali; distinguere alimentazione e impacchi.",
+          "pdb_tradition": "Duke Black Mustard pp65–69, usi folklorici nelle tradizioni ayurvedica, levantina e mediterranea.",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Duke sigle f e 1, prove non sufficienti a stabilire efficacia clinica; irritazione chimica dei glucosinolati/isotiocianati.",
+          "pdb_compounds": "Glucosinolati e isotiocianati, in particolare isotiocianato di allile; distinguere estratti concentrati e impieghi alimentari.",
+          "pdb_side_effects": "Dermatiti irritative, vesciche, ustioni e irritazione delle mucose da impacchi o oli concentrati.",
+          "pdb_contraindications": "Evitare impacchi, uso topico prolungato e automedicazione; maggiore cautela in età pediatrica e in caso di lesioni cutanee.",
+          "pdb_interactions": "Le fonti consultate non dimostrano interazioni farmacologiche cliniche specifiche della senape nera. I casi di ustione da impacchi (PMID 22666267; Tartar, Parsi e Sharon, 2017) documentano lesione cutanea, non interazioni, e la specie dei materiali non è accertata. Non associare o applicare preparati irritanti sulla pelle lesa a scopo medicinale; evitare gli impacchi domestici. Non estendere i rischi dei preparati concentrati al normale impiego alimentare, ferma restando l'allergia individuale.",
+          "pdb_last_science_review": "2026-11-26",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 4,
+        "items": [
+          {
+            "id": "450",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "812",
+            "page_start": "67",
+            "page_end": "69",
+            "locator": "Confronto bibliografico e lessicale",
+            "claim_summary": "Duke: rischi di ustioni da impacchi e limiti della medicina storica.",
+            "checked_at": "2026-11-18 11:40:36"
+          },
+          {
+            "id": "456",
+            "source_id": "808",
+            "object_type": "pdb_medicine",
+            "object_id": "812",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew Mutarda nigra",
+            "claim_summary": "Confronto nomi accepted/sinonimo della senape nera.",
+            "checked_at": "2026-11-18 11:44:11"
+          },
+          {
+            "id": "5515",
+            "source_id": "4979",
+            "object_type": "pdb_medicine",
+            "object_id": "812",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID22666267, abstract",
+            "claim_summary": "Caso di lesione cutanea, specie di senape non documentata.",
+            "checked_at": "2026-11-26 15:38:46"
+          },
+          {
+            "id": "6696",
+            "source_id": "9250",
+            "object_type": "pdb_medicine",
+            "object_id": "812",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Dermatology Online Journal 23(1), pp.1–2, fig.1",
+            "claim_summary": "Caso di ustione di secondo grado da impacco; specie non autenticata, non incidenza.",
+            "checked_at": "2026-11-30 07:01:08"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 911,
+      "patch": {
+        "pdb_side_effects": "Duke (2008, p.83) riporta avvertenze storiche relative a sanguinamento e attività uterina; non costituiscono una stima clinica della frequenza o della causalità. La revisione Bai et al. (2025) evidenzia necessità di ulteriori studi sugli effetti avversi e sulla tossicità di preparati di cartamo. Non è definito un profilo clinico generale degli estratti floreali domestici. Distinguere olio alimentare, fiori, pigmenti e formulazioni medicinali.",
+        "pdb_contraindications": "Evitare l'automedicazione con fiori o estratti concentrati, soprattutto durante gravidanza o allattamento, nei minori e in presenza di disturbi emorragici. Le avvertenze uterine e sulla coagulazione riportate da Duke sono precauzioni ragionate, non controindicazioni cliniche convalidate per ogni prodotto. Non trasferirle automaticamente al normale impiego dell'olio alimentare.",
+        "pdb_interactions": "La letteratura storica (Duke, 2008, p.83) e la ricerca farmacologica suggeriscono prudenza con preparati floreali in presenza di terapie anticoagulanti o antiaggreganti; nelle fonti considerate non sono dimostrati entità e frequenza di un'interazione clinica con tali preparati. Non equiparare ai fiori gli effetti dei pigmenti isolati o dei prodotti medicinali standardizzati. Evitare l'automedicazione e non sospendere le terapie prescritte."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 911,
+        "type": "pdb_medicine",
+        "title": "Cartamo — Carthamus tinctorius: impieghi storici, studi e sicurezza",
+        "body_text": "Il cartamo (Carthamus tinctorius L.) è una pianta tintoria, alimentare e oleaginosa. È fondamentale distinguere olio alimentare dei semi, fiori essiccati ed estratti floreali concentrati: non sono prodotti intercambiabili per composizione e rischi.Duke: testimonianze storiche alle pp. 82–83Duke, Handbook of Medicinal Plants of the Bible (2008), voce «Safflower», elenca molte attività e indicazioni tradizionali, soprattutto legate a dolori, febbre, ciclo mestruale, affezioni cutanee e uso storico in medicina asiatica e mediorientale. Repertori ayurvedici, unani, iraniani, libanesi e di altre aree hanno attribuito ai fiori e all'olio usi diversi. Le sigle di «Activities» e «Indications» indicano prove eterogenee, non prescrizioni o consenso clinico. La sezione «Dosages» documenta impieghi storici che non sono riprodotti come ricette.Dati sperimentali e revisione 2025Le ricerche prendono in esame soprattutto flavonoidi e pigmenti gialli del cartamo, con risultati preclinici e alcuni contesti clinici specifici: Bai, Yang e Wang (2025), PMID 40918514. L'esistenza di attività in vitro o animali, o l'utilizzo di preparati standardizzati in studi clinici, non autorizza l'uso generico di infusi casalinghi come cura cardiovascolare, oncologica o di altre patologie.Controindicazioni e precauzioniDuke, sezione «DOWNSIDES», p. 83, segnala possibili attività uterotoniche/emmenagoghe e problemi di sanguinamento, con cautela in caso di gravidanza, disturbi emorragici o ulcera peptica. È necessario considerare anche possibili interazioni con farmaci anticoagulanti o antiaggreganti. Non usare fiori o estratti concentrati come automedicazione. Il normale impiego alimentare di olio conforme agli standard nutrizionali è una questione distinta da queste preparazioni medicinali.",
+        "body_html_base64": "PHA+SWwgPHN0cm9uZz5jYXJ0YW1vPC9zdHJvbmc+ICg8ZW0+Q2FydGhhbXVzIHRpbmN0b3JpdXM8L2VtPiBMLikgw6ggdW5hIHBpYW50YSB0aW50b3JpYSwgYWxpbWVudGFyZSBlIG9sZWFnaW5vc2EuIMOIIGZvbmRhbWVudGFsZSBkaXN0aW5ndWVyZSA8c3Ryb25nPm9saW8gYWxpbWVudGFyZSBkZWkgc2VtaTwvc3Ryb25nPiwgPHN0cm9uZz5maW9yaSBlc3NpY2NhdGk8L3N0cm9uZz4gZWQgPHN0cm9uZz5lc3RyYXR0aSBmbG9yZWFsaSBjb25jZW50cmF0aTwvc3Ryb25nPjogbm9uIHNvbm8gcHJvZG90dGkgaW50ZXJjYW1iaWFiaWxpIHBlciBjb21wb3NpemlvbmUgZSByaXNjaGkuPC9wPjxoMj5EdWtlOiB0ZXN0aW1vbmlhbnplIHN0b3JpY2hlIGFsbGUgcHAuIDgy4oCTODM8L2gyPjxwPkR1a2UsIDxlbT5IYW5kYm9vayBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgyMDA4KSwgdm9jZSDCq1NhZmZsb3dlcsK7LCBlbGVuY2EgbW9sdGUgYXR0aXZpdMOgIGUgaW5kaWNhemlvbmkgdHJhZGl6aW9uYWxpLCBzb3ByYXR0dXR0byBsZWdhdGUgYSBkb2xvcmksIGZlYmJyZSwgY2ljbG8gbWVzdHJ1YWxlLCBhZmZlemlvbmkgY3V0YW5lZSBlIHVzbyBzdG9yaWNvIGluIG1lZGljaW5hIGFzaWF0aWNhIGUgbWVkaW9yaWVudGFsZS4gUmVwZXJ0b3JpIGF5dXJ2ZWRpY2ksIHVuYW5pLCBpcmFuaWFuaSwgbGliYW5lc2kgZSBkaSBhbHRyZSBhcmVlIGhhbm5vIGF0dHJpYnVpdG8gYWkgZmlvcmkgZSBhbGwnb2xpbyB1c2kgZGl2ZXJzaS4gTGUgc2lnbGUgZGkgwqtBY3Rpdml0aWVzwrsgZSDCq0luZGljYXRpb25zwrsgaW5kaWNhbm8gcHJvdmUgZXRlcm9nZW5lZSwgbm9uIHByZXNjcml6aW9uaSBvIGNvbnNlbnNvIGNsaW5pY28uIExhIHNlemlvbmUgwqtEb3NhZ2VzwrsgZG9jdW1lbnRhIGltcGllZ2hpIHN0b3JpY2kgY2hlIG5vbiBzb25vIHJpcHJvZG90dGkgY29tZSByaWNldHRlLjwvcD48aDI+RGF0aSBzcGVyaW1lbnRhbGkgZSByZXZpc2lvbmUgMjAyNTwvaDI+PHA+TGUgcmljZXJjaGUgcHJlbmRvbm8gaW4gZXNhbWUgc29wcmF0dHV0dG8gZmxhdm9ub2lkaSBlIHBpZ21lbnRpIGdpYWxsaSBkZWwgY2FydGFtbywgY29uIHJpc3VsdGF0aSBwcmVjbGluaWNpIGUgYWxjdW5pIGNvbnRlc3RpIGNsaW5pY2kgc3BlY2lmaWNpOiA8YSBocmVmPSJodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzQwOTE4NTE0LyI+QmFpLCBZYW5nIGUgV2FuZyAoMjAyNSksIFBNSUQgNDA5MTg1MTQ8L2E+LiBMJ2VzaXN0ZW56YSBkaSBhdHRpdml0w6AgaW4gdml0cm8gbyBhbmltYWxpLCBvIGwndXRpbGl6em8gZGkgcHJlcGFyYXRpIHN0YW5kYXJkaXp6YXRpIGluIHN0dWRpIGNsaW5pY2ksIG5vbiBhdXRvcml6emEgbCd1c28gZ2VuZXJpY28gZGkgaW5mdXNpIGNhc2FsaW5naGkgY29tZSBjdXJhIGNhcmRpb3Zhc2NvbGFyZSwgb25jb2xvZ2ljYSBvIGRpIGFsdHJlIHBhdG9sb2dpZS48L3A+PGgyPkNvbnRyb2luZGljYXppb25pIGUgcHJlY2F1emlvbmk8L2gyPjxwPkR1a2UsIHNlemlvbmUgwqtET1dOU0lERVPCuywgcC4gODMsIHNlZ25hbGEgcG9zc2liaWxpIGF0dGl2aXTDoCA8c3Ryb25nPnV0ZXJvdG9uaWNoZS9lbW1lbmFnb2doZTwvc3Ryb25nPiBlIHByb2JsZW1pIGRpIHNhbmd1aW5hbWVudG8sIGNvbiBjYXV0ZWxhIGluIGNhc28gZGkgPHN0cm9uZz5ncmF2aWRhbnphPC9zdHJvbmc+LCA8c3Ryb25nPmRpc3R1cmJpIGVtb3JyYWdpY2k8L3N0cm9uZz4gbyA8c3Ryb25nPnVsY2VyYSBwZXB0aWNhPC9zdHJvbmc+LiDDiCBuZWNlc3NhcmlvIGNvbnNpZGVyYXJlIGFuY2hlIHBvc3NpYmlsaSBpbnRlcmF6aW9uaSBjb24gZmFybWFjaSBhbnRpY29hZ3VsYW50aSBvIGFudGlhZ2dyZWdhbnRpLiA8c3Ryb25nPk5vbiB1c2FyZSBmaW9yaSBvIGVzdHJhdHRpIGNvbmNlbnRyYXRpIGNvbWUgYXV0b21lZGljYXppb25lPC9zdHJvbmc+LiBJbCBub3JtYWxlIGltcGllZ28gYWxpbWVudGFyZSBkaSBvbGlvIGNvbmZvcm1lIGFnbGkgc3RhbmRhcmQgbnV0cml6aW9uYWxpIMOoIHVuYSBxdWVzdGlvbmUgZGlzdGludGEgZGEgcXVlc3RlIHByZXBhcmF6aW9uaSBtZWRpY2luYWxpLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-18 13:34:19",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/cartamo-carthamus-tinctorius-medicina-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "905",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "laboratory",
+          "pdb_evidence_summary": "La revisione #909 documenta fitochimica e ricerca sperimentale, con riferimenti anche a modelli animali e applicazioni cliniche. Il dossier attuale non circoscrive sufficientemente preparato, modello, indicazione ed esiti dei singoli studi per attribuire un livello preclinico o clinico specifico: classificazione prudenziale, non negazione dell'esistenza di tali ricerche. Distinguere olio alimentare, fiori, pigmenti e prodotti medicinali; mantenere cautele per gravidanza e sanguinamento.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "Duke (2008, p.83) riporta avvertenze storiche relative a sanguinamento e attività uterina; non costituiscono una stima clinica della frequenza o della causalità. La revisione Bai et al. (2025) evidenzia necessità di ulteriori studi sugli effetti avversi e sulla tossicità di preparati di cartamo. Non è definito un profilo clinico generale degli estratti floreali domestici. Distinguere olio alimentare, fiori, pigmenti e formulazioni medicinali.",
+          "pdb_contraindications": "Evitare l'automedicazione con fiori o estratti concentrati, soprattutto durante gravidanza o allattamento, nei minori e in presenza di disturbi emorragici. Le avvertenze uterine e sulla coagulazione riportate da Duke sono precauzioni ragionate, non controindicazioni cliniche convalidate per ogni prodotto. Non trasferirle automaticamente al normale impiego dell'olio alimentare.",
+          "pdb_interactions": "La letteratura storica (Duke, 2008, p.83) e la ricerca farmacologica suggeriscono prudenza con preparati floreali in presenza di terapie anticoagulanti o antiaggreganti; nelle fonti considerate non sono dimostrati entità e frequenza di un'interazione clinica con tali preparati. Non equiparare ai fiori gli effetti dei pigmenti isolati o dei prodotti medicinali standardizzati. Evitare l'automedicazione e non sospendere le terapie prescritte.",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "510",
+            "source_id": "909",
+            "object_type": "pdb_medicine",
+            "object_id": "911",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Bai et al. 2025, PMID40918514",
+            "claim_summary": "Revisione di fitochimica, farmacologia e applicazioni cliniche con limiti di evidenza.",
+            "checked_at": "2026-11-18 14:34:53"
+          },
+          {
+            "id": "511",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "911",
+            "page_start": "82",
+            "page_end": "83",
+            "locator": "Duke 2008, Safflower Activities/Indications/Dosages/Downsides",
+            "claim_summary": "Usi folklorici e rischi di gravidanza e coagulazione.",
+            "checked_at": "2026-11-18 14:34:55"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    }
+  ]
+}
