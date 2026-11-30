@@ -1,0 +1,214 @@
+{
+  "phase": "R07-P01",
+  "date": "2026-11-30",
+  "status": "perimetro operativo definito; nessuna scrittura WP",
+  "basis": {
+    "roadmap_blob": "26e742fc13b49010e1aed85cd5f3de77324eff24",
+    "audit_M20_R02_blob": "bae9cecd3d6df1d698ae70212fbd97c5c75e2b55",
+    "R06_verdict_blob": "6bb8a1aa56831c221097d95fbb1ca74aaba9b648"
+  },
+  "live": {
+    "medicine_rows": 199,
+    "publish": 198,
+    "draft": 1,
+    "zero_plant_ids": 0,
+    "missing_plant_ids": 9,
+    "other_draft": {
+      "id": 5599,
+      "plant_id": 3992,
+      "status": "draft",
+      "scope": "outside A3 nine"
+    },
+    "title_content_regex_hits": [
+      213,
+      368,
+      2798,
+      3818,
+      4484,
+      4728
+    ],
+    "readback_related": {
+      "368": "Ficus sycomorus, expressly excludes Morus nigra",
+      "4484": "Aegilops peregrina, expressly excludes extrapolation from wheat"
+    },
+    "limitations": "Screening title/content with selected terms, not exhaustive semantic search of all meta or all synonyms; 9 plant_id absences certain, no equivalent identified; do not infer clinical absence."
+  },
+  "rows": [
+    {
+      "plant_id": 1981,
+      "accepted_name": "Lolium temulentum L.",
+      "powo": "https://powo.science.kew.org/taxon/407516-1",
+      "plant_status": "publish",
+      "modified_gmt": "2026-11-29 15:08:11",
+      "medicine_ids": [],
+      "botanical_source_relations": 15,
+      "selected_sources": [
+        136,
+        5147,
+        6265,
+        2069,
+        8979,
+        8980,
+        8973
+      ],
+      "source_scope": "Duke pp259–260; Dafni–Böck p9 esclusione; rassegna tossicologica e micologia, CFIA mangimi",
+      "priority": "P1",
+      "decision": "dossier tossicologico; bozza solo se valore autonomo rispetto alla botanica R04; nessuna indicazione terapeutica"
+    },
+    {
+      "plant_id": 2011,
+      "accepted_name": "Morus nigra L.",
+      "powo": "https://powo.science.kew.org/taxon/854688-1",
+      "plant_status": "publish",
+      "modified_gmt": "2026-11-25 19:42:36",
+      "medicine_ids": [],
+      "botanical_source_relations": 17,
+      "selected_sources": [
+        136,
+        5107,
+        6301,
+        2069,
+        775,
+        5105
+      ],
+      "source_scope": "Duke pp276–278; tradizioni da collazionare; studio composizione accessioni, non clinica; esclusione da elenco ristretto; Ficus #368 non equivalente",
+      "priority": "P2",
+      "decision": "candidato nuova monografia critica; separare M. alba e Ficus"
+    },
+    {
+      "plant_id": 1961,
+      "accepted_name": "Vicia lens (L.) Coss. & Germ. (sin. Lens culinaris Medik.)",
+      "powo": "https://powo.science.kew.org/taxon/524872-1",
+      "plant_status": "publish",
+      "modified_gmt": "2026-11-25 16:01:26",
+      "medicine_ids": [],
+      "botanical_source_relations": 14,
+      "selected_sources": [
+        136,
+        6120,
+        775,
+        5159
+      ],
+      "source_scope": "Duke pp245–247, tradizioni; Grilli p58; allergia legumi 2024; distinguere cibo da terapia",
+      "priority": "P2",
+      "decision": "candidato nuova monografia, ricerca anche Lens culinaris/Ervum lens; non trasferire da Vicia faba"
+    },
+    {
+      "plant_id": 3953,
+      "accepted_name": "Triticum aestivum L.",
+      "powo": "https://powo.science.kew.org/taxon/332110-2",
+      "plant_status": "publish",
+      "modified_gmt": "2026-11-26 09:52:35",
+      "medicine_ids": [],
+      "botanical_source_relations": 17,
+      "selected_sources": [
+        4034,
+        6220,
+        775,
+        4032,
+        2069
+      ],
+      "source_scope": "Duke pp468–472 Wheat; crusca/germe e tradizioni da collazionare; composizione farine; sicurezza glutine/allergia",
+      "priority": "P2",
+      "decision": "candidato dossier nutrizionale/etnomedicinale con ambito materiale e taxon esplicito; non generalizzare alle altre sottospecie"
+    },
+    {
+      "plant_id": 6177,
+      "accepted_name": "Triticum turgidum subsp. dicoccum (Schrank ex Schübl.) Thell.",
+      "powo": "https://powo.science.kew.org/taxon/77189274-1",
+      "plant_status": "publish",
+      "modified_gmt": "2026-11-25 16:00:43",
+      "medicine_ids": [],
+      "botanical_source_relations": 9,
+      "selected_sources": [
+        136,
+        775,
+        2069,
+        6180
+      ],
+      "source_scope": "Duke pp468–470 confronto; Grilli p55; Dafni–Böck p9 non prescrizione",
+      "priority": "P3",
+      "decision": "mantenere botanica; nessuna nuova monografia salvo prova specifica"
+    },
+    {
+      "plant_id": 5747,
+      "accepted_name": "Triticum turgidum subsp. durum (Desf.) Husn.",
+      "powo": "https://powo.science.kew.org/taxon/77188896-1",
+      "plant_status": "publish",
+      "modified_gmt": "2026-11-25 10:12:15",
+      "medicine_ids": [],
+      "botanical_source_relations": 13,
+      "selected_sources": [
+        4034,
+        775,
+        5855,
+        2069
+      ],
+      "source_scope": "Duke pp468–471 confronto, non voce autonoma; glutine",
+      "priority": "P3",
+      "decision": "mantenere botanica; non trasferire studi del tenero"
+    },
+    {
+      "plant_id": 6254,
+      "accepted_name": "Triticum aestivum subsp. spelta (L.) Thell.",
+      "powo": "https://powo.science.kew.org/taxon/77189305-1",
+      "plant_status": "publish",
+      "modified_gmt": "2026-11-25 16:00:40",
+      "medicine_ids": [],
+      "botanical_source_relations": 7,
+      "selected_sources": [
+        136,
+        775,
+        6263
+      ],
+      "source_scope": "Duke pp468–472 confronto Wheat; genetica non medicina",
+      "priority": "P3",
+      "decision": "mantenere botanica; eventuale confronto delimitato nel dossier tenero; meta tassonomici vuoti rilevati, non modificare in R07"
+    },
+    {
+      "plant_id": 6332,
+      "accepted_name": "Malus sylvestris (L.) Mill.",
+      "powo": "https://powo.science.kew.org/taxon/726415-1",
+      "plant_status": "publish",
+      "modified_gmt": "2026-11-25 19:33:41",
+      "medicine_ids": [],
+      "botanical_source_relations": 10,
+      "selected_sources": [
+        775,
+        1554,
+        6329,
+        2069,
+        135
+      ],
+      "source_scope": "Duke p262 congettura storica da matrice M20, non relazione diretta attuale; Grilli p69; nessuna attestazione medicinale biblica nella documentazione",
+      "priority": "P2 riserva",
+      "decision": "mantenere botanica; non trasferire studi M. domestica; riesaminare solo se prova specifica"
+    },
+    {
+      "plant_id": 3962,
+      "accepted_name": "Tulipa agenensis Redouté",
+      "powo": "https://powo.science.kew.org/taxon/542811-1",
+      "plant_status": "publish",
+      "modified_gmt": "2026-11-25 22:34:04",
+      "medicine_ids": [],
+      "botanical_source_relations": 14,
+      "selected_sources": [
+        4046,
+        6691,
+        6705,
+        4041,
+        775
+      ],
+      "source_scope": "Duke pp472–474 Tulipa spp.; allergologia di genere e HPLC comparativa, non prova specie-specifica",
+      "priority": "P2 riserva sicurezza",
+      "decision": "mantenere sicurezza botanica; no nuova monografia senza prova specifica; no ingestione bulbi"
+    }
+  ],
+  "reserves": [
+    "All R01–R06 reserves retained; L04 pre-write snapshot missing; #2602 and other technical/documentary reserves open.",
+    "Original medicinal source pages not newly collated in P01; records/claims only. Library Grilli Caiola and Dafni–Böck located, Duke original retrieval still to complete in P02.",
+    "Last user-confirmed UpdraftPlus backup 2026-11-30 19:17:34 CET; restore untested; confirm current backup before WP writes.",
+    "Spelta #6254 botanical metadata gaps noted separately; no out-of-scope correction.",
+    "Priority labels and dossier necessity are editorial decisions, not proof of efficacy. Four candidates, five non-creation decisions conditional on substantive evidence."
+  ]
+}
