@@ -1,0 +1,201 @@
+{
+  "date": "2026-11-30",
+  "journal": {
+    "status": "applied",
+    "plan": {
+      "id": "6fc5a2e0-b1eb-41a2-bf6a-5bb586a9b509",
+      "status": "pending",
+      "created": "2026-11-30 15:28:04",
+      "reason": "R04-G04: rettifica #2602 e precisazioni Albrecht/Sofrata approvate in chat; nessuna fusione o cancellazione.",
+      "operations": [
+        {
+          "kind": "source_citations",
+          "before": {
+            "id": "2602",
+            "source_id": "3390",
+            "object_type": "pdb_medicine",
+            "object_id": "3409",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Sergio et al2023 DOI10.3390/plants12081622",
+            "claim_summary": "Nitrate 17.5 percent reduced by boiling in study and 2200mg/kg cooked fresh weight; do not generalize universal safety.",
+            "checked_at": "2026-11-22 20:05:29"
+          },
+          "after": {
+            "id": "2602",
+            "source_id": "3390",
+            "object_type": "pdb_medicine",
+            "object_id": "3409",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Sergio et al. 2023, §§ 2.1–2.2, tabella 1; DOI 10.3390/plants12081622.",
+            "claim_summary": "Nelle coste fogliari coltivate e fertilizzate di Scolymus hispanicus, il 17,5% riguarda la riduzione di sostanza secca dopo bollitura, non dei nitrati. Su massa fresca gli autori riportano oltre 3900 mg/kg nel crudo, riduzione superiore alla metà dopo bollitura e una media inferiore a 2200 mg/kg nel prodotto cotto. La media non è un massimo e non garantisce sicurezza universale.",
+            "checked_at": "2026-11-22 20:05:29"
+          },
+          "merge": null,
+          "merge_mode": "preserve",
+          "fingerprint": "00cf48a3403a025f9d825929b9187e869cf00e1c64439fc902c823a0cd978f9e",
+          "merge_fingerprint": null,
+          "passage_term_snapshot": null
+        },
+        {
+          "kind": "source_citations",
+          "before": {
+            "id": "6725",
+            "source_id": "9295",
+            "object_type": "pdb_medicine",
+            "object_id": "4800",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Albrecht et al. 2026, Methods, Results, Safety and tolerability, Funding",
+            "claim_summary": "RCT combinato 217 donne FAS, HR 0,64 (IC95% 0,42–0,97), follow-up non significativo; eventi avversi e limiti metodologici, sponsor dichiarato.",
+            "checked_at": "2026-11-30 08:08:24"
+          },
+          "after": {
+            "id": "6725",
+            "source_id": "9295",
+            "object_type": "pdb_medicine",
+            "object_id": "4800",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Albrecht et al. 2026, Methods, Results, Safety and tolerability, Funding",
+            "claim_summary": "RCT combinato, 217 donne FAS; HR 0,64 (IC95% 0,42–0,97) secondo l'abstract, discordanza HR/OR nel corpo dell'articolo da chiarire; follow-up non significativo, eventi avversi e limiti metodologici, sponsor dichiarato.",
+            "checked_at": "2026-11-30 08:08:24"
+          },
+          "merge": null,
+          "merge_mode": "preserve",
+          "fingerprint": "b6ca6798dff2dc5df0e9a9c42fb995c67aae14b91856c3eb43fdd34b8ec739a3",
+          "merge_fingerprint": null,
+          "passage_term_snapshot": null
+        },
+        {
+          "kind": "source_citations",
+          "before": {
+            "id": "6828",
+            "source_id": "9442",
+            "object_type": "pdb_plant",
+            "object_id": "3152",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract originale, pp.1130–1134",
+            "claim_summary": "68 pazienti, confronto miswak attivo/inattivato, effetto chimico clinico limitato.",
+            "checked_at": "2026-11-30 11:32:45"
+          },
+          "after": {
+            "id": "6828",
+            "source_id": "9442",
+            "object_type": "pdb_plant",
+            "object_id": "3152",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract originale; copia testuale PDF pp. 1130–1134, tabella 3 (verifica visiva non riuscita).",
+            "claim_summary": "68 randomizzati; 58 analizzati nella tabella 3 (30 attivi, 28 controlli), secondo copia testuale PDF; ragioni delle perdite non verificate. Confronto miswak attivo/inattivato, contributo chimico limitato nelle condizioni studiate; non prova di equivalenza.",
+            "checked_at": "2026-11-30 11:32:45"
+          },
+          "merge": null,
+          "merge_mode": "preserve",
+          "fingerprint": "a3793e0181181ea49327b125d729beff8134d2733585a218e7afd2098af00b47",
+          "merge_fingerprint": null,
+          "passage_term_snapshot": null
+        },
+        {
+          "kind": "source_citations",
+          "before": {
+            "id": "6832",
+            "source_id": "9442",
+            "object_type": "pdb_medicine",
+            "object_id": "3153",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract originale, pp.1130–1134",
+            "claim_summary": "68 pazienti, confronto miswak attivo/inattivato, effetto chimico clinico limitato.",
+            "checked_at": "2026-11-30 11:32:55"
+          },
+          "after": {
+            "id": "6832",
+            "source_id": "9442",
+            "object_type": "pdb_medicine",
+            "object_id": "3153",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract originale; copia testuale PDF pp. 1130–1134, tabella 3 (verifica visiva non riuscita).",
+            "claim_summary": "68 randomizzati; 58 analizzati nella tabella 3 (30 attivi, 28 controlli), secondo copia testuale PDF; ragioni delle perdite non verificate. Confronto miswak attivo/inattivato, contributo chimico limitato nelle condizioni studiate; non prova di equivalenza.",
+            "checked_at": "2026-11-30 11:32:55"
+          },
+          "merge": null,
+          "merge_mode": "preserve",
+          "fingerprint": "67fa50e3fe5a5ef0edf1cd13a9b06ef41c1c79bb90534fe58e4803267ef52582",
+          "merge_fingerprint": null,
+          "passage_term_snapshot": null
+        }
+      ]
+    },
+    "approved_by": 1,
+    "approved_at": "2026-11-30 15:52:45",
+    "completed_at": "2026-11-30 15:52:45"
+  },
+  "checks": [
+    {
+      "id": 2602,
+      "exact": true,
+      "row": {
+        "id": "2602",
+        "source_id": "3390",
+        "object_type": "pdb_medicine",
+        "object_id": "3409",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Sergio et al. 2023, §§ 2.1–2.2, tabella 1; DOI 10.3390/plants12081622.",
+        "claim_summary": "Nelle coste fogliari coltivate e fertilizzate di Scolymus hispanicus, il 17,5% riguarda la riduzione di sostanza secca dopo bollitura, non dei nitrati. Su massa fresca gli autori riportano oltre 3900 mg/kg nel crudo, riduzione superiore alla metà dopo bollitura e una media inferiore a 2200 mg/kg nel prodotto cotto. La media non è un massimo e non garantisce sicurezza universale.",
+        "checked_at": "2026-11-30 16:52:45"
+      }
+    },
+    {
+      "id": 6725,
+      "exact": true,
+      "row": {
+        "id": "6725",
+        "source_id": "9295",
+        "object_type": "pdb_medicine",
+        "object_id": "4800",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Albrecht et al. 2026, Methods, Results, Safety and tolerability, Funding",
+        "claim_summary": "RCT combinato, 217 donne FAS; HR 0,64 (IC95% 0,42–0,97) secondo l'abstract, discordanza HR/OR nel corpo dell'articolo da chiarire; follow-up non significativo, eventi avversi e limiti metodologici, sponsor dichiarato.",
+        "checked_at": "2026-11-30 16:52:45"
+      }
+    },
+    {
+      "id": 6828,
+      "exact": true,
+      "row": {
+        "id": "6828",
+        "source_id": "9442",
+        "object_type": "pdb_plant",
+        "object_id": "3152",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Abstract originale; copia testuale PDF pp. 1130–1134, tabella 3 (verifica visiva non riuscita).",
+        "claim_summary": "68 randomizzati; 58 analizzati nella tabella 3 (30 attivi, 28 controlli), secondo copia testuale PDF; ragioni delle perdite non verificate. Confronto miswak attivo/inattivato, contributo chimico limitato nelle condizioni studiate; non prova di equivalenza.",
+        "checked_at": "2026-11-30 16:52:45"
+      }
+    },
+    {
+      "id": 6832,
+      "exact": true,
+      "row": {
+        "id": "6832",
+        "source_id": "9442",
+        "object_type": "pdb_medicine",
+        "object_id": "3153",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Abstract originale; copia testuale PDF pp. 1130–1134, tabella 3 (verifica visiva non riuscita).",
+        "claim_summary": "68 randomizzati; 58 analizzati nella tabella 3 (30 attivi, 28 controlli), secondo copia testuale PDF; ragioni delle perdite non verificate. Confronto miswak attivo/inattivato, contributo chimico limitato nelle condizioni studiate; non prova di equivalenza.",
+        "checked_at": "2026-11-30 16:52:45"
+      }
+    }
+  ],
+  "pending": null,
+  "scope": "Quattro relazioni soltanto, checked_at aggiornato dal plugin; nessuna scrittura WP"
+}
