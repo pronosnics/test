@@ -1,0 +1,46 @@
+# R04-G04 — registro preliminare delle riserve (30/11/2026)
+
+Stato: consolidamento preliminare richiesto dall'utente, non chiusura di G04. La roadmap vigente registra G02-E03 in corso (83/196 fonti e 179/463 link esaminati esternamente a livelli distinti); G03 non risulta concluso. Non anticipare G05, R05/R06 né certificare completezza. Nessuna scrittura WordPress. I registri pregressi e le matrici dei capitoli 1–10 rimangono in vigore, senza riaprire quelle già espressamente risolte. Priorità proposte: P1 sicurezza/attribuzione o divergenze sostanziali; P2 documentazione e precisione; P3 tecnica/editoriale, salvo impatto scientifico. Tutte le voci qui sotto sono APERTE.
+
+## Registro iniziale
+| ID G04 | Riferimento | Tipo/priorità | Evidenza e prova mancante / criterio di chiusura |
+|---|---|---|---|
+| G04-001 | relazione #2602, fonte #3390, medicina #3409 | tecnica/scientifica P1 | Rilettura live: locator Sergio et al2023 DOI10.3390/plants12081622, claim in inglese con 17.5% e 2200 mg/kg. Collazionare originale, unità e preparazione; proporre rettifica documentata separata, approvazione e readback; nessuna modifica ora. |
+| G04-002 | #877, #485/#490 | scientifica/bibliografica P1 | Iyadurai 2020 contraddizione specifica interna; Basak 2009 29 occhi; rettifiche relazioni già applicate, non riaprire come pending. Riserva residua: attribuzione specifica non provata e dossier composito con meta vuoti. Chiusura solo evidenza indipendente o gestione editoriale esplicita, senza inventare DOI unico. |
+| G04-003 | #8887 | tassonomica P1 | Introduzione originale impropria Nerium/Thevetia, distinzione preservata nel claim. Verificare eventuale corrigendum e fonti tassonomiche; non trasferire errore. |
+| G04-004 | #9101, #9102 | tossicologica P1 | NOAEL/conclusione discordanti e unità dose letale incongruente tra pagine 44–45; E03. Originale/corrigendum e dati di tabella necessari; nessuna inferenza umana. |
+| G04-005 | #9070 | scientifica P1 | high-V/C vs low-V/C, PDF repository testuale, screenshot 403; verificare facsimile e corrigendum, non propagare refuso. |
+| G04-006 | Rashad #9421 | clinica P1 | Crossover/parallelo, numerosità e placebo discordanti; PDF visuale non accessibile. Collazionare protocollo/registro, CONSORT e tabelle originali; nessuna efficacia certa. |
+| G04-007 | Baghlaf 2026 | clinica/documentaria P1 | Codici etici 35-03-24/35-03-25, registrazione retrospettiva, ordine fisso, perdita al follow-up; supplemento non collazionato. Consultare protocollo/registro e chiarimento autori; non dedurre irregolarità né equivalenza. |
+| G04-008 | Abudoleh #9465 | bibliografica/scientifica P2 | Fascicolo editore 6(1) vs PDF 5(4), screenshot bloccato; verifica facsimile e metadati editoriali/corrigendum. |
+| G04-009 | Baytop–Sütlüpınar 1977 | bibliografica P2 | Originale non reperito; acquisire copia con pagine e identificazione botanica, mantenere citazione indiretta. |
+| G04-010 | Babiker 1983/1988 | bibliografica P2 | Originali/tesi non collazionati; acquisire record istituzionale e testo con pagine. |
+| G04-011 | Bate-Smith 1968 | bibliografica P2 | Oxford abstract e metadati, dato specifico non collazionato; DOI10.1111/j.1095-8339.1968.tb00094.x; acquisire integrale. |
+| G04-012 | Evenari–Gutterman 1973 | bibliografica P2 | Integrale non collazionato, verificare metodo, risultati e pagine prima di chiusura. |
+| G04-013 | #6319/#9037 | bibliografica P2 | Rilettura live 2/2 publish; titolo completo, panel, anno, DOI10.2903/j.efsa.2019.5662 uguali; tipo e descrizione editore differiscono. Stessa opera, non autorizza fusione; inventariare ingressi/localizzatori e proposta separata. |
+| G04-014 | #3429/#8536; #9086 | bibliografica P2 | Potenziale equivalenza e alias DOI breve/esteso JAMA; verificare editore, registro e relazioni, nessuna fusione automatica. |
+| G04-015 | #6398/#8851; #8986 e #6474/#6478/#6484/#6489 | bibliografica P2 | Precisione locator Introduction e Human/Clinical Studies, E01/E02; collazionare sezioni e proporre aggiornamenti previa approvazione. |
+| G04-016 | #8937 e #6439/#6442/#6475/#6479/#6483/#6488; #9087 | normativa P1 | Consolidato EUR-Lex accesso intermittente/captcha e versione vigente non ricollazionata; acquisire testo ufficiale, data, sezioni e ambito. |
+| G04-017 | #3447 | tecnica P3 | Differenza pdb_image_provenance rispetto al checkpoint, HTML invariato; rilettura meta live publish. Ricostruire origine/autorizzazione, mantenere tracciabilità e non riscrivere. |
+| G04-018 | #3523 | tecnica/editoriale P3 | Marker provenienza tavola preesistente, meta live riletto; normalizzare solo con snapshot e approvazione senza perdere provenienza. |
+| G04-019 | #135 | editoriale P3 | Rilettura live publish: pdb_editorial_notes contiene data workflow e istruzione di pubblicazione; preservare dati bibliografici e trasformare solo dopo autorizzazione. #1554/#2041 non classificati automaticamente come workflow. |
+| G04-020 | L11D/E, #9173, #1369, L09B | tecnica P2 | Checkpoint raw integrali mancanti: 12 monografie prefix, #1369 solo controllata, #9173 HTML differente dalla bozza ma testo/meta conformi; 28 link senza confronto claim storico integrale; Lawsonia snapshot non attestabile. Reperire checkpoint originali o mantenere limite probatorio. #9173 meta publish riletti. |
+| G04-021 | G02-E01–E03 | documentaria P2 | Verifiche esterne 83/196 e 179/463, 43/83 link E03 con riserva puntuale. Completare E04–E06 e dettaglio E03; distinguere abstract, HTML, PDF visuale e identificativi. |
+| G04-022 | HTTP pubblico, head SEO, asset | tecnica P3 | Renderer locale non prova HTTP pubblico. Verificare accesso anonimo, head e risorse effettive; registrare errori senza confondere livelli. |
+| G04-023 | voucher, supplementi, dati grezzi | documentaria P2 | Non verificati indipendentemente nei casi indicati dai journal; distinguere voucher dichiarato, assente e verificato; acquisire documentazione primaria. |
+| G04-024 | candidati multilocalizzatore #2610, #916/#4200, #995/#4161, #6896, altri L12/L13 | tecnica/bibliografica P2 | Conservare relazioni distinte; confronto semantico puntuale e proposta autorizzata solo se ridondanza reale. |
+| G04-025 | R07, bozze #5599/#3415, R05/R06 | perimetro P3 | Mantenerli distinti, niente modifiche o avvio anticipato; verificare nei rispettivi procedimenti. |
+| G04-026 | G02/G03 e matrici precedenti | documentaria P1 | Consolidamento G04 non esaustivo: completare G02, G03, journal di sottolotto e precedenti matrici; mantenere tutte le riserve ancora aperte. |
+
+## Riserve documentarie per lotto (indice iniziale, non sostituisce journal)
+- L01–L03: integrali non disponibili, #8870/#8871/#8882/#8904/#8912, voucher #8920 dichiarato; vedi E01, #877/#8887/#6398.
+- L04–L06: originali non tutti collazionati, #8959 voucher dichiarato, #8937/#8986; assenza monografia Lolium rinviata a R07.
+- L07–L09: E03, #9003 HTTP429; #9039 voucher/corrigendum, #9070, #9086/#9087, #9101/#9102; #3447, #3429/#8536, L09B limite checkpoint.
+- L10–L12: limiti individuali nei journal; #3523, L11D/E e #9173; sei gruppi candidati preesistenti L12.
+- L13A: integrali 1973/2017/2020, voucher e dati grezzi. L13B: Kirimer/Marmouzi/Alqahtany e consolidato normativo. L13C: Yayla, fotografia Hadjikyriakou. L13D: Tomassini/Mohamed/Yilmaz, accessi 403 #4109/#4110 storici; considerare supplemento Hasan #4110. L13E: Salah El Dine/Belyagoubi. L13F: Benamar e Baytop. L13G: Tokpohozin/Sousa, Wiley indicizzato. L13H: Ugur. L13I/J: voucher, facsimile, Loizzo e Bate-Smith, Aburjai. L13K: Ayatollahi/Heidari, Ajam visuale. L13L: Dimkić supplemento, Mekky voucher, Mahmoud integrale/visuale. L13M: Babiker, Rashad e Okwuosa. L13N: integrali/voucher come journal. L13O: Al-Otaibi/Sofrata clinico/Eid, PLOS voucher e supplementi, Evenari, Baghlaf. L13P: Marrassini visuale, EFSA dossier riservato. L13Q: Kavalali/Abo-elmatty, voucher, Abudoleh fascicolo e visuale.
+- Criterio trasversale: acquisire originale e localizzatore esatto; registrare specie, organo, preparato, popolazione, endpoint, limiti e accesso. Nessuna chiusura per mera assenza di risultati.
+
+## Evidenze e journal della sessione
+Consultati piano G01–G05, roadmap, matrice riserve apparati, secondo verbale G02, D20, E01–E03 nelle voci della roadmap, audit conclusivi L01–L12, audit L13A–Q (limiti espliciti A–H e riferimenti I–Q dalla roadmap). Riletti direttamente in WordPress 6 post #3447/#3523/#135/#9173/#6319/#9037 e relazione #2602; tutti i post risultano publish. Nessuna modifica, rettifica, fusione o cancellazione. Un primo tentativo di lettura massiva journal ha raggiunto il limite del connettore, ripreso con richieste separate. Non è stata eseguita una nuova collazione esterna degli originali in questa sessione. Le 26 voci sono gruppi operativi iniziali, non il totale delle singole riserve. Per completare G04: verificare tutte le riserve nei journal granulari e incorporare risultati G02/G03, rileggere registro finale, chiedere approvazione prima di G05.
+
+Riferimenti: [Piano](APPARATI_A3_R04_AUDIT_GENERALE_PIANO_2026-11-30.md), [Roadmap](ROADMAP_APPARATI_E_AUDIT_GENERALE_2026-11-28.md), [Matrice precedente](MATRICE_RISERVE_APPARATI_2026-11-28.md), [G02 secondo verbale](APPARATI_A3_R04_G02_VERBALE_AVANZAMENTO_02_2026-11-30.md), [D20](APPARATI_A3_R04_G02_D20_EXTERNAL_TARGETED_AND_RESERVES_2026-11-30.json).
