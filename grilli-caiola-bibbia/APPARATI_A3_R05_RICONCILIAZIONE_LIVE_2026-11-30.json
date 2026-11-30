@@ -3643,7 +3643,190 @@
       "statusMatch": true,
       "modifiedMatch": true,
       "plant_id": "627"
+    },
+    {
+      "id": 604,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "597"
+    },
+    {
+      "id": 564,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "557"
+    },
+    {
+      "id": 530,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "525"
+    },
+    {
+      "id": 469,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "467"
+    },
+    {
+      "id": 432,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "427"
+    },
+    {
+      "id": 368,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "367"
+    },
+    {
+      "id": 309,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "308"
+    },
+    {
+      "id": 268,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "266"
+    },
+    {
+      "id": 213,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "212"
+    },
+    {
+      "id": 156,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "152"
+    },
+    {
+      "id": 146,
+      "level": "established",
+      "expected": "established",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "143"
+    },
+    {
+      "id": 141,
+      "level": "traditional",
+      "expected": "traditional",
+      "levelMatch": true,
+      "summaryMatch": null,
+      "summaryPresent": true,
+      "status": "publish",
+      "statusMatch": true,
+      "modifiedMatch": true,
+      "plant_id": "129"
     }
   ],
-  "errors": []
+  "errors": [],
+  "final": {
+    "total": 199,
+    "unique": 199,
+    "counts": {
+      "traditional": 73,
+      "laboratory": 31,
+      "preclinical": 20,
+      "clinical": 22,
+      "established": 5,
+      "insufficient": 48
+    },
+    "pubCounts": {
+      "traditional": 72,
+      "laboratory": 31,
+      "preclinical": 20,
+      "clinical": 22,
+      "established": 5,
+      "insufficient": 48
+    },
+    "invalid": [],
+    "mismatch": [],
+    "missingSummaries": [],
+    "modifiedSummaryMatches": 106,
+    "draft": [
+      {
+        "id": 5599,
+        "level": "traditional",
+        "expected": "traditional",
+        "levelMatch": true,
+        "summaryMatch": null,
+        "summaryPresent": true,
+        "status": "draft",
+        "statusMatch": true,
+        "modifiedMatch": true,
+        "plant_id": "3992"
+      }
+    ],
+    "nullPlant": []
+  }
 }
