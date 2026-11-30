@@ -1,0 +1,352 @@
+{
+  "scope": "G04-D4: seven selected special journals/checkpoints, historical status not current; no closure",
+  "date": "2026-11-30",
+  "reports": [
+    {
+      "file": "APPARATI_A3_R04_L01A_JOURNAL_2026-11-29.json",
+      "blob": "d69a75bba67809f3eba8e9c185ca9f5007b620fd",
+      "keys": [
+        "phase",
+        "verified",
+        "change",
+        "snapshot_blob",
+        "after",
+        "relations"
+      ],
+      "flags": [
+        {
+          "path": "$.phase",
+          "text": "A.3-R04-L01A"
+        },
+        {
+          "path": "$.after.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.relations.note",
+          "text": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      ],
+      "records": []
+    },
+    {
+      "file": "APPARATI_A3_R04_L02C_CHECKPOINT_2026-11-29.json",
+      "blob": "4cdeb0cb3cab6b02f593b65d29718a857f11110c",
+      "keys": [
+        "phase",
+        "draft",
+        "reconcile",
+        "audit",
+        "proposed_links",
+        "note"
+      ],
+      "flags": [
+        {
+          "path": "$.phase",
+          "text": "R04-L02C"
+        },
+        {
+          "path": "$.reconcile.pending.status",
+          "text": "pending"
+        },
+        {
+          "path": "$.note",
+          "text": "Mantelli draft pending explicit publication; reconciliation requires wp-admin. Local renderer not HTTP. Basak 2009 abstract indexed, direct PMC CAPTCHA; 17/23 eyes with reduced endothelial cell count at 3 months, not generalizable."
+        }
+      ],
+      "records": [
+        {
+          "id": 8897,
+          "title": "Mantelli et al. (2023) — Intossicazione da oleandro scambiato per alloro",
+          "doi": "10.1016/j.toxrep.2023.10.010",
+          "url": "https://doi.org/10.1016/j.toxrep.2023.10.010",
+          "body_text": "Caso clinico italiano di intossicazione accidentale da Nerium oleander, scambiato per Laurus nobilis. Documenta il rischio di confusione fra specie ornamentali tossiche e piante alimentari. Gli autori discutono l'importanza dei Centri Antiveleni e i limiti dei comuni saggi immunologici nella valutazione dei glicosidi cardioattivi dell'oleandro. Un singolo caso non consente stime di frequenza o di sicurezza.Verifica: metadati e abstract indicizzati PubMed, PMID 37885923, archivio istituzionale Università di Verona e testo indicizzato PMC10598396. Lettura integrale diretta non certificata.",
+          "path": "$.draft"
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L02C_OCULAR_JOURNAL_2026-11-29.json",
+      "blob": "4a124050d1741f1281055c7ce18a6ed443bc6824",
+      "keys": [
+        "phase",
+        "verified",
+        "records",
+        "previous_snapshot",
+        "note"
+      ],
+      "flags": [
+        {
+          "path": "$.phase",
+          "text": "R04-L02C"
+        },
+        {
+          "path": "$.records.0.record.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.records.0.relations.note",
+          "text": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        },
+        {
+          "path": "$.records.1.record.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.records.1.relations.note",
+          "text": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        },
+        {
+          "path": "$.note",
+          "text": "Basak PMID19384022 abstract e testo indicizzato PMC2683444: 17/23 nei risultati e 17/24 in un passaggio della discussione; riportato solo esito qualitativo, senza frequenza generalizzata."
+        }
+      ],
+      "records": []
+    },
+    {
+      "file": "APPARATI_A3_R04_L02_RECONCILIATION_CLOSURE_2026-11-29.json",
+      "blob": "a6d334325ee057533e87a2b94e9c1a2e85976006",
+      "keys": [
+        "phase",
+        "plan",
+        "check",
+        "verified"
+      ],
+      "flags": [
+        {
+          "path": "$.phase",
+          "text": "R04-L02"
+        },
+        {
+          "path": "$.plan.status",
+          "text": "applied"
+        },
+        {
+          "path": "$.plan.plan.status",
+          "text": "pending"
+        }
+      ],
+      "records": []
+    },
+    {
+      "file": "APPARATI_A3_R04_L03_FINAL_INTEGRITY_2026-11-29.json",
+      "blob": "8c71c1b256eb317ecead46e19c93dcf98eae6df8",
+      "keys": [
+        "phase",
+        "records",
+        "verified",
+        "totals"
+      ],
+      "flags": [
+        {
+          "path": "$.phase",
+          "text": "R04-L03"
+        },
+        {
+          "path": "$.records.0.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.records.1.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.records.2.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.records.3.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.records.4.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.records.5.status",
+          "text": "publish"
+        }
+      ],
+      "records": []
+    },
+    {
+      "file": "APPARATI_A3_R04_L09_AB_FINAL_JOURNAL_2026-11-29.json",
+      "blob": "988c85cbffcdc5c9e22f8df47f8cc6da8b1261e6",
+      "keys": [
+        "date",
+        "scope",
+        "note",
+        "records",
+        "relations",
+        "audit"
+      ],
+      "flags": [
+        {
+          "path": "$.scope",
+          "text": "L09A/B"
+        },
+        {
+          "path": "$.note",
+          "text": "Ricostruzione retrospettiva da live: non snapshot iniziale di Lawsonia; confronto con conteggi e ID precedenti documentati in conversazione. Audit locale, non HTTP pubblico."
+        },
+        {
+          "path": "$.records.1955.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.records.4117.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.records.4118.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.records.7808.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.relations.1955.note",
+          "text": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        },
+        {
+          "path": "$.relations.4117.note",
+          "text": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        },
+        {
+          "path": "$.relations.4118.note",
+          "text": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        },
+        {
+          "path": "$.relations.7808.note",
+          "text": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        },
+        {
+          "path": "$.audit.items.0.note",
+          "text": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "path": "$.audit.items.1.note",
+          "text": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "path": "$.audit.items.2.note",
+          "text": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "path": "$.audit.items.3.note",
+          "text": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "path": "$.audit.items.4.note",
+          "text": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "path": "$.audit.items.5.note",
+          "text": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "path": "$.audit.items.6.note",
+          "text": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "path": "$.audit.items.7.note",
+          "text": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "path": "$.audit.items.8.note",
+          "text": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "path": "$.audit.items.9.note",
+          "text": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        }
+      ],
+      "records": [
+        {
+          "id": 4133,
+          "title": "NCBI LactMed — Fava beans, vicina/convicina e lattanti G6PD",
+          "doi": null,
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK532498/",
+          "body_text": "National Library of Medicine, Drugs and Lactation Database (LactMed), «Fava Beans», https://www.ncbi.nlm.nih.gov/books/NBK532498/, consultazione novembre 2026. Descrive vicina e convicina e loro metaboliti ossidanti, casi di favismo e iperbilirubinemia in lattanti G6PD-deficienti in seguito a consumo materno di fave durante allattamento. Contesto clinico sensibile: non generalizzare l'effetto a bambini senza deficit, ma evitare indicazioni di sicurezza infondate.",
+          "path": "$.records.4133"
+        },
+        {
+          "id": 9070,
+          "title": "Gallo et al. (2018) — Fave a basso contenuto di vicina e convicina: studio clinico circoscritto",
+          "doi": "10.1182/blood-2017-09-806364",
+          "url": "https://doi.org/10.1182/blood-2017-09-806364",
+          "body_text": "No red blood cell damage and no hemolysis in G6PD-deficient subjects after ingestion of low vicine/convicine Vicia faba seedsStudio su 14 adulti G6PD-deficienti di ascendenza sarda (sette uomini emizigoti e sette donne eterozigoti) e nove controlli non carenti. Dopo esposizione controllata a una specifica cultivar a basso contenuto di vicina e convicina, non furono osservate modificazioni significative dei marcatori eritrocitari di danno ossidativo né dei parametri di emolisi nei due giorni di follow-up dei soggetti carenti. I controlli non carenti furono studiati anche con fave a contenuto elevato; non vi fu un confronto di esposizione a fave ad alto contenuto nei soggetti carenti. Il campione piccolo, la selezione degli adulti mai esposti prima alle fave e il materiale specifico limitano la generalizzabilità. Nel paragrafo conclusivo compare una discordanza testuale (high-V/C invece di low-V/C) rispetto a metodi, figura 2 e risultati; interpretazione basata sul protocollo e sui risultati, non sulla frase isolata. La lettera non dimostra sicurezza universale e non autorizza prove alimentari domestiche nelle persone G6PD-deficienti. PDF editoriale depositato dall'Università di Torino consultato come testo, pp.1621–1625; verifica visiva bloccata HTTP403, supplementi non collazionati. PMID29467185.Fonte originale",
+          "path": "$.records.9070"
+        },
+        {
+          "id": 9071,
+          "title": "Luzzatto et al. (2024) — Nuova classificazione OMS delle varianti G6PD",
+          "doi": "10.2471/BLT.23.291224",
+          "url": "https://doi.org/10.2471/BLT.23.291224",
+          "body_text": "New WHO classification of genetic variants causing G6PD deficiencyIl documento illustra la classificazione delle varianti genetiche G6PD approvata con modifiche nel marzo 2022: le precedenti classi II e III confluiscono nella classe B, associata a rischio di ittero neonatale ed emolisi acuta provocata da fave, farmaci o infezioni. Le classi A, C e U hanno significati distinti. La classificazione riguarda le varianti genetiche, non il singolo paziente: l'attività enzimatica individuale può differire dalla mediana della variante. Non ricavare una soglia individuale di consumo sicuro da queste categorie. Testo originale PMC consultato direttamente, inclusa tabella 1. PMID39070600.Fonte originale",
+          "path": "$.records.9071"
+        },
+        {
+          "id": 9072,
+          "title": "Rabey et al. (1992) — Fave, levodopa plasmatica e discinesie nel Parkinson",
+          "doi": "10.1136/jnnp.55.8.725",
+          "url": "https://doi.org/10.1136/jnnp.55.8.725",
+          "body_text": "Improvement of parkinsonian features correlate with high plasma levodopa values after broad bean (Vicia faba) consumptionStudio clinico di breve durata su cinque volontari sani e sei pazienti con malattia di Parkinson. L'abstract originale riferisce aumento della levodopa plasmatica e miglioramento motorio nel breve periodo, con discinesie gravi in tre pazienti. La casistica ridotta e il breve periodo di osservazione non stabiliscono efficacia comparativa, sicurezza a lungo termine o possibilità di sostituire levodopa prescritta. Il risultato documenta la rilevanza farmacologica dell'alimento e il rischio di effetti indesiderati; non modificare autonomamente terapia o dieta terapeutica. Nessun regime di assunzione riprodotto. Abstract e metadati originali consultati direttamente su PMC; editore non accessibile, testo integrale non collazionato. PMID1527547.Fonte originale",
+          "path": "$.records.9072"
+        },
+        {
+          "id": 9073,
+          "title": "Serreli et al. (2026) — Conoscenze e sintomi autoriferiti nel deficit G6PD in Sardegna",
+          "doi": "10.3390/nu18111648",
+          "url": "https://doi.org/10.3390/nu18111648",
+          "body_text": "Awareness, Knowledge, and Self-Reported Clinical Experiences Related to Glucose-6-Phosphate Dehydrogenase Deficiency in Sardinia (Italy): A Descriptive Cross-Sectional SurveyIndagine tramite questionario online somministrato a maggio–giugno 2025, 536 rispondenti; campionamento di convenienza, sovrarappresentazione di donne e famiglie interessate dal deficit G6PD. Il 25,93% del campione (139/536) riferiva malessere dopo odore di fave o inalazione di polline; il dato è autoriferito e non costituisce documentazione clinico-laboratoristica di emolisi né dimostrazione di causalità. Anche lo stato G6PD era autoriferito. Non dedurre prevalenza nella popolazione generale né negare eventuali reazioni allergiche/respiratorie. Il lavoro non modifica il rischio emolitico documentato per ingestione. Testo originale MDPI consultato direttamente, abstract, risultati §3 e discussione §4, limiti §4.5. PMID42280292.Fonte originale",
+          "path": "$.records.9073"
+        },
+        {
+          "id": 9080,
+          "title": "Lee et al. (2017) — Henné ed emolisi nel deficit G6PD: revisione sistematica",
+          "doi": "10.1111/bcp.12976",
+          "url": "https://doi.org/10.1111/bcp.12976",
+          "body_text": "Adverse effects of herbal or dietary supplements in G6PD deficiency: a systematic reviewLa revisione include 32 pubblicazioni riguardanti dieci sostanze; identifica nell'henné il segnale di rischio emolitico più consistente fra i prodotti studiati, con particolare attenzione a lattanti e bambini G6PD-carenti. La base probatoria comprende soprattutto casi e serie di casi, con limiti di composizione dei prodotti, segnalazione e assenza di metanalisi: non consente una stima dell'incidenza né una soglia di esposizione sicura. Gli autori raccomandano di evitare l'henné nel deficit G6PD. Testo PMC consultato, metodi, risultati, tabelle 1–3 e discussione; appendice non collazionata. PMID 27081765.Fonte originale",
+          "path": "$.records.9080"
+        },
+        {
+          "id": 9081,
+          "title": "Raupp et al. (2001) — Emolisi grave dopo applicazione cutanea di henné in bambini G6PD-carenti",
+          "doi": "10.1136/adc.85.5.411",
+          "url": "https://doi.org/10.1136/adc.85.5.411",
+          "body_text": "Henna causes life threatening haemolysis in glucose-6-phosphate dehydrogenase deficiencyQuattro bambini con deficit G6PD svilupparono crisi emolitiche dopo applicazione cutanea di henné; un lattante morì. La serie documenta un segnale clinico grave, non una frequenza di eventi nella popolazione generale né una soglia sicura. Distinguere il rischio emolitico dalla dermatite allergica da PPD. Abstract originale e metadati consultati; testo integrale non collazionato. PMID 11668106.Fonte originale",
+          "path": "$.records.9081"
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L09_AB_RECHECK_2026-11-29.json",
+      "blob": "28a225624757e12d8bb1dab16ff33fb2380ca9b3",
+      "keys": [
+        "tag",
+        "checks"
+      ],
+      "flags": [
+        {
+          "path": "$.checks.1955.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.checks.4117.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.checks.4118.status",
+          "text": "publish"
+        },
+        {
+          "path": "$.checks.7808.status",
+          "text": "publish"
+        }
+      ],
+      "records": []
+    }
+  ]
+}
