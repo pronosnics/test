@@ -11,21 +11,24 @@
     "retain_botany": 5
   },
   "P02": {
-    "status": "not started",
+    "status": "in progress: 1 of 3 lots completed",
     "lots": [
       {
         "id": "R07-P02-L01",
         "plant_ids": [
           1981
         ],
-        "focus": "Toxicology priority; compare R04 botanical dossier; decide whether separate draft adds value, else no creation."
+        "focus": "Toxicology priority; compare R04 botanical dossier; decide whether separate draft adds value, else no creation.",
+        "status": "completed, no new medicinal monograph needed",
+        "decision_journal": "APPARATI_A3_R07_P02_L01_LOLIUM_DECISIONI_JOURNAL_2026-11-30.json"
       },
       {
         "id": "R07-P02-L02",
         "plant_ids": [
           2011
         ],
-        "focus": "Morus nigra, historical ethnobotany and material-specific pharmacology."
+        "focus": "Morus nigra, historical ethnobotany and material-specific pharmacology.",
+        "status": "next"
       },
       {
         "id": "R07-P02-L03",
