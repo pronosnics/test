@@ -1,0 +1,553 @@
+{
+  "date": "2026-11-30",
+  "backup": "UpdraftPlus 2026-11-30 17:06 CET, verificato nello storico L01; nessuna prova ripristino",
+  "snapshotSha": "26911fbe092aa58666e49713443c971d47b4bf24",
+  "journal": [
+    {
+      "id": 4437,
+      "patch": {
+        "pdb_evidence_level": "insufficient",
+        "pdb_evidence_summary": "Profilo Kew documenta usi ornamentali e spine; Moldenke e Zohary discutono interpretazioni testuali, non un repertorio medicinale della sottospecie. Non generalizzare da altre specie del genere. Le fonti #4426/#4427/#4429 documentano botanica, impieghi ornamentali e interpretazioni storiche, non un uso medicinale specifico di Acanthus hirsutus subsp. syriacus. Il rischio meccanico delle spine non è prova di tossicità sistemica. Non trasferire dati di altri Acanthus; insufficienza documentaria, non prova di assenza assoluta di attività biologiche."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 4437,
+        "type": "pdb_medicine",
+        "title": "Acanto siriano — Impieghi ornamentali, sicurezza e assenza di prove terapeutiche",
+        "body_text": "Identità della pianta e ambito di questa schedaAcanthus hirsutus subsp. syriacus (Boiss.) Brummitt è l'acanto siriano, in passato pubblicato come Acanthus syriacus Boiss. Va distinto da A. spinosus, nominato da Tristram nell'interpretazione storica del termine ebraico ḥārūl. Questa scheda riporta ciò che le fonti effettivamente documentano, senza trasformare analogie fra acanti in proprietà farmacologiche della sottospecie siriana.\nAssenza di prescrizioni terapeutiche biblicheGiobbe 30:7 e Sofonia 2:9 rappresentano sterpi e vegetazione spontanea in contesti di marginalità o desolazione. Non prescrivono impieghi medici della pianta. La Lettera di Aristea §70, citata da Zohary, descrive un elemento ornamentale e, inoltre, non è parte del canone biblico. Nessuno di questi passi documenta dosi, preparazioni farmaceutiche o risultati terapeutici.\nChe cosa riferisce KewIl profilo scientifico del Royal Botanic Gardens, Kew, indica per l'acanto siriano un impiego ornamentale, il suo ambiente naturale e le forti spine che rendono difficili le raccolte di semi. Non presenta tali informazioni come convalida di impieghi medicinali. La difficoltà della raccolta e la potenziale pericolosità meccanica delle spine non equivalgono a tossicità farmacologica misurata.\nRepertori storici e trasferimento improprio delle proprietàMoldenke (1952, pp. 26–27) approfondisce soprattutto il significato del termine biblico e l'identificazione botanica, mentre Zohary (1982, p. 165) si occupa della decorazione vegetale. La voce specifica dell'acanto siriano non emerge come monografia terapeutica autonoma nel repertorio di Duke consultato. Anche se altri taxa di Acanthus sono stati usati nella medicina popolare, non è rigoroso estendere dati su specie diverse a A. hirsutus subsp. syriacus.\nFitochimica ed evidenza disponibileNon vengono assegnati in questa scheda composti farmacologicamente attivi, meccanismi terapeutici o indicazioni cliniche non documentati per la sottospecie siriana. L'assenza di una prova verificata nelle fonti consultate non dimostra l'impossibilità che la pianta contenga metaboliti biologicamente interessanti: segnala soltanto che non è disponibile una base adeguata per conclusioni mediche specie-specifiche.\nSicurezza e contatto con la piantaLe foglie e soprattutto le brattee fiorali presentano spine dure, capaci di provocare punture o microlesioni cutanee. Kew richiama il carattere intensamente spinoso della pianta e la possibilità che sia nociva al bestiame per il contatto fisico. Questa osservazione non deve essere trasformata in un'affermazione di velenosità sistemica, per la quale occorrerebbero studi specifici. Non sono proposti preparati medicinali fai-da-te.\nConclusioneL'interesse dell'acanto siriano nell'Atlante è soprattutto botanico, filologico e storico-artistico. Le identificazioni bibliche restano controverse e non vi sono ragioni per attribuire alla sottospecie efficacia terapeutica sulla base dei soli testi qui esaminati.\nLa pianta e i testi antichiLa morfologia, la tassonomia e le controversie sulle identificazioni di Giobbe e Sofonia sono descritte nella scheda botanica dell'acanto siriano.BibliografiaRoyal Botanic Gardens, Kew, Plants of the World Online, Acanthus hirsutus subsp. syriacus e profilo botanico.H.N. e A.L. Moldenke (1952), Plants of the Bible, pp. 26–27.H.B. Tristram (1867), The Natural History of the Bible, pp. 432 e 478.M. Zohary (1982), Plants of the Bible, p. 165.",
+        "body_html_base64": "PGgyPklkZW50aXTDoCBkZWxsYSBwaWFudGEgZSBhbWJpdG8gZGkgcXVlc3RhIHNjaGVkYTwvaDI+PHA+PGVtPkFjYW50aHVzIGhpcnN1dHVzPC9lbT4gc3Vic3AuIDxlbT5zeXJpYWN1czwvZW0+IChCb2lzcy4pIEJydW1taXR0IMOoIGwnYWNhbnRvIHNpcmlhbm8sIGluIHBhc3NhdG8gcHViYmxpY2F0byBjb21lIDxlbT5BY2FudGh1cyBzeXJpYWN1czwvZW0+IEJvaXNzLiBWYSBkaXN0aW50byBkYSA8ZW0+QS4gc3Bpbm9zdXM8L2VtPiwgbm9taW5hdG8gZGEgVHJpc3RyYW0gbmVsbCdpbnRlcnByZXRhemlvbmUgc3RvcmljYSBkZWwgdGVybWluZSBlYnJhaWNvIDxlbT7huKXEgXLFq2w8L2VtPi4gUXVlc3RhIHNjaGVkYSByaXBvcnRhIGNpw7IgY2hlIGxlIGZvbnRpIGVmZmV0dGl2YW1lbnRlIGRvY3VtZW50YW5vLCBzZW56YSB0cmFzZm9ybWFyZSBhbmFsb2dpZSBmcmEgYWNhbnRpIGluIHByb3ByaWV0w6AgZmFybWFjb2xvZ2ljaGUgZGVsbGEgc290dG9zcGVjaWUgc2lyaWFuYS48L3A+CjxoMj5Bc3NlbnphIGRpIHByZXNjcml6aW9uaSB0ZXJhcGV1dGljaGUgYmlibGljaGU8L2gyPjxwPkdpb2JiZSAzMDo3IGUgU29mb25pYSAyOjkgcmFwcHJlc2VudGFubyBzdGVycGkgZSB2ZWdldGF6aW9uZSBzcG9udGFuZWEgaW4gY29udGVzdGkgZGkgbWFyZ2luYWxpdMOgIG8gZGVzb2xhemlvbmUuIE5vbiBwcmVzY3Jpdm9ubyBpbXBpZWdoaSBtZWRpY2kgZGVsbGEgcGlhbnRhLiBMYSA8ZW0+TGV0dGVyYSBkaSBBcmlzdGVhPC9lbT4gwqc3MCwgY2l0YXRhIGRhIFpvaGFyeSwgZGVzY3JpdmUgdW4gZWxlbWVudG8gb3JuYW1lbnRhbGUgZSwgaW5vbHRyZSwgbm9uIMOoIHBhcnRlIGRlbCBjYW5vbmUgYmlibGljby4gTmVzc3VubyBkaSBxdWVzdGkgcGFzc2kgZG9jdW1lbnRhIGRvc2ksIHByZXBhcmF6aW9uaSBmYXJtYWNldXRpY2hlIG8gcmlzdWx0YXRpIHRlcmFwZXV0aWNpLjwvcD4KPGgyPkNoZSBjb3NhIHJpZmVyaXNjZSBLZXc8L2gyPjxwPklsIHByb2ZpbG8gc2NpZW50aWZpY28gZGVsIFJveWFsIEJvdGFuaWMgR2FyZGVucywgS2V3LCBpbmRpY2EgcGVyIGwnYWNhbnRvIHNpcmlhbm8gdW4gPHN0cm9uZz5pbXBpZWdvIG9ybmFtZW50YWxlPC9zdHJvbmc+LCBpbCBzdW8gYW1iaWVudGUgbmF0dXJhbGUgZSBsZSBmb3J0aSBzcGluZSBjaGUgcmVuZG9ubyBkaWZmaWNpbGkgbGUgcmFjY29sdGUgZGkgc2VtaS4gTm9uIHByZXNlbnRhIHRhbGkgaW5mb3JtYXppb25pIGNvbWUgY29udmFsaWRhIGRpIGltcGllZ2hpIG1lZGljaW5hbGkuIExhIGRpZmZpY29sdMOgIGRlbGxhIHJhY2NvbHRhIGUgbGEgcG90ZW56aWFsZSBwZXJpY29sb3NpdMOgIG1lY2NhbmljYSBkZWxsZSBzcGluZSBub24gZXF1aXZhbGdvbm8gYSB0b3NzaWNpdMOgIGZhcm1hY29sb2dpY2EgbWlzdXJhdGEuPC9wPgo8aDI+UmVwZXJ0b3JpIHN0b3JpY2kgZSB0cmFzZmVyaW1lbnRvIGltcHJvcHJpbyBkZWxsZSBwcm9wcmlldMOgPC9oMj48cD5Nb2xkZW5rZSAoMTk1MiwgcHAuIDI24oCTMjcpIGFwcHJvZm9uZGlzY2Ugc29wcmF0dHV0dG8gaWwgc2lnbmlmaWNhdG8gZGVsIHRlcm1pbmUgYmlibGljbyBlIGwnaWRlbnRpZmljYXppb25lIGJvdGFuaWNhLCBtZW50cmUgWm9oYXJ5ICgxOTgyLCBwLiAxNjUpIHNpIG9jY3VwYSBkZWxsYSBkZWNvcmF6aW9uZSB2ZWdldGFsZS4gTGEgdm9jZSBzcGVjaWZpY2EgZGVsbCdhY2FudG8gc2lyaWFubyBub24gZW1lcmdlIGNvbWUgbW9ub2dyYWZpYSB0ZXJhcGV1dGljYSBhdXRvbm9tYSBuZWwgcmVwZXJ0b3JpbyBkaSBEdWtlIGNvbnN1bHRhdG8uIEFuY2hlIHNlIGFsdHJpIHRheGEgZGkgPGVtPkFjYW50aHVzPC9lbT4gc29ubyBzdGF0aSB1c2F0aSBuZWxsYSBtZWRpY2luYSBwb3BvbGFyZSwgbm9uIMOoIHJpZ29yb3NvIGVzdGVuZGVyZSBkYXRpIHN1IHNwZWNpZSBkaXZlcnNlIGEgPGVtPkEuIGhpcnN1dHVzPC9lbT4gc3Vic3AuIDxlbT5zeXJpYWN1czwvZW0+LjwvcD4KPGgyPkZpdG9jaGltaWNhIGVkIGV2aWRlbnphIGRpc3BvbmliaWxlPC9oMj48cD5Ob24gdmVuZ29ubyBhc3NlZ25hdGkgaW4gcXVlc3RhIHNjaGVkYSBjb21wb3N0aSBmYXJtYWNvbG9naWNhbWVudGUgYXR0aXZpLCBtZWNjYW5pc21pIHRlcmFwZXV0aWNpIG8gaW5kaWNhemlvbmkgY2xpbmljaGUgbm9uIGRvY3VtZW50YXRpIHBlciBsYSBzb3R0b3NwZWNpZSBzaXJpYW5hLiBMJ2Fzc2VuemEgZGkgdW5hIHByb3ZhIHZlcmlmaWNhdGEgbmVsbGUgZm9udGkgY29uc3VsdGF0ZSBub24gZGltb3N0cmEgbCdpbXBvc3NpYmlsaXTDoCBjaGUgbGEgcGlhbnRhIGNvbnRlbmdhIG1ldGFib2xpdGkgYmlvbG9naWNhbWVudGUgaW50ZXJlc3NhbnRpOiBzZWduYWxhIHNvbHRhbnRvIGNoZSBub24gw6ggZGlzcG9uaWJpbGUgdW5hIGJhc2UgYWRlZ3VhdGEgcGVyIGNvbmNsdXNpb25pIG1lZGljaGUgc3BlY2llLXNwZWNpZmljaGUuPC9wPgo8aDI+U2ljdXJlenphIGUgY29udGF0dG8gY29uIGxhIHBpYW50YTwvaDI+PHA+TGUgZm9nbGllIGUgc29wcmF0dHV0dG8gbGUgYnJhdHRlZSBmaW9yYWxpIHByZXNlbnRhbm8gc3BpbmUgZHVyZSwgY2FwYWNpIGRpIHByb3ZvY2FyZSBwdW50dXJlIG8gbWljcm9sZXNpb25pIGN1dGFuZWUuIEtldyByaWNoaWFtYSBpbCBjYXJhdHRlcmUgaW50ZW5zYW1lbnRlIHNwaW5vc28gZGVsbGEgcGlhbnRhIGUgbGEgcG9zc2liaWxpdMOgIGNoZSBzaWEgbm9jaXZhIGFsIGJlc3RpYW1lIHBlciBpbCBjb250YXR0byBmaXNpY28uIFF1ZXN0YSBvc3NlcnZhemlvbmUgbm9uIGRldmUgZXNzZXJlIHRyYXNmb3JtYXRhIGluIHVuJ2FmZmVybWF6aW9uZSBkaSB2ZWxlbm9zaXTDoCBzaXN0ZW1pY2EsIHBlciBsYSBxdWFsZSBvY2NvcnJlcmViYmVybyBzdHVkaSBzcGVjaWZpY2kuIE5vbiBzb25vIHByb3Bvc3RpIHByZXBhcmF0aSBtZWRpY2luYWxpIGZhaS1kYS10ZS48L3A+CjxoMj5Db25jbHVzaW9uZTwvaDI+PHA+TCdpbnRlcmVzc2UgZGVsbCdhY2FudG8gc2lyaWFubyBuZWxsJ0F0bGFudGUgw6ggc29wcmF0dHV0dG8gYm90YW5pY28sIGZpbG9sb2dpY28gZSBzdG9yaWNvLWFydGlzdGljby4gTGUgaWRlbnRpZmljYXppb25pIGJpYmxpY2hlIHJlc3Rhbm8gY29udHJvdmVyc2UgZSBub24gdmkgc29ubyByYWdpb25pIHBlciBhdHRyaWJ1aXJlIGFsbGEgc290dG9zcGVjaWUgZWZmaWNhY2lhIHRlcmFwZXV0aWNhIHN1bGxhIGJhc2UgZGVpIHNvbGkgdGVzdGkgcXVpIGVzYW1pbmF0aS48L3A+CjxoMj5MYSBwaWFudGEgZSBpIHRlc3RpIGFudGljaGk8L2gyPjxwPkxhIG1vcmZvbG9naWEsIGxhIHRhc3Nvbm9taWEgZSBsZSBjb250cm92ZXJzaWUgc3VsbGUgaWRlbnRpZmljYXppb25pIGRpIEdpb2JiZSBlIFNvZm9uaWEgc29ubyBkZXNjcml0dGUgbmVsbGEgPGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9waWFudGUvYWNhbnRodXMtaGlyc3V0dXMtc3Vic3Atc3lyaWFjdXMtYWNhbnRvLXNpcmlhbm8tZ2lvYmJlLXNvZm9uaWEvIj5zY2hlZGEgYm90YW5pY2EgZGVsbCdhY2FudG8gc2lyaWFubzwvYT4uPC9wPjxoMj5CaWJsaW9ncmFmaWE8L2gyPjx1bD48bGk+Um95YWwgQm90YW5pYyBHYXJkZW5zLCBLZXcsIDxlbT5QbGFudHMgb2YgdGhlIFdvcmxkIE9ubGluZTwvZW0+LCA8ZW0+QWNhbnRodXMgaGlyc3V0dXM8L2VtPiBzdWJzcC4gPGVtPnN5cmlhY3VzPC9lbT4gZSBwcm9maWxvIGJvdGFuaWNvLjwvbGk+PGxpPkguTi4gZSBBLkwuIE1vbGRlbmtlICgxOTUyKSwgPGVtPlBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiwgcHAuIDI24oCTMjcuPC9saT48bGk+SC5CLiBUcmlzdHJhbSAoMTg2NyksIDxlbT5UaGUgTmF0dXJhbCBIaXN0b3J5IG9mIHRoZSBCaWJsZTwvZW0+LCBwcC4gNDMyIGUgNDc4LjwvbGk+PGxpPk0uIFpvaGFyeSAoMTk4MiksIDxlbT5QbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4sIHAuIDE2NS48L2xpPjwvdWw+",
+        "excerpt_text": "L'acanto siriano nei testi antichi non è una prescrizione medica. Usi ornamentali documentati, spine e limiti delle evidenze specie-specifiche.",
+        "status": "publish",
+        "modified_gmt": "2026-11-23 19:01:45",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/acanto-siriano-usi-ornamentali-sicurezza-limiti-terapeutici/",
+        "meta": {
+          "pdb_plant_id": "4436",
+          "pdb_part": "Foglie, brattee, fiori e semi esaminati per la morfologia; non documentate parti con uso terapeutico biblico certo.",
+          "pdb_tradition": "Moldenke1952 pp26–27 e Zohary1982 p165 documentano interpretazioni botaniche e decorative, non usi clinici specie-specifici.",
+          "pdb_preparation_historical": "Nessuna preparazione medica biblica verificata per Acanthus hirsutus subsp. syriacus.",
+          "pdb_historical_claim": "Nessuna attribuzione terapeutica fondata sulle fonti bibliche analizzate.",
+          "pdb_reported_activity": "Non accertata per impieghi terapeutici clinici della sottospecie siriana nelle fonti esaminate.",
+          "pdb_reported_indication": "Nessuna indicazione clinica validata da queste fonti.",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "insufficient",
+          "pdb_evidence_summary": "Profilo Kew documenta usi ornamentali e spine; Moldenke e Zohary discutono interpretazioni testuali, non un repertorio medicinale della sottospecie. Non generalizzare da altre specie del genere. Le fonti #4426/#4427/#4429 documentano botanica, impieghi ornamentali e interpretazioni storiche, non un uso medicinale specifico di Acanthus hirsutus subsp. syriacus. Il rischio meccanico delle spine non è prova di tossicità sistemica. Non trasferire dati di altri Acanthus; insufficienza documentaria, non prova di assenza assoluta di attività biologiche.",
+          "pdb_compounds": "Nessuna molecola presentata come clinicamente caratterizzata e terapeuticamente utile per questa sottospecie.",
+          "pdb_side_effects": "Spine rigide causano rischio di lesioni meccaniche; non dedurre effetti tossicologici sistemici non studiati.",
+          "pdb_contraindications": "Non raccomandare impieghi medicinali non documentati; proteggere da punture durante il maneggio.",
+          "pdb_interactions": "Interazioni farmacologiche non documentate in studi clinici specie-specifici.",
+          "pdb_last_science_review": "2026-11-23",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "3542",
+            "source_id": "4426",
+            "object_type": "pdb_medicine",
+            "object_id": "4437",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO general-information: morphology, ornamental use, spines",
+            "claim_summary": "Ornamentale e rischio meccanico delle spine, senza prove cliniche",
+            "checked_at": "2026-11-23 19:57:27"
+          },
+          {
+            "id": "3543",
+            "source_id": "4427",
+            "object_type": "pdb_medicine",
+            "object_id": "4437",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Moldenke1952 pp26–27",
+            "claim_summary": "Il tema storico è filologico e botanico, non terapeutico",
+            "checked_at": "2026-11-23 19:57:28"
+          },
+          {
+            "id": "3544",
+            "source_id": "4429",
+            "object_type": "pdb_medicine",
+            "object_id": "4437",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Zohary1982 p165",
+            "claim_summary": "Motivo decorativo extra-canonico, non prescrizione medica",
+            "checked_at": "2026-11-23 19:57:30"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 4569,
+      "patch": {
+        "pdb_evidence_level": "traditional",
+        "pdb_evidence_summary": "Duke2008 Camel's Thorn pp13–15; Abu Dhabi DOH botanica e farmacognosia; revisione 2017 PMID28446826 dei vari Alhagi; review manna-insetto 2023; studio storico-filologico Shemesh2021. Le testimonianze #4574/#4576 documentano usi etnomedicinali. La rassegna multispecie #4579 discute attività sperimentali e dati clinici disomogenei, ma il dossier non circoscrive sufficientemente i singoli preparati, l'identità botanica e gli esiti per una classificazione superiore specifica. Distinguere taranjebin, prodotto dell'interazione pianta-insetto, da radici ed estratti. Nessuna terapia della calcolosi convalidata dalle fonti qui considerate."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 4569,
+        "type": "pdb_medicine",
+        "title": "Alhagi maurorum — Etnobotanica, taranjebin e sicurezza",
+        "body_text": "Identità, fonti e limitiAlhagi maurorum Medik. (Fabaceae) è una pianta perenne spinosa, spesso denominata camelthorn. I suoi rami, foglie e radici sono oggetto di tradizioni fitoterapiche in Asia e nel Medio Oriente. Alcune piante di Alhagi ospitano insetti da cui deriva una secrezione dolce chiamata taranjebin. Usare gli stessi nomi comuni per specie e preparazioni differenti complica la valutazione farmacologica.\nDuke: Camel's Thorn, pp.13–15James A. Duke, Handbook of Medicinal Plants of the Bible (2008), pp. 13–15, elenca numerosi usi tradizionali per Alhagi maurorum, inclusi impieghi diuretici, lassativi, espettoranti, tonici e per disturbi urinari. Queste voci raccolgono storie locali e letteratura secondaria eterogenea: non sono raccomandazioni terapeutiche moderne né provano l'uso medico della pianta nella Bibbia.\nIdentificazione botanica e variabilità delle fontiLa classificazione di Kew distingue Alhagi maurorum da A. pseudalhagi, A. graecorum e altre specie. Molti lavori etnobotanici impiegano nomi più ampi o sinonimie non aggiornate, come A. camelorum. Un esperimento effettuato su una specie o su un estratto senza voucher botanico non va trasferito automaticamente alla specie accettata qui descritta.\nTaranjebin, origine biologicaLa cosiddetta manna persiana può consistere in una sostanza zuccherina che si raccoglie sulle parti aeree di alcune specie di Alhagi. Le ricerche moderne descrivono un'interazione fra la pianta ospite e insetti fitofagi, nella cui alimentazione e secrezione si produce melata. In alcuni studi viene citato Poophilus nebulosus; le vecchie attribuzioni entomologiche non sono sempre concordi. Il prodotto va distinto dai tessuti vegetali, da un estratto di radice e dalla manna ricca di mannitolo dei frassini.\nSostanze fitochimiche riportateLa monografia delle piante medicinali degli Emirati Arabi Uniti e la revisione del 2017 segnalano flavonoidi, glicosidi, composti fenolici, tannini, terpenoidi e altri metaboliti in estratti di parti aeree e radici. La composizione varia in funzione della specie, della stagione, del solvente e dell'organo prelevato. Le etichette «manna di Alhagi» e «estratto di Alhagi» non definiscono un preparato farmacologicamente uniforme.\nAttività sperimentaliDiversi studi analizzati nella revisione farmacologica del 2017 descrivono effetti antiossidanti, antinfiammatori, antimicrobici, diuretici o antinocicettivi in sistemi in vitro o modelli animali. La qualità metodologica e l'identificazione tassonomica sono variabili. La presenza di risultati sperimentali non certifica il trattamento di infezioni, dolori, patologie renali o tumori nell'uomo.\nTradizioni sulle vie urinarie e i calcoliL'alhagi è impiegato storicamente in alcune regioni per problemi delle vie urinarie, inclusa la calcolosi. Le revisioni recenti discutono possibili meccanismi e dati clinici disomogenei. Non è giustificato dichiarare la pianta una terapia efficace della calcolosi o consigliarne l'uso al posto di valutazione medica: diagnosi, ostruzioni e infezioni urinarie sono condizioni che richiedono percorsi clinici appropriati.\nSicurezza, tossicologia e qualitàGli estratti vegetali possono avere composizione e dosaggi molto diversi e possono essere contaminati o confusi con prodotti di altre specie. Gli studi sperimentali di farmacologia non stabiliscono la sicurezza a lungo termine, né le interazioni con farmaci diuretici o altri trattamenti. Le fonti consultate non forniscono uno standard clinico che permetta di suggerire quantità domestiche sicure. Particolare prudenza è necessaria in gravidanza, allattamento e per i bambini.\nDistinzione fra mangime e prodotto medicoIn alcune regioni i cammelli e altri animali brucano i rami e il fogliame dell'alhagi; questo impiego pastorale non dimostra che l'assunzione di estratti concentrati sia innocua per l'uomo. Analogamente, la raccolta storica di taranjebin come alimento o dolcificante non convalida usi farmacologici specifici.\nInterpretazione biblica e cronologiaIl confronto di Moldenke e Duke con la «manna» di Baruc 1:10 segue una tradizione di traduzione antica. La filologia moderna spiega invece la forma greca manna/manaa come riferimento a minḥāh, offerta di cereali, e la traduzione CEI2008 non menziona una manna vegetale. Per il Siracide 24:15 l'aspálathos aromatico rimane di identificazione discussa, mentre Esodo 16 descrive un alimento senza una diagnosi botanica di Alhagi. Nessun versetto documenta una prescrizione medicinale di questa specie.\nConclusioneAlhagi maurorum è rilevante per l'etnobotanica e per lo studio delle secrezioni dolci prodotte nell'interazione pianta-insetti. Le evidenze farmacologiche sono eterogenee e non giustificano dosi, indicazioni cliniche generali o equivalenze fra specie differenti. Le proposte botaniche bibliche restano storiche e non possono sostituire i risultati della critica testuale.\nCollegamento alla botanicaPer verificare i caratteri botanici, le varianti tassonomiche e i testi della manna si veda la scheda botanica di Alhagi maurorum. Il confronto fra manna commerciale, frassino e tamerice è approfondito nella scheda filologica di Baruc 1:10.\nBibliografiaKew, Plants of the World Online, Alhagi maurorum Medik., IPNI473473-1, e Alhagi pseudalhagi (taxon distinto).J.A. Duke (2008), Handbook of Medicinal Plants of the Bible, «Camel's Thorn», pp. 13–15.Abu Dhabi Department of Health, Encyclopedia of Medicinal Plants of UAE, Alhagi maurorum.«A Systematic and Mechanistic Review on the Phytopharmacological Properties of Alhagi Species» (2017), PMID28446826.«Mannas, unique products of a dynamic insect-plant interaction» (2023), revisione sulle melate ed essudati.A.O. Shemesh (2021), «He said that the manna is that called taranjebin», DOI10.4102/hts.v77i4.6342.United Bible Societies, Translation Commentary on Baruch 1:10, critica testuale.",
+        "body_html_base64": "PGgyPklkZW50aXTDoCwgZm9udGkgZSBsaW1pdGk8L2gyPjxwPjxlbT5BbGhhZ2kgbWF1cm9ydW08L2VtPiBNZWRpay4gKEZhYmFjZWFlKSDDqCB1bmEgcGlhbnRhIHBlcmVubmUgc3Bpbm9zYSwgc3Blc3NvIGRlbm9taW5hdGEgPGVtPmNhbWVsdGhvcm48L2VtPi4gSSBzdW9pIHJhbWksIGZvZ2xpZSBlIHJhZGljaSBzb25vIG9nZ2V0dG8gZGkgdHJhZGl6aW9uaSBmaXRvdGVyYXBpY2hlIGluIEFzaWEgZSBuZWwgTWVkaW8gT3JpZW50ZS4gQWxjdW5lIHBpYW50ZSBkaSA8ZW0+QWxoYWdpPC9lbT4gb3NwaXRhbm8gaW5zZXR0aSBkYSBjdWkgZGVyaXZhIHVuYSBzZWNyZXppb25lIGRvbGNlIGNoaWFtYXRhIDxzdHJvbmc+dGFyYW5qZWJpbjwvc3Ryb25nPi4gVXNhcmUgZ2xpIHN0ZXNzaSBub21pIGNvbXVuaSBwZXIgc3BlY2llIGUgcHJlcGFyYXppb25pIGRpZmZlcmVudGkgY29tcGxpY2EgbGEgdmFsdXRhemlvbmUgZmFybWFjb2xvZ2ljYS48L3A+CjxoMj5EdWtlOiBDYW1lbCdzIFRob3JuLCBwcC4xM+KAkzE1PC9oMj48cD5KYW1lcyBBLiBEdWtlLCA8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMjAwOCksIHBwLiAxM+KAkzE1LCBlbGVuY2EgbnVtZXJvc2kgdXNpIHRyYWRpemlvbmFsaSBwZXIgPGVtPkFsaGFnaSBtYXVyb3J1bTwvZW0+LCBpbmNsdXNpIGltcGllZ2hpIGRpdXJldGljaSwgbGFzc2F0aXZpLCBlc3BldHRvcmFudGksIHRvbmljaSBlIHBlciBkaXN0dXJiaSB1cmluYXJpLiBRdWVzdGUgdm9jaSByYWNjb2xnb25vIHN0b3JpZSBsb2NhbGkgZSBsZXR0ZXJhdHVyYSBzZWNvbmRhcmlhIGV0ZXJvZ2VuZWE6IG5vbiBzb25vIHJhY2NvbWFuZGF6aW9uaSB0ZXJhcGV1dGljaGUgbW9kZXJuZSBuw6kgcHJvdmFubyBsJ3VzbyBtZWRpY28gZGVsbGEgcGlhbnRhIG5lbGxhIEJpYmJpYS48L3A+CjxoMj5JZGVudGlmaWNhemlvbmUgYm90YW5pY2EgZSB2YXJpYWJpbGl0w6AgZGVsbGUgZm9udGk8L2gyPjxwPkxhIGNsYXNzaWZpY2F6aW9uZSBkaSBLZXcgZGlzdGluZ3VlIDxlbT5BbGhhZ2kgbWF1cm9ydW08L2VtPiBkYSA8ZW0+QS4gcHNldWRhbGhhZ2k8L2VtPiwgPGVtPkEuIGdyYWVjb3J1bTwvZW0+IGUgYWx0cmUgc3BlY2llLiBNb2x0aSBsYXZvcmkgZXRub2JvdGFuaWNpIGltcGllZ2FubyBub21pIHBpw7kgYW1waSBvIHNpbm9uaW1pZSBub24gYWdnaW9ybmF0ZSwgY29tZSA8ZW0+QS4gY2FtZWxvcnVtPC9lbT4uIFVuIGVzcGVyaW1lbnRvIGVmZmV0dHVhdG8gc3UgdW5hIHNwZWNpZSBvIHN1IHVuIGVzdHJhdHRvIHNlbnphIHZvdWNoZXIgYm90YW5pY28gbm9uIHZhIHRyYXNmZXJpdG8gYXV0b21hdGljYW1lbnRlIGFsbGEgc3BlY2llIGFjY2V0dGF0YSBxdWkgZGVzY3JpdHRhLjwvcD4KPGgyPlRhcmFuamViaW4sIG9yaWdpbmUgYmlvbG9naWNhPC9oMj48cD5MYSBjb3NpZGRldHRhIG1hbm5hIHBlcnNpYW5hIHB1w7IgY29uc2lzdGVyZSBpbiB1bmEgc29zdGFuemEgenVjY2hlcmluYSBjaGUgc2kgcmFjY29nbGllIHN1bGxlIHBhcnRpIGFlcmVlIGRpIGFsY3VuZSBzcGVjaWUgZGkgPGVtPkFsaGFnaTwvZW0+LiBMZSByaWNlcmNoZSBtb2Rlcm5lIGRlc2NyaXZvbm8gdW4naW50ZXJhemlvbmUgZnJhIGxhIHBpYW50YSBvc3BpdGUgZSBpbnNldHRpIGZpdG9mYWdpLCBuZWxsYSBjdWkgYWxpbWVudGF6aW9uZSBlIHNlY3JlemlvbmUgc2kgcHJvZHVjZSBtZWxhdGEuIEluIGFsY3VuaSBzdHVkaSB2aWVuZSBjaXRhdG8gPGVtPlBvb3BoaWx1cyBuZWJ1bG9zdXM8L2VtPjsgbGUgdmVjY2hpZSBhdHRyaWJ1emlvbmkgZW50b21vbG9naWNoZSBub24gc29ubyBzZW1wcmUgY29uY29yZGkuIElsIHByb2RvdHRvIHZhIGRpc3RpbnRvIGRhaSB0ZXNzdXRpIHZlZ2V0YWxpLCBkYSB1biBlc3RyYXR0byBkaSByYWRpY2UgZSBkYWxsYSBtYW5uYSByaWNjYSBkaSBtYW5uaXRvbG8gZGVpIGZyYXNzaW5pLjwvcD4KPGgyPlNvc3RhbnplIGZpdG9jaGltaWNoZSByaXBvcnRhdGU8L2gyPjxwPkxhIG1vbm9ncmFmaWEgZGVsbGUgcGlhbnRlIG1lZGljaW5hbGkgZGVnbGkgRW1pcmF0aSBBcmFiaSBVbml0aSBlIGxhIHJldmlzaW9uZSBkZWwgMjAxNyBzZWduYWxhbm8gZmxhdm9ub2lkaSwgZ2xpY29zaWRpLCBjb21wb3N0aSBmZW5vbGljaSwgdGFubmluaSwgdGVycGVub2lkaSBlIGFsdHJpIG1ldGFib2xpdGkgaW4gZXN0cmF0dGkgZGkgcGFydGkgYWVyZWUgZSByYWRpY2kuIExhIGNvbXBvc2l6aW9uZSB2YXJpYSBpbiBmdW56aW9uZSBkZWxsYSBzcGVjaWUsIGRlbGxhIHN0YWdpb25lLCBkZWwgc29sdmVudGUgZSBkZWxsJ29yZ2FubyBwcmVsZXZhdG8uIExlIGV0aWNoZXR0ZSDCq21hbm5hIGRpIEFsaGFnacK7IGUgwqtlc3RyYXR0byBkaSBBbGhhZ2nCuyBub24gZGVmaW5pc2Nvbm8gdW4gcHJlcGFyYXRvIGZhcm1hY29sb2dpY2FtZW50ZSB1bmlmb3JtZS48L3A+CjxoMj5BdHRpdml0w6Agc3BlcmltZW50YWxpPC9oMj48cD5EaXZlcnNpIHN0dWRpIGFuYWxpenphdGkgbmVsbGEgcmV2aXNpb25lIGZhcm1hY29sb2dpY2EgZGVsIDIwMTcgZGVzY3Jpdm9ubyBlZmZldHRpIGFudGlvc3NpZGFudGksIGFudGluZmlhbW1hdG9yaSwgYW50aW1pY3JvYmljaSwgZGl1cmV0aWNpIG8gYW50aW5vY2ljZXR0aXZpIGluIHNpc3RlbWkgaW4gdml0cm8gbyBtb2RlbGxpIGFuaW1hbGkuIExhIHF1YWxpdMOgIG1ldG9kb2xvZ2ljYSBlIGwnaWRlbnRpZmljYXppb25lIHRhc3Nvbm9taWNhIHNvbm8gdmFyaWFiaWxpLiBMYSBwcmVzZW56YSBkaSByaXN1bHRhdGkgc3BlcmltZW50YWxpIG5vbiBjZXJ0aWZpY2EgaWwgdHJhdHRhbWVudG8gZGkgaW5mZXppb25pLCBkb2xvcmksIHBhdG9sb2dpZSByZW5hbGkgbyB0dW1vcmkgbmVsbCd1b21vLjwvcD4KPGgyPlRyYWRpemlvbmkgc3VsbGUgdmllIHVyaW5hcmllIGUgaSBjYWxjb2xpPC9oMj48cD5MJ2FsaGFnaSDDqCBpbXBpZWdhdG8gc3RvcmljYW1lbnRlIGluIGFsY3VuZSByZWdpb25pIHBlciBwcm9ibGVtaSBkZWxsZSB2aWUgdXJpbmFyaWUsIGluY2x1c2EgbGEgY2FsY29sb3NpLiBMZSByZXZpc2lvbmkgcmVjZW50aSBkaXNjdXRvbm8gcG9zc2liaWxpIG1lY2NhbmlzbWkgZSBkYXRpIGNsaW5pY2kgZGlzb21vZ2VuZWkuIE5vbiDDqCBnaXVzdGlmaWNhdG8gZGljaGlhcmFyZSBsYSBwaWFudGEgdW5hIHRlcmFwaWEgZWZmaWNhY2UgZGVsbGEgY2FsY29sb3NpIG8gY29uc2lnbGlhcm5lIGwndXNvIGFsIHBvc3RvIGRpIHZhbHV0YXppb25lIG1lZGljYTogZGlhZ25vc2ksIG9zdHJ1emlvbmkgZSBpbmZlemlvbmkgdXJpbmFyaWUgc29ubyBjb25kaXppb25pIGNoZSByaWNoaWVkb25vIHBlcmNvcnNpIGNsaW5pY2kgYXBwcm9wcmlhdGkuPC9wPgo8aDI+U2ljdXJlenphLCB0b3NzaWNvbG9naWEgZSBxdWFsaXTDoDwvaDI+PHA+R2xpIGVzdHJhdHRpIHZlZ2V0YWxpIHBvc3Nvbm8gYXZlcmUgY29tcG9zaXppb25lIGUgZG9zYWdnaSBtb2x0byBkaXZlcnNpIGUgcG9zc29ubyBlc3NlcmUgY29udGFtaW5hdGkgbyBjb25mdXNpIGNvbiBwcm9kb3R0aSBkaSBhbHRyZSBzcGVjaWUuIEdsaSBzdHVkaSBzcGVyaW1lbnRhbGkgZGkgZmFybWFjb2xvZ2lhIG5vbiBzdGFiaWxpc2Nvbm8gbGEgc2ljdXJlenphIGEgbHVuZ28gdGVybWluZSwgbsOpIGxlIGludGVyYXppb25pIGNvbiBmYXJtYWNpIGRpdXJldGljaSBvIGFsdHJpIHRyYXR0YW1lbnRpLiBMZSBmb250aSBjb25zdWx0YXRlIG5vbiBmb3JuaXNjb25vIHVubyBzdGFuZGFyZCBjbGluaWNvIGNoZSBwZXJtZXR0YSBkaSBzdWdnZXJpcmUgcXVhbnRpdMOgIGRvbWVzdGljaGUgc2ljdXJlLiBQYXJ0aWNvbGFyZSBwcnVkZW56YSDDqCBuZWNlc3NhcmlhIGluIGdyYXZpZGFuemEsIGFsbGF0dGFtZW50byBlIHBlciBpIGJhbWJpbmkuPC9wPgo8aDI+RGlzdGluemlvbmUgZnJhIG1hbmdpbWUgZSBwcm9kb3R0byBtZWRpY288L2gyPjxwPkluIGFsY3VuZSByZWdpb25pIGkgY2FtbWVsbGkgZSBhbHRyaSBhbmltYWxpIGJydWNhbm8gaSByYW1pIGUgaWwgZm9nbGlhbWUgZGVsbCdhbGhhZ2k7IHF1ZXN0byBpbXBpZWdvIHBhc3RvcmFsZSBub24gZGltb3N0cmEgY2hlIGwnYXNzdW56aW9uZSBkaSBlc3RyYXR0aSBjb25jZW50cmF0aSBzaWEgaW5ub2N1YSBwZXIgbCd1b21vLiBBbmFsb2dhbWVudGUsIGxhIHJhY2NvbHRhIHN0b3JpY2EgZGkgdGFyYW5qZWJpbiBjb21lIGFsaW1lbnRvIG8gZG9sY2lmaWNhbnRlIG5vbiBjb252YWxpZGEgdXNpIGZhcm1hY29sb2dpY2kgc3BlY2lmaWNpLjwvcD4KPGgyPkludGVycHJldGF6aW9uZSBiaWJsaWNhIGUgY3Jvbm9sb2dpYTwvaDI+PHA+SWwgY29uZnJvbnRvIGRpIE1vbGRlbmtlIGUgRHVrZSBjb24gbGEgwqttYW5uYcK7IGRpIEJhcnVjIDE6MTAgc2VndWUgdW5hIHRyYWRpemlvbmUgZGkgdHJhZHV6aW9uZSBhbnRpY2EuIExhIGZpbG9sb2dpYSBtb2Rlcm5hIHNwaWVnYSBpbnZlY2UgbGEgZm9ybWEgZ3JlY2EgPGVtPm1hbm5hL21hbmFhPC9lbT4gY29tZSByaWZlcmltZW50byBhIDxlbT5taW7huKXEgWg8L2VtPiwgb2ZmZXJ0YSBkaSBjZXJlYWxpLCBlIGxhIHRyYWR1emlvbmUgQ0VJMjAwOCBub24gbWVuemlvbmEgdW5hIG1hbm5hIHZlZ2V0YWxlLiBQZXIgaWwgU2lyYWNpZGUgMjQ6MTUgbCc8ZW0+YXNww6FsYXRob3M8L2VtPiBhcm9tYXRpY28gcmltYW5lIGRpIGlkZW50aWZpY2F6aW9uZSBkaXNjdXNzYSwgbWVudHJlIEVzb2RvIDE2IGRlc2NyaXZlIHVuIGFsaW1lbnRvIHNlbnphIHVuYSBkaWFnbm9zaSBib3RhbmljYSBkaSA8ZW0+QWxoYWdpPC9lbT4uIE5lc3N1biB2ZXJzZXR0byBkb2N1bWVudGEgdW5hIHByZXNjcml6aW9uZSBtZWRpY2luYWxlIGRpIHF1ZXN0YSBzcGVjaWUuPC9wPgo8aDI+Q29uY2x1c2lvbmU8L2gyPjxwPjxlbT5BbGhhZ2kgbWF1cm9ydW08L2VtPiDDqCByaWxldmFudGUgcGVyIGwnZXRub2JvdGFuaWNhIGUgcGVyIGxvIHN0dWRpbyBkZWxsZSBzZWNyZXppb25pIGRvbGNpIHByb2RvdHRlIG5lbGwnaW50ZXJhemlvbmUgcGlhbnRhLWluc2V0dGkuIExlIGV2aWRlbnplIGZhcm1hY29sb2dpY2hlIHNvbm8gZXRlcm9nZW5lZSBlIG5vbiBnaXVzdGlmaWNhbm8gZG9zaSwgaW5kaWNhemlvbmkgY2xpbmljaGUgZ2VuZXJhbGkgbyBlcXVpdmFsZW56ZSBmcmEgc3BlY2llIGRpZmZlcmVudGkuIExlIHByb3Bvc3RlIGJvdGFuaWNoZSBiaWJsaWNoZSByZXN0YW5vIHN0b3JpY2hlIGUgbm9uIHBvc3Nvbm8gc29zdGl0dWlyZSBpIHJpc3VsdGF0aSBkZWxsYSBjcml0aWNhIHRlc3R1YWxlLjwvcD4KPGgyPkNvbGxlZ2FtZW50byBhbGxhIGJvdGFuaWNhPC9oMj48cD5QZXIgdmVyaWZpY2FyZSBpIGNhcmF0dGVyaSBib3RhbmljaSwgbGUgdmFyaWFudGkgdGFzc29ub21pY2hlIGUgaSB0ZXN0aSBkZWxsYSBtYW5uYSBzaSB2ZWRhIGxhIDxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvcGlhbnRlL2FsaGFnaS1tYXVyb3J1bS1zcGluYS1kaS1jYW1tZWxsby1tYW5uYS1iaWJiaWEvIj5zY2hlZGEgYm90YW5pY2EgZGkgPGVtPkFsaGFnaSBtYXVyb3J1bTwvZW0+PC9hPi4gSWwgY29uZnJvbnRvIGZyYSBtYW5uYSBjb21tZXJjaWFsZSwgZnJhc3Npbm8gZSB0YW1lcmljZSDDqCBhcHByb2ZvbmRpdG8gbmVsbGEgPGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9jaXRhemlvbmkvYmFydWMtMTEwLWxhLW1hbm5hLWNvbWUtYmVuZS1hY3F1aXN0YWJpbGUtcGVyLWxvZmZlcnRhLyI+c2NoZWRhIGZpbG9sb2dpY2EgZGkgQmFydWMgMToxMDwvYT4uPC9wPgo8aDI+QmlibGlvZ3JhZmlhPC9oMj48dWw+PGxpPktldywgPGVtPlBsYW50cyBvZiB0aGUgV29ybGQgT25saW5lPC9lbT4sIDxlbT5BbGhhZ2kgbWF1cm9ydW08L2VtPiBNZWRpay4sIElQTkk0NzM0NzMtMSwgZSA8ZW0+QWxoYWdpIHBzZXVkYWxoYWdpPC9lbT4gKHRheG9uIGRpc3RpbnRvKS48L2xpPjxsaT5KLkEuIER1a2UgKDIwMDgpLCA8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiwgwqtDYW1lbCdzIFRob3JuwrssIHBwLiAxM+KAkzE1LjwvbGk+PGxpPkFidSBEaGFiaSBEZXBhcnRtZW50IG9mIEhlYWx0aCwgPGVtPkVuY3ljbG9wZWRpYSBvZiBNZWRpY2luYWwgUGxhbnRzIG9mIFVBRTwvZW0+LCBBbGhhZ2kgbWF1cm9ydW0uPC9saT48bGk+wqtBIFN5c3RlbWF0aWMgYW5kIE1lY2hhbmlzdGljIFJldmlldyBvbiB0aGUgUGh5dG9waGFybWFjb2xvZ2ljYWwgUHJvcGVydGllcyBvZiBBbGhhZ2kgU3BlY2llc8K7ICgyMDE3KSwgUE1JRDI4NDQ2ODI2LjwvbGk+PGxpPsKrTWFubmFzLCB1bmlxdWUgcHJvZHVjdHMgb2YgYSBkeW5hbWljIGluc2VjdC1wbGFudCBpbnRlcmFjdGlvbsK7ICgyMDIzKSwgcmV2aXNpb25lIHN1bGxlIG1lbGF0ZSBlZCBlc3N1ZGF0aS48L2xpPjxsaT5BLk8uIFNoZW1lc2ggKDIwMjEpLCDCq0hlIHNhaWQgdGhhdCB0aGUgbWFubmEgaXMgdGhhdCBjYWxsZWQgdGFyYW5qZWJpbsK7LCBET0kxMC40MTAyL2h0cy52NzdpNC42MzQyLjwvbGk+PGxpPlVuaXRlZCBCaWJsZSBTb2NpZXRpZXMsIDxlbT5UcmFuc2xhdGlvbiBDb21tZW50YXJ5IG9uIEJhcnVjaCAxOjEwPC9lbT4sIGNyaXRpY2EgdGVzdHVhbGUuPC9saT48L3VsPg==",
+        "excerpt_text": "Spina di cammello: usi tradizionali, manna persiana da pianta e insetti, flavonoidi, studi preclinici e cautele su efficacia e sicurezza.",
+        "status": "publish",
+        "modified_gmt": "2026-11-23 20:53:06",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/alhagi-maurorum-etnobotanica-taranjebin-e-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "4568",
+          "pdb_part": "Rami, foglie, radici e prodotto dolce taranjebin; prodotti diversi con identificazioni e composizioni non sovrapponibili.",
+          "pdb_tradition": "Duke2008 pp13–15 descrive impieghi popolari di Alhagi maurorum, soprattutto per vie urinarie, digestione e come prodotto dolce; non terapie bibliche dimostrate.",
+          "pdb_preparation_historical": "Preparazioni tradizionali di radici/parti aeree e raccolta di taranjebin; nessuna ricetta, concentrazione o dose suggerita.",
+          "pdb_historical_claim": "Usi storici diuretici, lassativi, espettoranti e per disurìa; livello di prova prevalentemente etnobotanico e sperimentale.",
+          "pdb_reported_activity": "Flavonoidi, fenoli, glicosidi; risultati antinfiammatori, diuretici e antimicrobici per estratti in vitro o animali non equivalgono a validazione clinica.",
+          "pdb_reported_indication": "Non dimostrate indicazioni cliniche standardizzate per prodotto Alhagi maurorum.",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Duke2008 Camel's Thorn pp13–15; Abu Dhabi DOH botanica e farmacognosia; revisione 2017 PMID28446826 dei vari Alhagi; review manna-insetto 2023; studio storico-filologico Shemesh2021. Le testimonianze #4574/#4576 documentano usi etnomedicinali. La rassegna multispecie #4579 discute attività sperimentali e dati clinici disomogenei, ma il dossier non circoscrive sufficientemente i singoli preparati, l'identità botanica e gli esiti per una classificazione superiore specifica. Distinguere taranjebin, prodotto dell'interazione pianta-insetto, da radici ed estratti. Nessuna terapia della calcolosi convalidata dalle fonti qui considerate.",
+          "pdb_compounds": "Flavonoidi, fenoli, glicosidi, tannini, terpenoidi e frazioni zuccherine del taranjebin; distinguere componenti di estratti vegetali da melata prodotta da insetti.",
+          "pdb_side_effects": "Dati clinici su sicurezza e uso prolungato non sufficienti; contaminazioni e variabilità delle identificazioni botaniche possibili.",
+          "pdb_contraindications": "Non sostituire terapia medica per calcolosi, infezioni o ostruzioni urinarie; prudenza per gravidanza, allattamento, bambini e pazienti fragili.",
+          "pdb_interactions": "Non documentate adeguatamente interazioni cliniche specie-specifiche; potenziale interferenza con trattamenti per equilibrio idrico e renale da valutare.",
+          "pdb_last_science_review": "2026-11-23",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 6,
+        "items": [
+          {
+            "id": "3609",
+            "source_id": "4570",
+            "object_type": "pdb_medicine",
+            "object_id": "4569",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO473473-1",
+            "claim_summary": "Scientific identity for medicine and manna products\n\nKew taxon for ethnobotanical source\nRiferimento bibliografico: Kew POWO473473-1",
+            "checked_at": "2026-11-29 08:27:59"
+          },
+          {
+            "id": "3610",
+            "source_id": "4574",
+            "object_type": "pdb_medicine",
+            "object_id": "4569",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Duke2008 pp13–15",
+            "claim_summary": "Documented folk uses, not proved therapies\n\nEthnomedicinal traditions and caveats\nRiferimento bibliografico: Duke2008 pp13–15",
+            "checked_at": "2026-11-29 08:27:59"
+          },
+          {
+            "id": "3611",
+            "source_id": "4576",
+            "object_type": "pdb_medicine",
+            "object_id": "4569",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abu Dhabi DOH",
+            "claim_summary": "UAE phytochemistry and uses\n\nUAE phytochemistry and ethnomedicine\nRiferimento bibliografico: Abu Dhabi DOH",
+            "checked_at": "2026-11-29 08:27:59"
+          },
+          {
+            "id": "3612",
+            "source_id": "4577",
+            "object_type": "pdb_medicine",
+            "object_id": "4569",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Shemesh2021",
+            "claim_summary": "Taranjebin in historical botanical and exegetical debate\n\nTaranjebin historical review\nRiferimento bibliografico: Shemesh2021",
+            "checked_at": "2026-11-29 08:27:59"
+          },
+          {
+            "id": "3613",
+            "source_id": "4579",
+            "object_type": "pdb_medicine",
+            "object_id": "4569",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Review2017 PMID28446826",
+            "claim_summary": "Mechanisms and safety limitations\n\nExperimental studies and clinical limits\nRiferimento bibliografico: Review2017 PMID28446826",
+            "checked_at": "2026-11-29 08:27:59"
+          },
+          {
+            "id": "3614",
+            "source_id": "4580",
+            "object_type": "pdb_medicine",
+            "object_id": "4569",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Mannas Review2023",
+            "claim_summary": "Insect-plant manna products\n\nSweet secretion source and insect interactions\nRiferimento bibliografico: Mannas Review2023\nRiferimento bibliografico: Review2023",
+            "checked_at": "2026-11-29 08:27:59"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 4606,
+      "patch": {
+        "pdb_evidence_level": "insufficient",
+        "pdb_evidence_summary": "Revisione 2022 PMID35983491 studi farmacologici su shallot di varia definizione; studio 2022 PMID36009266 su 34 accessioni coltivate; studio 2014 PMID24840922 su lavorazioni. Kew distingue taxon selvatico e sinonimie agronomiche. Non confondere con dati clinici di Allium sativum. Le fonti #4607/#4612 distinguono il taxon spontaneo A. ascalonicum L. dagli scalogni orticoli del gruppo Aggregatum e da altri ibridi. Gli studi #4614–4616 su materiali coltivati non dimostrano attività farmacologica o efficacia clinica per il taxon spontaneo. Non trasferire indicazioni dell'aglio o della cipolla; insufficienza specie-specifica, non giudizio sugli scalogni coltivati."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 4606,
+        "type": "pdb_medicine",
+        "title": "Allium ascalonicum — Scalogni coltivati, usi e limiti delle prove",
+        "body_text": "Perché distinguere pianta spontanea e scalogno coltivatoIl nome Allium ascalonicum L. in Kew si applica a un geofita spontaneo del Mediterraneo orientale, caratterizzato da fiori azzurri. Gli studi alimentari e farmacologici che parlano di «shallot» esaminano prevalentemente piante coltivate riconducibili a Allium cepa Aggregatum Group o ad altri ibridi. La distinzione del materiale di partenza è indispensabile prima di attribuire principi attivi e risultati sperimentali.\nLa tradizione alimentare dello scalognoLo scalogno orticolo è utilizzato come aromatizzante in numerose cucine, per il gusto più delicato o diverso rispetto a certe cipolle. I bulbi delle cultivar Aggregatum hanno spesso più gemme laterali e si moltiplicano in gruppi, ma questo carattere non definisce la specie botanica spontanea a fiori azzurri descritta da Kew. L'uso alimentare documentato non rende automaticamente commestibile ogni specie selvatica di Allium.\nLa proposta biblica non dimostra una curaMoldenke (1952, p.32) riporta la proposta di John Smith di identificare l'ebraico šûmîm di Numeri 11:5 con lo scalogno invece che con l'aglio Allium sativum. La stessa pagina riporta la cautela di Stearn sulla coltivazione degli scalogni. Il versetto descrive cibi ricordati dall'Egitto e non prescrive preparazioni medicinali né identifica una specie spontanea accettata in Kew.\nNomenclatura nei lavori scientificiUna revisione del 2022 usa insieme «Allium ascalonicum», «Allium cepa var. aggregatum» e «shallot». Prima di trasferire una proprietà farmacologica occorre stabilire se lo studio riguarda il gruppo orticolo, un ibrido, un singolo cultivar o un esemplare autentico della specie spontanea. La concordanza grafica dei nomi non dimostra l'identità biologica del campione.\nComposti solforati e aromaNei bulbi degli scalogni coltivati, come in quelli di altre cipolle, sono presenti precursori solforati, fra cui derivati S-alchenil-cisteina-solfossido. Il danneggiamento dei tessuti avvia reazioni enzimatiche che contribuiscono al profumo pungente. Quantità e profili variano per varietà e trattamento; un dato su A. cepa Aggregatum non deve essere attribuito senza verifica al geofita selvatico A. ascalonicum L.\nFlavonoidi e polifenoliStudi del 2022 hanno individuato in accessioni coltivate quercetina, derivati glicosidici, isoramnetina e altri composti fenolici. La ricerca su 34 accessioni di differenti scalogni mostra differenze fra genotipi e annate. Si tratta di caratterizzazione chimica di materiali definiti, non della prova di un'efficacia clinica né di una composizione universale.\nAltri ibridi commercializzati come scalogniNon tutti i bulbi denominati scalogni appartengono allo stesso gruppo: fra gli esempi analizzati in letteratura figurano Allium × cornutum e A. × proliferum, oltre a A. cepa Aggregatum. Questo rende pericoloso generalizzare il contenuto di un composto o le proprietà salutistiche sulla base del solo nome di mercato.\nStudi farmacologici: natura delle proveLa revisione sistematica «Therapeutic Uses and Pharmacological Properties of Shallot» (2022, PMID35983491) sintetizza prove su preparati e frazioni di scalogno in modelli di laboratorio e altri studi di qualità eterogenea. Attività antiossidanti, antinfiammatorie o antimicrobiche in vitro non si traducono automaticamente in terapie validate nell'uomo. Identità tassonomica, modalità di estrazione, dose e sicurezza richiedono verifica separata.\nLavorazioni alimentari e stabilità dei compostiFrantumazione, cottura, conservazione e lavorazione modificano la composizione delle sostanze organosolforate degli scalogni coltivati. Ricerche sui prodotti del gruppo Aggregatum mostrano che i trattamenti termici possono alterarne il contenuto. La composizione di un bulbo crudo non equivale a quella di una tintura, di un olio essenziale concentrato o di un estratto di laboratorio.\nSicurezza, allergie e assenza di dati specie-specificiLo scalogno alimentare è un ortaggio comunemente consumato, ma allergie e intolleranze ai componenti degli Allium sono possibili. Per estratti concentrati e per il taxon selvatico a fiori azzurri mancano prove cliniche specifiche che stabiliscano dosi e sicurezza. Non è corretto dedurre innocuità dalla sola somiglianza botanica con la cipolla coltivata.\nNon trasferire le monografie dell'aglioStudi, indicazioni regolatorie e valutazioni di sicurezza sull'Allium sativum si riferiscono all'aglio e ai suoi preparati, non all'insieme delle specie spontanee chiamate ascalonicum. Anche il fatto che due piante appartengano alla stessa famiglia non autorizza a usare gli stessi dosaggi o a promuovere le stesse indicazioni terapeutiche.\nConclusionePer Allium ascalonicum L. spontaneo le evidenze farmaceutiche specifiche restano insufficienti. Le proprietà osservate nello scalogno coltivato devono rimanere attribuite ai campioni e ai taxa effettivamente studiati. Il confronto con Numeri 11:5 riguarda la storia delle identificazioni botaniche e non dimostra un rimedio biblico. Non vengono suggerite preparazioni mediche o dosaggi.\nConfronti nell'AtlanteLa scheda botanica di Allium ascalonicum distingue il geofita spontaneo dalle forme orticole. Il passo di Numeri 11:5–6 e le schede della cipolla e dell'aglio consentono di verificare il confronto filologico.\nBibliografiaKew POWO, Allium ascalonicum L., IPNI30185627-2; distinto dalla sinonimia di A. cepa e dal gruppo orticolo.EPPO Global Database, Allium cepa, Aggregatum Group.H.N. e A.L. Moldenke (1952), Plants of the Bible, p.32, proposta storica dello scalogno.«Therapeutic Uses and Pharmacological Properties of Shallot (Allium ascalonicum): A Systematic Review» (2022), PMID35983491.«The Phytochemical and Nutritional Composition of Shallot Species ... Is Genetically and Environmentally Dependent» (2022), PMID36009266.«Effect of processing conditions on the organosulfides of shallot (Allium cepa L. Aggregatum group)», studio del 2014, PMID24840922.",
+        "body_html_base64": "PGgyPlBlcmNow6kgZGlzdGluZ3VlcmUgcGlhbnRhIHNwb250YW5lYSBlIHNjYWxvZ25vIGNvbHRpdmF0bzwvaDI+PHA+SWwgbm9tZSA8ZW0+QWxsaXVtIGFzY2Fsb25pY3VtPC9lbT4gTC4gaW4gS2V3IHNpIGFwcGxpY2EgYSB1biBnZW9maXRhIHNwb250YW5lbyBkZWwgTWVkaXRlcnJhbmVvIG9yaWVudGFsZSwgY2FyYXR0ZXJpenphdG8gZGEgZmlvcmkgYXp6dXJyaS4gR2xpIHN0dWRpIGFsaW1lbnRhcmkgZSBmYXJtYWNvbG9naWNpIGNoZSBwYXJsYW5vIGRpIMKrc2hhbGxvdMK7IGVzYW1pbmFubyBwcmV2YWxlbnRlbWVudGUgcGlhbnRlIGNvbHRpdmF0ZSByaWNvbmR1Y2liaWxpIGEgPGVtPkFsbGl1bSBjZXBhPC9lbT4gQWdncmVnYXR1bSBHcm91cCBvIGFkIGFsdHJpIGlicmlkaS4gTGEgZGlzdGluemlvbmUgZGVsIG1hdGVyaWFsZSBkaSBwYXJ0ZW56YSDDqCBpbmRpc3BlbnNhYmlsZSBwcmltYSBkaSBhdHRyaWJ1aXJlIHByaW5jaXBpIGF0dGl2aSBlIHJpc3VsdGF0aSBzcGVyaW1lbnRhbGkuPC9wPgo8aDI+TGEgdHJhZGl6aW9uZSBhbGltZW50YXJlIGRlbGxvIHNjYWxvZ25vPC9oMj48cD5MbyBzY2Fsb2dubyBvcnRpY29sbyDDqCB1dGlsaXp6YXRvIGNvbWUgYXJvbWF0aXp6YW50ZSBpbiBudW1lcm9zZSBjdWNpbmUsIHBlciBpbCBndXN0byBwacO5IGRlbGljYXRvIG8gZGl2ZXJzbyByaXNwZXR0byBhIGNlcnRlIGNpcG9sbGUuIEkgYnVsYmkgZGVsbGUgY3VsdGl2YXIgQWdncmVnYXR1bSBoYW5ubyBzcGVzc28gcGnDuSBnZW1tZSBsYXRlcmFsaSBlIHNpIG1vbHRpcGxpY2FubyBpbiBncnVwcGksIG1hIHF1ZXN0byBjYXJhdHRlcmUgbm9uIGRlZmluaXNjZSBsYSBzcGVjaWUgYm90YW5pY2Egc3BvbnRhbmVhIGEgZmlvcmkgYXp6dXJyaSBkZXNjcml0dGEgZGEgS2V3LiBMJ3VzbyBhbGltZW50YXJlIGRvY3VtZW50YXRvIG5vbiByZW5kZSBhdXRvbWF0aWNhbWVudGUgY29tbWVzdGliaWxlIG9nbmkgc3BlY2llIHNlbHZhdGljYSBkaSA8ZW0+QWxsaXVtPC9lbT4uPC9wPgo8aDI+TGEgcHJvcG9zdGEgYmlibGljYSBub24gZGltb3N0cmEgdW5hIGN1cmE8L2gyPjxwPk1vbGRlbmtlICgxOTUyLCBwLjMyKSByaXBvcnRhIGxhIHByb3Bvc3RhIGRpIEpvaG4gU21pdGggZGkgaWRlbnRpZmljYXJlIGwnZWJyYWljbyA8ZW0+xaHDu23Drm08L2VtPiBkaSBOdW1lcmkgMTE6NSBjb24gbG8gc2NhbG9nbm8gaW52ZWNlIGNoZSBjb24gbCdhZ2xpbyA8ZW0+QWxsaXVtIHNhdGl2dW08L2VtPi4gTGEgc3Rlc3NhIHBhZ2luYSByaXBvcnRhIGxhIGNhdXRlbGEgZGkgU3RlYXJuIHN1bGxhIGNvbHRpdmF6aW9uZSBkZWdsaSBzY2Fsb2duaS4gSWwgdmVyc2V0dG8gZGVzY3JpdmUgY2liaSByaWNvcmRhdGkgZGFsbCdFZ2l0dG8gZSA8c3Ryb25nPm5vbiBwcmVzY3JpdmUgcHJlcGFyYXppb25pIG1lZGljaW5hbGk8L3N0cm9uZz4gbsOpIGlkZW50aWZpY2EgdW5hIHNwZWNpZSBzcG9udGFuZWEgYWNjZXR0YXRhIGluIEtldy48L3A+CjxoMj5Ob21lbmNsYXR1cmEgbmVpIGxhdm9yaSBzY2llbnRpZmljaTwvaDI+PHA+VW5hIHJldmlzaW9uZSBkZWwgMjAyMiB1c2EgaW5zaWVtZSDCqzxlbT5BbGxpdW0gYXNjYWxvbmljdW08L2VtPsK7LCDCqzxlbT5BbGxpdW0gY2VwYTwvZW0+IHZhci4gPGVtPmFnZ3JlZ2F0dW08L2VtPsK7IGUgwqtzaGFsbG90wrsuIFByaW1hIGRpIHRyYXNmZXJpcmUgdW5hIHByb3ByaWV0w6AgZmFybWFjb2xvZ2ljYSBvY2NvcnJlIHN0YWJpbGlyZSBzZSBsbyBzdHVkaW8gcmlndWFyZGEgaWwgZ3J1cHBvIG9ydGljb2xvLCB1biBpYnJpZG8sIHVuIHNpbmdvbG8gY3VsdGl2YXIgbyB1biBlc2VtcGxhcmUgYXV0ZW50aWNvIGRlbGxhIHNwZWNpZSBzcG9udGFuZWEuIExhIGNvbmNvcmRhbnphIGdyYWZpY2EgZGVpIG5vbWkgbm9uIGRpbW9zdHJhIGwnaWRlbnRpdMOgIGJpb2xvZ2ljYSBkZWwgY2FtcGlvbmUuPC9wPgo8aDI+Q29tcG9zdGkgc29sZm9yYXRpIGUgYXJvbWE8L2gyPjxwPk5laSBidWxiaSBkZWdsaSBzY2Fsb2duaSBjb2x0aXZhdGksIGNvbWUgaW4gcXVlbGxpIGRpIGFsdHJlIGNpcG9sbGUsIHNvbm8gcHJlc2VudGkgcHJlY3Vyc29yaSBzb2xmb3JhdGksIGZyYSBjdWkgZGVyaXZhdGkgUy1hbGNoZW5pbC1jaXN0ZWluYS1zb2xmb3NzaWRvLiBJbCBkYW5uZWdnaWFtZW50byBkZWkgdGVzc3V0aSBhdnZpYSByZWF6aW9uaSBlbnppbWF0aWNoZSBjaGUgY29udHJpYnVpc2Nvbm8gYWwgcHJvZnVtbyBwdW5nZW50ZS4gUXVhbnRpdMOgIGUgcHJvZmlsaSB2YXJpYW5vIHBlciB2YXJpZXTDoCBlIHRyYXR0YW1lbnRvOyB1biBkYXRvIHN1IDxlbT5BLiBjZXBhPC9lbT4gQWdncmVnYXR1bSBub24gZGV2ZSBlc3NlcmUgYXR0cmlidWl0byBzZW56YSB2ZXJpZmljYSBhbCBnZW9maXRhIHNlbHZhdGljbyA8ZW0+QS4gYXNjYWxvbmljdW08L2VtPiBMLjwvcD4KPGgyPkZsYXZvbm9pZGkgZSBwb2xpZmVub2xpPC9oMj48cD5TdHVkaSBkZWwgMjAyMiBoYW5ubyBpbmRpdmlkdWF0byBpbiBhY2Nlc3Npb25pIGNvbHRpdmF0ZSBxdWVyY2V0aW5hLCBkZXJpdmF0aSBnbGljb3NpZGljaSwgaXNvcmFtbmV0aW5hIGUgYWx0cmkgY29tcG9zdGkgZmVub2xpY2kuIExhIHJpY2VyY2Egc3UgMzQgYWNjZXNzaW9uaSBkaSBkaWZmZXJlbnRpIHNjYWxvZ25pIG1vc3RyYSBkaWZmZXJlbnplIGZyYSBnZW5vdGlwaSBlIGFubmF0ZS4gU2kgdHJhdHRhIGRpIGNhcmF0dGVyaXp6YXppb25lIGNoaW1pY2EgZGkgbWF0ZXJpYWxpIGRlZmluaXRpLCBub24gZGVsbGEgcHJvdmEgZGkgdW4nZWZmaWNhY2lhIGNsaW5pY2EgbsOpIGRpIHVuYSBjb21wb3NpemlvbmUgdW5pdmVyc2FsZS48L3A+CjxoMj5BbHRyaSBpYnJpZGkgY29tbWVyY2lhbGl6emF0aSBjb21lIHNjYWxvZ25pPC9oMj48cD5Ob24gdHV0dGkgaSBidWxiaSBkZW5vbWluYXRpIHNjYWxvZ25pIGFwcGFydGVuZ29ubyBhbGxvIHN0ZXNzbyBncnVwcG86IGZyYSBnbGkgZXNlbXBpIGFuYWxpenphdGkgaW4gbGV0dGVyYXR1cmEgZmlndXJhbm8gPGVtPkFsbGl1bSDDlyBjb3JudXR1bTwvZW0+IGUgPGVtPkEuIMOXIHByb2xpZmVydW08L2VtPiwgb2x0cmUgYSA8ZW0+QS4gY2VwYTwvZW0+IEFnZ3JlZ2F0dW0uIFF1ZXN0byByZW5kZSBwZXJpY29sb3NvIGdlbmVyYWxpenphcmUgaWwgY29udGVudXRvIGRpIHVuIGNvbXBvc3RvIG8gbGUgcHJvcHJpZXTDoCBzYWx1dGlzdGljaGUgc3VsbGEgYmFzZSBkZWwgc29sbyBub21lIGRpIG1lcmNhdG8uPC9wPgo8aDI+U3R1ZGkgZmFybWFjb2xvZ2ljaTogbmF0dXJhIGRlbGxlIHByb3ZlPC9oMj48cD5MYSByZXZpc2lvbmUgc2lzdGVtYXRpY2EgwqtUaGVyYXBldXRpYyBVc2VzIGFuZCBQaGFybWFjb2xvZ2ljYWwgUHJvcGVydGllcyBvZiBTaGFsbG90wrsgKDIwMjIsIFBNSUQzNTk4MzQ5MSkgc2ludGV0aXp6YSBwcm92ZSBzdSBwcmVwYXJhdGkgZSBmcmF6aW9uaSBkaSBzY2Fsb2dubyBpbiBtb2RlbGxpIGRpIGxhYm9yYXRvcmlvIGUgYWx0cmkgc3R1ZGkgZGkgcXVhbGl0w6AgZXRlcm9nZW5lYS4gQXR0aXZpdMOgIGFudGlvc3NpZGFudGksIGFudGluZmlhbW1hdG9yaWUgbyBhbnRpbWljcm9iaWNoZSBpbiB2aXRybyBub24gc2kgdHJhZHVjb25vIGF1dG9tYXRpY2FtZW50ZSBpbiB0ZXJhcGllIHZhbGlkYXRlIG5lbGwndW9tby4gSWRlbnRpdMOgIHRhc3Nvbm9taWNhLCBtb2RhbGl0w6AgZGkgZXN0cmF6aW9uZSwgZG9zZSBlIHNpY3VyZXp6YSByaWNoaWVkb25vIHZlcmlmaWNhIHNlcGFyYXRhLjwvcD4KPGgyPkxhdm9yYXppb25pIGFsaW1lbnRhcmkgZSBzdGFiaWxpdMOgIGRlaSBjb21wb3N0aTwvaDI+PHA+RnJhbnR1bWF6aW9uZSwgY290dHVyYSwgY29uc2VydmF6aW9uZSBlIGxhdm9yYXppb25lIG1vZGlmaWNhbm8gbGEgY29tcG9zaXppb25lIGRlbGxlIHNvc3RhbnplIG9yZ2Fub3NvbGZvcmF0ZSBkZWdsaSBzY2Fsb2duaSBjb2x0aXZhdGkuIFJpY2VyY2hlIHN1aSBwcm9kb3R0aSBkZWwgZ3J1cHBvIEFnZ3JlZ2F0dW0gbW9zdHJhbm8gY2hlIGkgdHJhdHRhbWVudGkgdGVybWljaSBwb3Nzb25vIGFsdGVyYXJuZSBpbCBjb250ZW51dG8uIExhIGNvbXBvc2l6aW9uZSBkaSB1biBidWxibyBjcnVkbyBub24gZXF1aXZhbGUgYSBxdWVsbGEgZGkgdW5hIHRpbnR1cmEsIGRpIHVuIG9saW8gZXNzZW56aWFsZSBjb25jZW50cmF0byBvIGRpIHVuIGVzdHJhdHRvIGRpIGxhYm9yYXRvcmlvLjwvcD4KPGgyPlNpY3VyZXp6YSwgYWxsZXJnaWUgZSBhc3NlbnphIGRpIGRhdGkgc3BlY2llLXNwZWNpZmljaTwvaDI+PHA+TG8gc2NhbG9nbm8gYWxpbWVudGFyZSDDqCB1biBvcnRhZ2dpbyBjb211bmVtZW50ZSBjb25zdW1hdG8sIG1hIGFsbGVyZ2llIGUgaW50b2xsZXJhbnplIGFpIGNvbXBvbmVudGkgZGVnbGkgPGVtPkFsbGl1bTwvZW0+IHNvbm8gcG9zc2liaWxpLiBQZXIgZXN0cmF0dGkgY29uY2VudHJhdGkgZSBwZXIgaWwgdGF4b24gc2VsdmF0aWNvIGEgZmlvcmkgYXp6dXJyaSBtYW5jYW5vIHByb3ZlIGNsaW5pY2hlIHNwZWNpZmljaGUgY2hlIHN0YWJpbGlzY2FubyBkb3NpIGUgc2ljdXJlenphLiBOb24gw6ggY29ycmV0dG8gZGVkdXJyZSBpbm5vY3VpdMOgIGRhbGxhIHNvbGEgc29taWdsaWFuemEgYm90YW5pY2EgY29uIGxhIGNpcG9sbGEgY29sdGl2YXRhLjwvcD4KPGgyPk5vbiB0cmFzZmVyaXJlIGxlIG1vbm9ncmFmaWUgZGVsbCdhZ2xpbzwvaDI+PHA+U3R1ZGksIGluZGljYXppb25pIHJlZ29sYXRvcmllIGUgdmFsdXRhemlvbmkgZGkgc2ljdXJlenphIHN1bGwnPGVtPkFsbGl1bSBzYXRpdnVtPC9lbT4gc2kgcmlmZXJpc2Nvbm8gYWxsJ2FnbGlvIGUgYWkgc3VvaSBwcmVwYXJhdGksIG5vbiBhbGwnaW5zaWVtZSBkZWxsZSBzcGVjaWUgc3BvbnRhbmVlIGNoaWFtYXRlIDxlbT5hc2NhbG9uaWN1bTwvZW0+LiBBbmNoZSBpbCBmYXR0byBjaGUgZHVlIHBpYW50ZSBhcHBhcnRlbmdhbm8gYWxsYSBzdGVzc2EgZmFtaWdsaWEgbm9uIGF1dG9yaXp6YSBhIHVzYXJlIGdsaSBzdGVzc2kgZG9zYWdnaSBvIGEgcHJvbXVvdmVyZSBsZSBzdGVzc2UgaW5kaWNhemlvbmkgdGVyYXBldXRpY2hlLjwvcD4KPGgyPkNvbmNsdXNpb25lPC9oMj48cD5QZXIgPGVtPkFsbGl1bSBhc2NhbG9uaWN1bTwvZW0+IEwuIHNwb250YW5lbyBsZSBldmlkZW56ZSBmYXJtYWNldXRpY2hlIHNwZWNpZmljaGUgcmVzdGFubyBpbnN1ZmZpY2llbnRpLiBMZSBwcm9wcmlldMOgIG9zc2VydmF0ZSBuZWxsbyBzY2Fsb2dubyBjb2x0aXZhdG8gZGV2b25vIHJpbWFuZXJlIGF0dHJpYnVpdGUgYWkgY2FtcGlvbmkgZSBhaSB0YXhhIGVmZmV0dGl2YW1lbnRlIHN0dWRpYXRpLiBJbCBjb25mcm9udG8gY29uIE51bWVyaSAxMTo1IHJpZ3VhcmRhIGxhIHN0b3JpYSBkZWxsZSBpZGVudGlmaWNhemlvbmkgYm90YW5pY2hlIGUgbm9uIGRpbW9zdHJhIHVuIHJpbWVkaW8gYmlibGljby4gTm9uIHZlbmdvbm8gc3VnZ2VyaXRlIHByZXBhcmF6aW9uaSBtZWRpY2hlIG8gZG9zYWdnaS48L3A+CjxoMj5Db25mcm9udGkgbmVsbCdBdGxhbnRlPC9oMj48cD5MYSA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL3BpYW50ZS9hbGxpdW0tYXNjYWxvbmljdW0tc3BlY2llLXNwb250YW5lYS1zY2Fsb2duby1udW1lcmktMTEtNS8iPnNjaGVkYSBib3RhbmljYSBkaSA8ZW0+QWxsaXVtIGFzY2Fsb25pY3VtPC9lbT48L2E+IGRpc3Rpbmd1ZSBpbCBnZW9maXRhIHNwb250YW5lbyBkYWxsZSBmb3JtZSBvcnRpY29sZS4gSWwgcGFzc28gZGkgPGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9jaXRhemlvbmkvbnVtZXJpLTExLTUtNi1jaXBvbGxlLWFnbGlvLXBvcnJpLyI+TnVtZXJpIDExOjXigJM2PC9hPiBlIGxlIHNjaGVkZSBkZWxsYSA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL3BpYW50ZS9jaXBvbGxhLWFsbGl1bS1jZXBhLyI+Y2lwb2xsYTwvYT4gZSBkZWxsJzxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvcGlhbnRlL2FnbGlvLWFsbGl1bS1zYXRpdnVtLyI+YWdsaW88L2E+IGNvbnNlbnRvbm8gZGkgdmVyaWZpY2FyZSBpbCBjb25mcm9udG8gZmlsb2xvZ2ljby48L3A+CjxoMj5CaWJsaW9ncmFmaWE8L2gyPjx1bD48bGk+S2V3IFBPV08sIDxlbT5BbGxpdW0gYXNjYWxvbmljdW08L2VtPiBMLiwgSVBOSTMwMTg1NjI3LTI7IGRpc3RpbnRvIGRhbGxhIHNpbm9uaW1pYSBkaSA8ZW0+QS4gY2VwYTwvZW0+IGUgZGFsIGdydXBwbyBvcnRpY29sby48L2xpPjxsaT5FUFBPIEdsb2JhbCBEYXRhYmFzZSwgPGVtPkFsbGl1bSBjZXBhPC9lbT4sIEFnZ3JlZ2F0dW0gR3JvdXAuPC9saT48bGk+SC5OLiBlIEEuTC4gTW9sZGVua2UgKDE5NTIpLCA8ZW0+UGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+LCBwLjMyLCBwcm9wb3N0YSBzdG9yaWNhIGRlbGxvIHNjYWxvZ25vLjwvbGk+PGxpPsKrVGhlcmFwZXV0aWMgVXNlcyBhbmQgUGhhcm1hY29sb2dpY2FsIFByb3BlcnRpZXMgb2YgU2hhbGxvdCAoQWxsaXVtIGFzY2Fsb25pY3VtKTogQSBTeXN0ZW1hdGljIFJldmlld8K7ICgyMDIyKSwgUE1JRDM1OTgzNDkxLjwvbGk+PGxpPsKrVGhlIFBoeXRvY2hlbWljYWwgYW5kIE51dHJpdGlvbmFsIENvbXBvc2l0aW9uIG9mIFNoYWxsb3QgU3BlY2llcyAuLi4gSXMgR2VuZXRpY2FsbHkgYW5kIEVudmlyb25tZW50YWxseSBEZXBlbmRlbnTCuyAoMjAyMiksIFBNSUQzNjAwOTI2Ni48L2xpPjxsaT7Cq0VmZmVjdCBvZiBwcm9jZXNzaW5nIGNvbmRpdGlvbnMgb24gdGhlIG9yZ2Fub3N1bGZpZGVzIG9mIHNoYWxsb3QgKEFsbGl1bSBjZXBhIEwuIEFnZ3JlZ2F0dW0gZ3JvdXApwrssIHN0dWRpbyBkZWwgMjAxNCwgUE1JRDI0ODQwOTIyLjwvbGk+PC91bD4=",
+        "excerpt_text": "Confronto critico fra Allium ascalonicum L. spontaneo e scalogni coltivati: alimentazione, fitochimica, studi farmacologici e limiti d'identificazione.",
+        "status": "publish",
+        "modified_gmt": "2026-11-24 05:11:29",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/allium-ascalonicum-scalogno-nomi-usi-e-evidenze/",
+        "meta": {
+          "pdb_plant_id": "4605",
+          "pdb_part": "Il taxon spontaneo Allium ascalonicum L. non è sufficientemente caratterizzato in studi clinici; la letteratura sugli usi culinari e sulla fitochimica riguarda in prevalenza bulbi di Allium cepa Aggregatum Group o ibridi coltivati.",
+          "pdb_tradition": "Moldenke 1952 p32: identificazione storica controversa dello scalogno in Numeri11:5; usi gastronomici extra-biblici di cultivar Aggregatum.",
+          "pdb_preparation_historical": "Bulbi di scalogni coltivati come ingredienti alimentari; nessuna preparazione medica dimostrata per l'Allium ascalonicum L. spontaneo.",
+          "pdb_historical_claim": "Proposte storiche di scalogno come alimento di Numeri11:5, non indicazioni terapeutiche bibliche.",
+          "pdb_reported_activity": "Composti solforati, flavonoidi e attività precliniche descritte soprattutto per scalogni coltivati Allium cepa Aggregatum e altri ibridi; non trasferibili al taxon selvatico senza voucher.",
+          "pdb_reported_indication": "Nessuna indicazione clinica specie-specifica validata per Allium ascalonicum L. spontaneo.",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "insufficient",
+          "pdb_evidence_summary": "Revisione 2022 PMID35983491 studi farmacologici su shallot di varia definizione; studio 2022 PMID36009266 su 34 accessioni coltivate; studio 2014 PMID24840922 su lavorazioni. Kew distingue taxon selvatico e sinonimie agronomiche. Non confondere con dati clinici di Allium sativum. Le fonti #4607/#4612 distinguono il taxon spontaneo A. ascalonicum L. dagli scalogni orticoli del gruppo Aggregatum e da altri ibridi. Gli studi #4614–4616 su materiali coltivati non dimostrano attività farmacologica o efficacia clinica per il taxon spontaneo. Non trasferire indicazioni dell'aglio o della cipolla; insufficienza specie-specifica, non giudizio sugli scalogni coltivati.",
+          "pdb_compounds": "Precursori organosolforati, quercetina e isoramnetina glicosidiche riportati per taxa coltivati, senza dimostrazione di identico profilo nella specie spontanea.",
+          "pdb_side_effects": "Possibili sensibilità agli Allium; dati di sicurezza per il taxon selvatico e per estratti concentrati non determinati.",
+          "pdb_contraindications": "Non utilizzare il taxon selvatico o estratti concentrati come trattamento senza adeguata identificazione botanica e valutazione clinica.",
+          "pdb_interactions": "Non stabilite interazioni cliniche specie-specifiche attendibili per Allium ascalonicum L. spontaneo.",
+          "pdb_last_science_review": "2026-11-24",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 5,
+        "items": [
+          {
+            "id": "3655",
+            "source_id": "4607",
+            "object_type": "pdb_medicine",
+            "object_id": "4606",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO IPNI30185627-2",
+            "claim_summary": "Identità del taxon spontaneo diversa da shallot coltivati",
+            "checked_at": "2026-11-24 06:12:47"
+          },
+          {
+            "id": "3656",
+            "source_id": "4612",
+            "object_type": "pdb_medicine",
+            "object_id": "4606",
+            "page_start": "",
+            "page_end": "",
+            "locator": "EPPO ALLCE",
+            "claim_summary": "Scalogni orticoli nel gruppo Allium cepa Aggregatum",
+            "checked_at": "2026-11-24 06:12:49"
+          },
+          {
+            "id": "3657",
+            "source_id": "4614",
+            "object_type": "pdb_medicine",
+            "object_id": "4606",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID35983491",
+            "claim_summary": "Revisione delle prove sperimentali su shallot e ambiguità dei nomi",
+            "checked_at": "2026-11-24 06:12:50"
+          },
+          {
+            "id": "3658",
+            "source_id": "4615",
+            "object_type": "pdb_medicine",
+            "object_id": "4606",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID36009266",
+            "claim_summary": "Composizione di diverse accessioni di scalogni coltivati",
+            "checked_at": "2026-11-24 06:12:53"
+          },
+          {
+            "id": "3659",
+            "source_id": "4616",
+            "object_type": "pdb_medicine",
+            "object_id": "4606",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID24840922",
+            "claim_summary": "Trattamento termico e organosolfuri su gruppo Aggregatum",
+            "checked_at": "2026-11-24 06:12:54"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 4702,
+      "patch": {
+        "pdb_evidence_level": "laboratory",
+        "pdb_evidence_summary": "Duke 2008 pp35–36; Zohary 1982 p147; Amtaghri et al 2025 PMID38258787. Nessuna dose sicura stabilita. Gli studi #9350/#9351 documentano saponine isolate, saggi cellulari PPAR e analisi di frazioni alcaloidiche. L'identificazione specifica dell'anabasina resta da confermare; integrali non collazionati. Lo studio murino #9349 riguarda tossicità, con segnali epatici e renali malgrado assenza di mortalità, non efficacia terapeutica. La rassegna di genere #4690 non consente una graduazione superiore senza delimitare materiale ed esiti dei singoli studi. Nessuna sicurezza clinica stabilita."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 4702,
+        "type": "pdb_medicine",
+        "title": "Anabasis articulata — Usi tradizionali, saponine e sicurezza",
+        "body_text": "Pianta e contesto d’uso\nAnabasis articulata (Forssk.) Moq. è un arbusto alofilo della famiglia Amaranthaceae, comune in varie zone desertiche del Nord Africa e del Vicino Oriente. Le tradizioni attribuite alla pianta devono essere valutate distinguendo testimonianza etnografica, analisi fitochimica e prova clinica; le tre categorie non sono equivalenti.\nGli usi libanesi registrati da Duke\nJames A. Duke, Duke’s Handbook of Medicinal Plants of the Bible (2008), pp. 35–36, riporta impieghi popolari su piaghe o verruche e menziona applicazioni locali praticate dai pastori su animali. Le descrizioni hanno valore storico-etnobotanico, ma non dimostrano la sicurezza di preparati crudi né la loro efficacia medica. Non rappresentano prescrizioni presenti nei testi biblici.\nSaponine e uso detergente\nDuke descrive un uso dei fusti come detergente in relazione alla presenza di saponine. Il fatto che un materiale vegetale produca schiuma o sia impiegato per lavare non significa che sia sicuro sulle mucose, sulle ferite o per uso interno. La composizione delle frazioni può variare con raccolta e preparazione.\nAnabasina: distinguerne la prova dall’ipotesi\nZohary ricorda la presenza di anabasina in alcune specie del genere Anabasis. Duke precisa di non aver trovato all’epoca una dimostrazione analitica specifica per A. articulata, pur formulando una possibile ipotesi sulla sua presenza. Non è rigoroso presentare questa supposizione come dato certo o attribuire a una singola specie tutto il profilo chimico del genere.\nRicerche sperimentali recenti\nAmtaghri, Slaoui ed Eddouks (2025) esaminano studi di fitochimica e di attività biologica del genere, compresi esperimenti su A. articulata. Sono riportati dati preclinici relativi ad attività antibatteriche, antiossidanti, antinfiammatorie, citotossiche e sul metabolismo glucidico. Si tratta di risultati ottenuti con preparazioni e modelli specifici, non di prove di beneficio terapeutico nell’uomo.\nSicurezza, dose e controindicazioni\nLe fonti non stabiliscono una dose terapeutica sicura, protocolli clinici validati né un quadro affidabile di interazioni e controindicazioni per l’uso umano. La possibile presenza di metaboliti biologicamente attivi richiede particolare prudenza. Non è opportuno ingerire estratti, usare ceneri o applicare preparazioni vegetali non controllate su lesioni cutanee.\nLa «manna» come nome di essudato\nDuke cita un prodotto gommoso dei fusti chiamato «manna» in alcune tradizioni. Non vi è motivo di identificarlo con la manna del racconto dell’Esodo senza un riscontro specifico; il termine è stato applicato a sostanze vegetali e animali di origini differenti. Non si può dedurre sicurezza alimentare dalla semplice denominazione.\nPassi biblici e limiti storici\nIn Genesi 46:16 Shuni è un nome proprio. Zohary accosta questa forma, e Hagarmi di 1 Cronache 4:19, a nomi locali di Anabasis. L’analogia, anche se di interesse filologico, non costituisce una menzione di rimedi vegetali né una prescrizione sanitaria nel testo sacro.\nBibliografia\nJames A. Duke, Handbook of Medicinal Plants of the Bible (2008), pp. 35–36.Michael Zohary, Plants of the Bible (1982), p. 147.Amtaghri, Slaoui, Eddouks (2025), revisione farmacologica del genere Anabasis, PMID 38258787.\nSaponine e alcaloidi: evidenze specificheSalah El Dine et al. (2019, DOI 10.1055/a-0762-0885) documentano l'isolamento di saponine triterpeniche dalle parti aeree di Anabasis articulata e saggi cellulari sui recettori PPAR. Non si tratta di prove cliniche di efficacia sul diabete. Belyagoubi-Benhammou et al. (2019, DOI 10.1007/s00044-019-02332-6) descrivono un profilo GC/MS di frazioni alcaloidiche dei fusti e saggi in vitro. L'abstract non consente di verificare le singole identificazioni analitiche o l'uso di standard autentici: la presenza specifica di anabasina resta da confermare, senza trasferire alla specie i dati di altri taxa del genere. Gli integrali dei due lavori non sono stati collazionati.Tossicologia acuta: lettura criticaMakhlouf et al. (2024, DOI 10.2298/ABS240122011M, pp. 164, 166–167, figure 4–5) hanno studiato un estratto acquoso di foglie e fiori in piccoli gruppi di topi maschi, con esposizione singola e osservazione di 14 giorni. Il voucher SNV 0045–2020 è dichiarato dagli autori. Sebbene non sia stata osservata mortalità, al livello di esposizione maggiore sono stati riportati aumenti del peso relativo di fegato e reni e congestioni vascolari dei due organi. Le conclusioni generali di sicurezza nell'abstract devono essere interpretate alla luce di tali risultati: lo studio non stabilisce sicurezza cronica o clinica umana, una soglia di sicurezza orale o una posologia. Non si raccomanda ingestione o automedicazione. Dati grezzi e voucher non sono stati verificati indipendentemente.La rassegna di Amtaghri, Slaoui ed Eddouks (2025, DOI, pubblicazione anticipata 2024) inquadra gli studi del genere senza autorizzare il trasferimento di proprietà farmacologiche fra specie. L'uso detergente, il pascolo e le denominazioni storiche non costituiscono prove di sicurezza alimentare o medicinale.",
+        "body_html_base64": "PGgyPlBpYW50YSBlIGNvbnRlc3RvIGTigJl1c288L2gyPgo8cD48ZW0+QW5hYmFzaXMgYXJ0aWN1bGF0YTwvZW0+IChGb3Jzc2suKSBNb3EuIMOoIHVuIGFyYnVzdG8gYWxvZmlsbyBkZWxsYSBmYW1pZ2xpYSBBbWFyYW50aGFjZWFlLCBjb211bmUgaW4gdmFyaWUgem9uZSBkZXNlcnRpY2hlIGRlbCBOb3JkIEFmcmljYSBlIGRlbCBWaWNpbm8gT3JpZW50ZS4gTGUgdHJhZGl6aW9uaSBhdHRyaWJ1aXRlIGFsbGEgcGlhbnRhIGRldm9ubyBlc3NlcmUgdmFsdXRhdGUgZGlzdGluZ3VlbmRvIHRlc3RpbW9uaWFuemEgZXRub2dyYWZpY2EsIGFuYWxpc2kgZml0b2NoaW1pY2EgZSBwcm92YSBjbGluaWNhOyBsZSB0cmUgY2F0ZWdvcmllIG5vbiBzb25vIGVxdWl2YWxlbnRpLjwvcD4KPGgyPkdsaSB1c2kgbGliYW5lc2kgcmVnaXN0cmF0aSBkYSBEdWtlPC9oMj4KPHA+SmFtZXMgQS4gRHVrZSwgPGVtPkR1a2XigJlzIEhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDIwMDgpLCBwcC4gMzXigJMzNiwgcmlwb3J0YSBpbXBpZWdoaSBwb3BvbGFyaSBzdSBwaWFnaGUgbyB2ZXJydWNoZSBlIG1lbnppb25hIGFwcGxpY2F6aW9uaSBsb2NhbGkgcHJhdGljYXRlIGRhaSBwYXN0b3JpIHN1IGFuaW1hbGkuIExlIGRlc2NyaXppb25pIGhhbm5vIHZhbG9yZSBzdG9yaWNvLWV0bm9ib3RhbmljbywgbWEgbm9uIGRpbW9zdHJhbm8gbGEgc2ljdXJlenphIGRpIHByZXBhcmF0aSBjcnVkaSBuw6kgbGEgbG9ybyBlZmZpY2FjaWEgbWVkaWNhLiBOb24gcmFwcHJlc2VudGFubyBwcmVzY3JpemlvbmkgcHJlc2VudGkgbmVpIHRlc3RpIGJpYmxpY2kuPC9wPgo8aDI+U2Fwb25pbmUgZSB1c28gZGV0ZXJnZW50ZTwvaDI+CjxwPkR1a2UgZGVzY3JpdmUgdW4gdXNvIGRlaSBmdXN0aSBjb21lIGRldGVyZ2VudGUgaW4gcmVsYXppb25lIGFsbGEgcHJlc2VuemEgZGkgc2Fwb25pbmUuIElsIGZhdHRvIGNoZSB1biBtYXRlcmlhbGUgdmVnZXRhbGUgcHJvZHVjYSBzY2hpdW1hIG8gc2lhIGltcGllZ2F0byBwZXIgbGF2YXJlIG5vbiBzaWduaWZpY2EgY2hlIHNpYSBzaWN1cm8gc3VsbGUgbXVjb3NlLCBzdWxsZSBmZXJpdGUgbyBwZXIgdXNvIGludGVybm8uIExhIGNvbXBvc2l6aW9uZSBkZWxsZSBmcmF6aW9uaSBwdcOyIHZhcmlhcmUgY29uIHJhY2NvbHRhIGUgcHJlcGFyYXppb25lLjwvcD4KPGgyPkFuYWJhc2luYTogZGlzdGluZ3Vlcm5lIGxhIHByb3ZhIGRhbGzigJlpcG90ZXNpPC9oMj4KPHA+Wm9oYXJ5IHJpY29yZGEgbGEgcHJlc2VuemEgZGkgYW5hYmFzaW5hIGluIGFsY3VuZSBzcGVjaWUgZGVsIGdlbmVyZSA8ZW0+QW5hYmFzaXM8L2VtPi4gRHVrZSBwcmVjaXNhIGRpIG5vbiBhdmVyIHRyb3ZhdG8gYWxs4oCZZXBvY2EgdW5hIGRpbW9zdHJhemlvbmUgYW5hbGl0aWNhIHNwZWNpZmljYSBwZXIgPGVtPkEuIGFydGljdWxhdGE8L2VtPiwgcHVyIGZvcm11bGFuZG8gdW5hIHBvc3NpYmlsZSBpcG90ZXNpIHN1bGxhIHN1YSBwcmVzZW56YS4gTm9uIMOoIHJpZ29yb3NvIHByZXNlbnRhcmUgcXVlc3RhIHN1cHBvc2l6aW9uZSBjb21lIGRhdG8gY2VydG8gbyBhdHRyaWJ1aXJlIGEgdW5hIHNpbmdvbGEgc3BlY2llIHR1dHRvIGlsIHByb2ZpbG8gY2hpbWljbyBkZWwgZ2VuZXJlLjwvcD4KPGgyPlJpY2VyY2hlIHNwZXJpbWVudGFsaSByZWNlbnRpPC9oMj4KPHA+QW10YWdocmksIFNsYW91aSBlZCBFZGRvdWtzICgyMDI1KSBlc2FtaW5hbm8gc3R1ZGkgZGkgZml0b2NoaW1pY2EgZSBkaSBhdHRpdml0w6AgYmlvbG9naWNhIGRlbCBnZW5lcmUsIGNvbXByZXNpIGVzcGVyaW1lbnRpIHN1IDxlbT5BLiBhcnRpY3VsYXRhPC9lbT4uIFNvbm8gcmlwb3J0YXRpIGRhdGkgcHJlY2xpbmljaSByZWxhdGl2aSBhZCBhdHRpdml0w6AgYW50aWJhdHRlcmljaGUsIGFudGlvc3NpZGFudGksIGFudGluZmlhbW1hdG9yaWUsIGNpdG90b3NzaWNoZSBlIHN1bCBtZXRhYm9saXNtbyBnbHVjaWRpY28uIFNpIHRyYXR0YSBkaSByaXN1bHRhdGkgb3R0ZW51dGkgY29uIHByZXBhcmF6aW9uaSBlIG1vZGVsbGkgc3BlY2lmaWNpLCBub24gZGkgcHJvdmUgZGkgYmVuZWZpY2lvIHRlcmFwZXV0aWNvIG5lbGzigJl1b21vLjwvcD4KPGgyPlNpY3VyZXp6YSwgZG9zZSBlIGNvbnRyb2luZGljYXppb25pPC9oMj4KPHA+TGUgZm9udGkgbm9uIHN0YWJpbGlzY29ubyB1bmEgZG9zZSB0ZXJhcGV1dGljYSBzaWN1cmEsIHByb3RvY29sbGkgY2xpbmljaSB2YWxpZGF0aSBuw6kgdW4gcXVhZHJvIGFmZmlkYWJpbGUgZGkgaW50ZXJhemlvbmkgZSBjb250cm9pbmRpY2F6aW9uaSBwZXIgbOKAmXVzbyB1bWFuby4gTGEgcG9zc2liaWxlIHByZXNlbnphIGRpIG1ldGFib2xpdGkgYmlvbG9naWNhbWVudGUgYXR0aXZpIHJpY2hpZWRlIHBhcnRpY29sYXJlIHBydWRlbnphLiBOb24gw6ggb3Bwb3J0dW5vIGluZ2VyaXJlIGVzdHJhdHRpLCB1c2FyZSBjZW5lcmkgbyBhcHBsaWNhcmUgcHJlcGFyYXppb25pIHZlZ2V0YWxpIG5vbiBjb250cm9sbGF0ZSBzdSBsZXNpb25pIGN1dGFuZWUuPC9wPgo8aDI+TGEgwqttYW5uYcK7IGNvbWUgbm9tZSBkaSBlc3N1ZGF0bzwvaDI+CjxwPkR1a2UgY2l0YSB1biBwcm9kb3R0byBnb21tb3NvIGRlaSBmdXN0aSBjaGlhbWF0byDCq21hbm5hwrsgaW4gYWxjdW5lIHRyYWRpemlvbmkuIE5vbiB2aSDDqCBtb3Rpdm8gZGkgaWRlbnRpZmljYXJsbyBjb24gbGEgbWFubmEgZGVsIHJhY2NvbnRvIGRlbGzigJlFc29kbyBzZW56YSB1biByaXNjb250cm8gc3BlY2lmaWNvOyBpbCB0ZXJtaW5lIMOoIHN0YXRvIGFwcGxpY2F0byBhIHNvc3RhbnplIHZlZ2V0YWxpIGUgYW5pbWFsaSBkaSBvcmlnaW5pIGRpZmZlcmVudGkuIE5vbiBzaSBwdcOyIGRlZHVycmUgc2ljdXJlenphIGFsaW1lbnRhcmUgZGFsbGEgc2VtcGxpY2UgZGVub21pbmF6aW9uZS48L3A+CjxoMj5QYXNzaSBiaWJsaWNpIGUgbGltaXRpIHN0b3JpY2k8L2gyPgo8cD5JbiA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL2NpdGF6aW9uaS9nZW5lc2ktNDYtMTYtc2h1bmktYW5hYmFzaXMtYXJ0aWN1bGF0YS1pcG90ZXNpLWV0aW1vbG9naWNhLyI+R2VuZXNpIDQ2OjE2PC9hPiBTaHVuaSDDqCB1biBub21lIHByb3ByaW8uIFpvaGFyeSBhY2Nvc3RhIHF1ZXN0YSBmb3JtYSwgZSBIYWdhcm1pIGRpIDEgQ3JvbmFjaGUgNDoxOSwgYSBub21pIGxvY2FsaSBkaSA8ZW0+QW5hYmFzaXM8L2VtPi4gTOKAmWFuYWxvZ2lhLCBhbmNoZSBzZSBkaSBpbnRlcmVzc2UgZmlsb2xvZ2ljbywgbm9uIGNvc3RpdHVpc2NlIHVuYSBtZW56aW9uZSBkaSByaW1lZGkgdmVnZXRhbGkgbsOpIHVuYSBwcmVzY3JpemlvbmUgc2FuaXRhcmlhIG5lbCB0ZXN0byBzYWNyby48L3A+CjxoMj5CaWJsaW9ncmFmaWE8L2gyPgo8dWw+PGxpPjxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvZm9udGktYmlibGlvZ3JhZmljaGUvZHVrZS0yMDA4LWpvaW50ZWQtYW5hYmFzaXMtYXJ0aWN1bGF0YS1wcDM1LTM2LyI+SmFtZXMgQS4gRHVrZSwgPGVtPkhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDIwMDgpLCBwcC4gMzXigJMzNjwvYT4uPC9saT48bGk+PGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS96b2hhcnktMTk4Mi1hbmFiYXNpcy1hcnRpY3VsYXRhLXNodW5pLWhhZ2FybWktcDE0Ny8iPk1pY2hhZWwgWm9oYXJ5LCA8ZW0+UGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgxOTgyKSwgcC4gMTQ3PC9hPi48L2xpPjxsaT48YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL2ZvbnRpLWJpYmxpb2dyYWZpY2hlL2FtdGFnaHJpLTIwMjUtZ2VuZXJlLWFuYWJhc2lzLXJldmlldy1mYXJtYWNvbG9naWEvIj5BbXRhZ2hyaSwgU2xhb3VpLCBFZGRvdWtzICgyMDI1KSwgcmV2aXNpb25lIGZhcm1hY29sb2dpY2EgZGVsIGdlbmVyZSBBbmFiYXNpcywgUE1JRCAzODI1ODc4NzwvYT4uPC9saT48L3VsPgo8aDI+U2Fwb25pbmUgZSBhbGNhbG9pZGk6IGV2aWRlbnplIHNwZWNpZmljaGU8L2gyPjxwPlNhbGFoIEVsIERpbmUgZXQgYWwuICgyMDE5LCA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTA1NS9hLTA3NjItMDg4NSI+RE9JIDEwLjEwNTUvYS0wNzYyLTA4ODU8L2E+KSBkb2N1bWVudGFubyBsJ2lzb2xhbWVudG8gZGkgc2Fwb25pbmUgdHJpdGVycGVuaWNoZSBkYWxsZSBwYXJ0aSBhZXJlZSBkaSA8ZW0+QW5hYmFzaXMgYXJ0aWN1bGF0YTwvZW0+IGUgc2FnZ2kgY2VsbHVsYXJpIHN1aSByZWNldHRvcmkgUFBBUi4gTm9uIHNpIHRyYXR0YSBkaSBwcm92ZSBjbGluaWNoZSBkaSBlZmZpY2FjaWEgc3VsIGRpYWJldGUuIEJlbHlhZ291YmktQmVuaGFtbW91IGV0IGFsLiAoMjAxOSwgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEwMDcvczAwMDQ0LTAxOS0wMjMzMi02Ij5ET0kgMTAuMTAwNy9zMDAwNDQtMDE5LTAyMzMyLTY8L2E+KSBkZXNjcml2b25vIHVuIHByb2ZpbG8gR0MvTVMgZGkgZnJhemlvbmkgYWxjYWxvaWRpY2hlIGRlaSBmdXN0aSBlIHNhZ2dpIGluIHZpdHJvLiBMJ2Fic3RyYWN0IG5vbiBjb25zZW50ZSBkaSB2ZXJpZmljYXJlIGxlIHNpbmdvbGUgaWRlbnRpZmljYXppb25pIGFuYWxpdGljaGUgbyBsJ3VzbyBkaSBzdGFuZGFyZCBhdXRlbnRpY2k6IGxhIHByZXNlbnphIHNwZWNpZmljYSBkaSBhbmFiYXNpbmEgcmVzdGEgZGEgY29uZmVybWFyZSwgc2VuemEgdHJhc2ZlcmlyZSBhbGxhIHNwZWNpZSBpIGRhdGkgZGkgYWx0cmkgdGF4YSBkZWwgZ2VuZXJlLiBHbGkgaW50ZWdyYWxpIGRlaSBkdWUgbGF2b3JpIG5vbiBzb25vIHN0YXRpIGNvbGxhemlvbmF0aS48L3A+PGgyPlRvc3NpY29sb2dpYSBhY3V0YTogbGV0dHVyYSBjcml0aWNhPC9oMj48cD5NYWtobG91ZiBldCBhbC4gKDIwMjQsIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4yMjk4L0FCUzI0MDEyMjAxMU0iPkRPSSAxMC4yMjk4L0FCUzI0MDEyMjAxMU08L2E+LCBwcC4gMTY0LCAxNjbigJMxNjcsIGZpZ3VyZSA04oCTNSkgaGFubm8gc3R1ZGlhdG8gdW4gZXN0cmF0dG8gYWNxdW9zbyBkaSBmb2dsaWUgZSBmaW9yaSBpbiBwaWNjb2xpIGdydXBwaSBkaSB0b3BpIG1hc2NoaSwgY29uIGVzcG9zaXppb25lIHNpbmdvbGEgZSBvc3NlcnZhemlvbmUgZGkgMTQgZ2lvcm5pLiBJbCB2b3VjaGVyIFNOViAwMDQ14oCTMjAyMCDDqCBkaWNoaWFyYXRvIGRhZ2xpIGF1dG9yaS4gU2ViYmVuZSBub24gc2lhIHN0YXRhIG9zc2VydmF0YSBtb3J0YWxpdMOgLCBhbCBsaXZlbGxvIGRpIGVzcG9zaXppb25lIG1hZ2dpb3JlIHNvbm8gc3RhdGkgcmlwb3J0YXRpIGF1bWVudGkgZGVsIHBlc28gcmVsYXRpdm8gZGkgZmVnYXRvIGUgcmVuaSBlIGNvbmdlc3Rpb25pIHZhc2NvbGFyaSBkZWkgZHVlIG9yZ2FuaS4gTGUgY29uY2x1c2lvbmkgZ2VuZXJhbGkgZGkgc2ljdXJlenphIG5lbGwnYWJzdHJhY3QgZGV2b25vIGVzc2VyZSBpbnRlcnByZXRhdGUgYWxsYSBsdWNlIGRpIHRhbGkgcmlzdWx0YXRpOiBsbyBzdHVkaW8gbm9uIHN0YWJpbGlzY2Ugc2ljdXJlenphIGNyb25pY2EgbyBjbGluaWNhIHVtYW5hLCB1bmEgc29nbGlhIGRpIHNpY3VyZXp6YSBvcmFsZSBvIHVuYSBwb3NvbG9naWEuIE5vbiBzaSByYWNjb21hbmRhIGluZ2VzdGlvbmUgbyBhdXRvbWVkaWNhemlvbmUuIERhdGkgZ3JlenppIGUgdm91Y2hlciBub24gc29ubyBzdGF0aSB2ZXJpZmljYXRpIGluZGlwZW5kZW50ZW1lbnRlLjwvcD48cD5MYSByYXNzZWduYSBkaSBBbXRhZ2hyaSwgU2xhb3VpIGVkIEVkZG91a3MgKDIwMjUsIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4yMTc0LzAxMTg3MTUyNTcyNzYwNTEyNDAxMTEwNjA0MTQiPkRPSTwvYT4sIHB1YmJsaWNhemlvbmUgYW50aWNpcGF0YSAyMDI0KSBpbnF1YWRyYSBnbGkgc3R1ZGkgZGVsIGdlbmVyZSBzZW56YSBhdXRvcml6emFyZSBpbCB0cmFzZmVyaW1lbnRvIGRpIHByb3ByaWV0w6AgZmFybWFjb2xvZ2ljaGUgZnJhIHNwZWNpZS4gTCd1c28gZGV0ZXJnZW50ZSwgaWwgcGFzY29sbyBlIGxlIGRlbm9taW5hemlvbmkgc3RvcmljaGUgbm9uIGNvc3RpdHVpc2Nvbm8gcHJvdmUgZGkgc2ljdXJlenphIGFsaW1lbnRhcmUgbyBtZWRpY2luYWxlLjwvcD4=",
+        "excerpt_text": "Le tradizioni libanesi e le ricerche precliniche su Anabasis articulata non dimostrano efficacia o sicurezza terapeutica.",
+        "status": "publish",
+        "modified_gmt": "2026-11-30 08:54:43",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/anabasis-articulata-usi-tradizionali-saponine-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "4700",
+          "pdb_part": "Fusti e parti aeree; preparazioni locali e ceneri riportate dalla tradizione, senza protocolli terapeutici validati.",
+          "pdb_tradition": "Duke 2008 pp35–36: usi libanesi su lesioni umane e di animali, come fonti etnografiche e non prove cliniche.",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "Attività osservate in vitro o in studi preclinici su metaboliti del genere e della specie; non dimostrata efficacia nell'uomo.",
+          "pdb_reported_indication": "Nessuna indicazione terapeutica clinicamente validata per Anabasis articulata.",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "laboratory",
+          "pdb_evidence_summary": "Duke 2008 pp35–36; Zohary 1982 p147; Amtaghri et al 2025 PMID38258787. Nessuna dose sicura stabilita. Gli studi #9350/#9351 documentano saponine isolate, saggi cellulari PPAR e analisi di frazioni alcaloidiche. L'identificazione specifica dell'anabasina resta da confermare; integrali non collazionati. Lo studio murino #9349 riguarda tossicità, con segnali epatici e renali malgrado assenza di mortalità, non efficacia terapeutica. La rassegna di genere #4690 non consente una graduazione superiore senza delimitare materiale ed esiti dei singoli studi. Nessuna sicurezza clinica stabilita.",
+          "pdb_compounds": "Saponine e prosaponine; profili di alcaloidi da verificare su campioni di questa specie.",
+          "pdb_side_effects": "Tossicità e sicurezza dei preparati non standardizzati insufficientemente studiate.",
+          "pdb_contraindications": "Evitare assunzione e applicazioni autonome di parti o estratti su ferite.",
+          "pdb_interactions": "Non documentate in modo clinicamente sufficiente.",
+          "pdb_last_science_review": "2026-11-24",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 6,
+        "items": [
+          {
+            "id": "3700",
+            "source_id": "4685",
+            "object_type": "pdb_medicine",
+            "object_id": "4702",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Duke 2008 pp.35–36",
+            "claim_summary": "Tradizioni locali su lesioni e detergenti, anabasina non dimostrata nel volume",
+            "checked_at": "2026-11-24 09:12:09"
+          },
+          {
+            "id": "3701",
+            "source_id": "4690",
+            "object_type": "pdb_medicine",
+            "object_id": "4702",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Amtaghri et al. 2025 PMID38258787",
+            "claim_summary": "Modelli sperimentali e limiti dell'impiego clinico",
+            "checked_at": "2026-11-24 09:12:11"
+          },
+          {
+            "id": "3702",
+            "source_id": "4684",
+            "object_type": "pdb_medicine",
+            "object_id": "4702",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Zohary 1982 p.147",
+            "claim_summary": "Nomi Shuni e Hagarmi come confronti lessicali, non cure bibliche",
+            "checked_at": "2026-11-24 09:12:12"
+          },
+          {
+            "id": "6753",
+            "source_id": "9349",
+            "object_type": "pdb_medicine",
+            "object_id": "4702",
+            "page_start": "",
+            "page_end": "",
+            "locator": "pp. 164, 166–167, figg. 4–5",
+            "claim_summary": "Tossicità acuta murina: assenza di mortalità ma aumento del peso relativo e congestioni vascolari di fegato e reni al livello maggiore; non prova sicurezza umana.",
+            "checked_at": "2026-11-30 09:54:05"
+          },
+          {
+            "id": "6754",
+            "source_id": "9350",
+            "object_type": "pdb_medicine",
+            "object_id": "4702",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Planta Med 85(4):274–281, abstract",
+            "claim_summary": "Saponine isolate da parti aeree e saggi cellulari PPAR; non prova clinica.",
+            "checked_at": "2026-11-30 09:54:07"
+          },
+          {
+            "id": "6755",
+            "source_id": "9351",
+            "object_type": "pdb_medicine",
+            "object_id": "4702",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Med Chem Res 28:754–767, abstract",
+            "claim_summary": "Profilo GC/MS di frazioni alcaloidiche dei fusti e saggi in vitro; identità specifica dell'anabasina non verificata.",
+            "checked_at": "2026-11-30 09:54:16"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 4753,
+      "patch": {
+        "pdb_evidence_level": "laboratory",
+        "pdb_evidence_summary": "Duke 2008 pp43–44; PMID3581826, studio allergologico su 74 pazienti selezionati; ASPCA rischio veterinario; Zohary 1982 parla solo di Anthemis sp. L'isolamento dell'anthecotulide e i saggi #9213 documentano ricerca sperimentale, con risultato antibatterico negativo nelle condizioni riferite. Le fonti allergologiche #4739/#9214 e veterinarie #4741 riguardano rischi, non efficacia terapeutica. Le testimonianze #4735 non convalidano indicazioni cliniche. Distinguere A. cotula dalle altre camomille; nessuna frequenza di allergia generalizzabile dal campione selezionato."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 4753,
+        "type": "pdb_medicine",
+        "title": "Anthemis cotula — Camomilla fetida: usi tradizionali, allergie e sicurezza",
+        "body_text": "Identità della pianta e limiti della documentazione\nAnthemis cotula L., camomilla fetida, è una Asteracea dall’odore sgradevole, diversa dalla camomilla comune Matricaria chamomilla e dalla camomilla romana Chamaemelum nobile. I rimedi attribuiti a «camomilla» in genere non devono essere trasferiti a questa specie. Il nome accettato è confermato da Kew; la comparazione con «fiori del campo» in 4 Esdra non documenta alcun impiego medicinale antico della specie.\nDuke: documentazione degli usi tradizionali\nDuke (2008, pp. 43–44), voce «Mayweed», elenca usi popolari di infusioni, unguenti e materiali vegetali per problemi digestivi, disturbi nervosi, dolori o altre condizioni. Sono testimonianze storiche e folkloriche provenienti da popolazioni ed epoche differenti, non risultati clinici controllati. In particolare, menzioni tradizionali relative a malattie gravi non devono essere presentate come prove di efficacia terapeutica.\nPreparazioni e parti vegetali menzionate\nLe fonti etnobotaniche citano in particolare capolini e parti aeree della camomilla fetida, talvolta sotto forma di preparazioni acquose o topiche. La diversità dei materiali e la potenziale confusione con altre camomille rendono problematica l’attribuzione di effetti farmacologici precisi. Non sono qui riportate ricette o dosaggi, poiché le prove disponibili non permettono raccomandazioni affidabili per l’uso umano.\nDermatiti da contatto, irritazioni e allergie\nIl profilo di sicurezza merita particolare attenzione. Lo studio clinico «Sensitivity to wild vegetation» (1986, PMID 3581826) esaminò 74 pazienti sospettati di allergia a piante spontanee e rilevò reazioni frequenti ai patch test per Anthemis cotula in quel campione selezionato. Questo dato dimostra un potenziale sensibilizzante, non la frequenza dell’allergia nella popolazione generale. Il contatto diretto, gli unguenti e gli impacchi preparati senza controllo possono provocare reazioni indesiderate.\nLattone sesquiterpeniche: distinzione fra famiglia e specie\nNumerose Asteraceae contengono lattoni sesquiterpenici capaci di scatenare dermatite allergica da contatto; la letteratura dermatologica sul gruppo delle Compositae è ampia. Le concentrazioni e le molecole presenti in un preparato devono però essere dimostrate con analisi del taxon e del campione. Non è corretto attribuire senza verifica a A. cotula ogni molecola o ogni effetto pubblicato per Arnica, Matricaria o altre specie affini.\nTossicità veterinaria\nL’ASPCA classifica Anthemis cotula come tossica per cani, gatti e cavalli e riporta fra i possibili segni dermatite da contatto, vomito, diarrea, inappetenza e reazioni allergiche. I dati riguardano l’esposizione degli animali e non costituiscono una misura quantitativa del rischio umano, ma rafforzano la necessità di non trattare la pianta come erba alimentare innocua.\nAssenza di prove cliniche sufficienti\nL’inclusione in un repertorio di piante medicinali e le testimonianze di impiego tradizionale non equivalgono a dimostrazioni cliniche di efficacia, dose e sicurezza. Le fonti esaminate non stabiliscono protocolli validati per trattare specifiche patologie umane con Anthemis cotula. Il rapporto fra benefici ipotizzati e rischio di allergia rimane sfavorevolmente incerto per l’automedicazione.\nRelazione biblica e distinzione dalle altre specie\nDuke richiama il testo apocrifo di 4 Esdra 9:24, che parla genericamente dei fiori di un campo; Zohary (1982, pp. 172–173) descrive Anthemis sp., non precisamente A. cotula. La citazione non prescrive un uso terapeutico. Anche la revisione di Dafni e Böck (2019) non fornisce una identificazione certa di questa specie: menzionare Anthemis nobilis in altro contesto non equivale a menzionare A. cotula.\nFonti\nDuke 2008, pp. 43–44.Studio dermatologico 1986, PMID 3581826.ASPCA: rischi veterinari.Zohary 1982, pp. 172–173.Dafni e Böck 2019.Anthecotulide e sicurezza dei preparatiMeyer e collaboratori (2005) hanno isolato e caratterizzato il lattone sesquiterpenico anthecotulide da Anthemis cotula. Il composto non era rilevabile nei 34 preparati di Matricaria recutita esaminati; questa osservazione non dimostra l'assenza universale del composto nella camomilla comune. Nei saggi riportati non è stata osservata attività antibatterica alle condizioni sperimentali descritte nell'abstract. Non ne deriva un'indicazione terapeutica.Paulsen (2002), nella revisione sulla sensibilizzazione da Asteraceae, distingue la camomilla comune, la camomilla romana e A. cotula, descrive quest'ultima come irritante e sensibilizzante e identifica l'anthecotulide fra gli allergeni. Il caso di dermatite associato a una crema contenente la specie è riportato come possibile, non certo. Le segnalazioni e i patch test in pazienti selezionati documentano un rischio di dermatite da contatto, non la frequenza nella popolazione generale né un meccanismo fototossico. L'omonimia e la possibile contaminazione dei preparati richiedono attenzione all'identità botanica, senza presumere che tutti i prodotti siano contaminati. Non si raccomanda l'automedicazione con camomilla fetida; questi dati non dimostrano un uso medicinale biblico.Riferimenti: Meyer et al. (2005), abstract originale; Paulsen (2002), sezioni sulle camomille e tabella 2.",
+        "body_html_base64": "PGgyPklkZW50aXTDoCBkZWxsYSBwaWFudGEgZSBsaW1pdGkgZGVsbGEgZG9jdW1lbnRhemlvbmU8L2gyPgo8cD48ZW0+QW50aGVtaXMgY290dWxhPC9lbT4gTC4sIGNhbW9taWxsYSBmZXRpZGEsIMOoIHVuYSBBc3RlcmFjZWEgZGFsbOKAmW9kb3JlIHNncmFkZXZvbGUsIGRpdmVyc2EgZGFsbGEgY2Ftb21pbGxhIGNvbXVuZSA8ZW0+TWF0cmljYXJpYSBjaGFtb21pbGxhPC9lbT4gZSBkYWxsYSBjYW1vbWlsbGEgcm9tYW5hIDxlbT5DaGFtYWVtZWx1bSBub2JpbGU8L2VtPi4gSSByaW1lZGkgYXR0cmlidWl0aSBhIMKrY2Ftb21pbGxhwrsgaW4gZ2VuZXJlIG5vbiBkZXZvbm8gZXNzZXJlIHRyYXNmZXJpdGkgYSBxdWVzdGEgc3BlY2llLiBJbCBub21lIGFjY2V0dGF0byDDqCBjb25mZXJtYXRvIGRhIEtldzsgbGEgY29tcGFyYXppb25lIGNvbiDCq2Zpb3JpIGRlbCBjYW1wb8K7IGluIDQgRXNkcmEgbm9uIGRvY3VtZW50YSBhbGN1biBpbXBpZWdvIG1lZGljaW5hbGUgYW50aWNvIGRlbGxhIHNwZWNpZS48L3A+CjxoMj5EdWtlOiBkb2N1bWVudGF6aW9uZSBkZWdsaSB1c2kgdHJhZGl6aW9uYWxpPC9oMj4KPHA+RHVrZSAoMjAwOCwgcHAuIDQz4oCTNDQpLCB2b2NlIMKrTWF5d2VlZMK7LCBlbGVuY2EgdXNpIHBvcG9sYXJpIGRpIGluZnVzaW9uaSwgdW5ndWVudGkgZSBtYXRlcmlhbGkgdmVnZXRhbGkgcGVyIHByb2JsZW1pIGRpZ2VzdGl2aSwgZGlzdHVyYmkgbmVydm9zaSwgZG9sb3JpIG8gYWx0cmUgY29uZGl6aW9uaS4gU29ubyB0ZXN0aW1vbmlhbnplIHN0b3JpY2hlIGUgZm9sa2xvcmljaGUgcHJvdmVuaWVudGkgZGEgcG9wb2xhemlvbmkgZWQgZXBvY2hlIGRpZmZlcmVudGksIG5vbiByaXN1bHRhdGkgY2xpbmljaSBjb250cm9sbGF0aS4gSW4gcGFydGljb2xhcmUsIG1lbnppb25pIHRyYWRpemlvbmFsaSByZWxhdGl2ZSBhIG1hbGF0dGllIGdyYXZpIG5vbiBkZXZvbm8gZXNzZXJlIHByZXNlbnRhdGUgY29tZSBwcm92ZSBkaSBlZmZpY2FjaWEgdGVyYXBldXRpY2EuPC9wPgo8aDI+UHJlcGFyYXppb25pIGUgcGFydGkgdmVnZXRhbGkgbWVuemlvbmF0ZTwvaDI+CjxwPkxlIGZvbnRpIGV0bm9ib3RhbmljaGUgY2l0YW5vIGluIHBhcnRpY29sYXJlIGNhcG9saW5pIGUgcGFydGkgYWVyZWUgZGVsbGEgY2Ftb21pbGxhIGZldGlkYSwgdGFsdm9sdGEgc290dG8gZm9ybWEgZGkgcHJlcGFyYXppb25pIGFjcXVvc2UgbyB0b3BpY2hlLiBMYSBkaXZlcnNpdMOgIGRlaSBtYXRlcmlhbGkgZSBsYSBwb3RlbnppYWxlIGNvbmZ1c2lvbmUgY29uIGFsdHJlIGNhbW9taWxsZSByZW5kb25vIHByb2JsZW1hdGljYSBs4oCZYXR0cmlidXppb25lIGRpIGVmZmV0dGkgZmFybWFjb2xvZ2ljaSBwcmVjaXNpLiBOb24gc29ubyBxdWkgcmlwb3J0YXRlIHJpY2V0dGUgbyBkb3NhZ2dpLCBwb2ljaMOpIGxlIHByb3ZlIGRpc3BvbmliaWxpIG5vbiBwZXJtZXR0b25vIHJhY2NvbWFuZGF6aW9uaSBhZmZpZGFiaWxpIHBlciBs4oCZdXNvIHVtYW5vLjwvcD4KPGgyPkRlcm1hdGl0aSBkYSBjb250YXR0bywgaXJyaXRhemlvbmkgZSBhbGxlcmdpZTwvaDI+CjxwPklsIHByb2ZpbG8gZGkgc2ljdXJlenphIG1lcml0YSBwYXJ0aWNvbGFyZSBhdHRlbnppb25lLiBMbyBzdHVkaW8gY2xpbmljbyDCq1NlbnNpdGl2aXR5IHRvIHdpbGQgdmVnZXRhdGlvbsK7ICgxOTg2LCBQTUlEIDM1ODE4MjYpIGVzYW1pbsOyIDc0IHBhemllbnRpIHNvc3BldHRhdGkgZGkgYWxsZXJnaWEgYSBwaWFudGUgc3BvbnRhbmVlIGUgcmlsZXbDsiByZWF6aW9uaSBmcmVxdWVudGkgYWkgcGF0Y2ggdGVzdCBwZXIgPGVtPkFudGhlbWlzIGNvdHVsYTwvZW0+IGluIHF1ZWwgY2FtcGlvbmUgc2VsZXppb25hdG8uIFF1ZXN0byBkYXRvIGRpbW9zdHJhIHVuIHBvdGVuemlhbGUgc2Vuc2liaWxpenphbnRlLCBub24gbGEgZnJlcXVlbnphIGRlbGzigJlhbGxlcmdpYSBuZWxsYSBwb3BvbGF6aW9uZSBnZW5lcmFsZS4gSWwgY29udGF0dG8gZGlyZXR0bywgZ2xpIHVuZ3VlbnRpIGUgZ2xpIGltcGFjY2hpIHByZXBhcmF0aSBzZW56YSBjb250cm9sbG8gcG9zc29ubyBwcm92b2NhcmUgcmVhemlvbmkgaW5kZXNpZGVyYXRlLjwvcD4KPGgyPkxhdHRvbmUgc2VzcXVpdGVycGVuaWNoZTogZGlzdGluemlvbmUgZnJhIGZhbWlnbGlhIGUgc3BlY2llPC9oMj4KPHA+TnVtZXJvc2UgQXN0ZXJhY2VhZSBjb250ZW5nb25vIGxhdHRvbmkgc2VzcXVpdGVycGVuaWNpIGNhcGFjaSBkaSBzY2F0ZW5hcmUgZGVybWF0aXRlIGFsbGVyZ2ljYSBkYSBjb250YXR0bzsgbGEgbGV0dGVyYXR1cmEgZGVybWF0b2xvZ2ljYSBzdWwgZ3J1cHBvIGRlbGxlIENvbXBvc2l0YWUgw6ggYW1waWEuIExlIGNvbmNlbnRyYXppb25pIGUgbGUgbW9sZWNvbGUgcHJlc2VudGkgaW4gdW4gcHJlcGFyYXRvIGRldm9ubyBwZXLDsiBlc3NlcmUgZGltb3N0cmF0ZSBjb24gYW5hbGlzaSBkZWwgdGF4b24gZSBkZWwgY2FtcGlvbmUuIE5vbiDDqCBjb3JyZXR0byBhdHRyaWJ1aXJlIHNlbnphIHZlcmlmaWNhIGEgPGVtPkEuIGNvdHVsYTwvZW0+IG9nbmkgbW9sZWNvbGEgbyBvZ25pIGVmZmV0dG8gcHViYmxpY2F0byBwZXIgPGVtPkFybmljYTwvZW0+LCA8ZW0+TWF0cmljYXJpYTwvZW0+IG8gYWx0cmUgc3BlY2llIGFmZmluaS48L3A+CjxoMj5Ub3NzaWNpdMOgIHZldGVyaW5hcmlhPC9oMj4KPHA+TOKAmUFTUENBIGNsYXNzaWZpY2EgPGVtPkFudGhlbWlzIGNvdHVsYTwvZW0+IGNvbWUgdG9zc2ljYSBwZXIgY2FuaSwgZ2F0dGkgZSBjYXZhbGxpIGUgcmlwb3J0YSBmcmEgaSBwb3NzaWJpbGkgc2VnbmkgZGVybWF0aXRlIGRhIGNvbnRhdHRvLCB2b21pdG8sIGRpYXJyZWEsIGluYXBwZXRlbnphIGUgcmVhemlvbmkgYWxsZXJnaWNoZS4gSSBkYXRpIHJpZ3VhcmRhbm8gbOKAmWVzcG9zaXppb25lIGRlZ2xpIGFuaW1hbGkgZSBub24gY29zdGl0dWlzY29ubyB1bmEgbWlzdXJhIHF1YW50aXRhdGl2YSBkZWwgcmlzY2hpbyB1bWFubywgbWEgcmFmZm9yemFubyBsYSBuZWNlc3NpdMOgIGRpIG5vbiB0cmF0dGFyZSBsYSBwaWFudGEgY29tZSBlcmJhIGFsaW1lbnRhcmUgaW5ub2N1YS48L3A+CjxoMj5Bc3NlbnphIGRpIHByb3ZlIGNsaW5pY2hlIHN1ZmZpY2llbnRpPC9oMj4KPHA+TOKAmWluY2x1c2lvbmUgaW4gdW4gcmVwZXJ0b3JpbyBkaSBwaWFudGUgbWVkaWNpbmFsaSBlIGxlIHRlc3RpbW9uaWFuemUgZGkgaW1waWVnbyB0cmFkaXppb25hbGUgbm9uIGVxdWl2YWxnb25vIGEgZGltb3N0cmF6aW9uaSBjbGluaWNoZSBkaSBlZmZpY2FjaWEsIGRvc2UgZSBzaWN1cmV6emEuIExlIGZvbnRpIGVzYW1pbmF0ZSBub24gc3RhYmlsaXNjb25vIHByb3RvY29sbGkgdmFsaWRhdGkgcGVyIHRyYXR0YXJlIHNwZWNpZmljaGUgcGF0b2xvZ2llIHVtYW5lIGNvbiA8ZW0+QW50aGVtaXMgY290dWxhPC9lbT4uIElsIHJhcHBvcnRvIGZyYSBiZW5lZmljaSBpcG90aXp6YXRpIGUgcmlzY2hpbyBkaSBhbGxlcmdpYSByaW1hbmUgc2Zhdm9yZXZvbG1lbnRlIGluY2VydG8gcGVyIGzigJlhdXRvbWVkaWNhemlvbmUuPC9wPgo8aDI+UmVsYXppb25lIGJpYmxpY2EgZSBkaXN0aW56aW9uZSBkYWxsZSBhbHRyZSBzcGVjaWU8L2gyPgo8cD5EdWtlIHJpY2hpYW1hIGlsIHRlc3RvIGFwb2NyaWZvIGRpIDQgRXNkcmEgOToyNCwgY2hlIHBhcmxhIGdlbmVyaWNhbWVudGUgZGVpIGZpb3JpIGRpIHVuIGNhbXBvOyBab2hhcnkgKDE5ODIsIHBwLiAxNzLigJMxNzMpIGRlc2NyaXZlIDxlbT5BbnRoZW1pczwvZW0+IHNwLiwgbm9uIHByZWNpc2FtZW50ZSA8ZW0+QS4gY290dWxhPC9lbT4uIExhIGNpdGF6aW9uZSBub24gcHJlc2NyaXZlIHVuIHVzbyB0ZXJhcGV1dGljby4gQW5jaGUgbGEgcmV2aXNpb25lIGRpIERhZm5pIGUgQsO2Y2sgKDIwMTkpIG5vbiBmb3JuaXNjZSB1bmEgaWRlbnRpZmljYXppb25lIGNlcnRhIGRpIHF1ZXN0YSBzcGVjaWU6IG1lbnppb25hcmUgPGVtPkFudGhlbWlzIG5vYmlsaXM8L2VtPiBpbiBhbHRybyBjb250ZXN0byBub24gZXF1aXZhbGUgYSBtZW56aW9uYXJlIDxlbT5BLiBjb3R1bGE8L2VtPi48L3A+CjxoMj5Gb250aTwvaDI+Cjx1bD48bGk+PGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS9kdWtlLTIwMDgtbWF5d2VlZC1hbnRoZW1pcy1jb3R1bGEtcHA0My00NC8iPkR1a2UgMjAwOCwgcHAuIDQz4oCTNDQ8L2E+LjwvbGk+PGxpPjxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvZm9udGktYmlibGlvZ3JhZmljaGUvcHVibWVkLTE5ODYtYW50aGVtaXMtY290dWxhLWRlcm1hdGl0ZS1jb250YXR0by8iPlN0dWRpbyBkZXJtYXRvbG9naWNvIDE5ODYsIFBNSUQgMzU4MTgyNjwvYT4uPC9saT48bGk+PGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS9hc3BjYS1hbnRoZW1pcy1jb3R1bGEtcmlzY2hpby1hbmltYWxpLyI+QVNQQ0E6IHJpc2NoaSB2ZXRlcmluYXJpPC9hPi48L2xpPjxsaT48YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL2ZvbnRpLWJpYmxpb2dyYWZpY2hlL3pvaGFyeS0xOTgyLWRvZy1jaGFtb21pbGUtYW50aGVtaXMtc3AtcHAxNzItMTczLyI+Wm9oYXJ5IDE5ODIsIHBwLiAxNzLigJMxNzM8L2E+LjwvbGk+PGxpPjxhIGhyZWY9Imh0dHBzOi8vcGlhbnRlZGVsbGFiaWJiaWEuYWx0ZXJ2aXN0YS5vcmcvZm9udGktYmlibGlvZ3JhZmljaGUvZGFmbmktYm9jay0yMDE5LWNyaXRlcmktcGlhbnRlLW1lZGljaW5hbGktYW50ZW1pcy8iPkRhZm5pIGUgQsO2Y2sgMjAxOTwvYT4uPC9saT48L3VsPjxoMj5BbnRoZWNvdHVsaWRlIGUgc2ljdXJlenphIGRlaSBwcmVwYXJhdGk8L2gyPjxwPk1leWVyIGUgY29sbGFib3JhdG9yaSAoMjAwNSkgaGFubm8gaXNvbGF0byBlIGNhcmF0dGVyaXp6YXRvIGlsIGxhdHRvbmUgc2VzcXVpdGVycGVuaWNvIGFudGhlY290dWxpZGUgZGEgPGk+QW50aGVtaXMgY290dWxhPC9pPi4gSWwgY29tcG9zdG8gbm9uIGVyYSByaWxldmFiaWxlIG5laSAzNCBwcmVwYXJhdGkgZGkgPGk+TWF0cmljYXJpYSByZWN1dGl0YTwvaT4gZXNhbWluYXRpOyBxdWVzdGEgb3NzZXJ2YXppb25lIG5vbiBkaW1vc3RyYSBsJ2Fzc2VuemEgdW5pdmVyc2FsZSBkZWwgY29tcG9zdG8gbmVsbGEgY2Ftb21pbGxhIGNvbXVuZS4gTmVpIHNhZ2dpIHJpcG9ydGF0aSBub24gw6ggc3RhdGEgb3NzZXJ2YXRhIGF0dGl2aXTDoCBhbnRpYmF0dGVyaWNhIGFsbGUgY29uZGl6aW9uaSBzcGVyaW1lbnRhbGkgZGVzY3JpdHRlIG5lbGwnYWJzdHJhY3QuIE5vbiBuZSBkZXJpdmEgdW4naW5kaWNhemlvbmUgdGVyYXBldXRpY2EuPC9wPjxwPlBhdWxzZW4gKDIwMDIpLCBuZWxsYSByZXZpc2lvbmUgc3VsbGEgc2Vuc2liaWxpenphemlvbmUgZGEgQXN0ZXJhY2VhZSwgZGlzdGluZ3VlIGxhIGNhbW9taWxsYSBjb211bmUsIGxhIGNhbW9taWxsYSByb21hbmEgZSA8aT5BLiBjb3R1bGE8L2k+LCBkZXNjcml2ZSBxdWVzdCd1bHRpbWEgY29tZSBpcnJpdGFudGUgZSBzZW5zaWJpbGl6emFudGUgZSBpZGVudGlmaWNhIGwnYW50aGVjb3R1bGlkZSBmcmEgZ2xpIGFsbGVyZ2VuaS4gSWwgY2FzbyBkaSBkZXJtYXRpdGUgYXNzb2NpYXRvIGEgdW5hIGNyZW1hIGNvbnRlbmVudGUgbGEgc3BlY2llIMOoIHJpcG9ydGF0byBjb21lIHBvc3NpYmlsZSwgbm9uIGNlcnRvLiBMZSBzZWduYWxhemlvbmkgZSBpIHBhdGNoIHRlc3QgaW4gcGF6aWVudGkgc2VsZXppb25hdGkgZG9jdW1lbnRhbm8gdW4gcmlzY2hpbyBkaSBkZXJtYXRpdGUgZGEgY29udGF0dG8sIG5vbiBsYSBmcmVxdWVuemEgbmVsbGEgcG9wb2xhemlvbmUgZ2VuZXJhbGUgbsOpIHVuIG1lY2NhbmlzbW8gZm90b3Rvc3NpY28uIEwnb21vbmltaWEgZSBsYSBwb3NzaWJpbGUgY29udGFtaW5hemlvbmUgZGVpIHByZXBhcmF0aSByaWNoaWVkb25vIGF0dGVuemlvbmUgYWxsJ2lkZW50aXTDoCBib3RhbmljYSwgc2VuemEgcHJlc3VtZXJlIGNoZSB0dXR0aSBpIHByb2RvdHRpIHNpYW5vIGNvbnRhbWluYXRpLiBOb24gc2kgcmFjY29tYW5kYSBsJ2F1dG9tZWRpY2F6aW9uZSBjb24gY2Ftb21pbGxhIGZldGlkYTsgcXVlc3RpIGRhdGkgbm9uIGRpbW9zdHJhbm8gdW4gdXNvIG1lZGljaW5hbGUgYmlibGljby48L3A+PHA+PHN0cm9uZz5SaWZlcmltZW50aTo8L3N0cm9uZz4gPGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS9tZXllci0yMDA1LWFudGhlY290dWxpZGUtYW50aGVtaXMvIj5NZXllciBldCBhbC4gKDIwMDUpPC9hPiwgYWJzdHJhY3Qgb3JpZ2luYWxlOyA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL2ZvbnRpLWJpYmxpb2dyYWZpY2hlL3BhdWxzZW4tMjAwMi1hc3RlcmFjZWFlLWRlcm1hdGl0ZS8iPlBhdWxzZW4gKDIwMDIpPC9hPiwgc2V6aW9uaSBzdWxsZSBjYW1vbWlsbGUgZSB0YWJlbGxhIDIuPC9wPg==",
+        "excerpt_text": "Duke, allergologia e ASPCA: gli usi popolari di Anthemis cotula non dimostrano efficacia clinica e richiedono prudenza per il rischio allergico.",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 22:11:32",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/anthemis-cotula-camomilla-fetida-usi-allergie-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "4752",
+          "pdb_part": "Capolini e porzioni aeree negli usi popolari, senza materiali standardizzati per terapia.",
+          "pdb_tradition": "Duke 2008 pp43–44: usi popolari di differenti aree per disturbi vari; testimonianze senza dimostrazione clinica.",
+          "pdb_preparation_historical": "Tisane, unguenti e materiali vegetali citati storicamente; nessuna ricetta o dose consigliata.",
+          "pdb_historical_claim": "Impieghi folklorici carminativi, sedativi, antispasmodici e topici; non prescrizioni bibliche.",
+          "pdb_reported_activity": "Potenziale sensibilizzante da contatto documentato; attività curative specie-specifiche non validate.",
+          "pdb_reported_indication": "Non accertate indicazioni terapeutiche cliniche per Anthemis cotula.",
+          "pdb_duke_score_original": "+",
+          "pdb_evidence_level": "laboratory",
+          "pdb_evidence_summary": "Duke 2008 pp43–44; PMID3581826, studio allergologico su 74 pazienti selezionati; ASPCA rischio veterinario; Zohary 1982 parla solo di Anthemis sp. L'isolamento dell'anthecotulide e i saggi #9213 documentano ricerca sperimentale, con risultato antibatterico negativo nelle condizioni riferite. Le fonti allergologiche #4739/#9214 e veterinarie #4741 riguardano rischi, non efficacia terapeutica. Le testimonianze #4735 non convalidano indicazioni cliniche. Distinguere A. cotula dalle altre camomille; nessuna frequenza di allergia generalizzabile dal campione selezionato.",
+          "pdb_compounds": "Metaboliti secondari delle Asteraceae, con potenziale sensibilizzante; non attribuire molecole o concentrazioni specifiche senza analisi di A. cotula.",
+          "pdb_side_effects": "Dermatite allergica da contatto in soggetti sensibilizzati; ASPCA segnala rischi gastrointestinali e allergici per animali.",
+          "pdb_contraindications": "Evitare automedicazione con tisane, unguenti e concentrati, specie in caso di sensibilità alle Asteraceae.",
+          "pdb_interactions": "Interazioni farmacologiche non adeguatamente studiate per i preparati non standardizzati.",
+          "pdb_last_science_review": "2026-11-24",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 6,
+        "items": [
+          {
+            "id": "3733",
+            "source_id": "4735",
+            "object_type": "pdb_medicine",
+            "object_id": "4753",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Duke 2008, pp. 43–44",
+            "claim_summary": "Usi folklorici, non efficacia clinica",
+            "checked_at": "2026-11-24 09:57:36"
+          },
+          {
+            "id": "3734",
+            "source_id": "4739",
+            "object_type": "pdb_medicine",
+            "object_id": "4753",
+            "page_start": "",
+            "page_end": "",
+            "locator": "PMID3581826 (1986)",
+            "claim_summary": "Rischio allergia da contatto specie-specifico in gruppo selezionato",
+            "checked_at": "2026-11-24 09:57:38"
+          },
+          {
+            "id": "3735",
+            "source_id": "4741",
+            "object_type": "pdb_medicine",
+            "object_id": "4753",
+            "page_start": "",
+            "page_end": "",
+            "locator": "ASPCA Stinking Chamomile",
+            "claim_summary": "Rischi per cani gatti e cavalli",
+            "checked_at": "2026-11-24 09:57:39"
+          },
+          {
+            "id": "3736",
+            "source_id": "4740",
+            "object_type": "pdb_medicine",
+            "object_id": "4753",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Dafni–Böck 2019",
+            "claim_summary": "Distinzione fra evidenza medicinale storica e identificazione biblica",
+            "checked_at": "2026-11-24 09:57:41"
+          },
+          {
+            "id": "6656",
+            "source_id": "9213",
+            "object_type": "pdb_medicine",
+            "object_id": "4753",
+            "page_start": "",
+            "page_end": "",
+            "locator": "J Nat Prod 68:432–434; PMID15787453, abstract",
+            "claim_summary": "Anthecotulide caratterizzato in A. cotula; non rilevato nei 34 preparati di Matricaria studiati; risultati in vitro non efficacia clinica.",
+            "checked_at": "2026-11-29 23:11:07"
+          },
+          {
+            "id": "6657",
+            "source_id": "9214",
+            "object_type": "pdb_medicine",
+            "object_id": "4753",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Contact Dermatitis 47:189–198; Chamomile, Anthemis cotula e tabella 2",
+            "claim_summary": "Potenziale irritante e sensibilizzante; caso possibile da crema, non incidenza; distinguere le tre camomille.",
+            "checked_at": "2026-11-29 23:11:10"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    }
+  ]
+}
