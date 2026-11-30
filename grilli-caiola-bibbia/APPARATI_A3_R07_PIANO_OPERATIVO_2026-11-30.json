@@ -11,7 +11,7 @@
     "retain_botany": 5
   },
   "P02": {
-    "status": "in progress: L01 closed; L02 draft and 8 source drafts verified, pending approval",
+    "status": "L01 closed; L02 source publications and links verified, medicinal draft pending approval; L03 started read-only",
     "lots": [
       {
         "id": "R07-P02-L01",
@@ -28,7 +28,7 @@
           2011
         ],
         "focus": "Morus nigra, historical ethnobotany and material-specific pharmacology.",
-        "status": "awaiting approval of publications and source relations",
+        "status": "8 sources published, 12 links verified, medicine pending final publication approval",
         "medicine_draft_id": 9487,
         "source_draft_ids": [
           9479,
@@ -41,7 +41,22 @@
           9486
         ],
         "journal": "APPARATI_A3_R07_P02_L02_MORUS_JOURNAL_2026-11-30.json",
-        "prewrite": "APPARATI_A3_R07_P02_L02_MORUS_PREWRITE_2026-11-30.json"
+        "prewrite": "APPARATI_A3_R07_P02_L02_MORUS_PREWRITE_2026-11-30.json",
+        "publication_journal": "APPARATI_A3_R07_P02_L02_MORUS_PUB_JOURNAL_2026-11-30.json",
+        "relation_ids": [
+          6857,
+          6858,
+          6859,
+          6860,
+          6861,
+          6862,
+          6863,
+          6864,
+          6865,
+          6866,
+          6867,
+          6868
+        ]
       },
       {
         "id": "R07-P02-L03",
@@ -49,7 +64,9 @@
           1961,
           3953
         ],
-        "focus": "Food vs medicinal uses, lentil and common wheat; distinguish nutrition trials, preparations, allergies, gluten, no transfer across wheat taxa."
+        "focus": "Food vs medicinal uses, lentil and common wheat; distinguish nutrition trials, preparations, allergies, gluten, no transfer across wheat taxa.",
+        "status": "initial read-only review begun",
+        "journal": "APPARATI_A3_R07_P02_L03_AVVIO_2026-11-30.json"
       }
     ],
     "requirements": [
