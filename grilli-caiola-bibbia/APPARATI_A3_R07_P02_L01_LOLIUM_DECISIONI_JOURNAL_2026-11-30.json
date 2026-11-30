@@ -1,0 +1,109 @@
+{
+  "phase": "R07-P02-L01",
+  "date": "2026-11-30",
+  "plant_id": 1981,
+  "taxon": "Lolium temulentum L.",
+  "priority": "P1",
+  "status": "completed: retain botany; no new medicinal record",
+  "snapshot": "APPARATI_A3_R07_P02_L01_LOLIUM_SNAPSHOT_2026-11-30.json",
+  "snapshot_blob": "258a55cca1dd0772333f0547cbcc9efb742c54ef",
+  "live_preflight": {
+    "medicine_by_plant_id_or_title_synonyms": 0,
+    "plant_status": "publish",
+    "relations": 15,
+    "body_characters": 28329,
+    "wp_writes": 0
+  },
+  "sources": [
+    {
+      "id": 775,
+      "ref": "Grilli Caiola M., Guarrera P.M., Travaglini A. 2013. Le piante nella Bibbia. Gangemi, Roma, pp.63–64",
+      "access": "original PDF text extracts Library, not new visual facsimile inspection",
+      "finding": "pp63–64 identify probable darnel, compare Cephalaria, discuss cereal contamination, Claviceps, historical Chaetomium kunzeanum attribution and temulin. Modern review calls temulin norloline and disputes attribution of mammalian toxicity to E. occultans. Do not equate historic fungal name with modern identity without taxonomy evidence. French 1951 episode not independently collated and not used as proof of darnel poisoning."
+    },
+    {
+      "id": 136,
+      "ref": "Duke J.A. 2008. Duke's Handbook of Medicinal Plants of the Bible. CRC Press, pp.259–260, Darnel",
+      "access": "original PDF text extracts Notes, Activities, Indications, Dosages, Downsides, Library; no visual facsimile",
+      "finding": "Heading X, FNFF X, explicit prohibition of ingestion; reports ethnomedical use for pain, skin complaints and other conditions in several regions; some claims homeopathic, source sigla not efficacy. Historical symptoms neurologic and GI including severe cases; no modern clinical proof. No practical preparation details reproduced."
+    },
+    {
+      "id": 1554,
+      "ref": "Zohary M. 1982. Plants of the Bible, p.161",
+      "access": "original PDF text Library",
+      "finding": "compares darnel and Cephalaria, historical poisonous fungus assertion, crop contamination, no medicinal efficacy."
+    },
+    {
+      "id": 2041,
+      "ref": "Post G.E. 1896. Flora of Syria, Palestine and Sinai, p.896",
+      "access": "original PDF OCR text Library, no facsimile review",
+      "finding": "floristic identity, not pharmacology; live relation uses source #5145, not #2041",
+      "linked_source": 5145
+    },
+    {
+      "id": 135,
+      "ref": "Moldenke H.N. and A.L. 1952. Plants of the Bible, pp.133–134 and supplementary p.283",
+      "access": "derived Italian translation of pp133–134 plus existing WP record; original not newly recovered",
+      "finding": "historic contamination and alternative fungal/plant attribution; supplementary page not newly collated."
+    },
+    {
+      "id": 2042,
+      "ref": "Tristram H.B. 1867. The Natural History of the Bible, pp.486–488",
+      "access": "existing botanical dossier, not fresh original collation"
+    },
+    {
+      "id": 2069,
+      "ref": "Dafni A., Böck B. 2019. Medicinal plants of the Bible—revisited. J Ethnobiol Ethnomed 15:57. DOI 10.1186/s13002-019-0338-8, PMID31775790, p9",
+      "access": "publisher HTML original exclusion list",
+      "url": "https://link.springer.com/article/10.1186/s13002-019-0338-8",
+      "finding": "explicit excluded item 11; records Mesopotamian mention and possible biblical identity; no inference of universal absence of medicinal traditions."
+    },
+    {
+      "id": 8979,
+      "ref": "Thomas H., Archer J.E., Marggraf Turley R. 2011. Evolution, Physiology and Phytochemistry of the Psychotoxic Arable Mimic Weed Darnel. Progress in Botany 72:73–104. DOI 10.1007/978-3-642-13145-5_3",
+      "access": "institutional abstract and metadata",
+      "finding": "multiple potential contributors and historical conflation with ergotism; no new primary clinical evidence"
+    },
+    {
+      "id": 8980,
+      "ref": "Moon C.D., Scott B., Schardl C.L., Christensen M.J. 2000. The evolutionary origins of Epichloë endophytes from annual ryegrasses. Mycologia 92:1103–1118. DOI 10.1080/00275514.2000.12061258",
+      "access": "indexed publisher abstract and AGRIS record; not full methods or isolates",
+      "finding": "endophyte evolutionary identification, not proof of causal mammalian toxicity"
+    },
+    {
+      "id": 5147,
+      "ref": "Caradus J.R., Stewart A.V., Hewitt K.G. 2026. Early Contributions Leading to Understanding the Significance of Epichloë Endophyte in Temperate Grasses. NZ J Agric Res 69(5):e70094. DOI 10.1002/jag2.70094",
+      "access": "publisher original HTML relevant paragraphs section 2",
+      "url": "https://doi.org/10.1002/jag2.70094",
+      "finding": "historical temulin/norloline; older animal experiments as reported in review, not independently collated; E. occultans not established as causal in historical mammalian cases; authors favor Claviceps or other mycotoxins, scarce specific documentation, no safety inference"
+    },
+    {
+      "id": 8973,
+      "ref": "CFIA 2024. List of Weed Seeds and Maximum Levels for Feeds, item 3",
+      "access": "official indexed table and record previously collated",
+      "finding": "feed regulation only, not human food threshold"
+    },
+    {
+      "ref": "Thomas H., Archer J.E., Marggraf Turley R. 2016. Remembering Darnel, a Forgotten Plant of Literary, Religious, and Evolutionary Significance. J Ethnobiol 36(1):29–44. DOI 10.2993/0278-0771-36.1.29",
+      "access": "indexed abstract and publisher metadata; already cited in body, not a new structured source",
+      "finding": "cultural and medicinal history; earlier attribution of toxicity to Epichloë needs contrast with 2026 review"
+    }
+  ],
+  "assessment": {
+    "biblical": "probable identification of zizania, no biblical prescription or statement of poison",
+    "historical": "documented as reported traditions in Duke, not verified historical primary testimonies or demonstrated therapy",
+    "phytochemistry": "fungal/plant material and isolated compounds distinguished; historical temulin/norloline attribution not sufficient to establish causality or safe preparation",
+    "clinical": "targeted searches did not locate relevant efficacy trials; not exhaustive, no indication established",
+    "R05_if_hypothetical_record": "traditional for documented reported ethnomedical practices only; insufficient for clinical efficacy; no actual code written",
+    "safety": "historically reported neurologic and gastrointestinal effects; severe cases possible. Do not use for self-treatment or ingest suspected contaminated grain. Contraindications: avoid medicinal use generally. Interaction data not established; no absence inferred."
+  },
+  "decision": "Existing botanical dossier #1981 already covers historic uses, differential taxa, uncertainty, contamination, major toxicology reviews and prevention/urgent care. A second public monograph would substantially duplicate it, risk conflating medical status and poisoning. Retain botany; no draft, no new sources, no links. Document new detail of pp64 and historical temulin terminology here; no need to reopen R04 or amend WP merely for completeness. If later substantiated clinical or distinct historical evidence emerges, reassess.",
+  "reserves": [
+    "No independent new collation of Moldenke original, Tristram, Balfour, Bailey–Danin; no claim that these have no relevant data.",
+    "Original PDFs read via extracted text; no new facsimile visual certification.",
+    "Thomas 2011, Moon 2000, Thomas 2016 full texts and historical original experiments not collated; no systematic clinical review.",
+    "No current backup test because no WP writes; last recorded backup 19:17:34 CET, restore untested; verify before subsequent writes.",
+    "All earlier R01–R06 reserves retained; R08 not started."
+  ],
+  "next": "R07-P02-L02 Morus nigra #2011"
+}
