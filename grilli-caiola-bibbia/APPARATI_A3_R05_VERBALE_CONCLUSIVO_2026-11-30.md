@@ -29,3 +29,6 @@ I codici descrivono il tipo di evidenza documentata, non certezza di efficacia n
 
 ## Passaggio successivo
 R05 tecnicamente conclusa. R06 (sicurezza e tossicologia) da avviare separatamente dopo approvazione; R04 non riaperta. Non sono richiesti ulteriori cicli di riconciliazione R05 salvo nuove modifiche o anomalie documentate.
+
+## Approvazione editoriale
+30/11/2026: approvazione operativa dell'utente («vai») in risposta alla proposta di approvazione del verbale R05 e passaggio a R06. R05 chiusa; riserve conservate.
