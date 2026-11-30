@@ -14,3 +14,6 @@ Tutte le riserve R04/R05 e R06 restano valide, inclusi originali non acquisiti, 
 
 ## Criterio di arresto
 R06 tecnicamente e operativamente conclusa con riserve, sottoposta ad approvazione editoriale. Nessun ulteriore ciclo di audit in assenza di nuove evidenze o anomalie sostanziali. R04/R05 non riaperte; R07/R08 non avviate. Prossimo passaggio soltanto secondo roadmap e approvazione dell'utente.
+
+## Approvazione editoriale
+30 novembre 2026: l'utente approva la chiusura operativa R06 con tutte le riserve documentate («Ok vai e dammi prompt per iniziare in nuova chat»). Autorizzato il passaggio a R07 secondo la roadmap, con preflight in sola lettura; R08 non avviata. Nessuna riapertura di R04–R06 senza nuove evidenze sostanziali.
