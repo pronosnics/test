@@ -1,7 +1,7 @@
 {
   "phase": "R07-P03",
   "date": "2026-12-01",
-  "status": "completed operationally; closure verdict subject to approval",
+  "status": "approved and closed with documented reserves",
   "tests": {
     "botany_versions": true,
     "botany_relation_counts": true,
@@ -115,5 +115,10 @@
     "Clinical R05 code for human research, not established therapeutic indications; wheat bran recognized physiological effect only for specified material.",
     "Backup success reported with archive checksums, restore not tested.",
     "No R08 started. No additional audit loop required; final verdict awaiting approval."
-  ]
+  ],
+  "approval": {
+    "user": "Va bene andiamo avanti",
+    "date": "2026-12-01",
+    "previous_verdict_commit": "ef6daff82b0fa0f44ffdc5d8b5a6baf8fb367059"
+  }
 }
