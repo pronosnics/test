@@ -1,0 +1,506 @@
+{
+  "scope": "G04-D3: historical preparatory journals L07–L09; not fresh collation or current status; no reserve closure",
+  "date": "2026-11-30",
+  "reports": [
+    {
+      "lot": "07A",
+      "file": "APPARATI_A3_R04_L07A_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "d0c8f394ce4f8ac9845996eea5d938f9371e6fc9",
+      "keys": [
+        "phase",
+        "sources",
+        "proposedLinks",
+        "existingSources",
+        "pending"
+      ],
+      "limits": null,
+      "verification": null,
+      "records": [
+        {
+          "id": 9001,
+          "title": "Halegoua-DeMarzio et al. (2023) — Danno epatico associato alla curcuma: casistica DILIN",
+          "doi": "10.1016/j.amjmed.2022.09.026",
+          "url": "https://doi.org/10.1016/j.amjmed.2022.09.026",
+          "body_text": "Liver Injury Associated with Turmeric—A Growing Problem: Ten Cases from the Drug-Induced Liver Injury Network [DILIN]Serie di dieci casi di danno epatico associato a prodotti a base di curcuma nel registro statunitense DILIN, con valutazione esperta della causalità. Nove casi presentavano un quadro epatocellulare; cinque richiesero ricovero, uno ebbe esito fatale. Sette pazienti erano portatori di HLA-B*35:01. Nei sette prodotti analizzati fu confermata la presenza di curcuma, tre contenevano anche piperina. L'associazione genetica non costituisce un test predittivo universale e la casistica non consente di stimare l'incidenza fra tutti i consumatori né di attribuire ogni caso alla piperina. Distinguere integratori ed esposizione culinaria ordinaria. Metadati e abstract originale riprodotto nell'archivio istituzionale Mount Sinai consultati direttamente; accessi PubMed/PMC ed editore non riusciti, testo integrale non collazionato. PMID 36252717; PMCID PMC9892270.Fonte originale",
+          "path": "$.sources.0.readback.data"
+        },
+        {
+          "id": 9002,
+          "title": "TGA (2023) — Avviso sul rischio epatico di curcuma e curcumina",
+          "doi": null,
+          "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/medicines-containing-turmeric-or-curcumin-risk-liver-injury",
+          "body_text": "Medicines containing turmeric or curcumin - risk of liver injuryAvviso australiano di farmacovigilanza del 15 agosto 2023. Su 18 segnalazioni ricevute entro il 29 giugno 2023, nove disponevano di informazioni sufficienti per ipotizzare un nesso con il prodotto. Si tratta di segnalazioni, non di una serie clinica controllata o di una stima dell'incidenza. Il TGA rileva un rischio raro ma potenzialmente grave per prodotti medicinali e integratori, forse maggiore nelle formulazioni a biodisponibilità aumentata o in presenza di precedenti problemi epatici. L'avviso distingue il consumo alimentare abituale della spezia. In caso di sintomi compatibili con danno epatico, come ittero, urine scure o nausea persistente, raccomanda di sospendere il prodotto e richiedere assistenza sanitaria. Pagina istituzionale originale consultata direttamente; non attribuire all'avviso valore di normativa europea.Fonte originale",
+          "path": "$.sources.1.readback.data"
+        },
+        {
+          "id": 9003,
+          "title": "EMA/HMPC (2018) — Monografia europea Curcuma longa L., rhizoma",
+          "doi": null,
+          "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-curcuma-longa-l-rhizoma-revision-1_en.pdf",
+          "body_text": "European Union herbal monograph on Curcuma longa L., rhizoma — Revision 1Monografia europea relativa a specifici preparati medicinali del rizoma. L'indicazione per il sollievo di disturbi digestivi lievi è classificata come uso tradizionale, non well-established use. Sono riportate cautele per patologie epatiche e biliari, ipersensibilità, minori, gravidanza e allattamento; l'assenza di interazioni riportate nella monografia non prova l'assenza di interazioni per qualunque integratore. L'indicazione non è trasferibile a curcumina isolata, prodotti ad assorbimento potenziato o altre patologie. Documento originale consultato, in particolare §§4.1 e 4.3–4.6, pp. 4–5, verificate visivamente. Nessuna posologia riprodotta.Fonte originale",
+          "path": "$.sources.2.readback.data"
+        },
+        {
+          "id": 9004,
+          "title": "EMA/HMPC (2025–2026) — Addendum alla valutazione del rizoma di curcuma",
+          "doi": null,
+          "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-addendum-assessment-report-curcuma-longa-l-rhizoma_en.pdf",
+          "body_text": "Addendum to Assessment report on Curcuma longa L., rhizomaIl riesame considera segnalazioni epatiche, interazioni e variabilità delle preparazioni. Il comitato non ha ritenuto i dati disponibili sufficienti a modificare la monografia europea del 2018, anche per la frequente esposizione concomitante ad altri prodotti e l'incompleta caratterizzazione dei preparati nei casi riferiti. Non è una dichiarazione di sicurezza generale degli integratori: il documento identifica l'opportunità di approfondire le interazioni con potenziatori della biodisponibilità nella prossima revisione. Distinguere il perimetro dei medicinali vegetali descritti nella monografia dagli integratori concentrati. Documento originale, pp. 3, 5–6 controllate visivamente; non riprodotte posologie o quantità.Fonte originale",
+          "path": "$.sources.3.readback.data"
+        }
+      ]
+    },
+    {
+      "lot": "07B",
+      "file": "APPARATI_A3_R04_L07B_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "24541fc06ef56083d307fdaf44a49f0d890e75fa",
+      "keys": [
+        "phase",
+        "sources",
+        "proposedLinks",
+        "existingRelations",
+        "reservations"
+      ],
+      "limits": "Ricerche mirate, non censimento metadati esaustivo. Nessuna modifica alle monografie. EMA ed EFSA già documentate. Yang: preparato misto in un caso; screenshot p493 riuscito, altre pagine 403. IARC §5 diretto, §6 indicizzato. NCCIH diretto. LiverTox e Rabe candidati non creati per accesso diretto bloccato; nessun trasferimento automatico ad A. succotrina.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9011,
+          "title": "Yang et al. (2010) — Epatite tossica associata a preparati orali di aloe",
+          "doi": "10.3346/jkms.2010.25.3.492",
+          "url": "https://jkms.org/pdf/10.3346/jkms.2010.25.3.492",
+          "body_text": "Aloe-induced Toxic HepatitisTre donne ricoverate per epatite acuta dopo assunzione prolungata di preparati orali di aloe. I tre quadri erano epatocellulari; secondo gli autori, la valutazione RUCAM era probabile in due casi e definita in uno, nel quale si verificò una recidiva dopo riassunzione spontanea del prodotto. Gli enzimi epatici tornarono alla normalità dopo sospensione. Nel primo caso il preparato conteneva estratti sia di Aloe arborescens sia di Aloe vera; non è quindi lecito attribuire tutti i casi esclusivamente ad Aloe vera, né estendere il risultato al gel topico purificato o ad Aloe succotrina. La serie non quantifica l'incidenza nella popolazione. Non riprodurre le esposizioni come dosi o soglie sicure, né tentare una riassunzione per verificare la causalità. PMID 20191055; PMCID PMC2826749. PDF originale consultato nelle sezioni cliniche, con verifica visiva riuscita di p. 493; immagini delle altre pagine non accessibili (HTTP 403).Fonte originale",
+          "path": "$.sources.0.readback.data"
+        },
+        {
+          "id": 9012,
+          "title": "NCCIH (2025) — Aloe vera: preparati, evidenze e sicurezza",
+          "doi": null,
+          "url": "https://www.nccih.nih.gov/health/aloe-vera",
+          "body_text": "Aloe Vera: Usefulness and SafetyLa scheda distingue gel interno, lattice periferico e prodotti di foglia intera. Il gel topico è generalmente tollerato, con possibili reazioni cutanee. Il lattice assunto per bocca può causare disturbi gastrointestinali e, se utilizzato eccessivamente, aumentare il rischio di effetti avversi dei glicosidi cardiaci. Sono riportati casi di epatite acuta associati a estratti fogliari orali. I risultati tossicologici dipendono dal materiale esaminato e non si trasferiscono indiscriminatamente a tutti i prodotti; le evidenze sperimentali sulla decolorazione non equivalgono a una garanzia clinica generale. Sono richiamate cautele per gravidanza, allattamento e interazioni farmacologiche. La sintesi non costituisce una nuova sperimentazione. Pagina originale consultata, sezioni Background e What Do We Know About Safety?, aggiornamento febbraio 2025. I nomi latini elencati nella scheda informativa non vanno intesi tutti come sinonimi tassonomici di Aloe vera.Fonte originale",
+          "path": "$.sources.1.readback.data"
+        },
+        {
+          "id": 9013,
+          "title": "IARC (2016) — Aloe vera: valutazione della cancerogenicità degli estratti di foglia intera",
+          "doi": null,
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK350391/",
+          "body_text": "Some Drugs and Herbal Products — Aloe Vera, sections 5–6La monografia distingue gel interno, lattice essiccato, estratto di foglia intera e preparati decolorizzati. Nei ratti esposti per via orale all'estratto di foglia intera esaminato furono osservati aumenti di neoplasie del grosso intestino; nello studio biennale nei topi non emerse un aumento significativo dell'incidenza tumorale. Il gruppo di lavoro non disponeva di dati di cancerogenicità nell'uomo. La valutazione classifica l'estratto di foglia intera di Aloe vera nel gruppo 2B (possibile cancerogeno per l'uomo), non equivale a prova di cancerogenicità umana del gel interno purificato, né quantifica il rischio personale. Non trasferire automaticamente la valutazione ad altre specie di Aloe o ad altri materiali. Sezione 5 consultata direttamente in NCBI Bookshelf (NBK350407); conclusione della sezione 6 verificata nel testo indicizzato NBK350480, apertura diretta bloccata da CAPTCHA. Non effettuata collazione integrale dell'intero volume.Fonte originale",
+          "path": "$.sources.2.readback.data"
+        }
+      ]
+    },
+    {
+      "lot": "07C",
+      "file": "APPARATI_A3_R04_L07C_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "cab9ef4ee57c6b5ec50710c9e77e92ab6b4e1f92",
+      "keys": [
+        "phase",
+        "sources",
+        "proposedLinks",
+        "existingRelations",
+        "proposedSourceMetadataPatch",
+        "reservations"
+      ],
+      "limits": "Ricerche mirate, non censimento metadati esaustivo. Nessuna modifica alle monografie. Nessuna prova clinica specie-specifica emersa; non prova assoluta di assenza. PlantZAfrica apertura 403; nessun record creato. Non trasferire dati di altre Aloe.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9019,
+          "title": "Viljoen e Van Wyk (2001) — Chemotassonomia degli essudati di Aloe, inclusa A. succotrina",
+          "doi": "10.1016/S0305-1978(00)00095-8",
+          "url": "https://doi.org/10.1016/S0305-1978(00)00095-8",
+          "body_text": "A chemotaxonomic and morphological appraisal of Aloe series Purpurascentes, Aloe section Anguialoe and their hybrid, Aloe broomiiIl confronto degli essudati fogliari individua un profilo caratteristico contenente microstigmina in quattro specie della serie Purpurascentes; A. succotrina e A. gariepensis non presentavano i composti diagnostici di quel profilo. Il dato riguarda i marcatori chemotassonomici indagati e non dimostra l'assenza di tutti gli antranoidi, l'innocuità, l'efficacia o una particolare soglia tossicologica. Metadati e abstract originale consultati nell'archivio istituzionale University of Johannesburg; testo integrale dell'editore non accessibile.Fonte originale",
+          "path": "$.sources.0.readback.data"
+        },
+        {
+          "id": 9020,
+          "title": "Dhingra et al. (2014) — Studio preclinico su materiale denominato Aloe succotrina",
+          "doi": "10.1155/2014/243575",
+          "url": "https://doi.org/10.1155/2014/243575",
+          "body_text": "Antihyperlipidemic Activity of Aloe succotrina in Rats: Possibly Mediated by Inhibition of HMG-CoA ReductaseStudio su ratti Wistar con iperlipidemia indotta, gruppi piccoli, che riferisce variazioni del profilo lipidico e di indicatori biochimici epatici. Il §2.3 precisa che il materiale denominato Aloe succotrina era polpa fogliare essiccata fornita da un centro ayurvedico di Jaipur, India; non vi è indicato un voucher botanico né una procedura di autenticazione della specie. Pertanto l'identità di Aloe succotrina Weston non è verificabile indipendentemente da quel testo, e i risultati animali non sono evidenza clinica o prova di sicurezza nell'uomo. Il confronto sperimentale con atorvastatina non consente di proporre la sostituzione di farmaci. Abstract PubMed PMID24693447 e HTML originale Wiley, §§2.3, 2.6 e abstract consultati; PMC bloccato da CAPTCHA. Nessuna posologia riportata.Fonte originale",
+          "path": "$.sources.1.readback.data"
+        },
+        {
+          "id": 9021,
+          "title": "Brendler e Cock (2022) — Storia del commercio e identità farmacognostica delle aloe amare del Capo",
+          "doi": "10.1016/j.sajb.2021.11.054",
+          "url": "https://doi.org/10.1016/j.sajb.2021.11.054",
+          "body_text": "Cape aloe bitters – past and presentRassegna storico-commerciale e farmacognostica dei prodotti Cape Aloe, centrata su Aloe ferox, distinta da Aloe vera e Aloe perryi di Socotra. Gli autori discutono l'erronea attribuzione geografica storica di Aloe succotrina e la confusione fra denominazioni commerciali, farmacopeiche e tassonomiche. La letteratura su sicurezza e attività di Cape Aloe non è prova di equivalenza farmacologica con A. succotrina Weston. Le considerazioni regolatorie della rassegna del 2022 sono storicamente contestualizzate e non certificano la normativa vigente. Metadati, abstract e sezioni 1 e 3 del testo editoriale indicizzato consultati; apertura diretta DOI non riuscita, non collazione integrale.Fonte originale",
+          "path": "$.sources.2.readback.data"
+        }
+      ]
+    },
+    {
+      "lot": "07D",
+      "file": "APPARATI_A3_R04_L07D_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "1ffd4f2c15f2c41b3f5d3d02217a74f7ecd67ea6",
+      "keys": [
+        "phase",
+        "sources",
+        "proposedLinks",
+        "existingRelations",
+        "existingSources",
+        "proposedIntegration",
+        "reservations"
+      ],
+      "limits": "Ricerche mirate, non censimento metadati esaustivo. Nessuna modifica alle monografie. Morishita abstract riprodotto/indicizzato, Vanderperren abstract diretto, PDF EMA pp3–4 verificati visivamente.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9027,
+          "title": "Morishita et al. (2021) — Senna e ossido di magnesio nella stipsi cronica: studio randomizzato",
+          "doi": "10.14309/ajg.0000000000000942",
+          "url": "https://doi.org/10.14309/ajg.0000000000000942",
+          "body_text": "Senna Versus Magnesium Oxide for the Treatment of Chronic Constipation: A Randomized, Placebo-Controlled TrialStudio in doppio cieco su 90 partecipanti in tre gruppi (senna, ossido di magnesio, placebo), durata 28 giorni. L'abstract riferisce miglioramento globale nel 69,2% del gruppo senna, 68,3% del gruppo ossido di magnesio e 11,7% del placebo; nessun evento avverso grave correlato al trattamento nel breve periodo. La linea guida AGA–ACG 2023 considera il confronto senna-placebo di 60 persone e valuta bassa la certezza complessiva. Il campione prevalentemente femminile e la breve durata limitano generalizzabilità e conclusioni sulla sicurezza prolungata; non costituisce dimostrazione di equivalenza tra i due trattamenti. PMID 32969946. Abstract originale riprodotto nella Nutrition Evidence Database e indicizzato su PubMed; editore e PubMed diretti non accessibili, testo integrale non collazionato. Nessuna posologia proposta.Fonte originale",
+          "path": "$.sources.0.readback.data"
+        },
+        {
+          "id": 9028,
+          "title": "Vanderperren et al. (2005) — Insufficienza epatica e renale associata ad abuso di senna",
+          "doi": "10.1345/aph.1E670",
+          "url": "https://doi.org/10.1345/aph.1E670",
+          "body_text": "Acute liver failure with renal impairment related to the abuse of senna anthraquinone glycosidesCaso clinico di una donna di 52 anni con insufficienza epatica acuta e compromissione renale dopo consumo eccessivo e cronico di una tisana di frutti di senna; recupero con cure di supporto. Gli autori giudicano possibile il nesso causale con l'abuso di senna. La presenza di cadmio nelle urine suggeriva una possibile contaminazione non confermata: non attribuire con certezza la lesione renale ai sennosidi. Il caso non determina incidenza, soglie tossiche o rischio dei preparati medicinali standardizzati a breve termine. PMID 15956233, abstract originale PubMed consultato direttamente; testo integrale non collazionato. Nessuna quantità o procedura riprodotta.Fonte originale",
+          "path": "$.sources.1.readback.data"
+        },
+        {
+          "id": 9029,
+          "title": "EMA/HMPC (2022) — Addendum tossicologico Sennae folium",
+          "doi": null,
+          "url": "https://www.ema.europa.eu/en/documents/herbal-report/addendum-assessment-report-cassia-senna-l-cassia-angustifolia-vahl-folium_en.pdf",
+          "body_text": "Addendum to Assessment report on Cassia senna L., Cassia angustifolia Vahl, foliumRiesame non programmato di due studi non clinici sull'aloe-emodina (Nesslany 2009, Galli 2021). L'HMPC ha giudicato negativi o inconclusivi i risultati dei saggi comet nel loro insieme, mantenendo le precauzioni e chiedendo ulteriori dati su materiali caratterizzati. Decisione a maggioranza di non rivedere la monografia. Non dimostra assenza di genotossicità per ogni preparato o sicurezza generale dei derivati idrossiantracenici. Distinguere il documento di riesame dalla monografia regolatoria delle foglie già registrata. PDF originale pp. 2–4 consultato; pp. 3–4 verificate visivamente.Fonte originale",
+          "path": "$.sources.2.readback.data"
+        },
+        {
+          "id": 9030,
+          "title": "EMA/HMPC (2022) — Addendum tossicologico Sennae fructus",
+          "doi": null,
+          "url": "https://www.ema.europa.eu/en/documents/herbal-report/addendum-assessment-report-cassia-senna-l-cassia-angustifolia-vahl-fructus_en.pdf",
+          "body_text": "Addendum to Assessment report on Cassia senna L., Cassia angustifolia Vahl, fructusRiesame dei medesimi due studi non clinici sull'aloe-emodina riferito alla monografia dei frutti, distinta da quella delle foglie. I saggi comet hanno prodotto risultati negativi o inconclusivi secondo HMPC; richiesti ulteriori dati sperimentali e mantenute le precauzioni. Il comitato ha deciso a maggioranza di non rivedere la monografia. Non sono due serie sperimentali indipendenti rispetto all'addendum folium, né una certificazione di sicurezza generalizzata. PDF originale pp. 2–4 consultato; pp. 3–4 verificate visivamente.Fonte originale",
+          "path": "$.sources.3.readback.data"
+        }
+      ]
+    },
+    {
+      "lot": "08A",
+      "file": "APPARATI_A3_R04_L08A_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "176ad1024631765eaa3591c60406cf1701dc8a09",
+      "keys": [
+        "phase",
+        "sources",
+        "proposedLinks",
+        "existingRelations",
+        "proposedExistingSourceIntegration",
+        "proposedMonographIntegration",
+        "reservations"
+      ],
+      "limits": "Search by titles/authors/DOIs did not reveal equivalent record; not exhaustive metadata scan. No new clinical case specifically Paliurus identified in targeted search, not proof of absence. No raw-data reanalysis, no independent herbarium verification or complete supplements collation. No modifications to published records.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9037,
+          "title": "EFSA CONTAM (2019) — Valutazione del rischio dei glicosidi cianogenici negli alimenti",
+          "doi": "10.2903/j.efsa.2019.5662",
+          "url": "https://doi.org/10.2903/j.efsa.2019.5662",
+          "body_text": "Evaluation of the health risks related to the presence of cyanogenic glycosides in foods other than raw apricot kernelsIl parere estende la valutazione del rischio acuto del cianuro a fonti alimentari differenti, considerando esposizione, biodisponibilità e variabilità del rilascio. Il valore di riferimento acuto è espresso rispetto al peso corporeo, non alla massa dei semi: non può essere confrontato direttamente con concentrazioni nel materiale vegetale. I dati non consentono di stabilire un valore guida sanitario per esposizione cronica. Il documento non costituisce una valutazione specifica di Paliurus spina-christi, né ne certifica commestibilità o sicurezza. Testo originale HTML Wiley consultato nelle sezioni Summary, 1.2, 4.9 e conclusioni; nessun calcolo di dosi o soglie di consumo proposto.Fonte originale",
+          "path": "$.sources.0.readback.data"
+        },
+        {
+          "id": 9038,
+          "title": "Mousavi Esfahani et al. (2023) — Paliurus spina-christi: estratti e metabolismo cellulare del glucosio",
+          "doi": "10.1186/s12906-023-03977-y",
+          "url": "https://doi.org/10.1186/s12906-023-03977-y",
+          "body_text": "Paliurus spina-christi Mill fruit extracts improve glucose uptake and activate the insulin signaling pathways in HepG2 insulin-resistant cellsStudio su cellule HepG2 con insulino-resistenza indotta: gli estratti metanolico e totale hanno modificato l'utilizzazione del glucosio e alcuni mediatori delle vie AKT/AMPK. Un estratto ha mostrato maggiore citotossicità rispetto agli altri. La tabella 2 riferisce un test qualitativo negativo per glicosidi cianogenici nell'estratto totale esaminato; ciò non esclude composti cianogenici in altri materiali o nei semi. Il titolo e le sezioni dei risultati indicano frutti, mentre Materials and methods menziona parti aeree essiccate: questa ambiguità limita la precisa attribuzione alla parte vegetale. Il codice di identificazione botanica corretto è 7084-TEH, come da erratum del 2024 (DOI 10.1186/s12906-024-04714-9). Non dimostra efficacia antidiabetica o sicurezza nell'uomo. HTML originale Springer, abstract, metodi, risultati e change history consultati; supplementi e campione d'erbario non verificati autonomamente. PMID 37158952.Fonte originale",
+          "path": "$.sources.1.readback.data"
+        },
+        {
+          "id": 9039,
+          "title": "Mousavi Esfahani et al. (2024) — Correzione del codice botanico di Paliurus spina-christi",
+          "doi": "10.1186/s12906-024-04714-9",
+          "url": "https://doi.org/10.1186/s12906-024-04714-9",
+          "body_text": "Correction: Paliurus spina-christi Mill fruit extracts improve glucose uptake and activate the insulin signaling pathways in HepG2 insulin-resistant cellsErratum ufficiale relativo all'articolo del 2023 (DOI 10.1186/s12906-023-03977-y). Corregge il codice di identificazione botanica da 6761-TEH a 7084-TEH nei materiali e metodi. L'articolo originale è stato aggiornato. Non rappresenta uno studio farmacologico indipendente, non risolve l'ambiguità sulla parte vegetale utilizzata e non costituisce una verifica diretta del campione d'erbario. Testo HTML originale dell'editore consultato direttamente.Fonte originale",
+          "path": "$.sources.2.readback.data"
+        }
+      ]
+    },
+    {
+      "lot": "08B",
+      "file": "APPARATI_A3_R04_L08B_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "15b1f6f4622b1c170b15ca18bbfe25584e5feee7",
+      "keys": [
+        "phase",
+        "sources",
+        "proposedLinks",
+        "existingRelations",
+        "integration",
+        "reservations"
+      ],
+      "limits": "Ricerche mirate per DOI/titolo/autori; non censimento metadati esaustivo. Articolo 1997 abstract originale, no full text/voucher. Szabó HTML sezioni pertinenti, no dati grezzi. Bonn pagina senza anno. Herlem-Gaulier 1966 solo titolo e metadati, non creato; Poison Control già #4993, non duplicare.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9046,
+          "title": "Atta-ur-Rahman et al. (1997) — Alcaloidi steroidei di Buxus longifolia",
+          "doi": "10.1021/np970207e",
+          "url": "https://doi.org/10.1021/np970207e",
+          "body_text": "New steroidal alkaloids from Buxus longifoliaL'abstract originale documenta l'isolamento di quattro nuovi alcaloidi steroidei e due già conosciuti dalle foglie identificate come Buxus longifolia; i quattro nuovi composti hanno mostrato attività antibatterica sperimentale. POWO considera B. longifolia Boiss. sinonimo di B. balearica Lam.; la sinonimia del nome non equivale a verifica indipendente del campione originale. Non si tratta di una prova terapeutica clinica né di una valutazione di sicurezza. PMID 9358638, abstract e metadati PubMed consultati direttamente; testo integrale e voucher non verificati.Fonte originale",
+          "path": "$.sources.0.readback.data"
+        },
+        {
+          "id": 9047,
+          "title": "Szabó e Schmidt (2022) — Variabilità degli alcaloidi di Buxus sempervirens",
+          "doi": "10.3390/molecules27010082",
+          "url": "https://doi.org/10.3390/molecules27010082",
+          "body_text": "Investigation of the Variability of Alkaloids in Buxus sempervirens L. Using Multivariate Data Analysis of LC/MS ProfilesStudio analitico su 30 estratti, ricavati da foglie e rametti delle due varietà denominate arborescens e suffruticosa dagli autori. L'analisi multivariata dei profili LC/MS evidenzia differenze fra organi, varietà e stagioni; alcuni costituenti risultano caratteristici dei gruppi studiati. I profili analitici non costituiscono una misura clinica del rischio, una prova di sicurezza o di efficacia terapeutica, né sono automaticamente trasferibili a B. balearica. HTML originale MDPI consultato, abstract e §§1, 2, 2.1; nessuna riproduzione delle condizioni di estrazione, nessuna collazione autonoma dei dati grezzi. PMID 35011313.Fonte originale",
+          "path": "$.sources.1.readback.data"
+        },
+        {
+          "id": 9048,
+          "title": "Centro antiveleni di Bonn — Buxus sempervirens: evidenze umane e veterinarie",
+          "doi": null,
+          "url": "https://gizbonn.de/giftzentrale-bonn/pflanzen/buchsbaum-immergruener",
+          "body_text": "Buchsbaum, immergrüner (Buxus sempervirens)La scheda distingue i possibili sintomi da ingestione dagli episodi effettivamente descritti. Riporta un episodio pediatrico di apatia transitoria seguita da ipereccitabilità e dichiara di non disporre di segnalazioni di intossicazioni umane gravi; descrive invece episodi veterinari gravi. Non è un censimento esaustivo della letteratura clinica né prova di innocuità, e non consente stime di frequenza o trasferimento quantitativo all'uomo o a B. balearica. Pagina originale consultata direttamente; data di pubblicazione non esposta. In caso di ingestione sospetta, contattare un centro antiveleni; non utilizzare preparazioni domestiche.Fonte originale",
+          "path": "$.sources.2.readback.data"
+        }
+      ]
+    },
+    {
+      "lot": "08C",
+      "file": "APPARATI_A3_R04_L08C_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "27cf5dd123a38d1563a874902405f7530f32e613",
+      "keys": [
+        "phase",
+        "sources",
+        "proposedLinks",
+        "existingRelations",
+        "integration",
+        "reservations"
+      ],
+      "limits": "Abstract originali e metadati PubMed direttamente consultati, Springer non accessibile, nessuna collazione full text/dati grezzi. Ricerche mirate per DOI/titolo/autori, non censimento esaustivo. IARC §5 HTML diretto conferma classificazione preesistente. Nessuna modifica alle monografie.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9056,
+          "title": "Ishii et al. (2014) — Addotti del DNA e mutagenesi renale del colorante di robbia",
+          "doi": "10.1007/s00216-014-7621-2",
+          "url": "https://doi.org/10.1007/s00216-014-7621-2",
+          "body_text": "Combined application of comprehensive analysis for DNA modification and reporter gene mutation assay to evaluate kidneys of gpt delta rats given madder color or its constituentsStudio animale meccanicistico su ratti gpt delta: identificazione di addotti del DNA derivati dalla lucidina nei reni dopo esposizione al lucidin-3-O-primeveroside (LuP). I profili di addotti del colorante e di LuP sono risultati simili, differenti da quelli dell'alizarina. Il marcatore di danno ossidativo 8-OHdG aumentava con colorante e alizarina, mentre incrementi significativi delle frequenze di mutazione gpt e Spi− erano osservati con colorante e LuP. Gli autori suggeriscono il contributo di LuP alla cancerogenesi renale del colorante nel modello animale. Il lavoro non dimostra carcinogenicità umana o soglie di sicurezza, né rappresenta necessariamente una replica indipendente del programma giapponese già documentato. PMID 24493334; metadati e abstract originale PubMed consultati direttamente, testo integrale dell'editore non accessibile.Fonte originale",
+          "path": "$.sources.0.readback.data"
+        },
+        {
+          "id": 9057,
+          "title": "Mitsumoto et al. (2023) — Genotossicità renale sito-specifica della rubiadina",
+          "doi": "10.1007/s00204-023-03610-4",
+          "url": "https://doi.org/10.1007/s00204-023-03610-4",
+          "body_text": "Site-specific genotoxicity of rubiadin: localization and histopathological changes in the kidneys of ratsStudio meccanicistico su ratti gpt delta maschi, durata 28 giorni. L'imaging mediante spettrometria di massa localizza rubiadina e metaboliti nella striscia esterna della midollare renale esterna (OSOM), associati ad alterazioni dell'epitelio dei tubuli prossimali, marcatori di danno al DNA e frequenze di mutazione maggiori nella midollare rispetto alla corticale. Lo spettro mutazionale è coerente con quello già osservato per il colorante di robbia. Gli autori propongono un meccanismo per la localizzazione delle lesioni renali nel modello animale. Il risultato non costituisce dimostrazione di tumori indotti nei 28 giorni, rischio quantitativo umano o sicurezza/insicurezza clinica dei tessuti tinti. PMID 37794257; abstract e metadati originali PubMed consultati direttamente; testo integrale Springer non accessibile. Autori e istituzioni in parte coincidenti con studi precedenti, non replica indipendente attribuita.Fonte originale",
+          "path": "$.sources.1.readback.data"
+        }
+      ]
+    },
+    {
+      "lot": "08D",
+      "file": "APPARATI_A3_R04_L08D_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "43b6478b528e81257767ac50feda4cfe94465564",
+      "keys": [
+        "phase",
+        "sources",
+        "proposedLinks",
+        "existingRelations",
+        "integration",
+        "proposedExistingLinks",
+        "reservations"
+      ],
+      "limits": "Ricerche mirate, non censimento metadati esaustivo. Waites e Renner HTML diretto; Liu abstract indicizzato e metadati, full text non verificato. Yu e Chan 1998 contestano interpretazione/variabilità delle segnalazioni, non prova sicurezza: DOI10.1046/j.1365-2605.1998.00091.x HTML diretto, non creato; nessuna affermazione normativa attuale. Nessuna modifica monografie.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9062,
+          "title": "Waites, Wang e Griffin (1998) — Gossipolo e mancata accettazione come contraccettivo reversibile",
+          "doi": "10.1046/j.1365-2605.1998.00092.x",
+          "url": "https://doi.org/10.1046/j.1365-2605.1998.00092.x",
+          "body_text": "Gossypol: reasons for its failure to be accepted as a safe, reversible male antifertility drugRassegna delle indagini animali e cliniche che portarono il programma HRP dell'OMS a interrompere il sostegno allo sviluppo del gossipolo come contraccettivo maschile. Documenta ipokaliemia anche grave e recupero non sempre completo della spermatogenesi. Nel follow-up citato di 46 uomini in due centri, 10 erano ancora azoospermici dopo un follow-up mediano di 1,9 anni; la persistenza osservata non equivale necessariamente a irreversibilità dimostrata per ogni individuo. Il comitato giudicò inaccettabile il rapporto beneficio/rischio per uomini sani. Gli autori discutono variabilità delle segnalazioni e incertezze sui meccanismi dell'ipokaliemia. Si tratta di una rassegna storica su preparati di gossipolo, non di una valutazione clinica specifica di Gossypium herbaceum, di tutti i prodotti cotonieri o della normativa vigente. HTML originale Wiley consultato nelle sezioni Introduction, ipokaliemia, Reversibility e Conclusions; PMID 9639146.Fonte originale",
+          "path": "$.sources.0.readback.data"
+        },
+        {
+          "id": 9063,
+          "title": "Liu e Lyle (1987) — Gossipolo: studio clinico sull’ipokaliemia",
+          "doi": "10.1016/S0015-0282(16)59419-9",
+          "url": "https://doi.org/10.1016/S0015-0282(16)59419-9",
+          "body_text": "Clinical trial of gossypol as a male contraceptive drug. Part II. Hypokalemia study.Studio randomizzato controllato che valutò strategie per mitigare la riduzione del potassio sierico associata al gossipolo. Secondo l'abstract originale, le strategie testate non impedirono o invertirono adeguatamente la riduzione del potassio. Il risultato sostiene la rilevanza clinica dell'ipokaliemia e non giustifica tentativi di automedicazione o correzione autonoma con integratori o farmaci. Il meccanismo renale resta un'ipotesi discussa, non una conclusione universale. PMID 3305088; abstract originale indicizzato su PubMed e ScienceDirect, metadati corroborati; aperture dirette non riuscite, testo integrale non collazionato. Nessun dato di posologia riprodotto.Fonte originale",
+          "path": "$.sources.1.readback.data"
+        },
+        {
+          "id": 9064,
+          "title": "Renner et al. (2022) — Revisione sistematica degli studi oncologici sul gossipolo e AT-101",
+          "doi": "10.3390/ph15020144",
+          "url": "https://doi.org/10.3390/ph15020144",
+          "body_text": "Systematic Review of Gossypol/AT-101 in Cancer Clinical TrialsRevisione sistematica con sintesi narrativa di 17 studi clinici e 759 partecipanti, comprendenti quattro studi randomizzati. Gli studi riguardano il composto isolato o AT-101 in monoterapia o in associazione a trattamenti oncologici; i risultati sono eterogenei, talora favorevoli in sottogruppi, e diversi studi sono stati interrotti per mancato raggiungimento degli obiettivi. Gli autori chiedono ulteriori studi controllati e una migliore definizione della sicurezza. Nei trattamenti combinati non è possibile attribuire automaticamente gli effetti al solo AT-101. Non prova efficacia o sicurezza di preparati vegetali di cotone, né giustifica sostituzione di terapie oncologiche. HTML originale MDPI consultato: abstract, Methods, Results, Summary e Conclusions; PMID 35215257. Nessun dato posologico riportato.Fonte originale",
+          "path": "$.sources.2.readback.data"
+        }
+      ]
+    },
+    {
+      "lot": "09A",
+      "file": "APPARATI_A3_R04_L09A_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "1cb2e72cd46fbb0a0114ce32651c4f83a647c0a6",
+      "keys": [
+        "phase",
+        "sources",
+        "proposedLinks",
+        "existingRelations",
+        "proposedSourceMetadataPatch",
+        "integration",
+        "reservations"
+      ],
+      "limits": "Ricerche mirate, non censimento metadati esaustivo. PDF Gallo testo consultato, screenshot 403, supplementi non collazionati; discordanza high/low-V/C in conclusione documentata. Rabey abstract diretto PMC, full text non collazionato; Luzzatto 2024 e Serreli 2026 HTML diretto. Nessuna modifica monografie o fonte #4133 prima di approvazione.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9070,
+          "title": "Gallo et al. (2018) — Fave a basso contenuto di vicina e convicina: studio clinico circoscritto",
+          "doi": "10.1182/blood-2017-09-806364",
+          "url": "https://doi.org/10.1182/blood-2017-09-806364",
+          "body_text": "No red blood cell damage and no hemolysis in G6PD-deficient subjects after ingestion of low vicine/convicine Vicia faba seedsStudio su 14 adulti G6PD-deficienti di ascendenza sarda (sette uomini emizigoti e sette donne eterozigoti) e nove controlli non carenti. Dopo esposizione controllata a una specifica cultivar a basso contenuto di vicina e convicina, non furono osservate modificazioni significative dei marcatori eritrocitari di danno ossidativo né dei parametri di emolisi nei due giorni di follow-up dei soggetti carenti. I controlli non carenti furono studiati anche con fave a contenuto elevato; non vi fu un confronto di esposizione a fave ad alto contenuto nei soggetti carenti. Il campione piccolo, la selezione degli adulti mai esposti prima alle fave e il materiale specifico limitano la generalizzabilità. Nel paragrafo conclusivo compare una discordanza testuale (high-V/C invece di low-V/C) rispetto a metodi, figura 2 e risultati; interpretazione basata sul protocollo e sui risultati, non sulla frase isolata. La lettera non dimostra sicurezza universale e non autorizza prove alimentari domestiche nelle persone G6PD-deficienti. PDF editoriale depositato dall'Università di Torino consultato come testo, pp.1621–1625; verifica visiva bloccata HTTP403, supplementi non collazionati. PMID29467185.Fonte originale",
+          "path": "$.sources.0.readback.data"
+        },
+        {
+          "id": 9071,
+          "title": "Luzzatto et al. (2024) — Nuova classificazione OMS delle varianti G6PD",
+          "doi": "10.2471/BLT.23.291224",
+          "url": "https://doi.org/10.2471/BLT.23.291224",
+          "body_text": "New WHO classification of genetic variants causing G6PD deficiencyIl documento illustra la classificazione delle varianti genetiche G6PD approvata con modifiche nel marzo 2022: le precedenti classi II e III confluiscono nella classe B, associata a rischio di ittero neonatale ed emolisi acuta provocata da fave, farmaci o infezioni. Le classi A, C e U hanno significati distinti. La classificazione riguarda le varianti genetiche, non il singolo paziente: l'attività enzimatica individuale può differire dalla mediana della variante. Non ricavare una soglia individuale di consumo sicuro da queste categorie. Testo originale PMC consultato direttamente, inclusa tabella 1. PMID39070600.Fonte originale",
+          "path": "$.sources.1.readback.data"
+        },
+        {
+          "id": 9072,
+          "title": "Rabey et al. (1992) — Fave, levodopa plasmatica e discinesie nel Parkinson",
+          "doi": "10.1136/jnnp.55.8.725",
+          "url": "https://doi.org/10.1136/jnnp.55.8.725",
+          "body_text": "Improvement of parkinsonian features correlate with high plasma levodopa values after broad bean (Vicia faba) consumptionStudio clinico di breve durata su cinque volontari sani e sei pazienti con malattia di Parkinson. L'abstract originale riferisce aumento della levodopa plasmatica e miglioramento motorio nel breve periodo, con discinesie gravi in tre pazienti. La casistica ridotta e il breve periodo di osservazione non stabiliscono efficacia comparativa, sicurezza a lungo termine o possibilità di sostituire levodopa prescritta. Il risultato documenta la rilevanza farmacologica dell'alimento e il rischio di effetti indesiderati; non modificare autonomamente terapia o dieta terapeutica. Nessun regime di assunzione riprodotto. Abstract e metadati originali consultati direttamente su PMC; editore non accessibile, testo integrale non collazionato. PMID1527547.Fonte originale",
+          "path": "$.sources.2.readback.data"
+        },
+        {
+          "id": 9073,
+          "title": "Serreli et al. (2026) — Conoscenze e sintomi autoriferiti nel deficit G6PD in Sardegna",
+          "doi": "10.3390/nu18111648",
+          "url": "https://doi.org/10.3390/nu18111648",
+          "body_text": "Awareness, Knowledge, and Self-Reported Clinical Experiences Related to Glucose-6-Phosphate Dehydrogenase Deficiency in Sardinia (Italy): A Descriptive Cross-Sectional SurveyIndagine tramite questionario online somministrato a maggio–giugno 2025, 536 rispondenti; campionamento di convenienza, sovrarappresentazione di donne e famiglie interessate dal deficit G6PD. Il 25,93% del campione (139/536) riferiva malessere dopo odore di fave o inalazione di polline; il dato è autoriferito e non costituisce documentazione clinico-laboratoristica di emolisi né dimostrazione di causalità. Anche lo stato G6PD era autoriferito. Non dedurre prevalenza nella popolazione generale né negare eventuali reazioni allergiche/respiratorie. Il lavoro non modifica il rischio emolitico documentato per ingestione. Testo originale MDPI consultato direttamente, abstract, risultati §3 e discussione §4, limiti §4.5. PMID42280292.Fonte originale",
+          "path": "$.sources.3.readback.data"
+        }
+      ]
+    },
+    {
+      "lot": "09C",
+      "file": "APPARATI_A3_R04_L09C_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "46393199a4d6cc589c34d7d5cd1d38e682355590",
+      "keys": [
+        "date",
+        "scope",
+        "snapshot_commit",
+        "drafts",
+        "proposed_links",
+        "limitations"
+      ],
+      "limits": "Epstein abstract; EUR-Lex consolidated 18/05/2026 English indexed excerpt, direct full access limited; targeted duplicate search only. No changes to monographs.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9086,
+          "title": "Epstein et al. (1980) — Costus e sensibilizzazione crociata ai lattoni sesquiterpenici",
+          "doi": "10.1001/archderm.116.1.59",
+          "url": "https://doi.org/10.1001/archderm.116.1.59",
+          "body_text": "Sesquiterpene lactone dermatitis. Cross-sensitivity in costus-sensitized patientsStudio di patch test su 13 pazienti già sensibilizzati al costus con 38 lattoni sesquiterpenici appartenenti a cinque classi. Sono documentate reazioni crociate fra composti strutturalmente affini e fra classi diverse; non tutti i lattoni studiati risultarono reattivi. La selezione di pazienti già sensibilizzati impedisce di stimare il rischio nella popolazione generale. Lavoro pertinente alla dermatite allergica da contatto, non alla sicurezza sistemica o all’efficacia terapeutica della radice. Abstract originale e metadati PubMed consultati; testo integrale non collazionato. PMID 7352764.Fonte originale",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9087,
+          "title": "Regolamento (CE) 1223/2009 — Olio di radice di costus nei cosmetici",
+          "doi": null,
+          "url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+          "body_text": "Regolamento (CE) n. 1223/2009 sui prodotti cosmetici, allegato II, voce 1133. L’olio di radice di costus (Saussurea lappa Clarke, CAS 8023-88-9) figura tra le sostanze vietate quando utilizzato come ingrediente di fragranza. La previsione riguarda questa specifica materia prima e destinazione d’uso cosmetica; non equivale a un divieto indiscriminato di ogni parte vegetale o impiego, né autorizza gli altri usi. La direttiva 2005/42/CE documenta l’origine della restrizione legata alla tossicità cutanea. Voce verificata nel testo originale e nel consolidato EUR-Lex del 18 maggio 2026 in inglese indicizzato; apertura diretta integrale limitata. Non certificata l’assenza di aggiornamenti successivi.Regolamento originale · Testo consolidato",
+          "path": "$.drafts.1"
+        }
+      ]
+    },
+    {
+      "lot": "09D",
+      "file": "APPARATI_A3_R04_L09D_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "6d7859e549dbaca1a759e98ef46a127d4d3f99e6",
+      "keys": [
+        "scope",
+        "snapshot_commit",
+        "drafts",
+        "proposed_links",
+        "limitations"
+      ],
+      "limits": "2019 abstract only; 2022 HTML sections consulted, independence of cohorts not certified; EDA original PDF, cover and pages 5–7 visually verified; targeted duplicate search only. Costus remains pending explicit approval.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9089,
+          "title": "Md Zin et al. (2019) — Anastatica e tossicità prenatale nel ratto",
+          "doi": "10.1016/j.jep.2019.112180",
+          "url": "https://doi.org/10.1016/j.jep.2019.112180",
+          "body_text": "Abstract originale PubMed (PMID 31445135): quattro gruppi di dieci femmine di ratto, con controllo; gli autori riportano riduzione dell'accrescimento materno corretto e del peso fetale e anomalie congenite in alcuni gruppi esposti all'estratto acquoso. Risposta non monotona, nessuna soglia umana di sicurezza deducibile. Testo integrale non collazionato; evidenza preclinica, non dimostrazione di teratogenicità umana.Fonte originale",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9090,
+          "title": "Md Zin et al. (2022) — Anastatica e anomalie scheletriche prenatali nel ratto",
+          "doi": "10.3390/children9050763",
+          "url": "https://doi.org/10.3390/children9050763",
+          "body_text": "HTML PMC9140171, §§2.1, 2.2, 2.4 e discussione: voucher KLU49457, 32 ratte gravide in quattro gruppi; anomalie scheletriche in alcuni feti esposti. Il lavoro appartiene allo stesso filone del 2019; indipendenza dei campioni non certificata. Non permette di stimare rischio umano né definire una dose sicura. PMID 35626940.Fonte originale",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9091,
+          "title": "Egyptian Drug Authority (2023) — Anastatica hierochuntica e sicurezza in gravidanza",
+          "doi": null,
+          "url": "https://dev.edaegypt.gov.eg/media/3wah1a5o/anastatica-hierochuntica_1.pdf",
+          "body_text": "PDF originale, §§5, 8–15; copertina e pp. digitali 5–7 verificate visivamente. La monografia distingue impieghi tradizionali e dati sperimentali, raccomanda di evitare in gravidanza e sconsiglia l'allattamento per dati insufficienti. Assenza di segnalazioni non equivale a sicurezza. Le citazioni sperimentali della monografia non sono repliche indipendenti degli studi primari; non costituisce autorizzazione UE né prova clinica di efficacia ostetrica.Fonte originale",
+          "path": "$.drafts.2"
+        }
+      ]
+    },
+    {
+      "lot": "09_EF",
+      "file": "APPARATI_A3_R04_L09_EF_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "3aadaa0da50808b57a33a62f15289133433f905c",
+      "keys": [
+        "scope",
+        "snapshot_commit",
+        "drafts",
+        "proposed_links",
+        "limitations"
+      ],
+      "limits": "Aloui abstract; Lahna PDF text, screenshot 404; Nofal PDF pp44–45 screenshots, voucher not identified; targeted duplicate search only. No changes to monographs.",
+      "verification": null,
+      "records": [
+        {
+          "id": 9100,
+          "title": "Aloui et al. (2010) — Danno renale acuto associato ad Artemisia herba-alba",
+          "doi": "10.3109/0886022X.2010.501932",
+          "url": "https://doi.org/10.3109/0886022X.2010.501932",
+          "body_text": "Abstract PubMed PMID20722571: uomo di 59 anni con diabete e grave insufficienza renale acuta, biopsia compatibile con nefrosi osmotica e anamnesi di consumo di materiale denominato Artemisia herba-alba. Segnale clinico di possibile associazione, non causalità dimostrata né incidenza; autenticazione botanica del prodotto non documentata nell'abstract. Testo integrale non collazionato.Fonte originale",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9101,
+          "title": "Lahna et al. (2020) — Tossicità renale sperimentale di Artemisia herba-alba",
+          "doi": "10.4103/pr.pr_4_20",
+          "url": "https://doi.org/10.4103/pr.pr_4_20",
+          "body_text": "Materiale marocchino di Ighram (Taroudant), identificazione botanica e voucher 43130 dichiarati dagli autori. Nei ratti esposti all'estratto acquoso sono riferiti aumenti di creatinina e urea e alterazioni istologiche renali in alcuni gruppi; nessun incremento significativo delle transaminasi riportato nell'abstract. Campioni piccoli e formulazioni specifiche; formulazioni discordanti sulle soglie nell'articolo, non riprodotte come valori affidabili. Testo del PDF originale e abstract editoriale consultati, screenshot pp.208 e210 non disponibili (404); nessuna soglia umana inferibile.Fonte originale",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9102,
+          "title": "Nofal et al. (2009) — Artemisia judaica: tossicologia e metabolismo glucidico nei roditori",
+          "doi": null,
+          "url": "https://arnmsmb.com/old/rjmms/rjmms/2009/42-48.pdf",
+          "body_text": "PDF originale pp.42–48; parti aeree raccolte nel Sinai meridionale nel 2003 e autenticate da Salwa Ali Kawashty, codice voucher non individuato. Dopo due mesi nei ratti gli autori riportano aumenti di ALT, AST e fosfatasi alcalina nei gruppi trattati (pp.44–45, tabelle 2–4); nessun aumento significativo di urea o creatinina riferito nel testo. Gli estratti ridussero la glicemia nel modello diabetico, non prova clinica di efficacia né di sicurezza. La conclusione di innocuità degli autori va ridimensionata alla luce delle alterazioni biochimiche. Discordanza di unità della dose letale minima nel testo p.44 rispetto alla tabella 1, non utilizzata. Screenshot pp.44–45 verificati; nessuna estrapolazione di dose umana. Studio già citato in EDA e nella revisione 2022, non replica indipendente.Fonte originale",
+          "path": "$.drafts.2"
+        }
+      ]
+    }
+  ]
+}
