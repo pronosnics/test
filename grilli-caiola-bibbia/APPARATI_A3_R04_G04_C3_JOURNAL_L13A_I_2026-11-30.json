@@ -1,0 +1,726 @@
+{
+  "scope": "G04-C3 documentary index L13A–I draft journals; historic evidence only, not present status or fresh primary-source collation; no automatic closure or priority change",
+  "date": "2026-11-30",
+  "reports": [
+    {
+      "lot": "13A",
+      "file": "APPARATI_A3_R04_L13A_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "ad10792de2836739a82c5d178261dc3d46589275",
+      "keys": [
+        "scope",
+        "date",
+        "preflight",
+        "snapshot_commit",
+        "drafts",
+        "existing_sources",
+        "proposed_links",
+        "original_relations",
+        "verification",
+        "proposals",
+        "limits"
+      ],
+      "limits": [
+        "Integrale 1973 non disponibile; Khattab e Suleiman non integralmente collazionati; voucher dichiarati nei due lavori Besbes, non verificati fisicamente; dati grezzi tossicologici non disponibili nella consultazione.",
+        "Tre bozze create, sei link proposti, nessuna modifica alle monografie/fonti preesistenti/relazioni."
+      ],
+      "verification": [
+        "Kew POWO IPNI291161-1 scheda indicizzata, nome accettato; non nuova identificazione biblica",
+        "Karawya et al. PMID4129701 PubMed diretto, 1973 Dec 10(6):477–482, nessun abstract, solo titolo e metadati; non identificare dettagli del precursore per estrapolazione",
+        "Suleiman/Ateeg PMID33343678 abstract indicizzato e Wiley testo indicizzato, PMC CAPTCHA; Evidence-Based Complementary and Alternative Medicine 2020:6690433; in vitro",
+        "Khattab et al. Not Sci Biol 9(4):494–502 DOI10.15835/nsb9410086 abstract originale editore, classi metaboliti e variazione stagionale/geografica, non quantificazione goitrina individuale",
+        "Besbes et al. Front Pharmacol 16:1723207 pubblicato 03/02/2026, volume 16-2025 e DOI 2025, citazione ufficiale anno 2026. HTML §2.2 voucher Z.s 1 dichiarato, §3 tabelle composizione e microbiologia, non verifica indipendente del voucher",
+        "Besbes et al. Plants 2026 15(4):523 DOI10.3390/plants15040523 HTML §§2.1, 3, 4.2–4.4: voucher Z.s 1 dichiarato, estratti parti aeree, tossicità acuta intraperitoneale murina, mortalità 24–48h; discrepanza tra valori LD50 e ordine di tossicità, discussione dichiara assenza di mortalità ai livelli testati ma metodi descrivono stima da mortalità. Non riprodurre valori o inferire sicurezza orale; non verificati dati grezzi. Stesso voucher e raccolta 2022 indicano materiale potenzialmente condiviso, non replicazione indipendente.",
+        "Felker 2016 PMC4892312 HTML originale, discussione e conclusioni; esperimenti umani storici con composto isolato, nessuna dose di Zilla",
+        "Galanty 2024 HTML MDPI §§2,4,5 e PubMed abstract diretto: 123 articoli eterogenei, limiti campioni e materiali; dieta ordinaria distinta da estratti spontanei",
+        "EFSA 2023 HTML Wiley §§3.10,4,5: semi interi colza varietà double low, sicurezza condizioni proposte non stabilita; lacune gruppi vulnerabili; nessuna valutazione Zilla",
+        "Ricerca mirata per autore/DOI, non esaustiva; ricerca clinica su Zilla/calcolosi non ha individuato trial umani specifici affidabili"
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 9303,
+          "title": "Felker, Bunch e Leung (2016) — Goitrina, tiocianato e rischio tiroideo",
+          "doi": "10.1093/nutrit/nuv110",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892312/",
+          "body_text": "La revisione confronta i precursori dei composti gozzigeni in ortaggi coltivati e i dati disponibili sull'esposizione umana. Riprende esperimenti storici in cui la goitrina isolata ha ridotto la captazione tiroidea di radioiodio, in funzione dell'esposizione; distingue tali prove dalla valutazione degli alimenti. I dati non misurano il contenuto di goitrina di Zilla spinosa né stabiliscono una soglia di sicurezza per la specie. Testo HTML originale consultato, in particolare discussione e conclusioni; nessuna estrapolazione di dosi.Documento originale",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9304,
+          "title": "Galanty et al. (2024) — Brassicaceae alimentari e funzione tiroidea",
+          "doi": "10.3390/ijms25073988",
+          "url": "https://www.mdpi.com/1422-0067/25/7/3988",
+          "body_text": "La revisione secondo PRISMA include 123 articoli eterogenei, non 123 trial clinici. Nel complesso non sostiene la restrizione generalizzata degli ortaggi brassicacei nella dieta ordinaria, soprattutto con apporto iodico adeguato. Gli autori segnalano campioni umani piccoli, spesso sani, e limiti nell'identificazione della parte vegetale e della preparazione. I risultati non dimostrano sicurezza di Zilla spinosa spontanea o dei suoi estratti. Testo HTML originale, sezioni 2, 4 e 5 e abstract.Documento originale",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9305,
+          "title": "EFSA NDA (2023) — Semi interi di colza, glucosinolati e sicurezza",
+          "doi": "10.2903/j.efsa.2023.7706",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7706",
+          "body_text": "La valutazione di specifici semi interi di colza a basso tenore di glucosinolati come nuovo alimento non ha stabilito la sicurezza alle condizioni d'uso proposte, per incremento dell'esposizione a glucosinolati e dati insufficienti. Il Panel distingue l'interferenza con la captazione dello iodio e la sintesi ormonale, evidenzia studi umani brevi e piccoli, carenza di dati nei gruppi vulnerabili e possibile contributo concomitante di altri composti antitiroidei. Non è una valutazione di Zilla spinosa, né una prova di tossicità di ogni Brassicacea. Testo HTML originale, §§3.10, 4–5.Documento originale",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 4227,
+          "title": "Karawya, Wassel, Elmenshawi 1973 — Goitrina da Zilla spinosa, PMID4129701",
+          "doi": null,
+          "url": null,
+          "body_text": "M.S. Karawya, G.M. Wassel e B.S. Elmenshawi, «Isolation of the antithyroid factor goitrin and its glucosinolate precursor from Zilla spinosa», Acta Pharmaceutica Suecica 10(6) (1973):477–482, PMID4129701. Registro PubMed consultato direttamente: articolo su isolamento del fattore antitiroideo goitrina e del precursore glucosinolatolico; PubMed non mostra abstract. Non riportare dosi o risultati clinici non leggibili. https://pubmed.ncbi.nlm.nih.gov/4129701/",
+          "path": "$.existing_sources.0"
+        },
+        {
+          "id": 4228,
+          "title": "Suleiman e Ateeg 2020 — Estratti Zilla spinosa antimicrobici e antiossidanti",
+          "doi": null,
+          "url": null,
+          "body_text": "M.H.A. Suleiman e A.A. Ateeg, «Antimicrobial and Antioxidant Activities of Different Extracts from Different Parts of Zilla spinosa (L.) Prantl» (2020), DOI10.1155/2020/6690433, PMC7728470, testo scientifico accessibile. Estratti idroetanolici/idrometanolici da parti aeree e radici con test di metaboliti, attività antiossidante e antimicrobica in laboratorio; nessuna terapia clinica dimostrata, le concentrazioni variano in funzione della preparazione. https://pmc.ncbi.nlm.nih.gov/articles/PMC7728470/",
+          "path": "$.existing_sources.1"
+        },
+        {
+          "id": 4229,
+          "title": "Frontiers Pharmacology — Zilla spinosa, profiling e antibiofilm DOI1723207",
+          "doi": null,
+          "url": null,
+          "body_text": "«Phytochemical profiling, antimicrobial, antibiofilm, and molecular docking of Farsetia aegyptia and Zilla spinosa from Saudi Arabia», Frontiers in Pharmacology, DOI10.3389/fphar.2025.1723207, manoscritto DOI 2025 consultabile nel 2026. Composizione di estratti analizzata con GC-MS e LC-HRMS, test batterici/antibiofilm e docking. β-sitosterolo, stigmasterolo e cumarina segnalati nel campione cloroformico specifico. Nessuna dimostrazione clinica. https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1723207/full",
+          "path": "$.existing_sources.2"
+        },
+        {
+          "id": 4230,
+          "title": "Zilla spinosa — Modelli preclinici dolore e infiammazione, PMID41754230",
+          "doi": null,
+          "url": null,
+          "body_text": "«Chemical Profiling, Analgesic and Anti-Inflammatory Activities of Farsetia aegyptia and Zilla spinosa: Integrated In Vitro, In Vivo, and In Silico Studies», PubMed PMID41754230, consultazione 2026. Modelli sperimentali su preparati vegetali, misurazioni di attività analgesica e antiinfiammatoria, non trial clinici umani e non posologia applicabile all'uomo. https://pubmed.ncbi.nlm.nih.gov/41754230/",
+          "path": "$.existing_sources.3"
+        },
+        {
+          "id": 4232,
+          "title": "Khattab e coll. 2017 — Variazioni ambientali dei metaboliti in Zilla spinosa",
+          "doi": null,
+          "url": null,
+          "body_text": "«The Environmental Fluctuations of some Bioactive Nutraceutical Compounds in Zilla spinosa Inhabiting Arid Habitats», Notulae Scientia Biologicae, 2017. Rileva variazioni dei composti fenolici, flavonoidi, glucosinolati e dell'attività antiossidante in condizioni ambientali aride, usando analisi fitochimiche; non stabilisce una dose alimentare o un trattamento umano. https://notulaebiologicae.ro/index.php/nsb/article/view/10086",
+          "path": "$.existing_sources.4"
+        }
+      ]
+    },
+    {
+      "lot": "13B",
+      "file": "APPARATI_A3_R04_L13B_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "5b7b269501d7946d57f4e4033b00ae2e33a4cb8f",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "records",
+        "drafts",
+        "original_relations",
+        "proposed_links",
+        "verification",
+        "proposed_existing_source_updates",
+        "proposed_relation_correction",
+        "proposed_monograph_updates",
+        "limits"
+      ],
+      "limits": "Integrali Kırımer/Marmouzi/Alqahtany non collazionati; Disciglio grafico e didascalia verificati, non dati grezzi; consolidato EUR-Lex non direttamente accessibile; nessuna modifica alle monografie/fonti preesistenti/relazioni. Tre bozze rilette, otto link proposti (sei nuovi, due riuso #8937). Ricerca duplicati mirata per titolo/DOI non esaustiva. R05/R06/date/SEO/media invariati; eventuale correzione fattuale meta botanico esplicitamente da approvare.",
+      "verification": [
+        "Kew POWO 243010-1 accepted; S. maculatus distinto.",
+        "Sergio 2023 DOI10.3390/plants12081622 HTML §§2.1,2.2, tabella 1: 17,5% riguarda sostanza secca, non nitrati; crudo >3900 mg/kg massa fresca, bollitura riduzione >50% secondo testo; cotto media <2200 mg/kg. Tabella 1 valori 69,1/38,4/41,5/37,8 mg/g DM rispettivamente crudo/bollito/vapore/sous-vide; non convertire senza denominatore corretto, nota DM riferita al peso crudo. La media non è massimo né porzione sicura. Correggere schede, #3390 e claim #2602; #3408 meta pdb_uses_nonmedical contiene errore 17,5%, correzione puntuale previa approvazione.",
+        "Disciglio 2017 DOI10.4081/ija.2017.1036 PDF p388, fig4 screenshot: asse nitrati pannello A (didascalia discordante); circa 500–600 mg/kg FW, lettura approssimativa grafico non esatto; campioni compositi Foggia, non confronto diretto coltivazione stessa specie.",
+        "EFSA ANS 2017 DOI10.2903/j.efsa.2017.4787 abstract/HTML: ADI 3,7 mg/kg/die nitrato; lungo periodo, non limite acuto. EFSA CONTAM 2010 DOI10.2903/j.efsa.2010.1935 abstract/HTML: rischio pediatrico in particolare spinaci, non cardogna.",
+        "Regolamento UE 2023/915 allegato I §6.1 testo originale EUR-Lex italiano, cardogna non nominata nelle categorie elencate. Consolidato 19/08/2026 apertura CAPTCHA; fonte indicizzata secondaria conferma elenco; non certificazione giuridica integrale. Riusare #8937, aggiungere sezione nitrati e precisare che nessun limite specifico per cardogna è stato individuato nel perimetro consultato; non duplicare atto.",
+        "Kırımer PMID9434612 abstract originale: N Kirimer, Z Tunalier, KH Başer, I Cingi, Planta Med 63(6):556–558. Taraxasteril acetato maggiore triterpenoide dell'estratto etanolico corteccia radicale, risposta bifasica ileo isolato di ratto; non prova di espulsione calcoli. Marmouzi DOI10.1080/14786419.2017.1283494 abstract editore, 12 autori; non clinical.",
+        "Marka et al. 2026 DOI10.3390/pr14193113 HTML editore, 8 autori, IHH immortalizzati e test Microtox non prova di sicurezza; LC-MS identificazioni tentative. Alqahtany et al. 2026 PMID42388387 abstract: 11 autori, 3 Biotech 16(7):295; saggi enzimi alfa amilasi, alfa glucosidasi, lipasi, non trial; PMC embargo 01/07/2027."
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 3387,
+          "title": "Kırımer et al. 1997 — Scolymus hispanicus, taraxasteryl acetate e ileo di ratto",
+          "doi": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9434612/",
+          "body_text": "Antispasmodic and spasmogenic effects of Scolymus hispanicus and taraxasteryl acetate on isolated ileum preparations, 1997, PMID9434612; rat isolated ileum assay with ethanolic root bark extract/fluid extract and taraxasteryl acetate causes biphasic inhibition and stimulation; no human RCT, no proven kidney stone dissolution.",
+          "path": "$.records.3387"
+        },
+        {
+          "id": 3389,
+          "title": "Marmouzi et al. 2017 — Scolymus hispanicus: fitochimica di radici fusti foglie e fiori",
+          "doi": null,
+          "url": "https://doi.org/10.1080/14786419.2017.1283494",
+          "body_text": "Natural Product Research 31(22):2669–2674. Comparative phytochemical and pharmacological variability in functional parts (roots stems leaves flowers) of Moroccan golden thistle, emphasizing organ-specific phenolics and in vitro biological activity, no clinical proof.",
+          "path": "$.records.3389"
+        },
+        {
+          "id": 3390,
+          "title": "Plants 2023 — Quality and Safety of Ready-to-Eat Golden Thistle",
+          "doi": null,
+          "url": "https://doi.org/10.3390/plants12081622",
+          "body_text": "Plants 2023 12(8):1622, DOI10.3390/plants12081622; midribs edible, high nitrate accumulation; cooking reduces nitrates; boiling ~17.5% reduction vs raw in samples; cooked nitrate under ~2200mg/kg fresh weight and 100g ~220mg in study, close to ADI for 60kg adult; numbers depend sample/portion and combined diet, not blanket food safety; hygiene and spines considerations.",
+          "path": "$.records.3390"
+        },
+        {
+          "id": 3391,
+          "title": "Processes 2026 — Estratti da radici di Scolymus hispanicus coltivato in idroponica",
+          "doi": null,
+          "url": "https://doi.org/10.3390/pr14193113",
+          "body_text": "Hydroponic Cultivation of the Medicinal Plant Scolymus hispanicus: Phytochemical Characterization and Biological Evaluation..., Processes14(19):3113, published September 2026. Root extracts by hot water, ultrasound and maceration; LC-MS, antioxidant assays and cell-impedance IHH, Microtox assay; solvent profoundly affects phytochemistry, observations not human safety/toxicity or approved nutraceutical therapy.",
+          "path": "$.records.3391"
+        },
+        {
+          "id": 3392,
+          "title": "3 Biotech 2026 — Scolymus hispanicus foglie, nutrizione e saggi antidiabetici preliminari",
+          "doi": null,
+          "url": "https://doi.org/10.1007/s13205-026-04919-4",
+          "body_text": "3 Biotech 16 (2026) article with DOI10.1007/s13205-026-04919-4, PMID42388387: leaf extracts, phenolics/flavonoids with assays antioxidant, antidiabetic and anti-obesity in preclinical settings, not demonstrated human diabetes/obesity treatments.",
+          "path": "$.records.3392"
+        },
+        {
+          "id": 8937,
+          "title": "Commissione europea (2023) — Regolamento UE 2023/915: alcaloidi dell’oppio negli alimenti",
+          "doi": null,
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/915/eng",
+          "body_text": "Commissione europea. Regolamento (UE) 2023/915 del 25 aprile 2023 relativo ai tenori massimi di alcuni contaminanti negli alimenti e che abroga il regolamento (CE) n. 1881/2006. Allegato I, sezione 2.5, alcaloidi dell’oppio.La normativa stabilisce tenori massimi per i semi di papavero commercializzati per il consumatore finale e per prodotti da forno che contengono semi o loro prodotti trasformati. Il criterio considera morfina e codeina. Si tratta di limiti regolatori per specifiche categorie alimentari, non di dosi terapeutiche o soglie individuali di sicurezza; non riguarda l’automedicazione con prodotti della pianta. Distinguere il parere scientifico EFSA del 2018 dalle disposizioni normative applicabili.Verificata la sezione 2.5 nel testo consolidato EUR-Lex del 19 agosto 2026 indicizzato; apertura diretta non restituisce il testo completo. Non effettuata collazione integrale dell’atto; non riprodotti valori quantitativi.Acido cianidrico: mandorle e semi di albicoccaIl testo consolidato del 19 agosto 2026, consultato direttamente su EUR-Lex in lingua italiana per le voci pertinenti, comprende nell’allegato I, sezione 2.3, disposizioni sull’acido cianidrico, incluso quello legato nei glicosidi cianogenici. Le voci 2.3.3 e 2.3.4 riguardano rispettivamente mandorle e semi di albicocca nelle categorie commerciali specificate dal regolamento. Sono tenori massimi di contaminanti negli alimenti, non dosi sicure individuali, e non autorizzano il consumo di semi amari o preparati domestici. Distinguere le disposizioni giuridiche dai pareri scientifici EFSA del 2016 e del 2019. Nessun valore quantitativo è qui riprodotto.Testo consolidato EUR-Lex, 19 agosto 2026. Consultazione circoscritta alle voci pertinenti; non collazione integrale dell’atto.",
+          "path": "$.records.8937"
+        },
+        {
+          "id": 9316,
+          "title": "Disciglio et al. (2017) — Minerali e nitrati nelle erbe alimentari spontanee",
+          "doi": "10.4081/ija.2017.1036",
+          "url": "https://doi.org/10.4081/ija.2017.1036",
+          "body_text": "Riferimento scientificoStudio comparativo delle parti edibili di 11 specie spontanee, compresa Scolymus hispanicus, in provincia di Foggia, raccolte nel 2015–2016. I dati della figura 4 (p. 388, pannello A, asse nitrati, non la lettera indicata nella didascalia) mostrano per la cardogna un valore dell'ordine di 500–600 mg/kg di massa fresca. Non si tratta di una concentrazione universale: campioni compositi e specifiche condizioni di raccolta. Non era un confronto sperimentale fra cardogna spontanea e coltivata. PDF del lavoro originale consultato attraverso Semantic Scholar; figura 4 verificata visivamente, didascalia con ordine degli anioni discordante rispetto agli assi.Documento originale",
+          "path": "$.drafts.9316"
+        },
+        {
+          "id": 9317,
+          "title": "EFSA ANS (2017) — Rivalutazione dei nitrati di sodio e potassio",
+          "doi": "10.2903/j.efsa.2017.4787",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4787",
+          "body_text": "Riferimento scientificoParere di rivalutazione degli additivi E 251 ed E 252: mantiene la dose giornaliera ammissibile di 3,7 mg/kg di peso corporeo al giorno espressa come ione nitrato. La valutazione considera la conversione in nitrito e l'esposizione alimentare complessiva. L'ADI è un riferimento per l'esposizione quotidiana nel lungo periodo, non un limite di tossicità acuta, una porzione sicura garantita o un limite di concentrazione specifico per Scolymus hispanicus. Testo originale HTML e abstract indicizzato consultati.Documento originale",
+          "path": "$.drafts.9317"
+        },
+        {
+          "id": 9318,
+          "title": "EFSA CONTAM (2010) — Nitrati negli ortaggi a foglia e rischio pediatrico",
+          "doi": "10.2903/j.efsa.2010.1935",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2010.1935",
+          "body_text": "Riferimento scientificoValutazione istituzionale riferita soprattutto a lattuga e spinaci, con attenzione al rischio di metaemoglobinemia in lattanti e bambini piccoli. Considera quantità ingerite, infezioni gastrointestinali e conservazione dei prodotti vegetali. Non valuta direttamente la cardogna e non autorizza a trasferire quantitativi o limiti da spinaci a Scolymus hispanicus. Parere HTML, abstract e comunicato EFSA del 9 dicembre 2010 consultati.Documento originale",
+          "path": "$.drafts.9318"
+        }
+      ]
+    },
+    {
+      "lot": "13C",
+      "file": "APPARATI_A3_R04_L13C_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "b96dc349712a89b247b8fa16a0dc0752e7483b5e",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "records",
+        "drafts",
+        "original_relations",
+        "proposed_links",
+        "verification",
+        "proposed_updates",
+        "limits"
+      ],
+      "limits": "Integrale Yayla non collazionato; bibliografia Dib volume/pagine da confermare; Hepper accesso diretto fallito; Lardos indicizzato, non esaminata fotografia originale del 2007. Nessuna modifica monografie/fonti preesistenti/relazioni; due bozze e sei link proposti. Ricerca duplicati mirata, non esaustiva.",
+      "verification": [
+        "Yayla et al. PMID12234576 abstract originale, Fitoterapia 73(4):320–326, DOI10.1016/S0367-326X(02)00086-2: saponine pericarpo, non semi.",
+        "Dib et al. DOI10.5897/JPP2016.0422 HTML originale abstract e risultati: attività specifica del pericarpo, nessun effetto osservato sui semi nel confronto riportato; limitato modello sperimentale, nessuna sicurezza umana. Non riportare protocolli o concentrazioni letali. Bibliografia completa (volume/pagine) da confermare prima pubblicazione.",
+        "Lardos et al. DOI10.3389/fphar.2011.00032 testo editore indicizzato e PMC indicizzato; PMC apertura CAPTCHA. Discussione produzione resina di alcuni esemplari S. officinalis e testimonianza fotografica riportata da Hadjikyriakou 2007; non prova origine stacte biblico. Riuso #3638; non duplicare.",
+        "Hepper 2004 PMID15587258 metadati indicizzati e abstract breve: testimonianza su miscela di semi di S. officinalis e tuberi di Cyclamen persicum, non prova tossicità dei semi isolati; apertura diretta PubMed fallita. Candidato da approfondire, non creata bozza.",
+        "Paparella et al. 2025 PMID40094721, DOI10.3390/plants14050746, sei autori verificati: Antonello Paparella; Annalisa Serio; Liora Shaltiel-Harpaz; Bharadwaj Revuru; Prasada Rao Kongala; Mwafaq Ibdah. Rassegna di genere, non prova clinica. Completare #3682 con titolo, autori, rivista, DOI, rimuovere nota interna."
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 3638,
+          "title": "Lardos, Prieto-Garcia e Heinrich 2011 — Resine nei testi di Cipro",
+          "doi": "10.3389/fphar.2011.00032",
+          "url": "https://doi.org/10.3389/fphar.2011.00032",
+          "body_text": "Frontiers in Pharmacology (2011): distingue Sumatra e Siam, storace classico Styrax officinalis e moderno Liquidambar, dibattito sulla formazione di resina di S. officinalis; prima attestazione inequivocabile del nome benzoino attribuita a Ibn Battuta XIV secolo. Non prova origine biblica.\nResina di terebinto nei testi medico-storici cipriotiLo studio esamina sei iatrosophia (p. 3, tab. 1), perlopiù circolanti in età ottomana e britannica; non sono documenti dell’epoca biblica. La tabella 3 (p. 13) conta 20 ricette riferite alla resina di terebinto, con 16 segnalazioni di uso dermatologico. Gli autori discutono l’attribuzione a Pistacia terebinthus nelle opere farmaceutiche e a P. atlantica nella letteratura botanica cipriota; ricordano la raccolta tradizionale nel Pafos. A pp. 21–22 distinguono le attestazioni storiche dalle limitate prove sperimentali disponibili allora: alcuni lavori riguardano oli essenziali, composti isolati o galle di altre specie. Non è una determinazione botanica di campioni storici né una dimostrazione di efficacia clinica. Articolo originale (PDF, UCL).",
+          "path": "$.records.3638"
+        },
+        {
+          "id": 3682,
+          "title": "Rassegna Styrax 2025 — Ecologia e fitochimica",
+          "doi": null,
+          "url": "https://doi.org/10.3390/plants14050746",
+          "body_text": "Styrax spp.: Habitat, Phenology, Phytochemicals, Biological Activity and Applications, Plants 14:746. Rassegna di genere: separare dati su S officinalis dalle resine di altre specie.",
+          "path": "$.records.3682"
+        },
+        {
+          "id": 9330,
+          "title": "Yayla et al. (2002) — Saponine triterpeniche del pericarpo di Styrax officinalis",
+          "doi": "10.1016/S0367-326X(02)00086-2",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12234576/",
+          "body_text": "Riferimento scientificoL'abstract originale documenta tre saponine triterpeniche A–C e una deacilsaponina nel pericarpo, caratterizzate mediante NMR e spettrometria di massa. Riscontro fitochimico diretto, non studio di tossicità umana o quantificazione del rischio dei semi. Integrale non collazionato.Documento originale",
+          "path": "$.drafts.9330"
+        },
+        {
+          "id": 9331,
+          "title": "Dib, Makhoul e Maalouf — Tossicità sperimentale del pericarpo di Styrax officinalis",
+          "doi": "10.5897/JPP2016.0422",
+          "url": "https://academicjournals.org/journal/JPP/article-full-text/FDD566E61816",
+          "body_text": "Riferimento scientificoStudio sperimentale preliminare: attività ittiotossica e molluschicida osservata negli estratti del pericarpo. Nel confronto specifico, gli autori localizzano l'attività osservata nel pericarpo e non nel campione di semi. Ciò non dimostra innocuità dei semi o sicurezza umana. Nei saggi antibatterici riportati non si osserva attività. Testo HTML originale consultato; non riprodotti protocolli di esposizione o concentrazioni letali.Documento originale",
+          "path": "$.drafts.9331"
+        }
+      ]
+    },
+    {
+      "lot": "13D",
+      "file": "APPARATI_A3_R04_L13D_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "da0644ab46636ca6ae3fd70dcf016af1048265ae",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "records",
+        "drafts",
+        "original_relations",
+        "proposed_links",
+        "verification",
+        "proposed_updates",
+        "limits"
+      ],
+      "limits": "Due bozze, quattro link proposti. Integrali Tomassini/Mohamed/Yilmaz non collazionati; 4109/4110 accesso diretto HTTP403. Nessun caso umano specie-specifico o soglia orale confermati nella ricerca mirata, non prova di assenza. Nessuna modifica monografie, fonti preesistenti o relazioni. R05/R06/date/SEO/media invariati; rettifica tecnica #2602 resta aperta.",
+      "verification": [
+        "Kew POWO taxon 326271-2 accettato, famiglia Viburnaceae, nativo Mediterraneo compresi Palestina e Libano-Siria; non modifica identificazione biblica controversa.",
+        "Yilmaz et al. PMID23768397 DOI10.1016/j.foodchem.2013.03.020 PubMed abstract e metadati diretti: Food Chem 141(1):582–588; saggi colinesterasi/tirosinasi in vitro frutti e rami, non prova clinica o tossicologia orale.",
+        "Centre antipoison Lille 05/01/2021 testo diretto: voce principale V. opulus, riga specifica V. tinus frutti purgativi; non attribuire a V. tinus frasi su drupe rosse, cottura o gestione generica, nessuna serie casi specifica.",
+        "Vetpharm UZH scheda botanica specie-specifica 0246_bot.htm: classificazione giftig +, parti acerbe, corteccia, foglie; letteratura discordante bacche da non tossiche a debolmente tossiche. La scheda tossicologica 0144_tox.htm è plurispécifica e veterinaria: sintomi irritativi gastrointestinali, dose tossica sconosciuta, non evidenza clinica umana specie-specifica. Completare #4111 con entrambi i riferimenti e perimetro.",
+        "Tomassini et al. 1995 IRIS Sapienza abstract e metadati: Lamberto Tomassini; Francesca M. Cometa; Sebastiano Foddai; Marcello Nicoletti; Phytochemistry38(2):423–425 DOI10.1016/0031-9422(94)00618-4; foglie/rami, viburtinosidi I–V. Completare #4107; integrale assente nel repository.",
+        "Mohamed et al. 2005 PMID16303155 abstract e metadati diretti: Mona A Mohamed; Mohamed S A Marzouk; Fatma A Moharram; Mortada M El-Sayed; Ayman R Baiuomy; Phytochemistry66(23):2780–2786 DOI10.1016/j.phytochem.2005.07.019. Abstract riporta anche stima LD50 estratto; via di esposizione e dettagli non stabiliti dall'abstract, non riportare valore come soglia umana; completare #4108.",
+        "4109 e 4110: risultati indicizzati ScienceDirect pertinenti ma apertura diretta HTTP403; metadati incompleti, non certificare integrali. 4109 repository Università Pisa individuato, anno bibliografico da ricontrollare. Lasciare in riserva bibliografica, non aggiungere campi non verificati."
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 4107,
+          "title": "Tomassini et al. 1995 — Viburtinosides I–V da Viburnum tinus",
+          "doi": null,
+          "url": null,
+          "body_text": "L. Tomassini, M.F. Cometa, S. Foddai, M. Nicoletti, «Iridoid glucosides from Viburnum tinus», Phytochemistry 38(2) (1995):423–425. Isolamento di viburtinosidi I–V e suspensolide F da foglie e rami del taxon identificato; evidenza di fitochimica specie-specifica, non studio clinico. https://iris.uniroma1.it/handle/11573/483108",
+          "path": "$.records.4107"
+        },
+        {
+          "id": 4108,
+          "title": "Mohamed et al. 2005 — Viburnum tinus: fitochimica e fegato di ratti",
+          "doi": null,
+          "url": null,
+          "body_text": "M.A. Mohamed e collaboratori, «Phytochemical constituents and hepatoprotective activity of Viburnum tinus», Phytochemistry 66 (2005):2780–2786, PubMed PMID 16303155. Dalle foglie sono stati isolati viburtinosidi A e B, glicosidi di cumarine, flavonoidi e saponine; estratti testati in ratti maschi con danno epatico sperimentale da CCl4. Non è prova clinica di trattamento dell'epatopatia nell'uomo. https://pubmed.ncbi.nlm.nih.gov/16303155/",
+          "path": "$.records.4108"
+        },
+        {
+          "id": 4109,
+          "title": "Viburnum tinus 2019 — Composti organici volatili secondo fenologia",
+          "doi": null,
+          "url": null,
+          "body_text": "«Viburnum tinus L.: Investigation on its spontaneous emission at different phenological stages» (2019), studio analitico che misura la variazione dei composti organici volatili emessi da foglie, boccioli e frutti in stadi differenti; gli elementi osservati non equivalgono all'efficacia di preparazioni fitoterapiche. https://www.sciencedirect.com/science/article/pii/S0305197819306179",
+          "path": "$.records.4109"
+        },
+        {
+          "id": 4110,
+          "title": "Viburnum tinus 2026 — Nanoparticelle d’argento e test in vitro",
+          "doi": null,
+          "url": null,
+          "body_text": "«Green synthesis of Viburnum tinus-mediated silver nanoparticles: Physicochemical characterization and differential modulation of in vitro biological activities» (2026), studio sperimentale di nanoparticelle di Ag ottenute con estratti di foglie/fusti. Risultati su nanomateriali e saggi in vitro, non efficacia clinica del laurotino, né beneficio da ingestione. https://www.sciencedirect.com/science/article/pii/S2352507X26000983",
+          "path": "$.records.4110"
+        },
+        {
+          "id": 4111,
+          "title": "Vetpharm Zurigo — Viburnum tinus e tossicità controversa delle drupe",
+          "doi": null,
+          "url": null,
+          "body_text": "Università di Zurigo, Institut für Veterinärpharmakologie und -toxikologie, banca dati di piante tossiche, Viburnum tinus. Distingue foglie, corteccia e frutti acerbi e segnala discordanza di valutazioni sulle bacche mature (da non tossiche a debolmente tossiche). Cautela, non affermazione di letalità certa e non autorizzazione al consumo. https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0246_bot.htm",
+          "path": "$.records.4111"
+        },
+        {
+          "id": 9338,
+          "title": "Yılmaz et al. (2013) — Saggi enzimatici su frutti e rami di Viburnum tinus",
+          "doi": "10.1016/j.foodchem.2013.03.020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23768397/",
+          "body_text": "Riferimento scientificoL'abstract originale documenta saggi in vitro su estratti della specie, inclusa inibizione delle colinesterasi e della tirosinasi in specifiche frazioni di frutti e rami. Non costituisce una prova di neuroprotezione clinica, di tossicità da ingestione dei frutti, né di sicurezza alimentare. Integrale non collazionato.Documento originale",
+          "path": "$.drafts.9338"
+        },
+        {
+          "id": 9339,
+          "title": "Centre antipoison de Lille (2021) — Segnalazione sui frutti di Viburnum tinus",
+          "doi": null,
+          "url": "https://www.cap.chu-lille.fr/2021/01/05/viorne-obier/",
+          "body_text": "Riferimento scientificoScheda istituzionale principalmente dedicata a Viburnum opulus, che distingue alcune specie del genere e attribuisce esplicitamente ai frutti di V. tinus un effetto purgativo. Non sono riportati casi individuali o soglie specifiche per V. tinus. Le indicazioni sulle drupe rosse e sulla cottura non vanno trasferite al laurotino. Testo HTML originale consultato.Documento originale",
+          "path": "$.drafts.9339"
+        }
+      ]
+    },
+    {
+      "lot": "13E",
+      "file": "APPARATI_A3_R04_L13E_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "c1c6b6e4c747a4c10ea5d5e4ee5f079cffea1bac",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "records",
+        "drafts",
+        "original_relations",
+        "existing_duplicate_group",
+        "proposed_links",
+        "verification",
+        "proposed_updates",
+        "limits"
+      ],
+      "limits": "Integrali Salah El Dine e Belyagoubi non collazionati; Talbi accesso 403; nessuna modifica alle due monografie o relazioni esistenti di Anabasis. Tre bozze e sei link proposti. Riserva #2602 aperta; R05/R06/date/SEO/media invariati.",
+      "verification": [
+        "Kew POWO taxon 163391-1 consultato nei risultati indicizzati.",
+        "Makhlouf 2024 DOI10.2298/ABS240122011M HTML editore, PDF originale pp.162,164,166–167, figure 4–5 verificate visivamente: voucher SNV 0045–2020 dichiarato; gruppi di cinque maschi, 14 giorni; assenza mortalità ma incremento peso relativo epatico e renale e congestioni vascolari alla maggiore esposizione. Non accettare conclusione sicurezza orale umana; dati grezzi e voucher non verificati.",
+        "Salah El Dine 2019 PMID30360001 DOI10.1055/a-0762-0885 abstract PubMed originale; tre nuove saponine e una nota; saggi HepG2 PPAR, non trial.",
+        "Belyagoubi-Benhammou 2019 DOI10.1007/s00044-019-02332-6 abstract e metadati Springer; 49 composti riportati, non collazionate tabelle o standard di identificazione, anabasina non confermata.",
+        "4690: DOI e titolo già presenti nel corpo, metadati incompleti; record PubMed indicizzato, apertura diretta non restituisce abstract; verificare pagina editore per metadati finali prima di aggiornare.",
+        "Talbi et al. 2026 Current Traditional Medicine, DOI10.2174/01221508382498260909110515, abstract indicizzato editore: ulteriori alcaloidi indolici/isochinolinici; accesso diretto 403, candidato non inserito per ora."
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 4690,
+          "title": "Amtaghri, Slaoui, Eddouks 2025 — Revisione farmacologica del genere Anabasis",
+          "doi": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38258787/",
+          "body_text": "S. Amtaghri, M. Slaoui, M. Eddouks, «The Genus Anabasis: A Review on Pharmacological and Phytochemical Properties», Cardiovascular &amp; Hematological Agents in Medicinal Chemistry 23(1), 2025, pp. 11–28, DOI 10.2174/0118715257276051240111060414, PMID 38258787. La revisione sintetizza ricerche su fitochimica e saggi sperimentali di 15 specie del genere; per A. articulata riporta dati preclinici su proprietà antiossidanti, antibatteriche, antinfiammatorie, citotossiche e sul metabolismo glucidico. Gli autori sottolineano la necessità di ulteriori verifiche prima di un uso clinico: non rappresenta una conferma terapeutica per l'uomo, né autorizza ad attribuire a una popolazione della specie ogni alcaloide del genere.",
+          "path": "$.records.4690"
+        },
+        {
+          "id": 9349,
+          "title": "Makhlouf et al. (2024) — Tossicità acuta sperimentale di Anabasis articulata",
+          "doi": "10.2298/ABS240122011M",
+          "url": "https://abs.serbiosoc.org.rs/index.php/abs/article/view/9580",
+          "body_text": "Riferimento scientificoPDF originale, pp. 162, 164, 166–167, figure 4–5: voucher SNV 0045–2020 dichiarato; gruppi di cinque topi maschi, singola esposizione orale e osservazione per 14 giorni. Nessuna mortalità, ma nel gruppo a esposizione maggiore aumento significativo del peso relativo di fegato e reni e congestioni vascolari. Le conclusioni generali di sicurezza non sono sufficientemente sostenute da questi dati; non si inferiscono sicurezza orale umana, dose terapeutica o sicurezza cronica.Documento originale",
+          "path": "$.drafts.9349"
+        },
+        {
+          "id": 9350,
+          "title": "Salah El Dine et al. (2019) — Saponine triterpeniche di Anabasis articulata",
+          "doi": "10.1055/a-0762-0885",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30360001/",
+          "body_text": "Riferimento scientificoAbstract originale: tre nuove saponine triterpeniche 30-noroleananiche e una nota isolate dalle parti aeree. Attivazione di PPAR in cellule HepG2; differenze tra PPAR alfa e gamma. Non è uno studio clinico sul diabete né sulla sicurezza umana. Integrale non collazionato.Documento originale",
+          "path": "$.drafts.9350"
+        },
+        {
+          "id": 9351,
+          "title": "Belyagoubi-Benhammou et al. (2019) — Profilo GC/MS degli alcaloidi di Anabasis articulata",
+          "doi": "10.1007/s00044-019-02332-6",
+          "url": "https://link.springer.com/article/10.1007/s00044-019-02332-6",
+          "body_text": "Riferimento scientificoAbstract originale dell'editore: profilo GC/MS di frazioni dei fusti e saggi antiossidanti e antimicrobici in vitro. Gli autori riportano 49 composti appartenenti a diverse famiglie; l'abstract non permette di verificare singole identificazioni, standard analitici o presenza specifica di anabasina. Integrale non collazionato; non equiparare identificazioni cromatografiche a isolamento strutturale e non dedurre indicazioni cliniche.Documento originale",
+          "path": "$.drafts.9351"
+        }
+      ]
+    },
+    {
+      "lot": "13F",
+      "file": "APPARATI_A3_R04_L13F_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "290dcadb6226c58233bd2566431c08f952d60c06",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "records",
+        "drafts",
+        "original_relations",
+        "proposed_links",
+        "verification",
+        "proposed_updates",
+        "limits"
+      ],
+      "limits": "Originale Baytop 1977 non collazionato e metadati secondari discordanti, nessun record nuovo relativo a esso. Due bozze comparative, sette link proposti (sei su entrambe, uno Jamous botanico). Nessuna scrittura su monografie/fonti preesistenti/relazioni di Rhamnus. R05/R06/date/SEO/media invariati; rettifica tecnica #2602 aperta.",
+      "verification": [
+        "POWO 60453535-2 accetta subsp. graeca; Rhamnus oleoides subsp. graeca omotipico, R. palaestina sinonimo. POWO 718529-1 accetta R. oleoides e riconduce a esso R. lycioides subsp. oleoides; distinzione determinante.",
+        "EMA/HMPC/726261/2016 monografia definitiva 25 settembre 2019, PDF §§4.1–4.5, pp.4–5 verificate visivamente, solo corteccia standardizzata di Frangula alnus, non subsp. graeca.",
+        "EFSA ANS 2018 DOI10.2903/j.efsa.2018.5090 HTML §1.1.4 e abstract: valutazione alimentare di derivati idrossiantracenici e botaniche specifiche, non prova di cancerogenicità clinica del ramno palestinese. Riuso #8536, più completo rispetto a duplicato storico #3429; nessuna cancellazione.",
+        "Benamar 2019 DOI10.1080/14786419.2017.1422182 IRIS Sapienza 11573/1279437 abstract e metadati; subsp. oleoides non graeca. Integrale ad accesso riservato. PubMed accesso CAPTCHA.",
+        "Jamous 2017 DOI10.1186/s12917-017-1237-7 HTML Springer, autori Rana Majed Jamous; Mohammed Saleem Ali-Shtayeh; Salam Yousef Abu-Zaitoun; Alex Markovics; Hassan Azaizeh. BMC Vet Res13:308; testo risultati 89% per R. palaestinus, saggio in vitro; tabella indicizzata BERC-BX-C-0150, IC50 0,22 mg/mL; da ricontrollare tabella direttamente prima di eventuale rettifica quantitativa. Riusare #8673 già collegata al medicinale, proporre solo nuovo link botanico; completamento meta.",
+        "Baytop 1977 Istanbul Universitesi Eczacilik Fakultesi Mecmuasi 13(1):1–6, titolo indicizzato Investigations on the anthracene derivatives in the barks of rhamnus oleoides ssp graecus; EurekaMag accession 005750037 abstract secondario troncato riporta crisofanolo, fiscione ed emodina e glicosidi. Bibliografie secondarie indicizzate aggiungono N. Sütlüpınar come coautrice; non disponibile originale, elenco autori da verificare, non nuova bozza e non certificare singole identificazioni/concentrazioni. Candidato prioritario da reperire.",
+        "Türkmen et al. 2004 DOI10.1111/j.1095-8339.2004.00306.x abstract editore: inclusione del taxon nel lavoro sulle piante tintorie; non prova farmacognostica, fuori perimetro tossicologico; non nuova bozza."
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 3429,
+          "title": "EFSA 2018 — Derivati idrossiantracenici nei prodotti alimentari: sicurezza",
+          "doi": null,
+          "url": "https://doi.org/10.2903/j.efsa.2018.5090",
+          "body_text": "Safety of hydroxyanthracene derivatives for use in food EFSA Journal2018; genotoxicity concerns for emodin and aloe-emodin; cannot derive safe blanket exposure for supplements with hydroxyanthracene derivatives. Not identical regulatory risk assessment to approved standardized senna laxative under EMA. Avoid claiming all medicinal senna are carcinogenic or risk-free.",
+          "path": "$.records.3429"
+        },
+        {
+          "id": 8536,
+          "title": "EFSA (2018) — Sicurezza dei derivati idrossiantracenici",
+          "doi": "10.2903/j.efsa.2018.5090",
+          "url": "https://doi.org/10.2903/j.efsa.2018.5090",
+          "body_text": "Parere scientifico: distinzione gel/lattice; preoccupazioni genotossiche e cancerogene per derivati ed estratti, salvo dati specifici contrari; impossibile indicare un'assunzione quotidiana priva di preoccupazioni. Non equivale a prova di cancerogenicità del gel purificato nell'uomo.Riferimento bibliografico originale.",
+          "path": "$.records.8536"
+        },
+        {
+          "id": 8673,
+          "title": "Jamous e colleghi — Estratti vegetali palestinesi in un saggio veterinario",
+          "doi": "10.1186/s12917-017-1237-7",
+          "url": "https://doi.org/10.1186/s12917-017-1237-7",
+          "body_text": "Studio comparativo in vitro su estratti di piante palestinesi. La tabella 1 associa ogni risultato al taxon, all’organo e al numero di erbario. Il saggio misura l’inibizione della perdita della guaina larvale in un insieme di nematodi dei ruminanti.",
+          "path": "$.records.8673"
+        },
+        {
+          "id": 9361,
+          "title": "EMA/HMPC (2019) — Frangulae cortex: monografia e limiti di trasferibilità",
+          "doi": null,
+          "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-rhamnus-frangula-l-cortex-revision-1_en.pdf",
+          "body_text": "Monografia istituzionaleMonografia definitiva, revisione 1, adottata il 25 settembre 2019, EMA/HMPC/726261/2016. Riguarda esclusivamente preparazioni standardizzate della corteccia di Rhamnus frangula L. (Frangula alnus Mill.) per un impiego limitato nel tempo in caso di stipsi occasionale. §§4.1–4.5: controindicazioni gastrointestinali, gravidanza, allattamento e minori di 12 anni; rischio di squilibri idroelettrolitici e interazioni in caso di abuso. Non è una monografia di Rhamnus lycioides subsp. graeca: non si trasferiscono indicazioni, dosi o sicurezza. PDF ufficiale, pp. 4–5 verificate visivamente.Documento originale.",
+          "path": "$.drafts.9361"
+        },
+        {
+          "id": 9362,
+          "title": "Benamar et al. (2019) — Fitochimica di Rhamnus oleoides: confronto non trasferibile",
+          "doi": "10.1080/14786419.2017.1422182",
+          "url": "https://iris.uniroma1.it/handle/11573/1279437",
+          "body_text": "Studio comparativo: delimitazione tassonomicaLo studio riguarda estratti fogliari di materiale denominato Rhamnus lycioides subsp. oleoides (L.) Jahand. &amp; Maire, nome che Kew riconduce a Rhamnus oleoides L., non alla sottospecie graeca. I profili analitici e i saggi in vitro riguardano classi di metaboliti, fra cui antrachinoni e flavonoidi, e attività antiossidanti e anticolinesterasiche. Il lavoro non dimostra la composizione chimica, l'efficacia o la sicurezza del ramno palestinese. Abstract e metadati consultati nel repository istituzionale Sapienza; integrale riservato ai gestori.Repository istituzionale; DOI dell'articolo.",
+          "path": "$.drafts.9362"
+        }
+      ]
+    },
+    {
+      "lot": "13G",
+      "file": "APPARATI_A3_R04_L13G_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "60084818eac763bf7e52d1b60edd759850dd3927",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "records",
+        "drafts",
+        "original_relations",
+        "existing_duplicate_group",
+        "proposed_links",
+        "verification",
+        "proposed_updates",
+        "limits"
+      ],
+      "limits": "Quattro bozze e dieci link proposti (otto fonti nuove collegate a entrambe le monografie e due riuso EFSA). Non collazionati integrali Tokpohozin e Sousa; nessuna verifica indipendente dati grezzi. Nessuna scrittura su monografie/fonti preesistenti/relazioni di Sorghum. Riserva #2602 e Baytop 1977 aperte; R05/R06/date/SEO/media invariati.",
+      "verification": [
+        "Nielsen2016 DOI10.1186/s12864-016-3360-4 Springer HTML abstract, Methods cultivar MR43, elenco 8 autori. Residui trascurabili nella cariosside matura studiata, non assenza universale né conclusione su malto.",
+        "Giantin2024 DOI10.3390/ani14050743 MDPI HTML autori, §§2–4 e tabelle2–4; 5 focolai piemontesi agosto 2022, 66 bovini morti complessivamente fra materiali selvatici e coltivati. Caso A ibrido S. bicolor × S. sudanense; confronto Montechiaro miscela cultivar, non attribuire tutti i casi a S. bicolor puro. Nessuna soglia/terapia operativa riprodotta.",
+        "Tokpohozin2018 DOI10.1016/j.lwt.2017.12.043 TUM repository e ScienceDirect abstract indicizzato: germinazione e persistenza durrina nei tessuti del seme maltato; non garanzia di sicurezza di prodotti domestici. Integrale non collazionato. Primo autore citato con iniziali per varianti di grafia.",
+        "Sousa2025 DOI10.1016/j.toxicon.2025.108375 ScienceDirect e PubMed indicizzati, Toxicon261:108375, distinzione tossicità da cianuro e nitrati/nitriti, equini non universalmente immuni alle sindromi da sorgo. Integrale non collazionato.",
+        "EFSA2019 DOI10.2903/j.efsa.2019.5662 Wiley HTML §3.3, sottosezione Sorghum malt for beer production and sorghum beer: rischio specifico dei prodotti da germinati; riusare #9037 più articolato, aggiungere sezione dedicata senza alterare Paliurus. #6319 duplicato storico da gestire separatamente, nessun nuovo duplicato.",
+        "Wisconsin Extension #3573 HTML originale autore Yoana Newman, titolo Prussic acid and nitrate toxicity in sorghums, data non indicata. Precauzioni locali non universali; affermazioni su fieno/insilato da contestualizzare con Giantin e specie diverse. Distinguere nitrati/nitriti e cianuro, evitare soglie empiriche.",
+        "Oliveira e Figueiredo #3593 Wiley HTML abstract conferma 42 pubblicazioni, categorie 22/20/7 non disgiunte, risultati umani misti. Rimuovere nota editoriale duplicativa, senza cambiare interpretazione. Nessuna nuova fonte necessaria."
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 3573,
+          "title": "Wisconsin Extension — Dhurrina, cianuro e nitrati nel foraggio di sorgo",
+          "doi": null,
+          "url": "https://cropsandsoils.extension.wisc.edu/articles/prussic-acid-and-nitrate-toxicity-in-sorghums/",
+          "body_text": "Trattazione agronomico-veterinaria: dhurrina nelle parti verdi e ricacci, rilascio acido cianidrico con danno tissutale, rischio dopo gelo e stress; nitrati come rischio distinto. Non confondere biomassa verde e cariossidi alimentari.",
+          "path": "$.records.3573"
+        },
+        {
+          "id": 3593,
+          "title": "Oliveira e Figueiredo 2024 — Revisione sistematica sui fitonutrienti del sorgo",
+          "doi": "10.1111/1750-3841.17011",
+          "url": "https://doi.org/10.1111/1750-3841.17011",
+          "body_text": "Revisione sistematica di 42 studi: 22 su cellule, 20 su animali e 7 studi nell'uomo; alcuni studi rientrano in più gruppi. Dati sulla composizione dei fitonutrienti del sorgo e sulle attività biologiche, con risultati umani eterogenei e criticità metodologiche. Non stabilisce che il sorgo sia un trattamento clinico per specifiche patologie.",
+          "path": "$.records.3593"
+        },
+        {
+          "id": 6319,
+          "title": "EFSA CONTAM (2019) — Rischi dei glicosidi cianogenici negli alimenti",
+          "doi": "10.2903/j.efsa.2019.5662",
+          "url": "https://doi.org/10.2903/j.efsa.2019.5662",
+          "body_text": "Valutazione dei rischi di esposizione al cianuro attraverso alimenti contenenti glicosidi cianogenici, incluse mandorle amare. Non utilizzare le mandorle amare come rimedi né le stime di esposizione come dosaggi domestici.",
+          "path": "$.records.6319"
+        },
+        {
+          "id": 9037,
+          "title": "EFSA CONTAM (2019) — Valutazione del rischio dei glicosidi cianogenici negli alimenti",
+          "doi": "10.2903/j.efsa.2019.5662",
+          "url": "https://doi.org/10.2903/j.efsa.2019.5662",
+          "body_text": "Evaluation of the health risks related to the presence of cyanogenic glycosides in foods other than raw apricot kernelsIl parere estende la valutazione del rischio acuto del cianuro a fonti alimentari differenti, considerando esposizione, biodisponibilità e variabilità del rilascio. Il valore di riferimento acuto è espresso rispetto al peso corporeo, non alla massa dei semi: non può essere confrontato direttamente con concentrazioni nel materiale vegetale. I dati non consentono di stabilire un valore guida sanitario per esposizione cronica. Il documento non costituisce una valutazione specifica di Paliurus spina-christi, né ne certifica commestibilità o sicurezza. Testo originale HTML Wiley consultato nelle sezioni Summary, 1.2, 4.9 e conclusioni; nessun calcolo di dosi o soglie di consumo proposto.Fonte originale",
+          "path": "$.records.9037"
+        },
+        {
+          "id": 9368,
+          "title": "Nielsen et al. (2016) — Metabolismo della durrina nella cariosside di sorgo",
+          "doi": "10.1186/s12864-016-3360-4",
+          "url": "https://link.springer.com/article/10.1186/s12864-016-3360-4",
+          "body_text": "Riferimento scientificoStudio primario: analisi metabolomica e trascrittomica dello sviluppo della cariosside, cultivar MR43. La durrina accumulata nelle fasi iniziali diminuisce durante la maturazione, con residui trascurabili nei chicchi maturi studiati. Il risultato non garantisce assenza universale in ogni cultivar o prodotto germinato. Abstract e sezione Methods del testo originale consultati.Documento originale",
+          "path": "$.drafts.9368"
+        },
+        {
+          "id": 9369,
+          "title": "Giantin et al. (2024) — Intossicazioni bovine da sorgo nel Nord-Ovest italiano",
+          "doi": "10.3390/ani14050743",
+          "url": "https://www.mdpi.com/2076-2615/14/5/743",
+          "body_text": "Riferimento scientificoSerie di episodi veterinari in cinque allevamenti nell'agosto 2022, con esame clinico-patologico e misurazione della durrina mediante LC–MS/MS. Distinguere S. halepense e materiali foraggeri coltivati: il caso A riguarda l'ibrido S. bicolor × S. sudanense, mentre i campioni comparativi di Montechiaro d'Asti comprendono una miscela di cultivar. Non attribuire tutti i casi a S. bicolor puro. Evidenza veterinaria, non valutazione della granella alimentare umana. Testo originale HTML, metodi, risultati e tabelle 2–4 consultati. Nessun valore operativo di tossicità o trattamento riprodotto.Documento originale",
+          "path": "$.drafts.9369"
+        },
+        {
+          "id": 9370,
+          "title": "Tokpohozin et al. (2018) — Durrina durante la maltazione del sorgo",
+          "doi": "10.1016/j.lwt.2017.12.043",
+          "url": "https://portal.fis.tum.de/en/publications/assessment-of-malting-and-mash-bio-acidification-on-the-turnover-/",
+          "body_text": "Riferimento scientificoStudio sperimentale di tecnologia alimentare: durante la germinazione la cariosside di sorgo può sintetizzare durrina; i dati indicano persistenza del composto in tessuti del seme maltato e limiti dei normali processi di ammostamento. I risultati si riferiscono alle condizioni sperimentali e non certificano la sicurezza di prodotti domestici o di tutti i malti. Abstract e metadati del repository TUM e dell'editore indicizzato consultati; integrale non collazionato. Non vengono riportate procedure di trattamento.Riferimento originale",
+          "path": "$.drafts.9370"
+        },
+        {
+          "id": 9371,
+          "title": "Sousa et al. (2025) — Intossicazioni da sorgo nei ruminanti e negli equini",
+          "doi": "10.1016/j.toxicon.2025.108375",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0041010125001497",
+          "body_text": "Riferimento scientificoRassegna veterinaria: distinguere la tossicità da cianuro, associata a glicosidi cianogenici, dalla metaemoglobinemia associata a nitrati/nitriti; la letteratura tratta anche sindromi neurologiche e urinarie in equini. Le esposizioni e i meccanismi riguardano il foraggio e il bestiame, non la normale granella alimentare umana. Abstract e metadati dell'editore indicizzati; integrale non collazionato. Non si trasferiscono al consumo umano soglie o terapie veterinarie.Riferimento originale",
+          "path": "$.drafts.9371"
+        }
+      ]
+    },
+    {
+      "lot": "13H",
+      "file": "APPARATI_A3_R04_L13H_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "3a0e24af7cc094a1545631cb88391ca2da73dcbb",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "records",
+        "drafts",
+        "original_relations",
+        "existing_duplicate_groups",
+        "proposed_links",
+        "verification",
+        "proposed_updates",
+        "limits"
+      ],
+      "limits": "Three drafts and twelve proposed links. No modifications to published Eruca records or relations. Existing duplicate candidates preserved pending separate audit. Ugur integral not collated; current consolidated regulation CAPTCHA. Prior reserves #2602 and Baytop 1977 remain open; R05/R06/date/SEO/media untouched.",
+      "verification": [
+        "Kew POWO taxon 1110374-2 original HTML accepted; homotypic synonyms Brassica eruca and Eruca vesicaria subsp. sativa; preserve taxonomic context of study labels.",
+        "Bell et al. 2015 PMC4245720 full HTML abstract §§1–2 and bibliographic record; 35 accessions/varieties of several taxa, 13 GSL and 11 flavonols across study; semiquantitative estimates, not all attributable to every E. sativa sample. DOI10.1016/j.foodchem.2014.09.116.",
+        "Ugur et al. 2010 publisher phcog.com HTML abstract and university repository 96f92212-19d2-491d-89aa-46fe6dde0424: authors and DOI10.4103/0973-1296.71801, fatty acid profile erucic acid 46.64–54.79% in tested seed oils, not leaves, not human exposure. Full text not collated; PMC CAPTCHA.",
+        "Signore et al. 2020 PubMed PMID32477393 original abstract and figure 2 caption, DOI10.3389/fpls.2020.00604: species × N × light, aggregate means cannot be assigned directly to E. sativa. No universal threshold inferred.",
+        "EFSA CONTAM 2016 DOI10.2903/j.efsa.2016.4593 indexed original corrected opinion and institutional press release: TDI 7 mg/kg bw/day, endpoint myocardial lipidosis in animals; reuse #7278, add context specific to Eruca only after approval.",
+        "EFSA ANS #9317 existing ADI nitrate 3.7 mg/kg bw/day; reuse as chronic exposure context, not acute threshold; original bibliographic record checked in atlas, independent recheck before further publication.",
+        "EU Regulation 2023/915 annex I §§2.1,6.1.5: original EUR-Lex indexed references and dated 2024 consolidated text; current consolidated direct opening CAPTCHA. Do not certify current numerical thresholds until latest official annex collated. Reuse #8937, no duplicate; distinguish oil limits from leafy vegetable nitrate limits.",
+        "Existing #5263 Kew record has empty bibliography meta; propose completion based on original HTML."
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 5263,
+          "title": "Kew POWO — Eruca sativa Mill., nome accettato e sinonimi",
+          "doi": null,
+          "url": null,
+          "body_text": "Royal Botanic Gardens, Kew, Plants of the World Online, Eruca sativa Mill.: nome accettato delle Brassicaceae, pubblicato nel 1768. La distribuzione nativa comprende Mediterraneo, Vicino Oriente e parte dell'Asia fino alla Cina, incluse Palestina, Libano-Siria e Sinai. Brassica eruca L. ed Eruca vesicaria subsp. sativa (Mill.) Thell. figurano fra i sinonimi; Eruca vesicaria (L.) Cav. è trattata da Kew anche come distinta specie accettata. Le testimonianze di presenza botanica non identificano le erbe di 2 Re 4:39.Scheda tassonomica Kew.",
+          "path": "$.records.5263"
+        },
+        {
+          "id": 7278,
+          "title": "EFSA (2016) — Acido erucico negli alimenti e nei mangimi",
+          "doi": "10.2903/j.efsa.2016.4593",
+          "url": "https://doi.org/10.2903/j.efsa.2016.4593",
+          "body_text": "Erucic acid in feed and food. EFSA Journal 14(11):4593. Riferimento.Valutazione del rischio alimentare dell'acido erucico, presente anche nei semi e negli oli di senape. La composizione dipende da cultivar e prodotto; non è una valutazione di efficacia terapeutica della senape.\nValutazione del rischio e limiti di attribuzioneIl parere EFSA, nella versione corretta dopo la revisione dei dati di occorrenza, fissa per l'acido erucico una dose giornaliera tollerabile di 7 mg/kg di peso corporeo, derivata da studi animali sulla lipidosi miocardica (sezioni 3.3–3.4). Le concentrazioni riferite ai condimenti riguardano soprattutto Brassica juncea e Sinapis alba, non esclusivamente Mutarda nigra (sezione 3.1). La valutazione riguarda l'esposizione alimentare a una sostanza, non una posologia di senape né la sicurezza di oli e preparati non caratterizzati.Parere scientifico EFSA.",
+          "path": "$.records.7278"
+        },
+        {
+          "id": 8937,
+          "title": "Commissione europea (2023) — Regolamento UE 2023/915: alcaloidi dell’oppio negli alimenti",
+          "doi": null,
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/915/eng",
+          "body_text": "Commissione europea. Regolamento (UE) 2023/915 del 25 aprile 2023 relativo ai tenori massimi di alcuni contaminanti negli alimenti e che abroga il regolamento (CE) n. 1881/2006. Allegato I, sezione 2.5, alcaloidi dell’oppio.La normativa stabilisce tenori massimi per i semi di papavero commercializzati per il consumatore finale e per prodotti da forno che contengono semi o loro prodotti trasformati. Il criterio considera morfina e codeina. Si tratta di limiti regolatori per specifiche categorie alimentari, non di dosi terapeutiche o soglie individuali di sicurezza; non riguarda l’automedicazione con prodotti della pianta. Distinguere il parere scientifico EFSA del 2018 dalle disposizioni normative applicabili.Verificata la sezione 2.5 nel testo consolidato EUR-Lex del 19 agosto 2026 indicizzato; apertura diretta non restituisce il testo completo. Non effettuata collazione integrale dell’atto; non riprodotti valori quantitativi.Acido cianidrico: mandorle e semi di albicoccaIl testo consolidato del 19 agosto 2026, consultato direttamente su EUR-Lex in lingua italiana per le voci pertinenti, comprende nell’allegato I, sezione 2.3, disposizioni sull’acido cianidrico, incluso quello legato nei glicosidi cianogenici. Le voci 2.3.3 e 2.3.4 riguardano rispettivamente mandorle e semi di albicocca nelle categorie commerciali specificate dal regolamento. Sono tenori massimi di contaminanti negli alimenti, non dosi sicure individuali, e non autorizzano il consumo di semi amari o preparati domestici. Distinguere le disposizioni giuridiche dai pareri scientifici EFSA del 2016 e del 2019. Nessun valore quantitativo è qui riprodotto.Testo consolidato EUR-Lex, 19 agosto 2026. Consultazione circoscritta alle voci pertinenti; non collazione integrale dell’atto.Nitrati: perimetro delle categorie alimentariL'allegato I, sezione 6.1 del regolamento (UE) 2023/915 indica tenori massimi per specifiche categorie alimentari, tra cui spinaci, lattuga, rucola e alimenti per lattanti e bambini. Nel testo originale consultato non è indicata specificamente la cardogna (Scolymus hispanicus). Non si trasferiscono per analogia i limiti di altre specie e non si deduce un'esenzione dagli obblighi generali di sicurezza alimentare. Distinguere tenori normativi da ADI tossicologica. Consultazione circoscritta al testo originale, non certificazione dell'intero consolidato vigente.Testo originale EUR-Lex.",
+          "path": "$.records.8937"
+        },
+        {
+          "id": 9317,
+          "title": "EFSA ANS (2017) — Rivalutazione dei nitrati di sodio e potassio",
+          "doi": "10.2903/j.efsa.2017.4787",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4787",
+          "body_text": "Riferimento scientificoParere di rivalutazione degli additivi E 251 ed E 252: mantiene la dose giornaliera ammissibile di 3,7 mg/kg di peso corporeo al giorno espressa come ione nitrato. La valutazione considera la conversione in nitrito e l'esposizione alimentare complessiva. L'ADI è un riferimento per l'esposizione quotidiana nel lungo periodo, non un limite di tossicità acuta, una porzione sicura garantita o un limite di concentrazione specifico per Scolymus hispanicus. Testo originale HTML e abstract indicizzato consultati.Documento originale",
+          "path": "$.records.9317"
+        },
+        {
+          "id": 9380,
+          "title": "Bell et al. (2015) — Glucosinolati e flavonoli nelle foglie di rucola",
+          "doi": "10.1016/j.foodchem.2014.09.116",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4245720/",
+          "body_text": "Riferimento scientificoTesto originale, abstract e §§1–2: confronto di 35 accessioni e varietà commerciali, appartenenti a Eruca e Diplotaxis. Identificazione di 13 glucosinolati e 11 flavonoli con stime semiquantitative e variazioni fra accessioni. Non attribuire tutti i composti o livelli a ogni campione di E. sativa; nessuna prova di efficacia clinica.Riferimento originale",
+          "path": "$.drafts.9380"
+        },
+        {
+          "id": 9381,
+          "title": "Ugur et al. (2010) — Acido erucico nell’olio dei semi di Eruca sativa",
+          "doi": "10.4103/0973-1296.71801",
+          "url": "https://phcog.com/article/view/2010/6/24/305-308",
+          "body_text": "Riferimento scientificoAbstract originale e repository universitario: analisi GC–MS del profilo degli acidi grassi in oli sperimentali estratti dai semi. Acido erucico 46,64–54,79% nei campioni analizzati; percentuale del profilo lipidico, non concentrazione nelle foglie né stima di esposizione individuale. Nessuna certificazione di commestibilità dell’olio. Integrale non collazionato.Riferimento originale",
+          "path": "$.drafts.9381"
+        },
+        {
+          "id": 9382,
+          "title": "Signore et al. (2020) — Nitrati e glucosinolati nelle foglie di rucola",
+          "doi": "10.3389/fpls.2020.00604",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32477393/",
+          "body_text": "Riferimento scientificoAbstract originale e didascalia della figura 2: esperimento in coltura senza suolo su E. sativa e D. tenuifolia; accumulo di nitrati influenzato da specie, disponibilità di azoto e spettro luminoso. Le medie aggregate dell'abstract non sono valori specifici universali di E. sativa. Nessuna soglia individuale di sicurezza desumibile.Riferimento originale",
+          "path": "$.drafts.9382"
+        }
+      ]
+    },
+    {
+      "lot": "13I",
+      "file": "APPARATI_A3_R04_L13I_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "466a75eaec9d65cda95f112f56703a6c01e1d2c7",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "plant",
+        "medicine",
+        "existing_relations",
+        "taxonomy",
+        "drafts",
+        "proposed_links",
+        "proposed_changes",
+        "limits",
+        "reserves",
+        "status"
+      ],
+      "limits": [
+        "Loizzo: voucher dichiarato, numero non reperito nel passaggio consultato; non controllato indipendentemente; testo PDF accessibile ma screenshot non riuscito.",
+        "Shakeri: voucher 725 dichiarato, non verificato indipendentemente; originale HTML e tabelle consultati, screenshot PDF non riuscito.",
+        "Ricerca duplicati per parole chiave e identificatori, non scansione esaustiva di tutti i metadati.",
+        "Nessun dato clinico umano nei due studi; non certificata l'assenza universale di altri studi."
+      ],
+      "verification": null,
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 9390,
+          "title": "Loizzo et al. (2016) — Crocus damascenus: profilo fitochimico e inibizione enzimatica in vitro",
+          "doi": "10.3109/14756366.2015.1016510",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25792502/",
+          "body_text": "Studio originale pubblicato online il 20 marzo 2015 e in fascicolo nel 2016, sugli stigmi identificati come Crocus cancellatus subsp. damascenus, sinonimo omotipico di Crocus damascenus secondo POWO. Il materiale fu acquistato sul mercato di Mashhad (Iran) nel gennaio 2006; gli autori dichiarano identificazione botanica e deposito di un campione di riferimento presso l'erbario della Facoltà di Agraria della Ferdowsi University. Il numero di voucher non è indicato nel passaggio consultato (p. 213); campione non verificato indipendentemente.Lo studio analizza il profilo chimico, attività antiossidanti e inibizione in vitro di alfa-amilasi, alfa-glucosidasi e lipasi. Le assegnazioni di alcuni costituenti sono tentative. Non è uno studio clinico, non dimostra efficacia nel diabete o nell'obesità e non stabilisce sicurezza, dosi o indicazioni terapeutiche.Articolo originale; PMID 25792502. Consultati testo e metadati originali; controllo visuale del PDF non riuscito.",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9391,
+          "title": "Shakeri et al. (2022) — Crocus damascenus: metabolomica e modelli cellulari mammari",
+          "doi": "10.1155/2022/3861783",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9398734/",
+          "body_text": "Studio originale su stigmi di Crocus cancellatus subsp. damascenus, sinonimo omotipico di Crocus damascenus secondo POWO. Materiale raccolto nell'autunno 2019 a Sanandaj (Iran), identificato da Hosein Maroofi; voucher 725 dichiarato dagli autori (§2.2), non verificato indipendentemente.Gli autori eseguono analisi metabolomiche non mirate GC-MS e LC-MS e saggi in vitro sulle linee cellulari MCF-7 e MDA-MB-231, in colture bidimensionali e tridimensionali. Riportano riduzione della vitalità e indicatori associati all'apoptosi, con differenze fra modelli e maggiore resistenza dei modelli tridimensionali. Le assegnazioni metabolomiche non equivalgono a quantificazione assoluta dei costituenti.Nessun risultato clinico umano: questi dati non dimostrano un effetto antitumorale terapeutico, sicurezza nell'uomo o dosi utilizzabili. Non sono trasferibili a C. cancellatus sensu stricto o ad altri crochi.Testo originale ad accesso aperto; PMID 36016682. Consultati testo HTML e tabelle; controllo visuale del PDF non riuscito.",
+          "path": "$.drafts.1"
+        }
+      ]
+    }
+  ]
+}
