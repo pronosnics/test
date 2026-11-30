@@ -1,0 +1,2773 @@
+{
+  "scope": "R04-G01 inventory — per-lot unique identifiers and live publication status",
+  "date": "2026-11-30",
+  "method": "Read all 13 consolidated audits; source IDs enumerated from publication journals, source rechecks or final audits; link IDs reconstructed from explicitly documented contiguous ranges, not yet individually re-read live for L01–L12; L13 individually verified in prior reconciliation. Live atlas-list paginated 3 plant, 2 medicine, 3 source pages, then matched exact IDs. L01 1369 audited, not edited per journal; other recorded monographs counted as updated per final closure records.",
+  "rows": [
+    {
+      "lot": "R04-L01",
+      "final_file": "APPARATI_A3_R04_L01_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "96793bfa5ef8f08fc30086a45c2c0ab7ad32b7d2",
+      "monographs": [
+        {
+          "id": 1358,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Conium maculatum L. — Cicuta maggiore, tossicità e Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 1369,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Cicuta maggiore — Conium maculatum: veleno, medicina storica e sicurezza",
+          "documented_updated": false
+        },
+        {
+          "id": 6599,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Mandragora autumnalis Bertol. — Mandragora autunnale e dûdāʾîm",
+          "documented_updated": true
+        },
+        {
+          "id": 6600,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Mandragora autunnale — Alcaloidi tropanici, usi storici e intossicazioni",
+          "documented_updated": true
+        },
+        {
+          "id": 5696,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Mandragora officinarum L. — Mandragola e dûdāʾîm biblici",
+          "documented_updated": true
+        },
+        {
+          "id": 1873,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Hyoscyamus aureus L. — Giusquiamo dorato e Shikkeron",
+          "documented_updated": true
+        },
+        {
+          "id": 1892,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Hyoscyamus muticus L. — Giusquiamo egiziano e Shikkeron",
+          "documented_updated": true
+        },
+        {
+          "id": 1877,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Giusquiamo dorato: alcaloidi tropanici, medicina storica e rischio di avvelenamento",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 8864,
+          "status": "publish",
+          "title": "Jiménez-Mejías et al. (1990) — Intossicazione da Mandragora autumnalis: 15 casi"
+        },
+        {
+          "id": 8865,
+          "status": "publish",
+          "title": "Piccillo et al. (2006) — Intossicazione accidentale da Mandragora autumnalis"
+        },
+        {
+          "id": 8870,
+          "status": "publish",
+          "title": "Oumerzouk et al. (2013) — Intossicazione da Hyoscyamus muticus e polineuropatia assonale"
+        },
+        {
+          "id": 8871,
+          "status": "publish",
+          "title": "Halawani (2025) — Sindrome anticolinergica dopo sospetta esposizione indiretta a Hyoscyamus muticus"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6394,
+        6395,
+        6396,
+        6397,
+        6398,
+        6399,
+        6400,
+        6401,
+        6402,
+        6403,
+        6404
+      ],
+      "original_relations": 95,
+      "final_relations": 106
+    },
+    {
+      "lot": "R04-L02",
+      "final_file": "APPARATI_A3_R04_L02_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "8ce428c88b709578d71fb11552eb38dfbf171526",
+      "monographs": [
+        {
+          "id": 2038,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Nerium oleander L. — Oleandro e rose dei torrenti",
+          "documented_updated": true
+        },
+        {
+          "id": 2055,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Oleandro — usi storici, glicosidi cardiaci e tossicità grave",
+          "documented_updated": true
+        },
+        {
+          "id": 874,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Calotropis procera (Aiton) W.T.Aiton — Pomo di Sodoma nella Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 878,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Calotropis procera — usi tradizionali, cardenolidi e tossicità",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 8881,
+          "status": "publish",
+          "title": "Bandara et al. (2010) — Tossicologia clinica dell’oleandro comune e dell’oleandro giallo"
+        },
+        {
+          "id": 8882,
+          "status": "publish",
+          "title": "Biedner, Rothkoff e Witztum (1977) — Cheratocongiuntivite da lattice di Calotropis procera"
+        },
+        {
+          "id": 8885,
+          "status": "publish",
+          "title": "Torrents et al. (2024) — Confusioni alimentari e intossicazioni da oleandro"
+        },
+        {
+          "id": 8886,
+          "status": "publish",
+          "title": "Legendre et al. (2026) — Esposizioni accidentali pediatriche a Nerium oleander"
+        },
+        {
+          "id": 8887,
+          "status": "publish",
+          "title": "Sacco et al. (2025) — Rassegna clinico-forense delle intossicazioni da oleandro"
+        },
+        {
+          "id": 8897,
+          "status": "publish",
+          "title": "Mantelli et al. (2023) — Intossicazione da oleandro scambiato per alloro"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416
+      ],
+      "original_relations": 31,
+      "final_relations": 43
+    },
+    {
+      "lot": "R04-L03",
+      "final_file": "APPARATI_A3_R04_L03_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "ff61e17d4c19ffe8dd94c8a7c25ee64b21d24ef6",
+      "monographs": [
+        {
+          "id": 2639,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Ricino — Ricinus communis L.: il qîqāyôn di Giona e la botanica biblica",
+          "documented_updated": true
+        },
+        {
+          "id": 2640,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ricino — Ricinus communis: olio, usi storici e pericolo dei semi",
+          "documented_updated": true
+        },
+        {
+          "id": 1227,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Citrullus colocynthis (L.) Schrad. — Coloquintide e zucche selvatiche di 2 Re 4",
+          "documented_updated": true
+        },
+        {
+          "id": 1241,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Coloquintide — Cucurbitacine, tossicità e usi storici secondo Duke",
+          "documented_updated": true
+        },
+        {
+          "id": 4178,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Xanthium spinosum L. — Lappolino spinoso, Isaia e Osea: un’ipotesi storica alla prova della biogeografia",
+          "documented_updated": true
+        },
+        {
+          "id": 4180,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Xanthium spinosum — Tossicità, xanthatina e limiti degli usi medicinali",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 8903,
+          "status": "publish",
+          "title": "Thornton et al. (2014) — Casistica clinica delle esposizioni ai semi di ricino"
+        },
+        {
+          "id": 8904,
+          "status": "publish",
+          "title": "Kaland, Klein-Schwartz e Anderson (2015) — Esposizioni a piante contenenti tossalbumine"
+        },
+        {
+          "id": 8905,
+          "status": "publish",
+          "title": "CDC — Ricina: quadro tossicologico e prevenzione (aggiornamento 2026)"
+        },
+        {
+          "id": 8911,
+          "status": "publish",
+          "title": "EMA/HMPC (2023) — Addendum alla valutazione dell’olio di ricino"
+        },
+        {
+          "id": 8912,
+          "status": "publish",
+          "title": "Iken et al. (2025) — Intossicazione da coloquintide in gravidanza"
+        },
+        {
+          "id": 8919,
+          "status": "publish",
+          "title": "Javadzadeh et al. (2013) — Quattro casi di rettorragia da coloquintide"
+        },
+        {
+          "id": 8920,
+          "status": "publish",
+          "title": "Silvero-Isidre et al. (2016) — Tossicità sperimentale delle foglie di Xanthium spinosum"
+        },
+        {
+          "id": 8921,
+          "status": "publish",
+          "title": "Gurley et al. (2010) — Intossicazioni da Xanthium strumarium: confronto interspecifico"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6417,
+        6418,
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6427,
+        6428,
+        6429,
+        6430,
+        6431,
+        6432
+      ],
+      "original_relations": 87,
+      "final_relations": 103
+    },
+    {
+      "lot": "R04-L04",
+      "final_file": "APPARATI_A3_R04_L04_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "72d9283b77c734449da645b0d27fcf3dd5d03ac8",
+      "monographs": [
+        {
+          "id": 2766,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Ruta chalepensis L. — Ruta d&#8217;Aleppo, decime evangeliche e botanica",
+          "documented_updated": true
+        },
+        {
+          "id": 2768,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ruta chalepensis — Usi medicinali tradizionali, fitochimica e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 2224,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Papaver somniferum L. — Papavero da oppio e fiele biblico",
+          "documented_updated": true
+        },
+        {
+          "id": 2240,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Papaver somniferum — semi alimentari, alcaloidi e rischi",
+          "documented_updated": true
+        },
+        {
+          "id": 2610,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Retama raetam (Forssk.) Webb &#038; Berthel. — Ginestra bianca del deserto",
+          "documented_updated": true
+        },
+        {
+          "id": 2612,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ginestra del deserto — Retama raetam: usi storici, alcaloidi e limiti clinici",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 8929,
+          "status": "publish",
+          "title": "Brener e Friedman (1985) — Fitofotodermatite da Ruta chalepensis"
+        },
+        {
+          "id": 8930,
+          "status": "publish",
+          "title": "Ciganda e Laborde (2003) — Intossicazioni da preparati vegetali e ruta"
+        },
+        {
+          "id": 8935,
+          "status": "publish",
+          "title": "Greenthal, Lurie e Doyon (2021) — Esposizioni a prodotti del papavero e tossicovigilanza statunitense"
+        },
+        {
+          "id": 8936,
+          "status": "publish",
+          "title": "Isoardi et al. (2023) — Intossicazioni acute da tebaina in Australia"
+        },
+        {
+          "id": 8937,
+          "status": "publish",
+          "title": "Commissione europea (2023) — Regolamento UE 2023/915: alcaloidi dell’oppio negli alimenti"
+        },
+        {
+          "id": 8943,
+          "status": "publish",
+          "title": "Algandaby (2015) — Tossicità acuta e subacuta di Retama raetam nel ratto"
+        },
+        {
+          "id": 8944,
+          "status": "publish",
+          "title": "El-Shazly et al. (1996) — Profili degli alcaloidi in tre specie di Retama"
+        },
+        {
+          "id": 8945,
+          "status": "publish",
+          "title": "El Bahri, Djegham e Bellil (1999) — Tossicità veterinaria di Retama raetam"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6433,
+        6434,
+        6435,
+        6436,
+        6437,
+        6438,
+        6439,
+        6440,
+        6441,
+        6442,
+        6443,
+        6444,
+        6445,
+        6446,
+        6447,
+        6448
+      ],
+      "original_relations": 89,
+      "final_relations": 105
+    },
+    {
+      "lot": "R04-L05",
+      "final_file": "APPARATI_A3_R04_L05_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "f5b73581dc9310db8a5d72517f467b30c8df00b6",
+      "monographs": [
+        {
+          "id": 2016,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Narcissus tazetta L. — Narciso tazzetta e l&#8217;ipotesi della rosa di Saron",
+          "documented_updated": true
+        },
+        {
+          "id": 6642,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Narciso tazzetta — Alcaloidi, galantamina e tossicità",
+          "documented_updated": true
+        },
+        {
+          "id": 2187,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Pancratium maritimum L. — Giglio di mare e rosa di Saron",
+          "documented_updated": true
+        },
+        {
+          "id": 2194,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Giglio di mare — Pancratium maritimum: alcaloidi, usi storici e tossicità",
+          "documented_updated": true
+        },
+        {
+          "id": 1855,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Hyacinthus orientalis L. — Giacinto orientale e gigli del Cantico",
+          "documented_updated": true
+        },
+        {
+          "id": 1860,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Giacinto orientale: profumo, medicina popolare e tossicità del bulbo",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 8951,
+          "status": "publish",
+          "title": "Ageta et al. (2020) — Intossicazione familiare da bulbi di narciso e conferma analitica"
+        },
+        {
+          "id": 8952,
+          "status": "publish",
+          "title": "Matulkova et al. (2012) — Focolaio di intossicazione alimentare da narcisi a Bristol"
+        },
+        {
+          "id": 8953,
+          "status": "publish",
+          "title": "DailyMed — Galantamina: indicazioni e avvertenze del medicinale standardizzato"
+        },
+        {
+          "id": 8959,
+          "status": "publish",
+          "title": "Cicio et al. (2023) — Pancratium maritimum siciliano: alcaloidi e saggi cellulari"
+        },
+        {
+          "id": 8960,
+          "status": "publish",
+          "title": "Royal Horticultural Society — Pancratium maritimum: precauzioni per i bulbi ornamentali"
+        },
+        {
+          "id": 8965,
+          "status": "publish",
+          "title": "Bruynzeel et al. (1993) — Dermatiti professionali dei coltivatori di bulbi"
+        },
+        {
+          "id": 8966,
+          "status": "publish",
+          "title": "Bruynzeel (1997) — Dermatiti da bulbi: irritazione e sensibilizzazione"
+        },
+        {
+          "id": 8967,
+          "status": "publish",
+          "title": "Hospital Authority Hong Kong — Hyacinthus orientalis: tossicologia clinica"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6449,
+        6450,
+        6451,
+        6452,
+        6453,
+        6454,
+        6455,
+        6456,
+        6457,
+        6458,
+        6459,
+        6460,
+        6461,
+        6462,
+        6463,
+        6464
+      ],
+      "original_relations": 46,
+      "final_relations": 62
+    },
+    {
+      "lot": "R04-L06",
+      "final_file": "APPARATI_A3_R04_L06_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "ff11aaae60ba99fdb160719085b87a5763bdff77",
+      "monographs": [
+        {
+          "id": 4502,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Agrostemma githago L. — Gittaione, Giobbe 31:40 e piante infestanti",
+          "documented_updated": true
+        },
+        {
+          "id": 4503,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Agrostemma githago — Etnobotanica, saponine e rischio dei semi tossici",
+          "documented_updated": true
+        },
+        {
+          "id": 1981,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Lolium temulentum L. — Loglio e zizzanie di Matteo 13",
+          "documented_updated": true
+        },
+        {
+          "id": 2420,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Albicocco — Prunus armeniaca L.: il tappûaḥ biblico tra tradizione e archeobotanica",
+          "documented_updated": true
+        },
+        {
+          "id": 2429,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Prunus armeniaca — frutti alimentari, amigdalina nei semi e tossicologia",
+          "documented_updated": true
+        },
+        {
+          "id": 467,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Prunus amygdalus Batsch — Mandorlo e immagini bibliche",
+          "documented_updated": true
+        },
+        {
+          "id": 469,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Mandorlo — Mandorle dolci e amare: nutrizione, tradizioni e sicurezza",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 8973,
+          "status": "publish",
+          "title": "Canadian Food Inspection Agency (2024) — Semi infestanti e controlli nei mangimi"
+        },
+        {
+          "id": 8974,
+          "status": "publish",
+          "title": "NC State Extension — Agrostemma githago: rischi di ingestione"
+        },
+        {
+          "id": 8979,
+          "status": "publish",
+          "title": "Thomas, Archer e Marggraf Turley (2011) — Evoluzione, fisiologia e tossicologia del loglio"
+        },
+        {
+          "id": 8980,
+          "status": "publish",
+          "title": "Moon et al. (2000) — Origine evolutiva degli endofiti dei logli annuali"
+        },
+        {
+          "id": 8984,
+          "status": "publish",
+          "title": "Akyildiz et al. (2010) — Intossicazioni pediatriche da semi di albicocca"
+        },
+        {
+          "id": 8985,
+          "status": "publish",
+          "title": "Konstantatos et al. (2017) — Esposizione cronica al cianuro da estratti di semi di albicocca"
+        },
+        {
+          "id": 8986,
+          "status": "publish",
+          "title": "National Cancer Institute (2022) — Laetrile e amigdalina: evidenze cliniche e rischi"
+        },
+        {
+          "id": 8993,
+          "status": "publish",
+          "title": "Arabizadeh et al. (2024) — Intossicazione acuta da mandorle amare"
+        },
+        {
+          "id": 8994,
+          "status": "publish",
+          "title": "Toomey, Nickum e Flurer (2012) — Controlli analitici delle mandorle importate"
+        },
+        {
+          "id": 8995,
+          "status": "publish",
+          "title": "Kabasser et al. (2021) — Pru du 6 e diagnosi molecolare dell’allergia alla mandorla"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6465,
+        6466,
+        6467,
+        6468,
+        6469,
+        6470,
+        6471,
+        6472,
+        6473,
+        6474,
+        6475,
+        6476,
+        6477,
+        6478,
+        6479,
+        6480,
+        6481,
+        6482,
+        6483,
+        6484,
+        6485,
+        6486,
+        6487,
+        6488,
+        6489
+      ],
+      "original_relations": 61,
+      "final_relations": 86
+    },
+    {
+      "lot": "R04-L07",
+      "final_file": "APPARATI_A3_R04_L07_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "850851af759a580f54b341f3162413a107aaa236",
+      "monographs": [
+        {
+          "id": 1575,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Curcuma longa L. — Curcuma e karkôm nel Cantico 4:14",
+          "documented_updated": true
+        },
+        {
+          "id": 1578,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Curcuma — Curcuma longa: usi storici, curcumina e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 666,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Aloe vera (L.) Burm.f. — Aloe biblico, gel e lattice",
+          "documented_updated": true
+        },
+        {
+          "id": 670,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Aloe vera — gel, lattice, impieghi storici e precauzioni",
+          "documented_updated": true
+        },
+        {
+          "id": 737,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Aloe succotrina Weston — Aloe del Capo e interpretazioni bibliche",
+          "documented_updated": true
+        },
+        {
+          "id": 740,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Aloe succotrina — prodotti amari storici, specie e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 3447,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Senna alexandrina Mill. — Senna alessandrina e roveto ardente",
+          "documented_updated": true
+        },
+        {
+          "id": 3448,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Senna alexandrina — Sennosidi, attività lassativa, EMA e rischi",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 9001,
+          "status": "publish",
+          "title": "Halegoua-DeMarzio et al. (2023) — Danno epatico associato alla curcuma: casistica DILIN"
+        },
+        {
+          "id": 9002,
+          "status": "publish",
+          "title": "TGA (2023) — Avviso sul rischio epatico di curcuma e curcumina"
+        },
+        {
+          "id": 9003,
+          "status": "publish",
+          "title": "EMA/HMPC (2018) — Monografia europea Curcuma longa L., rhizoma"
+        },
+        {
+          "id": 9004,
+          "status": "publish",
+          "title": "EMA/HMPC (2025–2026) — Addendum alla valutazione del rizoma di curcuma"
+        },
+        {
+          "id": 9011,
+          "status": "publish",
+          "title": "Yang et al. (2010) — Epatite tossica associata a preparati orali di aloe"
+        },
+        {
+          "id": 9012,
+          "status": "publish",
+          "title": "NCCIH (2025) — Aloe vera: preparati, evidenze e sicurezza"
+        },
+        {
+          "id": 9013,
+          "status": "publish",
+          "title": "IARC (2016) — Aloe vera: valutazione della cancerogenicità degli estratti di foglia intera"
+        },
+        {
+          "id": 9019,
+          "status": "publish",
+          "title": "Viljoen e Van Wyk (2001) — Chemotassonomia degli essudati di Aloe, inclusa A. succotrina"
+        },
+        {
+          "id": 9020,
+          "status": "publish",
+          "title": "Dhingra et al. (2014) — Studio preclinico su materiale denominato Aloe succotrina"
+        },
+        {
+          "id": 9021,
+          "status": "publish",
+          "title": "Brendler e Cock (2022) — Storia del commercio e identità farmacognostica delle aloe amare del Capo"
+        },
+        {
+          "id": 9027,
+          "status": "publish",
+          "title": "Morishita et al. (2021) — Senna e ossido di magnesio nella stipsi cronica: studio randomizzato"
+        },
+        {
+          "id": 9028,
+          "status": "publish",
+          "title": "Vanderperren et al. (2005) — Insufficienza epatica e renale associata ad abuso di senna"
+        },
+        {
+          "id": 9029,
+          "status": "publish",
+          "title": "EMA/HMPC (2022) — Addendum tossicologico Sennae folium"
+        },
+        {
+          "id": 9030,
+          "status": "publish",
+          "title": "EMA/HMPC (2022) — Addendum tossicologico Sennae fructus"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6490,
+        6491,
+        6492,
+        6493,
+        6494,
+        6495,
+        6496,
+        6497,
+        6498,
+        6499,
+        6500,
+        6501,
+        6502,
+        6503,
+        6504,
+        6505,
+        6506,
+        6507,
+        6508,
+        6509,
+        6510,
+        6511,
+        6512,
+        6513,
+        6514,
+        6515,
+        6516,
+        6517,
+        6518,
+        6519,
+        6520
+      ],
+      "original_relations": 68,
+      "final_relations": 99
+    },
+    {
+      "lot": "R04-L08",
+      "final_file": "APPARATI_A3_R04_L08_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "e4c52e565db04376cc1f691f95c87b5a7f9ae4a4",
+      "monographs": [
+        {
+          "id": 2159,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Paliurus spina-christi Mill. — Spinocristi e corona di spine",
+          "documented_updated": true
+        },
+        {
+          "id": 2171,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Marruca — Paliurus spina-christi: usi storici, studi di laboratorio e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 849,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Bosso a foglie lunghe — Buxus balearica (sin. Buxus longifolia)",
+          "documented_updated": true
+        },
+        {
+          "id": 850,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Buxus sempervirens L. — Bosso comune e təʾaššûr nella Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 855,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Buxus balearica — alcaloidi storici e rischio tossicologico",
+          "documented_updated": true
+        },
+        {
+          "id": 856,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Buxus sempervirens — tossicità, usi popolari e limiti",
+          "documented_updated": true
+        },
+        {
+          "id": 2689,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Robbia dei tintori — Rubia tinctorum L. e i colori del mondo biblico",
+          "documented_updated": true
+        },
+        {
+          "id": 2690,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Robbia dei tintori — Usi medicinali storici e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 1791,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Gossypium herbaceum L. — Cotone e karpas di Ester 1:6",
+          "documented_updated": true
+        },
+        {
+          "id": 1795,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Cotone del Levante — semi, olio, gossipolo e usi medicinali storici",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 9037,
+          "status": "publish",
+          "title": "EFSA CONTAM (2019) — Valutazione del rischio dei glicosidi cianogenici negli alimenti"
+        },
+        {
+          "id": 9038,
+          "status": "publish",
+          "title": "Mousavi Esfahani et al. (2023) — Paliurus spina-christi: estratti e metabolismo cellulare del glucosio"
+        },
+        {
+          "id": 9039,
+          "status": "publish",
+          "title": "Mousavi Esfahani et al. (2024) — Correzione del codice botanico di Paliurus spina-christi"
+        },
+        {
+          "id": 9046,
+          "status": "publish",
+          "title": "Atta-ur-Rahman et al. (1997) — Alcaloidi steroidei di Buxus longifolia"
+        },
+        {
+          "id": 9047,
+          "status": "publish",
+          "title": "Szabó e Schmidt (2022) — Variabilità degli alcaloidi di Buxus sempervirens"
+        },
+        {
+          "id": 9048,
+          "status": "publish",
+          "title": "Centro antiveleni di Bonn — Buxus sempervirens: evidenze umane e veterinarie"
+        },
+        {
+          "id": 9056,
+          "status": "publish",
+          "title": "Ishii et al. (2014) — Addotti del DNA e mutagenesi renale del colorante di robbia"
+        },
+        {
+          "id": 9057,
+          "status": "publish",
+          "title": "Mitsumoto et al. (2023) — Genotossicità renale sito-specifica della rubiadina"
+        },
+        {
+          "id": 9062,
+          "status": "publish",
+          "title": "Waites, Wang e Griffin (1998) — Gossipolo e mancata accettazione come contraccettivo reversibile"
+        },
+        {
+          "id": 9063,
+          "status": "publish",
+          "title": "Liu e Lyle (1987) — Gossipolo: studio clinico sull’ipokaliemia"
+        },
+        {
+          "id": 9064,
+          "status": "publish",
+          "title": "Renner et al. (2022) — Revisione sistematica degli studi oncologici sul gossipolo e AT-101"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6521,
+        6522,
+        6523,
+        6524,
+        6525,
+        6526,
+        6527,
+        6528,
+        6529,
+        6530,
+        6531,
+        6532,
+        6533,
+        6534,
+        6535,
+        6536,
+        6537,
+        6538,
+        6539,
+        6540,
+        6541,
+        6542,
+        6543,
+        6544
+      ],
+      "original_relations": 100,
+      "final_relations": 124
+    },
+    {
+      "lot": "R04-L09",
+      "final_file": "APPARATI_A3_R04_L09_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "426f7f1e1dc3d03a4b0473457ba4e34a38704d4f",
+      "monographs": [
+        {
+          "id": 4117,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Vicia faba L. — La fava biblica, pōl, 2 Samuele 17:28 ed Ezechiele 4:9",
+          "documented_updated": true
+        },
+        {
+          "id": 4118,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Vicia faba L. — Fava: favismo, G6PD, L-DOPA e limiti medicinali",
+          "documented_updated": true
+        },
+        {
+          "id": 1955,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Lawsonia inermis L. — Henné e kōfer nel Cantico",
+          "documented_updated": true
+        },
+        {
+          "id": 7808,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Lawsonia inermis — Henné: usi storici, studi clinici e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 3293,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Dolomiaea costus (Saussurea costus) — Costus himalayano e cassia biblica",
+          "documented_updated": true
+        },
+        {
+          "id": 3294,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Dolomiaea costus (Saussurea costus) — Radice, fitochimica e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 667,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Anastatica hierochuntica L. — Rosa di Gerico e galgal biblico",
+          "documented_updated": true
+        },
+        {
+          "id": 671,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Anastatica hierochuntica — Kaff Maryam, folklore ostetrico e studi preclinici",
+          "documented_updated": true
+        },
+        {
+          "id": 4836,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Artemisia herba-alba Asso — Assenzio bianco e laʿănāh biblica: revisione critica",
+          "documented_updated": true
+        },
+        {
+          "id": 4837,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Artemisia herba-alba Asso — Usi tradizionali, chemiotipi e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 4856,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Artemisia judaica L. — Assenzio di Giudea e laʿănāh nella Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 4857,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Artemisia judaica — Assenzio di Giudea: usi tradizionali, fitochimica e sicurezza",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 9070,
+          "status": "publish",
+          "title": "Gallo et al. (2018) — Fave a basso contenuto di vicina e convicina: studio clinico circoscritto"
+        },
+        {
+          "id": 9071,
+          "status": "publish",
+          "title": "Luzzatto et al. (2024) — Nuova classificazione OMS delle varianti G6PD"
+        },
+        {
+          "id": 9072,
+          "status": "publish",
+          "title": "Rabey et al. (1992) — Fave, levodopa plasmatica e discinesie nel Parkinson"
+        },
+        {
+          "id": 9073,
+          "status": "publish",
+          "title": "Serreli et al. (2026) — Conoscenze e sintomi autoriferiti nel deficit G6PD in Sardegna"
+        },
+        {
+          "id": 9080,
+          "status": "publish",
+          "title": "Lee et al. (2017) — Henné ed emolisi nel deficit G6PD: revisione sistematica"
+        },
+        {
+          "id": 9081,
+          "status": "publish",
+          "title": "Raupp et al. (2001) — Emolisi grave dopo applicazione cutanea di henné in bambini G6PD-carenti"
+        },
+        {
+          "id": 9086,
+          "status": "publish",
+          "title": "Epstein et al. (1980) — Costus e sensibilizzazione crociata ai lattoni sesquiterpenici"
+        },
+        {
+          "id": 9087,
+          "status": "publish",
+          "title": "Regolamento (CE) 1223/2009 — Olio di radice di costus nei cosmetici"
+        },
+        {
+          "id": 9089,
+          "status": "publish",
+          "title": "Md Zin et al. (2019) — Anastatica e tossicità prenatale nel ratto"
+        },
+        {
+          "id": 9090,
+          "status": "publish",
+          "title": "Md Zin et al. (2022) — Anastatica e anomalie scheletriche prenatali nel ratto"
+        },
+        {
+          "id": 9091,
+          "status": "publish",
+          "title": "Egyptian Drug Authority (2023) — Anastatica hierochuntica e sicurezza in gravidanza"
+        },
+        {
+          "id": 9100,
+          "status": "publish",
+          "title": "Aloui et al. (2010) — Danno renale acuto associato ad Artemisia herba-alba"
+        },
+        {
+          "id": 9101,
+          "status": "publish",
+          "title": "Lahna et al. (2020) — Tossicità renale sperimentale di Artemisia herba-alba"
+        },
+        {
+          "id": 9102,
+          "status": "publish",
+          "title": "Nofal et al. (2009) — Artemisia judaica: tossicologia e metabolismo glucidico nei roditori"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6545,
+        6546,
+        6547,
+        6548,
+        6549,
+        6550,
+        6551,
+        6552,
+        6553,
+        6554,
+        6555,
+        6556,
+        6557,
+        6558,
+        6559,
+        6560,
+        6561,
+        6562,
+        6563,
+        6564,
+        6565,
+        6566,
+        6567,
+        6568,
+        6569,
+        6570,
+        6571,
+        6572
+      ],
+      "original_relations": 163,
+      "final_relations": 191
+    },
+    {
+      "lot": "R04-L10",
+      "final_file": "APPARATI_A3_R04_L10_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "175646586935def7f79274518a2d918cb839c682",
+      "monographs": [
+        {
+          "id": 2114,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Nymphaea alba L. — Ninfea bianca e gigli del Tempio",
+          "documented_updated": true
+        },
+        {
+          "id": 2125,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ninfea bianca — usi storici e limiti delle evidenze medicinali",
+          "documented_updated": true
+        },
+        {
+          "id": 2129,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Nymphaea nouchali var. caerulea (Savigny) Verdc. — Ninfea azzurra d&#8217;Egitto",
+          "documented_updated": true
+        },
+        {
+          "id": 2134,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Nymphaea lotus L. — Ninfea bianca egiziana e iconografia biblica",
+          "documented_updated": true
+        },
+        {
+          "id": 8338,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Nymphaea lotus — Usi storici e tossicologia della ninfea bianca egiziana",
+          "documented_updated": true
+        },
+        {
+          "id": 8342,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ninfea azzurra d’Egitto — Prodotti «blue lotus» e segnalazioni cliniche",
+          "documented_updated": true
+        },
+        {
+          "id": 3523,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Solanum anguivi Lam. — Melanzanina africana e falsa vite di Sodoma",
+          "documented_updated": true
+        },
+        {
+          "id": 3524,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Solanum anguivi — Bacche, glicoalcaloidi, tradizioni e rischi",
+          "documented_updated": true
+        },
+        {
+          "id": 3535,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Solanum incanum L. — Melanzana selvatica, spine e Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 3537,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Solanum incanum L. — Glicoalcaloidi, usi tradizionali e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 2797,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Ruta graveolens L. — Ruta comune, Luca 11:42 e identità botanica",
+          "documented_updated": true
+        },
+        {
+          "id": 2798,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ruta graveolens — Uso medicinale storico, furanocumarine e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 2585,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Ranuncolo asiatico — Ranunculus asiaticus L.: i fiori dei campi e la Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 2587,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ranuncolo asiatico — Ranunculus asiaticus: protoanemonina, tossicità e limiti medici",
+          "documented_updated": true
+        },
+        {
+          "id": 699,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Anemone coronaria L. — Anemone dei campi e gigli del Vangelo",
+          "documented_updated": true
+        },
+        {
+          "id": 710,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Anemone coronaria — usi popolari e tossicità dei tessuti freschi",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 9110,
+          "status": "publish",
+          "title": "Dosoky et al. (2023) — Ninfea azzurra: autenticità e composizione dei prodotti commerciali"
+        },
+        {
+          "id": 9111,
+          "status": "publish",
+          "title": "Poklis et al. (2017) — Analisi chimica di cinque prodotti denominati blue lotus"
+        },
+        {
+          "id": 9112,
+          "status": "publish",
+          "title": "Sharaibi et al. (2015) — Tossicità di estratto acquoso delle foglie di Nymphaea lotus"
+        },
+        {
+          "id": 9113,
+          "status": "publish",
+          "title": "Thippeswamy et al. (2011) — Nymphaea alba e coordinazione motoria nei topi"
+        },
+        {
+          "id": 9124,
+          "status": "publish",
+          "title": "Nakitto et al. (2021) — Solanum anguivi: metabolismo glucidico nel modello Drosophila"
+        },
+        {
+          "id": 9125,
+          "status": "publish",
+          "title": "Akanmu et al. (2021) — Solanum incanum: tossicologia degli estratti dei frutti nei topi"
+        },
+        {
+          "id": 9126,
+          "status": "publish",
+          "title": "Yang et al. (2018) — Studio clinico sul gel SR-T100: limiti di attribuzione a Solanum incanum"
+        },
+        {
+          "id": 9127,
+          "status": "publish",
+          "title": "Kew POWO — Solanum undatum Lam.: sinonimia e distinzione da S. incanum"
+        },
+        {
+          "id": 9136,
+          "status": "publish",
+          "title": "Pérez-Camelo et al. (2022) — Fototossicità grave di Ruta graveolens"
+        },
+        {
+          "id": 9137,
+          "status": "publish",
+          "title": "Akbulut et al. (2011) — Dermatite irritativa da Ranunculus arvensis: confronto interspecifico"
+        },
+        {
+          "id": 9138,
+          "status": "publish",
+          "title": "Sirak, Aragaw e Tadesse (2025) — Ranunculina, protoanemonina e anemonina"
+        },
+        {
+          "id": 9139,
+          "status": "publish",
+          "title": "ISPESL (2008) — Anemone coronaria: prevenzione del rischio da contatto e ingestione"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6573,
+        6574,
+        6575,
+        6576,
+        6577,
+        6578,
+        6579,
+        6580,
+        6581,
+        6582,
+        6583,
+        6584,
+        6585,
+        6586,
+        6587,
+        6588,
+        6589,
+        6590,
+        6591,
+        6592,
+        6593,
+        6594,
+        6595,
+        6596,
+        6597,
+        6598,
+        6599,
+        6600
+      ],
+      "original_relations": 153,
+      "final_relations": 181
+    },
+    {
+      "lot": "R04-L11",
+      "final_file": "APPARATI_A3_R04_L11_FINAL_AUDIT_2026-11-29.json",
+      "final_blob_sha": "7b4a9803e60585adf648ce641cb9901106603726",
+      "monographs": [
+        {
+          "id": 2743,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Rumex acetosella L. — Acetosa minore e le erbe amare della Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 2744,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Rumex acetosella — Usi tradizionali, ossalati e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 2814,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Saccharomyces cerevisiae — il lievito del pane e del vino nella Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 2815,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Saccharomyces cerevisiae — nutrizione, microbiologia e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 1104,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Cinnamomum aromaticum Nees — Cassia cinese e qiddāh biblico",
+          "documented_updated": true
+        },
+        {
+          "id": 1116,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Cassia — Corteccia, cumarina, usi tradizionali e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 2976,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Salix acmophylla Boiss. — Salice orientale, corsi d’acqua e Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 2977,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Salix acmophylla — Corteccia, fitochimica e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 3028,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Salix babylonica L. — Salice piangente, Babilonia e identificazioni bibliche",
+          "documented_updated": true
+        },
+        {
+          "id": 3029,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Salix babylonica L. — Salicina, usi tradizionali e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 3050,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Salix × fragilis L. — Salice fragile, ibrido e nomi biblici",
+          "documented_updated": true
+        },
+        {
+          "id": 3051,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Salix × fragilis L. — Tradizioni medicinali, fenoli e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 3073,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Salix mucronata Thunb. — Salice safsaf, Nilo e Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 3074,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Salix mucronata Thunb. — Safsaf, gemme egiziane e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 3016,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Salix alba L. — Salice bianco, corsi d’acqua e Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 3017,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Salix alba L. — Corteccia, salicina e sicurezza clinica",
+          "documented_updated": true
+        },
+        {
+          "id": 628,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Aglio — Allium sativum L.: Bibbia, botanica e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 640,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Aglio — Allium sativum: medicina storica e rischi degli estratti",
+          "documented_updated": true
+        },
+        {
+          "id": 1819,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Hedera helix L. — Edera comune e il rito di Dioniso",
+          "documented_updated": true
+        },
+        {
+          "id": 1823,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Foglie di edera — medicina storica, estratti espettoranti e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 1976,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Linum usitatissimum L. — Lino, fibre e tessuti nella Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 8670,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Semi di lino — Mucillagini, impieghi documentati e sicurezza",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 9150,
+          "status": "publish",
+          "title": "Zick et al. (2006) — Essiac e qualità della vita nelle donne con tumore mammario"
+        },
+        {
+          "id": 9151,
+          "status": "publish",
+          "title": "Selçuk et al. (2015) — Danno renale dopo consumo di Rumex acetosa: confronto interspecifico"
+        },
+        {
+          "id": 9156,
+          "status": "publish",
+          "title": "Wombwell et al. (2021) — Incidenza della fungemia in ricoverati trattati con S. boulardii"
+        },
+        {
+          "id": 9157,
+          "status": "publish",
+          "title": "EMA/HMPC — Assessment report su Saccharomyces cerevisiae CBS 5926"
+        },
+        {
+          "id": 9158,
+          "status": "publish",
+          "title": "EMA/HMPC (2021) — Dichiarazione finale su Saccharomyces cerevisiae CBS 5926"
+        },
+        {
+          "id": 9165,
+          "status": "publish",
+          "title": "Abraham et al. (2011) — Biodisponibilità della cumarina della cassia nell’uomo"
+        },
+        {
+          "id": 9166,
+          "status": "publish",
+          "title": "BfR (2012) — Valutazione della cumarina nella cannella, parere 036/2012"
+        },
+        {
+          "id": 9167,
+          "status": "publish",
+          "title": "Brancheau et al. (2015) — Segnale clinico di danno epatico associato a integratori di cannella"
+        },
+        {
+          "id": 9173,
+          "status": "publish",
+          "title": "EMA/HMPC (2017) — Salicis cortex: rapporto di valutazione e sicurezza"
+        },
+        {
+          "id": 9174,
+          "status": "publish",
+          "title": "Krivoy et al. (2001) — Estratto di corteccia di salice e aggregazione piastrinica"
+        },
+        {
+          "id": 9191,
+          "status": "publish",
+          "title": "Piscitelli et al. (2002) — Aglio e farmacocinetica del saquinavir"
+        },
+        {
+          "id": 9192,
+          "status": "publish",
+          "title": "Hitl et al. (2021) — Lesioni cutanee da applicazione di aglio"
+        },
+        {
+          "id": 9193,
+          "status": "publish",
+          "title": "Hatfield et al. (2022) — Integratori di aglio e sanguinamento perioperatorio"
+        },
+        {
+          "id": 9199,
+          "status": "publish",
+          "title": "Hausen et al. (1987) — Edera, falcarinolo e dermatite da contatto"
+        },
+        {
+          "id": 9200,
+          "status": "publish",
+          "title": "Morfin-Maciel et al. (2012) — Anafilassi associata a sciroppo di edera"
+        },
+        {
+          "id": 9201,
+          "status": "publish",
+          "title": "EMA/HMPC (2024–2025) — Addendum alla valutazione del seme di lino"
+        },
+        {
+          "id": 9202,
+          "status": "publish",
+          "title": "BfR (2026) — Acido cianidrico e cadmio nei semi di lino"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6601,
+        6602,
+        6603,
+        6604,
+        6605,
+        6606,
+        6607,
+        6608,
+        6609,
+        6610,
+        6611,
+        6612,
+        6613,
+        6614,
+        6615,
+        6616,
+        6617,
+        6618,
+        6619,
+        6620,
+        6621,
+        6622,
+        6623,
+        6624,
+        6625,
+        6626,
+        6627,
+        6628,
+        6629,
+        6630,
+        6631,
+        6632,
+        6633,
+        6634,
+        6635,
+        6636,
+        6637,
+        6638,
+        6639,
+        6640,
+        6641,
+        6642,
+        6643,
+        6644,
+        6645,
+        6646,
+        6647,
+        6648,
+        6649,
+        6650,
+        6651,
+        6652,
+        6653
+      ],
+      "original_relations": 286,
+      "final_relations": 339
+    },
+    {
+      "lot": "R04-L12",
+      "final_file": "APPARATI_A3_R04_L12_FINAL_AUDIT_2026-11-30.json",
+      "final_blob_sha": "70ce3d49ded6719906fbcc16dfb3a03ab4b9bb71",
+      "monographs": [
+        {
+          "id": 4752,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Anthemis cotula L. — Camomilla fetida, fiori del campo e identificazione biblica",
+          "documented_updated": true
+        },
+        {
+          "id": 4753,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Anthemis cotula — Camomilla fetida: usi tradizionali, allergie e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 3124,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Salsola kali L. — Salsola spinosa, cenere alcalina e Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 3125,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Salsola kali L. — Usi tradizionali, fitochimica e allergia al polline",
+          "documented_updated": true
+        },
+        {
+          "id": 2260,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Pinus brutia Ten. — Pino calabro e alberi biblici controversi",
+          "documented_updated": true
+        },
+        {
+          "id": 2265,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Pinus brutia — trementina, resine e medicina storica: prove e rischi",
+          "documented_updated": true
+        },
+        {
+          "id": 2271,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Pinus halepensis Mill. — Pino d&#8217;Aleppo e alberi biblici",
+          "documented_updated": true
+        },
+        {
+          "id": 2278,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Pinus halepensis — resina e corteccia: tradizione, rischi e prove",
+          "documented_updated": true
+        },
+        {
+          "id": 2272,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Pinus pinea L. — Pino domestico, pinoli e tirzāh biblico",
+          "documented_updated": true
+        },
+        {
+          "id": 2279,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Pinus pinea — pinoli, oli e resine: storia medica e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 807,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Mutarda nigra (L.) Bernh. — Senape nera e il granello dei Vangeli (sin. Brassica nigra)",
+          "documented_updated": true
+        },
+        {
+          "id": 812,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Senape nera — impieghi folklorici e rischio di ustioni da impacchi",
+          "documented_updated": true
+        },
+        {
+          "id": 4986,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Mutarda nigra (Brassica nigra) — Senape nera: tradizione, glucosinolati e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 3597,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Mutarda arvensis (Sinapis arvensis) — Senape selvatica e Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 3598,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Mutarda arvensis (Sinapis arvensis) — Usi tradizionali e rischi",
+          "documented_updated": true
+        },
+        {
+          "id": 3630,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Styrax benzoin Dryand. — Benzoino di Sumatra e onice biblico",
+          "documented_updated": true
+        },
+        {
+          "id": 3631,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Styrax benzoin — Benzoino di Sumatra, usi e rischi",
+          "documented_updated": true
+        },
+        {
+          "id": 152,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Ficus carica L. — Fico comune nella Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 156,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Fico: impieghi storici, lattice e reazioni cutanee",
+          "documented_updated": true
+        },
+        {
+          "id": 4799,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Armoracia rusticana G.Gaertn., B.Mey. &#038; Scherb. — Rafano ed erbe amare",
+          "documented_updated": true
+        },
+        {
+          "id": 4800,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Armoracia rusticana — Rafano: glucosinolati, tradizioni medicinali e sicurezza",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 9213,
+          "status": "publish",
+          "title": "Meyer et al. (2005) — Anthecotulide nella camomilla fetida"
+        },
+        {
+          "id": 9214,
+          "status": "publish",
+          "title": "Paulsen (2002) — Sensibilizzazione da rimedi e cosmetici contenenti Asteraceae"
+        },
+        {
+          "id": 9219,
+          "status": "publish",
+          "title": "Carnés et al. (2003) — Caratterizzazione dell’allergene pollinico Sal k 1"
+        },
+        {
+          "id": 9220,
+          "status": "publish",
+          "title": "Ferrer et al. (2010) — Reattività crociata fra pollini di tre salsola"
+        },
+        {
+          "id": 9221,
+          "status": "publish",
+          "title": "Colás et al. (2006) — Immunoterapia con estratto pollinico modificato"
+        },
+        {
+          "id": 9228,
+          "status": "publish",
+          "title": "NIOSH (2019) — Trementina: rischi tossicologici e respiratori"
+        },
+        {
+          "id": 9229,
+          "status": "publish",
+          "title": "Downs e Sansom (1999) — Allergia da contatto alla colofonia"
+        },
+        {
+          "id": 9230,
+          "status": "publish",
+          "title": "Gören et al. (2010) — Composizione della colofonia di Pinus brutia"
+        },
+        {
+          "id": 9231,
+          "status": "publish",
+          "title": "Doré-Brabant et al. (2023) — Anafilassi associata ai semi di Pinus halepensis"
+        },
+        {
+          "id": 9232,
+          "status": "publish",
+          "title": "Cabanillas et al. (2012) — Allergia clinica ai pinoli"
+        },
+        {
+          "id": 9233,
+          "status": "publish",
+          "title": "WHO/IUIS — Pin p 1, allergene alimentare di Pinus pinea"
+        },
+        {
+          "id": 9246,
+          "status": "publish",
+          "title": "Morisset et al. (2003) — Allergia alla senape e provocazione alimentare controllata"
+        },
+        {
+          "id": 9247,
+          "status": "publish",
+          "title": "Figueroa et al. (2005) — Allergia alla senape, provocazione e reattività crociata"
+        },
+        {
+          "id": 9248,
+          "status": "publish",
+          "title": "EFSA NDA (2023) — Senape, acido beenico e valutazione allergologica"
+        },
+        {
+          "id": 9249,
+          "status": "publish",
+          "title": "Commissione europea (2024) — Eccezione circoscritta all’etichettatura della senape"
+        },
+        {
+          "id": 9250,
+          "status": "publish",
+          "title": "Tartar, Parsi e Sharon (2017) — Lesione cutanea da impacco di senape"
+        },
+        {
+          "id": 9260,
+          "status": "publish",
+          "title": "Agerbirk et al. (2008) — Glucosinolati e metabolismo dei nitrili in Sinapis"
+        },
+        {
+          "id": 9261,
+          "status": "publish",
+          "title": "Fei et al. (2017) — Profilo dei glucosinolati di Sinapis arvensis e Brassica nigra"
+        },
+        {
+          "id": 9262,
+          "status": "publish",
+          "title": "Daun, Barthet e Scarth (2003) — Variabilità dell’acido erucico nella senape selvatica"
+        },
+        {
+          "id": 9270,
+          "status": "publish",
+          "title": "James, White e Yanklowitz (1984) — Dermatite da tintura composta di benzoino"
+        },
+        {
+          "id": 9271,
+          "status": "publish",
+          "title": "Klein, Woehlck e Pagel (2009) — Dermatite professionale da aerosol di benzoino"
+        },
+        {
+          "id": 9272,
+          "status": "publish",
+          "title": "Api et al. (2025) — Valutazione RIFM del benzoino di Sumatra per fragranze"
+        },
+        {
+          "id": 9273,
+          "status": "publish",
+          "title": "Humco (2025) — Tintura composta di benzoino: composizione e avvertenze"
+        },
+        {
+          "id": 9281,
+          "status": "publish",
+          "title": "Pinto et al. (2023) — Fitofotodermatite da fico durante il giardinaggio"
+        },
+        {
+          "id": 9282,
+          "status": "publish",
+          "title": "Focke et al. (2003) — Allergia al fico e reattività crociata con Ficus benjamina"
+        },
+        {
+          "id": 9283,
+          "status": "publish",
+          "title": "Serraclara et al. (1998) — Foglie di fico e controllo glicemico nel diabete tipo 1"
+        },
+        {
+          "id": 9284,
+          "status": "publish",
+          "title": "Baek et al. (2016) — Studio controllato sulla pasta di fico nella stipsi funzionale"
+        },
+        {
+          "id": 9292,
+          "status": "publish",
+          "title": "Li e Kushad (2004) — Glucosinolati e mirosinasi nel rafano"
+        },
+        {
+          "id": 9293,
+          "status": "publish",
+          "title": "EFSA ANS (2010) — Valutazione tossicologica dell&#8217;isotiocianato di allile"
+        },
+        {
+          "id": 9294,
+          "status": "publish",
+          "title": "Albrecht, Goos e Schneider (2007) — Preparato combinato di nasturzio e rafano"
+        },
+        {
+          "id": 9295,
+          "status": "publish",
+          "title": "Albrecht et al. (2026) — Trial di fase III sulla profilassi della cistite recidivante"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6654,
+        6655,
+        6656,
+        6657,
+        6658,
+        6659,
+        6660,
+        6661,
+        6662,
+        6663,
+        6664,
+        6665,
+        6666,
+        6667,
+        6668,
+        6669,
+        6670,
+        6671,
+        6672,
+        6673,
+        6674,
+        6675,
+        6676,
+        6677,
+        6678,
+        6679,
+        6680,
+        6681,
+        6682,
+        6683,
+        6684,
+        6685,
+        6686,
+        6687,
+        6688,
+        6689,
+        6690,
+        6691,
+        6692,
+        6693,
+        6694,
+        6695,
+        6696,
+        6697,
+        6698,
+        6699,
+        6700,
+        6701,
+        6702,
+        6703,
+        6704,
+        6705,
+        6706,
+        6707,
+        6708,
+        6709,
+        6710,
+        6711,
+        6712,
+        6713,
+        6714,
+        6715,
+        6716,
+        6717,
+        6718,
+        6719,
+        6720,
+        6721,
+        6722,
+        6723,
+        6724,
+        6725
+      ],
+      "original_relations": 186,
+      "final_relations": 258
+    },
+    {
+      "lot": "R04-L13",
+      "final_file": "APPARATI_A3_R04_L13_FINAL_RECONCILIATION_2026-11-30.json",
+      "final_blob_sha": "eb39578a9bcc3fd8ef0874fa06f7864fe2c5742f",
+      "monographs": [
+        {
+          "id": 4218,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Zilla spinosa (L.) Prantl — Lo spino del deserto, Ezechiele 28:24 e il nome Zilla",
+          "documented_updated": true
+        },
+        {
+          "id": 4219,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Zilla spinosa — Goitrina, glucosinolati, usi tradizionali e rischi endocrini",
+          "documented_updated": true
+        },
+        {
+          "id": 3408,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Scolymus hispanicus L. — Cardogna comune, spine e Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 3409,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Scolymus hispanicus — Alimentazione, nitrati, taraxasteril acetato e prove mediche",
+          "documented_updated": true
+        },
+        {
+          "id": 3670,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Styrax officinalis L. — Storace officinale e livneh biblico",
+          "documented_updated": true
+        },
+        {
+          "id": 3671,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Styrax officinalis — Usi storici, semi tossici e limiti clinici",
+          "documented_updated": true
+        },
+        {
+          "id": 4094,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Viburnum tinus L. — Laurotino, il tidhār di Isaia e le ipotesi botaniche",
+          "documented_updated": true
+        },
+        {
+          "id": 4095,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Viburnum tinus L. — Laurotino: iridoidi, usi storici, tossicità e limiti clinici",
+          "documented_updated": true
+        },
+        {
+          "id": 4700,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Anabasis articulata (Forssk.) Moq. — Anabasi articolata e Shuni biblico",
+          "documented_updated": true
+        },
+        {
+          "id": 4702,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Anabasis articulata — Usi tradizionali, saponine e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 2619,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Ramno palestinese — Rhamnus lycioides subsp. graeca: botanica e Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 2620,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ramno palestinese — Rhamnus lycioides subsp. graeca: usi storici e limiti terapeutici",
+          "documented_updated": true
+        },
+        {
+          "id": 3561,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Sorghum bicolor (L.) Moench — Sorgo, dōḥān e Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 3563,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Sorghum bicolor — Nutrizione, fitocomposti, tradizioni e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 1745,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Eruca sativa Mill. — Rucola e le erbe di 2 Re 4:39",
+          "documented_updated": true
+        },
+        {
+          "id": 1748,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Rucola — Eruca sativa: tradizioni medicinali e limiti clinici",
+          "documented_updated": true
+        },
+        {
+          "id": 1401,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Crocus damascenus Herb. — Croco di Damasco e Cantico 6:4",
+          "documented_updated": true
+        },
+        {
+          "id": 1409,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Croco di Damasco — Nessuna terapia attestata per Crocus damascenus",
+          "documented_updated": true
+        },
+        {
+          "id": 1420,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Crocus hyemalis Boiss. &#038; C.I.Blanche — Croco invernale e Cantico 6:4",
+          "documented_updated": true
+        },
+        {
+          "id": 1425,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Croco invernale — Crocus hyemalis: botanica e limiti delle prove medicinali",
+          "documented_updated": true
+        },
+        {
+          "id": 1432,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Crocus sativus L. — Zafferano, karkôm e Cantico 4:14",
+          "documented_updated": true
+        },
+        {
+          "id": 1439,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Zafferano — Crocus sativus: tradizione, trial e cautele",
+          "documented_updated": true
+        },
+        {
+          "id": 922,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Centaurea calcitrapa L. — Calcatreppola e cardi della Bibbia",
+          "documented_updated": true
+        },
+        {
+          "id": 928,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Calcatreppola — Centaurea calcitrapa: usi storici e prudenza tossicologica",
+          "documented_updated": true
+        },
+        {
+          "id": 747,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Dattero del deserto — Balanites aegyptiaca e balsamo biblico",
+          "documented_updated": true
+        },
+        {
+          "id": 750,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Balanites aegyptiaca — balsamo storico, saponine e cautela",
+          "documented_updated": true
+        },
+        {
+          "id": 4243,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Ziziphus lotus (L.) Lam. — Il loto spinoso, Giobbe 40:21–22 e la favola di Iotam",
+          "documented_updated": true
+        },
+        {
+          "id": 4244,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ziziphus lotus — Frutti, usi tradizionali, fitochimica e limiti clinici",
+          "documented_updated": true
+        },
+        {
+          "id": 3152,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Salvadora persica L. — Miswak, albero dello spazzolino e senape biblica",
+          "documented_updated": true
+        },
+        {
+          "id": 3153,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Salvadora persica L. — Miswak, salute orale, prove cliniche e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 4000,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Urtica urens L. — Ortica minore e le ortiche dei testi biblici",
+          "documented_updated": true
+        },
+        {
+          "id": 6661,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ortica minore — Usi storici, fitochimica e sicurezza",
+          "documented_updated": true
+        },
+        {
+          "id": 3996,
+          "type": "pdb_plant",
+          "status": "publish",
+          "title": "Urtica pilulifera L. — Ortica romana e i nomi biblici delle ortiche",
+          "documented_updated": true
+        },
+        {
+          "id": 6659,
+          "type": "pdb_medicine",
+          "status": "publish",
+          "title": "Ortica romana — Usi storici, fitochimica e sicurezza",
+          "documented_updated": true
+        }
+      ],
+      "new_sources": [
+        {
+          "id": 9303,
+          "status": "publish",
+          "title": "Felker, Bunch e Leung (2016) — Goitrina, tiocianato e rischio tiroideo"
+        },
+        {
+          "id": 9304,
+          "status": "publish",
+          "title": "Galanty et al. (2024) — Brassicaceae alimentari e funzione tiroidea"
+        },
+        {
+          "id": 9305,
+          "status": "publish",
+          "title": "EFSA NDA (2023) — Semi interi di colza, glucosinolati e sicurezza"
+        },
+        {
+          "id": 9316,
+          "status": "publish",
+          "title": "Disciglio et al. (2017) — Minerali e nitrati nelle erbe alimentari spontanee"
+        },
+        {
+          "id": 9317,
+          "status": "publish",
+          "title": "EFSA ANS (2017) — Rivalutazione dei nitrati di sodio e potassio"
+        },
+        {
+          "id": 9318,
+          "status": "publish",
+          "title": "EFSA CONTAM (2010) — Nitrati negli ortaggi a foglia e rischio pediatrico"
+        },
+        {
+          "id": 9330,
+          "status": "publish",
+          "title": "Yayla et al. (2002) — Saponine triterpeniche del pericarpo di Styrax officinalis"
+        },
+        {
+          "id": 9331,
+          "status": "publish",
+          "title": "Dib, Makhoul e Maalouf — Tossicità sperimentale del pericarpo di Styrax officinalis"
+        },
+        {
+          "id": 9338,
+          "status": "publish",
+          "title": "Yılmaz et al. (2013) — Saggi enzimatici su frutti e rami di Viburnum tinus"
+        },
+        {
+          "id": 9339,
+          "status": "publish",
+          "title": "Centre antipoison de Lille (2021) — Segnalazione sui frutti di Viburnum tinus"
+        },
+        {
+          "id": 9349,
+          "status": "publish",
+          "title": "Makhlouf et al. (2024) — Tossicità acuta sperimentale di Anabasis articulata"
+        },
+        {
+          "id": 9350,
+          "status": "publish",
+          "title": "Salah El Dine et al. (2019) — Saponine triterpeniche di Anabasis articulata"
+        },
+        {
+          "id": 9351,
+          "status": "publish",
+          "title": "Belyagoubi-Benhammou et al. (2019) — Profilo GC/MS degli alcaloidi di Anabasis articulata"
+        },
+        {
+          "id": 9361,
+          "status": "publish",
+          "title": "EMA/HMPC (2019) — Frangulae cortex: monografia e limiti di trasferibilità"
+        },
+        {
+          "id": 9362,
+          "status": "publish",
+          "title": "Benamar et al. (2019) — Fitochimica di Rhamnus oleoides: confronto non trasferibile"
+        },
+        {
+          "id": 9368,
+          "status": "publish",
+          "title": "Nielsen et al. (2016) — Metabolismo della durrina nella cariosside di sorgo"
+        },
+        {
+          "id": 9369,
+          "status": "publish",
+          "title": "Giantin et al. (2024) — Intossicazioni bovine da sorgo nel Nord-Ovest italiano"
+        },
+        {
+          "id": 9370,
+          "status": "publish",
+          "title": "Tokpohozin et al. (2018) — Durrina durante la maltazione del sorgo"
+        },
+        {
+          "id": 9371,
+          "status": "publish",
+          "title": "Sousa et al. (2025) — Intossicazioni da sorgo nei ruminanti e negli equini"
+        },
+        {
+          "id": 9380,
+          "status": "publish",
+          "title": "Bell et al. (2015) — Glucosinolati e flavonoli nelle foglie di rucola"
+        },
+        {
+          "id": 9381,
+          "status": "publish",
+          "title": "Ugur et al. (2010) — Acido erucico nell’olio dei semi di Eruca sativa"
+        },
+        {
+          "id": 9382,
+          "status": "publish",
+          "title": "Signore et al. (2020) — Nitrati e glucosinolati nelle foglie di rucola"
+        },
+        {
+          "id": 9390,
+          "status": "publish",
+          "title": "Loizzo et al. (2016) — Crocus damascenus: profilo fitochimico e inibizione enzimatica in vitro"
+        },
+        {
+          "id": 9391,
+          "status": "publish",
+          "title": "Shakeri et al. (2022) — Crocus damascenus: metabolomica e modelli cellulari mammari"
+        },
+        {
+          "id": 9396,
+          "status": "publish",
+          "title": "Aburjai et al. (2007) — Crocus hyemalis nella medicina tradizionale di Ajloun"
+        },
+        {
+          "id": 9397,
+          "status": "publish",
+          "title": "Mykhailenko et al. (2019) — Rassegna fitochimica del genere Crocus e limiti per C. hyemalis"
+        },
+        {
+          "id": 9402,
+          "status": "publish",
+          "title": "Modaghegh et al. (2008) — Sicurezza a breve termine dello zafferano in volontari sani"
+        },
+        {
+          "id": 9403,
+          "status": "publish",
+          "title": "Ayatollahi et al. (2014) — Zafferano e parametri della coagulazione"
+        },
+        {
+          "id": 9404,
+          "status": "publish",
+          "title": "Heidari et al. (2022) — Sanguinamento con rivaroxaban e integratore di zafferano"
+        },
+        {
+          "id": 9405,
+          "status": "publish",
+          "title": "Ajam et al. (2014) — Esposizione professionale allo zafferano in gravidanza"
+        },
+        {
+          "id": 9412,
+          "status": "publish",
+          "title": "Dimkić et al. (2020) — Calcatreppola: fenoli, attività antimicrobica e citotossicità"
+        },
+        {
+          "id": 9413,
+          "status": "publish",
+          "title": "Mekky et al. (2024) — Calcatreppola: estratti delle parti aeree fiorite"
+        },
+        {
+          "id": 9414,
+          "status": "publish",
+          "title": "Mahmoud et al. (2026) — Calcatreppola: profilo fitochimico e saggi enzimatici"
+        },
+        {
+          "id": 9421,
+          "status": "publish",
+          "title": "Rashad et al. (2017) — Balanites aegyptiaca: studio clinico pilota nel diabete tipo 2"
+        },
+        {
+          "id": 9422,
+          "status": "publish",
+          "title": "Odeniran et al. (2025) — Balanites aegyptiaca e diabete: revisione degli studi animali"
+        },
+        {
+          "id": 9423,
+          "status": "publish",
+          "title": "Okwuosa, Molta ed Ebele (1993) — Balanites aegyptiaca: ecotossicità acquatica"
+        },
+        {
+          "id": 9424,
+          "status": "publish",
+          "title": "Egyptian Drug Authority (2024; revisione 2022) — Monografia tradizionale di Balanites aegyptiaca"
+        },
+        {
+          "id": 9431,
+          "status": "publish",
+          "title": "Borgi, Ghedira e Chouchane (2007) — Ziziphus lotus: attività antinfiammatoria e analgesica preclinica"
+        },
+        {
+          "id": 9432,
+          "status": "publish",
+          "title": "Borgi, Bouraoui e Chouchane (2007) — Ziziphus lotus: modelli sperimentali di lesioni gastriche"
+        },
+        {
+          "id": 9433,
+          "status": "publish",
+          "title": "Rais et al. (2020) — Ziziphus lotus: olio dei semi e guarigione sperimentale delle lesioni cutanee"
+        },
+        {
+          "id": 9434,
+          "status": "publish",
+          "title": "Alla et al. (2026) — Ziziphus lotus: vasorilassamento ex vivo e tossicità acuta"
+        },
+        {
+          "id": 9441,
+          "status": "publish",
+          "title": "Al-Otaibi et al. (2003) — Miswak e spazzolino: confronto clinico crossover"
+        },
+        {
+          "id": 9442,
+          "status": "publish",
+          "title": "Sofrata et al. (2011) — Miswak attivo e inattivato: studio clinico randomizzato"
+        },
+        {
+          "id": 9443,
+          "status": "publish",
+          "title": "Sofrata et al. (2011) — Benzil-isotiocianato delle radici di Salvadora persica"
+        },
+        {
+          "id": 9444,
+          "status": "publish",
+          "title": "Eid, Selim e Al-Shammery (1991) — Miswak e recessione gengivale"
+        },
+        {
+          "id": 9453,
+          "status": "publish",
+          "title": "Marrassini et al. (2010) — Urtica urens: dolore e infiammazione sperimentali"
+        },
+        {
+          "id": 9454,
+          "status": "publish",
+          "title": "Doukkali et al. (2015) — Urtica urens: attività ansiolitica sperimentale"
+        },
+        {
+          "id": 9455,
+          "status": "publish",
+          "title": "EMA HMPC (2025) — Rapporto di valutazione Urtica dioica e Urtica urens, herba"
+        },
+        {
+          "id": 9456,
+          "status": "publish",
+          "title": "EFSA FEEDAP (2026) — Urtica urens: sicurezza della tintura come additivo per mangimi"
+        },
+        {
+          "id": 9463,
+          "status": "publish",
+          "title": "Kavalali et al. (2003) — Urtica pilulifera: lectina dei semi e glicemia sperimentale"
+        },
+        {
+          "id": 9464,
+          "status": "publish",
+          "title": "Abo-elmatty et al. (2013) — Urtica pilulifera: risultati differenziati degli estratti nel diabete sperimentale"
+        },
+        {
+          "id": 9465,
+          "status": "publish",
+          "title": "Abudoleh et al. (2011) — Urtica pilulifera: artrite sperimentale e limiti tossicologici"
+        },
+        {
+          "id": 9466,
+          "status": "publish",
+          "title": "Hekmat et al. (2024) — Urtica pilulifera: riserva ovarica sperimentale nei topi"
+        }
+      ],
+      "new_relation_ids_documented": [
+        6726,
+        6727,
+        6728,
+        6729,
+        6730,
+        6731,
+        6732,
+        6733,
+        6734,
+        6735,
+        6736,
+        6737,
+        6738,
+        6739,
+        6740,
+        6741,
+        6742,
+        6743,
+        6744,
+        6745,
+        6746,
+        6747,
+        6748,
+        6749,
+        6750,
+        6751,
+        6752,
+        6753,
+        6754,
+        6755,
+        6756,
+        6757,
+        6758,
+        6759,
+        6760,
+        6761,
+        6762,
+        6763,
+        6764,
+        6765,
+        6766,
+        6767,
+        6768,
+        6769,
+        6770,
+        6771,
+        6772,
+        6773,
+        6774,
+        6775,
+        6776,
+        6777,
+        6778,
+        6779,
+        6780,
+        6781,
+        6782,
+        6783,
+        6784,
+        6785,
+        6786,
+        6787,
+        6788,
+        6789,
+        6790,
+        6791,
+        6792,
+        6793,
+        6794,
+        6795,
+        6796,
+        6797,
+        6798,
+        6799,
+        6800,
+        6801,
+        6802,
+        6803,
+        6804,
+        6805,
+        6806,
+        6807,
+        6808,
+        6809,
+        6810,
+        6811,
+        6812,
+        6813,
+        6814,
+        6815,
+        6816,
+        6817,
+        6818,
+        6819,
+        6820,
+        6821,
+        6822,
+        6823,
+        6824,
+        6825,
+        6826,
+        6827,
+        6828,
+        6829,
+        6830,
+        6831,
+        6832,
+        6833,
+        6834,
+        6835,
+        6836,
+        6837,
+        6838,
+        6839,
+        6840,
+        6841,
+        6842,
+        6843,
+        6844,
+        6845,
+        6846,
+        6847,
+        6848,
+        6849,
+        6850,
+        6851,
+        6852,
+        6853,
+        6854,
+        6855,
+        6856
+      ],
+      "original_relations": 323,
+      "final_relations": 454
+    }
+  ],
+  "summary": {
+    "monographs": 160,
+    "uniqueMonographs": 160,
+    "documentedUpdated": 159,
+    "plant": 81,
+    "medicine": 79,
+    "monographsPublished": 160,
+    "newSources": 196,
+    "uniqueNewSources": 196,
+    "newSourcesPublished": 196,
+    "links": 463,
+    "uniqueLinks": 463,
+    "original": 1688,
+    "final": 2151,
+    "duplicateMonographs": [],
+    "duplicateSources": [],
+    "duplicateLinkIds": [],
+    "missingMonographs": [],
+    "missingSources": [],
+    "draftMedicines": [
+      {
+        "id": 5599,
+        "title": "Urtica dioica L. — Ortica maggiore: usi storici, EMA e sicurezza"
+      }
+    ],
+    "sitePlantCount": 243,
+    "siteMedicineCount": 199
+  },
+  "limitations": [
+    "No global unfiltered atlas-relations listing: requires object/source/relation filter. Full live relation comparison reserved G02.",
+    "No global source total claimed: only three recent pages retrieved sufficient to check all R04 new IDs.",
+    "No inference that each unique ID is unique scientific work; DOI deduplication in G02.",
+    "All scientific/bibliographic/technical reservations open."
+  ]
+}
