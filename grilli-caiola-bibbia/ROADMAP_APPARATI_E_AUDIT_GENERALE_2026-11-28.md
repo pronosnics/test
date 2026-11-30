@@ -523,3 +523,7 @@ Snapshot [L02](APPARATI_A3_R05_L02_SNAPSHOT_2026-11-30.json), commit ef5788e06f9
 
 ### 2026-11-30 — R05 approvata; apertura R06
 Approvazione operativa dell'utente («vai») alla proposta di chiusura R05 e avvio R06; verbale aggiornato (blob 2c3f3efc2245b94a941feb04c43a148ab2aef720). R06: riconciliazione delle lacune storiche M20 nei tre campi pdb_side_effects, pdb_contraindications, pdb_interactions; priorità alle specie a rischio, conservazione riserve, nessuna deduzione di innocuità da assenza di dati, nessuna modifica in questo preflight. R07/R08 non avviate.
+
+
+### 2026-11-30 — R06 preflight concluso
+[Matrice R06](APPARATI_A3_R06_MATRICE_INIZIALE_2026-11-30.json), blob 137d8131f4c2f6b9def0c6717de461a6677e94c7; ricostruite 65 candidate M20 (50 righe con nomi dei campi, 15 «tutti e sei»), 65/65 rilette live, 133 campi vuoti esattamente coincidenti: effetti indesiderati 26, controindicazioni 48, interazioni 59. Nessuna differenza di stato o timestamp e nessuna modifica WordPress. Non ricensiti i restanti 134 record in questo preflight. [Piano operativo](APPARATI_A3_R06_PIANO_OPERATIVO_2026-11-30.json), blob 9d6f4fd3c644ff6e983aeefa261ebd3e22116b78, otto lotti tracciabili (7×8+9 schede), priorità P1, completamento esclusivo campi vuoti con fonti e riserve; una riconciliazione conclusiva. R05 approvata/chiusa; R06 aperta, 0/65 modifiche. Prima delle scritture confermare backup attuale; R07/R08 non avviate.
