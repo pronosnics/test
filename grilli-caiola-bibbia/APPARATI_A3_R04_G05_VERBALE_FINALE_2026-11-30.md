@@ -34,3 +34,7 @@ Non ripetere verifiche superate senza nuove evidenze o rischio sostanziale non m
 
 ## Addendum conclusivo — approvazione amministrativa e readback, 30 novembre 2026
 L'utente ha confermato l'esecuzione dell'approvazione nel pannello. Journal piano 6fc5a2e0-b1eb-41a2-bf6a-5bb586a9b509: applied, approved_at e completed_at 2026-11-30 15:52:45 (orario registrato dal journal). Readback live 4/4 #2602/#6725/#6828/#6832: corrispondenza esatta di tutti i campi previsti salvo checked_at aggiornato dal plugin a 16:52:45. Identità e associazioni immutate, una riga per ID. Pending corrente: null. [Evidenza JSON](APPARATI_A3_R04_G05_READBACK_FINALE_2026-11-30.json), commit 4cdb8d2917e11d4d4a5e94a84522ab0772b5baa0. Nessuna scrittura WP in questa verifica. G04-001 errore #2602 risolto; precisazioni Albrecht/Sofrata applicate, riserve metodologiche originali tuttora aperte. Le altre riserve rimangono valide. Questo addendum sostituisce le precedenti indicazioni di piano pending. G05 verifica tecnica conclusa; verbale sottoposto ad approvazione finale dell'utente prima di avviare R05/R06. Nessun ulteriore audit.
+
+
+## Approvazione definitiva — 30 novembre 2026
+L'utente approva il verbale e autorizza il passaggio a R05. R04 definitivamente chiuso sul piano operativo/editoriale con tutte le riserve non risolte preservate; nessun ulteriore audit salvo nuova evidenza sostanziale. R05 autorizzato nel perimetro originario; R06 non avviato.
