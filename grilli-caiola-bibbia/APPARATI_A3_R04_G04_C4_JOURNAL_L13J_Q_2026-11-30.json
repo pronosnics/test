@@ -1,0 +1,540 @@
+{
+  "scope": "G04-C4 documentary index L13J–Q draft journals; historic evidence only, not present status or fresh primary-source collation; no automatic closure or priority change",
+  "date": "2026-11-30",
+  "reports": [
+    {
+      "lot": "13J",
+      "file": "APPARATI_A3_R04_L13J_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "f0dc2d8924740718fcf63fee71a2193482862903",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "snapshot_verified",
+        "previous_audit_verified",
+        "existing_relations",
+        "drafts",
+        "verification",
+        "proposed_links",
+        "proposed_updates",
+        "limits",
+        "status",
+        "next"
+      ],
+      "limits": [
+        "voucher not independently checked",
+        "original Bate-Smith species-specific data not collated",
+        "Aburjai and review table textual reproductions, no visual PDF collation",
+        "duplicate search targeted",
+        "prior reservations retained"
+      ],
+      "verification": [
+        "POWO original HTML taxon 436560-1 accepted; native range S Lebanon to Israel; var foxii synonym.",
+        "Aburjai 2007 DOI10.1016/j.jep.2006.09.031 publisher abstract and reproduction of Table1 row21; voucher CH-1, origin I introduced, status D decreasing, UV .67, respiratory traditional uses; not kidney uses or clinical proof.",
+        "Mykhailenko 2019 DOI10.1016/j.phytochem.2019.02.004 publisher metadata and abstract, textual reproduction p63 entry101 tricin leaf; Harborne and Williams 1984 indexed original PDF text p19 reports earlier Bate-Smith observations, not independent confirmation. Bate-Smith 1968 DOI10.1111/j.1095-8339.1968.tb00094.x original metadata only; primary species-specific data not collated."
+      ],
+      "proposed_updates": "Integrate historical ethnobotanical survey and qualified secondary phytochemical reference, distinguish introduced status from native range, retain no demonstrated human clinical efficacy and safety; no doses or preparation directions.",
+      "records": [
+        {
+          "id": 9396,
+          "title": "Aburjai et al. (2007) — Crocus hyemalis nella medicina tradizionale di Ajloun",
+          "doi": "10.1016/j.jep.2006.09.031",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0378874106005022",
+          "body_text": "Indagine etnofarmacologica nelle alture di Ajloun, Giordania. Nella tabella 1, voce 21, gli autori riportano il materiale denominato Crocus hyemalis Boiss. and Blanche, nome locale Za’fran, voucher CH-1, origine classificata come introdotta e stato in diminuzione. Registrano impieghi tradizionali contro tosse e asma, con valore d'uso UV 0,67. Il valore d'uso misura le citazioni etnobotaniche, non l'efficacia clinica; il consenso sulle malattie renali riguarda altre piante, non va attribuito al croco.Il reperto CH-1 non è stato riesaminato indipendentemente. Il dato non documenta necessariamente popolazioni autoctone giordane, né autorizza il consumo o l'automedicazione. Nessuna prova clinica o di sicurezza del preparato deriva dall'indagine.Abstract dell'editore e testo della tabella 1 riprodotto su Academia.edu consultati; il PDF originale non è stato collazionato visualmente. Articolo originale; PMID 17097250.",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9397,
+          "title": "Mykhailenko et al. (2019) — Rassegna fitochimica del genere Crocus e limiti per C. hyemalis",
+          "doi": "10.1016/j.phytochem.2019.02.004",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0031942218306770",
+          "body_text": "Rassegna scientifica sulla fitochimica e sulle attività farmacologiche di diverse specie di Crocus. Nella tabella dei costituenti, voce 101, p. 63, la tricetina metilata nota come tricina (tricin) è riportata per le foglie di C. hyemalis sulla base di Bate-Smith (1968) e Harborne e Williams (1984). Questi riferimenti non costituiscono necessariamente due misurazioni indipendenti: Harborne e Williams richiamano esplicitamente le osservazioni precedenti di Bate-Smith su estratti fogliari idrolizzati.La rassegna non dimostra efficacia terapeutica o sicurezza di C. hyemalis, né permette di attribuire a questa specie la composizione degli stigmi di C. sativus. Riferimento secondario: il testo originale del 1968 non è stato collazionato; l'attribuzione storica va considerata provvisoria e non quantitativa.Metadati e abstract dell'editore e tabella della copia testuale dell'articolo consultati. Rassegna originale; PMID 30856530.",
+          "path": "$.drafts.1"
+        }
+      ]
+    },
+    {
+      "lot": "13K",
+      "file": "APPARATI_A3_R04_L13K_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "21911103e3a37d38065c7d77cb09a0d8befb8078",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "snapshot_verified",
+        "previous_audit_verified",
+        "existing_relations",
+        "drafts",
+        "verification",
+        "proposed_links",
+        "proposed_updates",
+        "limits",
+        "status",
+        "next"
+      ],
+      "limits": [
+        "targeted duplicate search by author, not exhaustive DOI meta scan",
+        "Ayatollahi and Heidari full text not collated",
+        "Ajam screenshot failed",
+        "Bate-Smith 1968 species-level original remains open",
+        "prior reserves retained"
+      ],
+      "verification": [
+        "Modaghegh 2008 original PDF copy text pp 1032–1034 and visual checks pp 1032,1034: n=30, 7 days, excluded medications and pregnant/lactating, laboratory changes and two abnormal uterine bleeding events; paired comparisons, not general safety.",
+        "Ayatollahi 2014 PubMed original abstract n=60, 7 days, no significant between-group differences in specific coagulation assays; not equivalence or interaction study.",
+        "Heidari 2022 PubMed original abstract, publisher direct 403: case report epistaxis and gum bleeding with rivaroxaban and saffron supplement; product authentication not verified.",
+        "Ajam 2014 original PDF copy extracted text: 41 unexposed and 38 exposed analyzed, 4 vs 0 miscarriages; three exposed lost to follow-up; screenshot 403, no verified DOI, not dose-response or culinary risk.",
+        "Existing composite #1438 already records reviews Hasheminasab and Alshdefat; keep both review records and do not duplicate or silently split; prior #7304/#7440 clinical evidence preserved."
+      ],
+      "proposed_updates": "Integrate primary safety evidence, distinguish null assays from evidence of no drug interaction, qualify pregnancy occupational risk, preserve clinical and botanical evidence and identification, no dosages, do not modify R05/R06 metadata.",
+      "records": [
+        {
+          "id": 9402,
+          "title": "Modaghegh et al. (2008) — Sicurezza a breve termine dello zafferano in volontari sani",
+          "doi": "10.1016/j.phymed.2008.06.003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18693099/",
+          "body_text": "Studio in doppio cieco controllato con placebo, 30 adulti sani, tre gruppi di dieci, sette giorni. Compresse di stigmi essiccati; esclusi gravidanza, allattamento, malattie e uso di farmaci. Gli autori riportano variazioni di pressione ortostatica, parametri ematologici e biochimici, generalmente nei limiti di riferimento, e un episodio di sanguinamento uterino anomalo in ciascuno dei due gruppi attivi. Analisi prevalentemente prima/dopo con test appaiato; i risultati non stabiliscono causalità dei singoli eventi né sicurezza cronica o in popolazioni escluse. Consultata copia del PDF originale, pp. 1032–1034 (controllo visivo pp. 1032 e 1034).Riferimento bibliografico.",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9403,
+          "title": "Ayatollahi et al. (2014) — Zafferano e parametri della coagulazione",
+          "doi": "10.1002/ptr.5021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23733488/",
+          "body_text": "Abstract originale: studio in doppio cieco controllato con placebo, 60 volontari sani, tre gruppi, una settimana. Nessuna differenza significativa fra gruppi nei parametri misurati (fibrinogeno, fattore VII, proteine C e S, PT e PTT). Il risultato non dimostra equivalenza o assenza di interazioni con anticoagulanti, né esclude alterazioni dell'aggregazione piastrinica o eventi emorragici rari. Integrale non collazionato.Riferimento bibliografico.",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9404,
+          "title": "Heidari et al. (2022) — Sanguinamento con rivaroxaban e integratore di zafferano",
+          "doi": "10.2174/1871529X22666220418102545",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35440328/",
+          "body_text": "Abstract originale: caso di uomo di 64 anni con epistassi e sanguinamento gengivale dopo uso concomitante di rivaroxaban e integratore di zafferano. Segnale clinico di possibile interazione, non prova causale, non stima di incidenza, non automaticamente estendibile a tutti gli anticoagulanti o al consumo culinario. Integrale e autenticazione/composizione del prodotto non collazionati; accesso diretto editore 403.Riferimento bibliografico.",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 9405,
+          "title": "Ajam et al. (2014) — Esposizione professionale allo zafferano in gravidanza",
+          "doi": null,
+          "url": "https://dl.icdst.org/pdfs/files3/573e66408e950a056cd69b09141e0b4b.pdf",
+          "body_text": "Studio prospettico comparativo definito dagli autori caso-controllo: 41 donne senza esposizione professionale e 38 esposte valutabili, quattro aborti spontanei fra le esposte e nessuno nelle non esposte. Tre partecipanti esposte perse al follow-up. Esposizione non quantificata e possibili fattori confondenti; disegno non randomizzato dimostrato, piccoli numeri, nessuna soglia di sicurezza o inferenza sul consumo culinario. Consultato testo estratto della copia del PDF originale, pp. 73–75; controllo visivo non riuscito (403). DOI non accertato.Riferimento bibliografico.",
+          "path": "$.drafts.3"
+        }
+      ]
+    },
+    {
+      "lot": "13L",
+      "file": "APPARATI_A3_R04_L13L_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "ecb7a7aaeaab4e50be46fb503b197fd5a605e75b",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "snapshot_verified",
+        "previous_audit_verified",
+        "existing_relations",
+        "drafts",
+        "reuse",
+        "verification",
+        "proposed_links",
+        "proposed_updates",
+        "limits",
+        "status",
+        "next"
+      ],
+      "limits": [
+        "targeted duplicate search",
+        "Mahmoud full text unavailable",
+        "Mekky voucher not located",
+        "Dimkic voucher not independently checked and supplement not collated",
+        "prior reserves retained"
+      ],
+      "verification": [
+        "Dimkić 2020 DOI10.1186/s13568-020-01120-5 full original publisher HTML, voucher BEOU17509 reported; MRC-5 cytotoxicity; supplementary files not collated.",
+        "Mekky 2024 DOI10.3390/life14070900 publisher HTML abstract and methods: El Dabaa Egypt, no voucher located; assays in vitro, no clinical inference.",
+        "Mahmoud 2026 DOI10.1038/s41598-026-60984-y original PubMed abstract only, Nature redirect and PMC CAPTCHA; MIC 62.5–125 mg/mL; voucher and nutritional bases unverified.",
+        "POWO accepts C. calcitrapa L.; subsp. calcitrapa includes Calcitrapa stellata Lam. (urn:lsid:ipni.org:names:77179806-1), distinct from homonym M.Bieb.; propose textual correction and source #924 completion, structured fields reserved R05/R06.",
+        "Existing relation group #513/#514 same source #135, different pages, preserve. Existing #8839 links medicine only; reuse for plant. Post #2041 p470 and Zohary #1554 p159 cited in existing plant text; propose structured links after checking exact pages from prior review, no new claim."
+      ],
+      "proposed_updates": "Integrate phytochemistry, in vitro cytotoxicity, antimicrobial and enzyme assays; no clinical extrapolation. Correct synonym textual uncertainty with POWO subspecies, complete #924; preserve #513/#514, R05/R06 metadata unchanged. Seek Mahmoud full text.",
+      "records": [
+        {
+          "id": 9412,
+          "title": "Dimkić et al. (2020) — Calcatreppola: fenoli, attività antimicrobica e citotossicità",
+          "doi": "10.1186/s13568-020-01120-5",
+          "url": "https://link.springer.com/article/10.1186/s13568-020-01120-5",
+          "body_text": "Studio originale, testo HTML dell'editore, metodi e risultati consultati. Materiale raccolto a Sakule, Serbia, luglio 2015, voucher BEOU 17509 dichiarato, non riesaminato indipendentemente. Estratti fogliari analizzati per profilo fenolico e attività antimicrobica in vitro; valutazione della vitalità dei fibroblasti polmonari umani MRC-5. Identificazioni e annotazioni analitiche di 55 composti fenolici secondo gli autori, con differenze fra estratti. Gli estratti in acetato di etile e acetone acquoso mostrano maggiore citotossicità (IC50 circa 88–102 µg/mL secondo il modello). Non si tratta di prova clinica antimicrobica né di sicurezza nell'uomo. Il supplemento non è stato collazionato.Riferimento bibliografico.",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9413,
+          "title": "Mekky et al. (2024) — Calcatreppola: estratti delle parti aeree fiorite",
+          "doi": "10.3390/life14070900",
+          "url": "https://www.mdpi.com/2075-1729/14/7/900",
+          "body_text": "Articolo originale HTML, abstract e metodi. Parti aeree fiorite raccolte a El Dabaa, Egitto; numero di voucher non individuato nel testo consultato. Confronto di estratti successivi con diversi solventi; saggi di contenuto fenolico, attività antiossidante DPPH e antibatterica in vitro, dati di espressione di marcatori SOD1/SOD2. I risultati dipendono da estratto e metodo; gli equivalenti colorimetrici non sono quantità di singoli composti. Le conclusioni terapeutiche degli autori non sono dimostrate da questi saggi. Nessuna prova clinica né verifica indipendente dell'identità del campione.Riferimento bibliografico.",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9414,
+          "title": "Mahmoud et al. (2026) — Calcatreppola: profilo fitochimico e saggi enzimatici",
+          "doi": "10.1038/s41598-026-60984-y",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42432029/",
+          "body_text": "Abstract originale PubMed (10 luglio 2026), PMID 42432029, PMCID PMC13354793. Parti aeree fiorite: profilo nutrizionale, GC-MS e HPLC, saggi antiossidanti e antibatterici e inibizione in vitro di alfa-amilasi e alfa-glucosidasi. Le concentrazioni minime inibenti antibatteriche riportate (62,5–125 mg/mL) richiedono prudenza e non sostengono efficacia terapeutica. Non è uno studio clinico sul diabete o sulle infezioni. Il testo integrale presso Nature e PMC non è stato accessibile; voucher, basi di calcolo dei dati nutrizionali e dettagli di identificazione analitica non verificati. Non si riportano dati nutrizionali quantitativi come valori alimentari generalizzabili.Riferimento bibliografico.",
+          "path": "$.drafts.2"
+        }
+      ]
+    },
+    {
+      "lot": "13M",
+      "file": "APPARATI_A3_R04_L13M_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "676c62fa0f9822cad6d55d8f736710670b55c0cb",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "snapshot_verified",
+        "previous_audit_verified",
+        "existing_relations",
+        "drafts",
+        "verification",
+        "proposed_links",
+        "proposed_updates",
+        "limits",
+        "status",
+        "next"
+      ],
+      "limits": [
+        "targeted duplicate search",
+        "Rashad visual PDF and supplement",
+        "Babiker 1988 thesis",
+        "Okwuosa integral",
+        "all prior reserves retained"
+      ],
+      "verification": [
+        "Rashad 2017 DOI10.1080/13880209.2017.1354388 publisher PDF extracted text and MSA repository copy; voucher 201, 34 randomized 30 analyzed, 8 weeks. Crossover designation versus parallel flow; Table4 n16 treated vs n15 Figure1/Table3; placebo direction inconsistent; screenshots 403. No clinical prescription.",
+        "Odeniran 2025 DOI10.3389/fcdhc.2025.1651789 original PMC HTML, 32 animal studies; human studies explicitly excluded, not a review of human trial.",
+        "Okwuosa 1993 PMID8334460 original abstract, aquatic bark ecotoxicity, no practical exposure details; full text not collated.",
+        "EDA original PDF, revision 13/10/2022, visual checks PDF pages3–4 §§5–11,13–15; traditional use, inadequate dose information, glucose monitoring, pregnancy cautions. Thesis Babiker 1988 cited, not collated."
+      ],
+      "proposed_updates": "Integrate limited clinical pilot, no validated therapy, animal-only systematic review, ecotoxicity, EDA safety guidance. Preserve Danin distinct locators and preexisting group Kew #417/#3890 pending dedup review; defer structured fields incl evidence traditional to R05/R06.",
+      "records": [
+        {
+          "id": 9421,
+          "title": "Rashad et al. (2017) — Balanites aegyptiaca: studio clinico pilota nel diabete tipo 2",
+          "doi": "10.1080/13880209.2017.1354388",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28724331/",
+          "body_text": "Studio pilota su estratto idroetanolico del pericarpo, frutti da Aswan, campione 201 dichiarato presso erbario di farmacognosia Cairo University. Otto settimane; 34 randomizzati e 30 analizzati secondo figura 1 (15 per gruppo), 23 partecipanti assumevano antidiabetici orali. Risultati favorevoli per glicemia e alcuni marcatori lipidici, nessuna ipoglicemia segnalata. Limiti rilevanti: metodi descrivono crossover ma diagramma e analisi appaiono paralleli; tabella 4 indica 16 trattati mentre figura 1 e tabella 3 ne riportano 15, e il testo non è uniforme sulla variazione del placebo. Campione piccolo, breve follow-up, non prova di efficacia definitiva, sicurezza cronica o sostituzione delle terapie. Testo estratto dal PDF originale dell'editore e copia repository MSA consultati; verifica visuale non riuscita (403); supplemento e campione non verificati indipendentemente.Riferimento bibliografico.",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9422,
+          "title": "Odeniran et al. (2025) — Balanites aegyptiaca e diabete: revisione degli studi animali",
+          "doi": "10.3389/fcdhc.2025.1651789",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12436142/",
+          "body_text": "Revisione sistematica, testo HTML originale PMC, sezioni 3.1–3.3 e tabelle 2–3. Include 32 studi animali, con materiali vegetali, estratti, modelli e tempi eterogenei. Gli studi umani sono esclusi dalla selezione: pertanto la revisione non valuta il trial pilota Rashad 2017 e non dimostra l'assenza di studi clinici. I risultati ipoglicemizzanti negli animali non sono evidenza di efficacia o sicurezza nell'uomo.Riferimento bibliografico.",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9423,
+          "title": "Okwuosa, Molta ed Ebele (1993) — Balanites aegyptiaca: ecotossicità acquatica",
+          "doi": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8334460/",
+          "body_text": "Abstract originale PubMed: studio sperimentale di ecotossicità dell'estratto acquoso della corteccia in pesci e molluschi d'acqua dolce; riduzione della crescita e dell'ematocrito nei pesci esposti, con effetti tossici. Nessuna inferenza diretta sulla sicurezza alimentare o clinica umana. Non si forniscono concentrazioni letali, istruzioni d'impiego ambientale o procedure. Integrale e campione non collazionati; DOI non accertato.Riferimento bibliografico.",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 9424,
+          "title": "Egyptian Drug Authority (2022) — Monografia tradizionale di Balanites aegyptiaca",
+          "doi": null,
+          "url": "https://edaegypt.gov.eg/media/fj0jljq3/balanites-aegyptiaca-l-delile_2024.pdf",
+          "body_text": "Monografia istituzionale, ultima revisione dichiarata 13/10/2022; filename 2024 non prova revisione nel 2024. PDF originale consultato, pagine PDF 3 e 4 verificate visivamente, §§5–11, 13–15. Usi tradizionali del frutto; informazioni insufficienti per posologia, monitoraggio della glicemia, cautela in gravidanza e ipersensibilità. Nessuna interazione segnalata non significa assenza dimostrata; i dati riproduttivi provengono anche da riferimenti preclinici e una tesi del 1988 non collazionata. Non è autorizzazione di efficacia clinica per diabete né prova indipendente del trial 2017 che cita.Riferimento bibliografico.",
+          "path": "$.drafts.3"
+        }
+      ]
+    },
+    {
+      "lot": "13N",
+      "file": "APPARATI_A3_R04_L13N_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "646fd29802fc2dfd3887744d6523c7b47703c95c",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "snapshot_verified",
+        "previous_audit_verified",
+        "existing_relations",
+        "drafts",
+        "verification",
+        "proposed_links",
+        "proposed_updates",
+        "limits",
+        "status",
+        "next"
+      ],
+      "limits": [
+        "targeted duplicate searches",
+        "Borgi full texts and vouchers",
+        "Rais voucher not located",
+        "Alla voucher not independently checked",
+        "prior reservations retained"
+      ],
+      "verification": [
+        "Borgi 2007 DOI10.1016/j.fitote.2006.09.010 original PubMed abstract PMID17107758, intraperitoneal root bark extract, animal models, no clinical inference; integral and voucher not collated.",
+        "Borgi 2007 DOI10.1016/j.jep.2007.02.024 original PubMed abstract PMID17408894, induced acute gastric lesions and pylorus-ligated rats, no clinical antiulcer efficacy; integral and voucher not collated.",
+        "Rais 2020 DOI10.1155/2020/1724543 original Wiley HTML, §§2.1,2.6–2.8 and results, Fez Aug2016, voucher not located, n18 mice/three groups, no human wound treatment.",
+        "Alla 2026 DOI10.3390/molecules31183252 original PMC HTML, 14 Sep2026, HUMPOM428, rat isolated aortic rings and endothelial mechanisms; acute mouse toxicity 6 treated/6 controls, 14 days, macroscopic examination only, OECD423 modified; not clinical antihypertensive or long-term safety."
+      ],
+      "proposed_updates": "Integrate species-specific primary animal/ex vivo studies, distinguish organs and extract types, maintain preclinical conclusion and no dosing; preserve original biblical taxonomy, structured fields and relations.",
+      "records": [
+        {
+          "id": 9431,
+          "title": "Borgi, Ghedira e Chouchane (2007) — Ziziphus lotus: attività antinfiammatoria e analgesica preclinica",
+          "doi": "10.1016/j.fitote.2006.09.010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17107758/",
+          "body_text": "Abstract originale PubMed, pubblicazione online settembre 2006, fascicolo gennaio 2007. Estratti della corteccia radicale, con attività antinfiammatoria e analgesica dose-dipendente riferita per l'estratto acquoso somministrato per via intraperitoneale in modelli animali. Via di somministrazione e materiale differenti dall'uso alimentare. Non dimostra efficacia analgesica clinica o sicurezza di preparati domestici. Integrale, voucher e dettagli metodologici non collazionati.Riferimento bibliografico.",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9432,
+          "title": "Borgi, Bouraoui e Chouchane (2007) — Ziziphus lotus: modelli sperimentali di lesioni gastriche",
+          "doi": "10.1016/j.jep.2007.02.024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17408894/",
+          "body_text": "Abstract originale PubMed. Estratti acquosi di corteccia radicale, foglie e frutti valutati in modelli animali di lesioni gastriche acute indotte da HCl/etanolo; altri estratti mostrano risposte variabili, alcuni non significative. Valutazione della secrezione gastrica in ratti con legatura pilorica. Evidenza sperimentale di citoprotezione, non trattamento validato delle ulcere nell'uomo, né prova di efficacia contro Helicobacter pylori. Integrale e voucher non collazionati.Riferimento bibliografico.",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9433,
+          "title": "Rais et al. (2020) — Ziziphus lotus: olio dei semi e guarigione sperimentale delle lesioni cutanee",
+          "doi": "10.1155/2020/1724543",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1155/2020/1724543",
+          "body_text": "Testo HTML originale dell'editore, §§2.1, 2.6–2.8, risultati e conclusioni. Semi da Zouagha-Moulay Yaâcoub, regione di Fez, agosto 2016; numero di voucher non individuato. Olio estratto con esano, non necessariamente equivalente a un olio alimentare spremuto. Studio su 18 topi, tre gruppi di sei, confrontando olio, controllo non trattato e sulfadiazina argentica. Risultati favorevoli rispetto al controllo in modello di ustione; non trial clinico né dimostrazione di superiorità terapeutica nell'uomo. Il piccolo campione limita l'inferenza; non si raccomanda applicazione domestica sulle ustioni.Riferimento bibliografico.",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 9434,
+          "title": "Alla et al. (2026) — Ziziphus lotus: vasorilassamento ex vivo e tossicità acuta",
+          "doi": "10.3390/molecules31183252",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609157/",
+          "body_text": "Articolo originale del 14 settembre 2026, HTML PMC, §§2.1–2.2, 4.7 e metodi botanici. Foglie raccolte presso Figuig (Marocco), aprile 2022, voucher HUMPOM428 dichiarato presso Mohammed First University di Oujda, non riesaminato indipendentemente. Estratto acquoso con vasorilassamento di anelli aortici isolati di ratto, dipendente dall'endotelio, con coinvolgimento proposto NO/cGMP/SERCA. Analisi UHPLC-ESI-MS e modellistica molecolare, non prova di legame clinicamente rilevante. Tossicità acuta su 12 topi, sei trattati e sei controlli, osservazione 14 giorni dopo singola esposizione; assenza di mortalità e segni clinici riferiti, esame macroscopico, non sicurezza cronica o umana. Protocollo OECD 423 modificato; non dimostra efficacia antipertensiva clinica o assenza di interazioni farmacologiche.Riferimento bibliografico.",
+          "path": "$.drafts.3"
+        }
+      ]
+    },
+    {
+      "lot": "13O",
+      "file": "APPARATI_A3_R04_L13O_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "5bed5b4908e1e3a0fb78e271ca1b7fd62c3172ae",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "snapshot_verified",
+        "previous_audit_verified",
+        "existing_relations",
+        "drafts",
+        "verification",
+        "proposed_links",
+        "proposed_updates",
+        "limits",
+        "status",
+        "next"
+      ],
+      "limits": [
+        "targeted duplicate searches",
+        "Al-Otaibi/Sofrata clinical/Eid full texts",
+        "PLOS voucher and supplements",
+        "Eid botanical material",
+        "Evenari 1973 full text remains open",
+        "prior reservations retained"
+      ],
+      "verification": [
+        "Al-Otaibi 2003 PMID15643758 indexed abstract and reproduction ResearchGate, 15 men, randomized crossover, two 3-week periods, favorable plaque and gingival indices after professional instruction; scanned full text not collated.",
+        "Sofrata clinical 2011 DOI10.1016/j.jep.2011.07.034 PubMed original abstract, n68, three weeks, active/inactive comparison, no detected difference approximal plaque or subgingival microbiota; not equivalence.",
+        "Sofrata chemistry 2011 DOI10.1371/journal.pone.0023045 original PLOS HTML, BITC dominant in sampled root volatiles/essential oil, Gram-negative activity in vitro; voucher not located and supplements not collated.",
+        "Eid 1991 PMID1784721 abstract indexed PubMed and EBSCO, 238 patients, observational association with gingival recession; causality and botanical identification not established.",
+        "Existing #3146 Healthcare 2024 PMC11545077: 60 randomized, 2 weeks, plaque no significant within-group change miswak p=.58, toothbrush p=.007, gingival score increased miswak p<.001; no proof of group difference from comparing within-group significance; trial registration after study. Existing #3147 Baghlaf 2026 original Springer DOI10.1007/s44445-026-00262-9, Saudi Dental Journal 38:152, 82 first visit and 35 both visits, retrospective registration NCT07409610, immediate plaque reduction comparable, preference for toothbrush, no long-term equivalence. Both existing source records have incomplete metadata; propose completion and critical update."
+      ],
+      "proposed_updates": "Complete sources #3146 and #3147, add critical interpretation of favorable and unfavorable clinical findings; distinguish mechanical effect, in vitro chemical action, observational harms, short-term plaque indices versus caries prevention. Reuse #6962 abstract and #6896 p157 E.4j previously collated for traditional use only. Preserve historical relations and structured fields; no replacement of fluoride toothpaste.",
+      "records": [
+        {
+          "id": 9441,
+          "title": "Al-Otaibi et al. (2003) — Miswak e spazzolino: confronto clinico crossover",
+          "doi": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15643758/",
+          "body_text": "Abstract originale indicizzato PubMed e riprodotto nella pagina ResearchGate dell'articolo. Studio randomizzato crossover in singolo cieco su 15 uomini sauditi sani di 21–36 anni, due periodi di tre settimane con pulizia professionale. Riduzioni degli indici di placca e gengivali favorevoli al miswak dopo istruzione professionale; piccolo campione selezionato, esiti a breve termine. Non dimostra superiorità generalizzabile, prevenzione della carie a lungo termine o sostituzione del dentifricio al fluoro. Integrale non collazionato: la copia indicizzata è una scansione non leggibile come testo. DOI non accertato.Riferimento bibliografico.",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9442,
+          "title": "Sofrata et al. (2011) — Miswak attivo e inattivato: studio clinico randomizzato",
+          "doi": "10.1016/j.jep.2011.07.034",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21798329/",
+          "body_text": "Abstract originale PubMed: studio randomizzato in doppio cieco su 68 pazienti con gengivite, tre settimane, miswak attivo contro inattivato. Riduzione significativa della placca con miswak attivo; nessuna differenza rilevata fra gruppi nella riduzione della placca interprossimale e nella composizione della microbiota sottogengivale. Gli autori interpretano questi risultati come effetto chimico limitato nella popolazione studiata. Non dimostra equivalenza statistica, assenza universale di effetti chimici o prevenzione della carie. Integrale e autenticazione botanica del materiale non collazionati.Riferimento bibliografico.",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9443,
+          "title": "Sofrata et al. (2011) — Benzil-isotiocianato delle radici di Salvadora persica",
+          "doi": "10.1371/journal.pone.0023045",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023045",
+          "body_text": "HTML originale PLOS, metodi, risultati, figure 1–5 e discussione. GC-MS, frazionamento e saggi batterici: benzil-isotiocianato (BITC) componente dominante dei volatili radicali campionati e dell'olio essenziale analizzato. Attività battericida in vitro soprattutto contro Gram-negativi, con risposta limitata o assente dei Gram-positivi esaminati. I risultati riguardano frazioni ed estratti specifici e non la composizione universale dei bastoncini. Non provano terapia clinica di parodontite, carie o infezioni sistemiche. Voucher non individuato nel testo, supplementi non collazionati.Riferimento bibliografico.",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 9444,
+          "title": "Eid, Selim e Al-Shammery (1991) — Miswak e recessione gengivale",
+          "doi": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1784721/",
+          "body_text": "Abstract originale indicizzato PubMed e riprodotto da EBSCO: studio osservazionale su 238 pazienti odontoiatrici classificati secondo abitudini di igiene orale (miswak, spazzolino o entrambi). Negli utilizzatori di miswak sono riportati più siti di recessione gengivale e maggiore severità rispetto agli utilizzatori di spazzolino. Associazione osservazionale, non dimostrazione di causalità; tecnica, frequenza, abitudini e altri confondenti non eliminati. Il materiale è descritto come miswak, senza autenticazione botanica verificata. Integrale non collazionato, DOI non accertato.Riferimento bibliografico.",
+          "path": "$.drafts.3"
+        }
+      ]
+    },
+    {
+      "lot": "13P",
+      "file": "APPARATI_A3_R04_L13P_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "1b8042fd6ea5e5f1ced089083f03252f81d8df0a",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "snapshot_verified",
+        "previous_audit_verified",
+        "existing_relations",
+        "drafts",
+        "verification",
+        "proposed_links",
+        "proposed_updates",
+        "limits",
+        "status",
+        "next"
+      ],
+      "limits": [
+        "targeted duplicate searches",
+        "Marrassini PDF visual collation",
+        "independent voucher verification",
+        "EFSA dossier confidential",
+        "all prior reserves retained"
+      ],
+      "verification": [
+        "Marrassini 2010 DOI10.1002/ptr.3188 PubMed original and CONICET deposited PDF text, voucher BAF N664, positive chemical pain and carrageenan models, negative thermal and topical inflammation models; screenshots failed restricted URL.",
+        "Doukkali 2015 DOI10.1186/s12993-015-0063-y original Springer HTML, RAB78983, six mice/group, exploratory behavioral tests not clinical anxiety or safety superiority.",
+        "EMA HMPC assessment report 261303/2022, final revision 1 adopted 22 Jan2025, visual pp1,13,25, table4, §6; distinct from existing monograph #4011 261302/2022; insufficient clinical evidence, traditional use only; no transfer to U. pilulifera or roots.",
+        "EFSA FEEDAP DOI10.2903/j.efsa.2026.10345 original PMC HTML, 6 Oct2026, specific leaf tincture for feed; conditional safety, user skin/eye irritation and dermal/respiratory sensitization; no flavour efficacy conclusion or human therapeutic safety. Underlying confidential dossier not independently examined."
+      ],
+      "proposed_updates": "Integrate positive and negative preclinical findings, report traditional EU herbal status separately from feed additive evaluation, preserve taxonomic limits and previous evidence. No doses, no R05/R06 metadata changes.",
+      "records": [
+        {
+          "id": 9453,
+          "title": "Marrassini et al. (2010) — Urtica urens: dolore e infiammazione sperimentali",
+          "doi": "10.1002/ptr.3188",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20564509/",
+          "body_text": "Abstract PubMed e testo estratto della copia depositata presso CONICET, metodi e risultati. Parti aeree raccolte a Buenos Aires nel novembre 2007, identificate da G. Giberti; voucher BAF N 664 dichiarato, non riesaminato indipendentemente. Estratto etanolico con acido clorogenico come componente principale determinato; attività in modelli animali di dolore chimico ed edema da carragenina, ma esiti negativi nel modello termico del dolore e nel modello di infiammazione topica. Nessuna dimostrazione di efficacia clinica o sicurezza di preparati domestici. Controllo visuale del PDF non riuscito (URL ristretto).Riferimento bibliografico.",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9454,
+          "title": "Doukkali et al. (2015) — Urtica urens: attività ansiolitica sperimentale",
+          "doi": "10.1186/s12993-015-0063-y",
+          "url": "https://link.springer.com/article/10.1186/s12993-015-0063-y",
+          "body_text": "HTML originale dell'editore, metodi e risultati. Parti aeree raccolte presso Wazzan (Marocco), aprile 2013, voucher RAB78983 dichiarato presso Institut Scientifique di Rabat, non riesaminato. Estratto metanolico valutato in gruppi di sei topi mediante light-dark box, hole board e rotarod; risultati comportamentali compatibili con attività ansiolitica sperimentale, senza alterazione del rotarod riportata. Non dimostra trattamento dell'ansia nell'uomo, né un profilo di sicurezza superiore al diazepam; estratto, vie e condizioni sperimentali non equivalenti a preparazioni tradizionali.Riferimento bibliografico.",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9455,
+          "title": "EMA HMPC (2025) — Rapporto di valutazione Urtica dioica e Urtica urens, herba",
+          "doi": null,
+          "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-urtica-dioica-l-urtica-urens-l-herba-revision-1_en.pdf",
+          "body_text": "Rapporto originale distinto dalla monografia EMA/HMPC/261302/2022. PDF controllato visivamente alle pp. 1,13,25. Tabella 4 distingue studi su U. dioica da studi genericamente attribuiti a nettle herb: non trasferire automaticamente a U. urens. Conclusioni §6 p.25: studi clinici insufficienti per disegno, campione, caratterizzazione dei prodotti o evidenza di efficacia; requisiti per well-established use non soddisfatti. Uso tradizionale limitato alle preparazioni e indicazioni della monografia; non estendibile a U. pilulifera, radici o preparati non definiti.Riferimento bibliografico.",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 9456,
+          "title": "EFSA FEEDAP (2026) — Urtica urens: sicurezza della tintura come additivo per mangimi",
+          "doi": "10.2903/j.efsa.2026.10345",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13639844/",
+          "body_text": "Parere scientifico originale, HTML PMC, abstract e sezioni 3.1–3.3. Valutazione di una specifica tintura idroetanolica delle foglie come additivo sensoriale per mangimi. Conclusione di sicurezza condizionata alle specifiche e alle esposizioni valutate; non è valutazione di sicurezza terapeutica umana. Per gli utilizzatori il prodotto è considerato irritante per cute e occhi e sensibilizzante cutaneo e respiratorio. EFSA non conclude sull'efficacia aromatizzante. Non si trasferiscono le condizioni d'uso a preparati domestici, estratti medicinali o specie diverse; il dossier riservato non è stato esaminato indipendentemente.Riferimento bibliografico.",
+          "path": "$.drafts.3"
+        }
+      ]
+    },
+    {
+      "lot": "13Q",
+      "file": "APPARATI_A3_R04_L13Q_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "39e2e2529ca578228c209083d16e407b65d02876",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot",
+        "snapshot_commit",
+        "snapshot_verified",
+        "previous_audit_verified",
+        "existing_relations",
+        "drafts",
+        "reuse",
+        "verification",
+        "proposed_links",
+        "proposed_updates",
+        "limits",
+        "status",
+        "next"
+      ],
+      "limits": [
+        "targeted duplicate searches",
+        "Kavalali/Abo-elmatty full texts and vouchers",
+        "Abudoleh PDF visual and issue header discrepancy",
+        "independent voucher verification",
+        "all prior reserves retained"
+      ],
+      "verification": [
+        "Kavalali 2003 DOI10.1016/S0378-8741(02)00315-X original PubMed abstract PMID12648821, intraperitoneal isolated seed lectin 30 days in STZ rats; no clinical evidence, full text/voucher not collated.",
+        "Abo-elmatty 2013 DOI10.1016/j.jep.2012.11.002 indexed PubMed abstract and Lund University institutional reproduction, 145(1):269–277, ethyl acetate/chloroform favorable, hexane no benefit; full text/voucher not collated.",
+        "Abudoleh 2011 DOI10.3844/ajptsp.2011.27.32 official publisher metadata 6(1):27–32, PDF extracted text header discrepancy 5(4) subsequent pages, screenshots failed redirect. Voucher U.P.81/2006 declared, 48 rats, 49 mice acute toxicity 24h; positive paw swelling and joint findings but negative ankle swelling, VES/WBC/CRP, short safety endpoints only.",
+        "Hekmat 2024 DOI10.18502/ijrm.v22i2.15708 original PDF visual pp111,113,114, voucher1740, market seeds Tehran, 25 mice five groups, 14 days; hydroalcoholic extract for biological experiments distinct from hexane fraction GC-MS, no demonstrated fertility or pregnancy outcome in humans.",
+        "EMA assessment report #9455 and monograph #4011 cover U. dioica/U. urens only; use as negative scope comparison, not evidence on U. pilulifera. Kew #4013 for medicinal taxon identity."
+      ],
+      "proposed_updates": "Integrate positive and negative preclinical findings, metabolic and reproductive endpoints, narrow toxicity limits; distinguish fractions and species, preserve biblical uncertainty and metadata. No dosage; no changes R05/R06. Then final comprehensive R04-L13 audit against 17-row matrix, not automatic R05 start.",
+      "records": [
+        {
+          "id": 9463,
+          "title": "Kavalali et al. (2003) — Urtica pilulifera: lectina dei semi e glicemia sperimentale",
+          "doi": "10.1016/S0378-8741(02)00315-X",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12648821/",
+          "body_text": "Abstract originale PubMed consultato. Lectina isolata dai semi di Urtica pilulifera L., somministrata per via intraperitoneale per 30 giorni in ratti con diabete indotto da streptozotocina; confronto con glipizide. Riduzione glicemica riportata e valutazione di parametri ponderali, consumi e istopatologia. La via sperimentale, il composto isolato e il modello animale non equivalgono a consumo di semi o trattamento umano. Integrale, voucher e dettagli metodologici non collazionati.Riferimento bibliografico.",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9464,
+          "title": "Abo-elmatty et al. (2013) — Urtica pilulifera: risultati differenziati degli estratti nel diabete sperimentale",
+          "doi": "10.1016/j.jep.2012.11.002",
+          "url": "https://lup.lub.lu.se/search/publication/3470615",
+          "body_text": "Abstract originale indicizzato PubMed e riprodotto nel repository istituzionale dell'Università di Lund (metadati e DOI confermati). Ratti maschi con modello di diabete da dieta ricca di grassi e streptozotocina; confronto con pioglitazone e controlli. Le frazioni in acetato di etile e cloroformio hanno mostrato effetti favorevoli su glicemia e marcatori ossidativi/infiammatori, mentre la frazione in esano non ha mostrato benefici. Risultati dipendenti dalla frazione, non dimostrazione di efficacia clinica o sicurezza di estratti non caratterizzati. Integrale e voucher non collazionati.Riferimento bibliografico.",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9465,
+          "title": "Abudoleh et al. (2011) — Urtica pilulifera: artrite sperimentale e limiti tossicologici",
+          "doi": "10.3844/ajptsp.2011.27.32",
+          "url": "https://thescipub.com/abstract/ajptsp.2011.27.32",
+          "body_text": "Pagina originale dell'editore e testo estratto del PDF, pp.27–32. Voucher U.P.81/2006 dichiarato presso University of Jordan (Sail Husban, Giordania), non riesaminato. Estratto metanolico fogliare somministrato prima e dopo induzione di artrite in ratti (48, sei gruppi); riduzione di edema delle zampe e alcune alterazioni articolari, ma nessuna riduzione significativa del gonfiore delle caviglie o differenza di VES, leucociti e PCR. Valutazione acuta in 49 topi con osservazione della letalità a 24 ore; alcuni parametri epatici e renali dopo 30 giorni nei ratti non significativamente alterati. Non dimostra sicurezza cronica o superiorità clinica rispetto a ibuprofene, né terapia di artrite o anemia. DOI e volume 6(1) confermati dall'editore e frontespizio testuale; intestazioni successive del PDF riportano 5(4), discordanza editoriale. Screenshot PDF bloccati per redirect.Riferimento bibliografico.",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 9466,
+          "title": "Hekmat et al. (2024) — Urtica pilulifera: riserva ovarica sperimentale nei topi",
+          "doi": "10.18502/ijrm.v22i2.15708",
+          "url": "https://knepublishing.com/index.php/ijrm/article/download/15708/24891",
+          "body_text": "PDF originale editore, pp.111–126, verifica visuale pp.111,113,114. Semi acquistati al mercato di Teheran, autenticati secondo gli autori, voucher 1740 dichiarato presso Tehran University of Medical Sciences, non riesaminato. Modello di ridotta riserva ovarica indotto da ciclofosfamide: 25 topi femmina, cinque gruppi di cinque, 14 giorni di trattamento; variazioni di marcatori ormonali, ossidativi, apoptotici e istologici. L'estratto idroalcolico usato negli animali è distinto dalla frazione in esano analizzata mediante GC-MS (§§2.2–2.4): non si possono attribuire direttamente gli effetti biologici ai composti quantificati nella frazione in esano. Non sono dimostrate gravidanze, nati vivi, efficacia nell'infertilità umana o sicurezza riproduttiva. Nessuna raccomandazione di impiego durante gravidanza o terapia oncologica.Riferimento bibliografico.",
+          "path": "$.drafts.3"
+        }
+      ]
+    }
+  ]
+}
