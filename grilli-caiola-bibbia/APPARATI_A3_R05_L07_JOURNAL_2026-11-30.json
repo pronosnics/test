@@ -1,0 +1,830 @@
+{
+  "date": "2026-11-30",
+  "backup": "UpdraftPlus 2026-11-30 17:06 CET, verificato nello storico L01; nessuna prova ripristino",
+  "snapshotSha": "980a02866be5ed2bca48cd93d1e84cb0332477b4",
+  "journal": [
+    {
+      "id": 2396,
+      "patch": {
+        "pdb_evidence_level": "laboratory",
+        "pdb_evidence_summary": "Testimonianze etnobotaniche storiche e indagine bolognese 2024 con voucher BOLO0052832; analisi fitochimiche 2023 e 2025, senza prove cliniche specie-specifiche verificate. Livello precedentemente descritto: Etnobotanica e descrizione fitochimica; nessuna prova clinica umana specifica verificata per questa specie. Le analisi fitochimiche #7997/#8009 documentano composti in organi e campioni specifici, non efficacia terapeutica. L'indagine etnobotanica #8007 documenta due usi riferiti della corteccia, senza validazione clinica. I derivati salicilici totali dopo idrolisi non equivalgono a salicina libera; non estendere i dati fogliari alla corteccia o ad altri pioppi."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 2396,
+        "type": "pdb_medicine",
+        "title": "Populus alba L. — corteccia, salicidi e usi tradizionali senza prove cliniche",
+        "body_text": "Usi storici di corteccia e foglie registrati da Duke 2008 pp348–350 e Zohary 1982 p132. Sono attestazioni etnobotaniche, NON prescrizioni bibliche né risultati di studi clinici su Populus alba. La sicurezza dei preparati non standardizzati non è stabilita; è necessaria particolare cautela in caso di sensibilità ai salicilati.Fitochimica delle foglie: confronto sperimentale del 2025Pobłocka-Olech, Krauze-Baranowska, Godlewska e Kimel (International Journal of Molecular Sciences 26:6189) hanno confrontato foglie di Populus alba, P. nigra e P. × candicans raccolte a Danzica nel giugno 2016, identificate da una tassonomista e documentate da tre voucher complessivi (16L-011, 16L-013, 16L-017). Le analisi cromatografiche rilevano salicina e salicortina nel materiale di pioppo bianco e un insieme di altri derivati fenolici. Il contenuto totale di derivati salicilici, espresso come salicina dopo idrolisi, è di 36,16 mg/g di sostanza secca per il campione di P. alba, rispetto a 4,42 mg/g per quello di P. nigra. Non è una misura della sola salicina libera, né un dosaggio terapeutico.Nei saggi DPPH, ABTS e FRAP il pioppo nero mostra il potenziale antiossidante più elevato. Il pioppo bianco, pur ricco di glicosidi salicilici, registra il valore DPPH più basso fra i tre campioni (0,49 mM TEA/g DM, secondo la notazione originale degli autori). Le tre preparazioni parallele di estratto non costituiscono un campionamento indipendente di popolazioni. I valori sono riferiti alle foglie esaminate e non sono trasferibili alla corteccia, alle gemme o a preparati medicinali. Si tratta di analisi di laboratorio, non di studi clinici; efficacia e sicurezza dei preparati non risultano dimostrate.Testimonianze della medicina storicaDuke (2008, pp. 348–350) riporta tradizioni della corteccia nel Somerset britannico per disturbi digestivi, febbre e sudorazioni notturne, e usi fogliari cinesi per disturbi ossei e dentali. L'indice FNFF = ! è riportato a p. 350, mentre ++ è la distinta sigla nell'intestazione della voce a p. 348. Nessuno dei due costituisce un grado moderno di prova clinica. Le menzioni della salicina e della populina (trascritta «populnin» in Duke) riguardano la corteccia, da distinguere dalle analisi fogliari del 2025.Plinio, Naturalis historia XXIV, §47, distingue il pioppo bianco dal nero e riporta antichi impieghi medicinali e una credenza sulla prevenzione delle irritazioni da sfregamento. Queste testimonianze non dimostrano efficacia terapeutica moderna.Tradizioni etnobotaniche italiane e composizione delle diverse partiChiocchio e colleghi (2024, Journal of Ethnobiology and Ethnomedicine 20:33) hanno raccolto testimonianze in 22 comuni del Bolognese fra il 2010 e il 2016, intervistando complessivamente 1172 informatori. La tabella 2 documenta il pioppo bianco con voucher BOLO0052832 e due usi popolari della corteccia, per dolore addominale e diarrea, ciascuno con una segnalazione nell'area collinare. La frequenza ridotta delle segnalazioni e il carattere etnografico dello studio non consentono conclusioni sull'efficacia.Kosenko e Kurkina (2023, Aspirantskiy Vestnik Povolzhiya 23:66–71) hanno confrontato materiale di pioppo bianco e nero raccolto nella regione di Samara nel 2022. Cromatografia su strato sottile e spettrofotometria UV indicano rutina nelle foglie e segnali compatibili con pinostrobina e pinocembrina in germogli, gemme e corteccia; nella corteccia del pioppo bianco prevalgono fenilpropanoidi e fenoli semplici. Sono dati prevalentemente qualitativi; il numero di voucher non è riportato nella descrizione del campionamento. Non dimostrano attività clinica, sicurezza o equivalenza dei preparati ottenuti da organi diversi.",
+        "body_html_base64": "PHA+VXNpIHN0b3JpY2kgZGkgY29ydGVjY2lhIGUgZm9nbGllIHJlZ2lzdHJhdGkgZGEgRHVrZSAyMDA4IHBwMzQ44oCTMzUwIGUgWm9oYXJ5IDE5ODIgcDEzMi4gU29ubyBhdHRlc3RhemlvbmkgZXRub2JvdGFuaWNoZSwgTk9OIHByZXNjcml6aW9uaSBiaWJsaWNoZSBuw6kgcmlzdWx0YXRpIGRpIHN0dWRpIGNsaW5pY2kgc3UgUG9wdWx1cyBhbGJhLiBMYSBzaWN1cmV6emEgZGVpIHByZXBhcmF0aSBub24gc3RhbmRhcmRpenphdGkgbm9uIMOoIHN0YWJpbGl0YTsgw6ggbmVjZXNzYXJpYSBwYXJ0aWNvbGFyZSBjYXV0ZWxhIGluIGNhc28gZGkgc2Vuc2liaWxpdMOgIGFpIHNhbGljaWxhdGkuPC9wPjxoMj5GaXRvY2hpbWljYSBkZWxsZSBmb2dsaWU6IGNvbmZyb250byBzcGVyaW1lbnRhbGUgZGVsIDIwMjU8L2gyPjxwPlBvYsWCb2NrYS1PbGVjaCwgS3JhdXplLUJhcmFub3dza2EsIEdvZGxld3NrYSBlIEtpbWVsICg8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMzM5MC9pam1zMjYxMzYxODkiPkludGVybmF0aW9uYWwgSm91cm5hbCBvZiBNb2xlY3VsYXIgU2NpZW5jZXMgMjY6NjE4OTwvYT4pIGhhbm5vIGNvbmZyb250YXRvIGZvZ2xpZSBkaSA8ZW0+UG9wdWx1cyBhbGJhPC9lbT4sIDxlbT5QLiBuaWdyYTwvZW0+IGUgPGVtPlAuIMOXIGNhbmRpY2FuczwvZW0+IHJhY2NvbHRlIGEgRGFuemljYSBuZWwgZ2l1Z25vIDIwMTYsIGlkZW50aWZpY2F0ZSBkYSB1bmEgdGFzc29ub21pc3RhIGUgZG9jdW1lbnRhdGUgZGEgdHJlIHZvdWNoZXIgY29tcGxlc3NpdmkgKDE2TC0wMTEsIDE2TC0wMTMsIDE2TC0wMTcpLiBMZSBhbmFsaXNpIGNyb21hdG9ncmFmaWNoZSByaWxldmFubyBzYWxpY2luYSBlIHNhbGljb3J0aW5hIG5lbCBtYXRlcmlhbGUgZGkgcGlvcHBvIGJpYW5jbyBlIHVuIGluc2llbWUgZGkgYWx0cmkgZGVyaXZhdGkgZmVub2xpY2kuIElsIGNvbnRlbnV0byB0b3RhbGUgZGkgZGVyaXZhdGkgc2FsaWNpbGljaSwgZXNwcmVzc28gY29tZSBzYWxpY2luYSBkb3BvIGlkcm9saXNpLCDDqCBkaSAzNiwxNiBtZy9nIGRpIHNvc3RhbnphIHNlY2NhIHBlciBpbCBjYW1waW9uZSBkaSA8ZW0+UC4gYWxiYTwvZW0+LCByaXNwZXR0byBhIDQsNDIgbWcvZyBwZXIgcXVlbGxvIGRpIDxlbT5QLiBuaWdyYTwvZW0+LiBOb24gw6ggdW5hIG1pc3VyYSBkZWxsYSBzb2xhIHNhbGljaW5hIGxpYmVyYSwgbsOpIHVuIGRvc2FnZ2lvIHRlcmFwZXV0aWNvLjwvcD48cD5OZWkgc2FnZ2kgRFBQSCwgQUJUUyBlIEZSQVAgaWwgcGlvcHBvIG5lcm8gbW9zdHJhIGlsIHBvdGVuemlhbGUgYW50aW9zc2lkYW50ZSBwacO5IGVsZXZhdG8uIElsIHBpb3BwbyBiaWFuY28sIHB1ciByaWNjbyBkaSBnbGljb3NpZGkgc2FsaWNpbGljaSwgcmVnaXN0cmEgaWwgdmFsb3JlIERQUEggcGnDuSBiYXNzbyBmcmEgaSB0cmUgY2FtcGlvbmkgKDAsNDkgbU0gVEVBL2cgRE0sIHNlY29uZG8gbGEgbm90YXppb25lIG9yaWdpbmFsZSBkZWdsaSBhdXRvcmkpLiBMZSB0cmUgcHJlcGFyYXppb25pIHBhcmFsbGVsZSBkaSBlc3RyYXR0byBub24gY29zdGl0dWlzY29ubyB1biBjYW1waW9uYW1lbnRvIGluZGlwZW5kZW50ZSBkaSBwb3BvbGF6aW9uaS4gSSB2YWxvcmkgc29ubyByaWZlcml0aSBhbGxlIGZvZ2xpZSBlc2FtaW5hdGUgZSBub24gc29ubyB0cmFzZmVyaWJpbGkgYWxsYSBjb3J0ZWNjaWEsIGFsbGUgZ2VtbWUgbyBhIHByZXBhcmF0aSBtZWRpY2luYWxpLiBTaSB0cmF0dGEgZGkgYW5hbGlzaSBkaSBsYWJvcmF0b3Jpbywgbm9uIGRpIHN0dWRpIGNsaW5pY2k7IGVmZmljYWNpYSBlIHNpY3VyZXp6YSBkZWkgcHJlcGFyYXRpIG5vbiByaXN1bHRhbm8gZGltb3N0cmF0ZS48L3A+PGgyPlRlc3RpbW9uaWFuemUgZGVsbGEgbWVkaWNpbmEgc3RvcmljYTwvaDI+PHA+RHVrZSAoMjAwOCwgcHAuIDM0OOKAkzM1MCkgcmlwb3J0YSB0cmFkaXppb25pIGRlbGxhIGNvcnRlY2NpYSBuZWwgU29tZXJzZXQgYnJpdGFubmljbyBwZXIgZGlzdHVyYmkgZGlnZXN0aXZpLCBmZWJicmUgZSBzdWRvcmF6aW9uaSBub3R0dXJuZSwgZSB1c2kgZm9nbGlhcmkgY2luZXNpIHBlciBkaXN0dXJiaSBvc3NlaSBlIGRlbnRhbGkuIEwnaW5kaWNlIEZORkYgPSAhIMOoIHJpcG9ydGF0byBhIHAuIDM1MCwgbWVudHJlICsrIMOoIGxhIGRpc3RpbnRhIHNpZ2xhIG5lbGwnaW50ZXN0YXppb25lIGRlbGxhIHZvY2UgYSBwLiAzNDguIE5lc3N1bm8gZGVpIGR1ZSBjb3N0aXR1aXNjZSB1biBncmFkbyBtb2Rlcm5vIGRpIHByb3ZhIGNsaW5pY2EuIExlIG1lbnppb25pIGRlbGxhIHNhbGljaW5hIGUgZGVsbGEgcG9wdWxpbmEgKHRyYXNjcml0dGEgwqtwb3B1bG5pbsK7IGluIER1a2UpIHJpZ3VhcmRhbm8gbGEgY29ydGVjY2lhLCBkYSBkaXN0aW5ndWVyZSBkYWxsZSBhbmFsaXNpIGZvZ2xpYXJpIGRlbCAyMDI1LjwvcD48cD5QbGluaW8sIDxlbT5OYXR1cmFsaXMgaGlzdG9yaWE8L2VtPiBYWElWLCDCpzQ3LCBkaXN0aW5ndWUgaWwgcGlvcHBvIGJpYW5jbyBkYWwgbmVybyBlIHJpcG9ydGEgYW50aWNoaSBpbXBpZWdoaSBtZWRpY2luYWxpIGUgdW5hIGNyZWRlbnphIHN1bGxhIHByZXZlbnppb25lIGRlbGxlIGlycml0YXppb25pIGRhIHNmcmVnYW1lbnRvLiBRdWVzdGUgdGVzdGltb25pYW56ZSBub24gZGltb3N0cmFubyBlZmZpY2FjaWEgdGVyYXBldXRpY2EgbW9kZXJuYS48L3A+PGgyPlRyYWRpemlvbmkgZXRub2JvdGFuaWNoZSBpdGFsaWFuZSBlIGNvbXBvc2l6aW9uZSBkZWxsZSBkaXZlcnNlIHBhcnRpPC9oMj48cD5DaGlvY2NoaW8gZSBjb2xsZWdoaSAoMjAyNCwgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjExODYvczEzMDAyLTAyNC0wMDY2NC0xIj5Kb3VybmFsIG9mIEV0aG5vYmlvbG9neSBhbmQgRXRobm9tZWRpY2luZSAyMDozMzwvYT4pIGhhbm5vIHJhY2NvbHRvIHRlc3RpbW9uaWFuemUgaW4gMjIgY29tdW5pIGRlbCBCb2xvZ25lc2UgZnJhIGlsIDIwMTAgZSBpbCAyMDE2LCBpbnRlcnZpc3RhbmRvIGNvbXBsZXNzaXZhbWVudGUgMTE3MiBpbmZvcm1hdG9yaS4gTGEgdGFiZWxsYSAyIGRvY3VtZW50YSBpbCBwaW9wcG8gYmlhbmNvIGNvbiB2b3VjaGVyIEJPTE8wMDUyODMyIGUgZHVlIHVzaSBwb3BvbGFyaSBkZWxsYSBjb3J0ZWNjaWEsIHBlciBkb2xvcmUgYWRkb21pbmFsZSBlIGRpYXJyZWEsIGNpYXNjdW5vIGNvbiB1bmEgc2VnbmFsYXppb25lIG5lbGwnYXJlYSBjb2xsaW5hcmUuIExhIGZyZXF1ZW56YSByaWRvdHRhIGRlbGxlIHNlZ25hbGF6aW9uaSBlIGlsIGNhcmF0dGVyZSBldG5vZ3JhZmljbyBkZWxsbyBzdHVkaW8gbm9uIGNvbnNlbnRvbm8gY29uY2x1c2lvbmkgc3VsbCdlZmZpY2FjaWEuPC9wPjxwPktvc2Vua28gZSBLdXJraW5hICgyMDIzLCA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuNTU1MzEvMjA3Mi0yMzU0LjIwMjMuMjMuNC42Ni03MSI+QXNwaXJhbnRza2l5IFZlc3RuaWsgUG92b2x6aGl5YSAyMzo2NuKAkzcxPC9hPikgaGFubm8gY29uZnJvbnRhdG8gbWF0ZXJpYWxlIGRpIHBpb3BwbyBiaWFuY28gZSBuZXJvIHJhY2NvbHRvIG5lbGxhIHJlZ2lvbmUgZGkgU2FtYXJhIG5lbCAyMDIyLiBDcm9tYXRvZ3JhZmlhIHN1IHN0cmF0byBzb3R0aWxlIGUgc3BldHRyb2ZvdG9tZXRyaWEgVVYgaW5kaWNhbm8gcnV0aW5hIG5lbGxlIGZvZ2xpZSBlIHNlZ25hbGkgY29tcGF0aWJpbGkgY29uIHBpbm9zdHJvYmluYSBlIHBpbm9jZW1icmluYSBpbiBnZXJtb2dsaSwgZ2VtbWUgZSBjb3J0ZWNjaWE7IG5lbGxhIGNvcnRlY2NpYSBkZWwgcGlvcHBvIGJpYW5jbyBwcmV2YWxnb25vIGZlbmlscHJvcGFub2lkaSBlIGZlbm9saSBzZW1wbGljaS4gU29ubyBkYXRpIHByZXZhbGVudGVtZW50ZSBxdWFsaXRhdGl2aTsgaWwgbnVtZXJvIGRpIHZvdWNoZXIgbm9uIMOoIHJpcG9ydGF0byBuZWxsYSBkZXNjcml6aW9uZSBkZWwgY2FtcGlvbmFtZW50by4gTm9uIGRpbW9zdHJhbm8gYXR0aXZpdMOgIGNsaW5pY2EsIHNpY3VyZXp6YSBvIGVxdWl2YWxlbnphIGRlaSBwcmVwYXJhdGkgb3R0ZW51dGkgZGEgb3JnYW5pIGRpdmVyc2kuPC9wPg==",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-27 10:16:30",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/populus-alba-l-corteccia-salicidi-e-usi-tradizionali-senza-prove-cliniche/",
+        "meta": {
+          "pdb_plant_id": "2391",
+          "pdb_part": "Corteccia (specialmente interna), gemme resinose e foglie; parti botaniche indicate dai repertori etnobotanici, non farmaci approvati.",
+          "pdb_tradition": "Duke 2008 pp348–350: repertori di usi febbrifughi, diuretici, tonici, astringenti, per disturbi cutanei e reumatismi. Zohary 1982 p132: impiego storico tonico/febbrifugo.",
+          "pdb_preparation_historical": "Duke 2008 p350 riferisce un INFUSO DI CORTECCIA in tradizione del Somerset britannico per dispepsia, febbre e sudorazioni notturne; cronaca etnobotanica, non ricetta consigliata. Riportata anche tradizione di decotto fogliare cinese, senza dose valida.",
+          "pdb_historical_claim": "Impieghi tradizionali elencati in fonti secondarie; NON terapia dei tempi biblici comprovata e NON dato medico moderno.",
+          "pdb_reported_activity": "Usi febbrifughi, astringenti, diuretici e tonici riferiti da Duke; attività antiossidanti in vitro e analisi fitochimiche, senza efficacia clinica specie-specifica accertata.",
+          "pdb_reported_indication": "Febbre, dispepsia, disturbi cutanei e reumatici, sudorazioni notturne: indicazioni STORICAMENTE RIPORTATE e non convalidate come terapie.",
+          "pdb_duke_score_original": "++ (Duke 2008, p.348, intestazione White Poplar); FNFF = ! (p.350). Sigle distinte, non gradi di prova clinica.",
+          "pdb_evidence_level": "laboratory",
+          "pdb_evidence_summary": "Testimonianze etnobotaniche storiche e indagine bolognese 2024 con voucher BOLO0052832; analisi fitochimiche 2023 e 2025, senza prove cliniche specie-specifiche verificate. Livello precedentemente descritto: Etnobotanica e descrizione fitochimica; nessuna prova clinica umana specifica verificata per questa specie. Le analisi fitochimiche #7997/#8009 documentano composti in organi e campioni specifici, non efficacia terapeutica. L'indagine etnobotanica #8007 documenta due usi riferiti della corteccia, senza validazione clinica. I derivati salicilici totali dopo idrolisi non equivalgono a salicina libera; non estendere i dati fogliari alla corteccia o ad altri pioppi.",
+          "pdb_compounds": "Nelle foglie: salicina, salicortina e altri derivati fenolici (Pobłocka-Olech et al. 2025). Derivati salicilici totali espressi come salicina dopo idrolisi: 36,16 mg/g di sostanza secca nel campione esaminato, non salicina libera. Per la corteccia, testimonianze di Duke e Zohary da distinguere dai dati fogliari.",
+          "pdb_side_effects": "Sicurezza e tossicità dei preparati tradizionali non determinate nelle fonti; possibili sensibilità a salicilati e reazioni avverse, variabilità degli estratti.",
+          "pdb_contraindications": "Non raccomandato impiego terapeutico non supervisionato, soprattutto con allergia ai salicilati, in gravidanza, nei minori o in caso di patologie rilevanti senza consulto sanitario.",
+          "pdb_interactions": "Possibili interazioni farmacologiche non valutate per estratti non standardizzati; evitare consigli di combinazione con farmaci.",
+          "pdb_last_science_review": "2026-11-27",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 6,
+        "items": [
+          {
+            "id": "1425",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "2396",
+            "page_start": "348",
+            "page_end": "350",
+            "locator": "Duke 2008 White Poplar ++ pp348–350",
+            "claim_summary": "Attività/indicazioni storiche e preparazioni etnobotaniche non equivalgono a terapie cliniche efficaci; codifica originale ++.",
+            "checked_at": "2026-11-21 16:11:25"
+          },
+          {
+            "id": "1426",
+            "source_id": "1554",
+            "object_type": "pdb_medicine",
+            "object_id": "2396",
+            "page_start": "132",
+            "page_end": "132",
+            "locator": "Zohary 1982 p132 White Poplar",
+            "claim_summary": "Uso storico di corteccia tonica/febbrifuga e composti riportati come salicidi e populina, non prova clinica.",
+            "checked_at": "2026-11-21 16:11:27"
+          },
+          {
+            "id": "5957",
+            "source_id": "7997",
+            "object_type": "pdb_medicine",
+            "object_id": "2396",
+            "page_start": "",
+            "page_end": "",
+            "locator": "§§ 2.4, 3.1.3, 4.2–4.3; conclusioni e COI",
+            "claim_summary": "Confronto fra foglie di P. alba, P. nigra e P. × candicans raccolte a Danzica nel giugno 2016, identificate da una tassonomista. Voucher complessivi 16L-011, 16L-013, 16L-017. Nel campione di P. alba i derivati salicilici totali espressi come salicina dopo idrolisi raggiungono 36,16 mg/g di materia secca; non si tratta di salicina libera. Il campione presenta attività antiossidante DPPH inferiore agli altri due taxa. Analisi chimiche, non prove cliniche; le repliche di estrazione non equivalgono a campionamento indipendente di popolazioni. Nessun conflitto dichiarato.",
+            "checked_at": "2026-11-27 11:05:04"
+          },
+          {
+            "id": "5960",
+            "source_id": "7991",
+            "object_type": "pdb_medicine",
+            "object_id": "2396",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Naturalis historia XXIV §47",
+            "claim_summary": "Testimonianze mediche romane, non efficacia clinica.",
+            "checked_at": "2026-11-27 11:09:52"
+          },
+          {
+            "id": "5962",
+            "source_id": "8007",
+            "object_type": "pdb_medicine",
+            "object_id": "2396",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 2, Populus alba BOLO0052832; metodi e abstract",
+            "claim_summary": "Indagine in 22 comuni, 1172 informatori, 2010–2016. La tabella 2 registra Populus alba, voucher BOLO0052832, con due usi riferiti della corteccia per dolore addominale e diarrea, ciascuno con una segnalazione nell'area collinare. Le testimonianze non dimostrano efficacia terapeutica.",
+            "checked_at": "2026-11-27 11:12:53"
+          },
+          {
+            "id": "5963",
+            "source_id": "8009",
+            "object_type": "pdb_medicine",
+            "object_id": "2396",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Materiali e metodi, risultati e conclusioni, pp.66–71",
+            "claim_summary": "Campioni raccolti presso Alekseevka, regione di Samara, maggio–ottobre 2022. Cromatografia su strato sottile e spettrofotometria UV: rutina nelle foglie; segnali compatibili con pinostrobina e pinocembrina in altre parti; nella corteccia bianca prevalenza di fenilpropanoidi e fenoli semplici. Analisi prevalentemente qualitative, senza prova clinica; voucher non indicato nella sezione metodi.",
+            "checked_at": "2026-11-27 11:13:03"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 2415,
+      "patch": {
+        "pdb_evidence_level": "traditional",
+        "pdb_evidence_summary": "Duke2008 pp350–352 elenco di attività tradizionali e assenza di report alimentari propri della specie. La letteratura 2026 su stress idro-salino e genetica non prova benefici terapeutici umani. Livello precedentemente descritto: Etnobotanica storica non controllata; nessuna evidenza clinica umana convalidata nella collazione. Duke (#136) documenta attribuzioni etnomedicinali storiche, non efficacia o sicurezza clinica. La ricerca genetica e fisiologica #2405 sullo stress salino non costituisce evidenza farmacologica umana; non trasferire dati di altri taxa di Populus."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 2415,
+        "type": "pdb_medicine",
+        "title": "Populus euphratica — denti, vermifughi e limiti delle tradizioni mediche",
+        "body_text": "Duke's Handbook of Medicinal Plants of the Bible (2008), pp.350–352, attribuisce a Populus euphratica la sigla ++ e registra usi etnobotanici dentifrici e vermifughi. Non documenta studi clinici controllati, dosi sicure o pratiche bibliche medicinali. Non trasferire senza prova alla specie le proprietà attribuite ad altri pioppi.",
+        "body_html_base64": "PHA+RHVrZSdzIEhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlICgyMDA4KSwgcHAuMzUw4oCTMzUyLCBhdHRyaWJ1aXNjZSBhIDxlbT5Qb3B1bHVzIGV1cGhyYXRpY2E8L2VtPiBsYSBzaWdsYSArKyBlIHJlZ2lzdHJhIHVzaSBldG5vYm90YW5pY2kgZGVudGlmcmljaSBlIHZlcm1pZnVnaGkuIE5vbiBkb2N1bWVudGEgc3R1ZGkgY2xpbmljaSBjb250cm9sbGF0aSwgZG9zaSBzaWN1cmUgbyBwcmF0aWNoZSBiaWJsaWNoZSBtZWRpY2luYWxpLiBOb24gdHJhc2ZlcmlyZSBzZW56YSBwcm92YSBhbGxhIHNwZWNpZSBsZSBwcm9wcmlldMOgIGF0dHJpYnVpdGUgYWQgYWx0cmkgcGlvcHBpLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-21 15:51:01",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/populus-euphratica-denti-vermifughi-e-limiti-delle-tradizioni-mediche/",
+        "meta": {
+          "pdb_plant_id": "2402",
+          "pdb_part": "Foglie e altre parti riferite da repertori etnobotanici; non dimostrato impiego terapeutico nell'Israele biblico.",
+          "pdb_tradition": "Duke2008 pp350–352 registra attività dentifrice e vermifuge in repertori etnobotanici, indicazioni per denti e parassiti. Sono categorie tradizionali, non farmaci moderni.",
+          "pdb_preparation_historical": "Duke non specifica una preparazione dose-efficacia clinicamente verificata per Populus euphratica. Non inventare infusi, composti o dosi. Indicazioni da repertori, non istruzioni di automedicazione.",
+          "pdb_historical_claim": "Pratiche medicinali tradizionali riportate secondariamente da Duke per regioni e periodi non identificati come biblici; impossibile attribuire terapie ai versetti.",
+          "pdb_reported_activity": "Dentifrice (f), Vermifuge (f), secondo la codifica originale Duke 2008 pp350–352; prove cliniche non verificate.",
+          "pdb_reported_indication": "Odontosis e worms nei repertori; condizioni e attività non necessariamente identiche a categorie cliniche attuali.",
+          "pdb_duke_score_original": "++ (Duke 2008, p350 EUPHRATES POPLAR)",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Duke2008 pp350–352 elenco di attività tradizionali e assenza di report alimentari propri della specie. La letteratura 2026 su stress idro-salino e genetica non prova benefici terapeutici umani. Livello precedentemente descritto: Etnobotanica storica non controllata; nessuna evidenza clinica umana convalidata nella collazione. Duke (#136) documenta attribuzioni etnomedicinali storiche, non efficacia o sicurezza clinica. La ricerca genetica e fisiologica #2405 sullo stress salino non costituisce evidenza farmacologica umana; non trasferire dati di altri taxa di Populus.",
+          "pdb_compounds": "Non trasferire a Populus euphratica salicina/populina della voce Populus alba senza prova chimica specie-specifica consultata; nessun composto utilizzato come base per prescrizione.",
+          "pdb_side_effects": "Profilo di sicurezza di preparati erboristici non verificato nelle fonti: possibili tossicità, allergie e problemi di identificazione; assenza di dati non significa sicurezza.",
+          "pdb_contraindications": "Evitare uso terapeutico fai-da-te, in gravidanza, con malattie croniche o per minori; nessuna dose approvata nelle fonti.",
+          "pdb_interactions": "Interazioni farmaco-preparato non caratterizzate scientificamente per la specie. Nessun consiglio farmacologico.",
+          "pdb_last_science_review": "2026-11-21",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "1445",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "2415",
+            "page_start": "350",
+            "page_end": "352",
+            "locator": "Duke2008 Euphrates Poplar pp350–352, activities/indications",
+            "claim_summary": "Dentifrice e vermifuge sono attività riportate da fonti etnobotaniche e non comprovano efficacia clinica; non attribuire dosi o alimenti alla specie.",
+            "checked_at": "2026-11-21 16:52:40"
+          },
+          {
+            "id": "1446",
+            "source_id": "2405",
+            "object_type": "pdb_medicine",
+            "object_id": "2415",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Frontiers 2026 stress physiology review (non-clinical)",
+            "claim_summary": "La ricerca genetica e fisiologica su stress salino non costituisce prova clinica terapeutica umana.",
+            "checked_at": "2026-11-21 16:52:41"
+          },
+          {
+            "id": "1465",
+            "source_id": "2069",
+            "object_type": "pdb_medicine",
+            "object_id": "2415",
+            "page_start": "1",
+            "page_end": "4",
+            "locator": "Dafni & Böck 2019 metodologia, non specie specifica",
+            "claim_summary": "Cautela nel dedurre medicina biblica da vecchie liste di piante; non dato farmacologico di P. euphratica.",
+            "checked_at": "2026-11-21 16:55:29"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 2357,
+      "patch": {
+        "pdb_evidence_level": "clinical",
+        "pdb_evidence_summary": "Duke pp. 345–348, repertorio storico; Yeşilada et al. 2021 DOI 10.2174/1874467214999210111220358, esiti preclinici deboli/non significativi per dolore e infiammazione; Kanannejad 2023, studio pilota con placebo, insufficiente per efficacia clinica; Pazouki 2008 (19 pazienti selezionati) e EAACI 2023 (tab.15), allergeni specifici. Nessuna terapia biblica. Livello precedentemente descritto: Etnobotanica + in vitro/in vivo preclinici + un trial pilota umano (30 partecipanti, doppio cieco, placebo con miglioramento simile): evidenza clinica debole/insufficiente per terapia consolidata. Il trial pilota #2343 sul distillato nasale comprende 30 pazienti, con miglioramento simile nel placebo: il codice descrive l'esistenza di ricerca clinica, non efficacia specifica dimostrata. Lo studio #2344 riporta esiti preclinici deboli o non significativi. I dati allergologici #8373/#8375 non provano efficacia; non estendere al consumo o ad altre preparazioni."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 2357,
+        "type": "pdb_medicine",
+        "title": "Platanus orientalis — corteccia, foglie e gemme: tradizioni e limiti clinici",
+        "body_text": "Platanus orientalis: materia tradizionale, non prescrizione biblicaPlatanus orientalis L. è il grande platano delle rive del Levante; Genesi 30:37 ed Ezechiele 31:8 nominano l'ʿarmôn come albero ma non prescrivono usi terapeutici. Le foglie, la corteccia, i frutti e le gemme vengono citati da James A. Duke, Handbook of Medicinal Plants of the Bible (2008), pp.345–348, in usi popolari e studi biologici: rimedi contro diarrea, disturbi oculari, ferite o dolore sono testimonianze etnomediche, non cure validate. La sigla ++ di Duke è un indice editoriale del suo libro e non una valutazione clinica.Studi moderni e significato corretto dei risultatiDuke riferisce esperimenti su estratti delle gemme con molecole come platanoside e tiliroside e attività citotossiche in vitro. Questi risultati non dimostrano un farmaco antitumorale. Uno studio sperimentale del 2021 esamina estratti acquosi di foglie per possibili attività antinfiammatorie e antalgiche e valutazione dei rischi. Un trial pilota clinico (2023) valuta il distillato in gocce nasali per la rinite allergica in 30 pazienti, in doppio cieco, per quattro settimane; nel gruppo placebo sono stati osservati miglioramenti simili. Non si può affermare che il preparato abbia dimostrato efficacia specifica o sicurezza d'impiego generale.Esposizione allergenica, irritazione e prudenzaIl polline dei platani è causa di sensibilizzazione allergica in soggetti predisposti; i peli liberati dalle infruttescenze secche e dalle foglie giovani possono irritare occhi, pelle e vie respiratorie anche senza allergia immunologica. Non suggerire preparazioni oculari, intranasali o per uso interno di cortecce e gemme, né dosaggi sulla base di tradizioni storiche. Mancano dati adeguati di interazione farmacologica e standardizzazione. Nessuna terapia medicinale a base di platano è indicata dai passi biblici trattati.Valutazione sperimentale dell'estratto acquoso e allergeni specificiYeşilada e collaboratori (2021, Current Molecular Pharmacology 14(5), DOI 10.2174/1874467214999210111220358) riferiscono nell'abstract originale attività antinfiammatoria e antinocicettiva debole e non significativa dell'estratto acquoso di foglie, e attività antimutagena soltanto a concentrazioni molto elevate. Questi risultati preclinici non sostengono l'uso dell'infuso per il dolore articolare; non dimostrano sicurezza generale nell'uomo. Il distillato nasale studiato nel piccolo trial del 2023 è una preparazione diversa, non equiparabile all'infuso.Pazouki e collaboratori (2008, DOI 10.2500/aap.2008.29.3178) hanno studiato 19 pazienti selezionati per allergia al polline di platano orientale, tutti polisensibilizzati. Hanno riscontrato nove componenti leganti IgE, con riconoscimento più frequente di una molecola di 28 kDa e cross-reattività con altri platani; questi dati non rappresentano la prevalenza dell'allergia nella popolazione generale. La guida EAACI 2.0 (2023, DOI 10.1111/pai.13854, tabella 15) distingue Pla or 1 e Pla or 2 del platano orientale dalle omologhe Pla a 1 e Pla a 2 del platano ibrido. La sensibilizzazione IgE e l'irritazione meccanica da peli vegetali sono fenomeni differenti.",
+        "body_html_base64": "PGgyPlBsYXRhbnVzIG9yaWVudGFsaXM6IG1hdGVyaWEgdHJhZGl6aW9uYWxlLCBub24gcHJlc2NyaXppb25lIGJpYmxpY2E8L2gyPjxwPjxlbT5QbGF0YW51cyBvcmllbnRhbGlzPC9lbT4gTC4gw6ggaWwgZ3JhbmRlIHBsYXRhbm8gZGVsbGUgcml2ZSBkZWwgTGV2YW50ZTsgR2VuZXNpIDMwOjM3IGVkIEV6ZWNoaWVsZSAzMTo4IG5vbWluYW5vIGwnyr9hcm3DtG4gY29tZSBhbGJlcm8gbWEgPHN0cm9uZz5ub24gcHJlc2NyaXZvbm8gdXNpIHRlcmFwZXV0aWNpPC9zdHJvbmc+LiBMZSBmb2dsaWUsIGxhIGNvcnRlY2NpYSwgaSBmcnV0dGkgZSBsZSBnZW1tZSB2ZW5nb25vIGNpdGF0aSBkYSBKYW1lcyBBLiBEdWtlLCA8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMjAwOCksIHBwLjM0NeKAkzM0OCwgaW4gdXNpIHBvcG9sYXJpIGUgc3R1ZGkgYmlvbG9naWNpOiByaW1lZGkgY29udHJvIGRpYXJyZWEsIGRpc3R1cmJpIG9jdWxhcmksIGZlcml0ZSBvIGRvbG9yZSBzb25vIDxzdHJvbmc+dGVzdGltb25pYW56ZSBldG5vbWVkaWNoZTwvc3Ryb25nPiwgbm9uIGN1cmUgdmFsaWRhdGUuIExhIHNpZ2xhIDxzdHJvbmc+Kys8L3N0cm9uZz4gZGkgRHVrZSDDqCB1biBpbmRpY2UgZWRpdG9yaWFsZSBkZWwgc3VvIGxpYnJvIGUgbm9uIHVuYSB2YWx1dGF6aW9uZSBjbGluaWNhLjwvcD48aDI+U3R1ZGkgbW9kZXJuaSBlIHNpZ25pZmljYXRvIGNvcnJldHRvIGRlaSByaXN1bHRhdGk8L2gyPjxwPkR1a2UgcmlmZXJpc2NlIGVzcGVyaW1lbnRpIHN1IGVzdHJhdHRpIGRlbGxlIGdlbW1lIGNvbiBtb2xlY29sZSBjb21lIDxlbT5wbGF0YW5vc2lkZTwvZW0+IGUgPGVtPnRpbGlyb3NpZGU8L2VtPiBlIGF0dGl2aXTDoCBjaXRvdG9zc2ljaGUgaW4gdml0cm8uIFF1ZXN0aSByaXN1bHRhdGkgbm9uIGRpbW9zdHJhbm8gdW4gZmFybWFjbyBhbnRpdHVtb3JhbGUuIFVubyA8YSBocmVmPSJodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzMzNDMwNzU1LyI+c3R1ZGlvIHNwZXJpbWVudGFsZSBkZWwgMjAyMTwvYT4gZXNhbWluYSBlc3RyYXR0aSBhY3F1b3NpIGRpIGZvZ2xpZSBwZXIgcG9zc2liaWxpIGF0dGl2aXTDoCBhbnRpbmZpYW1tYXRvcmllIGUgYW50YWxnaWNoZSBlIHZhbHV0YXppb25lIGRlaSByaXNjaGkuIFVuIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4xMDE2L2ouaGVybWVkLjIwMjMuMTAwNzM4Ij50cmlhbCBwaWxvdGEgY2xpbmljbyAoMjAyMyk8L2E+IHZhbHV0YSBpbCBkaXN0aWxsYXRvIGluIGdvY2NlIG5hc2FsaSBwZXIgbGEgcmluaXRlIGFsbGVyZ2ljYSBpbiAzMCBwYXppZW50aSwgaW4gZG9wcGlvIGNpZWNvLCBwZXIgcXVhdHRybyBzZXR0aW1hbmU7IG5lbCBncnVwcG8gcGxhY2VibyBzb25vIHN0YXRpIG9zc2VydmF0aSBtaWdsaW9yYW1lbnRpIHNpbWlsaS4gTm9uIHNpIHB1w7IgYWZmZXJtYXJlIGNoZSBpbCBwcmVwYXJhdG8gYWJiaWEgZGltb3N0cmF0byBlZmZpY2FjaWEgc3BlY2lmaWNhIG8gc2ljdXJlenphIGQnaW1waWVnbyBnZW5lcmFsZS48L3A+PGgyPkVzcG9zaXppb25lIGFsbGVyZ2VuaWNhLCBpcnJpdGF6aW9uZSBlIHBydWRlbnphPC9oMj48cD5JbCBwb2xsaW5lIGRlaSBwbGF0YW5pIMOoIGNhdXNhIGRpIHNlbnNpYmlsaXp6YXppb25lIGFsbGVyZ2ljYSBpbiBzb2dnZXR0aSBwcmVkaXNwb3N0aTsgaSBwZWxpIGxpYmVyYXRpIGRhbGxlIGluZnJ1dHRlc2NlbnplIHNlY2NoZSBlIGRhbGxlIGZvZ2xpZSBnaW92YW5pIHBvc3Nvbm8gaXJyaXRhcmUgb2NjaGksIHBlbGxlIGUgdmllIHJlc3BpcmF0b3JpZSBhbmNoZSBzZW56YSBhbGxlcmdpYSBpbW11bm9sb2dpY2EuIE5vbiBzdWdnZXJpcmUgcHJlcGFyYXppb25pIG9jdWxhcmksIGludHJhbmFzYWxpIG8gcGVyIHVzbyBpbnRlcm5vIGRpIGNvcnRlY2NlIGUgZ2VtbWUsIG7DqSBkb3NhZ2dpIHN1bGxhIGJhc2UgZGkgdHJhZGl6aW9uaSBzdG9yaWNoZS4gTWFuY2FubyBkYXRpIGFkZWd1YXRpIGRpIGludGVyYXppb25lIGZhcm1hY29sb2dpY2EgZSBzdGFuZGFyZGl6emF6aW9uZS4gPHN0cm9uZz5OZXNzdW5hIHRlcmFwaWEgbWVkaWNpbmFsZSBhIGJhc2UgZGkgcGxhdGFubyDDqCBpbmRpY2F0YSBkYWkgcGFzc2kgYmlibGljaSB0cmF0dGF0aS48L3N0cm9uZz48L3A+PGgyPlZhbHV0YXppb25lIHNwZXJpbWVudGFsZSBkZWxsJ2VzdHJhdHRvIGFjcXVvc28gZSBhbGxlcmdlbmkgc3BlY2lmaWNpPC9oMj48cD5ZZcWfaWxhZGEgZSBjb2xsYWJvcmF0b3JpICgyMDIxLCA8ZW0+Q3VycmVudCBNb2xlY3VsYXIgUGhhcm1hY29sb2d5PC9lbT4gMTQoNSksIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4yMTc0LzE4NzQ0NjcyMTQ5OTkyMTAxMTEyMjAzNTgiPkRPSSAxMC4yMTc0LzE4NzQ0NjcyMTQ5OTkyMTAxMTEyMjAzNTg8L2E+KSByaWZlcmlzY29ubyBuZWxsJ2Fic3RyYWN0IG9yaWdpbmFsZSBhdHRpdml0w6AgYW50aW5maWFtbWF0b3JpYSBlIGFudGlub2NpY2V0dGl2YSBkZWJvbGUgZSBub24gc2lnbmlmaWNhdGl2YSBkZWxsJ2VzdHJhdHRvIGFjcXVvc28gZGkgZm9nbGllLCBlIGF0dGl2aXTDoCBhbnRpbXV0YWdlbmEgc29sdGFudG8gYSBjb25jZW50cmF6aW9uaSBtb2x0byBlbGV2YXRlLiBRdWVzdGkgcmlzdWx0YXRpIHByZWNsaW5pY2kgbm9uIHNvc3Rlbmdvbm8gbCd1c28gZGVsbCdpbmZ1c28gcGVyIGlsIGRvbG9yZSBhcnRpY29sYXJlOyBub24gZGltb3N0cmFubyBzaWN1cmV6emEgZ2VuZXJhbGUgbmVsbCd1b21vLiBJbCBkaXN0aWxsYXRvIG5hc2FsZSBzdHVkaWF0byBuZWwgcGljY29sbyB0cmlhbCBkZWwgMjAyMyDDqCB1bmEgcHJlcGFyYXppb25lIGRpdmVyc2EsIG5vbiBlcXVpcGFyYWJpbGUgYWxsJ2luZnVzby48L3A+PHA+UGF6b3VraSBlIGNvbGxhYm9yYXRvcmkgKDIwMDgsIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4yNTAwL2FhcC4yMDA4LjI5LjMxNzgiPkRPSSAxMC4yNTAwL2FhcC4yMDA4LjI5LjMxNzg8L2E+KSBoYW5ubyBzdHVkaWF0byAxOSBwYXppZW50aSBzZWxlemlvbmF0aSBwZXIgYWxsZXJnaWEgYWwgcG9sbGluZSBkaSBwbGF0YW5vIG9yaWVudGFsZSwgdHV0dGkgcG9saXNlbnNpYmlsaXp6YXRpLiBIYW5ubyByaXNjb250cmF0byBub3ZlIGNvbXBvbmVudGkgbGVnYW50aSBJZ0UsIGNvbiByaWNvbm9zY2ltZW50byBwacO5IGZyZXF1ZW50ZSBkaSB1bmEgbW9sZWNvbGEgZGkgMjgga0RhIGUgY3Jvc3MtcmVhdHRpdml0w6AgY29uIGFsdHJpIHBsYXRhbmk7IHF1ZXN0aSBkYXRpIG5vbiByYXBwcmVzZW50YW5vIGxhIHByZXZhbGVuemEgZGVsbCdhbGxlcmdpYSBuZWxsYSBwb3BvbGF6aW9uZSBnZW5lcmFsZS4gTGEgZ3VpZGEgRUFBQ0kgMi4wICgyMDIzLCA8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTExMS9wYWkuMTM4NTQiPkRPSSAxMC4xMTExL3BhaS4xMzg1NDwvYT4sIHRhYmVsbGEgMTUpIGRpc3Rpbmd1ZSBQbGEgb3IgMSBlIFBsYSBvciAyIGRlbCBwbGF0YW5vIG9yaWVudGFsZSBkYWxsZSBvbW9sb2doZSBQbGEgYSAxIGUgUGxhIGEgMiBkZWwgcGxhdGFubyBpYnJpZG8uIExhIHNlbnNpYmlsaXp6YXppb25lIElnRSBlIGwnaXJyaXRhemlvbmUgbWVjY2FuaWNhIGRhIHBlbGkgdmVnZXRhbGkgc29ubyBmZW5vbWVuaSBkaWZmZXJlbnRpLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-27 17:01:10",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/platanus-orientalis-corteccia-foglie-e-gemme-tradizioni-e-limiti-clinici/",
+        "meta": {
+          "pdb_plant_id": "2336",
+          "pdb_part": "Corteccia desquamante, foglie giovani e adulte, gemme, capolini fruttiferi, estratti fogliari; differenziare da polline e peli aerei.",
+          "pdb_tradition": "Duke 2008, Oriental Plane Tree pp345–348: repertori asiatici/Unani per varie affezioni. Nessun passo Gen30:37 Ez31:8 Sir24:14 prescrive un rimedio.",
+          "pdb_preparation_historical": "Tradizioni storiche di foglie contuse, corteccia in decotto, estratti da gemme e frutti. Nessuna preparazione domestica o dose terapeutica raccomandata per il lettore.",
+          "pdb_historical_claim": "Usi popolari per affezioni oculari, dentali, diarrea, ferite e dolori secondo Duke; una tradizione non è sperimentazione clinica.",
+          "pdb_reported_activity": "Duke: attività sperimentali e tradizioni; Yeşilada 2021: estratto acquoso fogliare con effetti antinfiammatori/antinocicettivi deboli e non significativi, antimutagenicità ad alte concentrazioni; trial pilota 2023 con miglioramenti simili al placebo.",
+          "pdb_reported_indication": "Solo indicazioni tradizionali: dolore, ferite, disturbi intestinali; trial esplorativo gocce nasali distillato per rinite allergica, NON indicazione clinica approvata.",
+          "pdb_duke_score_original": "++ (Duke 2008, intestazione Oriental Plane Tree p.345; notazione storica dell'autore, non rating di efficacia clinica)",
+          "pdb_evidence_level": "clinical",
+          "pdb_evidence_summary": "Duke pp. 345–348, repertorio storico; Yeşilada et al. 2021 DOI 10.2174/1874467214999210111220358, esiti preclinici deboli/non significativi per dolore e infiammazione; Kanannejad 2023, studio pilota con placebo, insufficiente per efficacia clinica; Pazouki 2008 (19 pazienti selezionati) e EAACI 2023 (tab.15), allergeni specifici. Nessuna terapia biblica. Livello precedentemente descritto: Etnobotanica + in vitro/in vivo preclinici + un trial pilota umano (30 partecipanti, doppio cieco, placebo con miglioramento simile): evidenza clinica debole/insufficiente per terapia consolidata. Il trial pilota #2343 sul distillato nasale comprende 30 pazienti, con miglioramento simile nel placebo: il codice descrive l'esistenza di ricerca clinica, non efficacia specifica dimostrata. Lo studio #2344 riporta esiti preclinici deboli o non significativi. I dati allergologici #8373/#8375 non provano efficacia; non estendere al consumo o ad altre preparazioni.",
+          "pdb_compounds": "Platanoside e tiliroside isolati da estratti di gemme (Duke citando Demetzos et al. 2000); allantoina, asparagina in repertorio; attività citotossiche sperimentali non equivalgono a farmaci.",
+          "pdb_side_effects": "Polline aeroallergene, con molecole Pla or 1 e Pla or 2; cross-reattività con altri platani documentata in campioni selezionati. Irritazione meccanica dei peli distinta dall'allergia; sicurezza dei preparati non standardizzati non dimostrata.",
+          "pdb_contraindications": "Ipersensibilità o allergia a Platanus/polline; evitare preparazioni locali e intranasali fai-da-te, soprattutto per soggetti con patologie oculari o respiratorie.",
+          "pdb_interactions": "Interazioni farmacologiche umane non sufficientemente caratterizzate; non sostituire farmaci con estratti o distillati vegetali non approvati.",
+          "pdb_last_science_review": "2026-11-27",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 5,
+        "items": [
+          {
+            "id": "1386",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "2357",
+            "page_start": "345",
+            "page_end": "348",
+            "locator": "Duke Oriental Plane Tree 2008 pp345–348",
+            "claim_summary": "Tradizioni per corteccia/foglie/gemme e ricerche in vitro, molecole platanoside e tiliroside; ++ non misura efficacia clinica.",
+            "checked_at": "2026-11-21 15:10:45"
+          },
+          {
+            "id": "1387",
+            "source_id": "2343",
+            "object_type": "pdb_medicine",
+            "object_id": "2357",
+            "page_start": "",
+            "page_end": "",
+            "locator": "DOI10.1016/j.hermed.2023.100738",
+            "claim_summary": "Pilot 2023 distillato in gocce nasali contro rinite allergica, 30 pazienti, 4 settimane, placebo con miglioramento simile; non provata terapia consolidata.",
+            "checked_at": "2026-11-21 15:10:47"
+          },
+          {
+            "id": "1388",
+            "source_id": "2344",
+            "object_type": "pdb_medicine",
+            "object_id": "2357",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract, PMID 33430755; DOI 10.2174/1874467214999210111220358",
+            "claim_summary": "Estratto acquoso fogliare: attività antinfiammatoria e antinocicettiva debole e non significativa, antimutagena solo ad alte concentrazioni; nessuna efficacia clinica dimostrata.",
+            "checked_at": "2026-11-27 18:23:40"
+          },
+          {
+            "id": "6174",
+            "source_id": "8373",
+            "object_type": "pdb_medicine",
+            "object_id": "2357",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract, PMID 19173789",
+            "claim_summary": "19 pazienti selezionati, nove componenti leganti IgE e cross-reattività con altri platani; nessuna stima di prevalenza generale.",
+            "checked_at": "2026-11-27 18:01:13"
+          },
+          {
+            "id": "6175",
+            "source_id": "8375",
+            "object_type": "pdb_medicine",
+            "object_id": "2357",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Capitolo B01, tabella 15",
+            "claim_summary": "Distinzione Pla or 1/Pla or 2 di P. orientalis da omologhi Pla a dell'ibrido; nomenclatura molecolare specifica.",
+            "checked_at": "2026-11-27 18:01:14"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 2620,
+      "patch": {
+        "pdb_evidence_level": "laboratory",
+        "pdb_evidence_summary": "Evidenza sperimentale specifica per le foglie determinate come R. palaestinus. Le indicazioni di altre specie raccolte da Duke non sono trasferibili. Efficacia e sicurezza cliniche non accertate. Livello precedentemente descritto: non dimostrato per taxon specifico Il saggio #8673 su foglie attribuite a R. palaestinus, voucher BERC-BX-C-0150 dichiarato, documenta attività in vitro su larve di nematodi, non efficacia veterinaria o umana. Discordanza abstract/metodi e voucher non riesaminato; riserva Baytop–Sütlüpınar 1977 mantenuta. Non trasferire dati di R. oleoides o delle droghe lassative di frangola e cascara."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 2620,
+        "type": "pdb_medicine",
+        "title": "Ramno palestinese — Rhamnus lycioides subsp. graeca: usi storici e limiti terapeutici",
+        "body_text": "Identità del taxon e principio di non-trasferibilità\nIl ramno palestinese è Rhamnus lycioides subsp. graeca (Boiss. &amp; Reut.) Tutin, già Rhamnus palaestina Boiss., non Rhamnus cathartica, Rhamnus purshiana (cascara) né altre specie del genere. La denominazione botanica segue Kew POWO.\nIl ricorso al ramno nella tradizione medica\nAlla p. 373 del Duke's Handbook of Medicinal Plants of the Bible (PDF p. 399), il capitolo «Palestine Buckthorn» parte da Ecclesiaste 10:8 nella traduzione KJV, che menziona una siepe. Duke precisa che versioni inglesi diverse parlano di un muro. L'ebraico גָּדֵר (gāḏēr, H1447) indica una recinzione o parete e non identifica una specie botanica. La tradizionale associazione tra siepe spinosa e ramno è quindi una congettura, non una prova medica biblica.\nLe due liste riportate da Duke sono esplicitamente denominate «ACTIVITIES (OTHER RHAMNUS)» e «INDICATIONS (OTHER RHAMNUS)», ovvero attività e indicazioni riferite ad altre specie del genere. Comprendono voci di repertorio riguardanti attività lassative, purgative, antinfettive e altre, ma non costituiscono test clinici né evidenza di efficacia terapeutica per il taxon palestinese. Non si possono trasferire dalla cascara o da altri ramni a questa sottospecie né uso, dose, composizione chimica o sicurezza.\nStoria dell'utilizzo e distinzione da un rimedio\nL'utilizzo come siepe e barriera di protezione dei coltivi è documentato come funzione di arbusti spinosi nel Levante e discusso da Duke, Moldenke, Post e Tristram. Si tratta di un impiego materiale/agricolo: una siepe non è una prova che rami, frutti, foglie o corteccia di R. lycioides subsp. graeca fossero prescritti nella medicina biblica. L'associazione ai «rovi» e alle «spine» della Scrittura non prova neppure che la sottospecie fosse la pianta di uno specifico versetto.\nEvidenza sperimentale e sicurezza\nPer questa sottospecie non sono documentati studi clinici controllati, dosaggi terapeutici sicuri, interazioni farmacologiche quantificate o indicazioni approvate. Il fatto che il genere Rhamnus comprenda specie ricche di differenti metaboliti non consente inferenze sicure sulla composizione della popolazione palestinese. Non raccomandiamo raccolta, consumo di frutti o radici, decotti, estratti né automedicazione. Bambini, gravidanza, allattamento e persone in terapia farmacologica non devono essere esposti a rimedi non caratterizzati.\nConclusione sul grado di prova\nUso agricolo tradizionale come barriera vegetale: plausibile e documentato nel confronto storico. Uso medicinale biblico specifico o efficacia clinica per questa sottospecie: non dimostrati. Per ulteriori dettagli botanici e filologici consultare la scheda botanica del ramno palestinese.\nUn saggio su foglie di ramno palestineseJamous e colleghi (2017, tab. 1) hanno esaminato foglie attribuite a Rhamnus palaestinus, con campione di riferimento BERC-BX-C-0150. Nel saggio su larve di nematodi dei ruminanti riportano un’inibizione della perdita della guaina dell’89% a 60 minuti e un’IC₅₀ di 0,22 mg/mL. È una misura di laboratorio su una miscela di specie parassite. Da questo esperimento non si ricava un’indicazione terapeutica per animali o persone.\nBibliografia\nJames A. Duke (2008), Duke's Handbook of Medicinal Plants of the Bible, p. 373, PDF p. 399, «Palestine Buckthorn» e liste «OTHER RHAMNUS».Moldenke &amp; Moldenke (1952), Plants of the Bible, pp. 202–203: siepi e alternative botaniche.G.E. Post (1896), Flora of Syria, Palestine and Sinai, Rhamneae, PDF 211–212.H.B. Tristram (1867), Natural History of the Bible, pp. 424, 428: uso impreciso dei nomi storici Rhamnus e Lycium.Kew POWO, nome accettato; Dafni &amp; Böck (2019), DOI 10.1186/s13002-019-0338-8, metodo di lettura critica delle identificazioni bibliche, non studio clinico del ramno.\n\nFitochimica: delimitazione tassonomica e limiti documentariSecondo Kew POWO, Rhamnus oleoides subsp. graeca è sinonimo del taxon qui trattato, mentre R. lycioides subsp. oleoides è ricondotto a R. oleoides L. Lo studio di Benamar et al. (2019, DOI) riguarda quest'ultimo nome e riferisce diverse classi di metaboliti fogliari, tra cui antrachinoni, e saggi in vitro. Non certifica la composizione o la sicurezza della sottospecie graeca. L'abstract e i metadati sono consultabili nel repository Sapienza; integrale riservato.Un lavoro del 1977 sui derivati antracenici della corteccia sotto il sinonimo R. oleoides subsp. graecus è censito in Istanbul Universitesi Eczacilik Fakultesi Mecmuasi 13(1):1–6. Un registro accademico dell'Università di Istanbul documenta la tesi di Nurhayat Sütlüpınar del 1976 sullo stesso tema, sotto la supervisione di Turhan Baytop. Il repertorio dell'articolo e bibliografie successive non concordano completamente sull'attribuzione autoriale; l'originale non è stato reperito. Non si certificano singole identificazioni chimiche, concentrazioni o rischi quantitativi sulla sola base di tali riferimenti.Sicurezza e distinzione dalle droghe lassativeLa monografia EMA/HMPC/726261/2016 (2019, documento ufficiale) riguarda la corteccia di frangola e preparazioni medicinali definite, con limitazioni temporali, controindicazioni gastrointestinali e precauzioni per squilibri elettrolitici e interazioni. Non riguarda il ramno palestinese. Il parere EFSA del 2018 (DOI) esamina i derivati idrossiantracenici negli alimenti ed evidenzia preoccupazioni genotossiche e cancerogene con incertezze e possibili eccezioni specifiche. Non dimostra cancerogenicità clinica del taxon qui trattato e non costituisce una soglia di sicurezza. Non si trasferiscono al ramno palestinese indicazioni, dosi o sicurezza della frangola o della cascara.Jamous et al. (2017, DOI, tabella 1, p. 3) riportano attività in vitro di estratti fogliari attribuiti a R. palaestinus su larve di nematodi di ruminanti (voucher dichiarato BERC-BX-C-0150). L'articolo presenta una discordanza fra abstract e metodi sulla concentrazione del saggio LEIA; il risultato non è prova di efficacia veterinaria o umana e non autorizza dosaggi o uso domestico. Il voucher non è stato esaminato indipendentemente.",
+        "body_html_base64": "PHNlY3Rpb24gY2xhc3M9ImF0bGFudGUtbWVkaWNpbmEiIGFyaWEtbGFiZWw9IlJoYW1udXMgbHljaW9pZGVzIHN1YnNwLiBncmFlY2EsIHRyYWRpemlvbmkgZSBsaW1pdGkgZGVsbGUgZXZpZGVuemUiPgo8aDI+SWRlbnRpdMOgIGRlbCB0YXhvbiBlIHByaW5jaXBpbyBkaSBub24tdHJhc2ZlcmliaWxpdMOgPC9oMj4KPHA+SWwgPHN0cm9uZz5yYW1ubyBwYWxlc3RpbmVzZTwvc3Ryb25nPiDDqCA8ZW0+UmhhbW51cyBseWNpb2lkZXM8L2VtPiBzdWJzcC4gPGVtPmdyYWVjYTwvZW0+IChCb2lzcy4gJmFtcDsgUmV1dC4pIFR1dGluLCBnacOgIDxlbT5SaGFtbnVzIHBhbGFlc3RpbmE8L2VtPiBCb2lzcy4sIG5vbiA8ZW0+UmhhbW51cyBjYXRoYXJ0aWNhPC9lbT4sIDxlbT5SaGFtbnVzIHB1cnNoaWFuYTwvZW0+IChjYXNjYXJhKSBuw6kgYWx0cmUgc3BlY2llIGRlbCBnZW5lcmUuIExhIGRlbm9taW5hemlvbmUgYm90YW5pY2Egc2VndWUgPGEgaHJlZj0iaHR0cHM6Ly9wb3dvLnNjaWVuY2Uua2V3Lm9yZy90YXhvbi91cm46bHNpZDppcG5pLm9yZzpuYW1lczo2MDQ1MzUzNS0yIj5LZXcgUE9XTzwvYT4uPC9wPgo8aDI+SWwgcmljb3JzbyBhbCByYW1ubyBuZWxsYSB0cmFkaXppb25lIG1lZGljYTwvaDI+CjxwPkFsbGEgcC4gPHN0cm9uZz4zNzM8L3N0cm9uZz4gZGVsIDxlbT5EdWtlJ3MgSGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoUERGIHAuIDM5OSksIGlsIGNhcGl0b2xvIMKrUGFsZXN0aW5lIEJ1Y2t0aG9ybsK7IHBhcnRlIGRhIDxzdHJvbmc+RWNjbGVzaWFzdGUgMTA6ODwvc3Ryb25nPiBuZWxsYSB0cmFkdXppb25lIEtKViwgY2hlIG1lbnppb25hIHVuYSBzaWVwZS4gRHVrZSBwcmVjaXNhIGNoZSB2ZXJzaW9uaSBpbmdsZXNpIGRpdmVyc2UgcGFybGFubyBkaSB1biA8ZW0+bXVybzwvZW0+LiBMJ2VicmFpY28g15LWuNa815PWtdeoICg8ZW0+Z8SB4biPxJNyPC9lbT4sIEgxNDQ3KSBpbmRpY2EgdW5hIHJlY2luemlvbmUgbyBwYXJldGUgZSBub24gaWRlbnRpZmljYSB1bmEgc3BlY2llIGJvdGFuaWNhLiBMYSB0cmFkaXppb25hbGUgYXNzb2NpYXppb25lIHRyYSBzaWVwZSBzcGlub3NhIGUgcmFtbm8gw6ggcXVpbmRpIHVuYSBjb25nZXR0dXJhLCBub24gdW5hIHByb3ZhIG1lZGljYSBiaWJsaWNhLjwvcD4KPHA+TGUgZHVlIGxpc3RlIHJpcG9ydGF0ZSBkYSBEdWtlIHNvbm8gZXNwbGljaXRhbWVudGUgZGVub21pbmF0ZSA8c3Ryb25nPsKrQUNUSVZJVElFUyAoT1RIRVIgUkhBTU5VUynCuzwvc3Ryb25nPiBlIDxzdHJvbmc+wqtJTkRJQ0FUSU9OUyAoT1RIRVIgUkhBTU5VUynCuzwvc3Ryb25nPiwgb3Z2ZXJvIGF0dGl2aXTDoCBlIGluZGljYXppb25pIHJpZmVyaXRlIGFkIDxzdHJvbmc+YWx0cmUgc3BlY2llIGRlbCBnZW5lcmU8L3N0cm9uZz4uIENvbXByZW5kb25vIHZvY2kgZGkgcmVwZXJ0b3JpbyByaWd1YXJkYW50aSBhdHRpdml0w6AgbGFzc2F0aXZlLCBwdXJnYXRpdmUsIGFudGluZmV0dGl2ZSBlIGFsdHJlLCBtYSA8c3Ryb25nPm5vbiBjb3N0aXR1aXNjb25vIHRlc3QgY2xpbmljaSBuw6kgZXZpZGVuemEgZGkgZWZmaWNhY2lhIHRlcmFwZXV0aWNhIHBlciBpbCB0YXhvbiBwYWxlc3RpbmVzZTwvc3Ryb25nPi4gTm9uIHNpIHBvc3Nvbm8gdHJhc2ZlcmlyZSBkYWxsYSBjYXNjYXJhIG8gZGEgYWx0cmkgcmFtbmkgYSBxdWVzdGEgc290dG9zcGVjaWUgbsOpIHVzbywgZG9zZSwgY29tcG9zaXppb25lIGNoaW1pY2EgbyBzaWN1cmV6emEuPC9wPgo8aDI+U3RvcmlhIGRlbGwndXRpbGl6em8gZSBkaXN0aW56aW9uZSBkYSB1biByaW1lZGlvPC9oMj4KPHA+TCd1dGlsaXp6byBjb21lIDxzdHJvbmc+c2llcGUgZSBiYXJyaWVyYSBkaSBwcm90ZXppb25lIGRlaSBjb2x0aXZpPC9zdHJvbmc+IMOoIGRvY3VtZW50YXRvIGNvbWUgZnVuemlvbmUgZGkgYXJidXN0aSBzcGlub3NpIG5lbCBMZXZhbnRlIGUgZGlzY3Vzc28gZGEgRHVrZSwgTW9sZGVua2UsIFBvc3QgZSBUcmlzdHJhbS4gU2kgdHJhdHRhIGRpIHVuIGltcGllZ28gbWF0ZXJpYWxlL2Fncmljb2xvOiB1bmEgc2llcGUgbm9uIMOoIHVuYSBwcm92YSBjaGUgcmFtaSwgZnJ1dHRpLCBmb2dsaWUgbyBjb3J0ZWNjaWEgZGkgPGVtPlIuIGx5Y2lvaWRlczwvZW0+IHN1YnNwLiA8ZW0+Z3JhZWNhPC9lbT4gZm9zc2VybyBwcmVzY3JpdHRpIG5lbGxhIG1lZGljaW5hIGJpYmxpY2EuIEwnYXNzb2NpYXppb25lIGFpIMKrcm92acK7IGUgYWxsZSDCq3NwaW5lwrsgZGVsbGEgU2NyaXR0dXJhIG5vbiBwcm92YSBuZXBwdXJlIGNoZSBsYSBzb3R0b3NwZWNpZSBmb3NzZSBsYSBwaWFudGEgZGkgdW5vIHNwZWNpZmljbyB2ZXJzZXR0by48L3A+CjxoMj5FdmlkZW56YSBzcGVyaW1lbnRhbGUgZSBzaWN1cmV6emE8L2gyPgo8cD5QZXIgcXVlc3RhIHNvdHRvc3BlY2llIDxzdHJvbmc+bm9uIHNvbm8gZG9jdW1lbnRhdGkgc3R1ZGkgY2xpbmljaSBjb250cm9sbGF0aTwvc3Ryb25nPiwgZG9zYWdnaSB0ZXJhcGV1dGljaSBzaWN1cmksIGludGVyYXppb25pIGZhcm1hY29sb2dpY2hlIHF1YW50aWZpY2F0ZSBvIGluZGljYXppb25pIGFwcHJvdmF0ZS4gSWwgZmF0dG8gY2hlIGlsIGdlbmVyZSA8ZW0+UmhhbW51czwvZW0+IGNvbXByZW5kYSBzcGVjaWUgcmljY2hlIGRpIGRpZmZlcmVudGkgbWV0YWJvbGl0aSBub24gY29uc2VudGUgaW5mZXJlbnplIHNpY3VyZSBzdWxsYSBjb21wb3NpemlvbmUgZGVsbGEgcG9wb2xhemlvbmUgcGFsZXN0aW5lc2UuIE5vbiByYWNjb21hbmRpYW1vIHJhY2NvbHRhLCBjb25zdW1vIGRpIGZydXR0aSBvIHJhZGljaSwgZGVjb3R0aSwgZXN0cmF0dGkgbsOpIGF1dG9tZWRpY2F6aW9uZS4gQmFtYmluaSwgZ3JhdmlkYW56YSwgYWxsYXR0YW1lbnRvIGUgcGVyc29uZSBpbiB0ZXJhcGlhIGZhcm1hY29sb2dpY2Egbm9uIGRldm9ubyBlc3NlcmUgZXNwb3N0aSBhIHJpbWVkaSBub24gY2FyYXR0ZXJpenphdGkuPC9wPgo8aDI+Q29uY2x1c2lvbmUgc3VsIGdyYWRvIGRpIHByb3ZhPC9oMj4KPHA+PHN0cm9uZz5Vc28gYWdyaWNvbG8gdHJhZGl6aW9uYWxlIGNvbWUgYmFycmllcmEgdmVnZXRhbGU6IHBsYXVzaWJpbGUgZSBkb2N1bWVudGF0byBuZWwgY29uZnJvbnRvIHN0b3JpY28uPC9zdHJvbmc+IDxzdHJvbmc+VXNvIG1lZGljaW5hbGUgYmlibGljbyBzcGVjaWZpY28gbyBlZmZpY2FjaWEgY2xpbmljYSBwZXIgcXVlc3RhIHNvdHRvc3BlY2llOiBub24gZGltb3N0cmF0aS48L3N0cm9uZz4gUGVyIHVsdGVyaW9yaSBkZXR0YWdsaSBib3RhbmljaSBlIGZpbG9sb2dpY2kgY29uc3VsdGFyZSBsYSA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL3BpYW50ZS9yYW1uby1wYWxlc3RpbmVzZS1yaGFtbnVzLWx5Y2lvaWRlcy1ncmFlY2EtYmliYmlhLyI+c2NoZWRhIGJvdGFuaWNhIGRlbCByYW1ubyBwYWxlc3RpbmVzZTwvYT4uPC9wPgo8aDI+VW4gc2FnZ2lvIHN1IGZvZ2xpZSBkaSByYW1ubyBwYWxlc3RpbmVzZTwvaDI+PHA+SmFtb3VzIGUgY29sbGVnaGkgKDIwMTcsIHRhYi4gMSkgaGFubm8gZXNhbWluYXRvIGZvZ2xpZSBhdHRyaWJ1aXRlIGEgPGk+UmhhbW51cyBwYWxhZXN0aW51czwvaT4sIGNvbiBjYW1waW9uZSBkaSByaWZlcmltZW50byBCRVJDLUJYLUMtMDE1MC4gTmVsIHNhZ2dpbyBzdSBsYXJ2ZSBkaSBuZW1hdG9kaSBkZWkgcnVtaW5hbnRpIHJpcG9ydGFubyB1buKAmWluaWJpemlvbmUgZGVsbGEgcGVyZGl0YSBkZWxsYSBndWFpbmEgZGVsbOKAmTg5JSBhIDYwIG1pbnV0aSBlIHVu4oCZSUPigoXigoAgZGkgMCwyMiBtZy9tTC4gw4ggdW5hIG1pc3VyYSBkaSBsYWJvcmF0b3JpbyBzdSB1bmEgbWlzY2VsYSBkaSBzcGVjaWUgcGFyYXNzaXRlLiBEYSBxdWVzdG8gZXNwZXJpbWVudG8gbm9uIHNpIHJpY2F2YSB1buKAmWluZGljYXppb25lIHRlcmFwZXV0aWNhIHBlciBhbmltYWxpIG8gcGVyc29uZS48L3A+CjxoMj5CaWJsaW9ncmFmaWE8L2gyPgo8dWw+PGxpPkphbWVzIEEuIER1a2UgKDIwMDgpLCA8ZW0+RHVrZSdzIEhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4sIHAuIDM3MywgUERGIHAuIDM5OSwgwqtQYWxlc3RpbmUgQnVja3Rob3JuwrsgZSBsaXN0ZSDCq09USEVSIFJIQU1OVVPCuy48L2xpPjxsaT5Nb2xkZW5rZSAmYW1wOyBNb2xkZW5rZSAoMTk1MiksIDxlbT5QbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4sIHBwLiAyMDLigJMyMDM6IHNpZXBpIGUgYWx0ZXJuYXRpdmUgYm90YW5pY2hlLjwvbGk+PGxpPkcuRS4gUG9zdCAoMTg5NiksIDxlbT5GbG9yYSBvZiBTeXJpYSwgUGFsZXN0aW5lIGFuZCBTaW5haTwvZW0+LCBSaGFtbmVhZSwgUERGIDIxMeKAkzIxMi48L2xpPjxsaT5ILkIuIFRyaXN0cmFtICgxODY3KSwgPGVtPk5hdHVyYWwgSGlzdG9yeSBvZiB0aGUgQmlibGU8L2VtPiwgcHAuIDQyNCwgNDI4OiB1c28gaW1wcmVjaXNvIGRlaSBub21pIHN0b3JpY2kgPGVtPlJoYW1udXM8L2VtPiBlIDxlbT5MeWNpdW08L2VtPi48L2xpPjxsaT48YSBocmVmPSJodHRwczovL3Bvd28uc2NpZW5jZS5rZXcub3JnL3RheG9uL3Vybjpsc2lkOmlwbmkub3JnOm5hbWVzOjYwNDUzNTM1LTIiPktldyBQT1dPPC9hPiwgbm9tZSBhY2NldHRhdG87IERhZm5pICZhbXA7IELDtmNrICgyMDE5KSwgRE9JIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4xMTg2L3MxMzAwMi0wMTktMDMzOC04Ij4xMC4xMTg2L3MxMzAwMi0wMTktMDMzOC04PC9hPiwgbWV0b2RvIGRpIGxldHR1cmEgY3JpdGljYSBkZWxsZSBpZGVudGlmaWNhemlvbmkgYmlibGljaGUsIG5vbiBzdHVkaW8gY2xpbmljbyBkZWwgcmFtbm8uPC9saT48L3VsPgo8L3NlY3Rpb24+CjxoMj5GaXRvY2hpbWljYTogZGVsaW1pdGF6aW9uZSB0YXNzb25vbWljYSBlIGxpbWl0aSBkb2N1bWVudGFyaTwvaDI+PHA+U2Vjb25kbyA8YSBocmVmPSJodHRwczovL3Bvd28uc2NpZW5jZS5rZXcub3JnL3RheG9uL3Vybjpsc2lkOmlwbmkub3JnOm5hbWVzOjYwNDUzNTM1LTIiPktldyBQT1dPPC9hPiwgPGVtPlJoYW1udXMgb2xlb2lkZXM8L2VtPiBzdWJzcC4gPGVtPmdyYWVjYTwvZW0+IMOoIHNpbm9uaW1vIGRlbCB0YXhvbiBxdWkgdHJhdHRhdG8sIG1lbnRyZSA8ZW0+Ui4gbHljaW9pZGVzPC9lbT4gc3Vic3AuIDxlbT5vbGVvaWRlczwvZW0+IMOoIHJpY29uZG90dG8gYSA8ZW0+Ui4gb2xlb2lkZXM8L2VtPiBMLiBMbyBzdHVkaW8gZGkgQmVuYW1hciBldCBhbC4gKDIwMTksIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4xMDgwLzE0Nzg2NDE5LjIwMTcuMTQyMjE4MiI+RE9JPC9hPikgcmlndWFyZGEgcXVlc3QndWx0aW1vIG5vbWUgZSByaWZlcmlzY2UgZGl2ZXJzZSBjbGFzc2kgZGkgbWV0YWJvbGl0aSBmb2dsaWFyaSwgdHJhIGN1aSBhbnRyYWNoaW5vbmksIGUgc2FnZ2kgaW4gdml0cm8uIE5vbiBjZXJ0aWZpY2EgbGEgY29tcG9zaXppb25lIG8gbGEgc2ljdXJlenphIGRlbGxhIHNvdHRvc3BlY2llIDxlbT5ncmFlY2E8L2VtPi4gTCdhYnN0cmFjdCBlIGkgbWV0YWRhdGkgc29ubyBjb25zdWx0YWJpbGkgbmVsIHJlcG9zaXRvcnkgU2FwaWVuemE7IGludGVncmFsZSByaXNlcnZhdG8uPC9wPjxwPlVuIGxhdm9ybyBkZWwgMTk3NyBzdWkgZGVyaXZhdGkgYW50cmFjZW5pY2kgZGVsbGEgY29ydGVjY2lhIHNvdHRvIGlsIHNpbm9uaW1vIDxlbT5SLiBvbGVvaWRlczwvZW0+IHN1YnNwLiA8ZW0+Z3JhZWN1czwvZW0+IMOoIGNlbnNpdG8gaW4gPGVtPklzdGFuYnVsIFVuaXZlcnNpdGVzaSBFY3phY2lsaWsgRmFrdWx0ZXNpIE1lY211YXNpPC9lbT4gMTMoMSk6MeKAkzYuIFVuIDxhIGhyZWY9Imh0dHBzOi8vY2RuLmlzdGFuYnVsLmVkdS50ci9maWxlLzFDRDU4REY5MEEvM0MwRTIxN0I3QzU4NDExNkJENjlDNkFGRDIzN0I1OUI/ZG9pPSUyQyI+cmVnaXN0cm8gYWNjYWRlbWljbyBkZWxsJ1VuaXZlcnNpdMOgIGRpIElzdGFuYnVsPC9hPiBkb2N1bWVudGEgbGEgdGVzaSBkaSBOdXJoYXlhdCBTw7x0bMO8cMSxbmFyIGRlbCAxOTc2IHN1bGxvIHN0ZXNzbyB0ZW1hLCBzb3R0byBsYSBzdXBlcnZpc2lvbmUgZGkgVHVyaGFuIEJheXRvcC4gSWwgcmVwZXJ0b3JpbyBkZWxsJ2FydGljb2xvIGUgYmlibGlvZ3JhZmllIHN1Y2Nlc3NpdmUgbm9uIGNvbmNvcmRhbm8gY29tcGxldGFtZW50ZSBzdWxsJ2F0dHJpYnV6aW9uZSBhdXRvcmlhbGU7IGwnb3JpZ2luYWxlIG5vbiDDqCBzdGF0byByZXBlcml0by4gTm9uIHNpIGNlcnRpZmljYW5vIHNpbmdvbGUgaWRlbnRpZmljYXppb25pIGNoaW1pY2hlLCBjb25jZW50cmF6aW9uaSBvIHJpc2NoaSBxdWFudGl0YXRpdmkgc3VsbGEgc29sYSBiYXNlIGRpIHRhbGkgcmlmZXJpbWVudGkuPC9wPjxoMj5TaWN1cmV6emEgZSBkaXN0aW56aW9uZSBkYWxsZSBkcm9naGUgbGFzc2F0aXZlPC9oMj48cD5MYSBtb25vZ3JhZmlhIEVNQS9ITVBDLzcyNjI2MS8yMDE2ICgyMDE5LCA8YSBocmVmPSJodHRwczovL3d3dy5lbWEuZXVyb3BhLmV1L2VuL2RvY3VtZW50cy9oZXJiYWwtbW9ub2dyYXBoL2V1cm9wZWFuLXVuaW9uLWhlcmJhbC1tb25vZ3JhcGgtcmhhbW51cy1mcmFuZ3VsYS1sLWNvcnRleC1yZXZpc2lvbi0xX2VuLnBkZiI+ZG9jdW1lbnRvIHVmZmljaWFsZTwvYT4pIHJpZ3VhcmRhIGxhIGNvcnRlY2NpYSBkaSBmcmFuZ29sYSBlIHByZXBhcmF6aW9uaSBtZWRpY2luYWxpIGRlZmluaXRlLCBjb24gbGltaXRhemlvbmkgdGVtcG9yYWxpLCBjb250cm9pbmRpY2F6aW9uaSBnYXN0cm9pbnRlc3RpbmFsaSBlIHByZWNhdXppb25pIHBlciBzcXVpbGlicmkgZWxldHRyb2xpdGljaSBlIGludGVyYXppb25pLiBOb24gcmlndWFyZGEgaWwgcmFtbm8gcGFsZXN0aW5lc2UuIElsIHBhcmVyZSBFRlNBIGRlbCAyMDE4ICg8YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMjkwMy9qLmVmc2EuMjAxOC41MDkwIj5ET0k8L2E+KSBlc2FtaW5hIGkgZGVyaXZhdGkgaWRyb3NzaWFudHJhY2VuaWNpIG5lZ2xpIGFsaW1lbnRpIGVkIGV2aWRlbnppYSBwcmVvY2N1cGF6aW9uaSBnZW5vdG9zc2ljaGUgZSBjYW5jZXJvZ2VuZSBjb24gaW5jZXJ0ZXp6ZSBlIHBvc3NpYmlsaSBlY2Nlemlvbmkgc3BlY2lmaWNoZS4gTm9uIGRpbW9zdHJhIGNhbmNlcm9nZW5pY2l0w6AgY2xpbmljYSBkZWwgdGF4b24gcXVpIHRyYXR0YXRvIGUgbm9uIGNvc3RpdHVpc2NlIHVuYSBzb2dsaWEgZGkgc2ljdXJlenphLiBOb24gc2kgdHJhc2ZlcmlzY29ubyBhbCByYW1ubyBwYWxlc3RpbmVzZSBpbmRpY2F6aW9uaSwgZG9zaSBvIHNpY3VyZXp6YSBkZWxsYSBmcmFuZ29sYSBvIGRlbGxhIGNhc2NhcmEuPC9wPjxwPkphbW91cyBldCBhbC4gKDIwMTcsIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4xMTg2L3MxMjkxNy0wMTctMTIzNy03Ij5ET0k8L2E+LCB0YWJlbGxhIDEsIHAuIDMpIHJpcG9ydGFubyBhdHRpdml0w6AgaW4gdml0cm8gZGkgZXN0cmF0dGkgZm9nbGlhcmkgYXR0cmlidWl0aSBhIDxlbT5SLiBwYWxhZXN0aW51czwvZW0+IHN1IGxhcnZlIGRpIG5lbWF0b2RpIGRpIHJ1bWluYW50aSAodm91Y2hlciBkaWNoaWFyYXRvIEJFUkMtQlgtQy0wMTUwKS4gTCdhcnRpY29sbyBwcmVzZW50YSB1bmEgZGlzY29yZGFuemEgZnJhIGFic3RyYWN0IGUgbWV0b2RpIHN1bGxhIGNvbmNlbnRyYXppb25lIGRlbCBzYWdnaW8gTEVJQTsgaWwgcmlzdWx0YXRvIG5vbiDDqCBwcm92YSBkaSBlZmZpY2FjaWEgdmV0ZXJpbmFyaWEgbyB1bWFuYSBlIG5vbiBhdXRvcml6emEgZG9zYWdnaSBvIHVzbyBkb21lc3RpY28uIElsIHZvdWNoZXIgbm9uIMOoIHN0YXRvIGVzYW1pbmF0byBpbmRpcGVuZGVudGVtZW50ZS48L3A+",
+        "excerpt_text": "Le attività medicinali riportate da Duke p.373 provengono da ALTRE specie di Rhamnus: non sono prove terapeutiche del ramno palestinese. Siepi tradizionali, interpretazioni bibliche e sicurezza.",
+        "status": "publish",
+        "modified_gmt": "2026-11-30 09:03:27",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/ramno-palestinese-rhamnus-lycioides-graeca-usi-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "2619",
+          "pdb_part": "Foglie studiate in laboratorio. Nessuna parte è indicata come rimedio specifico dal testo biblico.",
+          "pdb_tradition": "Barriere vegetali e siepi spinose presso gli orti e campi nel Levante; non prova dell'identificazione di Eccl10:8.",
+          "pdb_preparation_historical": "Nessuna ricetta o preparazione terapeutica specifica dimostrata.",
+          "pdb_historical_claim": "Duke2008 p373 raccoglie tradizioni su altri Rhamnus; NO prove specifiche su R.lycioides subsp.graeca.",
+          "pdb_reported_activity": "Inibizione della perdita della guaina larvale in un saggio veterinario in vitro.",
+          "pdb_reported_indication": "Nessuna indicazione clinica per Rhamnus lycioides subsp graeca stabilita dalle fonti citate.",
+          "pdb_duke_score_original": "+ (classificazione storica della voce 'Palestine Buckthorn' nel sommario Duke; non punteggio clinico).",
+          "pdb_evidence_level": "laboratory",
+          "pdb_evidence_summary": "Evidenza sperimentale specifica per le foglie determinate come R. palaestinus. Le indicazioni di altre specie raccolte da Duke non sono trasferibili. Efficacia e sicurezza cliniche non accertate. Livello precedentemente descritto: non dimostrato per taxon specifico Il saggio #8673 su foglie attribuite a R. palaestinus, voucher BERC-BX-C-0150 dichiarato, documenta attività in vitro su larve di nematodi, non efficacia veterinaria o umana. Discordanza abstract/metodi e voucher non riesaminato; riserva Baytop–Sütlüpınar 1977 mantenuta. Non trasferire dati di R. oleoides o delle droghe lassative di frangola e cascara.",
+          "pdb_compounds": "Jamous et al., tabella 1: fenoli totali 126,85 e tannini 86,6 mg equivalenti di acido gallico per grammo per il campione di foglie BERC-BX-C-0150. Si tratta di stime aggregate.",
+          "pdb_side_effects": "Sicurezza specifica non stabilita. Evitare ingestione ed estratti.",
+          "pdb_contraindications": "Non usare a scopo terapeutico; non sono disponibili dosi sicure certificate.",
+          "pdb_interactions": "Interazioni e farmacocinetica specifiche non accertate; evitare autotrattamenti.",
+          "pdb_last_science_review": "2026-11-27",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 9,
+        "items": [
+          {
+            "id": "1719",
+            "source_id": "2621",
+            "object_type": "pdb_medicine",
+            "object_id": "2620",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO accepted Rhamnus lycioides subsp graeca",
+            "claim_summary": "Il nome accettato permette di circoscrivere la specie cui attribuire gli studi medicinali.",
+            "checked_at": "2026-11-28 08:32:45"
+          },
+          {
+            "id": "1720",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "2620",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Duke 2008 p373 headings ACTIVITIES (OTHER RHAMNUS), INDICATIONS (OTHER RHAMNUS)",
+            "claim_summary": "Duke riferisce le indicazioni ad altri ramni. La voce non documenta una sperimentazione clinica sulla sottospecie graeca.",
+            "checked_at": "2026-11-28 08:32:45"
+          },
+          {
+            "id": "1721",
+            "source_id": "135",
+            "object_type": "pdb_medicine",
+            "object_id": "2620",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Moldenke 1952 pp202–203",
+            "claim_summary": "Gli autori discutono l’uso di arbusti spinosi nelle recinzioni antiche.",
+            "checked_at": "2026-11-28 08:32:45"
+          },
+          {
+            "id": "1722",
+            "source_id": "2623",
+            "object_type": "pdb_medicine",
+            "object_id": "2620",
+            "page_start": "",
+            "page_end": "",
+            "locator": "H1447 gader Eccl10:8",
+            "claim_summary": "In Qoèlet 10,8 gāḏēr significa recinzione o muro. Il passo parla del pericolo per chi vi apre una breccia.",
+            "checked_at": "2026-11-28 08:32:45"
+          },
+          {
+            "id": "1723",
+            "source_id": "2069",
+            "object_type": "pdb_medicine",
+            "object_id": "2620",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Dafni Bock 2019 DOI10.1186/s13002-019-0338-8",
+            "claim_summary": "Gli autori distinguono l’identificazione letteraria delle piante dalle testimonianze di un loro effettivo uso medicinale.",
+            "checked_at": "2026-11-28 08:32:45"
+          },
+          {
+            "id": "6357",
+            "source_id": "8673",
+            "object_type": "pdb_medicine",
+            "object_id": "2620",
+            "page_start": "3",
+            "page_end": "3",
+            "locator": "Tabella 1, BERC-BX-C-0150",
+            "claim_summary": "Foglie e attività in vitro contro la perdita della guaina larvale.",
+            "checked_at": "2026-11-27 23:02:14"
+          },
+          {
+            "id": "6760",
+            "source_id": "9361",
+            "object_type": "pdb_medicine",
+            "object_id": "2620",
+            "page_start": "",
+            "page_end": "",
+            "locator": "EMA/HMPC/726261/2016, §§4.1–4.5",
+            "claim_summary": "Corteccia di frangola: preparazioni medicinali definite e cautele; non trasferibili al ramno palestinese.",
+            "checked_at": "2026-11-30 10:02:51"
+          },
+          {
+            "id": "6761",
+            "source_id": "9362",
+            "object_type": "pdb_medicine",
+            "object_id": "2620",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Natural Product Research 33(10):1456–1462, abstract",
+            "claim_summary": "Fitochimica delle foglie di subsp. oleoides, riferita a R. oleoides secondo Kew; non subsp. graeca.",
+            "checked_at": "2026-11-30 10:02:53"
+          },
+          {
+            "id": "6762",
+            "source_id": "8536",
+            "object_type": "pdb_medicine",
+            "object_id": "2620",
+            "page_start": "",
+            "page_end": "",
+            "locator": "EFSA Journal 16(1):5090, abstract e conclusioni",
+            "claim_summary": "Preoccupazioni per derivati idrossiantracenici negli alimenti; non prova di tossicità clinica del taxon palestinese.",
+            "checked_at": "2026-11-30 10:02:55"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 1728,
+      "patch": {
+        "pdb_evidence_level": "clinical",
+        "pdb_evidence_summary": "Il trial pilota #8841 riguarda un estratto specifico nell'osteoartrosi del ginocchio, con controllo attivo, 99 assegnati e 97 completanti, sette settimane; non dimostra equivalenza clinica o efficacia di tutti i preparati. Le testimonianze storiche non costituiscono indicazioni consolidate."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 1728,
+        "type": "pdb_medicine",
+        "title": "Olivagno — frutti, fiori e foglie nella medicina tradizionale",
+        "body_text": "Testimonianze storicheNella voce «Russian Olive» di James A. Duke, Handbook of Medicinal Plants of the Bible, 2008, pp. 178–181, sono riportati usi etnobotanici dell'olivagno relativi a frutti, fiori, foglie e olio, inclusi impieghi popolari per dolori e infiammazioni. Moldenke, Plants of the Bible, p. 98, descrive la preparazione tradizionale dei frutti e un olio impiegato storicamente come medicamento.Evidenza moderna e limitiUn piccolo studio randomizzato pubblicato nel 2016 ha valutato uno specifico estratto di Elaeagnus angustifolia nell'osteoartrosi del ginocchio (PMID 27330526). È necessario distinguere il risultato dello studio da indicazioni cliniche consolidate: non tutte le preparazioni e le dosi sono equivalenti. Le indicazioni farmacologiche elencate da Duke non attestano efficacia né sicurezza per automedicazione.Questa pagina documenta storia e ricerca, non prescrive rimedi o dosaggi.",
+        "body_html_base64": "PGgyPlRlc3RpbW9uaWFuemUgc3RvcmljaGU8L2gyPjxwPk5lbGxhIHZvY2UgwqtSdXNzaWFuIE9saXZlwrsgZGkgSmFtZXMgQS4gRHVrZSwgPGVtPkhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4sIDIwMDgsIDxzdHJvbmc+cHAuIDE3OOKAkzE4MTwvc3Ryb25nPiwgc29ubyByaXBvcnRhdGkgdXNpIGV0bm9ib3RhbmljaSBkZWxsJ29saXZhZ25vIHJlbGF0aXZpIGEgZnJ1dHRpLCBmaW9yaSwgZm9nbGllIGUgb2xpbywgaW5jbHVzaSBpbXBpZWdoaSBwb3BvbGFyaSBwZXIgZG9sb3JpIGUgaW5maWFtbWF6aW9uaS4gTW9sZGVua2UsIDxlbT5QbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4sIHAuIDk4LCBkZXNjcml2ZSBsYSBwcmVwYXJhemlvbmUgdHJhZGl6aW9uYWxlIGRlaSBmcnV0dGkgZSB1biBvbGlvIGltcGllZ2F0byBzdG9yaWNhbWVudGUgY29tZSBtZWRpY2FtZW50by48L3A+PGgyPkV2aWRlbnphIG1vZGVybmEgZSBsaW1pdGk8L2gyPjxwPlVuIHBpY2NvbG8gc3R1ZGlvIHJhbmRvbWl6emF0byBwdWJibGljYXRvIG5lbCAyMDE2IGhhIHZhbHV0YXRvIHVubyBzcGVjaWZpY28gZXN0cmF0dG8gZGkgPGVtPkVsYWVhZ251cyBhbmd1c3RpZm9saWE8L2VtPiBuZWxsJ29zdGVvYXJ0cm9zaSBkZWwgZ2lub2NjaGlvIChQTUlEIDI3MzMwNTI2KS4gw4ggbmVjZXNzYXJpbyBkaXN0aW5ndWVyZSBpbCByaXN1bHRhdG8gZGVsbG8gc3R1ZGlvIGRhIGluZGljYXppb25pIGNsaW5pY2hlIGNvbnNvbGlkYXRlOiBub24gdHV0dGUgbGUgcHJlcGFyYXppb25pIGUgbGUgZG9zaSBzb25vIGVxdWl2YWxlbnRpLiBMZSBpbmRpY2F6aW9uaSBmYXJtYWNvbG9naWNoZSBlbGVuY2F0ZSBkYSBEdWtlIG5vbiBhdHRlc3Rhbm8gZWZmaWNhY2lhIG7DqSBzaWN1cmV6emEgcGVyIGF1dG9tZWRpY2F6aW9uZS48L3A+PHA+UXVlc3RhIHBhZ2luYSBkb2N1bWVudGEgc3RvcmlhIGUgcmljZXJjYSwgbm9uIHByZXNjcml2ZSByaW1lZGkgbyBkb3NhZ2dpLjwvcD4=",
+        "excerpt_text": "Usi tradizionali dell'olivagno e studio moderno: fonti Duke pp. 178–181, Moldenke p. 98, PMID 27330526, limiti clinici.",
+        "status": "publish",
+        "modified_gmt": "2026-11-20 00:36:14",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/olivagno-frutti-fiori-e-foglie-nella-medicina-tradizionale/",
+        "meta": {
+          "pdb_plant_id": "1723",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "clinical",
+          "pdb_evidence_summary": "Il trial pilota #8841 riguarda un estratto specifico nell'osteoartrosi del ginocchio, con controllo attivo, 99 assegnati e 97 completanti, sette settimane; non dimostra equivalenza clinica o efficacia di tutti i preparati. Le testimonianze storiche non costituiscono indicazioni consolidate.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "965",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1728",
+            "page_start": "178",
+            "page_end": "181",
+            "locator": "Russian Olive, Traditional Uses",
+            "claim_summary": "Usi etnobotanici riportati storicamente, non convalida clinica.",
+            "checked_at": "2026-11-20 01:36:50"
+          },
+          {
+            "id": "6386",
+            "source_id": "8841",
+            "object_type": "pdb_medicine",
+            "object_id": "1728",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Panahi et al. 2016, pp.203–210; PMID 27330526; Methods/Results/Discussion",
+            "claim_summary": "Studio pilota randomizzato con controllo attivo, 99 assegnati, 97 completanti, sette settimane; estratto specifico, risultati sintomatici, non prova di equivalenza clinica o efficacia di tutti i preparati.",
+            "checked_at": "2026-11-29 09:18:03"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 1778,
+      "patch": {
+        "pdb_evidence_level": "traditional",
+        "pdb_evidence_summary": "Le testimonianze storiche (#136) documentano l'uso della manna come lassativo e altri impieghi popolari. Gli studi #8845/#8846 riguardano fisiologia fogliare, composizione e produzione, non efficacia clinica della manna. Il mannitolo purificato non è equivalente all'essudato intero; nessun uso consolidato deducibile per la specifica preparazione."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 1778,
+        "type": "pdb_medicine",
+        "title": "Orniello — manna da frassino: usi storici, mannitolo e sicurezza",
+        "body_text": "Pianta e prodotto non equivalentiL'orniello Fraxinus ornus (Oleaceae) produce per incisione un essudato zuccherino che viene raccolto come «manna». Il suo principale polialcol è il mannitolo, ma la manna intera comprende altri componenti e non coincide con il mannitolo purificato utilizzato in diverse preparazioni mediche.Fonti storicheMoldenke, Plants of the Bible (1952), p.32, riferisce le preparazioni commerciali «in scaglie», «comune» e «grassa» e l'impiego come blando lassativo, emolliente ed espettorante. Duke, Handbook of Medicinal Plants of the Bible (2008), pp.194–196, documenta analoghi usi tradizionali, riportando anche pratiche relative a foglie e corteccia. Questi dati sono attestazioni etnobotaniche e farmacognostiche, non conferme di efficacia clinica per tutte le patologie indicate.Ricerca moderna e prudenzaOddo, Sajeva e Bellini (2002), Plant Biosystems 136(1):29–34, hanno misurato la variazione stagionale di mannitolo e malato nelle foglie di F. ornus e F. angustifolia. Spadaro e Raimondo (2022), Archives of Food and Nutritional Science 6(1):38–48, ripercorrono la produzione siciliana della manna e il suo potenziale nell'alimentazione e nell'industria.L'uso di lassativi osmotici richiede attenzione, soprattutto in caso di ostruzione intestinale, condizioni gastrointestinali importanti o disturbi idroelettrolitici. Non vengono consigliate dosi o sostituzioni di farmaci.",
+        "body_html_base64": "PGgyPlBpYW50YSBlIHByb2RvdHRvIG5vbiBlcXVpdmFsZW50aTwvaDI+PHA+TCdvcm5pZWxsbyA8ZW0+RnJheGludXMgb3JudXM8L2VtPiAoT2xlYWNlYWUpIHByb2R1Y2UgcGVyIGluY2lzaW9uZSB1biBlc3N1ZGF0byB6dWNjaGVyaW5vIGNoZSB2aWVuZSByYWNjb2x0byBjb21lIMKrbWFubmHCuy4gSWwgc3VvIHByaW5jaXBhbGUgcG9saWFsY29sIMOoIGlsIG1hbm5pdG9sbywgbWEgbGEgbWFubmEgaW50ZXJhIGNvbXByZW5kZSBhbHRyaSBjb21wb25lbnRpIGUgbm9uIGNvaW5jaWRlIGNvbiBpbCBtYW5uaXRvbG8gcHVyaWZpY2F0byB1dGlsaXp6YXRvIGluIGRpdmVyc2UgcHJlcGFyYXppb25pIG1lZGljaGUuPC9wPjxoMj5Gb250aSBzdG9yaWNoZTwvaDI+PHA+TW9sZGVua2UsIDxlbT5QbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDE5NTIpLCBwLjMyLCByaWZlcmlzY2UgbGUgcHJlcGFyYXppb25pIGNvbW1lcmNpYWxpIMKraW4gc2NhZ2xpZcK7LCDCq2NvbXVuZcK7IGUgwqtncmFzc2HCuyBlIGwnaW1waWVnbyBjb21lIGJsYW5kbyBsYXNzYXRpdm8sIGVtb2xsaWVudGUgZWQgZXNwZXR0b3JhbnRlLiBEdWtlLCA8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMjAwOCksIHBwLjE5NOKAkzE5NiwgZG9jdW1lbnRhIGFuYWxvZ2hpIHVzaSB0cmFkaXppb25hbGksIHJpcG9ydGFuZG8gYW5jaGUgcHJhdGljaGUgcmVsYXRpdmUgYSBmb2dsaWUgZSBjb3J0ZWNjaWEuIFF1ZXN0aSBkYXRpIHNvbm8gYXR0ZXN0YXppb25pIGV0bm9ib3RhbmljaGUgZSBmYXJtYWNvZ25vc3RpY2hlLCBub24gY29uZmVybWUgZGkgZWZmaWNhY2lhIGNsaW5pY2EgcGVyIHR1dHRlIGxlIHBhdG9sb2dpZSBpbmRpY2F0ZS48L3A+PGgyPlJpY2VyY2EgbW9kZXJuYSBlIHBydWRlbnphPC9oMj48cD5PZGRvLCBTYWpldmEgZSBCZWxsaW5pICgyMDAyKSwgPGVtPlBsYW50IEJpb3N5c3RlbXM8L2VtPiAxMzYoMSk6MjnigJMzNCwgaGFubm8gbWlzdXJhdG8gbGEgdmFyaWF6aW9uZSBzdGFnaW9uYWxlIGRpIG1hbm5pdG9sbyBlIG1hbGF0byBuZWxsZSBmb2dsaWUgZGkgPGVtPkYuIG9ybnVzPC9lbT4gZSA8ZW0+Ri4gYW5ndXN0aWZvbGlhPC9lbT4uIFNwYWRhcm8gZSBSYWltb25kbyAoMjAyMiksIDxlbT5BcmNoaXZlcyBvZiBGb29kIGFuZCBOdXRyaXRpb25hbCBTY2llbmNlPC9lbT4gNigxKTozOOKAkzQ4LCByaXBlcmNvcnJvbm8gbGEgcHJvZHV6aW9uZSBzaWNpbGlhbmEgZGVsbGEgbWFubmEgZSBpbCBzdW8gcG90ZW56aWFsZSBuZWxsJ2FsaW1lbnRhemlvbmUgZSBuZWxsJ2luZHVzdHJpYS48L3A+PHA+TCd1c28gZGkgbGFzc2F0aXZpIG9zbW90aWNpIHJpY2hpZWRlIGF0dGVuemlvbmUsIHNvcHJhdHR1dHRvIGluIGNhc28gZGkgb3N0cnV6aW9uZSBpbnRlc3RpbmFsZSwgY29uZGl6aW9uaSBnYXN0cm9pbnRlc3RpbmFsaSBpbXBvcnRhbnRpIG8gZGlzdHVyYmkgaWRyb2VsZXR0cm9saXRpY2kuIE5vbiB2ZW5nb25vIGNvbnNpZ2xpYXRlIGRvc2kgbyBzb3N0aXR1emlvbmkgZGkgZmFybWFjaS48L3A+",
+        "excerpt_text": "Manna dell'orniello e mannitolo: usi storici documentati, ricerca botanico-chimica e precauzioni sui lassativi.",
+        "status": "publish",
+        "modified_gmt": "2026-11-20 07:46:03",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/orniello-manna-da-frassino-usi-storici-mannitolo-e-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "1771",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Le testimonianze storiche (#136) documentano l'uso della manna come lassativo e altri impieghi popolari. Gli studi #8845/#8846 riguardano fisiologia fogliare, composizione e produzione, non efficacia clinica della manna. Il mannitolo purificato non è equivalente all'essudato intero; nessun uso consolidato deducibile per la specifica preparazione.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "989",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1778",
+            "page_start": "194",
+            "page_end": "196",
+            "locator": "Manna, Handbook",
+            "claim_summary": "Usi tradizionali della manna e rischi dell'uso dei lassativi, non validazione terapeutica.",
+            "checked_at": "2026-11-20 08:48:07"
+          },
+          {
+            "id": "6387",
+            "source_id": "8845",
+            "object_type": "pdb_medicine",
+            "object_id": "1778",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Oddo et al. 2002, pp.29–34; abstract",
+            "claim_summary": "Studio di fisiologia fogliare delle due specie di frassino: variazione stagionale di mannitolo e malato e risposta alla siccità; non studio clinico della manna.",
+            "checked_at": "2026-11-29 09:33:00"
+          },
+          {
+            "id": "6388",
+            "source_id": "8846",
+            "object_type": "pdb_medicine",
+            "object_id": "1778",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Spadaro e Raimondo 2022, pp.38–48; composizione e tabelle 1–4",
+            "claim_summary": "Rassegna della produzione e variabilità compositiva della manna dei frassini; distingue prodotto complesso e mannitolo; non convalida terapie né identificazione biblica.",
+            "checked_at": "2026-11-29 09:33:04"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 1020,
+      "patch": {
+        "pdb_evidence_level": "traditional",
+        "pdb_evidence_summary": "Le fonti #136/#1017 documentano l'uso alimentare di fiori e boccioli e, nel repertorio di Duke, attribuzioni medicinali popolari. Nessuna prova clinica specifica documentata; l'uso alimentare storico non è un'indicazione terapeutica."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 1020,
+        "type": "pdb_medicine",
+        "title": "Cercis siliquastrum — Fiori commestibili e usi folklorici senza prove cliniche",
+        "body_text": "Parte considerata: boccioli e fiori dell'albero di Giuda (Cercis siliquastrum L.).Uso alimentare storicoDuke (Handbook of Medicinal Plants of the Bible, 2008, pp. 93–94) e University of Oxford riportano la raccolta di fiori e boccioli per insalate o conserve sottaceto. Non si tratta di una descrizione del cibo consumato da Giuda o nei Vangeli.Attribuzioni medicinaliDuke elenca i fiori come aromatici e amari e riporta usi tradizionali collegati a catarro e mal di testa. Le indicazioni provenienti da repertori storici non sono dimostrazioni di efficacia clinica né sufficienti per definire una dose terapeutica. La notazione presente sotto «Dosages» non dà una posologia medica validata. Non sono formulate raccomandazioni terapeutiche o di automedicazione.PrecauzioneLe piante ornamentali possono essere trattate con prodotti fitosanitari; non consumare parti di esemplari non correttamente identificati o di provenienza incerta. L'uso tradizionale non sostituisce una valutazione sanitaria.",
+        "body_html_base64": "PHA+PHN0cm9uZz5QYXJ0ZSBjb25zaWRlcmF0YTo8L3N0cm9uZz4gYm9jY2lvbGkgZSBmaW9yaSBkZWxsJ2FsYmVybyBkaSBHaXVkYSAoPGVtPkNlcmNpcyBzaWxpcXVhc3RydW08L2VtPiBMLikuPC9wPjxoMj5Vc28gYWxpbWVudGFyZSBzdG9yaWNvPC9oMj48cD5EdWtlICg8ZW0+SGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiwgMjAwOCwgcHAuIDkz4oCTOTQpIGUgVW5pdmVyc2l0eSBvZiBPeGZvcmQgcmlwb3J0YW5vIGxhIHJhY2NvbHRhIGRpIGZpb3JpIGUgYm9jY2lvbGkgcGVyIGluc2FsYXRlIG8gY29uc2VydmUgc290dGFjZXRvLiBOb24gc2kgdHJhdHRhIGRpIHVuYSBkZXNjcml6aW9uZSBkZWwgY2libyBjb25zdW1hdG8gZGEgR2l1ZGEgbyBuZWkgVmFuZ2VsaS48L3A+PGgyPkF0dHJpYnV6aW9uaSBtZWRpY2luYWxpPC9oMj48cD5EdWtlIGVsZW5jYSBpIGZpb3JpIGNvbWUgYXJvbWF0aWNpIGUgYW1hcmkgZSByaXBvcnRhIHVzaSB0cmFkaXppb25hbGkgY29sbGVnYXRpIGEgY2F0YXJybyBlIG1hbCBkaSB0ZXN0YS4gTGUgaW5kaWNhemlvbmkgcHJvdmVuaWVudGkgZGEgcmVwZXJ0b3JpIHN0b3JpY2kgPHN0cm9uZz5ub24gc29ubyBkaW1vc3RyYXppb25pIGRpIGVmZmljYWNpYSBjbGluaWNhPC9zdHJvbmc+IG7DqSBzdWZmaWNpZW50aSBwZXIgZGVmaW5pcmUgdW5hIGRvc2UgdGVyYXBldXRpY2EuIExhIG5vdGF6aW9uZSBwcmVzZW50ZSBzb3R0byDCq0Rvc2FnZXPCuyBub24gZMOgIHVuYSBwb3NvbG9naWEgbWVkaWNhIHZhbGlkYXRhLiBOb24gc29ubyBmb3JtdWxhdGUgcmFjY29tYW5kYXppb25pIHRlcmFwZXV0aWNoZSBvIGRpIGF1dG9tZWRpY2F6aW9uZS48L3A+PGgyPlByZWNhdXppb25lPC9oMj48cD5MZSBwaWFudGUgb3JuYW1lbnRhbGkgcG9zc29ubyBlc3NlcmUgdHJhdHRhdGUgY29uIHByb2RvdHRpIGZpdG9zYW5pdGFyaTsgbm9uIGNvbnN1bWFyZSBwYXJ0aSBkaSBlc2VtcGxhcmkgbm9uIGNvcnJldHRhbWVudGUgaWRlbnRpZmljYXRpIG8gZGkgcHJvdmVuaWVuemEgaW5jZXJ0YS4gTCd1c28gdHJhZGl6aW9uYWxlIG5vbiBzb3N0aXR1aXNjZSB1bmEgdmFsdXRhemlvbmUgc2FuaXRhcmlhLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-18 17:41:28",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/cercis-siliquastrum-fiori-usi-tradizionali/",
+        "meta": {
+          "pdb_plant_id": "1014",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Le fonti #136/#1017 documentano l'uso alimentare di fiori e boccioli e, nel repertorio di Duke, attribuzioni medicinali popolari. Nessuna prova clinica specifica documentata; l'uso alimentare storico non è un'indicazione terapeutica.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "562",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "1020",
+            "page_start": "93",
+            "page_end": "94",
+            "locator": "Duke Judas Tree",
+            "claim_summary": "Uso alimentare tradizionale dei fiori; catalogazione di usi folklorici senza prove cliniche.",
+            "checked_at": "2026-11-18 18:40:50"
+          },
+          {
+            "id": "563",
+            "source_id": "1017",
+            "object_type": "pdb_medicine",
+            "object_id": "1020",
+            "page_start": "",
+            "page_end": "",
+            "locator": "University of Oxford Plants 400",
+            "claim_summary": "Boccioli e fiori in insalate; nessuna terapia clinica asserita.",
+            "checked_at": "2026-11-18 18:40:52"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 2429,
+      "patch": {
+        "pdb_evidence_level": "traditional",
+        "pdb_evidence_summary": "Duke pp352–355 documenta usi e rischio cianuro; EFSA 2016 Scientific Opinion 14(4):4424 dimostra potenziale avvelenamento da semi amari/crudi. Nessuna efficacia antitumorale validata; laetrile/amigdalina non sono terapie oncologiche efficaci. Livello precedentemente descritto: Uso alimentare consolidato per polpa; medicina storica e preclinica, non studi clinici di efficacia documentati; rischio tossicologico EFSA per semi. Usi etnomedicinali storici documentati da Duke (#136), distinti dal consumo della polpa. Le casistiche cliniche #8984/#8985 riguardano tossicità da semi o estratti, non efficacia. Il NCI (#8986) non documenta beneficio oncologico clinicamente significativo di amigdalina/laetrile; rischio di intossicazione da cianuro. La norma #8937 disciplina categorie commerciali, non una dose terapeutica. Non si promuove il livello sulla base di studi su singoli composti o casistiche di avvelenamento."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 2429,
+        "type": "pdb_medicine",
+        "title": "Prunus armeniaca — frutti alimentari, amigdalina nei semi e tossicologia",
+        "body_text": "L'albicocca matura è alimento; tradizioni etnobotaniche anche con frutti essiccati e semi sono riferite da Duke 2008 pp352–355. I semi amari e crudi contengono amigdalina, che può liberare cianuro (EFSA 2016); nessun uso medico biblico certo o terapia oncologica validata, evitare preparazioni e dosi fai-da-te.Sicurezza alimentare ed evidenze clinicheLa polpa dell’albicocca matura, normalmente destinata al consumo alimentare, va distinta dal seme racchiuso nel nocciolo. I semi possono contenere amigdalina, un glicoside cianogenico: il parere EFSA del 2016 (DOI 10.2903/j.efsa.2016.4424) valuta il rischio acuto associato ai semi crudi e ai prodotti derivati, non al normale consumo della polpa.Akyildiz et al. (2010) descrivono retrospettivamente 13 bambini ricoverati in terapia intensiva per intossicazione da cianuro associata all’ingestione di semi di albicocca. Sono riportate alterazioni neurologiche e circolatorie e acidosi lattica; quattro pazienti necessitarono di ventilazione meccanica e tutti guarirono dopo assistenza ospedaliera. La selezione di pazienti ricoverati non consente di stimare l’incidenza generale o una soglia di sicurezza. Konstantatos et al. (2017) documentano inoltre un singolo caso di esposizione cronica al cianuro associata all’assunzione autonoma di estratti di semi; l’esposizione è documentata da analisi ematiche. Il caso non determina la frequenza del rischio cronico. Per il primo lavoro è stato consultato l’abstract originale, per il secondo anche le pertinenti sezioni cliniche.La sintesi del National Cancer Institute, PDQ (2022) non documenta benefici oncologici clinicamente significativi dell’amigdalina o della laetrile e segnala il rischio di intossicazione da cianuro. Le denominazioni non identificano necessariamente formulazioni equivalenti; risultati preclinici e affermazioni tradizionali non giustificano la sostituzione delle terapie oncologiche con semi o estratti.Il regolamento UE 2023/915, allegato I, voce 2.3.4 del testo consolidato consultato del 19 agosto 2026, disciplina i tenori massimi di acido cianidrico per le categorie commerciali di semi di albicocca specificate. Si tratta di requisiti di commercializzazione, non di dosi individuali sicure. Non utilizzare semi amari o estratti come rimedi domestici. In caso di ingestione sospetta di semi o preparati cianogenici contattare tempestivamente un Centro Antiveleni; in presenza di sintomi gravi richiedere assistenza di emergenza.",
+        "body_html_base64": "PHA+TCdhbGJpY29jY2EgbWF0dXJhIMOoIGFsaW1lbnRvOyB0cmFkaXppb25pIGV0bm9ib3RhbmljaGUgYW5jaGUgY29uIGZydXR0aSBlc3NpY2NhdGkgZSBzZW1pIHNvbm8gcmlmZXJpdGUgZGEgRHVrZSAyMDA4IHBwMzUy4oCTMzU1LiBJIHNlbWkgYW1hcmkgZSBjcnVkaSBjb250ZW5nb25vIGFtaWdkYWxpbmEsIGNoZSBwdcOyIGxpYmVyYXJlIGNpYW51cm8gKEVGU0EgMjAxNik7IG5lc3N1biB1c28gbWVkaWNvIGJpYmxpY28gY2VydG8gbyB0ZXJhcGlhIG9uY29sb2dpY2EgdmFsaWRhdGEsIGV2aXRhcmUgcHJlcGFyYXppb25pIGUgZG9zaSBmYWktZGEtdGUuPC9wPjxoMj5TaWN1cmV6emEgYWxpbWVudGFyZSBlZCBldmlkZW56ZSBjbGluaWNoZTwvaDI+PHA+TGEgcG9scGEgZGVsbOKAmWFsYmljb2NjYSBtYXR1cmEsIG5vcm1hbG1lbnRlIGRlc3RpbmF0YSBhbCBjb25zdW1vIGFsaW1lbnRhcmUsIHZhIGRpc3RpbnRhIGRhbCBzZW1lIHJhY2NoaXVzbyBuZWwgbm9jY2lvbG8uIEkgc2VtaSBwb3Nzb25vIGNvbnRlbmVyZSBhbWlnZGFsaW5hLCB1biBnbGljb3NpZGUgY2lhbm9nZW5pY286IGlsIHBhcmVyZSBFRlNBIGRlbCAyMDE2IChET0kgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjI5MDMvai5lZnNhLjIwMTYuNDQyNCI+MTAuMjkwMy9qLmVmc2EuMjAxNi40NDI0PC9hPikgdmFsdXRhIGlsIHJpc2NoaW8gYWN1dG8gYXNzb2NpYXRvIGFpIHNlbWkgY3J1ZGkgZSBhaSBwcm9kb3R0aSBkZXJpdmF0aSwgbm9uIGFsIG5vcm1hbGUgY29uc3VtbyBkZWxsYSBwb2xwYS48L3A+PHA+PGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS9ha3lpbGRpei0yMDEwLWludG9zc2ljYXppb25pLXBlZGlhdHJpY2hlLXNlbWktYWxiaWNvY2NhLyI+QWt5aWxkaXogZXQgYWwuICgyMDEwKTwvYT4gZGVzY3Jpdm9ubyByZXRyb3NwZXR0aXZhbWVudGUgMTMgYmFtYmluaSByaWNvdmVyYXRpIGluIHRlcmFwaWEgaW50ZW5zaXZhIHBlciBpbnRvc3NpY2F6aW9uZSBkYSBjaWFudXJvIGFzc29jaWF0YSBhbGzigJlpbmdlc3Rpb25lIGRpIHNlbWkgZGkgYWxiaWNvY2NhLiBTb25vIHJpcG9ydGF0ZSBhbHRlcmF6aW9uaSBuZXVyb2xvZ2ljaGUgZSBjaXJjb2xhdG9yaWUgZSBhY2lkb3NpIGxhdHRpY2E7IHF1YXR0cm8gcGF6aWVudGkgbmVjZXNzaXRhcm9ubyBkaSB2ZW50aWxhemlvbmUgbWVjY2FuaWNhIGUgdHV0dGkgZ3Vhcmlyb25vIGRvcG8gYXNzaXN0ZW56YSBvc3BlZGFsaWVyYS4gTGEgc2VsZXppb25lIGRpIHBhemllbnRpIHJpY292ZXJhdGkgbm9uIGNvbnNlbnRlIGRpIHN0aW1hcmUgbOKAmWluY2lkZW56YSBnZW5lcmFsZSBvIHVuYSBzb2dsaWEgZGkgc2ljdXJlenphLiA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL2ZvbnRpLWJpYmxpb2dyYWZpY2hlL2tvbnN0YW50YXRvcy0yMDE3LWNpYW51cm8tY3Jvbmljby1lc3RyYXR0aS1zZW1pLWFsYmljb2NjYS8iPktvbnN0YW50YXRvcyBldCBhbC4gKDIwMTcpPC9hPiBkb2N1bWVudGFubyBpbm9sdHJlIHVuIHNpbmdvbG8gY2FzbyBkaSBlc3Bvc2l6aW9uZSBjcm9uaWNhIGFsIGNpYW51cm8gYXNzb2NpYXRhIGFsbOKAmWFzc3VuemlvbmUgYXV0b25vbWEgZGkgZXN0cmF0dGkgZGkgc2VtaTsgbOKAmWVzcG9zaXppb25lIMOoIGRvY3VtZW50YXRhIGRhIGFuYWxpc2kgZW1hdGljaGUuIElsIGNhc28gbm9uIGRldGVybWluYSBsYSBmcmVxdWVuemEgZGVsIHJpc2NoaW8gY3Jvbmljby4gUGVyIGlsIHByaW1vIGxhdm9ybyDDqCBzdGF0byBjb25zdWx0YXRvIGzigJlhYnN0cmFjdCBvcmlnaW5hbGUsIHBlciBpbCBzZWNvbmRvIGFuY2hlIGxlIHBlcnRpbmVudGkgc2V6aW9uaSBjbGluaWNoZS48L3A+PHA+TGEgc2ludGVzaSBkZWwgPGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS9uY2ktMjAyMi1sYWV0cmlsZS1hbWlnZGFsaW5hLWV2aWRlbnplLWNsaW5pY2hlLXJpc2NoaS8iPk5hdGlvbmFsIENhbmNlciBJbnN0aXR1dGUsIFBEUSAoMjAyMik8L2E+IG5vbiBkb2N1bWVudGEgYmVuZWZpY2kgb25jb2xvZ2ljaSBjbGluaWNhbWVudGUgc2lnbmlmaWNhdGl2aSBkZWxs4oCZYW1pZ2RhbGluYSBvIGRlbGxhIGxhZXRyaWxlIGUgc2VnbmFsYSBpbCByaXNjaGlvIGRpIGludG9zc2ljYXppb25lIGRhIGNpYW51cm8uIExlIGRlbm9taW5hemlvbmkgbm9uIGlkZW50aWZpY2FubyBuZWNlc3NhcmlhbWVudGUgZm9ybXVsYXppb25pIGVxdWl2YWxlbnRpOyByaXN1bHRhdGkgcHJlY2xpbmljaSBlIGFmZmVybWF6aW9uaSB0cmFkaXppb25hbGkgbm9uIGdpdXN0aWZpY2FubyBsYSBzb3N0aXR1emlvbmUgZGVsbGUgdGVyYXBpZSBvbmNvbG9naWNoZSBjb24gc2VtaSBvIGVzdHJhdHRpLjwvcD48cD5JbCA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL2ZvbnRpLWJpYmxpb2dyYWZpY2hlL3JlZ29sYW1lbnRvLXVlLTIwMjMtOTE1LWFsY2Fsb2lkaS1vcHBpby1hbGltZW50aS8iPnJlZ29sYW1lbnRvIFVFIDIwMjMvOTE1PC9hPiwgYWxsZWdhdG8gSSwgdm9jZSAyLjMuNCBkZWwgdGVzdG8gY29uc29saWRhdG8gY29uc3VsdGF0byBkZWwgMTkgYWdvc3RvIDIwMjYsIGRpc2NpcGxpbmEgaSB0ZW5vcmkgbWFzc2ltaSBkaSBhY2lkbyBjaWFuaWRyaWNvIHBlciBsZSBjYXRlZ29yaWUgY29tbWVyY2lhbGkgZGkgc2VtaSBkaSBhbGJpY29jY2Egc3BlY2lmaWNhdGUuIFNpIHRyYXR0YSBkaSByZXF1aXNpdGkgZGkgY29tbWVyY2lhbGl6emF6aW9uZSwgbm9uIGRpIGRvc2kgaW5kaXZpZHVhbGkgc2ljdXJlLiBOb24gdXRpbGl6emFyZSBzZW1pIGFtYXJpIG8gZXN0cmF0dGkgY29tZSByaW1lZGkgZG9tZXN0aWNpLiBJbiBjYXNvIGRpIGluZ2VzdGlvbmUgc29zcGV0dGEgZGkgc2VtaSBvIHByZXBhcmF0aSBjaWFub2dlbmljaSBjb250YXR0YXJlIHRlbXBlc3RpdmFtZW50ZSB1biBDZW50cm8gQW50aXZlbGVuaTsgaW4gcHJlc2VuemEgZGkgc2ludG9taSBncmF2aSByaWNoaWVkZXJlIGFzc2lzdGVuemEgZGkgZW1lcmdlbnphLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 15:16:26",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/prunus-armeniaca-frutti-alimentari-amigdalina-nei-semi-e-tossicologia/",
+        "meta": {
+          "pdb_plant_id": "2420",
+          "pdb_part": "Polpa delle drupe mature alimentare; semi e olio dai noccioli in usi tradizionali separati. Semi amari con amigdalina sono potenzialmente tossici.",
+          "pdb_tradition": "Duke 2008 pp352–355: frutti essiccati tradizionalmente lassativi/refrigeranti; semi usati in tradizioni della tosse e per olio. NON prescrizione biblica e non prova clinica.",
+          "pdb_preparation_historical": "Frutti freschi/essiccati/trasformati come alimento. Vari rimedi tradizionali con semi descritti dai repertori ma NON riportati come istruzioni, dose o pratica da seguire; prevenire avvelenamento da amigdalina.",
+          "pdb_historical_claim": "Uso tradizionale di polpa e semi secondo Duke 2008; nessuna prova che la Bibbia prescriva l'albicocco come medicina.",
+          "pdb_reported_activity": "Tradizioni emollienti, blande lassative, espettoranti; attività antiossidanti/farmacologiche in studi sperimentali non comprovano efficacia clinica. Semi cyanogenic.",
+          "pdb_reported_indication": "Tosse, stipsi, sintomi respiratori come sole indicazioni storicamente riferite; nessuna indicazione antitumorale approvata.",
+          "pdb_duke_score_original": "++ per APRICOT / PRUNUS ARMENIACA L. (Duke 2008 p352).",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Duke pp352–355 documenta usi e rischio cianuro; EFSA 2016 Scientific Opinion 14(4):4424 dimostra potenziale avvelenamento da semi amari/crudi. Nessuna efficacia antitumorale validata; laetrile/amigdalina non sono terapie oncologiche efficaci. Livello precedentemente descritto: Uso alimentare consolidato per polpa; medicina storica e preclinica, non studi clinici di efficacia documentati; rischio tossicologico EFSA per semi. Usi etnomedicinali storici documentati da Duke (#136), distinti dal consumo della polpa. Le casistiche cliniche #8984/#8985 riguardano tossicità da semi o estratti, non efficacia. Il NCI (#8986) non documenta beneficio oncologico clinicamente significativo di amigdalina/laetrile; rischio di intossicazione da cianuro. La norma #8937 disciplina categorie commerciali, non una dose terapeutica. Non si promuove il livello sulla base di studi su singoli composti o casistiche di avvelenamento.",
+          "pdb_compounds": "Amigdalina e altri glicosidi cianogenici soprattutto nei semi, possibili prodotti di idrolisi con HCN; carotenoidi come beta-carotene nella polpa. Non confondere proprietà della polpa con quelle del nocciolo.",
+          "pdb_side_effects": "Semi amari: cianuro con nausea, cefalea, vertigini, alterazioni neurologiche, dispnea, convulsioni e pericolo letale. Alimenti maturi normali distinti da preparati concentrati.",
+          "pdb_contraindications": "Evitare assunzione di semi amari e concentrati; particolarmente rischioso nei bambini e in gravidanza/allattamento. Non sostituire cure mediche con laetrile/amigdalina.",
+          "pdb_interactions": "Interazioni di estratti concentrati non ben stabilite; evitare combinazioni medicinali non supervisionate. In caso di ingestione di noccioli amari con sintomi, emergenza sanitaria.",
+          "pdb_last_science_review": "2026-11-21",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 7,
+        "items": [
+          {
+            "id": "1477",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "2429",
+            "page_start": "352",
+            "page_end": "355",
+            "locator": "Duke 2008 Apricot ++ pp352–355",
+            "claim_summary": "Duke riporta usi etnobotanici e rischio tossicologico dell'amigdalina nei semi; no prescrizione biblica, no guarigione clinica oncologica.",
+            "checked_at": "2026-11-21 17:21:22"
+          },
+          {
+            "id": "1478",
+            "source_id": "2426",
+            "object_type": "pdb_medicine",
+            "object_id": "2429",
+            "page_start": "",
+            "page_end": "",
+            "locator": "EFSA CONTAM 2016 doi:10.2903/j.efsa.2016.4424",
+            "claim_summary": "Semi amari crudi: glicosidi cianogenici e potenziale avvelenamento acuto da cianuro; distinguere polpa alimentare e noccioli.",
+            "checked_at": "2026-11-21 17:21:23"
+          },
+          {
+            "id": "1479",
+            "source_id": "2069",
+            "object_type": "pdb_medicine",
+            "object_id": "2429",
+            "page_start": "1",
+            "page_end": "2",
+            "locator": "Dafni–Böck 2019 pp1–2 metodologia",
+            "claim_summary": "Metodologia delle medicine bibliche non consente di attribuire automaticamente ricette dell'albicocco ai versetti.",
+            "checked_at": "2026-11-21 17:21:25"
+          },
+          {
+            "id": "6476",
+            "source_id": "8984",
+            "object_type": "pdb_medicine",
+            "object_id": "2429",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Ann Trop Paediatr 30(1):39–43, abstract originale, PMID 20196932",
+            "claim_summary": "Serie retrospettiva di 13 pazienti pediatrici ricoverati in terapia intensiva dopo ingestione di semi; non incidenza generale o soglia di sicurezza.",
+            "checked_at": "2026-11-29 16:15:25"
+          },
+          {
+            "id": "6477",
+            "source_id": "8985",
+            "object_type": "pdb_medicine",
+            "object_id": "2429",
+            "page_start": "",
+            "page_end": "",
+            "locator": "BMJ Case Reports 2017, PMC5623210, abstract e Case presentation",
+            "claim_summary": "Caso di esposizione cronica al cianuro associata a estratti autoassunti di semi di albicocca; non stima del rischio generale.",
+            "checked_at": "2026-11-29 16:15:27"
+          },
+          {
+            "id": "6478",
+            "source_id": "8986",
+            "object_type": "pdb_medicine",
+            "object_id": "2429",
+            "page_start": "",
+            "page_end": "",
+            "locator": "NCI PDQ, Health Professional Version, General Information e Human Studies",
+            "claim_summary": "Evidenze cliniche insufficienti a sostenere efficacia oncologica di amigdalina/laetrile; rischio di intossicazione da cianuro.",
+            "checked_at": "2026-11-29 16:15:30"
+          },
+          {
+            "id": "6479",
+            "source_id": "8937",
+            "object_type": "pdb_medicine",
+            "object_id": "2429",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Regolamento UE 2023/915, testo consolidato 19 agosto 2026, allegato I voce 2.3.4",
+            "claim_summary": "Tenori massimi di acido cianidrico per le categorie commerciali di semi di albicocca specificate; non dosaggi individuali sicuri.",
+            "checked_at": "2026-11-29 16:15:32"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    }
+  ]
+}
