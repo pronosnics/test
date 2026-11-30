@@ -11,7 +11,7 @@
     "retain_botany": 5
   },
   "P02": {
-    "status": "L01 and L02 closed; L03 nine sources published and 17 relations verified; two medicines awaiting final approval",
+    "status": "completed: all three lots closed; 3 new published medicines, 17 published sources, 29 relations",
     "lots": [
       {
         "id": "R07-P02-L01",
@@ -66,7 +66,7 @@
           3953
         ],
         "focus": "Food vs medicinal uses, lentil and common wheat; distinguish nutrition trials, preparations, allergies, gluten, no transfer across wheat taxa.",
-        "status": "9 sources published, 17 links verified, medicines pending final publication approval",
+        "status": "completed: medicines 9506 and 9507 published and verified",
         "journal": "APPARATI_A3_R07_P02_L03_JOURNAL_2026-11-30.json",
         "medicine_draft_ids": [
           9506,
@@ -127,7 +127,8 @@
           6883,
           6884,
           6885
-        ]
+        ],
+        "closure": "APPARATI_A3_R07_P02_L03_CHIUSURA_2026-12-01.json"
       }
     ],
     "requirements": [
@@ -138,12 +139,15 @@
     ]
   },
   "P03": {
-    "status": "not started",
+    "status": "completed operationally; final closure verdict awaiting approval",
     "one_final_reconciliation": true,
     "checks": [
       "Reconcile all nine decisions and any new draft/published IDs, sources and structural links, no duplication, R05/R06 fields, explicit authorizations, reservations and journal.",
       "Final verdict subject to approval; R08 not started."
-    ]
+    ],
+    "verdict": "APPARATI_A3_R07_VERBALE_CONCLUSIVO_2026-12-01.json",
+    "verdict_commit": "ef6daff82b0fa0f44ffdc5d8b5a6baf8fb367059",
+    "result": "All defined checks passed; 202 medicinal records, 201 published, 1 prior draft; no null/zero plant ids; six taxa deliberately retained in botany; R08 not started"
   },
   "stop_rule": "Close when all nine decisions are documented, necessary dossiers verified and authorized changes reconciled once. No target of 100% medicinal monographs."
 }
