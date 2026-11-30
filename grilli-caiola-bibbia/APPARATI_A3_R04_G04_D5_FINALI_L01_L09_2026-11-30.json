@@ -1,0 +1,209 @@
+{
+  "scope": "G04-D5: nine final audit manifests; selected limit fields, not independent validation or full comparison; L02 historical pending superseded by closure checkpoint D4",
+  "date": "2026-11-30",
+  "reports": [
+    {
+      "file": "APPARATI_A3_R04_L01_FINAL_AUDIT_2026-11-29.json",
+      "blob": "96793bfa5ef8f08fc30086a45c2c0ab7ad32b7d2",
+      "keys": [
+        "phase",
+        "records",
+        "scope",
+        "pending"
+      ],
+      "limits": [
+        "public HTTP audit",
+        "R05/R06 structured fields",
+        "full text where unavailable",
+        "duplicate source pairs with distinct claims not merged"
+      ],
+      "totals": null,
+      "phase": "R04-L01",
+      "reconciliation": null
+    },
+    {
+      "file": "APPARATI_A3_R04_L02_FINAL_AUDIT_2026-11-29.json",
+      "blob": "8ce428c88b709578d71fb11552eb38dfbf171526",
+      "keys": [
+        "phase",
+        "audit",
+        "reconciliation",
+        "relations",
+        "published_sources",
+        "scope",
+        "candidates"
+      ],
+      "limits": null,
+      "totals": null,
+      "phase": "R04-L02",
+      "reconciliation": {
+        "historical_status": "pending"
+      }
+    },
+    {
+      "file": "APPARATI_A3_R04_L03_FINAL_AUDIT_2026-11-29.json",
+      "blob": "ff61e17d4c19ffe8dd94c8a7c25ee64b21d24ef6",
+      "keys": [
+        "phase",
+        "audit",
+        "sources",
+        "scope",
+        "relations",
+        "notes"
+      ],
+      "limits": [
+        "R05/R06 structured fields preserved.",
+        "X. strumarium human evidence is interspecific comparison, not X. spinosum clinical evidence.",
+        "No dose extrapolation or safety threshold from observational or animal data."
+      ],
+      "totals": null,
+      "phase": "R04-L03",
+      "reconciliation": null
+    },
+    {
+      "file": "APPARATI_A3_R04_L04_FINAL_AUDIT_2026-11-29.json",
+      "blob": "72d9283b77c734449da645b0d27fcf3dd5d03ac8",
+      "keys": [
+        "phase",
+        "verified",
+        "records",
+        "totals",
+        "sources",
+        "renderer",
+        "reservations",
+        "liveRecheck"
+      ],
+      "limits": "Local renderer only; public HTTP/loopback not certified. Full texts not all collated; no exhaustive literature claim. R05/R06 reserved. Seven pre-existing multi-locator candidate groups on #2610 preserved unchanged; no new candidate groups.",
+      "totals": {
+        "original": 89,
+        "current": 105,
+        "added": 16
+      },
+      "phase": "R04-L04",
+      "reconciliation": null
+    },
+    {
+      "file": "APPARATI_A3_R04_L05_FINAL_AUDIT_2026-11-29.json",
+      "blob": "f5b73581dc9310db8a5d72517f467b30c8df00b6",
+      "keys": [
+        "phase",
+        "verified",
+        "records",
+        "totals",
+        "sources",
+        "renderer",
+        "reservations"
+      ],
+      "limits": "Local renderer only; public HTTP/loopback not certified. Full texts not all collated; no exhaustive literature claim. R05/R06 reserved. HTML normalization #2194 verified separately.",
+      "totals": {
+        "original": 46,
+        "current": 62,
+        "added": 16
+      },
+      "phase": "R04-L05",
+      "reconciliation": null
+    },
+    {
+      "file": "APPARATI_A3_R04_L06_FINAL_AUDIT_2026-11-29.json",
+      "blob": "ff11aaae60ba99fdb160719085b87a5763bdff77",
+      "keys": [
+        "phase",
+        "verified",
+        "records",
+        "summary",
+        "evidence",
+        "audit",
+        "reservations"
+      ],
+      "limits": "Renderer locale, non HTTP pubblico; collazioni e letteratura non esaustive; assenza della monografia medicinale Lolium rinviata a R07; titoli, immagini, SEO e metadati monografie invariati.",
+      "totals": {
+        "monographs": 7,
+        "originalRelations": 61,
+        "totalRelations": 86,
+        "newRelations": 25,
+        "newSources": 10,
+        "sourceStatusVerified": 16
+      },
+      "phase": "R04-L06",
+      "reconciliation": null
+    },
+    {
+      "file": "APPARATI_A3_R04_L07_FINAL_AUDIT_2026-11-29.json",
+      "blob": "850851af759a580f54b341f3162413a107aaa236",
+      "keys": [
+        "phase",
+        "verified",
+        "editorialAuditClean",
+        "scientificOperationalCompletion",
+        "monographs",
+        "oldTotal",
+        "total",
+        "newIds",
+        "sources",
+        "sources739",
+        "audit",
+        "localMainCleanCount",
+        "publicHttpVerified",
+        "reservations",
+        "next"
+      ],
+      "limits": [
+        "Preexisting provenance editorial marker on #3447, technical hash/bytes, retained unchanged as outside metadata approval; original snapshot contains exact same string.",
+        "Preexisting duplicate relation candidate #916/#4200 to dossier #1579 retained, distinct locators/claims.",
+        "Potential bibliographic equivalence #3429/#8536 retained; no merge without separate verification.",
+        "Metadata evidence_level, dates and translations R05/R06; partial source access as individual journals. No public HTTP verification. R04 residual P1 review still open."
+      ],
+      "totals": null,
+      "phase": "R04-L07",
+      "reconciliation": null
+    },
+    {
+      "file": "APPARATI_A3_R04_L08_FINAL_AUDIT_2026-11-29.json",
+      "blob": "e4c52e565db04376cc1f691f95c87b5a7f9ae4a4",
+      "keys": [
+        "phase",
+        "verified",
+        "totals",
+        "checks",
+        "sources",
+        "audit",
+        "existingSourceAudit",
+        "reservations"
+      ],
+      "limits": "Preexisting group #995/#4161 preserved; normalization href #2171 documented; source access limitations per individual journals; HTTP pubblico not certified; R05/R06 reserved.",
+      "totals": {
+        "monographs": 10,
+        "existingSourceUpdated": 1,
+        "newSources": 11,
+        "originalRelations": 100,
+        "finalRelations": 124,
+        "newLinks": 24
+      },
+      "phase": "R04-L08",
+      "reconciliation": null
+    },
+    {
+      "file": "APPARATI_A3_R04_L09_FINAL_AUDIT_2026-11-29.json",
+      "blob": "426f7f1e1dc3d03a4b0473457ba4e34a38704d4f",
+      "keys": [
+        "scope",
+        "sourceStatus",
+        "sourceStatusMethod",
+        "audit",
+        "counts",
+        "journals",
+        "limits"
+      ],
+      "limits": "AB journal retrospettivo; no attestazione byte-per-byte dello snapshot iniziale Lawsonia; audit locale non pubblico; riserve documentarie individuali. EF journal live finale.",
+      "totals": {
+        "monographs": 12,
+        "sources": 14,
+        "priorRelations": 163,
+        "newRelations": 28,
+        "finalRelations": 191
+      },
+      "phase": "R04-L09",
+      "reconciliation": null
+    }
+  ]
+}
