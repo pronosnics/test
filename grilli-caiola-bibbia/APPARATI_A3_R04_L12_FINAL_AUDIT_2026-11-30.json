@@ -1,0 +1,1699 @@
+{
+  "scope": "R04-L12 A-H",
+  "date": "2026-11-30",
+  "reports": [
+    {
+      "file": "APPARATI_A3_R04_L12_AB_RECHECK_2026-11-30.json",
+      "sha": "2da485f4d52cf0827ed1cf4ea94333faa4150786"
+    },
+    {
+      "file": "APPARATI_A3_R04_L12_C_MONOGRAPHS_RECHECK_2026-11-30.json",
+      "sha": "3524c9c36939aed60d9ec41f9afe71b58e224df7"
+    },
+    {
+      "file": "APPARATI_A3_R04_L12_C_SOURCES_RECHECK_2026-11-30.json",
+      "sha": "7862f1d6b0bdbb030b505b52b098796442a3a6b5"
+    },
+    {
+      "file": "APPARATI_A3_R04_L12_D_RECHECK_2026-11-30.json",
+      "sha": "cb86eb09abeff0846dd2d57269ee9d06ff2b0c65"
+    },
+    {
+      "file": "APPARATI_A3_R04_L12_E_RECHECK_2026-11-30.json",
+      "sha": "be8c0679a173767eebf7007adeae290966b930ed"
+    },
+    {
+      "file": "APPARATI_A3_R04_L12_F_RECHECK_2026-11-30.json",
+      "sha": "76867a1071f8555087772276aa646569edf7f7e1"
+    },
+    {
+      "file": "APPARATI_A3_R04_L12_G_RECHECK_2026-11-30.json",
+      "sha": "04500132f224b4694db4eb960d8201cb3f1af92b"
+    },
+    {
+      "file": "APPARATI_A3_R04_L12_H_RECHECK_2026-11-30.json",
+      "sha": "155879fbd28f79d634dd9faf81fe3487dda46432"
+    }
+  ],
+  "sums": {
+    "monographs": 21,
+    "sources": 39,
+    "unique_ids": 60,
+    "final_relations": 258,
+    "links": 72,
+    "original_relations": 186,
+    "unique_links": 72,
+    "contiguous": true,
+    "duplicate_groups": 6,
+    "all_records_equal": true,
+    "all_relations_equal": true,
+    "audit_count": 60,
+    "audit_ok": 60
+  },
+  "rows": [
+    {
+      "id": 4752,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 11,
+      "original": 9,
+      "preserved": 9,
+      "added": [
+        "6654",
+        "6655"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 4753,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 6,
+      "original": 4,
+      "preserved": 4,
+      "added": [
+        "6656",
+        "6657"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 3124,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 20,
+      "original": 17,
+      "preserved": 17,
+      "added": [
+        "6658",
+        "6659",
+        "6660"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 3125,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 16,
+      "original": 13,
+      "preserved": 13,
+      "added": [
+        "6661",
+        "6662",
+        "6663"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 2260,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 15,
+      "original": 12,
+      "preserved": 12,
+      "added": [
+        "6664",
+        "6665",
+        "6666"
+      ],
+      "duplicates": [
+        {
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "2260",
+          "row_count": "2",
+          "first_id": "1293",
+          "last_id": "1294"
+        },
+        {
+          "source_id": "2042",
+          "object_type": "pdb_plant",
+          "object_id": "2260",
+          "row_count": "2",
+          "first_id": "1295",
+          "last_id": "1296"
+        },
+        {
+          "source_id": "2043",
+          "object_type": "pdb_plant",
+          "object_id": "2260",
+          "row_count": "2",
+          "first_id": "1297",
+          "last_id": "1298"
+        }
+      ]
+    },
+    {
+      "id": 2265,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 5,
+      "original": 2,
+      "preserved": 2,
+      "added": [
+        "6667",
+        "6668",
+        "6669"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 2271,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 13,
+      "original": 10,
+      "preserved": 10,
+      "added": [
+        "6670",
+        "6671",
+        "6672"
+      ],
+      "duplicates": [
+        {
+          "source_id": "2042",
+          "object_type": "pdb_plant",
+          "object_id": "2271",
+          "row_count": "2",
+          "first_id": "1314",
+          "last_id": "1315"
+        }
+      ]
+    },
+    {
+      "id": 2278,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 4,
+      "original": 1,
+      "preserved": 1,
+      "added": [
+        "6673",
+        "6674",
+        "6675"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 2272,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 14,
+      "original": 9,
+      "preserved": 9,
+      "added": [
+        "6676",
+        "6677",
+        "6678",
+        "6679",
+        "6680"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 2279,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 6,
+      "original": 1,
+      "preserved": 1,
+      "added": [
+        "6681",
+        "6682",
+        "6683",
+        "6684",
+        "6685"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 807,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 29,
+      "original": 24,
+      "preserved": 24,
+      "added": [
+        "6686",
+        "6687",
+        "6688",
+        "6689",
+        "6690"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 812,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 4,
+      "original": 3,
+      "preserved": 3,
+      "added": [
+        "6696"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 4986,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 14,
+      "original": 9,
+      "preserved": 9,
+      "added": [
+        "6691",
+        "6692",
+        "6693",
+        "6694",
+        "6695"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 3597,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 16,
+      "original": 12,
+      "preserved": 12,
+      "added": [
+        "6697",
+        "6698",
+        "6699",
+        "6700"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 3598,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 9,
+      "original": 5,
+      "preserved": 5,
+      "added": [
+        "6701",
+        "6702",
+        "6703",
+        "6704"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 3630,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 18,
+      "added": [
+        "6705",
+        "6706",
+        "6707",
+        "6708"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 3631,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 12,
+      "added": [
+        "6709",
+        "6710",
+        "6711",
+        "6712"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 152,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 18,
+      "added": [
+        "6713",
+        "6714",
+        "6715"
+      ],
+      "duplicates": [
+        {
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "152",
+          "row_count": "2",
+          "first_id": "14",
+          "last_id": "4801"
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 9,
+      "added": [
+        "6716",
+        "6717",
+        "6718",
+        "6719"
+      ],
+      "duplicates": [
+        {
+          "source_id": "136",
+          "object_type": "pdb_medicine",
+          "object_id": "156",
+          "row_count": "2",
+          "first_id": "18",
+          "last_id": "27"
+        }
+      ]
+    },
+    {
+      "id": 4799,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 11,
+      "added": [
+        "6720",
+        "6721"
+      ],
+      "duplicates": []
+    },
+    {
+      "id": 4800,
+      "recordEqual": true,
+      "relationsEqual": true,
+      "status": "publish",
+      "total": 8,
+      "added": [
+        "6722",
+        "6723",
+        "6724",
+        "6725"
+      ],
+      "duplicates": []
+    }
+  ],
+  "sources": [
+    {
+      "id": 9213,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9214,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 3121,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9219,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9220,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9221,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9228,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9229,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9230,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9231,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9232,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9233,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 4978,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9246,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9247,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9248,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9249,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9250,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 3608,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 3609,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 7278,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9260,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9261,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9262,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 3642,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9270,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9271,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9272,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9273,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 5835,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9281,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9282,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9283,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9284,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 4789,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9292,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9293,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9294,
+      "recordEqual": true,
+      "status": "publish"
+    },
+    {
+      "id": 9295,
+      "recordEqual": true,
+      "status": "publish"
+    }
+  ],
+  "audit": [
+    {
+      "id": 4752,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 4759,
+        "plate_id": 4759,
+        "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/anthemis_cotula_tavola_botanica.webp",
+        "featured_alt": "Anthemis cotula L. — camomilla fetida, portamento, foglie bipennatosette, capolini bianchi e gialli, ricettacolo con pagliette e achenio costato"
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 4,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 4753,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 3124,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 3136,
+        "plate_id": 3136,
+        "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/atl-0196-skali-salsola-kali-tavola-originale.webp",
+        "featured_alt": "Salsola kali L., salsola spinosa costiera: pianta annuale ramificata con foglie strette carnose a punta spinosa, fiori minuti, frutti alati e paesaggio dunale"
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 4,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 3125,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 2260,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 2261,
+        "plate_id": 2261,
+        "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/atl-0156-pinus-brutia-tavola-botanica.webp",
+        "featured_alt": "Tavola botanica originale di Pinus brutia Ten. con pino intero, aghi a coppie, coni legnosi, strobili polliniferi, semi alati e corteccia rossiccia"
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 4,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 2265,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 2271,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 2273,
+        "plate_id": 2273,
+        "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/atl-0157-pinus-halepensis-tavola-botanica.webp",
+        "featured_alt": "Tavola botanica di Pinus halepensis Mill. con albero mediterraneo, aghi riuniti a coppie, coni peduncolati, strobili maschili, semi alati e corteccia"
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 4,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 2278,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 2272,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 2274,
+        "plate_id": 2274,
+        "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/atl-0158-pinus-pinea-tavola-botanica.webp",
+        "featured_alt": "Tavola botanica originale di Pinus pinea L.: pino domestico a chioma a parasole, aghi in coppia, grandi coni legnosi, strobili maschili, corteccia e pinoli commestibili"
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 4,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 2279,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 807,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 7391,
+        "plate_id": 7391,
+        "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/mutarda-nigra-tavola-revisionata.webp",
+        "featured_alt": "Mutarda nigra, senape nera: tavola con foglie lobate, fiori gialli, racemo fruttifero a silique erette e semi scuri."
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 4,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 812,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 4986,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 3597,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 3613,
+        "plate_id": 3613,
+        "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/atl-0236-mutarda-arvensis-tavola-botanica.webp",
+        "featured_alt": "Illustrazione botanica originale senza scritte di Mutarda arvensis, sinonimo Sinapis arvensis: fiori gialli a quattro petali, foglie lobate, silique con lungo rostro e semi."
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 4,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 3598,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 3630,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 3654,
+        "plate_id": 3654,
+        "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/atl-0245-styrax-benzoin-tavola-botanica.webp",
+        "featured_alt": "Illustrazione botanica originale senza scritte di Styrax benzoin Dryand.: foglie verdi con peli biancastri inferiori, grappoli di fiori bianchi, frutti, semi e resina sulla corteccia."
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 4,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 3631,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 152,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 188,
+        "plate_id": 188,
+        "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/pdb-atlante/ficus-carica-tavola.webp",
+        "featured_alt": "Tavola botanica moderna del fico, foglie lobate e fichi, cromolitografia ottocentesca reinterpretata"
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 4,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 156,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 4799,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 4804,
+        "plate_id": 4804,
+        "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/armoracia_rusticana_tavola_botanica.webp",
+        "featured_alt": "Armoracia rusticana — rafano con radice carnosa, foglie, racemi di fiori bianchi e siliquette"
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 4,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 4800,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9213,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9214,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 3121,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9219,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9220,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9221,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9228,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9229,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9230,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9231,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9232,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9233,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 4978,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9246,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9247,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9248,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9249,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9250,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 3608,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 3609,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 7278,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9260,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9261,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9262,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 3642,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9270,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9271,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9272,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9273,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 5835,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9281,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9282,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9283,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9284,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 4789,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9292,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9293,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9294,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    },
+    {
+      "id": 9295,
+      "method": "local_atlas_main",
+      "wordpress": {
+        "featured_id": 0,
+        "plate_id": 0,
+        "featured_url": null,
+        "featured_alt": null
+      },
+      "public_http_verified": false,
+      "local_main_audit_complete": true,
+      "h1_count": 1,
+      "possible_editorial_notes": [],
+      "image_count": 0,
+      "missing_alt_count": 0,
+      "warnings": [],
+      "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+    }
+  ],
+  "limits": "Ricontrollo integrale dei record e relazioni rispetto agli otto journal finali; nuovi link contigui, sei gruppi candidati preesistenti preservati. Non audit esaustivo di tutte le fonti originarie collegate, né collazione degli integrali mancanti o verifica HTTP pubblica/SEO/asset. Limite chiamate iniziale risolto suddividendo il lavoro."
+}
