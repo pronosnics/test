@@ -1,0 +1,2751 @@
+{
+  "scope": "Historical checkpoint candidates L01-L03 vs G02 live snapshot; latest by modified; full string meta hashes for follow-up",
+  "out": [
+    {
+      "file": "APPARATI_A3_R04_L01A_JOURNAL_2026-11-29.json",
+      "blob": "d69a75bba67809f3eba8e9c185ca9f5007b620fd",
+      "records": [
+        {
+          "id": 1358,
+          "type": "pdb_plant",
+          "path": "/after",
+          "status": "publish",
+          "modified": "2026-11-29 10:31:04",
+          "body_sha": "e608ecd2d7fdca23b9152a3836906a6fd6149ec1a1f6893f00dc9dab831b68e3",
+          "bodyEqual": true,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "544ba2111c10a075c8ce2b965e6a6343d6d73d82eead5c0881b0427ceb3cc289",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "c4c1c36dba092c7f1d99941f3de1000bf3177fdd88c0087329c230103a556be4",
+            "pdb_scientific_synonyms": "72694d4e21cce849cca93ed1d2c6794adb7005408238d9d74af9dd72f1522b7a",
+            "pdb_vernacular_names": "8ef4e16bc436f5789ce0e1c22413438478dbfe200c2931ed9d667a45de882b66",
+            "pdb_morphology": "e98b520bf77180a20d9b07380fcb261deaf1152d6898dcb321b63f6b8de26fc2",
+            "pdb_habitat": "274b39ad905fa5e032602ad0b8245e3d1d7d7f7317ca2440243e7e89e1125065",
+            "pdb_distribution": "d8781a7d292a0b836a00b9a7afcc37722b41368418ee3a52d6c4dd6a07abd61f",
+            "pdb_uses_nonmedical": "e958393749475d7ae462eccad25ea2af87cf351ed8e6f8919a443ff3461e3cc9",
+            "pdb_history": "0005b2bcf671ae6983d27ada752019d28df2d2551fa11d3a44fd4ad42189a52b",
+            "pdb_biblical_overview": "f8fcc616c225804504d299b2821e7a3e5d1c5258112c310b023d6ec469322b84",
+            "pdb_parts": "324c75d05f391ae0fc013b5a143d4c4411943ee5adb53f086b2dbf12e43a3735",
+            "pdb_plate_media_id": "80b6b4d2701219ca5adae9c5de9f7a00cb5773ee51ac5c446cb4b8c31704904e",
+            "pdb_image_provenance": "db94375c5f228ea2dee94b4f00eaa79ddcf9d2bb52c941ce4a6c7bee465e5dfb",
+            "pdb_botanical_reviewed_at": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        }
+      ],
+      "relations": []
+    },
+    {
+      "file": "APPARATI_A3_R04_L01B1_CONTENT_JOURNAL_2026-11-29.json",
+      "blob": "6530ca2658c56ce82222614754dcbf6097474703",
+      "records": [
+        {
+          "id": 6599,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 10:44:28",
+          "body_sha": "173b8b550218a0b587d17d101a9ee98e7f7ff088b7d8fd139bff231b0bb35837",
+          "bodyEqual": true,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "6d8f83f6fdb7d7ed0fd73095172dc7f7185fd50512c187c349460bdaf1207ccb",
+            "pdb_authorship": "2bce36083226ddad5ccf2c582c665fe33a7699519a7bb978ed75555ad50c5391",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "795b651570a2cd81e295493b8e7cd7d6cca389ed24dba1bab34171e2b9a83603",
+            "pdb_scientific_synonyms": "fc0fdd6f323e8c815b52c5f26529817b43798e24bddccb34656ccc8b6c064aca",
+            "pdb_vernacular_names": "3978bb4971e366f479d0539054bc96264f232273dac35b17a609777663b39d43",
+            "pdb_morphology": "15c37530d9739446b81f6b3715b16c3701519d7b39169e192c8b207a0d13e727",
+            "pdb_habitat": "2fd7cb578112c8c95ea6708608b561e9f2f9901a484906c416259a0515e4220d",
+            "pdb_distribution": "e684752625b2afe90b8343109e963d0d44ebff7314ba65fa02135d410f5d6b82",
+            "pdb_uses_nonmedical": "18f56c4826caa26cb08701f9edf4e23e9be1e2a50428642ccdf28efc82812e00",
+            "pdb_history": "879f2026d772e6044d4a218edfae584f79b5bb5a7450712b2be89b7e22f9bc7a",
+            "pdb_biblical_overview": "e2a7b49e58585ea2bcd47ed9cb119144bff942cf5f362b5b29b9b0c4cdee7ecb",
+            "pdb_parts": "dc881945063881fe78469e47c13c62012a3f40dd30aa0e47e9e3dae43991770e",
+            "pdb_plate_media_id": "da7b878e5a6662bdc36381b4fe513e0c3ae614a23b21d8de2ebe5d00d6c3ea10",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "059da136dbf487af96e836ebb9e751b446402f1865b6089b797505d77749ae92",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 6600,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 10:44:33",
+          "body_sha": "3c0e58cb1f2d15db802aba42b8ec33cc083a8541bba5b6ec4b352ff77d1a2fb3",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "plant_id": "6599"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "6f35a935facaecb7d5ddbb2bcd2b97320122ffaaad37f98ff39f050312bbfb66",
+            "pdb_part": "1455302d5fd554adebf0b3c7ce48411dd1e0cdb9c7aede59769b72898da5b2c7",
+            "pdb_tradition": "8c9d27d7f54ad678d843c7b745a994b9d9fcbcc6abbaff339c63cac92f05892f",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_activity": "2a7561fcef9bf43aff0828cfdefbc30196b7a85d579d4beb7c7a143904972023",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "4a9f226d10f0992ea497b4cf25bc0e3b4f0868616aac6984af02d1b47d704f31",
+            "pdb_compounds": "f8f86eccc3786c6ebd4181ce4ff45feee4e8f0c54edb454dae7c66caf8159742",
+            "pdb_side_effects": "3ffa25c7c758e695d923275fc5cabe0ec12c402531b07ff23661eee86dadebba",
+            "pdb_contraindications": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_interactions": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_last_science_review": "059da136dbf487af96e836ebb9e751b446402f1865b6089b797505d77749ae92",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6394,
+          "path": "/records/0/relations/items/22",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6395,
+          "path": "/records/0/relations/items/23",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6396,
+          "path": "/records/1/relations/items/12",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6397,
+          "path": "/records/1/relations/items/13",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L01B1_PUBLICATION_JOURNAL_2026-11-29.json",
+      "blob": "9d4169763a16f35d8d23fd6c92b1655c6b18ecd5",
+      "records": [
+        {
+          "id": 6599,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-26 07:28:06",
+          "body_sha": "f315476513f454bdbd543e460b2e8fa9d7803e0e55f6c34848d1100ff1d14cea",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "6d8f83f6fdb7d7ed0fd73095172dc7f7185fd50512c187c349460bdaf1207ccb",
+            "pdb_authorship": "2bce36083226ddad5ccf2c582c665fe33a7699519a7bb978ed75555ad50c5391",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "795b651570a2cd81e295493b8e7cd7d6cca389ed24dba1bab34171e2b9a83603",
+            "pdb_scientific_synonyms": "fc0fdd6f323e8c815b52c5f26529817b43798e24bddccb34656ccc8b6c064aca",
+            "pdb_vernacular_names": "3978bb4971e366f479d0539054bc96264f232273dac35b17a609777663b39d43",
+            "pdb_morphology": "15c37530d9739446b81f6b3715b16c3701519d7b39169e192c8b207a0d13e727",
+            "pdb_habitat": "2fd7cb578112c8c95ea6708608b561e9f2f9901a484906c416259a0515e4220d",
+            "pdb_distribution": "e684752625b2afe90b8343109e963d0d44ebff7314ba65fa02135d410f5d6b82",
+            "pdb_uses_nonmedical": "18f56c4826caa26cb08701f9edf4e23e9be1e2a50428642ccdf28efc82812e00",
+            "pdb_history": "879f2026d772e6044d4a218edfae584f79b5bb5a7450712b2be89b7e22f9bc7a",
+            "pdb_biblical_overview": "e2a7b49e58585ea2bcd47ed9cb119144bff942cf5f362b5b29b9b0c4cdee7ecb",
+            "pdb_parts": "dc881945063881fe78469e47c13c62012a3f40dd30aa0e47e9e3dae43991770e",
+            "pdb_plate_media_id": "da7b878e5a6662bdc36381b4fe513e0c3ae614a23b21d8de2ebe5d00d6c3ea10",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "059da136dbf487af96e836ebb9e751b446402f1865b6089b797505d77749ae92",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 6600,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-26 07:28:13",
+          "body_sha": "a7ccfa784c5cc1b873d070845566aa70f5456b8bdb77576d33d11005e40f8196",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "6599"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "6f35a935facaecb7d5ddbb2bcd2b97320122ffaaad37f98ff39f050312bbfb66",
+            "pdb_part": "1455302d5fd554adebf0b3c7ce48411dd1e0cdb9c7aede59769b72898da5b2c7",
+            "pdb_tradition": "8c9d27d7f54ad678d843c7b745a994b9d9fcbcc6abbaff339c63cac92f05892f",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_activity": "2a7561fcef9bf43aff0828cfdefbc30196b7a85d579d4beb7c7a143904972023",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "4a9f226d10f0992ea497b4cf25bc0e3b4f0868616aac6984af02d1b47d704f31",
+            "pdb_compounds": "f8f86eccc3786c6ebd4181ce4ff45feee4e8f0c54edb454dae7c66caf8159742",
+            "pdb_side_effects": "3ffa25c7c758e695d923275fc5cabe0ec12c402531b07ff23661eee86dadebba",
+            "pdb_contraindications": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_interactions": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_last_science_review": "059da136dbf487af96e836ebb9e751b446402f1865b6089b797505d77749ae92",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 8864,
+          "type": "pdb_source",
+          "path": "/sources/0",
+          "status": "publish",
+          "modified": "2026-11-29 10:42:28",
+          "body_sha": "17966e6f8db786c16ebaeb4c5bc0b7c025b35e08bfdd32e2e365e5c0c68e40c3",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2087109/"
+          },
+          "meta_hashes": {
+            "pdb_authors": "4fd1620c6857ad6cb18b76e02d407bf7cb6926c172f26f57ff9132e831230f90",
+            "pdb_title_full": "574fb76ea6448668b9402208054ff680cfe5b3f846338a61dc4bcee06ac79c3c",
+            "pdb_year": "a7be8e1fe282a37cd666e0632b17d933fa13f21addf4798fc0455bc166e2488c",
+            "pdb_source_type": "728632d7afe5f960fa1b213deb86bf91ec34358fcd86afb3a2bb3caaf27f193d",
+            "pdb_publisher": "43b3fae99828eae81db6eaf6db7a76f9b536ec696e7d4a216cc66d9161b97297",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_url": "da186a84b1dd4cb006faf628efa4a5bcf0279efe7a81292e6b76bfd355a10593",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 8865,
+          "type": "pdb_source",
+          "path": "/sources/1",
+          "status": "publish",
+          "modified": "2026-11-29 10:42:32",
+          "body_sha": "c9783b8645ae2b602036ccf8c8ad4fa84b0906cae6f8a9e0db68adeca13eb5eb",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "10.1111/j.1368-5031.2006.00864.x",
+            "url": "https://doi.org/10.1111/j.1368-5031.2006.00864.x"
+          },
+          "meta_hashes": {
+            "pdb_authors": "38bdc8a3f40b4757bc33d7e0712ed61b7aab801990062163f3758fbe76ca93af",
+            "pdb_title_full": "6bff665a38022434439ab7f656b1754bc3648eef504f832f3e325554bcaab129",
+            "pdb_year": "6f6a4e56098cfd9af29e3ae549503b370211a4e94421457fe4cfd39a38a1fa08",
+            "pdb_source_type": "cb8a6d0a9bc0abc8d8f0adb0bcd39e252ff1735429ad9a54c1e6bbcc0aedeafa",
+            "pdb_publisher": "d073b64a7b2b3019ecd9f67237833a3c3ea79aff35779799beba373a2a2ee684",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "331001ba75d8c8d828d83dafe8b4e4c0c76b35c8de76a787fc8a30777a6e8bbe",
+            "pdb_url": "8ab228f3d5752843cbba62025b14344b65085ad98b7fcbe6b4bc2df4cfef6f0d",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6394,
+          "path": "/records/0/relations/items/22",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6395,
+          "path": "/records/0/relations/items/23",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6394,
+          "path": "/records/0/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6395,
+          "path": "/records/0/added/1",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6396,
+          "path": "/records/1/relations/items/12",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6397,
+          "path": "/records/1/relations/items/13",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6396,
+          "path": "/records/1/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6397,
+          "path": "/records/1/added/1",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L01B2_CONTENT_JOURNAL_2026-11-29.json",
+      "blob": "17d7d56df45d64a8a488963ff1ec4d775769401c",
+      "records": [
+        {
+          "id": 5696,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 10:57:59",
+          "body_sha": "649b43b24fa8787de3f25f1a7b4422ec13a11290702df7f15cf3744af4c375c6",
+          "bodyEqual": true,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "a03ceba70afa749cb82112434dfa3f2f94d6bd83515ff87a0bcd1af16b1da61a",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "91b3a31b22320ba0727005cfbbea26d7ace59185218237ade4a0e589bb460521",
+            "pdb_scientific_synonyms": "9baadd354909333d0b64aa68bbb0f370dbc0a606e4a3c8555c07692da721ef67",
+            "pdb_vernacular_names": "74e09665ea2cfb3ee2b4649c1973f43e4f4ec87431d6217238df4d41a4d499d1",
+            "pdb_morphology": "1b872fe85d8a5e204950be23d8760590ec75d362a064eaaf673722c5450f0afa",
+            "pdb_habitat": "9cf10afff260c7c53257cd309be27969459278127ba5a8eb7622ae895d8a7487",
+            "pdb_distribution": "8cd154dca84099de6df28b321c26ab7e471c5dd7407ac075875985b3417b50db",
+            "pdb_uses_nonmedical": "24b994002b77d89991ede94ca7e6fe2d59fc3ff5ef78b0e7106bec0d7cd5aa12",
+            "pdb_history": "ea19539fea4a467a412c1eb22c43fad29c99c13fa94276df7d3a029baf9d33fb",
+            "pdb_biblical_overview": "645710354e4a2680bb8158b83250aaad1ef48a88d5a9dd5cb71f467b54f64939",
+            "pdb_parts": "9442928f5e92a87a1c1acff66ac8ab4fa2fbb4f49d6db488fc7e96f3784626c7",
+            "pdb_plate_media_id": "7b50cd2d97ecd8db6c377302afc512f2948668417a87caf8f7c528898692e628",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "059da136dbf487af96e836ebb9e751b446402f1865b6089b797505d77749ae92",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 1873,
+          "type": "pdb_plant",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 10:58:07",
+          "body_sha": "df31fafa243748ce7d860fcecc859e3f6d98b3d7e0e5d2f9e4eb7bd978f15e09",
+          "bodyEqual": true,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "623b809ad59d68de2b097a55e7f11357ebfceafa63a30bcf59682ba08fcf5454",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "0e44f363af6d2e0216589f8e6276e8255ebc6e9c4a648d5c17fdf8684292e452",
+            "pdb_scientific_synonyms": "851bb63ac3d9d4b57e6549c397f282cbdb6a93c2e633976caaafaaa63c178b6b",
+            "pdb_vernacular_names": "1bbad1bd805c10058559b815808d0f1cf07bf52c1d5e22cebd20a065b61f1f7c",
+            "pdb_morphology": "e2b7ade67f85c03435a836461291f4b9e8bc9c4d2abdf23b670d3981d5a2e8da",
+            "pdb_habitat": "a3bb416c13a9f71e35303e18bafde5b1eef75c348f2faaba58056cccb7e6afd6",
+            "pdb_distribution": "d3300297edd916456b235544ccc0abc8814e898251a246b1f4b1cd07d35155a3",
+            "pdb_uses_nonmedical": "236509651a304520d1d31719cfcb6dc2025482b08aeda4118a3fd072462276aa",
+            "pdb_history": "b51e22cbb90b81cf4f08e5547fe61e8ec4b2db4ce68e739d9e0a6562ed88aa39",
+            "pdb_biblical_overview": "aaca48b791bc63ad21678bac3315f8ca390be7b316d856d8130d0fda691c67ae",
+            "pdb_parts": "ec5ed83f2a00f134e90e75876c9bb6aa5783c19b248536eba2ddde9a822f1b53",
+            "pdb_plate_media_id": "952795a1f797b5c993ffc5d074b143eae036a499995e63f3dbd56ebba4e4ed9d",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 1892,
+          "type": "pdb_plant",
+          "path": "/records/2/record",
+          "status": "publish",
+          "modified": "2026-11-29 10:58:17",
+          "body_sha": "352ca2096303d332131e175c86798b6f744f309f3be2837a1284c21ef36320b5",
+          "bodyEqual": true,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "8baf41ef10a8b0004a2f458d44d03ec3672e20313fef437ac653db6a012ed54c",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "250c0978db9536eb7d40c9365116f8f3cbcda734c83e3fada5e02408efaf7584",
+            "pdb_scientific_synonyms": "0b592dddc236779a2d5960987754bde5c0b22aac3ce1e27559b2fb89c72115d2",
+            "pdb_vernacular_names": "3ddc16857a86e413e14d119cd775cc9054f5b058baac7956969afd9588329d70",
+            "pdb_morphology": "11aace80547155f937f74229055ba417011711dc6bedffaec3c50a1feaab48ff",
+            "pdb_habitat": "2b0de583427a712f0bd6835d9b608d1827e079ef624a94e6339b0621e0cc1a48",
+            "pdb_distribution": "73b70a82fabac476d0cf0b381a0e6f29e6ec49a37bed592c6d2b9f659c8dc61e",
+            "pdb_uses_nonmedical": "08390cb386b69e97c60b86ed8e4b703df74f2c359c68cbc609082f27c21fafe1",
+            "pdb_history": "f6b9604e5dc2e58384c8e278afe55a00f9b335cd47138edd4d1c04d88d080207",
+            "pdb_biblical_overview": "5fd2c9759cbc1fc498491b4324098002dfcdf7e8aeab5e9b7422844dac604c1f",
+            "pdb_parts": "6edd9b8a3d68f1b0902ef2f6fc5ae0367a554d1cba2a72fbbc9a582dae7515b2",
+            "pdb_plate_media_id": "5932cb6e58ef979208d6b91fcfe0d47c278d78451e733978d35f8b14db88c305",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 1877,
+          "type": "pdb_medicine",
+          "path": "/records/3/record",
+          "status": "publish",
+          "modified": "2026-11-29 10:58:24",
+          "body_sha": "af1acd9e3d145c1a27e139c3a84136c294be4dcd43f4a516ee632244f6d7b8b7",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "plant_id": "1873"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "a0b5322afbb030d7c3c8d9c63bc05fb133843d319efaab413da4180d2b4a9c3d",
+            "pdb_part": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_tradition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_activity": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_compounds": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_side_effects": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_contraindications": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_interactions": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_last_science_review": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6398,
+          "path": "/records/0/relations/items/16",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6399,
+          "path": "/records/1/relations/items/8",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6400,
+          "path": "/records/1/relations/items/9",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6401,
+          "path": "/records/1/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6402,
+          "path": "/records/2/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6403,
+          "path": "/records/2/relations/items/11",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6404,
+          "path": "/records/2/relations/items/12",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L01B2_PUBLICATION_JOURNAL_2026-11-29.json",
+      "blob": "0b596b766f80d448bff2f1c3729f1fa112af8e8a",
+      "records": [
+        {
+          "id": 5696,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-26 07:27:57",
+          "body_sha": "dce5bec72a94c11f2ffeb7dddd981deb5d1710865a42a266d1268121da80119e",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "a03ceba70afa749cb82112434dfa3f2f94d6bd83515ff87a0bcd1af16b1da61a",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "91b3a31b22320ba0727005cfbbea26d7ace59185218237ade4a0e589bb460521",
+            "pdb_scientific_synonyms": "9baadd354909333d0b64aa68bbb0f370dbc0a606e4a3c8555c07692da721ef67",
+            "pdb_vernacular_names": "74e09665ea2cfb3ee2b4649c1973f43e4f4ec87431d6217238df4d41a4d499d1",
+            "pdb_morphology": "1b872fe85d8a5e204950be23d8760590ec75d362a064eaaf673722c5450f0afa",
+            "pdb_habitat": "9cf10afff260c7c53257cd309be27969459278127ba5a8eb7622ae895d8a7487",
+            "pdb_distribution": "8cd154dca84099de6df28b321c26ab7e471c5dd7407ac075875985b3417b50db",
+            "pdb_uses_nonmedical": "24b994002b77d89991ede94ca7e6fe2d59fc3ff5ef78b0e7106bec0d7cd5aa12",
+            "pdb_history": "ea19539fea4a467a412c1eb22c43fad29c99c13fa94276df7d3a029baf9d33fb",
+            "pdb_biblical_overview": "645710354e4a2680bb8158b83250aaad1ef48a88d5a9dd5cb71f467b54f64939",
+            "pdb_parts": "9442928f5e92a87a1c1acff66ac8ab4fa2fbb4f49d6db488fc7e96f3784626c7",
+            "pdb_plate_media_id": "7b50cd2d97ecd8db6c377302afc512f2948668417a87caf8f7c528898692e628",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "059da136dbf487af96e836ebb9e751b446402f1865b6089b797505d77749ae92",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 1873,
+          "type": "pdb_plant",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-26 09:20:56",
+          "body_sha": "e1fcbc9e6608fa9ef50ff354e51edd807055f3930cea1d6da8a5ec95c99b510d",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "623b809ad59d68de2b097a55e7f11357ebfceafa63a30bcf59682ba08fcf5454",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "0e44f363af6d2e0216589f8e6276e8255ebc6e9c4a648d5c17fdf8684292e452",
+            "pdb_scientific_synonyms": "851bb63ac3d9d4b57e6549c397f282cbdb6a93c2e633976caaafaaa63c178b6b",
+            "pdb_vernacular_names": "1bbad1bd805c10058559b815808d0f1cf07bf52c1d5e22cebd20a065b61f1f7c",
+            "pdb_morphology": "e2b7ade67f85c03435a836461291f4b9e8bc9c4d2abdf23b670d3981d5a2e8da",
+            "pdb_habitat": "a3bb416c13a9f71e35303e18bafde5b1eef75c348f2faaba58056cccb7e6afd6",
+            "pdb_distribution": "d3300297edd916456b235544ccc0abc8814e898251a246b1f4b1cd07d35155a3",
+            "pdb_uses_nonmedical": "236509651a304520d1d31719cfcb6dc2025482b08aeda4118a3fd072462276aa",
+            "pdb_history": "b51e22cbb90b81cf4f08e5547fe61e8ec4b2db4ce68e739d9e0a6562ed88aa39",
+            "pdb_biblical_overview": "aaca48b791bc63ad21678bac3315f8ca390be7b316d856d8130d0fda691c67ae",
+            "pdb_parts": "ec5ed83f2a00f134e90e75876c9bb6aa5783c19b248536eba2ddde9a822f1b53",
+            "pdb_plate_media_id": "952795a1f797b5c993ffc5d074b143eae036a499995e63f3dbd56ebba4e4ed9d",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 1892,
+          "type": "pdb_plant",
+          "path": "/records/2/record",
+          "status": "publish",
+          "modified": "2026-11-26 09:33:16",
+          "body_sha": "ea3b32504d2b1a003bc3b3ca1b3fc062fb381f7217fcec6df8e33d391717f7a2",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "8baf41ef10a8b0004a2f458d44d03ec3672e20313fef437ac653db6a012ed54c",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "250c0978db9536eb7d40c9365116f8f3cbcda734c83e3fada5e02408efaf7584",
+            "pdb_scientific_synonyms": "0b592dddc236779a2d5960987754bde5c0b22aac3ce1e27559b2fb89c72115d2",
+            "pdb_vernacular_names": "3ddc16857a86e413e14d119cd775cc9054f5b058baac7956969afd9588329d70",
+            "pdb_morphology": "11aace80547155f937f74229055ba417011711dc6bedffaec3c50a1feaab48ff",
+            "pdb_habitat": "2b0de583427a712f0bd6835d9b608d1827e079ef624a94e6339b0621e0cc1a48",
+            "pdb_distribution": "73b70a82fabac476d0cf0b381a0e6f29e6ec49a37bed592c6d2b9f659c8dc61e",
+            "pdb_uses_nonmedical": "08390cb386b69e97c60b86ed8e4b703df74f2c359c68cbc609082f27c21fafe1",
+            "pdb_history": "f6b9604e5dc2e58384c8e278afe55a00f9b335cd47138edd4d1c04d88d080207",
+            "pdb_biblical_overview": "5fd2c9759cbc1fc498491b4324098002dfcdf7e8aeab5e9b7422844dac604c1f",
+            "pdb_parts": "6edd9b8a3d68f1b0902ef2f6fc5ae0367a554d1cba2a72fbbc9a582dae7515b2",
+            "pdb_plate_media_id": "5932cb6e58ef979208d6b91fcfe0d47c278d78451e733978d35f8b14db88c305",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 1877,
+          "type": "pdb_medicine",
+          "path": "/records/3/record",
+          "status": "publish",
+          "modified": "2026-11-20 10:27:57",
+          "body_sha": "82d0829c7d0c0ab959a43223135c41c3b6f891a7f2869f1f1361288175e9203f",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "1873"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "a0b5322afbb030d7c3c8d9c63bc05fb133843d319efaab413da4180d2b4a9c3d",
+            "pdb_part": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_tradition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_activity": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_compounds": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_side_effects": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_contraindications": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_interactions": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_last_science_review": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 8870,
+          "type": "pdb_source",
+          "path": "/sources/0",
+          "status": "publish",
+          "modified": "2026-11-29 10:55:55",
+          "body_sha": "7eb0b38600206e583009eb42a7f5b239052afceb57e24409a2bc37652da91b18",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "10.1016/j.lpm.2012.05.003",
+            "url": "https://doi.org/10.1016/j.lpm.2012.05.003"
+          },
+          "meta_hashes": {
+            "pdb_authors": "b7f4bda1cd8c1a3a02dc2d6f9c177a66c6acd49c57b30688c42136e649280d57",
+            "pdb_title_full": "c2f740972a612c05a54786c496eaf050db3b7f9aafb58a1fe03dd8f963cb9d10",
+            "pdb_year": "7931aa2a1bed855457d1ddf6bc06ab4406a9fba0579045a4d6ff78f9c07c440f",
+            "pdb_source_type": "e348ea1cd197e7b7af708800cfc27676c5b27f68e55deb0d92c77ade03be2ce9",
+            "pdb_publisher": "39ffd5062d7f6754b6c03f2f90b8613b3a20b0d67258476f532947d003cf17c3",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "d676e9304fd3ba85cde0e292c9179ee1fc265bdeeddfd2fc9ac00f238afdf8ae",
+            "pdb_url": "ebc1016e9b93c559f268f0b446e34fceac5af8a17d06be4ffc3209b5fd4b59ea",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 8871,
+          "type": "pdb_source",
+          "path": "/sources/1",
+          "status": "publish",
+          "modified": "2026-11-29 10:55:59",
+          "body_sha": "33fe7097d9ca3e6c0c8963eeb96e81a5bc684c56ed0f55e7442a5db20aa78c86",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "10.7759/cureus.100166",
+            "url": "https://doi.org/10.7759/cureus.100166"
+          },
+          "meta_hashes": {
+            "pdb_authors": "e1221a8690d98ca6538dd24a6b982a4c8bbaa203870205fd2eaf0789f04acede",
+            "pdb_title_full": "f7e3c435934ffe275099dc940c5c3f77a0ffc6528318e588f1241e5dacdb31fc",
+            "pdb_year": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744",
+            "pdb_source_type": "aca5e110287adc3209a514b2994c739606e644c4f61ce4845bf47e55c90e30f0",
+            "pdb_publisher": "0b156f6d98320d3f0c8200145479f7af42f63b9c2cb1ea1f98a1f1751f5de0b1",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "01578e3b52e13f2f3ad4bd732bda3015e315446a04c1a1b03f0e57c0c628bde0",
+            "pdb_url": "45821b64768b31170eb410c8c804f42389862eca608aa5de788c1131b31ed1d2",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 8849,
+          "type": "pdb_source",
+          "path": "/sources/2",
+          "status": "publish",
+          "modified": "2026-11-29 08:31:44",
+          "body_sha": "08cfa6d011f6af1247fdbf1c8c79a0cf8f65e488b1facad1167d5ff3096cd70e",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "10.1016/0378-8741(94)90093-0",
+            "url": "https://cris.haifa.ac.il/en/publications/solanaceae-as-medicinal-plants-in-israel/"
+          },
+          "meta_hashes": {
+            "pdb_authors": "0bccad568d7993de3ecc93141158a6e5a0a0b3a69ddc4603497ebe21b09e20c4",
+            "pdb_title_full": "1d439b88d2c5609aaef019afd6a6a34839b0208b2c314aade92321384b65c2b2",
+            "pdb_year": "1bc3201a9f24a2fe48f634f90d406aaf6cbf5e36e292870ecba98d74b065ee1b",
+            "pdb_source_type": "1c705885af9bc913f825f5d5c5322685562a2f69a445603e4d37a43823a2588b",
+            "pdb_publisher": "de745ad8c239fcb2f0e9bbfd5dfecf7a11dfd2ad8905faf1917fbe0bbe47c2e1",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "240b87d104d724e6309530f65e7e96d88ec6236816f3eeaeea3db664119aa86b",
+            "pdb_url": "909e620a698d40101b55b1ef80645e078ca0d7feeadc2609d553372330f44940",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 8850,
+          "type": "pdb_source",
+          "path": "/sources/3",
+          "status": "publish",
+          "modified": "2026-11-29 08:31:48",
+          "body_sha": "cde99712a8d354ff50529a41c83b5f1ecdee13f3c4e2ef0eb2377beffaaea351",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "10.1007/s12298-014-0242-6",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25049461/"
+          },
+          "meta_hashes": {
+            "pdb_authors": "6bc2a6b4aa1e6d66051b8918c1e354ac62d7788f790a681a069a37091621fa5b",
+            "pdb_title_full": "d1b2b0c53cb5fa695d153a4d6900b5adc79a64f3beddcd3a957f30a127863c92",
+            "pdb_year": "96da37e95d5cc34fe3bef6c89428df859b8a217630d0c664da1daf1539caacf5",
+            "pdb_source_type": "e916b785c5b37d91992f7118f094857d1fb28955c67454ff7c267a4d332dfb57",
+            "pdb_publisher": "c79f9f44ca25f41e15637f8208cfc785780dcdb7543078ad92debc3f40fd3575",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "f4ab3372dbafed84ddfe952325972036ef92cb86b25eabbdb151fbb8a26e01fa",
+            "pdb_url": "e5e2779d57159a825cb91f5c1e22b96461cca9369458d00a6ba3975b2275dfed",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 8851,
+          "type": "pdb_source",
+          "path": "/sources/4",
+          "status": "publish",
+          "modified": "2026-11-29 08:31:52",
+          "body_sha": "d919411968e5144767ad6b6f4c17030c8388bb4c0412b775b9c1502f1830b4bd",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "",
+            "url": "https://calpoison.org/blog/anticholinergic-plants"
+          },
+          "meta_hashes": {
+            "pdb_authors": "6f8d7ba0b0ca0fe407d9cf85ad52f9864da313c759a7c6fa79a5174b8e0aac8f",
+            "pdb_title_full": "d1662b53ec5ad56b5de4217cb20b07f032416c0a821fe8c62c32a5cf1293db2c",
+            "pdb_year": "e5e53c784d5d49de1cabb6e904bf3380026aadcb9769775a268dd304dd9aa2df",
+            "pdb_source_type": "e00ba001ea057507871e3380bafdc192b4896d91d69586a30d86b849f0ea19f5",
+            "pdb_publisher": "6857e56b95bf684ddd084619f4e422cbeda1fef484f936c2ae1b9d0a0d267657",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_url": "c402ec50944386a42d969cb94064a2ed8c250fea828ec5c64a2a26bed8d107dc",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6398,
+          "path": "/records/0/relations/items/16",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6399,
+          "path": "/records/1/relations/items/8",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6400,
+          "path": "/records/1/relations/items/9",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6401,
+          "path": "/records/1/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6402,
+          "path": "/records/2/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6403,
+          "path": "/records/2/relations/items/11",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6404,
+          "path": "/records/2/relations/items/12",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6403,
+          "path": "/records/2/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6404,
+          "path": "/records/2/added/1",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L02A_CONTENT_JOURNAL_2026-11-29.json",
+      "blob": "5f71c9687f205695374032e88ad0fe87224d97ce",
+      "records": [
+        {
+          "id": 2038,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:35:47",
+          "body_sha": "8c9a04ac6eccd25c29c0037b7adae4638fb091c4a248479b5b3c7afc1cb8fd98",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "054a13c375a3353f1652885e449667c96d6e31e59d3b44163d49c1ab3f5b66cb",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "69797d02e02a8615dbabc5342e8892e762be6208aa5d3ff2aaeb3ed02c941af0",
+            "pdb_scientific_synonyms": "a0fc253768f80ae71d80eba3c3138cb33a88432878c41a1f25a05b00b47cf182",
+            "pdb_vernacular_names": "79deabd1d0aa5419f115b1fd75d671e13ebf167b022851fc02d10847a5f9a5e9",
+            "pdb_morphology": "fb764404ff91fdb610f15ced18611f56bac32162f846c22c48c628f740c4f7bd",
+            "pdb_habitat": "22c7d9c354c684740ef6c8b5212739eb4e12f6f3ad83cd073dd82154f9ea4c3a",
+            "pdb_distribution": "1e23a914ba92e0ca03c721b87d8cb93781e566652a4139fb6df353cb3a34a7ea",
+            "pdb_uses_nonmedical": "ab9a8209d24f132baec981cfe978c4a342a2c10b4b92289f3a2eb597307e053c",
+            "pdb_history": "0cb90b08bd21256315c31edf212f95a34be375d9a418ecd2bce5f025d3a28d1f",
+            "pdb_biblical_overview": "3f00c1b6625bd0f504b66394f68cb905b553b753315f56b169d7ad59f1c4ef90",
+            "pdb_parts": "5dbab8789ad77fa62791711364c71100c912b5a5a5d0a67e7a136e1d171dd3c8",
+            "pdb_plate_media_id": "df34d853f2f2f1f14b92359f695426dcefc150b3f3a886c05c045b37baa2ee99",
+            "pdb_image_provenance": "8483d6fea418698755adf591e46fd150cc6aecf8d714cfe2524c84b268af6147",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 2055,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:35:53",
+          "body_sha": "0f3f4fb9d9db810625569844c1cb9a8a546e63c916e9fa5d0f0817d04ee5d04e",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "2038"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "b20a51d1d0cd4d4e2f5c6f6b9939e8a4d4db0fb202efc513a8e1cddf9021bf4e",
+            "pdb_part": "46bb82b4ced71367ea0cbadd990abd004dedf536be61954d20e492e2b753dca7",
+            "pdb_tradition": "7c1d068b34707a868a4a9267493d3f04c169b5aa5467114b9c6af1410a623514",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "7f06bd5feddc6b69f472b2bb891c373c9b35440aad071310d3e1b7fef8c1b8e0",
+            "pdb_reported_activity": "035102073c6d6a4a8afc24edce99ef0697cb88794010024fea326fe064a20025",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "53dcaa6aa7d6f4b0451f83d0a56d87c8df7710c1dfb3c15709d9e1feee881138",
+            "pdb_compounds": "3cebb80cb07addcf474e717402a48aea910d902f46a9fcf1a656ffb172c5b70c",
+            "pdb_side_effects": "ccb4b4e0121e3430d1df3c8d8c2579bed02298c3d8f1e2b258342a78ac99473f",
+            "pdb_contraindications": "849fb76c9e4baf41ae34f9b94699edc27aaa2f6a38ec3774b1dddb3a4c638845",
+            "pdb_interactions": "5dbc8d759e7eecccc406bf8519c0a17ffc1cd3071829c39b358f3d2b0e8f2d75",
+            "pdb_last_science_review": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 874,
+          "type": "pdb_plant",
+          "path": "/records/2/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:36:16",
+          "body_sha": "5ba8be0e468b6199012959b7274af2f469c08e5609e54751c2e003bd32464c2c",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "727f2f7deec1b73a69a6a23a60ab5be5290d71ec4621093356f27423736da419",
+            "pdb_authorship": "1cb59c3e7801141ceeafc4ece85c38ede41f14c1b5c648e24680ba9047495058",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "b58afb53175fc0b53c50ced0ca897baca7db2e0b2ad6ebeae510000cf5da753c",
+            "pdb_scientific_synonyms": "9ce7c1cae69e89bc06e584d78fdb62b7ec61ef3ce7e1b55a97d548dc98485b1e",
+            "pdb_vernacular_names": "bcd5b8a1ccbd55d453f7883ad4b9ae3fa6faa74e499a93c9c0ae5ed772220cf5",
+            "pdb_morphology": "dd49bdd3448939a40964d55db021bfe7b02465afbb558924f8871743274a13aa",
+            "pdb_habitat": "85a76028f7d5b54df6da23bbf8e1f8da413a0d0d42cd60402da575fcbe22a10c",
+            "pdb_distribution": "ef2dd5a6bfb700bcc378488eefbbb1a5035c72e2ece53c3201274968e3c05365",
+            "pdb_uses_nonmedical": "7963f2b8268e45ccaa11eae9cc7107a67fbfbcc9c739b58ff3ae06ec1727b9fd",
+            "pdb_history": "547e4d0a7303cc23af7126dedace3e96b1d051c388a76e9997e6fd6d04c594a1",
+            "pdb_biblical_overview": "46e9f2eb2bcd8e35c9920caa967affc0fc2b73abaa5b979e0dd1961ad70f1209",
+            "pdb_parts": "80003a77ee71ecba60704009db031ef0070a752417b6c20f10e089c22f6918d9",
+            "pdb_plate_media_id": "c63efd61a70d0f6b7e5de2b9e0c36adfae6d760613271650c71c90df16c71344",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 878,
+          "type": "pdb_medicine",
+          "path": "/records/3/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:36:22",
+          "body_sha": "f8a0101a458c8d0b54cd0cdd97b6f1c749205ed8b6754b5dccb2f9e58349adbf",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "874"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "3d734d729009b74c011651eb24b06a74151fb99b8da5110295da8bb77ec3f92d",
+            "pdb_part": "f6ada77a7fbb4e3cdccf540adfabe390ff72e8b0c8dee50bc4a95b8db448f0ca",
+            "pdb_tradition": "e774b7240b4c4b9ad8feaf2d93b626e04a72ba41cad4d0285f7ebff903b0ec0b",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_activity": "6ab0151a22e4da4ded879ee25c24437c5402cccbbc7c5610eb935c4c370e8d8e",
+            "pdb_reported_indication": "c85bbadd663aff2c29d5b8b7bb4c2523a197322243f0225c83f79793b94bce82",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "d26ccf2443cac04fc76436b6b1a38c5a11858ee760b307613a6f4858462bbeac",
+            "pdb_compounds": "5eca67aa1adf2a34111ca6ce141c55b6b0f65fb39010210249927e31bdda7ee5",
+            "pdb_side_effects": "00256694292a9adde999b92b5ed4768c3526415ddb20f1432ec2977beecb32b1",
+            "pdb_contraindications": "d1c47dcbee8829412c720aed051c346455d12b653aa3cfca84bdf27333dd5309",
+            "pdb_interactions": "8769aa8a0c47946d9f8f0551d4191c1f1dc10867d7f26da1a415f1acf782b3a9",
+            "pdb_last_science_review": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6405,
+          "path": "/records/0/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6406,
+          "path": "/records/1/relations/items/2",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6407,
+          "path": "/records/2/relations/items/14",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6408,
+          "path": "/records/3/relations/items/5",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L02A_PUBLICATION_JOURNAL_2026-11-29.json",
+      "blob": "324cffc16f5697452b1a1539126babd8db92290c",
+      "records": [
+        {
+          "id": 2038,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-27 16:06:51",
+          "body_sha": "88e63aaa1c92c2b0dd5615e8fb841e87555588364abe961ddaf1ffa64f6d558b",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "054a13c375a3353f1652885e449667c96d6e31e59d3b44163d49c1ab3f5b66cb",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "69797d02e02a8615dbabc5342e8892e762be6208aa5d3ff2aaeb3ed02c941af0",
+            "pdb_scientific_synonyms": "a0fc253768f80ae71d80eba3c3138cb33a88432878c41a1f25a05b00b47cf182",
+            "pdb_vernacular_names": "79deabd1d0aa5419f115b1fd75d671e13ebf167b022851fc02d10847a5f9a5e9",
+            "pdb_morphology": "fb764404ff91fdb610f15ced18611f56bac32162f846c22c48c628f740c4f7bd",
+            "pdb_habitat": "22c7d9c354c684740ef6c8b5212739eb4e12f6f3ad83cd073dd82154f9ea4c3a",
+            "pdb_distribution": "1e23a914ba92e0ca03c721b87d8cb93781e566652a4139fb6df353cb3a34a7ea",
+            "pdb_uses_nonmedical": "ab9a8209d24f132baec981cfe978c4a342a2c10b4b92289f3a2eb597307e053c",
+            "pdb_history": "0cb90b08bd21256315c31edf212f95a34be375d9a418ecd2bce5f025d3a28d1f",
+            "pdb_biblical_overview": "3f00c1b6625bd0f504b66394f68cb905b553b753315f56b169d7ad59f1c4ef90",
+            "pdb_parts": "5dbab8789ad77fa62791711364c71100c912b5a5a5d0a67e7a136e1d171dd3c8",
+            "pdb_plate_media_id": "df34d853f2f2f1f14b92359f695426dcefc150b3f3a886c05c045b37baa2ee99",
+            "pdb_image_provenance": "8483d6fea418698755adf591e46fd150cc6aecf8d714cfe2524c84b268af6147",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 2055,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-27 16:06:53",
+          "body_sha": "3ea148ee831e9c373a072f811edbac2bacb871ca49c584299962c5324ca73393",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "2038"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "b20a51d1d0cd4d4e2f5c6f6b9939e8a4d4db0fb202efc513a8e1cddf9021bf4e",
+            "pdb_part": "46bb82b4ced71367ea0cbadd990abd004dedf536be61954d20e492e2b753dca7",
+            "pdb_tradition": "7c1d068b34707a868a4a9267493d3f04c169b5aa5467114b9c6af1410a623514",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "7f06bd5feddc6b69f472b2bb891c373c9b35440aad071310d3e1b7fef8c1b8e0",
+            "pdb_reported_activity": "035102073c6d6a4a8afc24edce99ef0697cb88794010024fea326fe064a20025",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "53dcaa6aa7d6f4b0451f83d0a56d87c8df7710c1dfb3c15709d9e1feee881138",
+            "pdb_compounds": "3cebb80cb07addcf474e717402a48aea910d902f46a9fcf1a656ffb172c5b70c",
+            "pdb_side_effects": "ccb4b4e0121e3430d1df3c8d8c2579bed02298c3d8f1e2b258342a78ac99473f",
+            "pdb_contraindications": "849fb76c9e4baf41ae34f9b94699edc27aaa2f6a38ec3774b1dddb3a4c638845",
+            "pdb_interactions": "5dbc8d759e7eecccc406bf8519c0a17ffc1cd3071829c39b358f3d2b0e8f2d75",
+            "pdb_last_science_review": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 874,
+          "type": "pdb_plant",
+          "path": "/records/2/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:09:08",
+          "body_sha": "1afaf0c83bc35b6c4ab803238a7a6465fcfe0691c7e1fc21aa97a6fee8d92823",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "727f2f7deec1b73a69a6a23a60ab5be5290d71ec4621093356f27423736da419",
+            "pdb_authorship": "1cb59c3e7801141ceeafc4ece85c38ede41f14c1b5c648e24680ba9047495058",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "b58afb53175fc0b53c50ced0ca897baca7db2e0b2ad6ebeae510000cf5da753c",
+            "pdb_scientific_synonyms": "9ce7c1cae69e89bc06e584d78fdb62b7ec61ef3ce7e1b55a97d548dc98485b1e",
+            "pdb_vernacular_names": "bcd5b8a1ccbd55d453f7883ad4b9ae3fa6faa74e499a93c9c0ae5ed772220cf5",
+            "pdb_morphology": "dd49bdd3448939a40964d55db021bfe7b02465afbb558924f8871743274a13aa",
+            "pdb_habitat": "85a76028f7d5b54df6da23bbf8e1f8da413a0d0d42cd60402da575fcbe22a10c",
+            "pdb_distribution": "ef2dd5a6bfb700bcc378488eefbbb1a5035c72e2ece53c3201274968e3c05365",
+            "pdb_uses_nonmedical": "7963f2b8268e45ccaa11eae9cc7107a67fbfbcc9c739b58ff3ae06ec1727b9fd",
+            "pdb_history": "547e4d0a7303cc23af7126dedace3e96b1d051c388a76e9997e6fd6d04c594a1",
+            "pdb_biblical_overview": "46e9f2eb2bcd8e35c9920caa967affc0fc2b73abaa5b979e0dd1961ad70f1209",
+            "pdb_parts": "80003a77ee71ecba60704009db031ef0070a752417b6c20f10e089c22f6918d9",
+            "pdb_plate_media_id": "c63efd61a70d0f6b7e5de2b9e0c36adfae6d760613271650c71c90df16c71344",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 878,
+          "type": "pdb_medicine",
+          "path": "/records/3/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:09:15",
+          "body_sha": "c72414b615dc1eb6701d35fd6d6827e17688f7b21dd975c34186b6ae6cdfc665",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "874"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "3d734d729009b74c011651eb24b06a74151fb99b8da5110295da8bb77ec3f92d",
+            "pdb_part": "f6ada77a7fbb4e3cdccf540adfabe390ff72e8b0c8dee50bc4a95b8db448f0ca",
+            "pdb_tradition": "e774b7240b4c4b9ad8feaf2d93b626e04a72ba41cad4d0285f7ebff903b0ec0b",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_activity": "6ab0151a22e4da4ded879ee25c24437c5402cccbbc7c5610eb935c4c370e8d8e",
+            "pdb_reported_indication": "c85bbadd663aff2c29d5b8b7bb4c2523a197322243f0225c83f79793b94bce82",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "d26ccf2443cac04fc76436b6b1a38c5a11858ee760b307613a6f4858462bbeac",
+            "pdb_compounds": "5eca67aa1adf2a34111ca6ce141c55b6b0f65fb39010210249927e31bdda7ee5",
+            "pdb_side_effects": "00256694292a9adde999b92b5ed4768c3526415ddb20f1432ec2977beecb32b1",
+            "pdb_contraindications": "d1c47dcbee8829412c720aed051c346455d12b653aa3cfca84bdf27333dd5309",
+            "pdb_interactions": "8769aa8a0c47946d9f8f0551d4191c1f1dc10867d7f26da1a415f1acf782b3a9",
+            "pdb_last_science_review": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6405,
+          "path": "/records/0/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6405,
+          "path": "/records/0/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6406,
+          "path": "/records/1/relations/items/2",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6406,
+          "path": "/records/1/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6407,
+          "path": "/records/2/relations/items/14",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6407,
+          "path": "/records/2/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6408,
+          "path": "/records/3/relations/items/5",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6408,
+          "path": "/records/3/added/0",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L02B_CONTENT_JOURNAL_2026-11-29.json",
+      "blob": "0dc8de1a19c6d01adca2c076fc64b9cbdd596565",
+      "records": [
+        {
+          "id": 2038,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:41:03",
+          "body_sha": "8c2bc8a6b912d186d2f11907372f8f8bb4a9947ac7f144fcbafeec0d37be6dda",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "054a13c375a3353f1652885e449667c96d6e31e59d3b44163d49c1ab3f5b66cb",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "69797d02e02a8615dbabc5342e8892e762be6208aa5d3ff2aaeb3ed02c941af0",
+            "pdb_scientific_synonyms": "a0fc253768f80ae71d80eba3c3138cb33a88432878c41a1f25a05b00b47cf182",
+            "pdb_vernacular_names": "79deabd1d0aa5419f115b1fd75d671e13ebf167b022851fc02d10847a5f9a5e9",
+            "pdb_morphology": "fb764404ff91fdb610f15ced18611f56bac32162f846c22c48c628f740c4f7bd",
+            "pdb_habitat": "22c7d9c354c684740ef6c8b5212739eb4e12f6f3ad83cd073dd82154f9ea4c3a",
+            "pdb_distribution": "1e23a914ba92e0ca03c721b87d8cb93781e566652a4139fb6df353cb3a34a7ea",
+            "pdb_uses_nonmedical": "ab9a8209d24f132baec981cfe978c4a342a2c10b4b92289f3a2eb597307e053c",
+            "pdb_history": "0cb90b08bd21256315c31edf212f95a34be375d9a418ecd2bce5f025d3a28d1f",
+            "pdb_biblical_overview": "3f00c1b6625bd0f504b66394f68cb905b553b753315f56b169d7ad59f1c4ef90",
+            "pdb_parts": "5dbab8789ad77fa62791711364c71100c912b5a5a5d0a67e7a136e1d171dd3c8",
+            "pdb_plate_media_id": "df34d853f2f2f1f14b92359f695426dcefc150b3f3a886c05c045b37baa2ee99",
+            "pdb_image_provenance": "8483d6fea418698755adf591e46fd150cc6aecf8d714cfe2524c84b268af6147",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 2055,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:41:12",
+          "body_sha": "878c4d85deee47833f2c7ff3a25fbfc47289f34b3ac47eab3e528086998881d9",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "2038"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "b20a51d1d0cd4d4e2f5c6f6b9939e8a4d4db0fb202efc513a8e1cddf9021bf4e",
+            "pdb_part": "46bb82b4ced71367ea0cbadd990abd004dedf536be61954d20e492e2b753dca7",
+            "pdb_tradition": "7c1d068b34707a868a4a9267493d3f04c169b5aa5467114b9c6af1410a623514",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "7f06bd5feddc6b69f472b2bb891c373c9b35440aad071310d3e1b7fef8c1b8e0",
+            "pdb_reported_activity": "035102073c6d6a4a8afc24edce99ef0697cb88794010024fea326fe064a20025",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "53dcaa6aa7d6f4b0451f83d0a56d87c8df7710c1dfb3c15709d9e1feee881138",
+            "pdb_compounds": "3cebb80cb07addcf474e717402a48aea910d902f46a9fcf1a656ffb172c5b70c",
+            "pdb_side_effects": "ccb4b4e0121e3430d1df3c8d8c2579bed02298c3d8f1e2b258342a78ac99473f",
+            "pdb_contraindications": "849fb76c9e4baf41ae34f9b94699edc27aaa2f6a38ec3774b1dddb3a4c638845",
+            "pdb_interactions": "5dbc8d759e7eecccc406bf8519c0a17ffc1cd3071829c39b358f3d2b0e8f2d75",
+            "pdb_last_science_review": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6405,
+          "path": "/records/0/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6409,
+          "path": "/records/0/relations/items/11",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6410,
+          "path": "/records/0/relations/items/12",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6411,
+          "path": "/records/0/relations/items/13",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6406,
+          "path": "/records/1/relations/items/2",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6412,
+          "path": "/records/1/relations/items/3",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6413,
+          "path": "/records/1/relations/items/4",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6414,
+          "path": "/records/1/relations/items/5",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L02B_PUBLICATION_JOURNAL_2026-11-29.json",
+      "blob": "26a3613de4ce883f5799042cdcbb31caa92ff8cb",
+      "records": [
+        {
+          "id": 2038,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:35:47",
+          "body_sha": "8c9a04ac6eccd25c29c0037b7adae4638fb091c4a248479b5b3c7afc1cb8fd98",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "054a13c375a3353f1652885e449667c96d6e31e59d3b44163d49c1ab3f5b66cb",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "69797d02e02a8615dbabc5342e8892e762be6208aa5d3ff2aaeb3ed02c941af0",
+            "pdb_scientific_synonyms": "a0fc253768f80ae71d80eba3c3138cb33a88432878c41a1f25a05b00b47cf182",
+            "pdb_vernacular_names": "79deabd1d0aa5419f115b1fd75d671e13ebf167b022851fc02d10847a5f9a5e9",
+            "pdb_morphology": "fb764404ff91fdb610f15ced18611f56bac32162f846c22c48c628f740c4f7bd",
+            "pdb_habitat": "22c7d9c354c684740ef6c8b5212739eb4e12f6f3ad83cd073dd82154f9ea4c3a",
+            "pdb_distribution": "1e23a914ba92e0ca03c721b87d8cb93781e566652a4139fb6df353cb3a34a7ea",
+            "pdb_uses_nonmedical": "ab9a8209d24f132baec981cfe978c4a342a2c10b4b92289f3a2eb597307e053c",
+            "pdb_history": "0cb90b08bd21256315c31edf212f95a34be375d9a418ecd2bce5f025d3a28d1f",
+            "pdb_biblical_overview": "3f00c1b6625bd0f504b66394f68cb905b553b753315f56b169d7ad59f1c4ef90",
+            "pdb_parts": "5dbab8789ad77fa62791711364c71100c912b5a5a5d0a67e7a136e1d171dd3c8",
+            "pdb_plate_media_id": "df34d853f2f2f1f14b92359f695426dcefc150b3f3a886c05c045b37baa2ee99",
+            "pdb_image_provenance": "8483d6fea418698755adf591e46fd150cc6aecf8d714cfe2524c84b268af6147",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 2055,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:35:53",
+          "body_sha": "0f3f4fb9d9db810625569844c1cb9a8a546e63c916e9fa5d0f0817d04ee5d04e",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "2038"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "b20a51d1d0cd4d4e2f5c6f6b9939e8a4d4db0fb202efc513a8e1cddf9021bf4e",
+            "pdb_part": "46bb82b4ced71367ea0cbadd990abd004dedf536be61954d20e492e2b753dca7",
+            "pdb_tradition": "7c1d068b34707a868a4a9267493d3f04c169b5aa5467114b9c6af1410a623514",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "7f06bd5feddc6b69f472b2bb891c373c9b35440aad071310d3e1b7fef8c1b8e0",
+            "pdb_reported_activity": "035102073c6d6a4a8afc24edce99ef0697cb88794010024fea326fe064a20025",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "53dcaa6aa7d6f4b0451f83d0a56d87c8df7710c1dfb3c15709d9e1feee881138",
+            "pdb_compounds": "3cebb80cb07addcf474e717402a48aea910d902f46a9fcf1a656ffb172c5b70c",
+            "pdb_side_effects": "ccb4b4e0121e3430d1df3c8d8c2579bed02298c3d8f1e2b258342a78ac99473f",
+            "pdb_contraindications": "849fb76c9e4baf41ae34f9b94699edc27aaa2f6a38ec3774b1dddb3a4c638845",
+            "pdb_interactions": "5dbc8d759e7eecccc406bf8519c0a17ffc1cd3071829c39b358f3d2b0e8f2d75",
+            "pdb_last_science_review": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 874,
+          "type": "pdb_plant",
+          "path": "/records/2/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:36:16",
+          "body_sha": "5ba8be0e468b6199012959b7274af2f469c08e5609e54751c2e003bd32464c2c",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "727f2f7deec1b73a69a6a23a60ab5be5290d71ec4621093356f27423736da419",
+            "pdb_authorship": "1cb59c3e7801141ceeafc4ece85c38ede41f14c1b5c648e24680ba9047495058",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "b58afb53175fc0b53c50ced0ca897baca7db2e0b2ad6ebeae510000cf5da753c",
+            "pdb_scientific_synonyms": "9ce7c1cae69e89bc06e584d78fdb62b7ec61ef3ce7e1b55a97d548dc98485b1e",
+            "pdb_vernacular_names": "bcd5b8a1ccbd55d453f7883ad4b9ae3fa6faa74e499a93c9c0ae5ed772220cf5",
+            "pdb_morphology": "dd49bdd3448939a40964d55db021bfe7b02465afbb558924f8871743274a13aa",
+            "pdb_habitat": "85a76028f7d5b54df6da23bbf8e1f8da413a0d0d42cd60402da575fcbe22a10c",
+            "pdb_distribution": "ef2dd5a6bfb700bcc378488eefbbb1a5035c72e2ece53c3201274968e3c05365",
+            "pdb_uses_nonmedical": "7963f2b8268e45ccaa11eae9cc7107a67fbfbcc9c739b58ff3ae06ec1727b9fd",
+            "pdb_history": "547e4d0a7303cc23af7126dedace3e96b1d051c388a76e9997e6fd6d04c594a1",
+            "pdb_biblical_overview": "46e9f2eb2bcd8e35c9920caa967affc0fc2b73abaa5b979e0dd1961ad70f1209",
+            "pdb_parts": "80003a77ee71ecba60704009db031ef0070a752417b6c20f10e089c22f6918d9",
+            "pdb_plate_media_id": "c63efd61a70d0f6b7e5de2b9e0c36adfae6d760613271650c71c90df16c71344",
+            "pdb_image_provenance": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 878,
+          "type": "pdb_medicine",
+          "path": "/records/3/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:36:22",
+          "body_sha": "f8a0101a458c8d0b54cd0cdd97b6f1c749205ed8b6754b5dccb2f9e58349adbf",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "874"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "3d734d729009b74c011651eb24b06a74151fb99b8da5110295da8bb77ec3f92d",
+            "pdb_part": "f6ada77a7fbb4e3cdccf540adfabe390ff72e8b0c8dee50bc4a95b8db448f0ca",
+            "pdb_tradition": "e774b7240b4c4b9ad8feaf2d93b626e04a72ba41cad4d0285f7ebff903b0ec0b",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_activity": "6ab0151a22e4da4ded879ee25c24437c5402cccbbc7c5610eb935c4c370e8d8e",
+            "pdb_reported_indication": "c85bbadd663aff2c29d5b8b7bb4c2523a197322243f0225c83f79793b94bce82",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "d26ccf2443cac04fc76436b6b1a38c5a11858ee760b307613a6f4858462bbeac",
+            "pdb_compounds": "5eca67aa1adf2a34111ca6ce141c55b6b0f65fb39010210249927e31bdda7ee5",
+            "pdb_side_effects": "00256694292a9adde999b92b5ed4768c3526415ddb20f1432ec2977beecb32b1",
+            "pdb_contraindications": "d1c47dcbee8829412c720aed051c346455d12b653aa3cfca84bdf27333dd5309",
+            "pdb_interactions": "8769aa8a0c47946d9f8f0551d4191c1f1dc10867d7f26da1a415f1acf782b3a9",
+            "pdb_last_science_review": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6405,
+          "path": "/records/0/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6409,
+          "path": "/records/0/relations/items/11",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6410,
+          "path": "/records/0/relations/items/12",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6411,
+          "path": "/records/0/relations/items/13",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6409,
+          "path": "/records/0/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6410,
+          "path": "/records/0/added/1",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6411,
+          "path": "/records/0/added/2",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6406,
+          "path": "/records/1/relations/items/2",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6412,
+          "path": "/records/1/relations/items/3",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6413,
+          "path": "/records/1/relations/items/4",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6414,
+          "path": "/records/1/relations/items/5",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6412,
+          "path": "/records/1/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6413,
+          "path": "/records/1/added/1",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6414,
+          "path": "/records/1/added/2",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6407,
+          "path": "/records/2/relations/items/14",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6408,
+          "path": "/records/3/relations/items/5",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L02C_CONTENT_JOURNAL_2026-11-29.json",
+      "blob": "71068f7eb77cfc351442b5a48ee851b934d23758",
+      "records": [
+        {
+          "id": 2038,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:46:23",
+          "body_sha": "4607246b83da738d779cac7253d0545169ed88bbf73b4b6afe7aa7b41a48d741",
+          "bodyEqual": true,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "054a13c375a3353f1652885e449667c96d6e31e59d3b44163d49c1ab3f5b66cb",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "69797d02e02a8615dbabc5342e8892e762be6208aa5d3ff2aaeb3ed02c941af0",
+            "pdb_scientific_synonyms": "a0fc253768f80ae71d80eba3c3138cb33a88432878c41a1f25a05b00b47cf182",
+            "pdb_vernacular_names": "79deabd1d0aa5419f115b1fd75d671e13ebf167b022851fc02d10847a5f9a5e9",
+            "pdb_morphology": "fb764404ff91fdb610f15ced18611f56bac32162f846c22c48c628f740c4f7bd",
+            "pdb_habitat": "22c7d9c354c684740ef6c8b5212739eb4e12f6f3ad83cd073dd82154f9ea4c3a",
+            "pdb_distribution": "1e23a914ba92e0ca03c721b87d8cb93781e566652a4139fb6df353cb3a34a7ea",
+            "pdb_uses_nonmedical": "ab9a8209d24f132baec981cfe978c4a342a2c10b4b92289f3a2eb597307e053c",
+            "pdb_history": "0cb90b08bd21256315c31edf212f95a34be375d9a418ecd2bce5f025d3a28d1f",
+            "pdb_biblical_overview": "3f00c1b6625bd0f504b66394f68cb905b553b753315f56b169d7ad59f1c4ef90",
+            "pdb_parts": "5dbab8789ad77fa62791711364c71100c912b5a5a5d0a67e7a136e1d171dd3c8",
+            "pdb_plate_media_id": "df34d853f2f2f1f14b92359f695426dcefc150b3f3a886c05c045b37baa2ee99",
+            "pdb_image_provenance": "8483d6fea418698755adf591e46fd150cc6aecf8d714cfe2524c84b268af6147",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 2055,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:46:30",
+          "body_sha": "c46bbfde383297b8c80f97979e0959fa50669188be4c2eb5ade08f423a6d7558",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "plant_id": "2038"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "b20a51d1d0cd4d4e2f5c6f6b9939e8a4d4db0fb202efc513a8e1cddf9021bf4e",
+            "pdb_part": "46bb82b4ced71367ea0cbadd990abd004dedf536be61954d20e492e2b753dca7",
+            "pdb_tradition": "7c1d068b34707a868a4a9267493d3f04c169b5aa5467114b9c6af1410a623514",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "7f06bd5feddc6b69f472b2bb891c373c9b35440aad071310d3e1b7fef8c1b8e0",
+            "pdb_reported_activity": "035102073c6d6a4a8afc24edce99ef0697cb88794010024fea326fe064a20025",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "53dcaa6aa7d6f4b0451f83d0a56d87c8df7710c1dfb3c15709d9e1feee881138",
+            "pdb_compounds": "3cebb80cb07addcf474e717402a48aea910d902f46a9fcf1a656ffb172c5b70c",
+            "pdb_side_effects": "ccb4b4e0121e3430d1df3c8d8c2579bed02298c3d8f1e2b258342a78ac99473f",
+            "pdb_contraindications": "849fb76c9e4baf41ae34f9b94699edc27aaa2f6a38ec3774b1dddb3a4c638845",
+            "pdb_interactions": "5dbc8d759e7eecccc406bf8519c0a17ffc1cd3071829c39b358f3d2b0e8f2d75",
+            "pdb_last_science_review": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6405,
+          "path": "/records/0/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6409,
+          "path": "/records/0/relations/items/11",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6410,
+          "path": "/records/0/relations/items/12",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6411,
+          "path": "/records/0/relations/items/13",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6415,
+          "path": "/records/0/relations/items/14",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6406,
+          "path": "/records/1/relations/items/2",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6412,
+          "path": "/records/1/relations/items/3",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6413,
+          "path": "/records/1/relations/items/4",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6414,
+          "path": "/records/1/relations/items/5",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6416,
+          "path": "/records/1/relations/items/6",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L02C_PUBLICATION_JOURNAL_2026-11-29.json",
+      "blob": "3ccabc1a080c6442807d426f2fa5e1c5ab42bf38",
+      "records": [
+        {
+          "id": 8897,
+          "type": "pdb_source",
+          "path": "/source",
+          "status": "publish",
+          "modified": "2026-11-29 11:45:11",
+          "body_sha": "5b9d6b9fb217a4f689f11a148c24ccbd0ef6dd1a1988dc4346e0e8d659d38bc7",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "10.1016/j.toxrep.2023.10.010",
+            "url": "https://doi.org/10.1016/j.toxrep.2023.10.010"
+          },
+          "meta_hashes": {
+            "pdb_authors": "4c4ae1d781f41cad7f9aca09b96d5fdb597554fd1aded1335b174227dd24d49c",
+            "pdb_title_full": "145cdaf5b91c89fb9bdab1370f31882b267bda996f1d4fd821c9e867b5360379",
+            "pdb_year": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f",
+            "pdb_source_type": "cb8a6d0a9bc0abc8d8f0adb0bcd39e252ff1735429ad9a54c1e6bbcc0aedeafa",
+            "pdb_publisher": "23748cd8d821f2b6bc0d6ed9778ec811ad479732f0ccd6d2c412e29f49c3fc3d",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "6b984ddf873a1edbdd6ec8616d964558f7fc35909d5ce917d0666cfc1c05c8a4",
+            "pdb_url": "bbcbef805c42df52ddd48fcdb794a346f078b63e286ebc0f4ca8f120116415d5",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 2038,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:41:03",
+          "body_sha": "8c2bc8a6b912d186d2f11907372f8f8bb4a9947ac7f144fcbafeec0d37be6dda",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "054a13c375a3353f1652885e449667c96d6e31e59d3b44163d49c1ab3f5b66cb",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "69797d02e02a8615dbabc5342e8892e762be6208aa5d3ff2aaeb3ed02c941af0",
+            "pdb_scientific_synonyms": "a0fc253768f80ae71d80eba3c3138cb33a88432878c41a1f25a05b00b47cf182",
+            "pdb_vernacular_names": "79deabd1d0aa5419f115b1fd75d671e13ebf167b022851fc02d10847a5f9a5e9",
+            "pdb_morphology": "fb764404ff91fdb610f15ced18611f56bac32162f846c22c48c628f740c4f7bd",
+            "pdb_habitat": "22c7d9c354c684740ef6c8b5212739eb4e12f6f3ad83cd073dd82154f9ea4c3a",
+            "pdb_distribution": "1e23a914ba92e0ca03c721b87d8cb93781e566652a4139fb6df353cb3a34a7ea",
+            "pdb_uses_nonmedical": "ab9a8209d24f132baec981cfe978c4a342a2c10b4b92289f3a2eb597307e053c",
+            "pdb_history": "0cb90b08bd21256315c31edf212f95a34be375d9a418ecd2bce5f025d3a28d1f",
+            "pdb_biblical_overview": "3f00c1b6625bd0f504b66394f68cb905b553b753315f56b169d7ad59f1c4ef90",
+            "pdb_parts": "5dbab8789ad77fa62791711364c71100c912b5a5a5d0a67e7a136e1d171dd3c8",
+            "pdb_plate_media_id": "df34d853f2f2f1f14b92359f695426dcefc150b3f3a886c05c045b37baa2ee99",
+            "pdb_image_provenance": "8483d6fea418698755adf591e46fd150cc6aecf8d714cfe2524c84b268af6147",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 2055,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 11:41:12",
+          "body_sha": "878c4d85deee47833f2c7ff3a25fbfc47289f34b3ac47eab3e528086998881d9",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "2038"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "b20a51d1d0cd4d4e2f5c6f6b9939e8a4d4db0fb202efc513a8e1cddf9021bf4e",
+            "pdb_part": "46bb82b4ced71367ea0cbadd990abd004dedf536be61954d20e492e2b753dca7",
+            "pdb_tradition": "7c1d068b34707a868a4a9267493d3f04c169b5aa5467114b9c6af1410a623514",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "7f06bd5feddc6b69f472b2bb891c373c9b35440aad071310d3e1b7fef8c1b8e0",
+            "pdb_reported_activity": "035102073c6d6a4a8afc24edce99ef0697cb88794010024fea326fe064a20025",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "53dcaa6aa7d6f4b0451f83d0a56d87c8df7710c1dfb3c15709d9e1feee881138",
+            "pdb_compounds": "3cebb80cb07addcf474e717402a48aea910d902f46a9fcf1a656ffb172c5b70c",
+            "pdb_side_effects": "ccb4b4e0121e3430d1df3c8d8c2579bed02298c3d8f1e2b258342a78ac99473f",
+            "pdb_contraindications": "849fb76c9e4baf41ae34f9b94699edc27aaa2f6a38ec3774b1dddb3a4c638845",
+            "pdb_interactions": "5dbc8d759e7eecccc406bf8519c0a17ffc1cd3071829c39b358f3d2b0e8f2d75",
+            "pdb_last_science_review": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6405,
+          "path": "/records/0/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6409,
+          "path": "/records/0/relations/items/11",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6410,
+          "path": "/records/0/relations/items/12",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6411,
+          "path": "/records/0/relations/items/13",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6415,
+          "path": "/records/0/relations/items/14",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6415,
+          "path": "/records/0/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6406,
+          "path": "/records/1/relations/items/2",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6412,
+          "path": "/records/1/relations/items/3",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6413,
+          "path": "/records/1/relations/items/4",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6414,
+          "path": "/records/1/relations/items/5",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6416,
+          "path": "/records/1/relations/items/6",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6416,
+          "path": "/records/1/added/0",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L03A_CONTENT_JOURNAL_2026-11-29.json",
+      "blob": "530195254be7564c3d19ea2ec6aafe9f22bfbd5b",
+      "records": [
+        {
+          "id": 2639,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 12:08:55",
+          "body_sha": "777ffcbfb14e37aa1ee45f5ce687c5ad76e84827ffc776918f892210affa6c5c",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "0d4a21df1340b016cad169f8eea430a02cfbe5cb679a94dcfce85c8625edfae8",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "b34e3458d5044d36c0f511a86ef4c00db742faf65c820db961dd3561a8aaa4ec",
+            "pdb_scientific_synonyms": "7dd3018481e3e748427c4cf3236af1f8b1cd7d967e02bb2585fc4ef6296d0ed3",
+            "pdb_vernacular_names": "5fff285ea7d98b0938c56073e2feb75f5f7295abe84cad21287824f199d50bed",
+            "pdb_morphology": "55409426706c893445fdd414bf26f7dffbb144c93955b2f813894d7ef3cf652d",
+            "pdb_habitat": "e3c347be76d57c1e78100715566ce0378f0bc089078fa33195467286ad525da5",
+            "pdb_distribution": "4711af4c74c5b585da905d9e01eba70dff75c4f0c2321f6279f1ba2fb3f5fe0b",
+            "pdb_uses_nonmedical": "6ef360b301889e635e792f4e1c99a9624c6934c3e2f486151deaa085b83fe281",
+            "pdb_history": "0225bcfe12c2fb09b056001f3b40f7fbb3fc63f07d4a12ca6916505edf62a136",
+            "pdb_biblical_overview": "96d74ae2e125cdf10f4b28e6b4899cdf4e7082f48ed6010532f8ebf6609482e2",
+            "pdb_parts": "0e024572d1a44a15fb4d919d9a3485f4ae2e54a8e69ef436768f93b4987541c9",
+            "pdb_plate_media_id": "4e58abd48761bc421a182b2e28c93c1bc30240cc4422b998308032393f8e8c89",
+            "pdb_image_provenance": "e945b16755203c23a5edf4d8b352cd8bb36f25812fbd9af2a33eb208587fe452",
+            "pdb_botanical_reviewed_at": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "3b4a4fd1dbb8fc025d9e0e014cc00c072a9f6880af619428463f3df369b0d1e2"
+          }
+        },
+        {
+          "id": 2640,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 12:09:04",
+          "body_sha": "8fd9eab01129a8992129341c7697543478a43cfa8c2ae06680e516447c66c5cf",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "2639"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "b0981fa41b7abd6f7823e15e12cb37995821c63e5ea9121edebbbe109ec20245",
+            "pdb_part": "7743421013cc5e2ca3548d61c1e2ac3aa0a2e003b54b7882bf6c659dc81edf50",
+            "pdb_tradition": "d0d27801644b7b4d039ff88a81b2ee3d2b782c8a1b36991831d0e28b8dce1f73",
+            "pdb_preparation_historical": "0511b899332801c296684548223b64eb4f504ff5870a5e9532a68834e4d4cb45",
+            "pdb_historical_claim": "78747620f956ef8fd43cf4de91070889c90fb00704df472c16130e654ef34178",
+            "pdb_reported_activity": "ab65699aacdf33a84deb0e2513af3a4378212415ddcb32bc9c9f6c6341d8f286",
+            "pdb_reported_indication": "00d090affd95fc2660d9b23940f8c040cbabf07dee8cc61200b11c4a41e7f1da",
+            "pdb_duke_score_original": "2003ac0c8a7b6f5171455c3b51dff037ebf6c9988e27ffcce910f6a6e2db4d8d",
+            "pdb_evidence_level": "4a11d3de3dd90ad1ac53f0c1b8e0c8abe0d846c9cdce84b55e5b4b4e9d8e222b",
+            "pdb_evidence_summary": "f86887811e8ff9d4894469f0038d807f2e29d2db4ca9c7953a87b5789b290343",
+            "pdb_compounds": "9efa3d40c0e6e5025c430afdb28a208d4ac4057687227019f6760b7be4ac3d45",
+            "pdb_side_effects": "ce21dc3070efc6cf010e6b6ae4579deb8d71b2787697976b63e389b6f0fd78f8",
+            "pdb_contraindications": "37a90e2ad75802dc9aae5fa41fc3fb7d57da540b3a84ba3add80bac5f489298c",
+            "pdb_interactions": "33f01cbe82152f09f84c7208ee1f6e122647b1076a54f9fe296d30e8ea07dd90",
+            "pdb_last_science_review": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "3b4a4fd1dbb8fc025d9e0e014cc00c072a9f6880af619428463f3df369b0d1e2"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6417,
+          "path": "/records/0/relations/items/20",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6418,
+          "path": "/records/0/relations/items/21",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6419,
+          "path": "/records/0/relations/items/22",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6420,
+          "path": "/records/1/relations/items/8",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6421,
+          "path": "/records/1/relations/items/9",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6422,
+          "path": "/records/1/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L03A_PUBLICATION_JOURNAL_2026-11-29.json",
+      "blob": "f4aa536d68afdc2c183166b8272763c2fa93ac6c",
+      "records": [
+        {
+          "id": 2639,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-26 20:27:32",
+          "body_sha": "8448204fe60eeabccfcc7e44d33776b163435bc17ee27fa73bb9bf1c5420148a",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "0d4a21df1340b016cad169f8eea430a02cfbe5cb679a94dcfce85c8625edfae8",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "b34e3458d5044d36c0f511a86ef4c00db742faf65c820db961dd3561a8aaa4ec",
+            "pdb_scientific_synonyms": "7dd3018481e3e748427c4cf3236af1f8b1cd7d967e02bb2585fc4ef6296d0ed3",
+            "pdb_vernacular_names": "5fff285ea7d98b0938c56073e2feb75f5f7295abe84cad21287824f199d50bed",
+            "pdb_morphology": "55409426706c893445fdd414bf26f7dffbb144c93955b2f813894d7ef3cf652d",
+            "pdb_habitat": "e3c347be76d57c1e78100715566ce0378f0bc089078fa33195467286ad525da5",
+            "pdb_distribution": "4711af4c74c5b585da905d9e01eba70dff75c4f0c2321f6279f1ba2fb3f5fe0b",
+            "pdb_uses_nonmedical": "6ef360b301889e635e792f4e1c99a9624c6934c3e2f486151deaa085b83fe281",
+            "pdb_history": "0225bcfe12c2fb09b056001f3b40f7fbb3fc63f07d4a12ca6916505edf62a136",
+            "pdb_biblical_overview": "96d74ae2e125cdf10f4b28e6b4899cdf4e7082f48ed6010532f8ebf6609482e2",
+            "pdb_parts": "0e024572d1a44a15fb4d919d9a3485f4ae2e54a8e69ef436768f93b4987541c9",
+            "pdb_plate_media_id": "4e58abd48761bc421a182b2e28c93c1bc30240cc4422b998308032393f8e8c89",
+            "pdb_image_provenance": "e945b16755203c23a5edf4d8b352cd8bb36f25812fbd9af2a33eb208587fe452",
+            "pdb_botanical_reviewed_at": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "3b4a4fd1dbb8fc025d9e0e014cc00c072a9f6880af619428463f3df369b0d1e2"
+          }
+        },
+        {
+          "id": 2640,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-26 20:27:35",
+          "body_sha": "88631b518e4c125d5695cd6cfd195eed44cdfaa49d49aa256429851cbef60be8",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "2639"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "b0981fa41b7abd6f7823e15e12cb37995821c63e5ea9121edebbbe109ec20245",
+            "pdb_part": "7743421013cc5e2ca3548d61c1e2ac3aa0a2e003b54b7882bf6c659dc81edf50",
+            "pdb_tradition": "d0d27801644b7b4d039ff88a81b2ee3d2b782c8a1b36991831d0e28b8dce1f73",
+            "pdb_preparation_historical": "0511b899332801c296684548223b64eb4f504ff5870a5e9532a68834e4d4cb45",
+            "pdb_historical_claim": "78747620f956ef8fd43cf4de91070889c90fb00704df472c16130e654ef34178",
+            "pdb_reported_activity": "ab65699aacdf33a84deb0e2513af3a4378212415ddcb32bc9c9f6c6341d8f286",
+            "pdb_reported_indication": "00d090affd95fc2660d9b23940f8c040cbabf07dee8cc61200b11c4a41e7f1da",
+            "pdb_duke_score_original": "2003ac0c8a7b6f5171455c3b51dff037ebf6c9988e27ffcce910f6a6e2db4d8d",
+            "pdb_evidence_level": "4a11d3de3dd90ad1ac53f0c1b8e0c8abe0d846c9cdce84b55e5b4b4e9d8e222b",
+            "pdb_evidence_summary": "f86887811e8ff9d4894469f0038d807f2e29d2db4ca9c7953a87b5789b290343",
+            "pdb_compounds": "9efa3d40c0e6e5025c430afdb28a208d4ac4057687227019f6760b7be4ac3d45",
+            "pdb_side_effects": "ce21dc3070efc6cf010e6b6ae4579deb8d71b2787697976b63e389b6f0fd78f8",
+            "pdb_contraindications": "37a90e2ad75802dc9aae5fa41fc3fb7d57da540b3a84ba3add80bac5f489298c",
+            "pdb_interactions": "33f01cbe82152f09f84c7208ee1f6e122647b1076a54f9fe296d30e8ea07dd90",
+            "pdb_last_science_review": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "3b4a4fd1dbb8fc025d9e0e014cc00c072a9f6880af619428463f3df369b0d1e2"
+          }
+        },
+        {
+          "id": 8903,
+          "type": "pdb_source",
+          "path": "/sources/0",
+          "status": "publish",
+          "modified": "2026-11-29 12:06:54",
+          "body_sha": "1792ffc3318e2a53fbde59fbbe9f413aeb185332256d39af4b4d43385f3eefad",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "10.3109/15563650.2014.892124",
+            "url": "https://doi.org/10.3109/15563650.2014.892124"
+          },
+          "meta_hashes": {
+            "pdb_authors": "65653ae96f170144d369b617d861ebbd141dc789a62c25d6439691c55cbe472e",
+            "pdb_title_full": "5ca8f5810855e75c965d30aa8aae3833b5e4afed352c410cf7ec27a827a09236",
+            "pdb_year": "96da37e95d5cc34fe3bef6c89428df859b8a217630d0c664da1daf1539caacf5",
+            "pdb_source_type": "08cedc8773177ea8862a0ff11e7fa8b94043facf2cb32a71b3083e01967aac77",
+            "pdb_publisher": "22ae85ec852ce74342fcbac84bcbf39144ae46664336f2b95e7a34eaeb1dbf83",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "9e12cf6861cccb874bac4fcb01466e9160971d9d820c0142484994c3a38e4812",
+            "pdb_url": "274f63c621154c569fc08bf3077dbcb34c93515ed0fd103f000f707b89845fd4",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 8904,
+          "type": "pdb_source",
+          "path": "/sources/1",
+          "status": "publish",
+          "modified": "2026-11-29 12:06:59",
+          "body_sha": "c6827b889397864f8303212dcf0d7aef452f0ec40b6cdd1c0204293b0d516445",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "10.1016/j.toxicon.2015.03.014",
+            "url": "https://doi.org/10.1016/j.toxicon.2015.03.014"
+          },
+          "meta_hashes": {
+            "pdb_authors": "5f5701bee7b9dfaa37056bd7d32da7541e6e65d9a1d430cbbb892357a6aa064f",
+            "pdb_title_full": "1abca98a9e4b2a560b2f527350172d2fdcf270b6eaf769ef52aff558e2e59d19",
+            "pdb_year": "a85e9db4851f7cd3efb8db7bf69a07cfb97bc528b72785a9cff7bdfef7e2279d",
+            "pdb_source_type": "08cedc8773177ea8862a0ff11e7fa8b94043facf2cb32a71b3083e01967aac77",
+            "pdb_publisher": "e688c55e28aa29ff9e1c1f233a07d7dba8e195854516267ec112bbeb04b4e999",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "38e459c97fc82b543e0e428d0fc242b3de1dd4e90b75f7460bde3cb54789602d",
+            "pdb_url": "71f0df290f028da831eecfdea5ba73bcd7602ee46b24efad9f17f5f734c9fe33",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "id": 8905,
+          "type": "pdb_source",
+          "path": "/sources/2",
+          "status": "publish",
+          "modified": "2026-11-29 12:07:04",
+          "body_sha": "cee5552f4d570dea3f11513a83e7b836665b52886639b71632c63788a5d10afc",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "doi": "",
+            "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/ricin.html"
+          },
+          "meta_hashes": {
+            "pdb_authors": "6065b8960b053d853acf8b88f114e3a040a313de62fc406173bd458718baf7b3",
+            "pdb_title_full": "1970af3a444d15791835cfc721216f95a674baa549b769fb1a056da2f5dc3b21",
+            "pdb_year": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b",
+            "pdb_source_type": "c2d209594f5337a91a027259f3c6255e785bf6c0dbfcbc994e2673a3854067fd",
+            "pdb_publisher": "a7cad96170c07cf949cdc657d07b053ca66fc76d78a48ff691e2e38a4719c7dc",
+            "pdb_edition": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_isbn": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_doi": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_url": "a399b90b04e15071cb2cb95549c599b2993c1bf150f65bd0abcb01fe3a9c5bd3",
+            "pdb_rights": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_notes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6417,
+          "path": "/records/0/relations/items/20",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6418,
+          "path": "/records/0/relations/items/21",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6419,
+          "path": "/records/0/relations/items/22",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6417,
+          "path": "/records/0/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6418,
+          "path": "/records/0/added/1",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6419,
+          "path": "/records/0/added/2",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6420,
+          "path": "/records/1/relations/items/8",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6421,
+          "path": "/records/1/relations/items/9",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6422,
+          "path": "/records/1/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6420,
+          "path": "/records/1/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6421,
+          "path": "/records/1/added/1",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6422,
+          "path": "/records/1/added/2",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L03B_FINAL_CONTENT_JOURNAL_2026-11-29.json",
+      "blob": "c599a264fe7d5d555a4c7b30fe5f8c8dc851d5f0",
+      "records": [
+        {
+          "id": 1227,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 12:22:22",
+          "body_sha": "639f707450a52133bd8912f96892d5bdffe1188be83cc4a9f41026e4694baa5d",
+          "bodyEqual": true,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "fd76bd42ed4aec354971724d77aeb33b563e82978ce46c5215c78f250fa2ccd0",
+            "pdb_authorship": "269d7574d2cec65ab6ec03f4ee8fccf18ef926c409e8dc9f8845532c13386d8b",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "57f5fba8142b9ab0f5fe968930550cfbae793f87f5697d59e62371c222fe16e0",
+            "pdb_scientific_synonyms": "326a91a8bc1591f65342c25b94bddd13da899b24668dd9146298d1a2decb2e43",
+            "pdb_vernacular_names": "4b53601a725e8a992d869879d84b6e064812f1ae7189d2bdae61c8ef03fd9541",
+            "pdb_morphology": "ac2ea4b5048d4d5821c395fa89a094968b801d75f1db8aada65d6e99c6c1e8ed",
+            "pdb_habitat": "0aee248d6c84ba133f9fc18b1d391faf1d8ca9bd0e39457ab154a88e7392493a",
+            "pdb_distribution": "b914c00915ea04845d8af119b9995d1334f5a7b71ca4ec5e6dedec324a5cf796",
+            "pdb_uses_nonmedical": "e0331f9b3d87db0128b569d92b0adf45e9fdd5533cd531a9417afdeb7a38f7f7",
+            "pdb_history": "53c4a3fa5ab5027c0b4ac84e78e161c633f191bf764315600186da5a62ed4a77",
+            "pdb_biblical_overview": "868c73e336e5dd412a6c85de71bc324b58d36133c64f2f317e27db13759f842d",
+            "pdb_parts": "cc7737eff7a077ccc18326d61cac442196c426c98a97d7be50e323793481fbd8",
+            "pdb_plate_media_id": "6dfb97632210ac38a071667cf8be7df83a16178e12f1248e45b2a3d24b3b2bd1",
+            "pdb_image_provenance": "db94375c5f228ea2dee94b4f00eaa79ddcf9d2bb52c941ce4a6c7bee465e5dfb",
+            "pdb_botanical_reviewed_at": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 1241,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 12:22:30",
+          "body_sha": "44ccdb1a81ffa66fc2141a010b18b002f45483557c157a5fe3b88bfeae287282",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "plant_id": "1227"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "eeafcf2e9d8037ab51da8788043fdd0829500b7d8cc36aeb4503128b8a864cc5",
+            "pdb_part": "d4df4b7710497a7d8ed218dbd96a78e7f4cbe3d7678cf8fcb497d73f350c9947",
+            "pdb_tradition": "580b6dbc5b06294a2a2169439a2c7944165fc831085fc8583a3519a1e72e4898",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "f9d4d5af1ce67b1563a865bd08b09d4b83163565962eddeae46d7a260c61bb9b",
+            "pdb_reported_activity": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "38e8645836a67226dfca1c5a0e12a09bc49782a906b86fe01a800f6fa2e71d64",
+            "pdb_compounds": "f12a8ff599980641e1f1a88c7c3a6af7e9b24fb7763af702e489ff308736d525",
+            "pdb_side_effects": "b6e1d7852dc8242e2796649f4c7c5c45d82a139e6c3b9ea91ef709c4647002ae",
+            "pdb_contraindications": "5edb92acdd958b351548d9c958b521d18c1c98d10056610bc28fe7d21ab3cfb1",
+            "pdb_interactions": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_last_science_review": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6425,
+          "path": "/records/0/relations/items/21",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6427,
+          "path": "/records/0/relations/items/22",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6426,
+          "path": "/records/1/relations/items/7",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6428,
+          "path": "/records/1/relations/items/8",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L03B_PUBLICATION_JOURNAL_2026-11-29.json",
+      "blob": "53f04cc916d63895acf3e98cf86c66276555ff4d",
+      "records": [
+        {
+          "id": 2639,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 12:08:55",
+          "body_sha": "777ffcbfb14e37aa1ee45f5ce687c5ad76e84827ffc776918f892210affa6c5c",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "0d4a21df1340b016cad169f8eea430a02cfbe5cb679a94dcfce85c8625edfae8",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "b34e3458d5044d36c0f511a86ef4c00db742faf65c820db961dd3561a8aaa4ec",
+            "pdb_scientific_synonyms": "7dd3018481e3e748427c4cf3236af1f8b1cd7d967e02bb2585fc4ef6296d0ed3",
+            "pdb_vernacular_names": "5fff285ea7d98b0938c56073e2feb75f5f7295abe84cad21287824f199d50bed",
+            "pdb_morphology": "55409426706c893445fdd414bf26f7dffbb144c93955b2f813894d7ef3cf652d",
+            "pdb_habitat": "e3c347be76d57c1e78100715566ce0378f0bc089078fa33195467286ad525da5",
+            "pdb_distribution": "4711af4c74c5b585da905d9e01eba70dff75c4f0c2321f6279f1ba2fb3f5fe0b",
+            "pdb_uses_nonmedical": "6ef360b301889e635e792f4e1c99a9624c6934c3e2f486151deaa085b83fe281",
+            "pdb_history": "0225bcfe12c2fb09b056001f3b40f7fbb3fc63f07d4a12ca6916505edf62a136",
+            "pdb_biblical_overview": "96d74ae2e125cdf10f4b28e6b4899cdf4e7082f48ed6010532f8ebf6609482e2",
+            "pdb_parts": "0e024572d1a44a15fb4d919d9a3485f4ae2e54a8e69ef436768f93b4987541c9",
+            "pdb_plate_media_id": "4e58abd48761bc421a182b2e28c93c1bc30240cc4422b998308032393f8e8c89",
+            "pdb_image_provenance": "e945b16755203c23a5edf4d8b352cd8bb36f25812fbd9af2a33eb208587fe452",
+            "pdb_botanical_reviewed_at": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "3b4a4fd1dbb8fc025d9e0e014cc00c072a9f6880af619428463f3df369b0d1e2"
+          }
+        },
+        {
+          "id": 2640,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 12:09:04",
+          "body_sha": "8fd9eab01129a8992129341c7697543478a43cfa8c2ae06680e516447c66c5cf",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "2639"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "b0981fa41b7abd6f7823e15e12cb37995821c63e5ea9121edebbbe109ec20245",
+            "pdb_part": "7743421013cc5e2ca3548d61c1e2ac3aa0a2e003b54b7882bf6c659dc81edf50",
+            "pdb_tradition": "d0d27801644b7b4d039ff88a81b2ee3d2b782c8a1b36991831d0e28b8dce1f73",
+            "pdb_preparation_historical": "0511b899332801c296684548223b64eb4f504ff5870a5e9532a68834e4d4cb45",
+            "pdb_historical_claim": "78747620f956ef8fd43cf4de91070889c90fb00704df472c16130e654ef34178",
+            "pdb_reported_activity": "ab65699aacdf33a84deb0e2513af3a4378212415ddcb32bc9c9f6c6341d8f286",
+            "pdb_reported_indication": "00d090affd95fc2660d9b23940f8c040cbabf07dee8cc61200b11c4a41e7f1da",
+            "pdb_duke_score_original": "2003ac0c8a7b6f5171455c3b51dff037ebf6c9988e27ffcce910f6a6e2db4d8d",
+            "pdb_evidence_level": "4a11d3de3dd90ad1ac53f0c1b8e0c8abe0d846c9cdce84b55e5b4b4e9d8e222b",
+            "pdb_evidence_summary": "f86887811e8ff9d4894469f0038d807f2e29d2db4ca9c7953a87b5789b290343",
+            "pdb_compounds": "9efa3d40c0e6e5025c430afdb28a208d4ac4057687227019f6760b7be4ac3d45",
+            "pdb_side_effects": "ce21dc3070efc6cf010e6b6ae4579deb8d71b2787697976b63e389b6f0fd78f8",
+            "pdb_contraindications": "37a90e2ad75802dc9aae5fa41fc3fb7d57da540b3a84ba3add80bac5f489298c",
+            "pdb_interactions": "33f01cbe82152f09f84c7208ee1f6e122647b1076a54f9fe296d30e8ea07dd90",
+            "pdb_last_science_review": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "3b4a4fd1dbb8fc025d9e0e014cc00c072a9f6880af619428463f3df369b0d1e2"
+          }
+        },
+        {
+          "id": 1227,
+          "type": "pdb_plant",
+          "path": "/records/2/record",
+          "status": "publish",
+          "modified": "2026-11-26 20:10:03",
+          "body_sha": "3f478204dab0ed1982e546b7da332a09b67299988342559058b18038c135b37a",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "fd76bd42ed4aec354971724d77aeb33b563e82978ce46c5215c78f250fa2ccd0",
+            "pdb_authorship": "269d7574d2cec65ab6ec03f4ee8fccf18ef926c409e8dc9f8845532c13386d8b",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "57f5fba8142b9ab0f5fe968930550cfbae793f87f5697d59e62371c222fe16e0",
+            "pdb_scientific_synonyms": "326a91a8bc1591f65342c25b94bddd13da899b24668dd9146298d1a2decb2e43",
+            "pdb_vernacular_names": "4b53601a725e8a992d869879d84b6e064812f1ae7189d2bdae61c8ef03fd9541",
+            "pdb_morphology": "ac2ea4b5048d4d5821c395fa89a094968b801d75f1db8aada65d6e99c6c1e8ed",
+            "pdb_habitat": "0aee248d6c84ba133f9fc18b1d391faf1d8ca9bd0e39457ab154a88e7392493a",
+            "pdb_distribution": "b914c00915ea04845d8af119b9995d1334f5a7b71ca4ec5e6dedec324a5cf796",
+            "pdb_uses_nonmedical": "e0331f9b3d87db0128b569d92b0adf45e9fdd5533cd531a9417afdeb7a38f7f7",
+            "pdb_history": "53c4a3fa5ab5027c0b4ac84e78e161c633f191bf764315600186da5a62ed4a77",
+            "pdb_biblical_overview": "868c73e336e5dd412a6c85de71bc324b58d36133c64f2f317e27db13759f842d",
+            "pdb_parts": "cc7737eff7a077ccc18326d61cac442196c426c98a97d7be50e323793481fbd8",
+            "pdb_plate_media_id": "6dfb97632210ac38a071667cf8be7df83a16178e12f1248e45b2a3d24b3b2bd1",
+            "pdb_image_provenance": "db94375c5f228ea2dee94b4f00eaa79ddcf9d2bb52c941ce4a6c7bee465e5dfb",
+            "pdb_botanical_reviewed_at": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 1241,
+          "type": "pdb_medicine",
+          "path": "/records/3/record",
+          "status": "publish",
+          "modified": "2026-11-26 12:39:20",
+          "body_sha": "e4d1948c02f2a837e4c70a07af97266780a4910c04bbbad1007345f1e882d605",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "1227"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "eeafcf2e9d8037ab51da8788043fdd0829500b7d8cc36aeb4503128b8a864cc5",
+            "pdb_part": "d4df4b7710497a7d8ed218dbd96a78e7f4cbe3d7678cf8fcb497d73f350c9947",
+            "pdb_tradition": "580b6dbc5b06294a2a2169439a2c7944165fc831085fc8583a3519a1e72e4898",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "f9d4d5af1ce67b1563a865bd08b09d4b83163565962eddeae46d7a260c61bb9b",
+            "pdb_reported_activity": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "38e8645836a67226dfca1c5a0e12a09bc49782a906b86fe01a800f6fa2e71d64",
+            "pdb_compounds": "f12a8ff599980641e1f1a88c7c3a6af7e9b24fb7763af702e489ff308736d525",
+            "pdb_side_effects": "b6e1d7852dc8242e2796649f4c7c5c45d82a139e6c3b9ea91ef709c4647002ae",
+            "pdb_contraindications": "5edb92acdd958b351548d9c958b521d18c1c98d10056610bc28fe7d21ab3cfb1",
+            "pdb_interactions": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_last_science_review": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6417,
+          "path": "/records/0/relations/items/20",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6418,
+          "path": "/records/0/relations/items/21",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6419,
+          "path": "/records/0/relations/items/22",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6423,
+          "path": "/records/0/relations/items/23",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6423,
+          "path": "/records/0/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6420,
+          "path": "/records/1/relations/items/8",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6421,
+          "path": "/records/1/relations/items/9",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6422,
+          "path": "/records/1/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6424,
+          "path": "/records/1/relations/items/11",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6424,
+          "path": "/records/1/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6425,
+          "path": "/records/2/relations/items/21",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6425,
+          "path": "/records/2/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6426,
+          "path": "/records/3/relations/items/7",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6426,
+          "path": "/records/3/added/0",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L03C_CONTENT_JOURNAL_2026-11-29.json",
+      "blob": "76d1d38cff95440961a1196b355c21926a7adb98",
+      "records": [
+        {
+          "id": 4178,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 12:23:08",
+          "body_sha": "05d27ef41f48aedb2e4abe032eeccc09dd5bdd8aaaaaaa8d60460ef0c066e5f2",
+          "bodyEqual": true,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "19b93b3f2679e9dea37628b0f31e5e7a9ea9df782da1b5d3cad0f856d38ee4e3",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "43316de1fa11e660399e4271e722b78a5e9b52380897cdb67e2a813cd38149f8",
+            "pdb_scientific_synonyms": "b171942cf9a0e126a75af03d277d713d7e228012247a963feb21b28e773b9cd4",
+            "pdb_vernacular_names": "4c46c60bdb9b41b5f3a5d3b7df206f219559828e70dd3dde65000e93203adf07",
+            "pdb_morphology": "a452c62ed3c252847266fdd0ef0ff96f810b4126c82060df6a90ef47d70bb8a9",
+            "pdb_habitat": "a70b11d06d35e54fdac7285ad031570fcb6c58663ff32a65b7eb24171cdb70d3",
+            "pdb_distribution": "9afa9f20f3674aaddd85ba4592e781dffbbb299791e94abc53e2bd581193b598",
+            "pdb_uses_nonmedical": "79db104a2004f31eaf11aaf7fdcd5fe9220bfd471087ef4a9a07966ff58e78ed",
+            "pdb_history": "c8981a8c6b1e6e98e88d44959fb157e82b5e080e48ef3c9df4affb221fa657ae",
+            "pdb_biblical_overview": "e97419140c57ca051e329fbc7ac28b271f1d1375d789afd7ed26181c7737311f",
+            "pdb_parts": "9a09f81d3e7d5eedc8bdcd3fb8cfc902fc38f10b350434d8447b5439d0a91254",
+            "pdb_plate_media_id": "d6acb3c1a79e57bcc03d976cb4d98f56edccd4cf426392e8cd4b01b965ab808b",
+            "pdb_image_provenance": "3ff3cb5c1e769c6f2a26fc674d7a20db95740d6defa9d516eadf5973218df0e1",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 4180,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 12:23:17",
+          "body_sha": "191d67537de5d494571a5e04b0e38f5d0920bd50abed4db5b7180d3cf0f4201f",
+          "bodyEqual": true,
+          "selectedMeta": {
+            "plant_id": "4178"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "fadb90c1c496f050cefd944c8b563eb41fd49d0446dcde257a16d311d5b2a81e",
+            "pdb_part": "2698b8cb350cef18f4bc9720754c516220a39591c55223af5fd62e343a7f87ac",
+            "pdb_tradition": "f6d3aba280e6a40ff8e81b32f465bb6e221260c0423c10c8b2df352aaca0501c",
+            "pdb_preparation_historical": "2761f8204e1d9ae3bb656ae76b798e1491772f28e2a784bee03a0ddabc2a2024",
+            "pdb_historical_claim": "619da2dfa406ac532708a8658f9890348fe8906c9a8fb5e3265d84038ca818ef",
+            "pdb_reported_activity": "fd1d9025017be953e849153d3f042f3fec3282cf858d124aa44cc28fee3d3fbb",
+            "pdb_reported_indication": "5f8055dd24206741fa485ffdebb25452692f48cbc913d1610089c357f0d26da4",
+            "pdb_duke_score_original": "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+            "pdb_evidence_level": "92e6a478aaddc5fcc7dc6eaecc216d1a0beff046cb2b75ce86f384ba5d66d96a",
+            "pdb_evidence_summary": "15de2a20dfdf8213ac451d8489b54825275499d5a756719aacc367768e470877",
+            "pdb_compounds": "b877237fd4c27094114d596d4cef589a7abfdac8ceb5ce1a9337916adbc75c13",
+            "pdb_side_effects": "c4536ae006407c39192270907e526cc6e78f2d872bc0cec063da94f73bcc2c84",
+            "pdb_contraindications": "0daa3e8ec6645c161ce1f770f599510cce167ead37912acf708f741545088369",
+            "pdb_interactions": "b2842662704d7ce3c7b36e7184ee54d08a626bb3f71ac9eb1048de629fb35ea9",
+            "pdb_last_science_review": "f09b63beda3ca17a3ef6df924d251ace32f79abab7bc9f5a4cad14ffc75a1d0f",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6429,
+          "path": "/records/0/relations/items/22",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6430,
+          "path": "/records/0/relations/items/23",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6431,
+          "path": "/records/1/relations/items/9",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6432,
+          "path": "/records/1/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    },
+    {
+      "file": "APPARATI_A3_R04_L03C_PUBLICATION_JOURNAL_2026-11-29.json",
+      "blob": "38ce76244f8fd08205c295a69e0f0b730f9d547b",
+      "records": [
+        {
+          "id": 1227,
+          "type": "pdb_plant",
+          "path": "/records/0/record",
+          "status": "publish",
+          "modified": "2026-11-29 12:15:00",
+          "body_sha": "db6544e06165e883bc4442f3706ab059e45ab29fbf4d104ec0ef6b237b2a26c6",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "fd76bd42ed4aec354971724d77aeb33b563e82978ce46c5215c78f250fa2ccd0",
+            "pdb_authorship": "269d7574d2cec65ab6ec03f4ee8fccf18ef926c409e8dc9f8845532c13386d8b",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "57f5fba8142b9ab0f5fe968930550cfbae793f87f5697d59e62371c222fe16e0",
+            "pdb_scientific_synonyms": "326a91a8bc1591f65342c25b94bddd13da899b24668dd9146298d1a2decb2e43",
+            "pdb_vernacular_names": "4b53601a725e8a992d869879d84b6e064812f1ae7189d2bdae61c8ef03fd9541",
+            "pdb_morphology": "ac2ea4b5048d4d5821c395fa89a094968b801d75f1db8aada65d6e99c6c1e8ed",
+            "pdb_habitat": "0aee248d6c84ba133f9fc18b1d391faf1d8ca9bd0e39457ab154a88e7392493a",
+            "pdb_distribution": "b914c00915ea04845d8af119b9995d1334f5a7b71ca4ec5e6dedec324a5cf796",
+            "pdb_uses_nonmedical": "e0331f9b3d87db0128b569d92b0adf45e9fdd5533cd531a9417afdeb7a38f7f7",
+            "pdb_history": "53c4a3fa5ab5027c0b4ac84e78e161c633f191bf764315600186da5a62ed4a77",
+            "pdb_biblical_overview": "868c73e336e5dd412a6c85de71bc324b58d36133c64f2f317e27db13759f842d",
+            "pdb_parts": "cc7737eff7a077ccc18326d61cac442196c426c98a97d7be50e323793481fbd8",
+            "pdb_plate_media_id": "6dfb97632210ac38a071667cf8be7df83a16178e12f1248e45b2a3d24b3b2bd1",
+            "pdb_image_provenance": "db94375c5f228ea2dee94b4f00eaa79ddcf9d2bb52c941ce4a6c7bee465e5dfb",
+            "pdb_botanical_reviewed_at": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 1241,
+          "type": "pdb_medicine",
+          "path": "/records/1/record",
+          "status": "publish",
+          "modified": "2026-11-29 12:15:08",
+          "body_sha": "a7d9823cb7f61c91cc4b883dc0cd6927c1263155db08a8fb02b6aae7f5f8a894",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "1227"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "eeafcf2e9d8037ab51da8788043fdd0829500b7d8cc36aeb4503128b8a864cc5",
+            "pdb_part": "d4df4b7710497a7d8ed218dbd96a78e7f4cbe3d7678cf8fcb497d73f350c9947",
+            "pdb_tradition": "580b6dbc5b06294a2a2169439a2c7944165fc831085fc8583a3519a1e72e4898",
+            "pdb_preparation_historical": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_historical_claim": "f9d4d5af1ce67b1563a865bd08b09d4b83163565962eddeae46d7a260c61bb9b",
+            "pdb_reported_activity": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_reported_indication": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_duke_score_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_level": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_evidence_summary": "38e8645836a67226dfca1c5a0e12a09bc49782a906b86fe01a800f6fa2e71d64",
+            "pdb_compounds": "f12a8ff599980641e1f1a88c7c3a6af7e9b24fb7763af702e489ff308736d525",
+            "pdb_side_effects": "b6e1d7852dc8242e2796649f4c7c5c45d82a139e6c3b9ea91ef709c4647002ae",
+            "pdb_contraindications": "5edb92acdd958b351548d9c958b521d18c1c98d10056610bc28fe7d21ab3cfb1",
+            "pdb_interactions": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "pdb_last_science_review": "e472dc53b936ab404a8bab0bdc186d249d298975cabf26e63ecb8ebd08feb24a",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 4178,
+          "type": "pdb_plant",
+          "path": "/records/2/record",
+          "status": "publish",
+          "modified": "2026-11-24 19:12:40",
+          "body_sha": "24f4120286822336a60f2e5b1f8e176799c23a5d192b2aa3241bf148c65bcf45",
+          "bodyEqual": false,
+          "selectedMeta": {},
+          "meta_hashes": {
+            "pdb_scientific_name": "19b93b3f2679e9dea37628b0f31e5e7a9ea9df782da1b5d3cad0f856d38ee4e3",
+            "pdb_authorship": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec",
+            "pdb_taxon_status": "070c160a6299c5438070b1aa737b14fc2992ed49579c14264884886a5876f971",
+            "pdb_taxon_authority": "43316de1fa11e660399e4271e722b78a5e9b52380897cdb67e2a813cd38149f8",
+            "pdb_scientific_synonyms": "b171942cf9a0e126a75af03d277d713d7e228012247a963feb21b28e773b9cd4",
+            "pdb_vernacular_names": "4c46c60bdb9b41b5f3a5d3b7df206f219559828e70dd3dde65000e93203adf07",
+            "pdb_morphology": "a452c62ed3c252847266fdd0ef0ff96f810b4126c82060df6a90ef47d70bb8a9",
+            "pdb_habitat": "a70b11d06d35e54fdac7285ad031570fcb6c58663ff32a65b7eb24171cdb70d3",
+            "pdb_distribution": "9afa9f20f3674aaddd85ba4592e781dffbbb299791e94abc53e2bd581193b598",
+            "pdb_uses_nonmedical": "79db104a2004f31eaf11aaf7fdcd5fe9220bfd471087ef4a9a07966ff58e78ed",
+            "pdb_history": "c8981a8c6b1e6e98e88d44959fb157e82b5e080e48ef3c9df4affb221fa657ae",
+            "pdb_biblical_overview": "e97419140c57ca051e329fbc7ac28b271f1d1375d789afd7ed26181c7737311f",
+            "pdb_parts": "9a09f81d3e7d5eedc8bdcd3fb8cfc902fc38f10b350434d8447b5439d0a91254",
+            "pdb_plate_media_id": "d6acb3c1a79e57bcc03d976cb4d98f56edccd4cf426392e8cd4b01b965ab808b",
+            "pdb_image_provenance": "3ff3cb5c1e769c6f2a26fc674d7a20db95740d6defa9d516eadf5973218df0e1",
+            "pdb_botanical_reviewed_at": "a433c8ba83101c75c5b5b9199a033e85a6b3d665ef460418c99e77abffb6fded",
+            "pdb_editorial_status": "17997159178a60d243c527a6dd000cf3aa246397882cf59024073344b58a2c1f"
+          }
+        },
+        {
+          "id": 4180,
+          "type": "pdb_medicine",
+          "path": "/records/3/record",
+          "status": "publish",
+          "modified": "2026-11-23 14:04:44",
+          "body_sha": "7de9845db18460786677badc762ed653c56a1677567753b39a33db7fb2dde987",
+          "bodyEqual": false,
+          "selectedMeta": {
+            "plant_id": "4178"
+          },
+          "meta_hashes": {
+            "pdb_plant_id": "fadb90c1c496f050cefd944c8b563eb41fd49d0446dcde257a16d311d5b2a81e",
+            "pdb_part": "2698b8cb350cef18f4bc9720754c516220a39591c55223af5fd62e343a7f87ac",
+            "pdb_tradition": "f6d3aba280e6a40ff8e81b32f465bb6e221260c0423c10c8b2df352aaca0501c",
+            "pdb_preparation_historical": "2761f8204e1d9ae3bb656ae76b798e1491772f28e2a784bee03a0ddabc2a2024",
+            "pdb_historical_claim": "619da2dfa406ac532708a8658f9890348fe8906c9a8fb5e3265d84038ca818ef",
+            "pdb_reported_activity": "fd1d9025017be953e849153d3f042f3fec3282cf858d124aa44cc28fee3d3fbb",
+            "pdb_reported_indication": "5f8055dd24206741fa485ffdebb25452692f48cbc913d1610089c357f0d26da4",
+            "pdb_duke_score_original": "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+            "pdb_evidence_level": "92e6a478aaddc5fcc7dc6eaecc216d1a0beff046cb2b75ce86f384ba5d66d96a",
+            "pdb_evidence_summary": "15de2a20dfdf8213ac451d8489b54825275499d5a756719aacc367768e470877",
+            "pdb_compounds": "b877237fd4c27094114d596d4cef589a7abfdac8ceb5ce1a9337916adbc75c13",
+            "pdb_side_effects": "c4536ae006407c39192270907e526cc6e78f2d872bc0cec063da94f73bcc2c84",
+            "pdb_contraindications": "0daa3e8ec6645c161ce1f770f599510cce167ead37912acf708f741545088369",
+            "pdb_interactions": "b2842662704d7ce3c7b36e7184ee54d08a626bb3f71ac9eb1048de629fb35ea9",
+            "pdb_last_science_review": "f09b63beda3ca17a3ef6df924d251ace32f79abab7bc9f5a4cad14ffc75a1d0f",
+            "pdb_editorial_status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": 6425,
+          "path": "/records/0/relations/items/21",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6427,
+          "path": "/records/0/relations/items/22",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6427,
+          "path": "/records/0/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6426,
+          "path": "/records/1/relations/items/7",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6428,
+          "path": "/records/1/relations/items/8",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6428,
+          "path": "/records/1/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6429,
+          "path": "/records/2/relations/items/22",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6430,
+          "path": "/records/2/relations/items/23",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6429,
+          "path": "/records/2/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6430,
+          "path": "/records/2/added/1",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6431,
+          "path": "/records/3/relations/items/9",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6432,
+          "path": "/records/3/relations/items/10",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6431,
+          "path": "/records/3/added/0",
+          "equal": true,
+          "claimEqual": true
+        },
+        {
+          "id": 6432,
+          "path": "/records/3/added/1",
+          "equal": true,
+          "claimEqual": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "missing": [
+      1369,
+      8881,
+      8882,
+      8885,
+      8886,
+      8887,
+      8911,
+      8912,
+      8919,
+      8920,
+      8921
+    ],
+    "bad": [
+      {
+        "id": 874,
+        "modified": "2026-11-29 11:36:16",
+        "file": "APPARATI_A3_R04_L02A_CONTENT_JOURNAL_2026-11-29.json",
+        "path": "/records/2/record",
+        "bodyEqual": false,
+        "live": "2026-11-29 11:47:23"
+      },
+      {
+        "id": 878,
+        "modified": "2026-11-29 11:36:22",
+        "file": "APPARATI_A3_R04_L02A_CONTENT_JOURNAL_2026-11-29.json",
+        "path": "/records/3/record",
+        "bodyEqual": false,
+        "live": "2026-11-29 11:47:31"
+      },
+      {
+        "id": 2639,
+        "modified": "2026-11-29 12:08:55",
+        "file": "APPARATI_A3_R04_L03A_CONTENT_JOURNAL_2026-11-29.json",
+        "path": "/records/0/record",
+        "bodyEqual": false,
+        "live": "2026-11-29 12:14:19"
+      },
+      {
+        "id": 2640,
+        "modified": "2026-11-29 12:09:04",
+        "file": "APPARATI_A3_R04_L03A_CONTENT_JOURNAL_2026-11-29.json",
+        "path": "/records/1/record",
+        "bodyEqual": false,
+        "live": "2026-11-29 12:14:29"
+      }
+    ],
+    "links": [
+      6394,
+      6395,
+      6396,
+      6397,
+      6398,
+      6399,
+      6400,
+      6401,
+      6402,
+      6403,
+      6404,
+      6405,
+      6406,
+      6407,
+      6408,
+      6409,
+      6410,
+      6411,
+      6412,
+      6413,
+      6414,
+      6415,
+      6416,
+      6417,
+      6418,
+      6419,
+      6420,
+      6421,
+      6422,
+      6425,
+      6427,
+      6426,
+      6428,
+      6423,
+      6424,
+      6429,
+      6430,
+      6431,
+      6432
+    ]
+  }
+}
