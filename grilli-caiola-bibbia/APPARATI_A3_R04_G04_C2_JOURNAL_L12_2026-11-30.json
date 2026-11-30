@@ -1,0 +1,530 @@
+{
+  "scope": "G04-C2 documentary index L12 draft journals; historic evidence only, not present status or fresh primary-source collation; all explicit unresolved issues transferred for final reconciliation; no automatic closure or priority change",
+  "date": "2026-11-30",
+  "reports": [
+    {
+      "lot": "12A",
+      "file": "APPARATI_A3_R04_L12A_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "5c4c9e3f40ae874809ec81c0d4efc4a7fecfc8e6",
+      "keys": [
+        "scope",
+        "snapshot_commit",
+        "drafts",
+        "existing_source",
+        "proposed_links",
+        "verification",
+        "limits"
+      ],
+      "limits": [
+        "Nessuna modifica a monografie, fonti preesistenti o relazioni",
+        "R05/R06/date/SEO/immagini invariati",
+        "Titolo paragrafo medicinale fotodermatiti da precisare: non dimostrato meccanismo fototossico dal patch test; proporre revisione mirata del titolo, mantenendo contenuto e storico."
+      ],
+      "verification": [
+        "Meyer PubMed 15787453 abstract originale diretto, DOI e autori verificati; non integrale né voucher",
+        "Paulsen HTML Wiley sezione Anthemis cotula, Chamomile e tabella 2; caso primario citato indirettamente",
+        "Menz 3581826 abstract indicizzato riconferma 74 pazienti selezionati; apertura diretta CAPTCHA",
+        "Kew POWO taxon accettato, nessuna identificazione biblica nuova",
+        "Ricerca duplicati mirata per titolo/autore/DOI, non esaustiva"
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 9213,
+          "title": "Meyer et al. (2005) — Anthecotulide nella camomilla fetida",
+          "doi": "10.1021/np049726p",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15787453/",
+          "body_text": "Lo studio identifica e caratterizza il lattone sesquiterpenico anthecotulide in materiale di Anthemis cotula; il composto non era rilevabile nei 34 preparati di Matricaria recutita esaminati. I risultati valgono per i campioni studiati, non per ogni camomilla o lotto commerciale. I saggi microbiologici non dimostrano efficacia terapeutica. Abstract originale consultato; testo integrale e voucher non verificati.Documento originale",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9214,
+          "title": "Paulsen (2002) — Sensibilizzazione da rimedi e cosmetici contenenti Asteraceae",
+          "doi": "10.1034/j.1600-0536.2002.470401.x",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1034/j.1600-0536.2002.470401.x",
+          "body_text": "La revisione distingue le tre piante denominate comunemente camomilla. Nella sezione Anthemis cotula e nella tabella 2 identifica l’anthecotulide come allergene e descrive la specie come irritante e sensibilizzante; un caso recente di dermatite da crema è indicato come possibile, non certo. Le segnalazioni pubblicate non misurano il rischio assoluto. L’eventuale contaminazione di prodotti di camomilla con specie morfologicamente simili è una questione di identità e qualità del materiale; non si presume in tutti i prodotti. Sezioni pertinenti e tabella 2 consultate nell’HTML dell’editore; caso primario citato indirettamente.Documento originale",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 4739,
+          "title": "Dermatologia 1986 — Anthemis cotula e sensibilizzazione da contatto",
+          "doi": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3581826/",
+          "body_text": "«Sensitivity to wild vegetation» (1986), PMID 3581826. Studio su 74 pazienti con sospetta dermatite allergica da contatto a vegetazione spontanea, con patch test per estratti di Asteraceae e altre piante; Anthemis cotula e Xanthium strumarium risultano fra i più frequentemente positivi in questo campione selezionato. Non è una stima di incidenza nella popolazione generale; supporta la prudenza nell'uso topico della camomilla fetida e dei preparati grezzi.",
+          "path": "$.existing_source"
+        }
+      ]
+    },
+    {
+      "lot": "12B",
+      "file": "APPARATI_A3_R04_L12B_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "0e2b89a0823435fc81b5d2aa7741adbce992d2e2",
+      "keys": [
+        "scope",
+        "snapshot_commit",
+        "drafts",
+        "existing_source",
+        "proposed_links",
+        "verification",
+        "proposals",
+        "limits"
+      ],
+      "limits": [
+        "Nessuna modifica alle monografie o relazioni esistenti di Salsola",
+        "Integrali Carnés/Ferrer/Colás non collazionati; voucher non verificati; nessuna affermazione di indicazione regolatoria attuale"
+      ],
+      "verification": [
+        "Carnés PMID14616126 abstract originale diretto, 66 soggetti, 39 IgE positivi, 26 riconoscono Sal k 1",
+        "Ferrer Karger abstract originale, 246 pazienti selezionati, 237/189/185 positivi per i tre taxa, testo integrale a pagamento",
+        "Colás PMID16630938 abstract originale diretto, 60 randomizzati, 41/19, esiti sintomatici favorevoli, nessuna reazione sistemica moderata/grave registrata; non assenza di rischio",
+        "Peterkova HTML Frontiers tabella 2 e §§4.3–4.6: 34/53 Sal k 1, 26/53 Phl p 12 come surrogato cross-reattivo di Sal k 4; polline commerciale Stallergenes Greer, purezza dichiarata >95%, non certificazione tassonomica; saggio su cellule RBL, non basofili primari",
+        "Kew POWO S. kali e S. tragus separati, voucher dei campioni allergologici non verificati",
+        "Ricerca duplicati mirata per autore/PMID/DOI, non esaustiva"
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 9219,
+          "title": "Carnés et al. (2003) — Caratterizzazione dell’allergene pollinico Sal k 1",
+          "doi": "10.1034/j.1398-9995.2003.00269.x",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14616126/",
+          "body_text": "Lo studio include 66 soggetti sintomatici con test cutanei positivi all’estratto pollinico; 39 avevano IgE specifiche rilevabili e 26 di questi 39 riconoscevano Sal k 1. Tutti i 20 soggetti del sottogruppo sottoposto a prick test con l’allergene purificato risultarono positivi; dieci controlli negativi non reagirono. I denominatori sono specifici di un campione clinico selezionato, non della popolazione generale. Il materiale è denominato Salsola kali dagli autori; identità in senso stretto e voucher non verificati. Abstract originale consultato.Documento originale",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9220,
+          "title": "Ferrer et al. (2010) — Reattività crociata fra pollini di tre salsola",
+          "doi": "10.1159/000242357",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19786800/",
+          "body_text": "In 246 pazienti selezionati per positività ad almeno uno dei tre estratti pollinici, i test cutanei erano positivi in 237 per S. oppositifolia, 189 per S. kali e 185 per S. vermiculata, secondo i nomi usati nel lavoro. Le prove immunochimiche evidenziano cross-reattività fra gli estratti, non identità degli allergeni né prevalenza nella popolazione. Abstract originale Karger accessibile; testo integrale e identificazione botanica dei campioni non verificati.Documento originale",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9221,
+          "title": "Colás et al. (2006) — Immunoterapia con estratto pollinico modificato",
+          "doi": "10.1016/j.jaci.2005.11.039",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16630938/",
+          "body_text": "Sessanta pazienti con rinocongiuntivite, 19 anche con asma lieve; distribuzione finale 41 trattamento e 19 placebo. Lo specifico estratto pollinico modificato somministrato nell’ambito di immunoterapia ha migliorato punteggi dei sintomi e consumo di farmaci nel confronto riportato; non furono registrate reazioni sistemiche moderate o gravi. Il campione non dimostra assenza di rischio né equivalenza fra prodotti. L’immunoterapia specialistica non è fitoterapia con pianta grezza, estratti domestici o ceneri, né prova di efficacia degli usi storici. Abstract originale; integrale e identità botanica in senso stretto non verificati.Documento originale",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 3121,
+          "title": "Allergeni di Salsola kali: profilina e sensibilizzazione IgE (2024)",
+          "doi": "10.3389/fimmu.2024.1379833",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38911871/",
+          "body_text": "Salsola kali pollen allergy, Sal k 1 and Sal k 4 profilin cross-reactive with Phl p 12, symptoms and molecular IgE profile in patients; pollen allergy evidence stronger than unproven therapy. Check taxon name vs sampled region.Consulta il riferimento originale.",
+          "path": "$.existing_source"
+        }
+      ]
+    },
+    {
+      "lot": "12C",
+      "file": "APPARATI_A3_R04_L12C_DRAFT_JOURNAL_2026-11-29.json",
+      "blob": "a2bd683e8e7afbef5c20ac640fabb83581ad6915",
+      "keys": [
+        "scope",
+        "snapshot_commit",
+        "drafts",
+        "proposed_links",
+        "original_relations",
+        "verification",
+        "limits"
+      ],
+      "limits": [
+        "Quattro gruppi duplicati candidati preesistenti nelle botaniche #2260/#2271, claim distinti, conservare",
+        "Nessuna modifica alle sei monografie o relazioni",
+        "R05/R06/date/SEO/immagini invariati",
+        "Testi integrali e voucher non verificati salvo preprint indicato"
+      ],
+      "verification": [
+        "NIOSH HTML originale, sintomi/vie di esposizione/primo soccorso, pagina revisionata 30/10/2019",
+        "Downs/Sansom Wiley abstract originale e metadati fascicolo 1999, data digitalizzazione 2007 distinta; PubMed non leggibile",
+        "Gören SAGE abstract originale e repository universitario per pagine, PubMed non leggibile; campioni turchi, non clinica",
+        "Doré-Brabant DOI finale e PMID indicizzati; versione preprint 30/06/2023 testo pp1–3, screenshot pagine 2 e 4 falliti 502; finale Wiley inaccessibile, tabella non usata quantitativamente; cross-reattività ipotesi e non incidenza",
+        "Cabanillas 2012 abstract PubMed diretto: dieci pazienti consecutivi, 80% reazioni gravi, 7/10 monosensibilizzati, albumina/vicilina; descrittivo secondo metodi, classificazione PubMed RCT non assunta come disegno clinico",
+        "WHO/IUIS scheda 842 HTML originale, Pin p 1 P. pinea, 6/8 IgE e 3/4 BAT; articolo 2016 non collazionato direttamente (ScienceDirect 403 e PubMed non leggibile)",
+        "Ricerca duplicati mirata per nomi e alcuni PMID, non esaustiva"
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 9228,
+          "title": "NIOSH (2019) — Trementina: rischi tossicologici e respiratori",
+          "doi": null,
+          "url": "https://www.cdc.gov/niosh/npg/npgd0648.html",
+          "body_text": "La scheda riguarda la trementina commerciale, miscela di sostanze volatili, e documenta irritazione cutanea, oculare e respiratoria, sensibilizzazione cutanea, possibili danni neurologici e renali e polmonite chimica da aspirazione. In caso di ingestione richiede assistenza medica immediata. Non rappresenta uno studio specie-specifico né stabilisce sicurezza, efficacia o dosi terapeutiche della pianta o delle resine grezze.Documento originale o record bibliografico",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9229,
+          "title": "Downs e Sansom (1999) — Allergia da contatto alla colofonia",
+          "doi": "10.1111/j.1600-0536.1999.tb06178.x",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1600-0536.1999.tb06178.x",
+          "body_text": "La colofonia è una miscela complessa derivata da pini; i prodotti di ossidazione degli acidi resinici e alcuni derivati della modificazione industriale sono importanti sensibilizzanti. I risultati dei test dipendono anche dal materiale impiegato. La revisione riguarda colofonie e materiali derivati, non quantifica il rischio di contatto con ciascuna specie di pino. Abstract originale dell'editore consultato; testo integrale non collazionato.Documento originale o record bibliografico",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9230,
+          "title": "Gören et al. (2010) — Composizione della colofonia di Pinus brutia",
+          "doi": "10.1177/1934578X1000501105",
+          "url": "https://journals.sagepub.com/doi/10.1177/1934578X1000501105",
+          "body_text": "Analisi GC-MS di campioni di colofonia di Pinus brutia raccolti in tre località turche, con monoterpeni e acidi resinici, tra cui acido abietico e neoabietico. Composizione variabile secondo provenienza e metodo di raccolta. Non è uno studio di tossicologia clinica o di efficacia. Non trasferire quantitativamente la composizione ad altre specie o prodotti. Abstract originale consultato; integrale e voucher non verificati.Documento originale o record bibliografico",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 9231,
+          "title": "Doré-Brabant et al. (2023) — Anafilassi associata ai semi di Pinus halepensis",
+          "doi": "10.1111/pai.14016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37747747/",
+          "body_text": "Il preprint degli autori del 30 giugno 2023 (doi:10.22541/au.168812106.60822312/v1, pp. 1–3) descrive tre bambini con anafilassi associata a preparati alimentari denominati zgougou, attribuiti ai semi del pino d'Aleppo, e sensibilizzazione ai pinoli del pino domestico. Un caso comprende una provocazione orale positiva con pinoli del pino domestico. La reattività crociata molecolare è ipotizzata, non dimostrata; non sono disponibili denominatori di esposizione o verifica indipendente dell'identità botanica. La versione definitiva è indicizzata, ma non è stata collazionata; i dati clinici sono riferiti alla versione preliminare accessibile.Documento originale o record bibliografico",
+          "path": "$.drafts.3"
+        },
+        {
+          "id": 9232,
+          "title": "Cabanillas et al. (2012) — Allergia clinica ai pinoli",
+          "doi": "10.1002/mnfr.201200245",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23081934/",
+          "body_text": "In dieci adolescenti e adulti consecutivi con allergia clinica IgE-mediata ai pinoli, le reazioni gravi rappresentavano l'80% delle reazioni riportate e sette pazienti risultavano monosensibilizzati. Identificate albumina e vicilina come importanti allergeni. Campione selezionato, non rischio assoluto nella popolazione generale né prova che tutti i pinoli di ogni specie condividano lo stesso profilo. Abstract originale; integrale e identificazione indipendente del materiale non verificati.Documento originale o record bibliografico",
+          "path": "$.drafts.4"
+        },
+        {
+          "id": 9233,
+          "title": "WHO/IUIS — Pin p 1, allergene alimentare di Pinus pinea",
+          "doi": null,
+          "url": "https://www.allergen.org/viewallergen.php?aid=842",
+          "body_text": "Il registro attribuisce Pin p 1, albumina 2S, a Pinus pinea e all'esposizione alimentare. Riporta riconoscimento IgE in sei degli otto pazienti allergici studiati e test di attivazione basofila positivo in tre su quattro, sulla base di Cabanillas et al. (2016), Food Chemistry 210:70–77, doi:10.1016/j.foodchem.2016.04.068. Si tratta di risultati di piccoli sottogruppi selezionati, non prevalenza. Non attribuire automaticamente Pin p 1 a P. halepensis o P. brutia, né confondere allergia alimentare, pollinica e da contatto con resina.Documento originale o record bibliografico",
+          "path": "$.drafts.5"
+        }
+      ]
+    },
+    {
+      "lot": "12D",
+      "file": "APPARATI_A3_R04_L12D_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "81357b2bf064b6b0f3102d29a9abb498acfa7017",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot_commit",
+        "original_relations",
+        "drafts",
+        "proposed_links",
+        "verification",
+        "proposals",
+        "limits"
+      ],
+      "limits": [
+        "Integrali Morisset/Figueroa/Tartar non collazionati; specie del preparato cutaneo non verificata",
+        "Non usare stime di soglia come dosi sicure né estendere dati di S. alba e B. juncea a M. nigra"
+      ],
+      "verification": [
+        "Morisset Wiley abstract/autori; EFSA §3.4: 30 selezionati, 24 doppio cieco (4 positivi), 6 singolo cieco (3 positivi), preparato B. juncea",
+        "Figueroa Wiley metadati/abstract indicizzato e EFSA §3.4: 38 selezionati, 24 testati, 4 obiettivi e 10 soggettivi; salsa S. alba, 14 esclusi o non consenzienti",
+        "EFSA 2023 DOI10.2903/j.efsa.2023.8240 HTML PMC §§3.2,3.4, limiti di validità e appendice A",
+        "UE 2024/2512 testo ufficiale indicizzato e consolidato del 01/04/2025: eccezione specifica per acido beenico e tre emulsionanti; apertura diretta limitata",
+        "Tartar/Sharon 2017 PMID28329477 abstract indicizzato e metadati repository/OpenAlex, integrale non collazionato",
+        "Ricerca duplicati mirata per autore/DOI/PMID non esaustiva"
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 9246,
+          "title": "Morisset et al. (2003) — Allergia alla senape e provocazione alimentare controllata",
+          "doi": "10.1034/j.1398-9995.2003.00074.x",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1034/j.1398-9995.2003.00074.x",
+          "body_text": "Trenta soggetti selezionati per positività ai test cutanei con preparati comprendenti Brassica nigra e B. juncea. Secondo il riesame EFSA 2023, 24 soggetti sottoposti a provocazione in doppio cieco e sei in singolo cieco; rispettivamente quattro e tre reazioni. Il condimento impiegato nella provocazione conteneva B. juncea, non semi puri di B. nigra. Sensibilizzazione cutanea e allergia clinica non sono equivalenti; non si ricava prevalenza o soglia sicura. Abstract originale e riesame EFSA §3.4 consultati; integrale dello studio non collazionato.Documento originale o record bibliografico",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9247,
+          "title": "Figueroa et al. (2005) — Allergia alla senape, provocazione e reattività crociata",
+          "doi": "10.1111/j.1398-9995.2005.00644.x",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1398-9995.2005.00644.x",
+          "body_text": "Trentotto soggetti selezionati, 24 sottoposti a provocazione in doppio cieco; 14 positivi, dei quali quattro con manifestazioni obiettive e dieci soggettive secondo EFSA 2023. Quattordici non sottoposti alla prova per gravità delle reazioni pregresse o mancato consenso. La salsa impiegata conteneva Sinapis alba, non B. nigra. La reattività crociata non dimostra allergia clinica a ogni alimento correlato; non stimare prevalenza dalla coorte. Abstract originale e riesame EFSA §3.4; integrale non collazionato.Documento originale o record bibliografico",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9248,
+          "title": "EFSA NDA (2023) — Senape, acido beenico e valutazione allergologica",
+          "doi": "10.2903/j.efsa.2023.8240",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10518752/",
+          "body_text": "Il parere riguarda specifici emulsionanti ottenuti da acido beenico estratto dalla senape e non la sicurezza generale dei semi. Sezioni 3.2, 3.4 e appendice A: distingue dati di sensibilizzazione da provocazione clinica, evidenzia limiti di selezione e composizione dei prodotti, assenza di dati robusti di prevalenza europea e incertezza delle stime di soglia. Le provocazioni Morisset e Figueroa riguardano rispettivamente condimenti con B. juncea e S. alba. Non costituisce prova specie-specifica di soglia per B. nigra. Testo originale HTML consultato.Documento originale o record bibliografico",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 9249,
+          "title": "Commissione europea (2024) — Eccezione circoscritta all’etichettatura della senape",
+          "doi": null,
+          "url": "https://eur-lex.europa.eu/eli/reg_del/2024/2512/oj",
+          "body_text": "La modifica introduce un’eccezione circoscritta all'acido beenico di purezza minima 85% ottenuto dopo due distillazioni e utilizzato nella fabbricazione degli emulsionanti E 470a, E 471 e E 477. Resta l'obbligo generale di dichiarare la senape e i suoi derivati, salvo questa specifica eccezione. Non è un'esenzione per semi, condimenti o comuni oli di senape, né prova di sicurezza universale per allergici. Testo ufficiale indicizzato EUR-Lex e consolidato del 01/04/2025; apertura diretta limitata.Documento originale o record bibliografico",
+          "path": "$.drafts.3"
+        },
+        {
+          "id": 9250,
+          "title": "Tartar e Sharon (2017) — Lesione cutanea da impacco di senape",
+          "doi": null,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28329477/",
+          "body_text": "Caso clinico di lesione cutanea di secondo grado dopo un impacco domestico di polvere di senape utilizzato per disturbi respiratori. Il caso documenta un rischio di danno locale, non dimostra efficacia terapeutica o frequenza delle lesioni. Non risulta accertata l'identità botanica in senso stretto della polvere. Abstract indicizzato PubMed e repository; testo integrale non collazionato.Documento originale o record bibliografico",
+          "path": "$.drafts.4"
+        }
+      ]
+    },
+    {
+      "lot": "12E",
+      "file": "APPARATI_A3_R04_L12E_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "dc6552aead1244ca8426566da7c130e3e7ac93a9",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot_commit",
+        "drafts",
+        "existing_sources",
+        "proposed_links",
+        "original_relations",
+        "verification",
+        "proposals",
+        "limits"
+      ],
+      "limits": [
+        "Nessuna modifica alle due monografie o relazioni esistenti; tre bozze in attesa di approvazione",
+        "Non collazionato integralmente Agerbirk; tabella Daun seconda pagina non verificata visivamente; Keywanloo testo indicizzato, non accesso diretto integrale; voucher non verificati"
+      ],
+      "verification": [
+        "Agerbirk PubMed PMID18995873 abstract diretto, DOI/autori verificati; integrale non collazionato",
+        "Fei Springer HTML originale, Materials and Methods, Experiment 2b, fig4–5/tab1; 12 glucosinolati, sinalbina 60% foglie e 90% fiori, sinigrina >98% B. nigra; campioni olandesi",
+        "Daun PDF originale BP5.27, screenshot p1 riuscito p2 HTTP502; 34 accessioni Israele, media 35,6% degli acidi grassi, DS3,5; tab1 testo; discrepanze abstract/tabella altri gruppi, non utilizzare medie aggregate",
+        "Keywanloo PMID34824762 abstract e testo PMC indicizzato: 50 pecore, sette decessi, cinque campioni ematici, diagnosi osservazionale; apertura PMC CAPTCHA; introduzione attribuisce sinigrina e abstract sinalbina senza prova analitica specifica del focolaio, non attribuire causalità a singolo metabolita",
+        "Lietzow Foods 10:2089, non Toxins; #3609 contiene titolo italiano e metadati incompleti",
+        "Ricerca duplicati mirata per autore/DOI, non esaustiva"
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 9260,
+          "title": "Agerbirk et al. (2008) — Glucosinolati e metabolismo dei nitrili in Sinapis",
+          "doi": "10.1016/j.phytochem.2008.08.014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18995873/",
+          "body_text": "Gli autori misurano sinalbina e altri 28 glucosinolati in foglie e radici di 20 specie. L'analisi comparativa documenta la presenza di sinalbina anche in Sinapis arvensis, in un gruppo distinto da quello di S. alba. Le attività enzimatiche di degradazione dei nitrili differiscono fra le due specie; non equivalgono a identità dei prodotti di idrolisi in ogni organo o preparato. Abstract originale consultato; integrale e voucher non collazionati. Nessuna prova clinica.Documento originale o record bibliografico",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9261,
+          "title": "Fei et al. (2017) — Profilo dei glucosinolati di Sinapis arvensis e Brassica nigra",
+          "doi": "10.1007/s10886-017-0853-9",
+          "url": "https://link.springer.com/article/10.1007/s10886-017-0853-9",
+          "body_text": "Nei campioni provenienti da popolazioni naturali dei Paesi Bassi sono stati rilevati 12 glucosinolati nelle foglie e nei fiori di Sinapis arvensis. La sinalbina rappresentava mediamente il 60% del totale nelle foglie e il 90% nei fiori; nella senape nera la sinigrina superava il 98% in entrambi gli organi. Le differenze riguardano il materiale sperimentale e non stabiliscono composizione universale dei semi, sicurezza alimentare o efficacia terapeutica. Testo originale HTML, Materials and Methods, Experiment 2b, figure 4–5 e tabella 1.Documento originale o record bibliografico",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9262,
+          "title": "Daun, Barthet e Scarth (2003) — Variabilità dell’acido erucico nella senape selvatica",
+          "doi": null,
+          "url": "https://www.gcirc.org/fileadmin/documents/Proceedings/IRC2003Copen/Plant%20Breeding/Seed%20Oil%20Meal%20Quality/BP5.27.pdf",
+          "body_text": "L'abstract e i risultati del contributo riportano una media di acido erucico del 35,6% degli acidi grassi in 34 accessioni da Israele (DS 3,5 punti percentuali; intervallo 28,4–40,6%). Campioni nordamericani mostravano generalmente valori inferiori; il numero dei campioni e alcuni riepiloghi differiscono fra abstract e tabella, perciò non si riproduce una media aggregata nordamericana. Si tratta di analisi compositive, non di valutazione clinica o soglia di sicurezza. PDF originale, prima pagina verificata visivamente, testo della tabella 1 disponibile; screenshot seconda pagina non riuscito.Documento originale o record bibliografico",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 3608,
+          "title": "Keywanloo e collaboratori 2021 — Possibile intossicazione ovina da Sinapis arvensis",
+          "doi": "10.22092/ari.2020.351494.1525",
+          "url": "https://doi.org/10.22092/ari.2020.351494.1525",
+          "body_text": "Archives of Razi Institute 76(3):699–706, studio osservazionale in Iran su gregge 50 pecore in pascolo ricco di S. arvensis, sette decessi con segni di possibile tossicità. Non autorizza dose clinica per umani né attribuzione sperimentale esclusiva.",
+          "path": "$.existing_sources.0"
+        },
+        {
+          "id": 3609,
+          "title": "Lietzow 2021 — Composti bioattivi e tossicologia dei semi di senape",
+          "doi": "10.3390/foods10092089",
+          "url": "https://doi.org/10.3390/foods10092089",
+          "body_text": "Biologically Active Compounds in Mustard Seeds: A Toxicological Perspective, Foods 10:2089. Focus su Sinapis alba, Brassica nigra e Brassica juncea, non su Mutarda arvensis. Glucosinolati, mirosinasi, isotiocianati, contaminanti e allergeni; confronto meccanicistico e tossicologico, non prova terapeutica specifica.",
+          "path": "$.existing_sources.1"
+        },
+        {
+          "id": 7278,
+          "title": "EFSA (2016) — Acido erucico negli alimenti e nei mangimi",
+          "doi": "10.2903/j.efsa.2016.4593",
+          "url": "https://doi.org/10.2903/j.efsa.2016.4593",
+          "body_text": "Erucic acid in feed and food. EFSA Journal 14(11):4593. Riferimento.Valutazione del rischio alimentare dell'acido erucico, presente anche nei semi e negli oli di senape. La composizione dipende da cultivar e prodotto; non è una valutazione di efficacia terapeutica della senape.\nValutazione del rischio e limiti di attribuzioneIl parere EFSA, nella versione corretta dopo la revisione dei dati di occorrenza, fissa per l'acido erucico una dose giornaliera tollerabile di 7 mg/kg di peso corporeo, derivata da studi animali sulla lipidosi miocardica (sezioni 3.3–3.4). Le concentrazioni riferite ai condimenti riguardano soprattutto Brassica juncea e Sinapis alba, non esclusivamente Mutarda nigra (sezione 3.1). La valutazione riguarda l'esposizione alimentare a una sostanza, non una posologia di senape né la sicurezza di oli e preparati non caratterizzati.Parere scientifico EFSA.",
+          "path": "$.existing_sources.2"
+        }
+      ]
+    },
+    {
+      "lot": "12F",
+      "file": "APPARATI_A3_R04_L12F_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "8e9a04efe46d64e2061677d543b3071fa0dc01fa",
+      "keys": [
+        "scope",
+        "date",
+        "snapshot_commit",
+        "drafts",
+        "existing_source",
+        "proposed_links",
+        "original_relations",
+        "verification",
+        "proposals",
+        "limits"
+      ],
+      "limits": [
+        "Integrali James/Klein/Api/Scardamaglia non collazionati; identità botanica dei prodotti clinici non verificata",
+        "Nessuna modifica alle due monografie o relazioni esistenti; quattro bozze da approvare"
+      ],
+      "verification": [
+        "James PMID6239881 abstract originale diretto, 19 casi, reazioni ai componenti tranne aloe, ipotesi cross-reattività Mastisol; non generalizzare",
+        "Klein PMID19444575 abstract originale diretto, dermatite mano dopo 48h, dieci giorni assenza dal lavoro, non tossicità respiratoria",
+        "Api DOI10.1016/j.fct.2025.115774 repository Rutgers abstract autori e 34 firme, Food Chem Toxicol206:115774; editore HTTP403, PubMed non leggibile; dati sui componenti/read-across/TTC, condizioni dichiarate, lacuna fotoallergia; non resina grezza o combustione",
+        "Humco DailyMed NDC0395-0243 HTML originale versione7 aggiornata 11/12/2025 pubblicata 12/12/2025; Drug Facts, ingredienti, avvertenze e categoria OTC M022; non approvazione individuale FDA o UE",
+        "Scardamaglia Wiley abstract originale 45/477, 14 forti, 2 esposizioni certamente rilevanti, 28 reazioni crociate concomitanti e 11/14 forti; non prova meccanismo molecolare né incidenza",
+        "Ricerca duplicati mirata per autore/PMID/DOI, non scansione meta esaustiva"
+      ],
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 9270,
+          "title": "James, White e Yanklowitz (1984) — Dermatite da tintura composta di benzoino",
+          "doi": "10.1016/S0190-9622(84)80462-4",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6239881/",
+          "body_text": "Diciannove casi di dermatite allergica da contatto alla tintura composta. I test sui singoli ingredienti hanno evidenziato reazioni a tutti i componenti tranne l'aloe nel materiale studiato; non significa che ciascun paziente abbia reagito a tutti gli ingredienti. Gli autori segnalano reazioni crociate con Mastisol e ipotizzano il ruolo di un ingrediente resinoso comune. L'ipotesi non prova l'identità molecolare né botanica dell'allergene e non giustifica un suggerimento generalizzato di sostituzione del prodotto. Abstract originale consultato; integrale non collazionato.Documento originale o record bibliografico",
+          "path": "$.drafts.0"
+        },
+        {
+          "id": 9271,
+          "title": "Klein, Woehlck e Pagel (2009) — Dermatite professionale da aerosol di benzoino",
+          "doi": "10.1007/s00540-008-0714-3",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19444575/",
+          "body_text": "Un anestesista sviluppò una grave dermatite vescicolo-bollosa alla mano dopo applicazione di una tintura di benzoino in aerosol per l'adesione di un bendaggio. I sintomi comparvero dopo 48 ore; l'interessato rimase assente dal lavoro per dieci giorni. Il caso documenta un rischio cutaneo occupazionale, non una dimostrazione di tossicità respiratoria da inalazione, una stima di incidenza o una prova dell'identità botanica del prodotto. Abstract originale consultato; integrale non collazionato.Documento originale o record bibliografico",
+          "path": "$.drafts.1"
+        },
+        {
+          "id": 9272,
+          "title": "Api et al. (2025) — Valutazione RIFM del benzoino di Sumatra per fragranze",
+          "doi": "10.1016/j.fct.2025.115774",
+          "url": "https://doi.org/10.1016/j.fct.2025.115774",
+          "body_text": "La valutazione riguarda lo specifico ingrediente per fragranze denominato benzoin infusion, Sumatra. Sulla base di dati sui componenti, read-across e soglie tossicologiche, gli autori non identificano criticità per gli endpoint esaminati alle condizioni di esposizione dichiarate, ma segnalano l'insufficienza dei dati sulla fotoallergia. Non equivale a prova clinica di innocuità della resina grezza, della tintura composta, dei prodotti della combustione o dell'uso medicinale; non esclude reazioni in soggetti sensibilizzati. Il riassunto degli autori e la bibliografia sono accessibili nel repository universitario Rutgers; testo integrale dell'editore non collazionato (403).Documento originale o record bibliografico",
+          "path": "$.drafts.2"
+        },
+        {
+          "id": 9273,
+          "title": "Humco (2025) — Tintura composta di benzoino: composizione e avvertenze",
+          "doi": null,
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a893a232-2ea8-4e0d-8cbf-7f5040b3be2e",
+          "body_text": "L'etichetta del prodotto dichiara benzoino, etanolo, aloe, storace e balsamo del Tolù; la destinazione dichiarata è la protezione locale della mucosa orale per afte ricorrenti. Non va ingerito; il prodotto è infiammabile e l'etichetta prevede assistenza in caso di ingestione accidentale e valutazione sanitaria per sintomi persistenti o reazioni avverse. È documentazione della formulazione commerciale e del suo specifico ambito d'uso, non un trial clinico né autorizzazione generale dei preparati di Styrax benzoin. La presenza in DailyMed non dimostra approvazione individuale FDA o validità regolatoria nell'UE. Testo HTML originale consultato.Documento originale o record bibliografico",
+          "path": "$.drafts.3"
+        },
+        {
+          "id": 3642,
+          "title": "Scardamaglia e collaboratori 2003 — Allergia alla tintura composta di benzoino",
+          "doi": "10.1046/j.1440-0960.2003.00674.x",
+          "url": "https://doi.org/10.1046/j.1440-0960.2003.00674.x",
+          "body_text": "Scardamaglia L., Nixon R. e Fewings J. (2003), «Compound tincture of benzoin: A common contact allergen?», Australasian Journal of Dermatology 44:180–184, doi:10.1046/j.1440-0960.2003.00674.x. Nella serie selezionata di 477 pazienti, 45 ebbero test epicutanei positivi alla tintura composta; soltanto due ricordavano con certezza un'esposizione clinicamente pertinente. Il campione non rappresenta la popolazione generale e il prodotto contiene più sostanze, non esclusivamente Styrax benzoin.",
+          "path": "$.existing_source"
+        }
+      ]
+    },
+    {
+      "lot": "12G",
+      "file": "APPARATI_A3_R04_L12G_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "721133db072fdd6ed5327bf626d3f129216dadcb",
+      "keys": [
+        "scope",
+        "date",
+        "status",
+        "snapshot_commit",
+        "records",
+        "proposed_links",
+        "existing_source_completion",
+        "proposed_monograph_updates",
+        "limits"
+      ],
+      "limits": "Abstract delle quattro nuove fonti; integrali non collazionati. Ricerca duplicati mirata per autori e identificativi; non censimento globale. Nessuna pubblicazione o modifica delle due monografie e delle 20 relazioni esistenti. R05/R06, date, SEO, media invariati.",
+      "verification": null,
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 9281,
+          "title": "Pinto et al. (2023) — Fitofotodermatite da fico durante il giardinaggio",
+          "doi": "10.7759/cureus.41888",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37581161/",
+          "body_text": "Riferimento scientificoCaso clinico di fitofotodermatite dopo attività di raccolta e potatura del fico con esposizione solare. Documenta un rischio da contatto e successiva esposizione luminosa; non permette di stimare l'incidenza né di attribuire il rischio alimentare ai frutti maturi. Consultato abstract PubMed.Consultazione della fonte (PMID 37581161).",
+          "path": "$.records.9281"
+        },
+        {
+          "id": 9282,
+          "title": "Focke et al. (2003) — Allergia al fico e reattività crociata con Ficus benjamina",
+          "doi": "10.1046/j.1365-2222.2003.01704.x",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12859455/",
+          "body_text": "Riferimento scientificoStudio immunologico in cinque pazienti selezionati con allergia clinica al fico. Documenta reattività crociata tra il lattice di Ficus benjamina e il frutto del fico; non implica allergia universale al fico o al lattice di Hevea. Distinguere allergia IgE-mediata da fitofotodermatite. Consultato abstract.Consultazione della fonte (PMID 12859455).",
+          "path": "$.records.9282"
+        },
+        {
+          "id": 9283,
+          "title": "Serraclara et al. (1998) — Foglie di fico e controllo glicemico nel diabete tipo 1",
+          "doi": "10.1016/S0168-8227(97)00112-5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9597370/",
+          "body_text": "Riferimento scientificoPiccolo studio crossover su dieci pazienti insulinodipendenti, con due ritiri per intolleranza. Gli autori riportano effetti sulla glicemia postprandiale e sul fabbisogno insulinico. Segnale preliminare di possibile effetto ipoglicemizzante additivo, non prova di sicurezza o di interazione quantificata; non giustifica modifiche autonome della terapia. Consultato abstract.Consultazione della fonte (PMID 9597370).",
+          "path": "$.records.9283"
+        },
+        {
+          "id": 9284,
+          "title": "Baek et al. (2016) — Studio controllato sulla pasta di fico nella stipsi funzionale",
+          "doi": "10.6133/apjcn.092015.06",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27440682/",
+          "body_text": "Riferimento scientificoStudio randomizzato in doppio cieco su 80 soggetti con stipsi funzionale, otto settimane. Gli autori riportano miglioramenti di transito colico, consistenza delle feci e disagio addominale, con parametri di sicurezza nei limiti durante lo studio. Risultati circoscritti alla preparazione studiata e alla durata osservata: non estendibili a lattice, foglie o uso cronico. Consultato abstract.Consultazione della fonte (PMID 27440682).",
+          "path": "$.records.9284"
+        }
+      ]
+    },
+    {
+      "lot": "12H",
+      "file": "APPARATI_A3_R04_L12H_DRAFT_JOURNAL_2026-11-30.json",
+      "blob": "685a0cbffaca0987a87da27a728ef88519cdb640",
+      "keys": [
+        "scope",
+        "date",
+        "status",
+        "snapshot_commit",
+        "records",
+        "proposed_links",
+        "existing_source_completion",
+        "verification",
+        "limits"
+      ],
+      "limits": "Integrali Li, EFSA, Albrecht 2007 e Negro non collazionati; Albrecht 2026 HTML, non verifica integrale supplementi o dati individuali; nessuna modifica alle monografie o relazioni. Campi R05/R06/date/SEO/media preservati. Sei link proposti; due monografie da integrare dopo approvazione.",
+      "verification": "Li PMID15537302 abstract diretto; EFSA DOI10.2903/j.efsa.2010.1943 abstract editoriale; Albrecht 2007 PMID17723159 abstract diretto; Albrecht 2026 HTML Springer metodi, risultati, sicurezza, finanziamento, EudraCT 2013-004653-25. Ricerca duplicati mirata per autori/identificativi e termini, non esaustiva.",
+      "proposed_updates": null,
+      "records": [
+        {
+          "id": 9292,
+          "title": "Li e Kushad (2004) — Glucosinolati e mirosinasi nel rafano",
+          "doi": "10.1021/jf0401827",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15537302/",
+          "body_text": "Riferimento scientificoStudio fitochimico su radici di 27 accessioni e foglie di 9. Nelle radici mature la sinigrina rappresentava circa l'83% dei glucosinolati, la gluconasturtiina circa l'11%; variazioni notevoli per tessuto e accessione. La rottura dei tessuti induce idrolisi rapida. Non sono percentuali universali né soglie di sicurezza. Abstract originale consultato.Consultazione della fonte originale.",
+          "path": "$.records.9292"
+        },
+        {
+          "id": 9293,
+          "title": "EFSA ANS (2010) — Valutazione tossicologica dell&#8217;isotiocianato di allile",
+          "doi": "10.2903/j.efsa.2010.1943",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2010.1943",
+          "body_text": "Riferimento scientificoValutazione del composto AITC come possibile conservante alimentare. Il panel derivò una ADI di 0,02 mg/kg di peso corporeo al giorno sulla base di studi animali e di fattori di incertezza, con lacune sulla tossicità riproduttiva. Lesioni vescicali osservate in ratti maschi in studio cronico; non prova di cancerogenicità del rafano nell'uomo. Il valore riguarda il composto e lo scenario regolatorio studiato, non una dose di radice o una posologia. Abstract editoriale verificato; integrale non collazionato.Consultazione della fonte originale.",
+          "path": "$.records.9293"
+        },
+        {
+          "id": 9294,
+          "title": "Albrecht, Goos e Schneider (2007) — Preparato combinato di nasturzio e rafano",
+          "doi": "10.1185/030079907X233089",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17723159/",
+          "body_text": "Riferimento scientificoTrial randomizzato in doppio cieco di 90 giorni su un prodotto combinato. Nell'analisi per protocollo recidive medie 0,43 contro 0,77 con placebo; 36 e 37 pazienti rispettivamente riferirono eventi avversi. Il risultato riguarda la formulazione mista e non consente di isolare efficacia o sicurezza della sola radice. Abstract originale consultato; integrale non collazionato.Consultazione della fonte originale.",
+          "path": "$.records.9294"
+        },
+        {
+          "id": 9295,
+          "title": "Albrecht et al. (2026) — Trial di fase III sulla profilassi della cistite recidivante",
+          "doi": "10.1186/s12906-026-05328-z",
+          "url": "https://link.springer.com/article/10.1186/s12906-026-05328-z",
+          "body_text": "Riferimento scientificoRCT di fase III su preparato combinato, 217 donne nell'analisi principale (110 trattamento, 107 placebo). A sei mesi HR 0,64 (IC95% 0,42–0,97); effetto non significativo nel follow-up successivo. Eventi gravi in 5 e 6 pazienti, giudicati non correlati; disturbi gastrointestinali fra gli eventi più comuni. Reclutamento interrotto anticipatamente, colture mancanti in parte dei casi e sponsor produttore Repha GmbH. Non prova specie-specifica o autorizzazione generale; testo HTML originale consultato (metodi, risultati, sicurezza, finanziamento).Consultazione della fonte originale.",
+          "path": "$.records.9295"
+        }
+      ]
+    }
+  ]
+}
