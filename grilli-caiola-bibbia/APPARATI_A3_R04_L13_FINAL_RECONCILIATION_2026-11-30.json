@@ -1,0 +1,703 @@
+{
+  "scope": "R04-L13 — final reconciliation",
+  "date": "2026-11-30",
+  "matrix": "APPARATI_A3_R04_L13_PREFLIGHT_2026-11-30.json",
+  "method": "Read original matrix; compare live atlas-get full HTML and meta and all atlas-relations items against 17 final JSON audits, using D bibliographic recheck as later authorized content checkpoint; live atlas-audit-batch 34 monographs and 53 new sources; atlas-list latest 100 pdb_source confirms all 53 publish. All 131 new relation IDs explicitly observed in individual rereads, no missing IDs; no relation writes during reconciliation.",
+  "rows": [
+    {
+      "lot": "R04-L13A",
+      "plant_id": 4218,
+      "medicine_id": 4219,
+      "title": "Zilla spinosa — Goitrina, glucosinolati, usi tradizionali e rischi endocrini",
+      "final_audit": "APPARATI_A3_R04_L13A_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "73383786e9240d2ad4894c150fca2658d3e9ef7d",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 19,
+      "medicine_relations": 11,
+      "final_relations": 30,
+      "original_relations": 24,
+      "new_links": [
+        6726,
+        6727,
+        6728,
+        6729,
+        6730,
+        6731
+      ],
+      "new_sources": [
+        9303,
+        9304,
+        9305
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13B",
+      "plant_id": 3408,
+      "medicine_id": 3409,
+      "title": "Scolymus hispanicus — Alimentazione, nitrati, taraxasteril acetato e prove mediche",
+      "final_audit": "APPARATI_A3_R04_L13B_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "8195905a693e7b575769d8f123db5e6ca1838be2",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 18,
+      "medicine_relations": 17,
+      "final_relations": 35,
+      "original_relations": 27,
+      "new_links": [
+        6732,
+        6733,
+        6734,
+        6735,
+        6736,
+        6737,
+        6738,
+        6739
+      ],
+      "new_sources": [
+        9316,
+        9317,
+        9318
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13C",
+      "plant_id": 3670,
+      "medicine_id": 3671,
+      "title": "Styrax officinalis — Usi storici, semi tossici e limiti clinici",
+      "final_audit": "APPARATI_A3_R04_L13C_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "38de0a2bd9423e0ba21b22407914c4127c27921e",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 14,
+      "medicine_relations": 7,
+      "final_relations": 21,
+      "original_relations": 15,
+      "new_links": [
+        6740,
+        6741,
+        6742,
+        6743,
+        6744,
+        6745
+      ],
+      "new_sources": [
+        9330,
+        9331
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13D",
+      "plant_id": 4094,
+      "medicine_id": 4095,
+      "title": "Viburnum tinus L. — Laurotino: iridoidi, usi storici, tossicità e limiti clinici",
+      "final_audit": "APPARATI_A3_R04_L13D_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "3eee759a8786829910b2f35553528dcb3d957f9b",
+      "supplement": {
+        "file": "APPARATI_A3_R04_L13D_BIBLIOGRAPHIC_RECHECK_2026-11-30.json",
+        "blob_sha": "420f8898d1f141a6a6d10169d8e8ae03f7a72e51",
+        "reason": "Hasan et al. #4110 metadata completion; both current HTML match supplement exactly; relations match original audit"
+      },
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 16,
+      "medicine_relations": 9,
+      "final_relations": 25,
+      "original_relations": 21,
+      "new_links": [
+        6746,
+        6747,
+        6748,
+        6749
+      ],
+      "new_sources": [
+        9338,
+        9339
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13E",
+      "plant_id": 4700,
+      "medicine_id": 4702,
+      "title": "Anabasis articulata — Usi tradizionali, saponine e sicurezza",
+      "final_audit": "APPARATI_A3_R04_L13E_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "6b87083f0402ab92924d2a3f319d0acb059b9cfe",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 13,
+      "medicine_relations": 6,
+      "final_relations": 19,
+      "original_relations": 13,
+      "new_links": [
+        6750,
+        6751,
+        6752,
+        6753,
+        6754,
+        6755
+      ],
+      "new_sources": [
+        9349,
+        9350,
+        9351
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13F",
+      "plant_id": 2619,
+      "medicine_id": 2620,
+      "title": "Ramno palestinese — Rhamnus lycioides subsp. graeca: usi storici e limiti terapeutici",
+      "final_audit": "APPARATI_A3_R04_L13F_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "13a86e4a9bb728d19c4b02db47f0c8babcd6891e",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 16,
+      "medicine_relations": 9,
+      "final_relations": 25,
+      "original_relations": 18,
+      "new_links": [
+        6756,
+        6757,
+        6758,
+        6759,
+        6760,
+        6761,
+        6762
+      ],
+      "new_sources": [
+        9361,
+        9362
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13G",
+      "plant_id": 3561,
+      "medicine_id": 3563,
+      "title": "Sorghum bicolor — Nutrizione, fitocomposti, tradizioni e sicurezza",
+      "final_audit": "APPARATI_A3_R04_L13G_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "b97959b8faa024d08f63e6c6f5993cc6c97d2992",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 23,
+      "medicine_relations": 11,
+      "final_relations": 34,
+      "original_relations": 24,
+      "new_links": [
+        6763,
+        6764,
+        6765,
+        6766,
+        6767,
+        6768,
+        6769,
+        6770,
+        6771,
+        6772
+      ],
+      "new_sources": [
+        9368,
+        9369,
+        9370,
+        9371
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13H",
+      "plant_id": 1745,
+      "medicine_id": 1748,
+      "title": "Rucola — Eruca sativa: tradizioni medicinali e limiti clinici",
+      "final_audit": "APPARATI_A3_R04_L13H_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "43b99c9f472d04dbc4a9c7e6eb085a4e3b9cba63",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 14,
+      "medicine_relations": 7,
+      "final_relations": 21,
+      "original_relations": 9,
+      "new_links": [
+        6773,
+        6774,
+        6775,
+        6776,
+        6777,
+        6778,
+        6779,
+        6780,
+        6781,
+        6782,
+        6783,
+        6784
+      ],
+      "new_sources": [
+        9380,
+        9381,
+        9382
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13I",
+      "plant_id": 1401,
+      "medicine_id": 1409,
+      "title": "Croco di Damasco — Nessuna terapia attestata per Crocus damascenus",
+      "final_audit": "APPARATI_A3_R04_L13I_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "5f66590abe0a10ba9e8774906054f61905a05d11",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 8,
+      "medicine_relations": 4,
+      "final_relations": 12,
+      "original_relations": 8,
+      "new_links": [
+        6785,
+        6786,
+        6787,
+        6788
+      ],
+      "new_sources": [
+        9390,
+        9391
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13J",
+      "plant_id": 1420,
+      "medicine_id": 1425,
+      "title": "Croco invernale — Crocus hyemalis: botanica e limiti delle prove medicinali",
+      "final_audit": "APPARATI_A3_R04_L13J_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "15ca4f7a109003e12e2d0e9e4b74d3b9807c978d",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 8,
+      "medicine_relations": 4,
+      "final_relations": 12,
+      "original_relations": 8,
+      "new_links": [
+        6789,
+        6790,
+        6791,
+        6792
+      ],
+      "new_sources": [
+        9396,
+        9397
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13K",
+      "plant_id": 1432,
+      "medicine_id": 1439,
+      "title": "Zafferano — Crocus sativus: tradizione, trial e cautele",
+      "final_audit": "APPARATI_A3_R04_L13K_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "0b357b61fcf19058d510def57674aaa47f5b9258",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 25,
+      "medicine_relations": 12,
+      "final_relations": 37,
+      "original_relations": 29,
+      "new_links": [
+        6793,
+        6794,
+        6795,
+        6796,
+        6797,
+        6798,
+        6799,
+        6800
+      ],
+      "new_sources": [
+        9402,
+        9403,
+        9404,
+        9405
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13L",
+      "plant_id": 922,
+      "medicine_id": 928,
+      "title": "Calcatreppola — Centaurea calcitrapa: usi storici e prudenza tossicologica",
+      "final_audit": "APPARATI_A3_R04_L13L_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "a052333aad62f438ee8aafcbc4407079b343481b",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 12,
+      "medicine_relations": 6,
+      "final_relations": 18,
+      "original_relations": 8,
+      "new_links": [
+        6801,
+        6802,
+        6803,
+        6804,
+        6805,
+        6806,
+        6807,
+        6808,
+        6809,
+        6810
+      ],
+      "new_sources": [
+        9412,
+        9413,
+        9414
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13M",
+      "plant_id": 747,
+      "medicine_id": 750,
+      "title": "Balanites aegyptiaca — balsamo storico, saponine e cautela",
+      "final_audit": "APPARATI_A3_R04_L13M_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "bde817e77024e5e18a214747cca93d3fa122dbea",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 17,
+      "medicine_relations": 10,
+      "final_relations": 27,
+      "original_relations": 19,
+      "new_links": [
+        6811,
+        6812,
+        6813,
+        6814,
+        6815,
+        6816,
+        6817,
+        6818
+      ],
+      "new_sources": [
+        9421,
+        9422,
+        9423,
+        9424
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13N",
+      "plant_id": 4243,
+      "medicine_id": 4244,
+      "title": "Ziziphus lotus — Frutti, usi tradizionali, fitochimica e limiti clinici",
+      "final_audit": "APPARATI_A3_R04_L13N_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "0c402e6b14170596ce80465fe2db5bb5f9f01b27",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 17,
+      "medicine_relations": 10,
+      "final_relations": 27,
+      "original_relations": 19,
+      "new_links": [
+        6819,
+        6820,
+        6821,
+        6822,
+        6823,
+        6824,
+        6825,
+        6826
+      ],
+      "new_sources": [
+        9431,
+        9432,
+        9433,
+        9434
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13O",
+      "plant_id": 3152,
+      "medicine_id": 3153,
+      "title": "Salvadora persica L. — Miswak, salute orale, prove cliniche e sicurezza",
+      "final_audit": "APPARATI_A3_R04_L13O_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "0d6b3a1acfc7a4b99b203ce9a223578c505b5bfe",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 28,
+      "medicine_relations": 20,
+      "final_relations": 48,
+      "original_relations": 38,
+      "new_links": [
+        6827,
+        6828,
+        6829,
+        6830,
+        6831,
+        6832,
+        6833,
+        6834,
+        6835,
+        6836
+      ],
+      "new_sources": [
+        9441,
+        9442,
+        9443,
+        9444
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13P",
+      "plant_id": 4000,
+      "medicine_id": 6661,
+      "title": "Ortica minore — Usi storici, fitochimica e sicurezza",
+      "final_audit": "APPARATI_A3_R04_L13P_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "61dc6e3cacfe54fff64513ca9e55ce02ef8f7886",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 21,
+      "medicine_relations": 11,
+      "final_relations": 32,
+      "original_relations": 24,
+      "new_links": [
+        6837,
+        6838,
+        6839,
+        6840,
+        6841,
+        6842,
+        6843,
+        6844
+      ],
+      "new_sources": [
+        9453,
+        9454,
+        9455,
+        9456
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    },
+    {
+      "lot": "R04-L13Q",
+      "plant_id": 3996,
+      "medicine_id": 6659,
+      "title": "Ortica romana — Usi storici, fitochimica e sicurezza",
+      "final_audit": "APPARATI_A3_R04_L13Q_FINAL_AUDIT_2026-11-30.json",
+      "audit_blob_sha": "8ec45184240d8ce99f329d57d86dbc3e3f9a30d7",
+      "supplement": null,
+      "live_status": [
+        "publish",
+        "publish"
+      ],
+      "live_html_matches_latest": true,
+      "live_meta_matches_latest": true,
+      "live_relations_match_final": true,
+      "plant_relations": 19,
+      "medicine_relations": 12,
+      "final_relations": 31,
+      "original_relations": 19,
+      "new_links": [
+        6845,
+        6846,
+        6847,
+        6848,
+        6849,
+        6850,
+        6851,
+        6852,
+        6853,
+        6854,
+        6855,
+        6856
+      ],
+      "new_sources": [
+        9463,
+        9464,
+        9465,
+        9466
+      ],
+      "source_status_verified": "publish",
+      "local_audit_monographs": "2/2 positive; H1=1 each, no notes, ALT missing or warnings",
+      "local_audit_new_sources": "all positive",
+      "reserves": "retain all per-lot limits/reserves and earlier registers"
+    }
+  ],
+  "totals": {
+    "original": 323,
+    "final": 454,
+    "new": 131,
+    "sources": 53,
+    "matrix_rows": 17,
+    "completed": 17,
+    "monographs": 34,
+    "monographs_live_audit_positive": 34,
+    "new_sources_live_audit_positive": 53,
+    "live_source_status_publish": 53,
+    "new_link_min": 6726,
+    "new_link_max": 6856
+  },
+  "cumulative_R04_register": {
+    "monographs": 160,
+    "new_sources": 196,
+    "new_links": 463,
+    "remaining_planned_medicines": 0,
+    "qualification": "running register, subject to general audit of unique IDs, reuse and overlap; not independently recounted across L01–L12"
+  },
+  "exceptions_resolved": [
+    "Viburnum tinus #4094/#4095 differ from first D audit, exact match to subsequent authorized bibliographic recheck; #4110 author metadata completed, integral remains unavailable."
+  ],
+  "open_reserves": [
+    "technical relation #2602",
+    "all documented prior scientific and documentary reserves unchanged, including Baytop–Sütlüpınar 1977, Babiker thesis, Bate-Smith full text, restricted PDFs and vouchers, Baghlaf ethics code discrepancy, and L13Q reserves",
+    "public HTTP/SEO head not certified",
+    "R05/R06 structural fields and media not modified"
+  ],
+  "closure": "editorial scope completed with explicit scientific and technical reserves; no closure of general R04 or start of R05/R06 until general audit."
+}
