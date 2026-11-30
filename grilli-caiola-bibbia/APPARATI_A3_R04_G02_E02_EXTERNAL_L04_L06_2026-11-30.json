@@ -159,7 +159,12 @@
         6443,
         6446
       ],
-      "claim_detail_recheck_pending": true
+      "claim_detail_recheck_pending": false,
+      "supplement": {
+        "access": "abstract originale indicizzato completo + abstract editore",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1726490115001768",
+        "assessment": "Confermati alterazioni epatiche/renali e positività Ames, 78(12):691–701. Non nuova lettura integrale; accesso diretto PubMed intermittente."
+      }
     },
     {
       "id": 8944,
@@ -210,7 +215,12 @@
         6445,
         6448
       ],
-      "claim_detail_recheck_pending": true
+      "claim_detail_recheck_pending": false,
+      "supplement": {
+        "access": "abstract PubMed diretto",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9949484/",
+        "assessment": "Abstract conferma rassegna tossicità nel bestiame nordafricano; integrale non ricollazionato."
+      }
     },
     {
       "id": 8951,
@@ -287,7 +297,12 @@
         6451,
         6454
       ],
-      "claim_detail_recheck_pending": true
+      "claim_detail_recheck_pending": false,
+      "supplement": {
+        "access": "HTML DailyMed diretto, intestazioni e passaggi pertinenti",
+        "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10497273-d907-0514-e063-6294a90a1362",
+        "assessment": "Indicazione, avvertenze cardiovascolari e gastrointestinali, reazioni avverse e interazioni confermate in §§1,5,6,7; revisione 7/2025."
+      }
     },
     {
       "id": 8959,
@@ -389,7 +404,12 @@
         6460,
         6463
       ],
-      "claim_detail_recheck_pending": true
+      "claim_detail_recheck_pending": false,
+      "supplement": {
+        "access": "abstract Wiley diretto",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1600-0536.1997.tb00042.x",
+        "assessment": "Abstract esplicita irritazione da cristalli di ossalato di calcio; non equivalenza con allergia, integrale non ricollazionato."
+      }
     },
     {
       "id": 8967,
@@ -463,7 +483,12 @@
         6466,
         6468
       ],
-      "claim_detail_recheck_pending": true
+      "claim_detail_recheck_pending": false,
+      "supplement": {
+        "access": "HTML NC State Extension diretto",
+        "url": "https://plants.ces.ncsu.edu/plants/agrostemma-githago/",
+        "assessment": "Sezione Poisonous to Humans conferma manifestazioni gastrointestinali e sistemiche; scheda divulgativa istituzionale, non serie clinica."
+      }
     },
     {
       "id": 8979,
@@ -592,7 +617,12 @@
         6484,
         6489
       ],
-      "claim_detail_recheck_pending": false
+      "claim_detail_recheck_pending": false,
+      "supplement": {
+        "access": "HTML originale sezione Human/Clinical Studies",
+        "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/laetrile-pdq",
+        "assessment": "Nome esatto della sezione Human/Clinical Studies; nessun trial controllato e supporto clinico insufficiente. Proposta formale: precisare localizzatori #6474/#6478/#6484/#6489 da Human Studies a Human/Clinical Studies, senza modifica."
+      }
     },
     {
       "id": 8993,
@@ -618,7 +648,12 @@
         6480,
         6485
       ],
-      "claim_detail_recheck_pending": true
+      "claim_detail_recheck_pending": false,
+      "supplement": {
+        "access": "HTML Wiley diretto, Case presentation",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ccr3.8418",
+        "assessment": "Conferma esplicita indisponibilità misurazione ematica iniziale del cianuro, diagnosi anamnestica e clinico-laboratoristica; singolo caso. Nessuna soglia di sicurezza."
+      }
     },
     {
       "id": 8994,
@@ -670,7 +705,12 @@
         6482,
         6487
       ],
-      "claim_detail_recheck_pending": false
+      "claim_detail_recheck_pending": false,
+      "supplement": {
+        "access": "abstract PubMed diretto completo",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33020913/",
+        "assessment": "18 soggetti allergici e 18 controlli tolleranti; marcatore potenziale, limitata numerosità."
+      }
     }
   ],
   "linkRows": [
@@ -756,7 +796,7 @@
       "page_end": "",
       "claim_summary": "Limiti regolatori per morfina e codeina in specifiche categorie di alimenti; non dose terapeutica né soglia di sicurezza individuale.",
       "external_access": "EUR-Lex HTML portoghese diretto, versione consolidata identificata; allegato italiano Regelex",
-      "result": "riscontro sezioni su riproduzione italiana; versione ufficiale PT identificata"
+      "result": "versione ufficiale identificata su EUR-Lex PT; sezioni verificate in riproduzione italiana; accesso diretto ai passaggi ufficiali intermittente, riserva aperta"
     },
     {
       "id": "6440",
@@ -792,7 +832,7 @@
       "page_end": "",
       "claim_summary": "Limiti regolatori per morfina e codeina in specifiche categorie di alimenti; non dose terapeutica né soglia di sicurezza individuale.",
       "external_access": "EUR-Lex HTML portoghese diretto, versione consolidata identificata; allegato italiano Regelex",
-      "result": "riscontro sezioni su riproduzione italiana; versione ufficiale PT identificata"
+      "result": "versione ufficiale identificata su EUR-Lex PT; sezioni verificate in riproduzione italiana; accesso diretto ai passaggi ufficiali intermittente, riserva aperta"
     },
     {
       "id": "6443",
@@ -803,8 +843,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Studio sperimentale su ratti: alterazioni epatiche e renali dopo esposizione all’estratto dei frutti e positività al test di Ames; non dimostrazione di tossicità o mutagenicità clinica umana, nessuna soglia sicura deducibile.",
-      "external_access": "PubMed indicizzato",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "abstract originale indicizzato completo + abstract editore",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6444",
@@ -827,8 +867,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Rassegna di intossicazioni del bestiame nordafricano da Retama raetam; evidenza veterinaria, non casistica clinica umana; testo integrale non acquisito.",
-      "external_access": "PubMed indicizzato",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "abstract PubMed diretto",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6446",
@@ -839,8 +879,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Studio sperimentale su ratti: alterazioni epatiche e renali dopo esposizione all’estratto dei frutti e positività al test di Ames; non dimostrazione di tossicità o mutagenicità clinica umana, nessuna soglia sicura deducibile.",
-      "external_access": "PubMed indicizzato",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "abstract originale indicizzato completo + abstract editore",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6447",
@@ -863,8 +903,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Rassegna di intossicazioni del bestiame nordafricano da Retama raetam; evidenza veterinaria, non casistica clinica umana; testo integrale non acquisito.",
-      "external_access": "PubMed indicizzato",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "abstract PubMed diretto",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6449",
@@ -899,8 +939,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Indicazioni e rischi del medicinale galantamina standardizzato, non equivalenza clinica o tossicologica con la pianta.",
-      "external_access": "DailyMed indicizzato, etichetta specifica",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "HTML DailyMed diretto, intestazioni e passaggi pertinenti",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6452",
@@ -935,8 +975,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Indicazioni e rischi del medicinale galantamina standardizzato, non equivalenza clinica o tossicologica con la pianta.",
-      "external_access": "DailyMed indicizzato, etichetta specifica",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "HTML DailyMed diretto, intestazioni e passaggi pertinenti",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6455",
@@ -1007,8 +1047,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Rassegna sulle dermatiti da bulbi; prurito da giacinto prevalentemente irritativo, associato a ossalati, non sinonimo di sensibilizzazione allergica.",
-      "external_access": "abstract PubMed indicizzato",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "abstract Wiley diretto",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6461",
@@ -1043,8 +1083,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Rassegna sulle dermatiti da bulbi; prurito da giacinto prevalentemente irritativo, associato a ossalati, non sinonimo di sensibilizzazione allergica.",
-      "external_access": "abstract PubMed indicizzato",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "abstract Wiley diretto",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6464",
@@ -1079,8 +1119,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Scheda istituzionale sul rischio da ingestione e manifestazioni gastrointestinali e sistemiche; non serie clinica originale o stima quantitativa.",
-      "external_access": "pagina istituzionale indicizzata",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "HTML NC State Extension diretto",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6467",
@@ -1103,8 +1143,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Scheda istituzionale sul rischio da ingestione e manifestazioni gastrointestinali e sistemiche; non serie clinica originale o stima quantitativa.",
-      "external_access": "pagina istituzionale indicizzata",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "HTML NC State Extension diretto",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6469",
@@ -1176,7 +1216,7 @@
       "page_end": "",
       "claim_summary": "Evidenze cliniche insufficienti a sostenere efficacia oncologica di amigdalina/laetrile; rischio di intossicazione da cianuro.",
       "external_access": "HTML NCI diretto",
-      "result": "riscontro coerente con livello accessibile; non certificazione integrale"
+      "result": "claim coerente; proposta precisazione nome sezione Human/Clinical Studies"
     },
     {
       "id": "6475",
@@ -1188,7 +1228,7 @@
       "page_end": "",
       "claim_summary": "Tenori massimi di acido cianidrico per le categorie commerciali di semi di albicocca specificate; non dosaggi individuali sicuri.",
       "external_access": "EUR-Lex HTML portoghese diretto, versione consolidata identificata; allegato italiano Regelex",
-      "result": "riscontro sezioni su riproduzione italiana; versione ufficiale PT identificata"
+      "result": "versione ufficiale identificata su EUR-Lex PT; sezioni verificate in riproduzione italiana; accesso diretto ai passaggi ufficiali intermittente, riserva aperta"
     },
     {
       "id": "6476",
@@ -1224,7 +1264,7 @@
       "page_end": "",
       "claim_summary": "Evidenze cliniche insufficienti a sostenere efficacia oncologica di amigdalina/laetrile; rischio di intossicazione da cianuro.",
       "external_access": "HTML NCI diretto",
-      "result": "riscontro coerente con livello accessibile; non certificazione integrale"
+      "result": "claim coerente; proposta precisazione nome sezione Human/Clinical Studies"
     },
     {
       "id": "6479",
@@ -1236,7 +1276,7 @@
       "page_end": "",
       "claim_summary": "Tenori massimi di acido cianidrico per le categorie commerciali di semi di albicocca specificate; non dosaggi individuali sicuri.",
       "external_access": "EUR-Lex HTML portoghese diretto, versione consolidata identificata; allegato italiano Regelex",
-      "result": "riscontro sezioni su riproduzione italiana; versione ufficiale PT identificata"
+      "result": "versione ufficiale identificata su EUR-Lex PT; sezioni verificate in riproduzione italiana; accesso diretto ai passaggi ufficiali intermittente, riserva aperta"
     },
     {
       "id": "6480",
@@ -1247,8 +1287,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Caso clinico di intossicazione acuta da mandorle amare; diagnosi clinico-anamnestica e laboratoristica, senza misura ematica iniziale del cianuro; nessuna soglia di sicurezza deducibile.",
-      "external_access": "HTML PMC diretto metadati, editore indicizzato",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "HTML Wiley diretto, Case presentation",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6481",
@@ -1284,7 +1324,7 @@
       "page_end": "",
       "claim_summary": "Tenori massimi normativi di acido cianidrico nelle categorie commerciali di mandorle previste; non soglie individuali di sicurezza.",
       "external_access": "EUR-Lex HTML portoghese diretto, versione consolidata identificata; allegato italiano Regelex",
-      "result": "riscontro sezioni su riproduzione italiana; versione ufficiale PT identificata"
+      "result": "versione ufficiale identificata su EUR-Lex PT; sezioni verificate in riproduzione italiana; accesso diretto ai passaggi ufficiali intermittente, riserva aperta"
     },
     {
       "id": "6484",
@@ -1296,7 +1336,7 @@
       "page_end": "",
       "claim_summary": "Sintesi NCI: evidenze cliniche non a sostegno dell’uso oncologico di amigdalina/laetrile; rischio cianogeno, distinto dal consumo alimentare di mandorle dolci.",
       "external_access": "HTML NCI diretto",
-      "result": "riscontro coerente con livello accessibile; non certificazione integrale"
+      "result": "claim coerente; proposta precisazione nome sezione Human/Clinical Studies"
     },
     {
       "id": "6485",
@@ -1307,8 +1347,8 @@
       "page_start": "",
       "page_end": "",
       "claim_summary": "Caso clinico di intossicazione acuta da mandorle amare; diagnosi clinico-anamnestica e laboratoristica, senza misura ematica iniziale del cianuro; nessuna soglia di sicurezza deducibile.",
-      "external_access": "HTML PMC diretto metadati, editore indicizzato",
-      "result": "identità riscontrata; dettaglio claim da ricollazionare"
+      "external_access": "HTML Wiley diretto, Case presentation",
+      "result": "riscontro del dettaglio a livello documentario disponibile; non certificazione integrale"
     },
     {
       "id": "6486",
@@ -1344,7 +1384,7 @@
       "page_end": "",
       "claim_summary": "Tenori massimi normativi di acido cianidrico nelle categorie commerciali di mandorle previste; non soglie individuali di sicurezza.",
       "external_access": "EUR-Lex HTML portoghese diretto, versione consolidata identificata; allegato italiano Regelex",
-      "result": "riscontro sezioni su riproduzione italiana; versione ufficiale PT identificata"
+      "result": "versione ufficiale identificata su EUR-Lex PT; sezioni verificate in riproduzione italiana; accesso diretto ai passaggi ufficiali intermittente, riserva aperta"
     },
     {
       "id": "6489",
@@ -1356,23 +1396,31 @@
       "page_end": "",
       "claim_summary": "Sintesi NCI: evidenze cliniche non a sostegno dell’uso oncologico di amigdalina/laetrile; rischio cianogeno, distinto dal consumo alimentare di mandorle dolci.",
       "external_access": "HTML NCI diretto",
-      "result": "riscontro coerente con livello accessibile; non certificazione integrale"
+      "result": "claim coerente; proposta precisazione nome sezione Human/Clinical Studies"
     }
   ],
   "summary": {
     "newSources": 26,
     "published": 26,
     "newLinks": 57,
-    "claim_detail_pending_ids": [
-      8943,
-      8945,
-      8953,
-      8966,
-      8974,
-      8993
+    "claim_detail_pending_ids": [],
+    "link_detail_pending": 0,
+    "wpWrites": 0,
+    "official_annex_recheck_pending_ids": [
+      6439,
+      6442,
+      6475,
+      6479,
+      6483,
+      6488
     ],
-    "link_detail_pending": 12,
-    "wpWrites": 0
+    "locator_precision_candidates": [
+      6474,
+      6478,
+      6484,
+      6489
+    ],
+    "note": "Nessuna nuova incompatibilità identificativo rilevata; riscontro non equivale a verifica integrale di tutti i campi, riferimenti o testi; le sei citazioni normative hanno riserva di accesso ufficiale ai passaggi in questa sessione."
   },
   "limitations": "Controllo dei metadati e riscontro esterno, non collazione integrale di tutti i testi. Riserve mantenute. Nessun aggiornamento WordPress."
 }
