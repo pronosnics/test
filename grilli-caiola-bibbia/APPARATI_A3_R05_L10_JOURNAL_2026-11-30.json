@@ -1,0 +1,665 @@
+{
+  "date": "2026-11-30",
+  "backup": "UpdraftPlus 2026-11-30 17:06 CET, verificato nello storico L01; nessuna prova ripristino",
+  "snapshotSha": "fc6d3c3857acba9445f5bf9388a867e3b846dc9e",
+  "journal": [
+    {
+      "id": 4881,
+      "patch": {
+        "pdb_evidence_level": "laboratory",
+        "pdb_evidence_summary": "Duke 2008 pp52–54; Journal of Herbmed Pharmacology 2021, overview etnobotanico e fitochimico. Attenzione alla possibile confusione Arundo/Phragmites. La revisione #4870 documenta fitochimica e saggi sperimentali, soprattutto in vitro; il dossier non permette una graduazione superiore per un preparato e un modello animale specificamente verificati. Gli usi tradizionali #4864 non dimostrano efficacia; la segnalazione della bufotenina non costituisce una determinazione quantitativa dei campioni. Distinguere Arundo da Phragmites."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 4881,
+        "type": "pdb_medicine",
+        "title": "Arundo donax — Usi tradizionali, fitochimica e sicurezza",
+        "body_text": "Identità botanica e materiale utilizzatoLa canna comune, Arundo donax L. (Poaceae), è una robusta graminacea perenne. Nelle testimonianze etnobotaniche sono riferiti soprattutto rizomi e radici; termini generici come «canna» possono però includere Phragmites australis. L'identificazione del materiale vegetale è essenziale.\nUsi tradizionali riportati da DukeDuke (2008, pp.52–54) riferisce usi popolari di rizomi come diuretici, sudoriferi e per altri disturbi, raccolti da fonti in diverse regioni. Sono testimonianze etnografiche, non risultati clinici che convalidano una terapia. Non è possibile attribuire al solo Arundo ogni uso riportato congiuntamente per le canne.\nAttività e studi farmacologiciLa revisione del 2021 dedicata alla fitochimica e farmacologia di Arundo donax esamina sostanze ed estratti oggetto di saggi biologici. Risultati in vitro o su modelli animali non definiscono dose, efficacia e sicurezza nell'essere umano.\nBufotenina e necessità di analisiDuke ricorda una possibile presenza di bufotenina e ne segnala i rischi. Occorre distinguere una segnalazione in letteratura dall'analisi quantitativa verificata in campioni botanicamente determinati. Le fonti esaminate non giustificano raccomandazioni per l'assunzione di preparazioni concentrate.\nUso materiale e alimentareI culmi maturi sono largamente impiegati per aste, strumenti musicali, recinzioni e stuoie. Alcune fonti menzionano consumi occasionali di germogli giovani, ma ciò non dimostra la sicurezza di ogni popolamento spontaneo, in particolare quando raccolto da acque potenzialmente contaminate.\nPrecauzioni clinicheNon sono documentati da queste fonti standard di qualità, posologie sicure o studi clinici sufficienti a consigliare decotti, infusi o estratti per patologie urinarie, respiratorie e oncologiche. L'automedicazione non è giustificata.\nContesto biblicoMatteo 11:7 usa la canna agitata dal vento come immagine retorica, non come medicinale. Moldenke e Tristram propongono Arundo donax fra i referenti, mentre Zohary privilegia Phragmites australis. Nessun impiego curativo è attestato dal versetto.BibliografiaDuke 2008, pp. 52–54Revisione 2021, fitochimica ed etnobotanicaZohary 1982, pp.133–134",
+        "body_html_base64": "PGgyPklkZW50aXTDoCBib3RhbmljYSBlIG1hdGVyaWFsZSB1dGlsaXp6YXRvPC9oMj48cD5MYSBjYW5uYSBjb211bmUsIDxlbT5BcnVuZG8gZG9uYXg8L2VtPiBMLiAoUG9hY2VhZSksIMOoIHVuYSByb2J1c3RhIGdyYW1pbmFjZWEgcGVyZW5uZS4gTmVsbGUgdGVzdGltb25pYW56ZSBldG5vYm90YW5pY2hlIHNvbm8gcmlmZXJpdGkgc29wcmF0dHV0dG8gcml6b21pIGUgcmFkaWNpOyB0ZXJtaW5pIGdlbmVyaWNpIGNvbWUgwqtjYW5uYcK7IHBvc3Nvbm8gcGVyw7IgaW5jbHVkZXJlIDxlbT5QaHJhZ21pdGVzIGF1c3RyYWxpczwvZW0+LiBMJ2lkZW50aWZpY2F6aW9uZSBkZWwgbWF0ZXJpYWxlIHZlZ2V0YWxlIMOoIGVzc2VuemlhbGUuPC9wPgo8aDI+VXNpIHRyYWRpemlvbmFsaSByaXBvcnRhdGkgZGEgRHVrZTwvaDI+PHA+RHVrZSAoMjAwOCwgcHAuNTLigJM1NCkgcmlmZXJpc2NlIHVzaSBwb3BvbGFyaSBkaSByaXpvbWkgY29tZSBkaXVyZXRpY2ksIHN1ZG9yaWZlcmkgZSBwZXIgYWx0cmkgZGlzdHVyYmksIHJhY2NvbHRpIGRhIGZvbnRpIGluIGRpdmVyc2UgcmVnaW9uaS4gU29ubyB0ZXN0aW1vbmlhbnplIGV0bm9ncmFmaWNoZSwgbm9uIHJpc3VsdGF0aSBjbGluaWNpIGNoZSBjb252YWxpZGFubyB1bmEgdGVyYXBpYS4gTm9uIMOoIHBvc3NpYmlsZSBhdHRyaWJ1aXJlIGFsIHNvbG8gPGVtPkFydW5kbzwvZW0+IG9nbmkgdXNvIHJpcG9ydGF0byBjb25naXVudGFtZW50ZSBwZXIgbGUgY2FubmUuPC9wPgo8aDI+QXR0aXZpdMOgIGUgc3R1ZGkgZmFybWFjb2xvZ2ljaTwvaDI+PHA+TGEgcmV2aXNpb25lIGRlbCAyMDIxIGRlZGljYXRhIGFsbGEgZml0b2NoaW1pY2EgZSBmYXJtYWNvbG9naWEgZGkgPGVtPkFydW5kbyBkb25heDwvZW0+IGVzYW1pbmEgc29zdGFuemUgZWQgZXN0cmF0dGkgb2dnZXR0byBkaSBzYWdnaSBiaW9sb2dpY2kuIFJpc3VsdGF0aSBpbiB2aXRybyBvIHN1IG1vZGVsbGkgYW5pbWFsaSBub24gZGVmaW5pc2Nvbm8gZG9zZSwgZWZmaWNhY2lhIGUgc2ljdXJlenphIG5lbGwnZXNzZXJlIHVtYW5vLjwvcD4KPGgyPkJ1Zm90ZW5pbmEgZSBuZWNlc3NpdMOgIGRpIGFuYWxpc2k8L2gyPjxwPkR1a2Ugcmljb3JkYSB1bmEgcG9zc2liaWxlIHByZXNlbnphIGRpIGJ1Zm90ZW5pbmEgZSBuZSBzZWduYWxhIGkgcmlzY2hpLiBPY2NvcnJlIGRpc3Rpbmd1ZXJlIHVuYSBzZWduYWxhemlvbmUgaW4gbGV0dGVyYXR1cmEgZGFsbCdhbmFsaXNpIHF1YW50aXRhdGl2YSB2ZXJpZmljYXRhIGluIGNhbXBpb25pIGJvdGFuaWNhbWVudGUgZGV0ZXJtaW5hdGkuIExlIGZvbnRpIGVzYW1pbmF0ZSBub24gZ2l1c3RpZmljYW5vIHJhY2NvbWFuZGF6aW9uaSBwZXIgbCdhc3N1bnppb25lIGRpIHByZXBhcmF6aW9uaSBjb25jZW50cmF0ZS48L3A+CjxoMj5Vc28gbWF0ZXJpYWxlIGUgYWxpbWVudGFyZTwvaDI+PHA+SSBjdWxtaSBtYXR1cmkgc29ubyBsYXJnYW1lbnRlIGltcGllZ2F0aSBwZXIgYXN0ZSwgc3RydW1lbnRpIG11c2ljYWxpLCByZWNpbnppb25pIGUgc3R1b2llLiBBbGN1bmUgZm9udGkgbWVuemlvbmFubyBjb25zdW1pIG9jY2FzaW9uYWxpIGRpIGdlcm1vZ2xpIGdpb3ZhbmksIG1hIGNpw7Igbm9uIGRpbW9zdHJhIGxhIHNpY3VyZXp6YSBkaSBvZ25pIHBvcG9sYW1lbnRvIHNwb250YW5lbywgaW4gcGFydGljb2xhcmUgcXVhbmRvIHJhY2NvbHRvIGRhIGFjcXVlIHBvdGVuemlhbG1lbnRlIGNvbnRhbWluYXRlLjwvcD4KPGgyPlByZWNhdXppb25pIGNsaW5pY2hlPC9oMj48cD5Ob24gc29ubyBkb2N1bWVudGF0aSBkYSBxdWVzdGUgZm9udGkgc3RhbmRhcmQgZGkgcXVhbGl0w6AsIHBvc29sb2dpZSBzaWN1cmUgbyBzdHVkaSBjbGluaWNpIHN1ZmZpY2llbnRpIGEgY29uc2lnbGlhcmUgZGVjb3R0aSwgaW5mdXNpIG8gZXN0cmF0dGkgcGVyIHBhdG9sb2dpZSB1cmluYXJpZSwgcmVzcGlyYXRvcmllIGUgb25jb2xvZ2ljaGUuIEwnYXV0b21lZGljYXppb25lIG5vbiDDqCBnaXVzdGlmaWNhdGEuPC9wPgo8aDI+Q29udGVzdG8gYmlibGljbzwvaDI+PHA+TWF0dGVvIDExOjcgdXNhIGxhIGNhbm5hIGFnaXRhdGEgZGFsIHZlbnRvIGNvbWUgaW1tYWdpbmUgcmV0b3JpY2EsIG5vbiBjb21lIG1lZGljaW5hbGUuIE1vbGRlbmtlIGUgVHJpc3RyYW0gcHJvcG9uZ29ubyA8ZW0+QXJ1bmRvIGRvbmF4PC9lbT4gZnJhIGkgcmVmZXJlbnRpLCBtZW50cmUgWm9oYXJ5IHByaXZpbGVnaWEgPGVtPlBocmFnbWl0ZXMgYXVzdHJhbGlzPC9lbT4uIE5lc3N1biBpbXBpZWdvIGN1cmF0aXZvIMOoIGF0dGVzdGF0byBkYWwgdmVyc2V0dG8uPC9wPjxoMj5CaWJsaW9ncmFmaWE8L2gyPjx1bD48bGk+PGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS9kdWtlLTIwMDgtYXJ1bmRvLWRvbmF4LWdpYW50LXJlZWQtcHA1Mi01NC8iPkR1a2UgMjAwOCwgcHAuIDUy4oCTNTQ8L2E+PC9saT48bGk+PGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS9yZXZpc2lvbmUtMjAyMS1hcnVuZG8tZG9uYXgtZXRub2JvdGFuaWNhLWZhcm1hY29sb2dpYS8iPlJldmlzaW9uZSAyMDIxLCBmaXRvY2hpbWljYSBlZCBldG5vYm90YW5pY2E8L2E+PC9saT48bGk+PGEgaHJlZj0iaHR0cHM6Ly9waWFudGVkZWxsYWJpYmJpYS5hbHRlcnZpc3RhLm9yZy9mb250aS1iaWJsaW9ncmFmaWNoZS96b2hhcnktMTk4Mi1yZWVkLXBocmFnbWl0ZXMtYXVzdHJhbGlzLXBwMTMzLTEzNC8iPlpvaGFyeSAxOTgyLCBwcC4xMzPigJMxMzQ8L2E+PC9saT48L3VsPg==",
+        "excerpt_text": "La canna comune nei repertori etnobotanici: rizomi, evidenze precliniche, cautele tossicologiche e limiti terapeutici.",
+        "status": "publish",
+        "modified_gmt": "2026-11-24 10:33:52",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/arundo-donax-usi-tradizionali-fitochimica-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "4880",
+          "pdb_part": "Rizomi e radici, talvolta getti e culmi secondo fonti etnobotaniche, non materia prima terapeutica standardizzata.",
+          "pdb_tradition": "Duke 2008 pp52–54: usi tradizionali diuretici, diaforetici e altri, alcuni congiunti con Phragmites.",
+          "pdb_preparation_historical": "Decotti ed estratti di parti sotterranee in repertori etnografici; nessuna ricetta o dose consigliata.",
+          "pdb_historical_claim": "Impieghi folklorici per diuresi e dolore: testimonianze non validazioni cliniche.",
+          "pdb_reported_activity": "Studi sperimentali e fitochimici: non provano efficacia clinica nell'uomo.",
+          "pdb_reported_indication": "Nessuna indicazione terapeutica clinica sufficientemente validata per i molteplici usi registrati da Duke.",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "laboratory",
+          "pdb_evidence_summary": "Duke 2008 pp52–54; Journal of Herbmed Pharmacology 2021, overview etnobotanico e fitochimico. Attenzione alla possibile confusione Arundo/Phragmites. La revisione #4870 documenta fitochimica e saggi sperimentali, soprattutto in vitro; il dossier non permette una graduazione superiore per un preparato e un modello animale specificamente verificati. Gli usi tradizionali #4864 non dimostrano efficacia; la segnalazione della bufotenina non costituisce una determinazione quantitativa dei campioni. Distinguere Arundo da Phragmites.",
+          "pdb_compounds": "Composti secondari riportati nelle rassegne; Duke cita bufotenina come possibile sostanza problematica, attribuzione da verificare su campioni specifici.",
+          "pdb_side_effects": "Profilo di sicurezza dei preparati concentrati non stabilito; possibile rischio da composti bioattivi e contaminazioni ambientali.",
+          "pdb_contraindications": "Evitare automedicazione con decotti, rizomi o estratti, soprattutto in gravidanza, allattamento, bambini e soggetti con patologie.",
+          "pdb_interactions": "Interazioni cliniche non adeguatamente documentate.",
+          "pdb_last_science_review": "2026-11-24",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "3841",
+            "source_id": "4864",
+            "object_type": "pdb_medicine",
+            "object_id": "4881",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Duke 2008, pp. 52–54",
+            "claim_summary": "Usi folklorici e rischio attribuito a bufotenina",
+            "checked_at": "2026-11-24 11:33:09"
+          },
+          {
+            "id": "3842",
+            "source_id": "4870",
+            "object_type": "pdb_medicine",
+            "object_id": "4881",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Revisione farmacognostica 2021",
+            "claim_summary": "Fitochimica e saggi sperimentali senza prove cliniche",
+            "checked_at": "2026-11-24 11:33:11"
+          },
+          {
+            "id": "3843",
+            "source_id": "4868",
+            "object_type": "pdb_medicine",
+            "object_id": "4881",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Cambridge 2023",
+            "claim_summary": "Ecologia e caratteristiche botaniche",
+            "checked_at": "2026-11-24 11:33:13"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 2251,
+      "patch": {
+        "pdb_evidence_level": "traditional",
+        "pdb_evidence_summary": "Duke 2008 pp.329–331; Dafni–Böck 2019 pp.1–3: distinzione storico/clinico; nessuna menzione medica specifica nella Bibbia. Le attestazioni etnobotaniche #136 documentano usi popolari e alimentari del rizoma e di altri organi, non un trattamento clinicamente convalidato. Le osservazioni ambientali non dimostrano sicurezza alimentare o medicinale; non trasferire dati di Arundo o altri taxa."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 2251,
+        "type": "pdb_medicine",
+        "title": "Phragmites australis — impieghi alimentari e medicinali storici, cautele",
+        "body_text": "Phragmites australis: James A. Duke (2008, p.331) riporta usi storici di rizomi lavorati in amido, germogli e granella come alimenti e molte indicazioni etnomedicinali tradizionali, fra cui disturbi digestivi, febbre, tosse e diuresi. Non sono prove cliniche né prescrizioni bibliche. L'accumulo di inquinanti in alcune zone umide e gli errori d'identificazione impongono prudenza: nessun dosaggio o preparazione medica è consigliato.\nRizoma, usi e qualità del materialeLe notizie raccolte da Duke (2008, pp. 329–331) comprendono usi del rizoma e consumi alimentari di altre parti. Una testimonianza su un organo della pianta, una preparazione tradizionale e un estratto sperimentale descrivono materiali diversi. In particolare, i dati raccolti in un canneto destinato alla depurazione riguardano quel sito e la sua esposizione. Non stabiliscono la sicurezza alimentare dei rizomi raccolti altrove né un’indicazione terapeutica.",
+        "body_html_base64": "PHA+PGVtPlBocmFnbWl0ZXMgYXVzdHJhbGlzPC9lbT46IEphbWVzIEEuIER1a2UgKDIwMDgsIHAuMzMxKSByaXBvcnRhIHVzaSBzdG9yaWNpIGRpIHJpem9taSBsYXZvcmF0aSBpbiBhbWlkbywgZ2VybW9nbGkgZSBncmFuZWxsYSBjb21lIGFsaW1lbnRpIGUgbW9sdGUgaW5kaWNhemlvbmkgZXRub21lZGljaW5hbGkgdHJhZGl6aW9uYWxpLCBmcmEgY3VpIGRpc3R1cmJpIGRpZ2VzdGl2aSwgZmViYnJlLCB0b3NzZSBlIGRpdXJlc2kuIDxzdHJvbmc+Tm9uIHNvbm8gcHJvdmUgY2xpbmljaGUgbsOpIHByZXNjcml6aW9uaSBiaWJsaWNoZS48L3N0cm9uZz4gTCdhY2N1bXVsbyBkaSBpbnF1aW5hbnRpIGluIGFsY3VuZSB6b25lIHVtaWRlIGUgZ2xpIGVycm9yaSBkJ2lkZW50aWZpY2F6aW9uZSBpbXBvbmdvbm8gcHJ1ZGVuemE6IG5lc3N1biBkb3NhZ2dpbyBvIHByZXBhcmF6aW9uZSBtZWRpY2Egw6ggY29uc2lnbGlhdG8uPC9wPgo8aDI+Uml6b21hLCB1c2kgZSBxdWFsaXTDoCBkZWwgbWF0ZXJpYWxlPC9oMj48cD5MZSBub3RpemllIHJhY2NvbHRlIGRhIER1a2UgKDIwMDgsIHBwLiAzMjnigJMzMzEpIGNvbXByZW5kb25vIHVzaSBkZWwgcml6b21hIGUgY29uc3VtaSBhbGltZW50YXJpIGRpIGFsdHJlIHBhcnRpLiBVbmEgdGVzdGltb25pYW56YSBzdSB1biBvcmdhbm8gZGVsbGEgcGlhbnRhLCB1bmEgcHJlcGFyYXppb25lIHRyYWRpemlvbmFsZSBlIHVuIGVzdHJhdHRvIHNwZXJpbWVudGFsZSBkZXNjcml2b25vIG1hdGVyaWFsaSBkaXZlcnNpLiBJbiBwYXJ0aWNvbGFyZSwgaSBkYXRpIHJhY2NvbHRpIGluIHVuIGNhbm5ldG8gZGVzdGluYXRvIGFsbGEgZGVwdXJhemlvbmUgcmlndWFyZGFubyBxdWVsIHNpdG8gZSBsYSBzdWEgZXNwb3NpemlvbmUuIE5vbiBzdGFiaWxpc2Nvbm8gbGEgc2ljdXJlenphIGFsaW1lbnRhcmUgZGVpIHJpem9taSByYWNjb2x0aSBhbHRyb3ZlIG7DqSB1buKAmWluZGljYXppb25lIHRlcmFwZXV0aWNhLjwvcD4=",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-27 15:57:14",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/phragmites-australis-impieghi-alimentari-e-medicinali-storici-cautele/",
+        "meta": {
+          "pdb_plant_id": "2243",
+          "pdb_part": "rizomi; giovani germogli; foglie e parti aeree, secondo gli usi storici",
+          "pdb_tradition": "Duke 2008 p.331; farmacoetnobotanica di varie tradizioni",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "Rizomi e getti alimentari; diuresi, febbre e tosse nelle fonti tradizionali, non dimostrati.",
+          "pdb_reported_activity": "usi tradizionali diuretici e antipiretici riferiti in letteratura",
+          "pdb_reported_indication": "febbre, tosse, malesseri digestivi e urinari, usi etnografici",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Duke 2008 pp.329–331; Dafni–Böck 2019 pp.1–3: distinzione storico/clinico; nessuna menzione medica specifica nella Bibbia. Le attestazioni etnobotaniche #136 documentano usi popolari e alimentari del rizoma e di altri organi, non un trattamento clinicamente convalidato. Le osservazioni ambientali non dimostrano sicurezza alimentare o medicinale; non trasferire dati di Arundo o altri taxa.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "possibile contaminazione ambientale, rischio errore identificazione",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "2026-11-21",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "1288",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "2251",
+            "page_start": "330",
+            "page_end": "331",
+            "locator": "",
+            "claim_summary": "Duke elenca impieghi alimentari ed etnomedicinali storici, privi di prova clinica.",
+            "checked_at": "2026-11-21 12:10:53"
+          },
+          {
+            "id": "1289",
+            "source_id": "2069",
+            "object_type": "pdb_medicine",
+            "object_id": "2251",
+            "page_start": "1",
+            "page_end": "3",
+            "locator": "",
+            "claim_summary": "Dafni e Böck richiedono verifica di identificazioni e contesti medicinali biblici.",
+            "checked_at": "2026-11-21 12:10:55"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 8332,
+      "patch": {
+        "pdb_evidence_level": "insufficient",
+        "pdb_evidence_summary": "Usi storici riportati per più tife e studio ambientale specie-specifico. Nessun esito clinico misurato da queste fonti. La voce collettiva di Duke (#4070) non consente di attribuire a T. latifolia gli usi contrassegnati per T. angustifolia o T. domingensis. Lo studio ambientale #8328 non misura efficacia terapeutica o sicurezza alimentare. Evidenza insufficiente per attribuzioni medicinali specie-specifiche, non prova di inefficacia."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 8332,
+        "type": "pdb_medicine",
+        "title": "Typha latifolia — Usi tradizionali e qualità ambientale",
+        "body_text": "Specie e parti della piantaI repertori storici riuniscono spesso sotto il nome di tifa informazioni su più specie. Duke (2008, pp. 474–477) tratta il genere e distingue materiali come polline e rizoma. Una testimonianza sul polline di una tifa non stabilisce proprietà dell’intera Typha latifolia. La scheda di Kew Medicinal Plant Names Services per il nome pollen typhae documenta fra l’altro il polline essiccato di T. angustifolia nella Farmacopea cinese del 2005.Che cosa misura uno studio ambientaleMleczek e collaboratori (2026) hanno confrontato acqua, sedimenti e organi di T. latifolia in tre fossati allagati della regione polacca della Wielkopolska. L’accumulo e lo spostamento degli elementi nella pianta variavano con il sito e con l’elemento. Il lavoro riguarda l’esposizione ambientale: non stabilisce la sicurezza per il consumo dei campioni né misura effetti terapeutici nell’uomo.Limiti cliniciLe fonti citate non stabiliscono una dose medicinale sicura o un beneficio clinico per la lisca maggiore. Il nome popolare del materiale raccolto, da solo, non permette di determinarne specie, organo o contaminanti.Attribuzioni delle tradizioni nel repertorio di DukeNel testo originale (pp. 474–477) Duke attribuisce le sigle BOU e GHA a T. domingensis, JLH a T. angustifolia e AVP ed EGG a entrambe. Il simbolo +++ riguarda la voce collettiva, non un giudizio di efficacia clinica per T. latifolia. Gli usi citati sotto quelle sigle non sono trasferibili alla lisca maggiore senza riscontri specifici.",
+        "body_html_base64": "PGgyPlNwZWNpZSBlIHBhcnRpIGRlbGxhIHBpYW50YTwvaDI+PHA+SSByZXBlcnRvcmkgc3RvcmljaSByaXVuaXNjb25vIHNwZXNzbyBzb3R0byBpbCBub21lIGRpIHRpZmEgaW5mb3JtYXppb25pIHN1IHBpw7kgc3BlY2llLiBEdWtlICgyMDA4LCBwcC4gNDc04oCTNDc3KSB0cmF0dGEgaWwgZ2VuZXJlIGUgZGlzdGluZ3VlIG1hdGVyaWFsaSBjb21lIHBvbGxpbmUgZSByaXpvbWEuIFVuYSB0ZXN0aW1vbmlhbnphIHN1bCBwb2xsaW5lIGRpIHVuYSB0aWZhIG5vbiBzdGFiaWxpc2NlIHByb3ByaWV0w6AgZGVsbOKAmWludGVyYSA8aT5UeXBoYSBsYXRpZm9saWE8L2k+LiBMYSBzY2hlZGEgZGkgS2V3IE1lZGljaW5hbCBQbGFudCBOYW1lcyBTZXJ2aWNlcyBwZXIgaWwgbm9tZSA8aT5wb2xsZW4gdHlwaGFlPC9pPiBkb2N1bWVudGEgZnJhIGzigJlhbHRybyBpbCBwb2xsaW5lIGVzc2ljY2F0byBkaSA8aT5ULiBhbmd1c3RpZm9saWE8L2k+IG5lbGxhIEZhcm1hY29wZWEgY2luZXNlIGRlbCAyMDA1LjwvcD48aDI+Q2hlIGNvc2EgbWlzdXJhIHVubyBzdHVkaW8gYW1iaWVudGFsZTwvaDI+PHA+TWxlY3playBlIGNvbGxhYm9yYXRvcmkgKDIwMjYpIGhhbm5vIGNvbmZyb250YXRvIGFjcXVhLCBzZWRpbWVudGkgZSBvcmdhbmkgZGkgPGk+VC4gbGF0aWZvbGlhPC9pPiBpbiB0cmUgZm9zc2F0aSBhbGxhZ2F0aSBkZWxsYSByZWdpb25lIHBvbGFjY2EgZGVsbGEgV2llbGtvcG9sc2thLiBM4oCZYWNjdW11bG8gZSBsbyBzcG9zdGFtZW50byBkZWdsaSBlbGVtZW50aSBuZWxsYSBwaWFudGEgdmFyaWF2YW5vIGNvbiBpbCBzaXRvIGUgY29uIGzigJllbGVtZW50by4gSWwgbGF2b3JvIHJpZ3VhcmRhIGzigJllc3Bvc2l6aW9uZSBhbWJpZW50YWxlOiBub24gc3RhYmlsaXNjZSBsYSBzaWN1cmV6emEgcGVyIGlsIGNvbnN1bW8gZGVpIGNhbXBpb25pIG7DqSBtaXN1cmEgZWZmZXR0aSB0ZXJhcGV1dGljaSBuZWxs4oCZdW9tby48L3A+PGgyPkxpbWl0aSBjbGluaWNpPC9oMj48cD5MZSBmb250aSBjaXRhdGUgbm9uIHN0YWJpbGlzY29ubyB1bmEgZG9zZSBtZWRpY2luYWxlIHNpY3VyYSBvIHVuIGJlbmVmaWNpbyBjbGluaWNvIHBlciBsYSBsaXNjYSBtYWdnaW9yZS4gSWwgbm9tZSBwb3BvbGFyZSBkZWwgbWF0ZXJpYWxlIHJhY2NvbHRvLCBkYSBzb2xvLCBub24gcGVybWV0dGUgZGkgZGV0ZXJtaW5hcm5lIHNwZWNpZSwgb3JnYW5vIG8gY29udGFtaW5hbnRpLjwvcD48aDI+QXR0cmlidXppb25pIGRlbGxlIHRyYWRpemlvbmkgbmVsIHJlcGVydG9yaW8gZGkgRHVrZTwvaDI+PHA+TmVsIHRlc3RvIG9yaWdpbmFsZSAocHAuIDQ3NOKAkzQ3NykgRHVrZSBhdHRyaWJ1aXNjZSBsZSBzaWdsZSBCT1UgZSBHSEEgYSA8ZW0+VC4gZG9taW5nZW5zaXM8L2VtPiwgSkxIIGEgPGVtPlQuIGFuZ3VzdGlmb2xpYTwvZW0+IGUgQVZQIGVkIEVHRyBhIGVudHJhbWJlLiBJbCBzaW1ib2xvICsrKyByaWd1YXJkYSBsYSB2b2NlIGNvbGxldHRpdmEsIG5vbiB1biBnaXVkaXppbyBkaSBlZmZpY2FjaWEgY2xpbmljYSBwZXIgPGVtPlQuIGxhdGlmb2xpYTwvZW0+LiBHbGkgdXNpIGNpdGF0aSBzb3R0byBxdWVsbGUgc2lnbGUgbm9uIHNvbm8gdHJhc2ZlcmliaWxpIGFsbGEgbGlzY2EgbWFnZ2lvcmUgc2VuemEgcmlzY29udHJpIHNwZWNpZmljaS48L3A+",
+        "excerpt_text": "Lisca maggiore: attribuzione delle testimonianze etnobotaniche e studio degli elementi accumulati dalle piante delle zone umide.",
+        "status": "publish",
+        "modified_gmt": "2026-11-27 17:14:15",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/typha-latifolia-usi-tradizionali-qualita-ambientale/",
+        "meta": {
+          "pdb_plant_id": "8330",
+          "pdb_part": "Polline e rizoma nelle trattazioni storiche del genere; organi distinti nello studio ambientale.",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "insufficient",
+          "pdb_evidence_summary": "Usi storici riportati per più tife e studio ambientale specie-specifico. Nessun esito clinico misurato da queste fonti. La voce collettiva di Duke (#4070) non consente di attribuire a T. latifolia gli usi contrassegnati per T. angustifolia o T. domingensis. Lo studio ambientale #8328 non misura efficacia terapeutica o sicurezza alimentare. Evidenza insufficiente per attribuzioni medicinali specie-specifiche, non prova di inefficacia.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "2026-11-27",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "6143",
+            "source_id": "8328",
+            "object_type": "pdb_medicine",
+            "object_id": "8332",
+            "page_start": "3164",
+            "page_end": "3179",
+            "locator": "Abstract originale, tre fossati della Wielkopolska, PMID 42258806",
+            "claim_summary": "L’accumulo di elementi varia con sito, elemento e parte della pianta. La ricerca non valuta esiti clinici o sicurezza alimentare.",
+            "checked_at": "2026-11-27 17:01:11"
+          },
+          {
+            "id": "6144",
+            "source_id": "4070",
+            "object_type": "pdb_medicine",
+            "object_id": "8332",
+            "page_start": "474",
+            "page_end": "477",
+            "locator": "Duke 2008, voce Cattail; pp. 474–477 (PDF 500–503)",
+            "claim_summary": "La trattazione di più tife e di parti differenti limita il trasferimento delle indicazioni popolari a T. latifolia.",
+            "checked_at": "2026-11-27 17:01:13"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 2125,
+      "patch": {
+        "pdb_evidence_level": "traditional",
+        "pdb_evidence_summary": "Duke, White Waterlily, 2008 pp. 303–306; confusione delle specie nelle tradizioni. Nessuna terapia biblica o efficacia clinica dimostrata nella scheda. Le attestazioni storiche #136 includono attribuzioni alla ninfea bianca ma anche pratiche di N. lotus, da distinguere. Lo studio animale #9113 riguarda materiale indiano attribuito a N. alba con voucher non identificabile nel testo e identità da riesaminare; risultati comportamentali e riduzione della coordinazione non giustificano una classificazione preclinica certa per il taxon attuale. Nessuna efficacia clinica; discrepanza temporale e riserve di sicurezza conservate."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 2125,
+        "type": "pdb_medicine",
+        "title": "Ninfea bianca — usi storici e limiti delle evidenze medicinali",
+        "body_text": "Nymphaea alba L. è una pianta acquatica che compare nella letteratura storica relativa a usi astringenti, sedativi e altri impieghi popolari. Questi repertori non costituiscono prescrizioni mediche del testo biblico e non dimostrano l'efficacia clinica di preparati domestici.Duke (2008), pp. 303–306: attribuzioni e specie diverseLa voce «White Waterlily» riporta sinonimi storici, nomi locali, attività ipotizzate, usi tradizionali e dati sperimentali. Una parte delle pratiche è esplicitamente riferita a Nymphaea lotus, che non è Nymphaea alba. È un errore trasferire tutte le indicazioni di Duke a una sola specie. I risultati sperimentali su roditori e le attribuzioni folkloriche vanno separati dalle sperimentazioni cliniche, senza creare promesse terapeutiche.Sicurezza e limitiDuke segnala composti con effetti biologici potenzialmente rilevanti; la formula «nessun effetto avverso riferito» in una fonte non prova l'assenza di tossicità. Gli ambienti acquatici possono inoltre accumulare contaminanti. Non raccogliere né assumere estratti, decotti o rizomi di ninfee come rimedi. Questa scheda documenta storia botanica e delle tradizioni; nessun versetto citato raccomanda una terapia a base di N. alba.Effetti neurocomportamentali sperimentali e limiti tassonomiciThippeswamy et al. (2011, Indian Journal of Pharmacology 43:50–55, metodi e risultati) descrivono modificazioni del comportamento esplorativo e una riduzione della permanenza sul rotarod nei topi esposti a un estratto etanolico di materiale attribuito a Nymphaea alba. Il dato sulla coordinazione motoria merita attenzione ma non dimostra un effetto ansiolitico clinico. Il materiale proveniva dal Karnataka, India; l'autenticazione e il deposito di un voucher sono dichiarati, senza codice identificativo nel testo. L'attribuzione secondo la delimitazione tassonomica attuale richiede riesame del campione. La breve osservazione di tossicità acuta, con durata descritta in modo discordante nei metodi e nei risultati, non dimostra sicurezza a lungo termine. Non sono giustificate raccomandazioni di uso domestico o inferenze cliniche sulle interazioni con sedativi. Non trasferire dati di N. lotus o di prodotti commerciali blue lotus a questa specie.",
+        "body_html_base64": "PHA+PHN0cm9uZz5OeW1waGFlYSBhbGJhIEwuPC9zdHJvbmc+IMOoIHVuYSBwaWFudGEgYWNxdWF0aWNhIGNoZSBjb21wYXJlIG5lbGxhIGxldHRlcmF0dXJhIHN0b3JpY2EgcmVsYXRpdmEgYSB1c2kgYXN0cmluZ2VudGksIHNlZGF0aXZpIGUgYWx0cmkgaW1waWVnaGkgcG9wb2xhcmkuIFF1ZXN0aSByZXBlcnRvcmkgbm9uIGNvc3RpdHVpc2Nvbm8gcHJlc2NyaXppb25pIG1lZGljaGUgZGVsIHRlc3RvIGJpYmxpY28gZSBub24gZGltb3N0cmFubyBsJ2VmZmljYWNpYSBjbGluaWNhIGRpIHByZXBhcmF0aSBkb21lc3RpY2kuPC9wPjxoMj5EdWtlICgyMDA4KSwgcHAuIDMwM+KAkzMwNjogYXR0cmlidXppb25pIGUgc3BlY2llIGRpdmVyc2U8L2gyPjxwPkxhIHZvY2UgwqtXaGl0ZSBXYXRlcmxpbHnCuyByaXBvcnRhIHNpbm9uaW1pIHN0b3JpY2ksIG5vbWkgbG9jYWxpLCBhdHRpdml0w6AgaXBvdGl6emF0ZSwgdXNpIHRyYWRpemlvbmFsaSBlIGRhdGkgc3BlcmltZW50YWxpLiBVbmEgcGFydGUgZGVsbGUgcHJhdGljaGUgw6ggZXNwbGljaXRhbWVudGUgcmlmZXJpdGEgYSA8ZW0+TnltcGhhZWEgbG90dXM8L2VtPiwgY2hlIG5vbiDDqCA8ZW0+TnltcGhhZWEgYWxiYTwvZW0+LiDDiCB1biBlcnJvcmUgdHJhc2ZlcmlyZSB0dXR0ZSBsZSBpbmRpY2F6aW9uaSBkaSBEdWtlIGEgdW5hIHNvbGEgc3BlY2llLiBJIHJpc3VsdGF0aSBzcGVyaW1lbnRhbGkgc3Ugcm9kaXRvcmkgZSBsZSBhdHRyaWJ1emlvbmkgZm9sa2xvcmljaGUgdmFubm8gc2VwYXJhdGkgZGFsbGUgc3BlcmltZW50YXppb25pIGNsaW5pY2hlLCBzZW56YSBjcmVhcmUgcHJvbWVzc2UgdGVyYXBldXRpY2hlLjwvcD48aDI+U2ljdXJlenphIGUgbGltaXRpPC9oMj48cD5EdWtlIHNlZ25hbGEgY29tcG9zdGkgY29uIGVmZmV0dGkgYmlvbG9naWNpIHBvdGVuemlhbG1lbnRlIHJpbGV2YW50aTsgbGEgZm9ybXVsYSDCq25lc3N1biBlZmZldHRvIGF2dmVyc28gcmlmZXJpdG/CuyBpbiB1bmEgZm9udGUgbm9uIHByb3ZhIGwnYXNzZW56YSBkaSB0b3NzaWNpdMOgLiBHbGkgYW1iaWVudGkgYWNxdWF0aWNpIHBvc3Nvbm8gaW5vbHRyZSBhY2N1bXVsYXJlIGNvbnRhbWluYW50aS4gPHN0cm9uZz5Ob24gcmFjY29nbGllcmUgbsOpIGFzc3VtZXJlIGVzdHJhdHRpLCBkZWNvdHRpIG8gcml6b21pIGRpIG5pbmZlZSBjb21lIHJpbWVkaS48L3N0cm9uZz4gUXVlc3RhIHNjaGVkYSBkb2N1bWVudGEgc3RvcmlhIGJvdGFuaWNhIGUgZGVsbGUgdHJhZGl6aW9uaTsgbmVzc3VuIHZlcnNldHRvIGNpdGF0byByYWNjb21hbmRhIHVuYSB0ZXJhcGlhIGEgYmFzZSBkaSA8ZW0+Ti4gYWxiYTwvZW0+LjwvcD48aDI+RWZmZXR0aSBuZXVyb2NvbXBvcnRhbWVudGFsaSBzcGVyaW1lbnRhbGkgZSBsaW1pdGkgdGFzc29ub21pY2k8L2gyPjxwPlRoaXBwZXN3YW15IGV0IGFsLiAoMjAxMSwgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjQxMDMvMDI1My03NjEzLjc1NjcwIj5JbmRpYW4gSm91cm5hbCBvZiBQaGFybWFjb2xvZ3kgNDM6NTDigJM1NTwvYT4sIG1ldG9kaSBlIHJpc3VsdGF0aSkgZGVzY3Jpdm9ubyBtb2RpZmljYXppb25pIGRlbCBjb21wb3J0YW1lbnRvIGVzcGxvcmF0aXZvIGUgdW5hIHJpZHV6aW9uZSBkZWxsYSBwZXJtYW5lbnphIHN1bCByb3Rhcm9kIG5laSB0b3BpIGVzcG9zdGkgYSB1biBlc3RyYXR0byBldGFub2xpY28gZGkgbWF0ZXJpYWxlIGF0dHJpYnVpdG8gYSBOeW1waGFlYSBhbGJhLiBJbCBkYXRvIHN1bGxhIGNvb3JkaW5hemlvbmUgbW90b3JpYSBtZXJpdGEgYXR0ZW56aW9uZSBtYSBub24gZGltb3N0cmEgdW4gZWZmZXR0byBhbnNpb2xpdGljbyBjbGluaWNvLiBJbCBtYXRlcmlhbGUgcHJvdmVuaXZhIGRhbCBLYXJuYXRha2EsIEluZGlhOyBsJ2F1dGVudGljYXppb25lIGUgaWwgZGVwb3NpdG8gZGkgdW4gdm91Y2hlciBzb25vIGRpY2hpYXJhdGksIHNlbnphIGNvZGljZSBpZGVudGlmaWNhdGl2byBuZWwgdGVzdG8uIEwnYXR0cmlidXppb25lIHNlY29uZG8gbGEgZGVsaW1pdGF6aW9uZSB0YXNzb25vbWljYSBhdHR1YWxlIHJpY2hpZWRlIHJpZXNhbWUgZGVsIGNhbXBpb25lLiBMYSBicmV2ZSBvc3NlcnZhemlvbmUgZGkgdG9zc2ljaXTDoCBhY3V0YSwgY29uIGR1cmF0YSBkZXNjcml0dGEgaW4gbW9kbyBkaXNjb3JkYW50ZSBuZWkgbWV0b2RpIGUgbmVpIHJpc3VsdGF0aSwgbm9uIGRpbW9zdHJhIHNpY3VyZXp6YSBhIGx1bmdvIHRlcm1pbmUuIE5vbiBzb25vIGdpdXN0aWZpY2F0ZSByYWNjb21hbmRhemlvbmkgZGkgdXNvIGRvbWVzdGljbyBvIGluZmVyZW56ZSBjbGluaWNoZSBzdWxsZSBpbnRlcmF6aW9uaSBjb24gc2VkYXRpdmkuIE5vbiB0cmFzZmVyaXJlIGRhdGkgZGkgTi4gbG90dXMgbyBkaSBwcm9kb3R0aSBjb21tZXJjaWFsaSBibHVlIGxvdHVzIGEgcXVlc3RhIHNwZWNpZS48L3A+",
+        "excerpt_text": "Nymphaea alba: usi popolari secondo Duke, differenza da N. lotus, attività sperimentali e precauzioni per estratti e raccolte da acque dolci.",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 19:41:39",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/ninfea-bianca-usi-storici-e-limiti-delle-evidenze-medicinali/",
+        "meta": {
+          "pdb_plant_id": "2114",
+          "pdb_part": "Rizoma, fiori e altre parti segnalate in tradizioni storiche; dati etnobotanici non equivalgono a indicazioni terapeutiche.",
+          "pdb_tradition": "Usi regionali della ninfea bianca e talvolta di altre ninfee confuse nella letteratura storica.",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "Duke 2008, pp. 305–306: tradizioni sedative, astringenti e applicazioni varie, con segnalazioni riferite espressamente a N. lotus da non attribuire a N. alba.",
+          "pdb_reported_activity": "Attività sperimentali e componenti riportati nella letteratura di Duke; evidenze non omogenee e alcune prove soltanto su animali.",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Duke, White Waterlily, 2008 pp. 303–306; confusione delle specie nelle tradizioni. Nessuna terapia biblica o efficacia clinica dimostrata nella scheda. Le attestazioni storiche #136 includono attribuzioni alla ninfea bianca ma anche pratiche di N. lotus, da distinguere. Lo studio animale #9113 riguarda materiale indiano attribuito a N. alba con voucher non identificabile nel testo e identità da riesaminare; risultati comportamentali e riduzione della coordinazione non giustificano una classificazione preclinica certa per il taxon attuale. Nessuna efficacia clinica; discrepanza temporale e riserve di sicurezza conservate.",
+          "pdb_compounds": "Alcaloidi e altri composti segnalati in letteratura storica; identificazione e concentrazioni richiedono fonti chimiche moderne specie-specifiche.",
+          "pdb_side_effects": "Possibili effetti neuroattivi di estratti concentrati segnalati storicamente; assenza di segnalazioni non equivale a sicurezza.",
+          "pdb_contraindications": "Non usare rizomi, fiori o estratti come rimedi domestici; particolare cautela in gravidanza, allattamento e terapie.",
+          "pdb_interactions": "Interazioni farmacologiche non adeguatamente caratterizzate nei preparati eterogenei di ninfea.",
+          "pdb_last_science_review": "",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "1179",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "2125",
+            "page_start": "303",
+            "page_end": "306",
+            "locator": "Duke 2008, White Waterlily, pp.303–306",
+            "claim_summary": "Rassegna di attività e tradizioni medicinali eterogenee e riferimenti anche a N. lotus; nessuna dimostrazione clinica generalizzabile a N. alba.",
+            "checked_at": "2026-11-21 06:28:09"
+          },
+          {
+            "id": "6580",
+            "source_id": "9113",
+            "object_type": "pdb_medicine",
+            "object_id": "2125",
+            "page_start": "",
+            "page_end": "",
+            "locator": "pp.50–55, metodi e risultati",
+            "claim_summary": "Effetti sul comportamento e coordinazione motoria nei topi; materiale indiano attribuito a N. alba, identità da riesaminare; non prova clinica.",
+            "checked_at": "2026-11-29 20:40:53"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 8342,
+      "patch": {
+        "pdb_evidence_level": "insufficient",
+        "pdb_evidence_summary": "Serie clinica di cinque casi di alterazione dello stato mentale associati all’esposizione a prodotti commerciali. La serie clinica #8340 riguarda alterazioni dello stato mentale dopo prodotti commerciali, non beneficio terapeutico. #9110/#9111 documentano composizione e problemi di autenticità dei prodotti; non sono prove di efficacia farmacologica del taxon autentico. Nessuna indicazione terapeutica sufficientemente documentata; dati sulla fragranza non estensibili a ingestione o inalazione."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 8342,
+        "type": "pdb_medicine",
+        "title": "Ninfea azzurra d’Egitto — Prodotti «blue lotus» e segnalazioni cliniche",
+        "body_text": "La pianta e il prodotto commercialeIl nome storico Nymphaea caerulea corrisponde, nel trattamento di Kew, a Nymphaea nouchali var. caerulea. La denominazione commerciale «blue lotus» non certifica da sola l’identità botanica, la composizione o la concentrazione di un prodotto. L’iconografia floreale egizia e l’impiego di prodotti moderni sono documentazioni di natura diversa.Un segnale clinicoSchimpf e collaboratori descrivono cinque persone giunte in pronto soccorso con alterazioni dello stato mentale dopo l’impiego di prodotti venduti come «blue lotus». Fra i sintomi osservati figuravano sedazione e disturbi della percezione. La serie descrive casi selezionati: non consente di stimare la frequenza di questi effetti tra gli utilizzatori o di attribuirli con certezza a una determinata sostanza della pianta.Limiti delle proveSi tratta di osservazioni cliniche su possibili effetti avversi, senza un gruppo di confronto. Non documentano un beneficio terapeutico. La loro interpretazione richiede la composizione del prodotto effettivamente assunto.Identità dei prodotti commerciali e sicurezzaDosoky et al. (2023, Molecules 28:7014, §§2.1–2.3 e 3.4–3.5) confrontarono sei estratti floreali di riferimento con undici prodotti commerciali denominati blue lotus; nessuno dei prodotti commerciali risultò simile ai riferimenti per composizione e aroma. Negli estratti di riferimento analizzati l'apomorfina non fu rilevata e la nuciferina era presente in tracce. Il risultato è circoscritto ai materiali e ai metodi analitici dello studio e non descrive ogni organo o preparato della specie. La valutazione documentaria di sicurezza riguarda l'uso topico diluito come fragranza, non dimostra sicurezza per ingestione o inalazione. Gli autori dichiarano affiliazioni industriali.Poklis et al. (2017, Journal of Psychoactive Drugs 49:175–181, abstract) rilevarono nuciferina in cinque prodotti commerciali e apomorfina in due. Questi risultati non attestano l'identità botanica dei prodotti, non misurano la prevalenza sul mercato e non identificano la composizione dei prodotti coinvolti nella serie clinica di Schimpf. La denominazione commerciale non consente quindi di attribuire con certezza gli effetti neurologici al taxon autentico. Non sono dimostrate indicazioni terapeutiche cliniche né una soglia di sicurezza per preparati non standardizzati.",
+        "body_html_base64": "PGgyPkxhIHBpYW50YSBlIGlsIHByb2RvdHRvIGNvbW1lcmNpYWxlPC9oMj48cD5JbCBub21lIHN0b3JpY28gPGk+TnltcGhhZWEgY2FlcnVsZWE8L2k+IGNvcnJpc3BvbmRlLCBuZWwgdHJhdHRhbWVudG8gZGkgS2V3LCBhIDxpPk55bXBoYWVhIG5vdWNoYWxpPC9pPiB2YXIuIDxpPmNhZXJ1bGVhPC9pPi4gTGEgZGVub21pbmF6aW9uZSBjb21tZXJjaWFsZSDCq2JsdWUgbG90dXPCuyBub24gY2VydGlmaWNhIGRhIHNvbGEgbOKAmWlkZW50aXTDoCBib3RhbmljYSwgbGEgY29tcG9zaXppb25lIG8gbGEgY29uY2VudHJhemlvbmUgZGkgdW4gcHJvZG90dG8uIEzigJlpY29ub2dyYWZpYSBmbG9yZWFsZSBlZ2l6aWEgZSBs4oCZaW1waWVnbyBkaSBwcm9kb3R0aSBtb2Rlcm5pIHNvbm8gZG9jdW1lbnRhemlvbmkgZGkgbmF0dXJhIGRpdmVyc2EuPC9wPjxoMj5VbiBzZWduYWxlIGNsaW5pY288L2gyPjxwPlNjaGltcGYgZSBjb2xsYWJvcmF0b3JpIGRlc2NyaXZvbm8gY2lucXVlIHBlcnNvbmUgZ2l1bnRlIGluIHByb250byBzb2Njb3JzbyBjb24gYWx0ZXJhemlvbmkgZGVsbG8gc3RhdG8gbWVudGFsZSBkb3BvIGzigJlpbXBpZWdvIGRpIHByb2RvdHRpIHZlbmR1dGkgY29tZSDCq2JsdWUgbG90dXPCuy4gRnJhIGkgc2ludG9taSBvc3NlcnZhdGkgZmlndXJhdmFubyBzZWRhemlvbmUgZSBkaXN0dXJiaSBkZWxsYSBwZXJjZXppb25lLiBMYSBzZXJpZSBkZXNjcml2ZSBjYXNpIHNlbGV6aW9uYXRpOiBub24gY29uc2VudGUgZGkgc3RpbWFyZSBsYSBmcmVxdWVuemEgZGkgcXVlc3RpIGVmZmV0dGkgdHJhIGdsaSB1dGlsaXp6YXRvcmkgbyBkaSBhdHRyaWJ1aXJsaSBjb24gY2VydGV6emEgYSB1bmEgZGV0ZXJtaW5hdGEgc29zdGFuemEgZGVsbGEgcGlhbnRhLjwvcD48aDI+TGltaXRpIGRlbGxlIHByb3ZlPC9oMj48cD5TaSB0cmF0dGEgZGkgb3NzZXJ2YXppb25pIGNsaW5pY2hlIHN1IHBvc3NpYmlsaSBlZmZldHRpIGF2dmVyc2ksIHNlbnphIHVuIGdydXBwbyBkaSBjb25mcm9udG8uIE5vbiBkb2N1bWVudGFubyB1biBiZW5lZmljaW8gdGVyYXBldXRpY28uIExhIGxvcm8gaW50ZXJwcmV0YXppb25lIHJpY2hpZWRlIGxhIGNvbXBvc2l6aW9uZSBkZWwgcHJvZG90dG8gZWZmZXR0aXZhbWVudGUgYXNzdW50by48L3A+PGgyPklkZW50aXTDoCBkZWkgcHJvZG90dGkgY29tbWVyY2lhbGkgZSBzaWN1cmV6emE8L2gyPjxwPkRvc29reSBldCBhbC4gKDIwMjMsIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC4zMzkwL21vbGVjdWxlczI4MjA3MDE0Ij5Nb2xlY3VsZXMgMjg6NzAxNDwvYT4sIMKnwqcyLjHigJMyLjMgZSAzLjTigJMzLjUpIGNvbmZyb250YXJvbm8gc2VpIGVzdHJhdHRpIGZsb3JlYWxpIGRpIHJpZmVyaW1lbnRvIGNvbiB1bmRpY2kgcHJvZG90dGkgY29tbWVyY2lhbGkgZGVub21pbmF0aSBibHVlIGxvdHVzOyBuZXNzdW5vIGRlaSBwcm9kb3R0aSBjb21tZXJjaWFsaSByaXN1bHTDsiBzaW1pbGUgYWkgcmlmZXJpbWVudGkgcGVyIGNvbXBvc2l6aW9uZSBlIGFyb21hLiBOZWdsaSBlc3RyYXR0aSBkaSByaWZlcmltZW50byBhbmFsaXp6YXRpIGwnYXBvbW9yZmluYSBub24gZnUgcmlsZXZhdGEgZSBsYSBudWNpZmVyaW5hIGVyYSBwcmVzZW50ZSBpbiB0cmFjY2UuIElsIHJpc3VsdGF0byDDqCBjaXJjb3Njcml0dG8gYWkgbWF0ZXJpYWxpIGUgYWkgbWV0b2RpIGFuYWxpdGljaSBkZWxsbyBzdHVkaW8gZSBub24gZGVzY3JpdmUgb2duaSBvcmdhbm8gbyBwcmVwYXJhdG8gZGVsbGEgc3BlY2llLiBMYSB2YWx1dGF6aW9uZSBkb2N1bWVudGFyaWEgZGkgc2ljdXJlenphIHJpZ3VhcmRhIGwndXNvIHRvcGljbyBkaWx1aXRvIGNvbWUgZnJhZ3JhbnphLCBub24gZGltb3N0cmEgc2ljdXJlenphIHBlciBpbmdlc3Rpb25lIG8gaW5hbGF6aW9uZS4gR2xpIGF1dG9yaSBkaWNoaWFyYW5vIGFmZmlsaWF6aW9uaSBpbmR1c3RyaWFsaS48L3A+PHA+UG9rbGlzIGV0IGFsLiAoMjAxNywgPGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEwODAvMDI3OTEwNzIuMjAxNy4xMjkwMzA0Ij5Kb3VybmFsIG9mIFBzeWNob2FjdGl2ZSBEcnVncyA0OToxNzXigJMxODE8L2E+LCBhYnN0cmFjdCkgcmlsZXZhcm9ubyBudWNpZmVyaW5hIGluIGNpbnF1ZSBwcm9kb3R0aSBjb21tZXJjaWFsaSBlIGFwb21vcmZpbmEgaW4gZHVlLiBRdWVzdGkgcmlzdWx0YXRpIG5vbiBhdHRlc3Rhbm8gbCdpZGVudGl0w6AgYm90YW5pY2EgZGVpIHByb2RvdHRpLCBub24gbWlzdXJhbm8gbGEgcHJldmFsZW56YSBzdWwgbWVyY2F0byBlIG5vbiBpZGVudGlmaWNhbm8gbGEgY29tcG9zaXppb25lIGRlaSBwcm9kb3R0aSBjb2ludm9sdGkgbmVsbGEgc2VyaWUgY2xpbmljYSBkaSBTY2hpbXBmLiBMYSBkZW5vbWluYXppb25lIGNvbW1lcmNpYWxlIG5vbiBjb25zZW50ZSBxdWluZGkgZGkgYXR0cmlidWlyZSBjb24gY2VydGV6emEgZ2xpIGVmZmV0dGkgbmV1cm9sb2dpY2kgYWwgdGF4b24gYXV0ZW50aWNvLiBOb24gc29ubyBkaW1vc3RyYXRlIGluZGljYXppb25pIHRlcmFwZXV0aWNoZSBjbGluaWNoZSBuw6kgdW5hIHNvZ2xpYSBkaSBzaWN1cmV6emEgcGVyIHByZXBhcmF0aSBub24gc3RhbmRhcmRpenphdGkuPC9wPg==",
+        "excerpt_text": "Segnalazioni cliniche dopo esposizione a prodotti commerciali denominati blue lotus e limiti dell’attribuzione botanica.",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 19:41:26",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/ninfea-azzurra-prodotti-blue-lotus-sicurezza/",
+        "meta": {
+          "pdb_plant_id": "2129",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "insufficient",
+          "pdb_evidence_summary": "Serie clinica di cinque casi di alterazione dello stato mentale associati all’esposizione a prodotti commerciali. La serie clinica #8340 riguarda alterazioni dello stato mentale dopo prodotti commerciali, non beneficio terapeutico. #9110/#9111 documentano composizione e problemi di autenticità dei prodotti; non sono prove di efficacia farmacologica del taxon autentico. Nessuna indicazione terapeutica sufficientemente documentata; dati sulla fragranza non estensibili a ingestione o inalazione.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "2026-11-27",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "6149",
+            "source_id": "8340",
+            "object_type": "pdb_medicine",
+            "object_id": "8342",
+            "page_start": "e2689",
+            "page_end": "e2692",
+            "locator": "Serie clinica di cinque casi, PMID 34345890",
+            "claim_summary": "Alterazione dello stato mentale dopo prodotti commerciali; serie priva di denominatore e controllo dell’identità chimica in ogni caso.",
+            "checked_at": "2026-11-27 17:03:59"
+          },
+          {
+            "id": "6575",
+            "source_id": "9110",
+            "object_type": "pdb_medicine",
+            "object_id": "8342",
+            "page_start": "",
+            "page_end": "",
+            "locator": "§§2.1–2.3, 3.4–3.5, conclusioni",
+            "claim_summary": "Sei estratti floreali di riferimento e 11 prodotti commerciali dissimili; valutazione documentaria della fragranza topica, non sicurezza clinica di altri usi.",
+            "checked_at": "2026-11-29 20:40:37"
+          },
+          {
+            "id": "6576",
+            "source_id": "9111",
+            "object_type": "pdb_medicine",
+            "object_id": "8342",
+            "page_start": "",
+            "page_end": "",
+            "locator": "pp.175–181, abstract",
+            "claim_summary": "Analisi di cinque prodotti commerciali: nuciferina in tutti, apomorfina in due; non identità botanica né prevalenza di mercato.",
+            "checked_at": "2026-11-29 20:40:39"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 8338,
+      "patch": {
+        "pdb_evidence_level": "traditional",
+        "pdb_evidence_summary": "Studio tossicologico in ratti Wistar su estratto acquoso dei fiori. Le pratiche esplicitamente attribuite a N. lotus in Duke (#136) documentano tradizione medicinale, non efficacia. Gli studi animali #8336/#9112 valutano tossicità di estratti di fiori e foglie: segnali epatici e renali, discrepanza sui monociti, nessuna prova di efficacia terapeutica o sicurezza umana. Non estendere a rizomi o altre ninfee."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 8338,
+        "type": "pdb_medicine",
+        "title": "Nymphaea lotus — Usi storici e tossicologia della ninfea bianca egiziana",
+        "body_text": "Quale ninfea è stata studiataNymphaea lotus è la ninfea bianca egiziana. Gli autori di uno studio camerunese descrivono usi medicinali locali all’origine della loro domanda di ricerca. La tradizione riguarda comunità e materiali determinati; le raffigurazioni egizie del fiore, da sole, documentano un altro tipo di rapporto con la pianta.Che cosa mostrano i dati animaliKameni Poumeni e collaboratori (2017) hanno valutato un estratto acquoso dei fiori in ratti Wistar. Durante l’esposizione acuta non osservarono segni evidenti di tossicità nelle condizioni studiate. Dopo 28 giorni di somministrazione ripetuta registrarono differenze dipendenti da sesso e dose, compresi danni istologici epatici nelle femmine del gruppo a esposizione maggiore. L’assenza di segni immediati e la tollerabilità nel tempo rispondono a domande diverse.Interpretazione per l’uomoLo studio non misura efficacia clinica né sicurezza nell’uomo. I risultati riguardano i fiori e l’estratto specifico. Trasferirli al rizoma, alla ninfea bianca europea o ai prodotti venduti come loto azzurro cambierebbe il materiale in esame.Usi storici distinti dalle altre ninfeeNel repertorio White Waterlily, Duke (2008, pp. 305–306) distingue alcune pratiche dell'Africa occidentale e orientale contrassegnandole espressamente come riferite a N. lotus, fra cui usi di foglie, semi e altri organi in Gabon, Nigeria e Senegal. Sono attestazioni etnobotaniche indirette, non prove di efficacia clinica né dati trasferibili agli estratti di fiori studiati nel 2017 o a N. alba.Tossicologia sperimentale delle foglieSharaibi et al. (2015, Tropical Journal of Pharmaceutical Research 14:1231–1238, pp.1232–1234, tabelle 2–3) studiarono un estratto acquoso di foglie raccolte a Badagry, Lagos, Nigeria, nel giugno 2012, con voucher LSH. 2012/6 dichiarato presso l'erbario della Lagos State University. Nei quattro gruppi di cinque ratti Wistar maschi osservati per 28 giorni, la creatinina risultò significativamente aumentata in tutti i gruppi trattati; si osservarono inoltre variazioni elettrolitiche ed ematologiche e riduzioni di alcuni enzimi epatici. La tabella 2 riporta una riduzione dei monociti nei gruppi a esposizione maggiore, diversamente dalla formulazione dell'abstract. Gli autori non attribuirono al trattamento lesioni istologiche epatiche o renali. Questi dati non dimostrano innocuità nell'uomo, né escludono segnali biochimici di rischio. Lo studio sulle foglie è distinto da quello di Kameni Poumeni sui fiori e non è direttamente trasferibile a rizomi, altre specie o altri preparati.",
+        "body_html_base64": "PGgyPlF1YWxlIG5pbmZlYSDDqCBzdGF0YSBzdHVkaWF0YTwvaDI+PHA+PGk+TnltcGhhZWEgbG90dXM8L2k+IMOoIGxhIG5pbmZlYSBiaWFuY2EgZWdpemlhbmEuIEdsaSBhdXRvcmkgZGkgdW5vIHN0dWRpbyBjYW1lcnVuZXNlIGRlc2NyaXZvbm8gdXNpIG1lZGljaW5hbGkgbG9jYWxpIGFsbOKAmW9yaWdpbmUgZGVsbGEgbG9ybyBkb21hbmRhIGRpIHJpY2VyY2EuIExhIHRyYWRpemlvbmUgcmlndWFyZGEgY29tdW5pdMOgIGUgbWF0ZXJpYWxpIGRldGVybWluYXRpOyBsZSByYWZmaWd1cmF6aW9uaSBlZ2l6aWUgZGVsIGZpb3JlLCBkYSBzb2xlLCBkb2N1bWVudGFubyB1biBhbHRybyB0aXBvIGRpIHJhcHBvcnRvIGNvbiBsYSBwaWFudGEuPC9wPjxoMj5DaGUgY29zYSBtb3N0cmFubyBpIGRhdGkgYW5pbWFsaTwvaDI+PHA+S2FtZW5pIFBvdW1lbmkgZSBjb2xsYWJvcmF0b3JpICgyMDE3KSBoYW5ubyB2YWx1dGF0byB1biBlc3RyYXR0byBhY3F1b3NvIGRlaSBmaW9yaSBpbiByYXR0aSBXaXN0YXIuIER1cmFudGUgbOKAmWVzcG9zaXppb25lIGFjdXRhIG5vbiBvc3NlcnZhcm9ubyBzZWduaSBldmlkZW50aSBkaSB0b3NzaWNpdMOgIG5lbGxlIGNvbmRpemlvbmkgc3R1ZGlhdGUuIERvcG8gMjggZ2lvcm5pIGRpIHNvbW1pbmlzdHJhemlvbmUgcmlwZXR1dGEgcmVnaXN0cmFyb25vIGRpZmZlcmVuemUgZGlwZW5kZW50aSBkYSBzZXNzbyBlIGRvc2UsIGNvbXByZXNpIGRhbm5pIGlzdG9sb2dpY2kgZXBhdGljaSBuZWxsZSBmZW1taW5lIGRlbCBncnVwcG8gYSBlc3Bvc2l6aW9uZSBtYWdnaW9yZS4gTOKAmWFzc2VuemEgZGkgc2VnbmkgaW1tZWRpYXRpIGUgbGEgdG9sbGVyYWJpbGl0w6AgbmVsIHRlbXBvIHJpc3BvbmRvbm8gYSBkb21hbmRlIGRpdmVyc2UuPC9wPjxoMj5JbnRlcnByZXRhemlvbmUgcGVyIGzigJl1b21vPC9oMj48cD5MbyBzdHVkaW8gbm9uIG1pc3VyYSBlZmZpY2FjaWEgY2xpbmljYSBuw6kgc2ljdXJlenphIG5lbGzigJl1b21vLiBJIHJpc3VsdGF0aSByaWd1YXJkYW5vIGkgZmlvcmkgZSBs4oCZZXN0cmF0dG8gc3BlY2lmaWNvLiBUcmFzZmVyaXJsaSBhbCByaXpvbWEsIGFsbGEgbmluZmVhIGJpYW5jYSBldXJvcGVhIG8gYWkgcHJvZG90dGkgdmVuZHV0aSBjb21lIGxvdG8gYXp6dXJybyBjYW1iaWVyZWJiZSBpbCBtYXRlcmlhbGUgaW4gZXNhbWUuPC9wPjxoMj5Vc2kgc3RvcmljaSBkaXN0aW50aSBkYWxsZSBhbHRyZSBuaW5mZWU8L2gyPjxwPk5lbCByZXBlcnRvcmlvIDxlbT5XaGl0ZSBXYXRlcmxpbHk8L2VtPiwgRHVrZSAoMjAwOCwgcHAuIDMwNeKAkzMwNikgZGlzdGluZ3VlIGFsY3VuZSBwcmF0aWNoZSBkZWxsJ0FmcmljYSBvY2NpZGVudGFsZSBlIG9yaWVudGFsZSBjb250cmFzc2VnbmFuZG9sZSBlc3ByZXNzYW1lbnRlIGNvbWUgcmlmZXJpdGUgYSA8ZW0+Ti4gbG90dXM8L2VtPiwgZnJhIGN1aSB1c2kgZGkgZm9nbGllLCBzZW1pIGUgYWx0cmkgb3JnYW5pIGluIEdhYm9uLCBOaWdlcmlhIGUgU2VuZWdhbC4gU29ubyBhdHRlc3RhemlvbmkgZXRub2JvdGFuaWNoZSBpbmRpcmV0dGUsIG5vbiBwcm92ZSBkaSBlZmZpY2FjaWEgY2xpbmljYSBuw6kgZGF0aSB0cmFzZmVyaWJpbGkgYWdsaSBlc3RyYXR0aSBkaSBmaW9yaSBzdHVkaWF0aSBuZWwgMjAxNyBvIGEgPGVtPk4uIGFsYmE8L2VtPi48L3A+PGgyPlRvc3NpY29sb2dpYSBzcGVyaW1lbnRhbGUgZGVsbGUgZm9nbGllPC9oMj48cD5TaGFyYWliaSBldCBhbC4gKDIwMTUsIDxhIGhyZWY9Imh0dHBzOi8vZG9pLm9yZy8xMC40MzE0L3RqcHIudjE0aTcuMTYiPlRyb3BpY2FsIEpvdXJuYWwgb2YgUGhhcm1hY2V1dGljYWwgUmVzZWFyY2ggMTQ6MTIzMeKAkzEyMzg8L2E+LCBwcC4xMjMy4oCTMTIzNCwgdGFiZWxsZSAy4oCTMykgc3R1ZGlhcm9ubyB1biBlc3RyYXR0byBhY3F1b3NvIGRpIGZvZ2xpZSByYWNjb2x0ZSBhIEJhZGFncnksIExhZ29zLCBOaWdlcmlhLCBuZWwgZ2l1Z25vIDIwMTIsIGNvbiB2b3VjaGVyIExTSC4gMjAxMi82IGRpY2hpYXJhdG8gcHJlc3NvIGwnZXJiYXJpbyBkZWxsYSBMYWdvcyBTdGF0ZSBVbml2ZXJzaXR5LiBOZWkgcXVhdHRybyBncnVwcGkgZGkgY2lucXVlIHJhdHRpIFdpc3RhciBtYXNjaGkgb3NzZXJ2YXRpIHBlciAyOCBnaW9ybmksIGxhIGNyZWF0aW5pbmEgcmlzdWx0w7Igc2lnbmlmaWNhdGl2YW1lbnRlIGF1bWVudGF0YSBpbiB0dXR0aSBpIGdydXBwaSB0cmF0dGF0aTsgc2kgb3NzZXJ2YXJvbm8gaW5vbHRyZSB2YXJpYXppb25pIGVsZXR0cm9saXRpY2hlIGVkIGVtYXRvbG9naWNoZSBlIHJpZHV6aW9uaSBkaSBhbGN1bmkgZW56aW1pIGVwYXRpY2kuIExhIHRhYmVsbGEgMiByaXBvcnRhIHVuYSByaWR1emlvbmUgZGVpIG1vbm9jaXRpIG5laSBncnVwcGkgYSBlc3Bvc2l6aW9uZSBtYWdnaW9yZSwgZGl2ZXJzYW1lbnRlIGRhbGxhIGZvcm11bGF6aW9uZSBkZWxsJ2Fic3RyYWN0LiBHbGkgYXV0b3JpIG5vbiBhdHRyaWJ1aXJvbm8gYWwgdHJhdHRhbWVudG8gbGVzaW9uaSBpc3RvbG9naWNoZSBlcGF0aWNoZSBvIHJlbmFsaS4gUXVlc3RpIGRhdGkgbm9uIGRpbW9zdHJhbm8gaW5ub2N1aXTDoCBuZWxsJ3VvbW8sIG7DqSBlc2NsdWRvbm8gc2VnbmFsaSBiaW9jaGltaWNpIGRpIHJpc2NoaW8uIExvIHN0dWRpbyBzdWxsZSBmb2dsaWUgw6ggZGlzdGludG8gZGEgcXVlbGxvIGRpIEthbWVuaSBQb3VtZW5pIHN1aSBmaW9yaSBlIG5vbiDDqCBkaXJldHRhbWVudGUgdHJhc2ZlcmliaWxlIGEgcml6b21pLCBhbHRyZSBzcGVjaWUgbyBhbHRyaSBwcmVwYXJhdGkuPC9wPg==",
+        "excerpt_text": "Usi riferiti in Camerun e studio animale sull’estratto dei fiori della ninfea bianca egiziana.",
+        "status": "publish",
+        "modified_gmt": "2026-11-29 19:41:32",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/nymphaea-lotus-ninfea-bianca-egiziana-tossicologia/",
+        "meta": {
+          "pdb_plant_id": "2134",
+          "pdb_part": "",
+          "pdb_tradition": "",
+          "pdb_preparation_historical": "",
+          "pdb_historical_claim": "",
+          "pdb_reported_activity": "",
+          "pdb_reported_indication": "",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "traditional",
+          "pdb_evidence_summary": "Studio tossicologico in ratti Wistar su estratto acquoso dei fiori. Le pratiche esplicitamente attribuite a N. lotus in Duke (#136) documentano tradizione medicinale, non efficacia. Gli studi animali #8336/#9112 valutano tossicità di estratti di fiori e foglie: segnali epatici e renali, discrepanza sui monociti, nessuna prova di efficacia terapeutica o sicurezza umana. Non estendere a rizomi o altre ninfee.",
+          "pdb_compounds": "",
+          "pdb_side_effects": "",
+          "pdb_contraindications": "",
+          "pdb_interactions": "",
+          "pdb_last_science_review": "2026-11-27",
+          "pdb_editorial_status": ""
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "6148",
+            "source_id": "8336",
+            "object_type": "pdb_medicine",
+            "object_id": "8338",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Abstract, esposizione di 28 giorni ed esame istologico in ratti Wistar",
+            "claim_summary": "Estratto acquoso dei fiori: effetti diversi secondo sesso e dose e lesioni epatiche nel gruppo femminile a esposizione elevata. Evidenza animale.",
+            "checked_at": "2026-11-27 17:03:56"
+          },
+          {
+            "id": "6184",
+            "source_id": "136",
+            "object_type": "pdb_medicine",
+            "object_id": "8338",
+            "page_start": "305",
+            "page_end": "306",
+            "locator": "PDF pp. 331–332, White Waterlily",
+            "claim_summary": "Tradizioni esplicitamente attribuite a N. lotus nella voce su N. alba; non prova clinica.",
+            "checked_at": "2026-11-27 18:15:06"
+          },
+          {
+            "id": "6578",
+            "source_id": "9112",
+            "object_type": "pdb_medicine",
+            "object_id": "8338",
+            "page_start": "",
+            "page_end": "",
+            "locator": "pp.1232–1234, tabb.2–3",
+            "claim_summary": "Foglie voucher LSH.2012/6; aumento creatinina nei ratti trattati, discrepanza monociti abstract/tabella, nessuna lesione attribuita; non sicurezza umana.",
+            "checked_at": "2026-11-29 20:40:45"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 2384,
+      "patch": {
+        "pdb_evidence_level": "insufficient",
+        "pdb_evidence_summary": "Kew POWO taxon 1048074-2 registra usi genericamente medicinali/foraggio ma non fornisce prova clinica specifica. Moldenke 1952 pp28–29 si limita a elenco di graminacee, senza medicina. Nessuna prova attribuibile a Duke, Zohary, Post o Tristram come fonte di un rimedio. Livello precedentemente descritto: Etnobotanica generica con fonti senza studi clinici specie-specifici verificati; evidenza umana per una terapia = NON DOCUMENTATA da fonti esaminate. Il repertorio Kew #2366 registra genericamente l'uso medicinale senza indicazione, parte o preparazione determinata; #135 documenta il contesto vegetazionale, non un rimedio. Il foraggio non dimostra efficacia terapeutica. Evidenza insufficiente per un'attribuzione medicinale circostanziata, non prova di inefficacia o innocuità."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 2384,
+        "type": "pdb_medicine",
+        "title": "Polypogon monspeliensis — foraggio, tradizioni e assenza di prove cliniche",
+        "body_text": "Non confondere foraggio e terapiaPolypogon monspeliensis (L.) Desf. è una graminacea annuale del Levante. Kew POWO censisce genericamente impieghi come alimento animale, pianta di interesse ambientale e «medicine», ma la pagina non documenta una terapia umana con preparazione, dose, efficacia e sicurezza dimostrate. Nessuna fonte biblica esaminata prescrive la specie per curare malattie.Bibliografia e limitiMoldenke &amp; Moldenke (1952 pp.28–29) la includono fra esempi di erbe comuni e plausibili nel paesaggio dei testi. Non attribuiscono effetti farmacologici verificati né identificazioni di medicina biblica. Non è stata individuata una voce dedicata in Duke (2008), Zohary (1982), Tristram (1867) o Balfour (1857). Le indicazioni generiche di Kew non costituiscono una sperimentazione clinica. In mancanza di studi umani e di un profilo tossicologico specifico, non suggerire tisane, estratti, assunzioni o dosaggi terapeutici.Prudenza e impieghi non cliniciIl dato etnobotanico robusto è l'utilità come erba foraggera in contesti locali. In ambito agricolo può crescere come specie infestante in suoli umidi. Una graminacea spontanea non diventa automaticamente alimento umano o farmaco sicuro; identificazione botanica e controllo di qualità sarebbero necessari per qualsiasi utilizzo pratico.",
+        "body_html_base64": "PGgyPk5vbiBjb25mb25kZXJlIGZvcmFnZ2lvIGUgdGVyYXBpYTwvaDI+PHA+PGVtPlBvbHlwb2dvbiBtb25zcGVsaWVuc2lzPC9lbT4gKEwuKSBEZXNmLiDDqCB1bmEgZ3JhbWluYWNlYSBhbm51YWxlIGRlbCBMZXZhbnRlLiBLZXcgUE9XTyBjZW5zaXNjZSBnZW5lcmljYW1lbnRlIGltcGllZ2hpIGNvbWUgYWxpbWVudG8gYW5pbWFsZSwgcGlhbnRhIGRpIGludGVyZXNzZSBhbWJpZW50YWxlIGUgwqttZWRpY2luZcK7LCBtYSBsYSBwYWdpbmEgbm9uIGRvY3VtZW50YSB1bmEgdGVyYXBpYSB1bWFuYSBjb24gcHJlcGFyYXppb25lLCBkb3NlLCBlZmZpY2FjaWEgZSBzaWN1cmV6emEgZGltb3N0cmF0ZS4gTmVzc3VuYSBmb250ZSBiaWJsaWNhIGVzYW1pbmF0YSBwcmVzY3JpdmUgbGEgc3BlY2llIHBlciBjdXJhcmUgbWFsYXR0aWUuPC9wPjxoMj5CaWJsaW9ncmFmaWEgZSBsaW1pdGk8L2gyPjxwPk1vbGRlbmtlICZhbXA7IE1vbGRlbmtlICgxOTUyIHBwLjI44oCTMjkpIGxhIGluY2x1ZG9ubyBmcmEgZXNlbXBpIGRpIGVyYmUgY29tdW5pIGUgcGxhdXNpYmlsaSBuZWwgcGFlc2FnZ2lvIGRlaSB0ZXN0aS4gTm9uIGF0dHJpYnVpc2Nvbm8gZWZmZXR0aSBmYXJtYWNvbG9naWNpIHZlcmlmaWNhdGkgbsOpIGlkZW50aWZpY2F6aW9uaSBkaSBtZWRpY2luYSBiaWJsaWNhLiBOb24gw6ggc3RhdGEgaW5kaXZpZHVhdGEgdW5hIHZvY2UgZGVkaWNhdGEgaW4gRHVrZSAoMjAwOCksIFpvaGFyeSAoMTk4MiksIFRyaXN0cmFtICgxODY3KSBvIEJhbGZvdXIgKDE4NTcpLiBMZSBpbmRpY2F6aW9uaSBnZW5lcmljaGUgZGkgS2V3IG5vbiBjb3N0aXR1aXNjb25vIHVuYSBzcGVyaW1lbnRhemlvbmUgY2xpbmljYS4gSW4gbWFuY2FuemEgZGkgc3R1ZGkgdW1hbmkgZSBkaSB1biBwcm9maWxvIHRvc3NpY29sb2dpY28gc3BlY2lmaWNvLCBub24gc3VnZ2VyaXJlIHRpc2FuZSwgZXN0cmF0dGksIGFzc3VuemlvbmkgbyBkb3NhZ2dpIHRlcmFwZXV0aWNpLjwvcD48aDI+UHJ1ZGVuemEgZSBpbXBpZWdoaSBub24gY2xpbmljaTwvaDI+PHA+SWwgZGF0byBldG5vYm90YW5pY28gcm9idXN0byDDqCBsJ3V0aWxpdMOgIGNvbWUgZXJiYSBmb3JhZ2dlcmEgaW4gY29udGVzdGkgbG9jYWxpLiBJbiBhbWJpdG8gYWdyaWNvbG8gcHXDsiBjcmVzY2VyZSBjb21lIHNwZWNpZSBpbmZlc3RhbnRlIGluIHN1b2xpIHVtaWRpLiBVbmEgZ3JhbWluYWNlYSBzcG9udGFuZWEgbm9uIGRpdmVudGEgYXV0b21hdGljYW1lbnRlIGFsaW1lbnRvIHVtYW5vIG8gZmFybWFjbyBzaWN1cm87IGlkZW50aWZpY2F6aW9uZSBib3RhbmljYSBlIGNvbnRyb2xsbyBkaSBxdWFsaXTDoCBzYXJlYmJlcm8gbmVjZXNzYXJpIHBlciBxdWFsc2lhc2kgdXRpbGl6em8gcHJhdGljby48L3A+",
+        "excerpt_text": "",
+        "status": "publish",
+        "modified_gmt": "2026-11-21 14:28:11",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/polypogon-monspeliensis-foraggio-tradizioni-e-assenza-di-prove-cliniche/",
+        "meta": {
+          "pdb_plant_id": "2363",
+          "pdb_part": "Fusti, foglie, infiorescenze e parti aeree per eventuale foraggio; nessuna parte definita come medicamento biblico verificato.",
+          "pdb_tradition": "Kew POWO segnala genericamente medicina/foraggio senza cura specifica. Moldenke 1952 pp28–29 menziona la specie tra erbe e pascoli, NON come rimedio biblico.",
+          "pdb_preparation_historical": "NESSUNA preparazione medicinale storica specifica attestata direttamente nelle fonti controllate. Non inventare infusi, decotti o dosi.",
+          "pdb_historical_claim": "Nessuna indicazione terapeutica storica affidabile per questa specie individuata nelle fonti bibliche consultate; valore botanico e foraggero sì.",
+          "pdb_reported_activity": "Nessuna attività farmacologica specie-specifica comprovata da esperimenti clinici valutati nella presente collazione; Kew elenca 'medicine' tra usi generici senza indicazione sperimentale dettagliata.",
+          "pdb_reported_indication": "Nessuna indicazione terapeutica dimostrata o medicinale biblica certa; foraggio locale non equivale a medicina umana.",
+          "pdb_duke_score_original": "NON PRESENTE: nessuna voce specie-specifica Polypogon monspeliensis identificata in Duke 2008; non attribuire sigle o punteggi inventati.",
+          "pdb_evidence_level": "insufficient",
+          "pdb_evidence_summary": "Kew POWO taxon 1048074-2 registra usi genericamente medicinali/foraggio ma non fornisce prova clinica specifica. Moldenke 1952 pp28–29 si limita a elenco di graminacee, senza medicina. Nessuna prova attribuibile a Duke, Zohary, Post o Tristram come fonte di un rimedio. Livello precedentemente descritto: Etnobotanica generica con fonti senza studi clinici specie-specifici verificati; evidenza umana per una terapia = NON DOCUMENTATA da fonti esaminate. Il repertorio Kew #2366 registra genericamente l'uso medicinale senza indicazione, parte o preparazione determinata; #135 documenta il contesto vegetazionale, non un rimedio. Il foraggio non dimostra efficacia terapeutica. Evidenza insufficiente per un'attribuzione medicinale circostanziata, non prova di inefficacia o innocuità.",
+          "pdb_compounds": "Nessun composto farmacologico bioattivo con effetto clinico convalidato identificato nelle fonti per questa specie; NON trasferire automaticamente composti e proprietà di altre Poaceae.",
+          "pdb_side_effects": "Profilo tossicologico umano e sicurezza di preparati concentrati non documentati dalle fonti consultate; evitare conclusioni di innocuità e assunzione di erbe spontanee non identificate.",
+          "pdb_contraindications": "Senza studi clinici adeguati, evitare l'uso terapeutico per via interna, cutanea o inalatoria. Prudenza in soggetti con allergia a pollini di Poaceae.",
+          "pdb_interactions": "Interazioni con farmaci non caratterizzate per preparati della specie; nessun consiglio terapeutico.",
+          "pdb_last_science_review": "2026-11-21",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 2,
+        "items": [
+          {
+            "id": "1410",
+            "source_id": "2366",
+            "object_type": "pdb_medicine",
+            "object_id": "2384",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO uses listing",
+            "claim_summary": "Kew lists forage/environment and generic medicinal usage but NOT a clinical indication, dosage or validated human therapy.",
+            "checked_at": "2026-11-21 15:28:57"
+          },
+          {
+            "id": "1411",
+            "source_id": "135",
+            "object_type": "pdb_medicine",
+            "object_id": "2384",
+            "page_start": "28",
+            "page_end": "29",
+            "locator": "Moldenke grasses paragraph",
+            "claim_summary": "Moldenke names Polypogon among ecology examples and no medicinal preparation is given in the cited pages; NO Biblically prescribed treatment.",
+            "checked_at": "2026-11-21 15:28:59"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    },
+    {
+      "id": 4484,
+      "patch": {
+        "pdb_evidence_level": "insufficient",
+        "pdb_evidence_summary": "Kew e Smithsonian sostengono identità, morfologia e distribuzione. Frontiers2023 documenta ricerca genetica, non uso terapeutico. Moldenke cita generica erba biblica. Le fonti #4479–4483 documentano botanica, riferimenti vegetazionali, germoplasma e genetica, non un uso medicinale specie-specifico o efficacia terapeutica. Nessuna estrapolazione dai cereali coltivati o da altri taxa; insufficienza documentaria, non dimostrazione di assenza assoluta di attività biologiche."
+      },
+      "check": {
+        "meta": true,
+        "other": true,
+        "relations": true
+      },
+      "after": {
+        "id": 4484,
+        "type": "pdb_medicine",
+        "title": "Aegilops peregrina — Etnobotanica, ricerca genetica e assenza di prove terapeutiche",
+        "body_text": "Ambito scientificoAegilops peregrina (Hack.) Maire &amp; Weiller, detta egilope pellegrina, è una Poaceae selvatica annuale. È stata citata col nome Aegilops variabilis Eig da Moldenke in un elenco di sei graminacee usato per discutere l'«erba» nella Bibbia. Tale collegamento descrive il contesto vegetazionale e non equivale a un'antica prescrizione alimentare o medica.\nNessuna prescrizione medicinale nei passi consideratiGenesi 1:11–12, Deuteronomio 11:15, Salmi 104:14 e gli altri passi collazionati da Moldenke trattano la vegetazione, il foraggio o figure retoriche. Non attestano preparazioni, dosi, parti della pianta destinate a cure né effetti sull'uomo riconducibili alla specie. Le zizzanie di Matteo 13 sono una questione distinta e non identificano l'egilope.\nCosa documentano le fonti botanicheKew identifica la specie e ne descrive la collocazione tassonomica; Ibrahim, Hosni e Peterson ne riportano la morfologia e le dimensioni degli organi in Grasses of Egypt. La Kansas State University conserva accessioni nel quadro della genetica delle graminacee. Queste evidenze non forniscono indicazioni terapeutiche per una specie selvatica.\nGermoplasma e ricerca sui parenti del frumentoLe popolazioni di Aegilops sono studiate per la diversità genetica dei parenti selvatici del frumento. A. peregrina è descritta negli studi genomici come una specie allotetraploide del gruppo SU. Un carattere utile al miglioramento genetico delle colture non prova che i semi della specie fossero consumati o usati come rimedio in età biblica.\nSemi e alimentazione: ciò che non è dimostratoLe cariossidi sono frutti tipici delle Poaceae; la loro presenza non comporta automaticamente commestibilità sicura, uso storico come cereale o equivalenza nutrizionale con Triticum aestivum. Mancano nelle fonti qui verificate prove specifiche di raccolta alimentare biblica dell'egilope pellegrina. Non sono suggerite ricette né indicazioni di raccolta.\nFitochimica, farmacologia e interazioniNon sono stati identificati nelle fonti collazionate studi clinici che convalidino estratti o preparazioni di A. peregrina per specifiche malattie. Non è appropriato attribuirle proprietà antinfiammatorie, digestive o altre attività desunte da generi o specie differenti. L'assenza di prove specifiche consultate non dimostra un'assenza assoluta di metaboliti, ma impedisce conclusioni terapeutiche.\nSicurezza e prudenzaLe lunghe reste e le strutture rigide delle spighette richiedono prudenza nella manipolazione. Questa è una considerazione meccanica, non la prova di tossicità sistemica. Identificazioni errate con altre Poaceae potrebbero rendere fuorvianti i dati biologici. Nessuna preparazione vegetale è raccomandata per uso medicinale.\nConclusioneL'interesse dell'egilope pellegrina per l'Atlante è botanico, storico-filologico e genetico. Le fonti non dimostrano un impiego terapeutico biblico della specie. La scheda mantiene distinta la conoscenza botanica verificabile dalle analogie con altre erbe e dai possibili impieghi non documentati.\nLa pianta e i riferimenti bibliciLa scheda botanica dell'egilope pellegrina esamina morfologia, distribuzione e fonti testuali, chiarendo perché nessun versetto citato da Moldenke costituisca una prova di identificazione specie-specifica.\nBibliografiaRoyal Botanic Gardens, Kew, Plants of the World Online, Aegilops peregrina, IPNI 384631-1.H.N. e A.L. Moldenke (1952), Plants of the Bible, pp. 28–29.K.M. Ibrahim, H.A. Hosni e P.M. Peterson (2016), Grasses of Egypt, Smithsonian Contributions to Botany 103, p. 33, fig. 15.Genomic characterization and gene bank curation of Aegilops (2023), Frontiers in Plant Science, DOI 10.3389/fpls.2023.1268370.",
+        "body_html_base64": "PGgyPkFtYml0byBzY2llbnRpZmljbzwvaDI+PHA+PGVtPkFlZ2lsb3BzIHBlcmVncmluYTwvZW0+IChIYWNrLikgTWFpcmUgJmFtcDsgV2VpbGxlciwgZGV0dGEgZWdpbG9wZSBwZWxsZWdyaW5hLCDDqCB1bmEgUG9hY2VhZSBzZWx2YXRpY2EgYW5udWFsZS4gw4ggc3RhdGEgY2l0YXRhIGNvbCBub21lIDxlbT5BZWdpbG9wcyB2YXJpYWJpbGlzPC9lbT4gRWlnIGRhIE1vbGRlbmtlIGluIHVuIGVsZW5jbyBkaSBzZWkgZ3JhbWluYWNlZSB1c2F0byBwZXIgZGlzY3V0ZXJlIGwnwqtlcmJhwrsgbmVsbGEgQmliYmlhLiBUYWxlIGNvbGxlZ2FtZW50byBkZXNjcml2ZSBpbCBjb250ZXN0byB2ZWdldGF6aW9uYWxlIGUgbm9uIGVxdWl2YWxlIGEgdW4nYW50aWNhIHByZXNjcml6aW9uZSBhbGltZW50YXJlIG8gbWVkaWNhLjwvcD4KPGgyPk5lc3N1bmEgcHJlc2NyaXppb25lIG1lZGljaW5hbGUgbmVpIHBhc3NpIGNvbnNpZGVyYXRpPC9oMj48cD5HZW5lc2kgMToxMeKAkzEyLCBEZXV0ZXJvbm9taW8gMTE6MTUsIFNhbG1pIDEwNDoxNCBlIGdsaSBhbHRyaSBwYXNzaSBjb2xsYXppb25hdGkgZGEgTW9sZGVua2UgdHJhdHRhbm8gbGEgdmVnZXRhemlvbmUsIGlsIGZvcmFnZ2lvIG8gZmlndXJlIHJldG9yaWNoZS4gTm9uIGF0dGVzdGFubyBwcmVwYXJhemlvbmksIGRvc2ksIHBhcnRpIGRlbGxhIHBpYW50YSBkZXN0aW5hdGUgYSBjdXJlIG7DqSBlZmZldHRpIHN1bGwndW9tbyByaWNvbmR1Y2liaWxpIGFsbGEgc3BlY2llLiBMZSB6aXp6YW5pZSBkaSBNYXR0ZW8gMTMgc29ubyB1bmEgcXVlc3Rpb25lIGRpc3RpbnRhIGUgbm9uIGlkZW50aWZpY2FubyBsJ2VnaWxvcGUuPC9wPgo8aDI+Q29zYSBkb2N1bWVudGFubyBsZSBmb250aSBib3RhbmljaGU8L2gyPjxwPktldyBpZGVudGlmaWNhIGxhIHNwZWNpZSBlIG5lIGRlc2NyaXZlIGxhIGNvbGxvY2F6aW9uZSB0YXNzb25vbWljYTsgSWJyYWhpbSwgSG9zbmkgZSBQZXRlcnNvbiBuZSByaXBvcnRhbm8gbGEgbW9yZm9sb2dpYSBlIGxlIGRpbWVuc2lvbmkgZGVnbGkgb3JnYW5pIGluIDxlbT5HcmFzc2VzIG9mIEVneXB0PC9lbT4uIExhIEthbnNhcyBTdGF0ZSBVbml2ZXJzaXR5IGNvbnNlcnZhIGFjY2Vzc2lvbmkgbmVsIHF1YWRybyBkZWxsYSBnZW5ldGljYSBkZWxsZSBncmFtaW5hY2VlLiBRdWVzdGUgZXZpZGVuemUgbm9uIGZvcm5pc2Nvbm8gaW5kaWNhemlvbmkgdGVyYXBldXRpY2hlIHBlciB1bmEgc3BlY2llIHNlbHZhdGljYS48L3A+CjxoMj5HZXJtb3BsYXNtYSBlIHJpY2VyY2Egc3VpIHBhcmVudGkgZGVsIGZydW1lbnRvPC9oMj48cD5MZSBwb3BvbGF6aW9uaSBkaSA8ZW0+QWVnaWxvcHM8L2VtPiBzb25vIHN0dWRpYXRlIHBlciBsYSBkaXZlcnNpdMOgIGdlbmV0aWNhIGRlaSBwYXJlbnRpIHNlbHZhdGljaSBkZWwgZnJ1bWVudG8uIDxlbT5BLiBwZXJlZ3JpbmE8L2VtPiDDqCBkZXNjcml0dGEgbmVnbGkgc3R1ZGkgZ2Vub21pY2kgY29tZSB1bmEgc3BlY2llIGFsbG90ZXRyYXBsb2lkZSBkZWwgZ3J1cHBvIFNVLiBVbiBjYXJhdHRlcmUgdXRpbGUgYWwgbWlnbGlvcmFtZW50byBnZW5ldGljbyBkZWxsZSBjb2x0dXJlIG5vbiBwcm92YSBjaGUgaSBzZW1pIGRlbGxhIHNwZWNpZSBmb3NzZXJvIGNvbnN1bWF0aSBvIHVzYXRpIGNvbWUgcmltZWRpbyBpbiBldMOgIGJpYmxpY2EuPC9wPgo8aDI+U2VtaSBlIGFsaW1lbnRhemlvbmU6IGNpw7IgY2hlIG5vbiDDqCBkaW1vc3RyYXRvPC9oMj48cD5MZSBjYXJpb3NzaWRpIHNvbm8gZnJ1dHRpIHRpcGljaSBkZWxsZSBQb2FjZWFlOyBsYSBsb3JvIHByZXNlbnphIG5vbiBjb21wb3J0YSBhdXRvbWF0aWNhbWVudGUgY29tbWVzdGliaWxpdMOgIHNpY3VyYSwgdXNvIHN0b3JpY28gY29tZSBjZXJlYWxlIG8gZXF1aXZhbGVuemEgbnV0cml6aW9uYWxlIGNvbiA8ZW0+VHJpdGljdW0gYWVzdGl2dW08L2VtPi4gTWFuY2FubyBuZWxsZSBmb250aSBxdWkgdmVyaWZpY2F0ZSBwcm92ZSBzcGVjaWZpY2hlIGRpIHJhY2NvbHRhIGFsaW1lbnRhcmUgYmlibGljYSBkZWxsJ2VnaWxvcGUgcGVsbGVncmluYS4gTm9uIHNvbm8gc3VnZ2VyaXRlIHJpY2V0dGUgbsOpIGluZGljYXppb25pIGRpIHJhY2NvbHRhLjwvcD4KPGgyPkZpdG9jaGltaWNhLCBmYXJtYWNvbG9naWEgZSBpbnRlcmF6aW9uaTwvaDI+PHA+Tm9uIHNvbm8gc3RhdGkgaWRlbnRpZmljYXRpIG5lbGxlIGZvbnRpIGNvbGxhemlvbmF0ZSBzdHVkaSBjbGluaWNpIGNoZSBjb252YWxpZGlubyBlc3RyYXR0aSBvIHByZXBhcmF6aW9uaSBkaSA8ZW0+QS4gcGVyZWdyaW5hPC9lbT4gcGVyIHNwZWNpZmljaGUgbWFsYXR0aWUuIE5vbiDDqCBhcHByb3ByaWF0byBhdHRyaWJ1aXJsZSBwcm9wcmlldMOgIGFudGluZmlhbW1hdG9yaWUsIGRpZ2VzdGl2ZSBvIGFsdHJlIGF0dGl2aXTDoCBkZXN1bnRlIGRhIGdlbmVyaSBvIHNwZWNpZSBkaWZmZXJlbnRpLiBMJ2Fzc2VuemEgZGkgcHJvdmUgc3BlY2lmaWNoZSBjb25zdWx0YXRlIG5vbiBkaW1vc3RyYSB1bidhc3NlbnphIGFzc29sdXRhIGRpIG1ldGFib2xpdGksIG1hIGltcGVkaXNjZSBjb25jbHVzaW9uaSB0ZXJhcGV1dGljaGUuPC9wPgo8aDI+U2ljdXJlenphIGUgcHJ1ZGVuemE8L2gyPjxwPkxlIGx1bmdoZSByZXN0ZSBlIGxlIHN0cnV0dHVyZSByaWdpZGUgZGVsbGUgc3BpZ2hldHRlIHJpY2hpZWRvbm8gcHJ1ZGVuemEgbmVsbGEgbWFuaXBvbGF6aW9uZS4gUXVlc3RhIMOoIHVuYSBjb25zaWRlcmF6aW9uZSBtZWNjYW5pY2EsIG5vbiBsYSBwcm92YSBkaSB0b3NzaWNpdMOgIHNpc3RlbWljYS4gSWRlbnRpZmljYXppb25pIGVycmF0ZSBjb24gYWx0cmUgUG9hY2VhZSBwb3RyZWJiZXJvIHJlbmRlcmUgZnVvcnZpYW50aSBpIGRhdGkgYmlvbG9naWNpLiBOZXNzdW5hIHByZXBhcmF6aW9uZSB2ZWdldGFsZSDDqCByYWNjb21hbmRhdGEgcGVyIHVzbyBtZWRpY2luYWxlLjwvcD4KPGgyPkNvbmNsdXNpb25lPC9oMj48cD5MJ2ludGVyZXNzZSBkZWxsJ2VnaWxvcGUgcGVsbGVncmluYSBwZXIgbCdBdGxhbnRlIMOoIGJvdGFuaWNvLCBzdG9yaWNvLWZpbG9sb2dpY28gZSBnZW5ldGljby4gTGUgZm9udGkgbm9uIGRpbW9zdHJhbm8gdW4gaW1waWVnbyB0ZXJhcGV1dGljbyBiaWJsaWNvIGRlbGxhIHNwZWNpZS4gTGEgc2NoZWRhIG1hbnRpZW5lIGRpc3RpbnRhIGxhIGNvbm9zY2VuemEgYm90YW5pY2EgdmVyaWZpY2FiaWxlIGRhbGxlIGFuYWxvZ2llIGNvbiBhbHRyZSBlcmJlIGUgZGFpIHBvc3NpYmlsaSBpbXBpZWdoaSBub24gZG9jdW1lbnRhdGkuPC9wPgo8aDI+TGEgcGlhbnRhIGUgaSByaWZlcmltZW50aSBiaWJsaWNpPC9oMj48cD5MYSA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL3BpYW50ZS9hZWdpbG9wcy1wZXJlZ3JpbmEtZWdpbG9wZS1zZWx2YXRpY2EtZXJiYS1iaWJiaWEvIj5zY2hlZGEgYm90YW5pY2EgZGVsbCdlZ2lsb3BlIHBlbGxlZ3JpbmE8L2E+IGVzYW1pbmEgbW9yZm9sb2dpYSwgZGlzdHJpYnV6aW9uZSBlIGZvbnRpIHRlc3R1YWxpLCBjaGlhcmVuZG8gcGVyY2jDqSBuZXNzdW4gdmVyc2V0dG8gY2l0YXRvIGRhIE1vbGRlbmtlIGNvc3RpdHVpc2NhIHVuYSBwcm92YSBkaSBpZGVudGlmaWNhemlvbmUgc3BlY2llLXNwZWNpZmljYS48L3A+CjxoMj5CaWJsaW9ncmFmaWE8L2gyPjx1bD48bGk+Um95YWwgQm90YW5pYyBHYXJkZW5zLCBLZXcsIDxlbT5QbGFudHMgb2YgdGhlIFdvcmxkIE9ubGluZTwvZW0+LCA8ZW0+QWVnaWxvcHMgcGVyZWdyaW5hPC9lbT4sIElQTkkgMzg0NjMxLTEuPC9saT48bGk+SC5OLiBlIEEuTC4gTW9sZGVua2UgKDE5NTIpLCA8ZW0+UGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+LCBwcC4gMjjigJMyOS48L2xpPjxsaT5LLk0uIElicmFoaW0sIEguQS4gSG9zbmkgZSBQLk0uIFBldGVyc29uICgyMDE2KSwgPGVtPkdyYXNzZXMgb2YgRWd5cHQ8L2VtPiwgPGVtPlNtaXRoc29uaWFuIENvbnRyaWJ1dGlvbnMgdG8gQm90YW55PC9lbT4gMTAzLCBwLiAzMywgZmlnLiAxNS48L2xpPjxsaT48ZW0+R2Vub21pYyBjaGFyYWN0ZXJpemF0aW9uIGFuZCBnZW5lIGJhbmsgY3VyYXRpb24gb2YgQWVnaWxvcHM8L2VtPiAoMjAyMyksIDxlbT5Gcm9udGllcnMgaW4gUGxhbnQgU2NpZW5jZTwvZW0+LCBET0kgMTAuMzM4OS9mcGxzLjIwMjMuMTI2ODM3MC48L2xpPjwvdWw+",
+        "excerpt_text": "L'egilope pellegrina nella ricerca botanica e genetica: nessuna prescrizione medica biblica o efficacia terapeutica specie-specifica validata.",
+        "status": "publish",
+        "modified_gmt": "2026-11-23 19:48:42",
+        "url": "https://piantedellabibbia.altervista.org/usi-medicinali/aegilops-peregrina-etnobotanica-ricerca-genetica-limiti-terapeutici/",
+        "meta": {
+          "pdb_plant_id": "4478",
+          "pdb_part": "Cariossidi, spighette e altre strutture trattate solo come caratteri botanici; nessuna parte con uso medico biblico verificato.",
+          "pdb_tradition": "Moldenke1952 pp28–29 include Aegilops variabilis fra le erbe in senso collettivo; nessuna medicina biblica specifica.",
+          "pdb_preparation_historical": "Non documentata dalle fonti per Aegilops peregrina.",
+          "pdb_historical_claim": "Assente una prescrizione clinica o rituale biblica attribuibile a questa specie.",
+          "pdb_reported_activity": "Nessuna efficacia terapeutica clinica specie-specifica accertata nelle fonti consultate.",
+          "pdb_reported_indication": "Nessuna indicazione clinica validata.",
+          "pdb_duke_score_original": "",
+          "pdb_evidence_level": "insufficient",
+          "pdb_evidence_summary": "Kew e Smithsonian sostengono identità, morfologia e distribuzione. Frontiers2023 documenta ricerca genetica, non uso terapeutico. Moldenke cita generica erba biblica. Le fonti #4479–4483 documentano botanica, riferimenti vegetazionali, germoplasma e genetica, non un uso medicinale specie-specifico o efficacia terapeutica. Nessuna estrapolazione dai cereali coltivati o da altri taxa; insufficienza documentaria, non dimostrazione di assenza assoluta di attività biologiche.",
+          "pdb_compounds": "Non si attribuiscono molecole medicinali senza pubblicazioni specie-specifiche verificabili.",
+          "pdb_side_effects": "Possibile rischio meccanico da spighette e reste, non prova di tossicità sistemica.",
+          "pdb_contraindications": "Nessuna raccomandazione di assunzione e preparazione terapeutica.",
+          "pdb_interactions": "Interazioni farmacologiche non documentate da studi clinici specie-specifici.",
+          "pdb_last_science_review": "2026-11-23",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "kind": "source_citations",
+        "total": 5,
+        "items": [
+          {
+            "id": "3556",
+            "source_id": "4479",
+            "object_type": "pdb_medicine",
+            "object_id": "4484",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kew POWO, IPNI 384631-1",
+            "claim_summary": "Identità botanica e differenza dalle specie coltivate",
+            "checked_at": "2026-11-23 20:47:51"
+          },
+          {
+            "id": "3557",
+            "source_id": "4480",
+            "object_type": "pdb_medicine",
+            "object_id": "4484",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Moldenke 1952, pp.28–29",
+            "claim_summary": "Riferimenti all'erba nella Bibbia non terapeutici",
+            "checked_at": "2026-11-23 20:47:53"
+          },
+          {
+            "id": "3558",
+            "source_id": "4481",
+            "object_type": "pdb_medicine",
+            "object_id": "4484",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Grasses of Egypt 2016, p.33",
+            "claim_summary": "Parti vegetali e rischio meccanico delle reste",
+            "checked_at": "2026-11-23 20:47:55"
+          },
+          {
+            "id": "3559",
+            "source_id": "4482",
+            "object_type": "pdb_medicine",
+            "object_id": "4484",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Kansas State WGRC, elenco accessioni",
+            "claim_summary": "Collezioni di germoplasma, non attestazioni alimentari antiche",
+            "checked_at": "2026-11-23 20:47:56"
+          },
+          {
+            "id": "3560",
+            "source_id": "4483",
+            "object_type": "pdb_medicine",
+            "object_id": "4484",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Frontiers in Plant Science 2023",
+            "claim_summary": "Studi genomici non equivalgono a evidenza farmacologica",
+            "checked_at": "2026-11-23 20:47:58"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "verified": true
+    }
+  ]
+}
