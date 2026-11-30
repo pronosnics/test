@@ -1,0 +1,25 @@
+{
+  "phase": "R07-P01",
+  "date": "2026-11-30",
+  "status": "completed operationally with limits",
+  "documents_read": [
+    "ROADMAP_APPARATI_E_AUDIT_GENERALE_2026-11-28.md",
+    "APPARATI_A3_R06_VERBALE_CONCLUSIVO_2026-11-30.md",
+    "APPARATI_A3_R06_RICONCILIAZIONE_LIVE_2026-11-30.json",
+    "APPARATI_A3_R06_RICONCILIAZIONE_DECISIONI_2026-11-30.json",
+    "APPARATI_A3_AUDIT_MEDICINALI_2026-11-28.md (M20, R02 and nine decisions)"
+  ],
+  "live_read": {
+    "method": "WPVibe SELECT all statuses pdb_medicine and title/content regexp; pdb/atlas-get meta on 9 plants; pdb/atlas-relations source_citations all 9, next_after_id null; related medicines 368 and 4484 read",
+    "medicine_count": 199,
+    "absence_count": 9,
+    "botanical_relation_count": 116,
+    "wp_mutations": 0
+  },
+  "taxonomy": "Kew POWO indexed records 9 accepted names; Vicia lens accepted, Lens culinaris synonym; spelta accepted subspecies",
+  "library": "Grilli Caiola and Dafni–Böck files located; no fresh original-page collation certified",
+  "matrix_blob": "092c9a32196d3ccc588abcff7f29493df9fb7bef",
+  "reservations": "See matrix. No exhaustive original collation or exhaustive synonym/meta search; no independent backup restore. Spelta metadata gap outside R07; no changes.",
+  "next": "R07-P02-L01",
+  "R08": "not started"
+}
