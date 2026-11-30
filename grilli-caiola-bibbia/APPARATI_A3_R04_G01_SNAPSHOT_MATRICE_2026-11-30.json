@@ -1,0 +1,790 @@
+{
+  "scope": "R04-G01 — snapshot and planning reconciliation",
+  "date": "2026-11-30",
+  "inventory": {
+    "file": "APPARATI_A3_R04_G01_INVENTARIO_ID_2026-11-30.json",
+    "blob": "416f010f63163801c5cc90ffd2bdbe05b172fa1a"
+  },
+  "preflight": {
+    "file": "APPARATI_A3_R04_RESIDUAL_PREFLIGHT_2026-11-29.json",
+    "blob": "8dbfc8c47e5fef828df156aa5c6d8034c3092dd7",
+    "groups": [
+      {
+        "lot": "L08",
+        "priority": "P1",
+        "planned": [
+          2171,
+          855,
+          856,
+          2690,
+          1795
+        ],
+        "verified": [
+          2171,
+          855,
+          856,
+          2690,
+          1795
+        ],
+        "missing": [],
+        "extra": []
+      },
+      {
+        "lot": "L09",
+        "priority": "P1",
+        "planned": [
+          4118,
+          7808,
+          3294,
+          671,
+          4837,
+          4857
+        ],
+        "verified": [
+          4118,
+          7808,
+          3294,
+          671,
+          4837,
+          4857
+        ],
+        "missing": [],
+        "extra": []
+      },
+      {
+        "lot": "L10",
+        "priority": "P1",
+        "planned": [
+          8342,
+          8338,
+          2125,
+          3524,
+          3537,
+          2798,
+          2587,
+          710
+        ],
+        "verified": [
+          2125,
+          8338,
+          8342,
+          3524,
+          3537,
+          2798,
+          2587,
+          710
+        ],
+        "missing": [],
+        "extra": []
+      },
+      {
+        "lot": "L11",
+        "priority": "P1/P2",
+        "planned": [
+          2744,
+          2815,
+          1116,
+          2977,
+          3029,
+          3051,
+          3074,
+          3017,
+          640,
+          1823,
+          8670
+        ],
+        "verified": [
+          2744,
+          2815,
+          1116,
+          2977,
+          3029,
+          3051,
+          3074,
+          3017,
+          640,
+          1823,
+          8670
+        ],
+        "missing": [],
+        "extra": []
+      },
+      {
+        "lot": "L12",
+        "priority": "P1/P2",
+        "planned": [
+          4753,
+          3125,
+          2265,
+          2278,
+          2279,
+          812,
+          4986,
+          3598,
+          3631,
+          156,
+          4800
+        ],
+        "verified": [
+          4753,
+          3125,
+          2265,
+          2278,
+          2279,
+          812,
+          4986,
+          3598,
+          3631,
+          156,
+          4800
+        ],
+        "missing": [],
+        "extra": []
+      },
+      {
+        "lot": "L13",
+        "priority": "P1/P2",
+        "planned": [
+          4219,
+          3409,
+          3671,
+          4095,
+          4702,
+          2620,
+          3563,
+          1748,
+          1409,
+          1425,
+          1439,
+          928,
+          750,
+          4244,
+          3153,
+          6661,
+          6659
+        ],
+        "verified": [
+          4219,
+          3409,
+          3671,
+          4095,
+          4702,
+          2620,
+          3563,
+          1748,
+          1409,
+          1425,
+          1439,
+          928,
+          750,
+          4244,
+          3153,
+          6661,
+          6659
+        ],
+        "missing": [],
+        "extra": []
+      }
+    ],
+    "planned_unique": 58,
+    "missing": [],
+    "extra": [],
+    "screened": 59,
+    "draft_unassigned": [
+      5599
+    ]
+  },
+  "l13": {
+    "file": "APPARATI_A3_R04_L13_PREFLIGHT_2026-11-30.json",
+    "blob": "ac9862f164abf251820a36e8a6daabf0fd50734a",
+    "planned": [
+      4219,
+      3409,
+      3671,
+      4095,
+      4702,
+      2620,
+      3563,
+      1748,
+      1409,
+      1425,
+      1439,
+      928,
+      750,
+      4244,
+      3153,
+      6661,
+      6659
+    ],
+    "actual": [
+      4219,
+      3409,
+      3671,
+      4095,
+      4702,
+      2620,
+      3563,
+      1748,
+      1409,
+      1425,
+      1439,
+      928,
+      750,
+      4244,
+      3153,
+      6661,
+      6659
+    ],
+    "missing": [],
+    "extra": []
+  },
+  "priorCoverage": [
+    {
+      "lot": "L01",
+      "matches": true
+    },
+    {
+      "lot": "L02",
+      "matches": true
+    },
+    {
+      "lot": "L03",
+      "matches": true
+    },
+    {
+      "lot": "L04",
+      "matches": true
+    },
+    {
+      "lot": "L05",
+      "matches": true
+    },
+    {
+      "lot": "L06",
+      "matches": true
+    },
+    {
+      "lot": "L07",
+      "matches": true
+    }
+  ],
+  "snapshots": [
+    {
+      "lot": "L01A",
+      "file": "APPARATI_A3_R04_L01A_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "ad464a5c1dcd136b971fe7252d19fa2dafaa2136",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L01B1",
+      "file": "APPARATI_A3_R04_L01B1_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "6a961f538b6f30c0254dad317dc5268f27c4f3f3",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L01B2",
+      "file": "APPARATI_A3_R04_L01B2_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "9e6a0d9676b64983731013f44627956df2b76d9b",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L02A",
+      "file": "APPARATI_A3_R04_L02A_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "ac4ec58d42b2e49d7db93748e69b622bf59841dc",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L03A",
+      "file": "APPARATI_A3_R04_L03A_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "9151e7410c15af4b739c4f09eab0c9b660b80dac",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L04A",
+      "file": "APPARATI_A3_R04_L04A_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "94cfba2deb784e7a822bce2a9a3cb8e8f427a4e5",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L04B",
+      "file": "APPARATI_A3_R04_L04B_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "431d0a052c2a58721cdf164578503bd22c8b7beb",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L04C",
+      "file": "APPARATI_A3_R04_L04C_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "78d2dd76fd4da016529e46d1866e987092ea4403",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L05",
+      "file": "APPARATI_A3_R04_L05_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "2ccca4c0bf1aebc56cc87b947380105f363b8dbf",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L06",
+      "file": "APPARATI_A3_R04_L06_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "c8419b699ff5c2700baf4c8f9490bad3677ec9de",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L07",
+      "file": "APPARATI_A3_R04_L07_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "d65d75e43f77ea3f22b2d24dd5ef9344151e6155",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": true
+    },
+    {
+      "lot": "L08A",
+      "file": "APPARATI_A3_R04_L08A_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "e32f16e576de1c4818060a92108bd6cb5dea4525",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L08B",
+      "file": "APPARATI_A3_R04_L08B_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "96deccaea321f7322618dcdac01fb734fffe4d45",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L08C",
+      "file": "APPARATI_A3_R04_L08C_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "9c281fd0c90c085c6b3df221ce1e6a4a3ac1205d",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L08D",
+      "file": "APPARATI_A3_R04_L08D_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "cbff6cd62912778bed7eb79fa5ec9e8738a4a2e3",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L09A",
+      "file": "APPARATI_A3_R04_L09A_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "d7f7dccc45ebbd9105c78c863108ac2162e3a325",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L09C",
+      "file": "APPARATI_A3_R04_L09C_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "b6486344860c5e1550ae0cd0dea9d7de01ca948b",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L09D",
+      "file": "APPARATI_A3_R04_L09D_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "914caad1aa928016d38c4a2753bb3b58e83ec404",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L09_EF",
+      "file": "APPARATI_A3_R04_L09_EF_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "533b8c62511287bb6ca28bc2d9da7fd0a615e827",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L10A",
+      "file": "APPARATI_A3_R04_L10A_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "f9d179373f3a6628b694e702beb96a60a4cf6f44",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L10B",
+      "file": "APPARATI_A3_R04_L10B_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "d134ab6f1ff9dcd4fffeda78e2a9d188e33505ac",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L10_CDE",
+      "file": "APPARATI_A3_R04_L10_CDE_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "8041f9074a9350f618c9033f9b21451daacd538e",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L11A",
+      "file": "APPARATI_A3_R04_L11A_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "3fab31fc599a533c46ff1f1e74d12298ab8a80d8",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L11B",
+      "file": "APPARATI_A3_R04_L11B_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "1388c39629cde2c37d7c5bb406c190bf2f489257",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L11C",
+      "file": "APPARATI_A3_R04_L11C_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "211b0d74328f21030fbafdbaed7cdfc41d93bd5f",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L11D_PLANTS",
+      "file": "APPARATI_A3_R04_L11D_PLANTS_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "7fb36ad6d3a85ea47a94d60732871455a8e2789b",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L11D_MEDICINALS",
+      "file": "APPARATI_A3_R04_L11D_MEDICINALS_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "09cbed4feaeec439f9d53ef089b374c485887fb0",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L11E",
+      "file": "APPARATI_A3_R04_L11E_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "9bbf47f79293466de89c79a2e52380e70517b069",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L11FG",
+      "file": "APPARATI_A3_R04_L11FG_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "79cc4b3221f3f178f0d330e636f9155e8c10c9a2",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L12A",
+      "file": "APPARATI_A3_R04_L12A_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "f7bd3485cd069a2c3d600b142d30f4c9004e0bd8",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L12B",
+      "file": "APPARATI_A3_R04_L12B_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "53202183b7050bf29f7233f8ae16700d9d6118f8",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L12C",
+      "file": "APPARATI_A3_R04_L12C_SNAPSHOT_2026-11-29.json",
+      "blob_sha": "7a6696b1406b241a6e5a29e6ea1a35ebdd8144b7",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L12D",
+      "file": "APPARATI_A3_R04_L12D_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "efb90df64bcd756540781d0a76f17372f9d60ed1",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L12E",
+      "file": "APPARATI_A3_R04_L12E_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "455cc6832b9652ee92caf5a277037775cb1c7032",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L12F",
+      "file": "APPARATI_A3_R04_L12F_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "fb0b167a87565dd36e835254605b298eb1a17e51",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L12G",
+      "file": "APPARATI_A3_R04_L12G_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "8219017a7eefa2248d17e11affef33f3ff4b31aa",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L12H",
+      "file": "APPARATI_A3_R04_L12H_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "7f694f06d06d73f4d65a5d2897392e8ec5faf208",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13A",
+      "file": "APPARATI_A3_R04_L13A_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "5b5154be48f82e8a7157161b3d18684729f48d0d",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13B",
+      "file": "APPARATI_A3_R04_L13B_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "df053be1615d434185481f2d14d6edf0fab9f455",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13C",
+      "file": "APPARATI_A3_R04_L13C_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "1fa9ebf90b11376fc44a3505135722ae131ef3af",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13D",
+      "file": "APPARATI_A3_R04_L13D_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "94bc272a050095ea68e59c4f90f0e3120c646047",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13E",
+      "file": "APPARATI_A3_R04_L13E_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "f56900840844807f3511aa77fa456e8ace9b1359",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13F",
+      "file": "APPARATI_A3_R04_L13F_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "01e63d03399d61244f781ca77d7488e6a0d0ed31",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13G",
+      "file": "APPARATI_A3_R04_L13G_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "03999cdeffd7335111ba39cfa47509678974e43e",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13H",
+      "file": "APPARATI_A3_R04_L13H_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "30f04483b0d971e3bba71c13961cdab186eb8772",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13I",
+      "file": "APPARATI_A3_R04_L13I_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "7333994eac56465f6b3334c34ed1150784a4cb82",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13J",
+      "file": "APPARATI_A3_R04_L13J_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "f44ba1b3042860df33aa8efdb7fbbcfd776c1ed9",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13K",
+      "file": "APPARATI_A3_R04_L13K_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "800d7aad1c35b90467b3f65c9cf71e9ce41dcfba",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13L",
+      "file": "APPARATI_A3_R04_L13L_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "ab4a3b3889bc974978346b74ca0d88fb24d1bd3f",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13M",
+      "file": "APPARATI_A3_R04_L13M_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "430f982705ea5618b369fd2d1a601338470ce131",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13N",
+      "file": "APPARATI_A3_R04_L13N_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "063c1642f281f1956e545d3386b16a4f93128ba2",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13O",
+      "file": "APPARATI_A3_R04_L13O_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "bcce392b802a266a787cd72b73c8e24ecaee32f1",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13P",
+      "file": "APPARATI_A3_R04_L13P_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "1999f42f54e54f0bdb46bcfe34cf944f42e2617b",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    },
+    {
+      "lot": "L13Q",
+      "file": "APPARATI_A3_R04_L13Q_SNAPSHOT_2026-11-30.json",
+      "blob_sha": "17aecfe534fedc34e617570f35e26003ab42ef2c",
+      "readable": true,
+      "parsed_json": true,
+      "linked_in_register": true,
+      "sha_explicitly_in_same_register_line": false
+    }
+  ],
+  "register_sha_before": "b0cdf6f0ddb6e2ede2cef40cc33d32ddbe808690",
+  "roadmap_sha_before": "7e9ea3f1d7d311bcd1570f909e1491197113de08",
+  "plan_sha": "6e1918a18723e3442e8f3675ff834f9f18f33770",
+  "draft_sources": {
+    "count": 1,
+    "ids": [
+      3415
+    ],
+    "outside_R04": true
+  },
+  "journal_checks": {
+    "L01A": "d69a75bba67809f3eba8e9c185ca9f5007b620fd",
+    "L01B1_publication": "9d4169763a16f35d8d23fd6c92b1655c6b18ecd5",
+    "L01B2_publication": "0b596b766f80d448bff2f1c3729f1fa112af8e8a",
+    "L01B1_content": "6530ca2658c56ce82222614754dcbf6097474703",
+    "L01B2_content": "17d7d56df45d64a8a488963ff1ec4d775769401c",
+    "L06_final_sources": "683a8571a39d06f44ad2f8e0fd9796afc86c68f2",
+    "L10_source_recheck": "36709cf08f58011e8da4a137743d1d632efce117",
+    "L11A": "b46c4066e6464a03639ff0957b7263294adfb85e",
+    "L11B": "d779583a85a01743f289c4fb3db5133e2d313e80",
+    "L11C": "5a33e4b079725ebc62339aaaedf03b240bcb2eaf",
+    "L11D": "668df03c679afa7cca9cfeae1d3d0e6f03189918",
+    "L11E": "bae4ce28b895c2f9494ee6d7a63a06a368ec5fff",
+    "L11FG": "276554f82524a466e3f22b684779743d022970c6"
+  },
+  "limits": [
+    "Primary snapshot files fetched and parsed; blob values recorded, not full bytewise content comparison to all historical approval commits. Supplemental metadata snapshots and all individual draft/publication journals not exhaustively reread; see G02.",
+    "Lawsonia L09B retrospective journal; independent initial snapshot byte equivalence not attested.",
+    "Per-lot link IDs are documented ranges; individual live relation and source reuse/completion map still G02, except L13 previously verified.",
+    "No change to WordPress, no R05/R06. All previous reserves remain."
+  ]
+}
