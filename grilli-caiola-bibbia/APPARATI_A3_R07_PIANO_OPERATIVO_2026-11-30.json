@@ -139,7 +139,7 @@
     ]
   },
   "P03": {
-    "status": "completed operationally; final closure verdict awaiting approval",
+    "status": "approved and closed with documented reserves; R08 opened",
     "one_final_reconciliation": true,
     "checks": [
       "Reconcile all nine decisions and any new draft/published IDs, sources and structural links, no duplication, R05/R06 fields, explicit authorizations, reservations and journal.",
@@ -147,7 +147,8 @@
     ],
     "verdict": "APPARATI_A3_R07_VERBALE_CONCLUSIVO_2026-12-01.json",
     "verdict_commit": "ef6daff82b0fa0f44ffdc5d8b5a6baf8fb367059",
-    "result": "All defined checks passed; 202 medicinal records, 201 published, 1 prior draft; no null/zero plant ids; six taxa deliberately retained in botany; R08 not started"
+    "result": "All defined checks passed; 202 medicinal records, 201 published, 1 prior draft; no null/zero plant ids; six taxa deliberately retained in botany; R08 not started",
+    "approval": "Va bene andiamo avanti — 2026-12-01"
   },
   "stop_rule": "Close when all nine decisions are documented, necessary dossiers verified and authorized changes reconciled once. No target of 100% medicinal monographs."
 }
