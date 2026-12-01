@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P04-L05 / 15",
   "species": "Tamarix nilotica (Ehrenb.) Bunge",
-  "stage": "APPROVATO; prewrite verificato",
+  "stage": "PUBBLICATO E RILETTO",
   "input": {
     "previous_closure": "d0cc4a7759f30bd2f674fd346827b66ddea8c610",
     "initial_checkpoint": "e7cddfb2640b2f01c4904dcd2da3cbf6e42a075d",
@@ -255,7 +255,7 @@
     "Sekkien voucher unico per due provenienze, discrepanza n assegnato e n per endpoint, nessuna prova di regressione clinica. Fayed voucher senza numero e riserva stima IC50, dati grezzi/fit non collazionati, nessun controllo normale nel confronto citato. Nessuna sicurezza clinica o posologia stabilita.",
     "Tutte riserve precedenti preservate, inclusa relazione aggiuntiva EMA #7197 per Salvia non autorizzata. Nessuna nuova immagine, nessuna scrittura WP; prewrite backup e duplicati da ripetere."
   ],
-  "next": "Approvazione delle due monografie, 7 fonti, 9 riusi, 16 relazioni, 1 identificazione controversa; verifiche residue, prewrite, pubblicazione e rilettura; chiusura L05, poi L06 Triticum monococcum.",
+  "next": "Riconciliazione L05; A4-P04-L06 / 16 Triticum monococcum in sola lettura.",
   "counts": {
     "new_sources": 7,
     "reuse": 9,
@@ -272,5 +272,21 @@
       3821
     ],
     "verification": "WFO HTML diretto: nome, pubblicazione 1852 e descrizione FTEA confermati; non mostra esplicitamente famiglia nella pagina consultata. PubMed Sekkien PMID 29891794 e Fayed PMID 37226153 confermano ordine autori e DOI; Abouzid PubMed CAPTCHA, EPA HERO disponibile. Orabi abstract indicizzato riconfermato. Nessuna collazione supplementare protologhi o voucher."
+  },
+  "closure": {
+    "file": "APPARATI_A4_P04_L05_TAMARIX_NILOTICA_CHIUSURA_2026-12-01.json",
+    "commit": "9296d43e454dfee7ff915cc944e40ee1fbe99b04",
+    "blob": "025334463f076b659a5d26b9a1884a0b7e6cff9f"
+  },
+  "counts_cumulative": {
+    "candidates": 18,
+    "proposals": 15,
+    "published_botanical": 15,
+    "published_medicine": 14,
+    "new_sources": 119,
+    "new_bibliographical_relations": 206,
+    "new_identifications": 26,
+    "contextual_pending": 22,
+    "images": 0
   }
 }
