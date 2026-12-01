@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L04",
+  "row": 30,
+  "original_matrix_lot": "L03",
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Crataegus azarolus L.",
+  "destination": {
+    "id": 557,
+    "modified_gmt": "2026-12-01 20:14:06",
+    "reason": "Ecological comparison with Arbutus p135; leave #2291 and #9600 unchanged."
+  },
+  "taxonomy": {
+    "accepted": "Crataegus azarolus L., Sp. Pl. 477 (1753)",
+    "family": "Rosaceae",
+    "habit": "shrub or tree",
+    "range": "Mediterranean to Iran including Palestine",
+    "variety": "Crataegus azarolus var. aronia L., Sp. Pl. 477 (1753); POWO synonym Crataegus aronia (L.) Bosc",
+    "verification": "POWO species and variety HTML directly opened; direct synonym record 403 but accepted variety page explicitly lists synonym. Protologue not collated."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Crataegus azarolus L.",
+      "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324722-2",
+      "locator": "Taxon 324722-2",
+      "verification": "direct HTML"
+    },
+    {
+      "title": "Kew POWO — Crataegus azarolus var. aronia L.",
+      "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50970769-1",
+      "locator": "Taxon 50970769-1; synonym C. aronia (L.) Bosc",
+      "verification": "direct HTML"
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "existing_relation": 6896,
+      "locator": "p.135 (PDF137)",
+      "verification": "P03 matrix companion record; facsimile not newly checked"
+    },
+    {
+      "id": 6062,
+      "existing_relation": 7188,
+      "locator": "p.43, Geographical settings; p.50, table 1",
+      "verification": "Article original text via Academia HTML: vegetation list p43 names both C. azarolus (printed/extracted azarolous) and C. aronia; table1 p50 24 charcoal samples C. aronia, 2.1% of 1162. Table HTML extraction, not PDF facsimile; no physical material reexamined."
+    }
+  ],
+  "internal_crosslink": {
+    "id": 9600,
+    "url": "https://piantedellabibbia.altervista.org/piante/crataegus-sinaica-biancospino-del-sinai/",
+    "verification": "Live monograph states hybrid formula C. azarolus × C. monogyna per POWO; no update to #9600."
+  },
+  "proposed": {
+    "html": "<h2>L'azzeruolo nella vegetazione del Levante</h2><p>Grilli Caiola, Guarrera e Travaglini (2013, p. 135) menzionano <em>Crataegus azarolus</em> L. fra le specie della vegetazione associata al terebinto palestinese. Kew POWO accetta l'azzeruolo come specie delle Rosaceae, arbusto o albero nativo dal Mediterraneo all'Iran, compresa la Palestina. Il nome storico <em>Crataegus aronia</em> (L.) Bosc è oggi ricondotto da Kew a <em>Crataegus azarolus</em> var. <em>aronia</em> L., una delle quattro varietà accettate della specie. Benzaquen, Finkelstein e Langgut (2019, p. 43) elencano entrambi i nomi nel quadro floristico regionale di Megiddo, mantenendo la nomenclatura delle fonti utilizzate. Distintamente, nella tabella 1 (p. 50) gli autori riportano 24 campioni di carbone attribuiti a <em>C. aronia</em>, pari al 2,1% dei 1162 campioni identificati, nell'insieme dei livelli dell'età del Bronzo e del Ferro. La determinazione è quella pubblicata dagli autori; i reperti non sono stati riesaminati secondo i criteri tassonomici attuali. I carboni documentano il legno attribuito al taxon, non l'identificazione di un fitonimo biblico, l'impiego dei frutti o una specifica pratica terapeutica. L'azzeruolo è inoltre uno dei genitori dell'ibrido <a href=\"https://piantedellabibbia.altervista.org/piante/crataegus-sinaica-biancospino-del-sinai/\"><em>Crataegus × sinaica</em> Boiss.</a> secondo POWO; non va confuso con esso né considerato automaticamente referente del roveto ardente o modello della menorah.</p>",
+    "counts": {
+      "new_sources": 2,
+      "reuse": 2,
+      "new_structured_relations": 3,
+      "internal_crosslinks": 1,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Crataegus azarolus",
+        "object": 557,
+        "locator": "Taxon 324722-2"
+      },
+      {
+        "source": "POWO Crataegus azarolus var. aronia",
+        "object": 557,
+        "locator": "Taxon 50970769-1; sinonimo C. aronia (L.) Bosc"
+      },
+      {
+        "source": 6062,
+        "object": 557,
+        "locator": "p.43, Geographical settings; p.50, tabella 1, Crataegus aronia",
+        "claim_summary": "Regional flora and 24 identified charcoal samples (2.1%); distinct from Arbutus-specific relation 7188, no biblical identification."
+      }
+    ]
+  },
+  "dedup": "Native searches Crataegus azarolus, C. aronia, taxon IDs 324722-2, 50970769-1, 722954-1 empty. Existing #6062 and #775 reused; no duplicate source. Recheck prewrite.",
+  "progress": {
+    "applied": 15,
+    "pending": 7
+  },
+  "reserves": "All preceding maintained, Grilli p135 and Benzaquen table facsimiles not visually collated; no physical charcoal reexamination; original protologue not collated; Zohary 1982 p28 not independently checked this turn and not relied on; WPVibe 111/100 zero remaining, backup ed0018288f42 last documented, restore untested. No WP writes for this species before approval.",
+  "next": "specific approval, prewrite, apply/readback; then Lycium shawii"
+}
