@@ -1,0 +1,240 @@
+{
+  "phase": "A4-P05-L04",
+  "date": "2026-12-01",
+  "status": "administratively_closed_with_reserves",
+  "rows": [
+    9,
+    30,
+    48
+  ],
+  "manifest": [
+    {
+      "row": 9,
+      "taxon": "Arbutus andrachne L.",
+      "status": "applied_verified_local",
+      "sources": [
+        9973
+      ],
+      "reuse": [
+        775,
+        6062
+      ],
+      "relations": [
+        7187,
+        7188
+      ],
+      "journal": "APPARATI_A4_P05_L04_ARBUTUS_ANDRACHNE_JOURNAL_2026-12-01.json",
+      "checkpoint": "APPARATI_A4_P05_L04_ARBUTUS_ANDRACHNE_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 30,
+      "taxon": "Crataegus azarolus L.",
+      "status": "applied_verified_local",
+      "sources": [
+        9976,
+        9978
+      ],
+      "reuse": [
+        775,
+        6062
+      ],
+      "relations": [
+        7189,
+        7190,
+        7191
+      ],
+      "journal": "APPARATI_A4_P05_L04_CRATAEGUS_AZAROLUS_JOURNAL_2026-12-01.json",
+      "checkpoint": "APPARATI_A4_P05_L04_CRATAEGUS_AZAROLUS_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 48,
+      "taxon": "Lycium shawii Roem. & Schult.",
+      "status": "applied_verified_local",
+      "sources": [
+        9981,
+        9983
+      ],
+      "reuse": [
+        775,
+        6745
+      ],
+      "relations": [
+        7192,
+        7193,
+        7194
+      ],
+      "journal": "APPARATI_A4_P05_L04_LYCIUM_SHAWII_JOURNAL_2026-12-01.json",
+      "checkpoint": "APPARATI_A4_P05_L04_LYCIUM_SHAWII_CHIUSURA_2026-12-01.json"
+    }
+  ],
+  "checks": {
+    "exact_two_appends_557": true,
+    "exact_append_1990": true,
+    "meta_unchanged": true,
+    "original_relations": true,
+    "all_eight_relations": true,
+    "unique_relation_keys": true,
+    "all_five_sources_published": true,
+    "three_journals_applied": true,
+    "total_21": true,
+    "internal_crosslink": true
+  },
+  "records": [
+    {
+      "id": 557,
+      "plate": "575",
+      "modified_gmt": "2026-12-01 20:20:56",
+      "relations_before": 5,
+      "relations_after": 10
+    },
+    {
+      "id": 1990,
+      "plate": "1992",
+      "modified_gmt": "2026-12-01 20:27:05",
+      "relations_before": 8,
+      "relations_after": 11
+    }
+  ],
+  "sources": [
+    {
+      "id": 9973,
+      "status": "publish",
+      "title": "Kew POWO — Arbutus andrachne L.",
+      "doi": ""
+    },
+    {
+      "id": 9976,
+      "status": "publish",
+      "title": "Kew POWO — Crataegus azarolus L.",
+      "doi": ""
+    },
+    {
+      "id": 9978,
+      "status": "publish",
+      "title": "Kew POWO — Crataegus azarolus var. aronia L.",
+      "doi": ""
+    },
+    {
+      "id": 9981,
+      "status": "publish",
+      "title": "Kew POWO — Lycium shawii Roem. &#038; Schult.",
+      "doi": ""
+    },
+    {
+      "id": 9983,
+      "status": "publish",
+      "title": "Phytosociological survey of the desert vegetation of Sinai, Egypt",
+      "doi": "10.1111/avsc.12627"
+    }
+  ],
+  "relations": [
+    {
+      "id": "7187",
+      "source_id": "9973",
+      "object_type": "pdb_plant",
+      "object_id": "557",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Taxon 326280-2; general information",
+      "claim_summary": "Nome accettato, famiglia e areale nativo del corbezzolo orientale; distinta dalle Pistacia.",
+      "checked_at": "2026-12-01 21:14:07"
+    },
+    {
+      "id": "7188",
+      "source_id": "6062",
+      "object_type": "pdb_plant",
+      "object_id": "557",
+      "page_start": "",
+      "page_end": "",
+      "locator": "p.43, Geographical settings",
+      "claim_summary": "Regional contemporary forest/maquis context including A. andrachne and P. palaestina; not direct archaeological or biblical evidence.",
+      "checked_at": "2026-12-01 21:14:09"
+    },
+    {
+      "id": "7189",
+      "source_id": "9976",
+      "object_type": "pdb_plant",
+      "object_id": "557",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Taxon 324722-2",
+      "claim_summary": "Nome accettato, famiglia, areale e varietà accettate.",
+      "checked_at": "2026-12-01 21:20:58"
+    },
+    {
+      "id": "7190",
+      "source_id": "9978",
+      "object_type": "pdb_plant",
+      "object_id": "557",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Taxon 50970769-1; sinonimo C. aronia (L.) Bosc",
+      "claim_summary": "Varietà accettata e sinonimia omotipica C. aronia (L.) Bosc, non rideterminazione dei reperti.",
+      "checked_at": "2026-12-01 21:21:00"
+    },
+    {
+      "id": "7191",
+      "source_id": "6062",
+      "object_type": "pdb_plant",
+      "object_id": "557",
+      "page_start": "",
+      "page_end": "",
+      "locator": "p.43, Geographical settings; p.50, tabella 1, Crataegus aronia",
+      "claim_summary": "Contesto floristico regionale e 24 campioni di carbone attribuiti a C. aronia (2,1%), distinta dalla relazione 7188; nessuna identificazione biblica.",
+      "checked_at": "2026-12-01 21:21:01"
+    },
+    {
+      "id": "7192",
+      "source_id": "9981",
+      "object_type": "pdb_plant",
+      "object_id": "1990",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Taxon 816629-1; General information, Flora of Tropical East Africa and Flora of Somalia",
+      "claim_summary": "Nome accettato, areale, confronto del calice e riserva sulla delimitazione con L. europaeum.",
+      "checked_at": "2026-12-01 21:27:07"
+    },
+    {
+      "id": "7193",
+      "source_id": "9983",
+      "object_type": "pdb_plant",
+      "object_id": "1990",
+      "page_start": "",
+      "page_end": "",
+      "locator": "§3.2.3, M2G14 (Lycium shawii group)",
+      "claim_summary": "Gruppo M2G14: 19 rilievi, dominanza L. shawii su pianure ghiaiose e wadis, soprattutto Sinai meridionale.",
+      "checked_at": "2026-12-01 21:27:09"
+    },
+    {
+      "id": "7194",
+      "source_id": "6745",
+      "object_type": "pdb_plant",
+      "object_id": "1990",
+      "page_start": "",
+      "page_end": "",
+      "locator": "p.304 (PDF p.50), Lycium shawii",
+      "claim_summary": "Checklist storica del Sinai: pendii pietrosi e rocciosi e wadis; testo indicizzato, facsimile non verificato.",
+      "checked_at": "2026-12-01 21:27:11"
+    }
+  ],
+  "counts": {
+    "lot_completed": 3,
+    "new_sources": 5,
+    "new_relations": 8,
+    "new_internal_crosslinks": 1,
+    "new_monographs": 0,
+    "new_identifications": 0,
+    "new_images": 0,
+    "cumulative_p05": {
+      "applied": 17,
+      "pending": 5,
+      "new_sources": 43,
+      "structured_relations": 34,
+      "inline_links": 30,
+      "internal_crosslinks": 3,
+      "distinct_updated_records": 7
+    }
+  },
+  "reserves": "All earlier reserves retained; Grilli facsimile, protologues, charcoal material and Benzaquen table facsimile not collated; Arbutus publication chronology 1759/1762 unresolved; Danin 1985 PDF 403; #9600 preexisting plate warnings recorded, no image modification. WPVibe 111/100, fresh SQL/backup unavailable, last documented backup ed0018288f42, restore not tested. Local audit not anonymous HTTP. A3 closed; A5–A8 not started.",
+  "next": "A4-P05-L05 row22 Cinnamomum camphora"
+}
