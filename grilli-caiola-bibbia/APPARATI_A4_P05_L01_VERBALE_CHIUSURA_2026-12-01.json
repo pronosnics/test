@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L01",
+  "status": "administratively_closed_with_reserves",
+  "evidence": [
+    {
+      "path": "APPARATI_A4_P05_L01_RICONCILIAZIONE_MANIFEST_2026-12-01.json",
+      "blob": "71ce280c9b760ae4950a148b88a22dd7d0df09d7"
+    },
+    {
+      "path": "APPARATI_A4_P05_L01_RICONCILIAZIONE_LIVE_01_2026-12-01.json",
+      "blob": "b426a7d7461aa065ae6b7e5a7a4d1342534faddf"
+    },
+    {
+      "path": "APPARATI_A4_P05_L01_RICONCILIAZIONE_LIVE_02_2026-12-01.json",
+      "blob": "e84515dee260031d15b14b3e5f410520d58200da"
+    }
+  ],
+  "manifest": [
+    {
+      "name": "MENTHA_PULEGIUM",
+      "row": 52,
+      "status": "applied_verified_local",
+      "sources": [
+        9882,
+        9883,
+        9884
+      ],
+      "reuse": [
+        775,
+        7197,
+        6730
+      ],
+      "relations": [
+        7161,
+        7162,
+        7163,
+        7164,
+        7165
+      ],
+      "inline_links": 0,
+      "internal_crosslinks": [],
+      "closure": "APPARATI_A4_P05_L01_MENTHA_PULEGIUM_CHIUSURA_2026-12-01.json",
+      "closure_blob": "3927fc3e7dd8e0af8144aef092c6f2c816acd3f9",
+      "journal": "APPARATI_A4_P05_L01_MENTHA_PULEGIUM_JOURNAL_2026-12-01.json",
+      "journal_blob": "e461638edfce78b00febb7a4fcfc16c68ac46f7a",
+      "journal_status": "applied_verified_local",
+      "reserves": "All previous preserved; Anderson and Bakerink full texts not retrieved; Grilli Caiola p101 original locator discrepancy remains; physical backup not verified; no images or new identification."
+    },
+    {
+      "name": "PHAGNALON_RUPESTRE",
+      "row": 68,
+      "status": "applied_verified_wordpress",
+      "sources": [
+        9890,
+        9892
+      ],
+      "reuse": [
+        775
+      ],
+      "relations": [],
+      "inline_links": 3,
+      "internal_crosslinks": [],
+      "closure": "APPARATI_A4_P05_L01_PHAGNALON_RUPESTRE_CHIUSURA_2026-12-01.json",
+      "closure_blob": "49f610b7830e3d6db925434eafc0cc6f3e380e7a",
+      "journal": "APPARATI_A4_P05_L01_PHAGNALON_RUPESTRE_JOURNAL_2026-12-01.json",
+      "journal_blob": "0b87e3e22a7ea185ee04abebbc31939a1151a41e",
+      "journal_status": "applied_verified_wordpress",
+      "reserves": "All previous retained. Friedman abstract indexed plus publisher and university, not full text/voucher; Grilli Caiola p84 original facsimile not newly collated. No new image, no new monograph/identification, structured page links not verified."
+    },
+    {
+      "name": "TEUCRIUM_POLIUM",
+      "row": 98,
+      "status": "applied_verified_wordpress",
+      "sources": [
+        9895,
+        9897,
+        9899,
+        9901,
+        9903,
+        9905
+      ],
+      "reuse": [
+        775,
+        9892
+      ],
+      "relations": [],
+      "inline_links": 8,
+      "internal_crosslinks": [],
+      "closure": "APPARATI_A4_P05_L01_TEUCRIUM_POLIUM_CHIUSURA_2026-12-01.json",
+      "closure_blob": "25358e395d5406d21b27c8ad6b8cee68ac49bc57",
+      "journal": "APPARATI_A4_P05_L01_TEUCRIUM_POLIUM_JOURNAL_2026-12-01.json",
+      "journal_blob": "d503674eb86ee61754e584d0d573df270632e264",
+      "journal_status": "applied_verified_wordpress",
+      "reserves": "All previous retained. Grilli Caiola p84 facsimile and p50 index discrepancy, Savvidou full text and actual clinical sample authentication not verified. Dag author spelling as indexed; supplementary full texts not verified. No image, new monograph/identification, structured page links or HTTP anonymous verification."
+    },
+    {
+      "name": "MATRICARIA_AUREA",
+      "row": 51,
+      "status": "applied_verified_wordpress",
+      "sources": [
+        9908
+      ],
+      "reuse": [
+        775,
+        9899
+      ],
+      "relations": [],
+      "inline_links": 3,
+      "internal_crosslinks": [],
+      "closure": "APPARATI_A4_P05_L01_MATRICARIA_AUREA_CHIUSURA_2026-12-01.json",
+      "closure_blob": "0ade7f77f950e20881a7b312fbdc203904c72058",
+      "journal": "APPARATI_A4_P05_L01_MATRICARIA_AUREA_JOURNAL_2026-12-01.json",
+      "journal_blob": "e20d48775e2fa43b2ef4cd3b74e40dcc9093ee86",
+      "journal_status": "applied_verified_wordpress",
+      "reserves": "All preceding maintained, Grilli Caiola p84 facsimile, protologues, original table facsimile and physical voucher not collated, backup restore untested; no new images/monographs/identifications, no anonymous HTTP verification."
+    },
+    {
+      "name": "PARONYCHIA_ARGENTEA",
+      "row": 66,
+      "status": "applied_verified_wordpress",
+      "sources": [
+        9911,
+        9913,
+        9915
+      ],
+      "reuse": [
+        775,
+        9899
+      ],
+      "relations": [],
+      "inline_links": 5,
+      "internal_crosslinks": [],
+      "closure": "APPARATI_A4_P05_L01_PARONYCHIA_ARGENTEA_CHIUSURA_2026-12-01.json",
+      "closure_blob": "30536dda1f112ce53210f0c21e2356bf85806654",
+      "journal": "APPARATI_A4_P05_L01_PARONYCHIA_ARGENTEA_JOURNAL_2026-12-01.json",
+      "journal_blob": "3d771f1cc4747b9fe66034097504a29f8981ea53",
+      "journal_status": "applied_verified_wordpress",
+      "reserves": "All preceding maintained, Grilli Caiola p84 and protologue facsimile, physical vouchers and original study facsimiles not inspected; Hannache material authentication not independently verified. Backup physical integrity/restore untested. No new images/monographs/identifications, no anonymous HTTP verification."
+    },
+    {
+      "name": "PETROSELINUM_CRISPUM",
+      "row": 67,
+      "status": "applied_verified_wordpress",
+      "sources": [
+        9918,
+        9920,
+        9922,
+        9924
+      ],
+      "reuse": [
+        775,
+        9899
+      ],
+      "relations": [],
+      "inline_links": 6,
+      "internal_crosslinks": [
+        1358
+      ],
+      "closure": "APPARATI_A4_P05_L01_PETROSELINUM_CRISPUM_CHIUSURA_2026-12-01.json",
+      "closure_blob": "d3c55a54ef0fa57c676511f77aa87696c57e0b2e",
+      "journal": "APPARATI_A4_P05_L01_PETROSELINUM_CRISPUM_JOURNAL_2026-12-01.json",
+      "journal_blob": "33980a37d78742f9befaf8298fe2dc7502da44c1",
+      "journal_status": "applied_verified_wordpress",
+      "reserves": "All preceding maintained, protologues, original facsimiles and physical vouchers not collated, primary historical reproductive toxicity sources not independently collated, current consolidated Australian rules not fully checked. Backup physical integrity/restore untested. No new images/monographs/identifications, no anonymous HTTP verification."
+    },
+    {
+      "name": "SALVIA_FRUTICOSA",
+      "row": 86,
+      "status": "applied_verified_wordpress",
+      "sources": [
+        9927,
+        9929,
+        9931
+      ],
+      "reuse": [
+        775,
+        9899
+      ],
+      "relations": [],
+      "inline_links": 5,
+      "internal_crosslinks": [],
+      "closure": "APPARATI_A4_P05_L01_SALVIA_FRUTICOSA_CHIUSURA_2026-12-01.json",
+      "closure_blob": "65dec3129a5f866a71b715c4f7a84759f4b6fb43",
+      "journal": "APPARATI_A4_P05_L01_SALVIA_FRUTICOSA_JOURNAL_2026-12-01.json",
+      "journal_blob": "276f9e721cf4beeb858e7182f645fc1f2fa0c04a",
+      "journal_status": "applied_verified_wordpress",
+      "reserves": "All preceding maintained, protologues, original facsimiles and physical vouchers not collated, Elbetieha full text unavailable, separate public statement 429. Fresh backup/SQL blocked, backup physical integrity/restore untested. No new images/monographs/identifications, no anonymous HTTP verification."
+    }
+  ],
+  "counts": {
+    "completed": 7,
+    "total": 22,
+    "pending": 15,
+    "new_sources": 22,
+    "structured_relations": 5,
+    "inline_bibliographic_links": 30,
+    "internal_crosslinks": 1,
+    "distinct_updated_records": 3,
+    "new_monographs": 0,
+    "new_identifications": 0,
+    "new_images": 0
+  },
+  "checks": {
+    "all_22_publish": true,
+    "unique_source_ids": true,
+    "all_19_hub_source_links": true,
+    "all_5_relations_live": true,
+    "hub_sections": 6,
+    "hub_links_total": 31,
+    "all_7_journal_closure_status_match": true,
+    "hub_image": 8793,
+    "mentha_plate": 2008
+  },
+  "reserves": "All individual reserves preserved. WPVibe limit prevented fresh SQL/backup on final integration; prior same-day backup ed0018288f42 and verified full prewrite snapshot used. Physical archive and restore untested; native DOI scan 5 pre-existing groups unchanged. Authenticated content reads, not anonymous HTTP. No A3 reopening, A5–A8 not started.",
+  "next": "A4-P05-L02 row 16 Centaurea solstitialis"
+}
