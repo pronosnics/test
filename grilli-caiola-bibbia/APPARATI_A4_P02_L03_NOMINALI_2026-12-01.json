@@ -1,0 +1,995 @@
+{
+  "phase": "A4-P02-L03",
+  "date": "2026-12-01",
+  "status": "32 nominal matches reconciled; 18 new direct source links proposed",
+  "documents": [
+    {
+      "name": "APPARATI_A4_P02_L03_RISCONTRI_A_2026-12-01.json",
+      "sha": "eccac2aca3dc2c39df05c68070696f7696cc55d1"
+    },
+    {
+      "name": "APPARATI_A4_P02_L03_RISCONTRI_B_2026-12-01.json",
+      "sha": "57811c2ea00e4bfcbc6437f0bb36c63297864047"
+    },
+    {
+      "name": "APPARATI_A4_P02_L03_RISCONTRI_C_2026-12-01.json",
+      "sha": "3b953af3ed571002ee2bfe04e5944b2c5e8df31a"
+    },
+    {
+      "name": "APPARATI_A4_P02_L03_INVENTARIO_LIVE_2026-12-01.json",
+      "sha": "7eb63ce1963ef6f82d49ece8cbab3e60ba515254"
+    }
+  ],
+  "rows": [
+    {
+      "row": 7,
+      "id": 737,
+      "name": "Aloe succotrina Lam.",
+      "pages": "10, 155, 158",
+      "total": 8,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "738",
+          "locator": "Kew POWO Aloe succotrina Weston"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Table author Lam. differs from accepted Weston; p158 explicitly treats historic ambiguity, separate from Aloe vera. POWO https://powo.science.kew.org/taxon/60462554-2",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 10,
+      "id": 4799,
+      "name": "Armoracia rusticana G.Gaertn., B.Mey. & Scherb.",
+      "pages": "72",
+      "total": 11,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "4783",
+          "locator": "Kew POWO taxon 278747-1"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 12,
+      "id": 5662,
+      "name": "Boswellia papyrifera (Delile) Hochst.",
+      "pages": "123",
+      "total": 9,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "5658",
+          "locator": "Kew POWO 2026, IPNI 127060-1; Gillett, Flora of Tropical East Africa Burseraceae (1991)"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Table authority (Delile) Hochst. differs from accepted (Caill.) Hochst.; context p123 same incense producer, exact historical author combination not independently resolved. POWO https://powo.science.kew.org/taxon/127060-1",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 13,
+      "id": 5669,
+      "name": "Boswellia serrata Roxb",
+      "pages": "123",
+      "total": 9,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "5666",
+          "locator": "Kew POWO IPNI127067-1: Boswellia serrata Roxb. accepted, 1807, area India / Assam / Himalaya occidentale, otto sinonimi"
+        },
+        {
+          "source_id": "762",
+          "locator": "Kew POWO, Boswellia thurifera Roxb. sinonimo di Boswellia serrata Roxb."
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 14,
+      "id": 874,
+      "name": "Calotropis procera R.Br.",
+      "pages": "112",
+      "total": 15,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "876",
+          "locator": "Kew POWO taxon urn:1004515-2"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Table R.Br. differs from accepted (Aiton) W.T.Aiton; context p112. POWO https://powo.science.kew.org/taxon/1004515-2",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 18,
+      "id": 973,
+      "name": "Cephalaria syriaca (L.)Schrader ex Roemer et Schultes",
+      "pages": "63",
+      "total": 6,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "974",
+          "locator": "Kew POWO urn319190-1"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Accepted author (L.) Roem. & Schult.; historical Schrader ex form not independently validated. POWO https://powo.science.kew.org/taxon/319190-1",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 20,
+      "id": 1084,
+      "name": "Cichorium intybus L.",
+      "pages": "72, 76, 192",
+      "total": 16,
+      "book": [
+        {
+          "id": "4872",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "1084",
+          "page_start": "",
+          "page_end": "",
+          "locator": "pp.72,76,190,193",
+          "claim_summary": "Trattamento storico del complesso delle cicorie e delle erbe amare.",
+          "checked_at": "2026-11-25 21:19:27"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "1085",
+          "locator": "Kew POWO Cichorium intybus"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 21,
+      "id": 6551,
+      "name": "Cichorium pumilum Jacq",
+      "pages": "72, 76, 192",
+      "total": 17,
+      "book": [
+        {
+          "id": "4859",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "6551",
+          "page_start": "76",
+          "page_end": "76",
+          "locator": "Cap. 5 pp.72,76; tabella nomi p.190 e nota p.193",
+          "claim_summary": "Trattamento storico della cicoria nana, descrizione, merorim.",
+          "checked_at": "2026-11-25 21:18:55"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "1059",
+          "locator": "Kew POWO 194540-1; Flora of Iraq 6 via POWO"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 26,
+      "id": 1198,
+      "name": "Cistus salviifolius L.",
+      "pages": "161",
+      "total": 23,
+      "book": [
+        {
+          "id": "5414",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "1198",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.161",
+          "claim_summary": "Cisto bianco come alternativa nel confronto iconografico, non identificazione biblica diretta.",
+          "checked_at": "2026-11-26 14:29:44"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "1199",
+          "locator": "Kew POWO Cistus salviifolius L."
+        },
+        {
+          "source_id": "1168",
+          "locator": "Kew C. creticus distinzione"
+        },
+        {
+          "source_id": "1169",
+          "locator": "Kew POWO, sinonimia di Cistus villosus L."
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 36,
+      "id": 1745,
+      "name": "Eruca sativa Mill.",
+      "pages": "72",
+      "total": 14,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "5263",
+          "locator": "Kew POWO Eruca sativa"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 40,
+      "id": 1855,
+      "name": "Hyacinthus orientalis L.",
+      "pages": "77",
+      "total": 10,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "1861",
+          "locator": "Confronto Moldenke pp114–116, Duke p210, Tristram pp463–464, Kew, Oxford"
+        },
+        {
+          "source_id": "5224",
+          "locator": "Kew POWO Hyacinthus orientalis"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 43,
+      "id": 1910,
+      "name": "Juncus maritimus Lam.",
+      "pages": "138",
+      "total": 8,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "135",
+          "locator": "Moldenke 1952, Plants of the Bible, voci 115–119, Juncus maritimus e 4 taxa alternativi"
+        },
+        {
+          "source_id": "5198",
+          "locator": "Kew POWO Juncus maritimus e J. rigidus"
+        },
+        {
+          "source_id": "6896",
+          "locator": "p. 152, sez. B.5a; indice p. 160"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 50,
+      "id": 5696,
+      "name": "Mandragora officinarum L.",
+      "pages": "50, 78",
+      "total": 17,
+      "book": [
+        {
+          "id": "4923",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "5696",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.78",
+          "claim_summary": "Descrizione della mandragora autunnale e interpretazione di Genesi.",
+          "checked_at": "2026-11-25 21:58:37"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "5697",
+          "locator": "Kew POWO, specie 816733-1 e 816721-1"
+        },
+        {
+          "source_id": "5703",
+          "locator": "Duke (2008), pp. 269–273, voce Mandrake"
+        },
+        {
+          "source_id": "5714",
+          "locator": "Moldenke e Moldenke (1952), voce 132, pp.137–139; lettura integrale della trascrizione testuale digitalizzata"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Existing source #775 relation p78 describes autumn mandrake; taxon-specific caveat remains; no inference of synonymy with M. autumnalis.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 55,
+      "id": 2063,
+      "name": "Nigella sativa L.",
+      "pages": "83, 96, 191",
+      "total": 14,
+      "book": [
+        {
+          "id": "5359",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "2063",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p. 96",
+          "claim_summary": "Confronto botanico, agricolo e storico di cumino e nigella.",
+          "checked_at": "2026-11-26 13:51:15"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "2070",
+          "locator": "Kew POWO, Nigella sativa L., verifica tassonomica 20/11/2026"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 58,
+      "id": 2114,
+      "name": "Nymphaea alba L.",
+      "pages": "144",
+      "total": 11,
+      "book": [
+        {
+          "id": "6147",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "2114",
+          "page_start": "144",
+          "page_end": "144",
+          "locator": "Cap. 8, p. 144, fig. 93 (PDF 146)",
+          "claim_summary": "N. alba e Nuphar lutea sono i confronti levantini. La fotografia non reca determinazione a specie.",
+          "checked_at": "2026-11-27 17:03:55"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "2117",
+          "locator": "Kew POWO, Nymphaea alba L., consultazione 21/11/2026"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 60,
+      "id": 2134,
+      "name": "Nymphaea lotus L.",
+      "pages": "144",
+      "total": 8,
+      "book": [
+        {
+          "id": "6145",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "2134",
+          "page_start": "144",
+          "page_end": "144",
+          "locator": "Cap. 8, p. 144, fig. 93 (PDF 146)",
+          "claim_summary": "La monografia collettiva distingue N. lotus, ninfea bianca egiziana, da altre ninfee. La figura 93 è identificata solo a genere.",
+          "checked_at": "2026-11-27 17:03:51"
+        }
+      ],
+      "authority": [],
+      "disposition": "existing published plant; no duplicate",
+      "note": "POWO independently checked https://powo.science.kew.org/taxon/605604-1; no Kew locator recognized by heuristic in existing relations, not proof source absent",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 62,
+      "id": 2140,
+      "name": "Origanum syriacum L.",
+      "pages": "99",
+      "total": 18,
+      "book": [
+        {
+          "id": "5389",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "2140",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.99, fig.54",
+          "claim_summary": "Descrizione e confronto critico di morfologia, lessico, rito e testimonianze etnobotaniche.",
+          "checked_at": "2026-11-26 14:22:02"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "2150",
+          "locator": "Kew POWO Origanum syriacum L. (453375-1); subsp. syriacum (77169861-1); maru Sm. (453309-1)"
+        },
+        {
+          "source_id": "6896",
+          "locator": "p. 155, sez. D.7"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 63,
+      "id": 2159,
+      "name": "Paliurus spina-christi Mill.",
+      "pages": "166",
+      "total": 13,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "2162",
+          "locator": "https://powo.science.kew.org/taxon/717707-1"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 64,
+      "id": 2187,
+      "name": "Pancratium maritimum L.",
+      "pages": "24, 191",
+      "total": 9,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "2189",
+          "locator": "Kew POWO https://powo.science.kew.org/taxon/66466-1, consultato 2026-11-21"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 70,
+      "id": 557,
+      "name": "Pistacia terebinthus L.",
+      "pages": "128",
+      "total": 5,
+      "book": [
+        {
+          "id": "6896",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "557",
+          "page_start": "135",
+          "page_end": "135",
+          "locator": "Cap.7, p.135 (PDF137); contesto p.112 (PDF114); Tab.6 p.182",
+          "claim_summary": "Pistacia palaestina è il terebinto palestinese distinto nel volume da P. atlantica; POWO lo colloca nella sinonimia di P. terebinthus. Il contesto non dimostra l'identità di singoli alberi biblici.",
+          "checked_at": "2026-12-01 11:25:36"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "558",
+          "locator": "Kew POWO Pistacia terebinthus L."
+        },
+        {
+          "source_id": "775",
+          "locator": "Cap.7, p.135 (PDF137); contesto p.112 (PDF114); Tab.6 p.182"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Existing new link #6896 covers P. palaestina context pp112/135. Table p128 not confirmed in targeted reading; preserve locator reserve rather than claim p128 supports the record.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 72,
+      "id": 2402,
+      "name": "Populus euphratica Oliv.",
+      "pages": "45, 138",
+      "total": 15,
+      "book": [
+        {
+          "id": "4534",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "2402",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.45",
+          "claim_summary": "Distribuzione ripariale, eterofillia e interpretazione del Salmo 137.",
+          "checked_at": "2026-11-25 13:24:57"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "2404",
+          "locator": "Kew POWO urn:lsid:ipni.org:names:776672-1, accepted Olivier, 1807, syn/distribution"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 82,
+      "id": 2743,
+      "name": "Rumex acetosella L.",
+      "pages": "72",
+      "total": 11,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "2738",
+          "locator": "Kew POWO Rumex acetosella L., taxon 224391-2, 22 novembre 2026"
+        },
+        {
+          "source_id": "2739",
+          "locator": "Kew POWO R. acetosella subsp. multifidus, taxon 77251690-1"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 83,
+      "id": 2976,
+      "name": "Salix acmophylla Boiss.",
+      "pages": "45, 138",
+      "total": 23,
+      "book": [
+        {
+          "id": "4533",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "2976",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.45",
+          "claim_summary": "Salice orientale trattato in confronto con salice bianco e pioppo.",
+          "checked_at": "2026-11-25 13:24:56"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "2952",
+          "locator": "Kew POWO 2026 Salix acmophylla Boiss. IPNI 776943-1"
+        },
+        {
+          "source_id": "3001",
+          "locator": "Kew POWO 2026 Salix × fragilis L., hybrid Salix alba × Salix euxina"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 84,
+      "id": 3028,
+      "name": "Salix babylonica L.",
+      "pages": "45",
+      "total": 21,
+      "book": [
+        {
+          "id": "4535",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "3028",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.45",
+          "claim_summary": "Ipotesi tradizionale sul salice piangente, distinta dall’areale originario.",
+          "checked_at": "2026-11-25 13:24:59"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "3021",
+          "locator": "Kew POWO Salix babylonica 2026"
+        },
+        {
+          "source_id": "3027",
+          "locator": "Kew Weeping Willow 2026 species history"
+        },
+        {
+          "source_id": "2999",
+          "locator": "Kew POWO 2026 S alba"
+        },
+        {
+          "source_id": "2952",
+          "locator": "Kew POWO 2026 S acmophylla"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 88,
+      "id": 3179,
+      "name": "Salvia judaica Boiss.",
+      "pages": "156, 164",
+      "total": 14,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "3169",
+          "locator": "Kew POWO 2026 S judaica Boiss accepted native range"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 89,
+      "id": 3212,
+      "name": "Santalum album L.",
+      "pages": "132",
+      "total": 20,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "3198",
+          "locator": "Kew POWO 2026 accepted Santalum album L Sp Pl p349 and native range"
+        },
+        {
+          "source_id": "3199",
+          "locator": "Kew Flora Tropical East Africa 2005 description S album"
+        },
+        {
+          "source_id": "2444",
+          "locator": "Kew Pterocarpus santalinus modern accepted Fabaceae"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 91,
+      "id": 2104,
+      "name": "Scolymus maculatus L.",
+      "pages": "150, 151",
+      "total": 8,
+      "book": [],
+      "authority": [],
+      "disposition": "existing published plant; no duplicate",
+      "note": "POWO independently checked https://powo.science.kew.org/taxon/243011-1; no Kew locator recognized by heuristic in existing relations, not proof source absent",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 92,
+      "id": 3670,
+      "name": "Styrax officinalis L.",
+      "pages": "138, 192",
+      "total": 14,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "3673",
+          "locator": "Kew POWO 2026: nome accettato, sinonimi e areale"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 96,
+      "id": 3856,
+      "name": "Tamarix tetragyna Ehrenb",
+      "pages": "50, 134",
+      "total": 16,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "3859",
+          "locator": "Kew POWO 2026, Tamarix tetragyna Linnaea 2:257, accettata e cinque sinonimi"
+        },
+        {
+          "source_id": "3865",
+          "locator": "Kew POWO: Tamarix meyeri distinta da vecchie varietà tetragyna meyeri"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 99,
+      "id": 3940,
+      "name": "Thymelaea hirsuta (L.)Endl.",
+      "pages": "112",
+      "total": 10,
+      "book": [],
+      "authority": [
+        {
+          "source_id": "5064",
+          "locator": "Kew POWO, Thymelaea hirsuta"
+        },
+        {
+          "source_id": "5065",
+          "locator": "Kew Species Profiles, Thymelaea hirsuta"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "propose specific #775 link from actual contextual page"
+    },
+    {
+      "row": 104,
+      "id": 3957,
+      "name": "Tulipa montana Lindl.",
+      "pages": "82",
+      "total": 9,
+      "book": [
+        {
+          "id": "4989",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "3957",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.82",
+          "claim_summary": "Confronto tassonomico, storico o filologico dei tulipani secondo la fonte.",
+          "checked_at": "2026-11-25 23:19:04"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "4040",
+          "locator": "Kew POWO Tulipa montana Lindl.: areale Iran e Turkmenistan"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    },
+    {
+      "row": 110,
+      "id": 4000,
+      "name": "Urtica urens L.",
+      "pages": "71, 80",
+      "total": 21,
+      "book": [
+        {
+          "id": "4961",
+          "source_id": "775",
+          "object_type": "pdb_plant",
+          "object_id": "4000",
+          "page_start": "",
+          "page_end": "",
+          "locator": "p.80",
+          "claim_summary": "Morfologia, habitat, Isaia 55:13 e testimonianze storiche.",
+          "checked_at": "2026-11-25 22:37:45"
+        }
+      ],
+      "authority": [
+        {
+          "source_id": "4005",
+          "locator": "Kew POWO, Urtica urens nome accettato, sinonimo U. minor e areale nativo"
+        }
+      ],
+      "disposition": "existing published plant; no duplicate",
+      "note": "Species-level binomial and prior bibliographic record reconciled; not new exhaustive authority or scientific review.",
+      "source_action": "preserve existing source relation; not all table locators newly collated"
+    }
+  ],
+  "proposed_links": [
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 737,
+      "page_start": "158",
+      "page_end": "158",
+      "locator": "p.158 (PDF160), contesto p.10 (PDF12); Tab.6 p.182",
+      "claim_summary": "Il volume discute Aloe succotrina in rapporto ad A. vera, all'origine geografica e all'aloe funerario; la specie del Capo è distinta nel trattamento POWO. Le attribuzioni sindoniche e bibliche restano ipotesi, non conferme botaniche."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 4799,
+      "page_start": "72",
+      "page_end": "72",
+      "locator": "p.72 (PDF74); Tab.6 p.182",
+      "claim_summary": "Il rafano è discusso nel contesto delle erbe amare pasquali e della successiva tradizione della diaspora; non è una determinazione specifica delle erbe di Esodo 12:8."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 5662,
+      "page_start": "123",
+      "page_end": "123",
+      "locator": "p.123 (PDF125); Tab.6 p.182",
+      "claim_summary": "B. papyrifera è elencata tra le specie produttrici di incenso; il possibile contesto etiopico è una proposta storica e non dimostra l'identità delle resine bibliche. Autore accettato secondo POWO: (Caill.) Hochst."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 5669,
+      "page_start": "123",
+      "page_end": "123",
+      "locator": "p.123 (PDF125); Tab.6 p.182",
+      "claim_summary": "B. serrata è compresa fra le specie produttrici di incenso nel confronto commerciale; non prova l'uso di questa specie indiana nei singoli contesti biblici."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 874,
+      "page_start": "112",
+      "page_end": "112",
+      "locator": "p.112 (PDF114); Tab.6 p.182",
+      "claim_summary": "Calotropis procera è citata come mela di Sodoma nella vegetazione di ambienti caldo-aridi; l'appellativo tradizionale non è un'identificazione specifica nei testi biblici."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 973,
+      "page_start": "63",
+      "page_end": "63",
+      "locator": "p.63 (PDF65); Tab.6 p.182",
+      "claim_summary": "Cephalaria syriaca è discussa come alternativa alla zizzania, in confronto con il loglio e con testimonianze archeobotaniche; ipotesi non identificazione certa."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 1745,
+      "page_start": "72",
+      "page_end": "72",
+      "locator": "p.72 (PDF74); Tab.6 p.182",
+      "claim_summary": "Eruca sativa è inclusa fra le possibili erbe aggiunte alla mistura di erbe amare; non dimostra una specie precisa per i passi biblici."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 1855,
+      "page_start": "77",
+      "page_end": "77",
+      "locator": "p.77 (PDF79); Tab.6 p.182",
+      "claim_summary": "Hyacinthus orientalis è riferito fra le interpretazioni alternative del giglio delle valli, nel confronto con Lilium e altre bulbose."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 1910,
+      "page_start": "138",
+      "page_end": "138",
+      "locator": "p.138 (PDF140); Tab.6 p.182",
+      "claim_summary": "Juncus maritimus è una delle ipotesi per la vegetazione del mare di giunchi, accanto a papiri, canne e tife; non prova la località o specie dell'episodio."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 2159,
+      "page_start": "166",
+      "page_end": "166",
+      "locator": "p.166 (PDF168); Tab.6 p.182",
+      "claim_summary": "Il volume distingue Paliurus spina-christi da Ziziphus spina-christi mediante rami e frutti; respinge l'assimilazione automatica dei nomi."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 2187,
+      "page_start": "24",
+      "page_end": "24",
+      "locator": "p.24 (PDF26); Tab.6 p.182",
+      "claim_summary": "Pancratium maritimum è proposto tra le alternative interpretative del giglio in Osea 14:6, senza certezza specifica."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 2743,
+      "page_start": "72",
+      "page_end": "72",
+      "locator": "p.72 (PDF74); Tab.6 p.182",
+      "claim_summary": "Rumex acetosella è menzionato fra le erbe amare in un elenco comparativo; non prova una prescrizione biblica riferita alla specie."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 3179,
+      "page_start": "164",
+      "page_end": "164",
+      "locator": "p.164 (PDF166); Tab.6 p.182",
+      "claim_summary": "Salvia judaica è menzionata nel confronto morfologico con altre salvie e con la menorah; analogia interpretativa, non dimostrazione dell'origine del candelabro."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 3212,
+      "page_start": "132",
+      "page_end": "132",
+      "locator": "p.132 (PDF134); Tab.6 p.182",
+      "claim_summary": "Santalum album è descritto come sandalo bianco, distinto da Pterocarpus santalinus; il confronto non risolve l'identità del legno almug."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 2104,
+      "page_start": "150",
+      "page_end": "151",
+      "locator": "pp.150–151 (PDF152–153); Tab.6 p.182",
+      "claim_summary": "Scolymus maculatus è incluso fra i cardi dei margini desertici e nel contesto delle piante spinose; le attribuzioni bibliche e gli usi storici non sono evidenze cliniche."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 3670,
+      "page_start": "138",
+      "page_end": "138",
+      "locator": "p.138 (PDF140); Tab.6 p.182",
+      "claim_summary": "Styrax officinalis è menzionato nella descrizione della vegetazione della riserva di Banjas, in associazione con platani; dato ecologico non identificazione biblica certa."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 3856,
+      "page_start": "134",
+      "page_end": "134",
+      "locator": "p.134 (PDF136); Tab.6 p.182",
+      "claim_summary": "Tamarix tetragyna è elencata fra le tamerici regionali, separatamente da T. palaestina; non determina la specie dei riferimenti biblici alla tamerice o alla manna."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 3940,
+      "page_start": "112",
+      "page_end": "112",
+      "locator": "p.112 (PDF114); Tab.6 p.182",
+      "claim_summary": "Thymelaea hirsuta è citata nella vegetazione steppica e sabbiosa del litorale; riferimento ecologico non dimostrazione dell'identificazione biblica."
+    }
+  ],
+  "counts": {
+    "total": 32,
+    "existing_source_links": 14,
+    "missing_direct_source_links": 18
+  },
+  "limits": [
+    "32 live published records and 32 relation lists; existing authority locators reused where available, no wholesale new nomenclatural verification.",
+    "Original selected pages read in native text, not facsimile; prior-turn page 136/168/114/152 excerpts reused; table p128 for P. terebinthus not confirmed. All 32 table locators not newly read.",
+    "No new WP writes in L03; proposed links require approval and prewrite. No image work or reopening A3."
+  ]
+}
