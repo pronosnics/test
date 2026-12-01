@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L01",
+  "row": 98,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Teucrium polium L. sensu fontium",
+  "destination": {
+    "id": 8776,
+    "modified_gmt": "2026-12-01 17:45:48",
+    "section": "Etnobotanica regionale: specie di confronto, non attestazioni bibliche",
+    "coverage": "Phagnalon present, Teucrium absent. Existing structure and media untouched."
+  },
+  "taxonomy": {
+    "polium": "POWO 460631-1 accepted, Sp.Pl.566 (1753) nom. cons., native western Mediterranean Algeria, Corsica, France, Morocco, Spain, Tunisia; Palestine not listed.",
+    "capitatum": "POWO 460297-1 accepted, Sp.Pl.566 (1753), native Palestine and Sinai; T. polium subsp. capitatum synonym. GRIN uses broader concept including western Asia. Do not silently reidentify herb samples or transfer toxicity between species."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Teucrium polium L.",
+      "url": "https://powo.science.kew.org/taxon/460631-1",
+      "verification": "direct HTML taxonomy and distribution"
+    },
+    {
+      "title": "Kew POWO — Teucrium capitatum L.",
+      "url": "https://powo.science.kew.org/taxon/460297-1",
+      "verification": "direct HTML taxonomy and distribution; synonym indexed"
+    },
+    {
+      "title": "Ethnobotanical survey in the Palestinian area: a classification of the healing potential of medicinal plants",
+      "authors": "M. S. Ali-Shtayeh; Z. Yaniv; J. Mahajna",
+      "year": 2000,
+      "journal": "Journal of Ethnopharmacology 73(1–2):221–232",
+      "doi": "10.1016/S0378-8741(00)00316-0",
+      "pmid": 11025160,
+      "verification": "university author original abstract direct, publisher indexed, PubMed direct CAPTCHA, publisher 403; 102 informants, ~165 species, 63 cited by >=3; popular label not clinical effect."
+    },
+    {
+      "title": "Herb-induced hepatitis by Teucrium polium L.: report of two cases and review of the literature",
+      "authors": "S. Savvidou; J. Goulis; I. Giavazis; K. Patsiaoura; P. Hytiroglou; C. Arvanitakis",
+      "year": 2007,
+      "journal": "Eur J Gastroenterol Hepatol 19(6):507–511",
+      "doi": "10.1097/01.meg.0000252634.26538.eb",
+      "pmid": 17489062,
+      "verification": "direct abstract, two Greek women, marked aminotransferases after months, one jaundice, biopsy hepatitis, normalization after stopping; full text not read."
+    },
+    {
+      "title": "Postpartum hepatotoxicity due to herbal medicine Teucrium polium",
+      "authors": "Muhammed Dag; Zeynel Özturk; Musa Aydnl; Irfan Koruk; Abdurrahman Kadayfç (PubMed transcription; verify publisher spelling)",
+      "year": 2014,
+      "journal": "Ann Saudi Med 34(6):541–543",
+      "doi": "10.5144/0256-4947.2014.541",
+      "pmid": 25971830,
+      "verification": "direct abstract: three patients, jaundice, elevated liver enzymes, normalization after stopping/supportive care; 2014 issue not 2015 indexing; full text not collated."
+    },
+    {
+      "title": "LiverTox — Germander",
+      "authors": "NIDDK",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK548282/",
+      "verification": "indexed HTML summary and bibliography; direct access CAPTCHA. Main evidence for T. chamaedrys, separate reports T. polium and T. capitatum; do not transfer quantitative incidence or mechanism across taxa."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p84; table p182 erroneously also p50 per prior P03 text",
+      "note": "original facsimile not newly collated"
+    },
+    {
+      "id": 9892,
+      "locator": "abstract",
+      "note": "Friedman 1986 already published; traditional GI use, not efficacy"
+    }
+  ],
+  "additional_candidates": [
+    {
+      "pmid": 7650341,
+      "doi": "10.1016/0168-8278(95)80458-7",
+      "note": "1995 transplant case title indexed; direct PubMed CAPTCHA; full text not examined"
+    },
+    {
+      "pmid": 22295888,
+      "doi": "10.3109/15563650.2011.645487",
+      "note": "2012 pediatric letter metadata directly checked, no abstract available; no details inferred"
+    },
+    {
+      "pmid": 38694375,
+      "note": "2024 case indexed, multiple concomitant diagnoses and uncertain causal attribution; no full text"
+    }
+  ],
+  "proposed": {
+    "html": "<h3><em>Teucrium polium</em> L. nelle fonti etnobotaniche</h3><p>Le indagini di Friedman et al. (1986) e Ali-Shtayeh et al. (2000), richiamate nel contesto regionale da Grilli Caiola et al. (2013, p.84), documentano usi tradizionali, non efficacia clinica. Secondo POWO, T. polium in senso stretto è nativo del Mediterraneo occidentale, mentre T. capitatum è nativo anche della Palestina e del Sinai. I nomi usati nelle indagini storiche e nei casi clinici non possono essere automaticamente ricondotti a una specie moderna senza verificare campioni e circoscrizioni.</p><p><strong>Sicurezza.</strong> Savvidou et al. (2007) riportano due casi di epatite associata a preparati denominati T. polium, con alterazioni marcate degli enzimi epatici e regressione dopo sospensione; Dag et al. (2014) riportano tre casi con ittero in contesto peripartum. LiverTox documenta segnalazioni di danno epatico da diverse specie di Teucrium. I casi non consentono di stimare incidenza o dose sicura. Evitare l'uso medicinale orale autonomo, in particolare in gravidanza, allattamento e in età pediatrica. In caso di sintomi compatibili con danno epatico dopo assunzione, sospendere e richiedere valutazione medica. Nessuna attestazione biblica specifica emerge da queste fonti.</p>",
+    "counts": {
+      "new_sources": 6,
+      "reuse": 2,
+      "inline_links": 8,
+      "hub_update": 1,
+      "structured_relations": 0,
+      "new_monographs": 0,
+      "new_images": 0
+    }
+  },
+  "dedup": "Atlas search Teucrium only #9892 (Friedman), searches Savvidou/Germander/PMIDs no matches; SQL metadata verification prewrite still needed.",
+  "reserves": "All preceding maintained, plus taxonomic mismatch, clinical material authentication not established, primary full texts not yet collated, LiverTox direct CAPTCHA, source p50/p84 discrepancy not silently corrected; no WP write Teucrium before approval.",
+  "progress": {
+    "applied": 2,
+    "pending": 20
+  },
+  "next": "approval, verify metadata/full text where available, backup and SQL dedup, insert in hub, then Matricaria aurea. A3 closed A5–A8 not started."
+}
