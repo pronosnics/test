@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L02",
+  "row": 34,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Echinops L. (genus)",
+  "destination": {
+    "id": 6551,
+    "modified_gmt": "2026-12-01 19:11:46",
+    "url": "https://piantedellabibbia.altervista.org/piante/cichorium-pumilum-jacq-cicoria-nana-ed-erbe-amare-bibliche/",
+    "reason": "P03 row34 calls genus-level comparison in bitter herbs. #6551 and #1084 have no Echinops; #6551 already chosen for L02 contextual comparison. #3482/#2080 and #2094 already cover independent barqannim hypothesis. #9666 distinguishes genera; do not modify those or create autonomous taxon."
+  },
+  "taxonomy": {
+    "genus": "Echinops L., Sp. Pl. 814 (1753), Asteraceae; accepted, native distribution includes Palestine and Sinai; POWO 8731-1",
+    "historical": "Echinops viscosus DC., Prodr. 6:525 (1838), POWO 202726-1 synonym of E. spinosissimus subsp. spinosissimus (77180191-1). This current treatment concerns name used by Zohary, not the genus-level Grilli Caiola reference.",
+    "verification": "POWO genus, synonym and accepted subspecies direct HTML; no protologue or voucher examined."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Echinops L.",
+      "url": "https://powo.science.kew.org/taxon/8731-1",
+      "verification": "direct accepted genus, family, publication and native range"
+    },
+    {
+      "title": "Kew POWO — Echinops viscosus DC., sinonimia",
+      "url": "https://powo.science.kew.org/taxon/202726-1",
+      "verification": "direct synonym record and link to accepted subspecies 77180191-1"
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p.72",
+      "note": "P03 original assessment row34, genus-level list of thistles in Passover context; facsimile not freshly collated; relation #4859 already covers p72, no duplicate"
+    },
+    {
+      "id": 1554,
+      "locator": "p.158 (PDF159)",
+      "note": "Zohary Plants of the Bible (1982), text retrieved original indexed PDF pp158–159, screenshot failed due file size 29.6 MB; three candidates and explicit uncertainty, separate from merorim. Existing #6551 relation #4862 p100 distinct; new locator justified."
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Confronto fra cardi: il genere <em>Echinops</em></h2><p>Grilli Caiola et al. (2013, p.72) includono <em>Echinops</em> fra i generi di cardi richiamati nel contesto delle erbe amare pasquali, senza precisare la specie. Kew POWO riconosce <em>Echinops</em> L. come genere delle Asteraceae, presente anche nella flora palestinese e del Sinai. Distinto è il riferimento di Zohary (1982, p.158), che propone <em>Echinops viscosus</em> DC., insieme a <em>Notobasis syriaca</em> e <em>Silybum marianum</em>, fra i possibili referenti dei <em>barqannim</em> di Giudici 8:7,16, dichiarando l'assenza di prove concrete. POWO tratta il nome <em>E. viscosus</em> DC. come sinonimo di <em>E. spinosissimus</em> subsp. <em>spinosissimus</em>. La proposta relativa a Gedeone non identifica la specie richiamata nel contesto pasquale, non dimostra l'identità dei <em>merorim</em> e non costituisce un consiglio alimentare.</p>",
+    "counts": {
+      "new_sources": 2,
+      "reuse": 2,
+      "new_structured_relations": 3,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO genus",
+        "object": 6551,
+        "locator": "Taxon 8731-1"
+      },
+      {
+        "source": "POWO synonym",
+        "object": 6551,
+        "locator": "Taxon 202726-1; accepted 77180191-1"
+      },
+      {
+        "source": 1554,
+        "object": 6551,
+        "locator": "p.158, Syrian/Holy/Globe Thistle (PDF p.159)"
+      }
+    ]
+  },
+  "dedup": "Atlas searches Echinops and three IPNI identifiers show no dedicated source. #1554 and #775 already exist; SQL and fresh backup blocked by WPVibe daily limit; native checks and prewrite required on approval.",
+  "reserves": "All preceding maintained, Grilli Caiola p72 original not freshly collated, Zohary indexed original PDF text accessible but screenshot failed due size, protologues and specimens not collated. No WP writes Echinops before approval.",
+  "progress": {
+    "applied": 8,
+    "pending": 14
+  },
+  "next": "specific approval, prewrite check, apply/readback; then Foeniculum vulgare. A3 closed A5–A8 not started."
+}
