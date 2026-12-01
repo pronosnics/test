@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L01",
+  "row": 68,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Phagnalon rupestre (L.) DC.",
+  "destination": {
+    "id": 8776,
+    "type": "page",
+    "title": "Medicina storica delle piante della Bibbia: usi, evidenze e sicurezza",
+    "url": "https://piantedellabibbia.altervista.org/medicina-storica-piante-bibbia/",
+    "modified_gmt": "2026-11-28 20:33:21",
+    "featured_media": 8793,
+    "coverage": "Existing hub has historical evidence, safety and 16 linked medicinal monographs, no Phagnalon; propose one separate comparative regional ethnobotanical section after Part i vegetali, specie e sicurezza before Fonti e metodo. Do not alter 16 count or create independent species record. Reuse section for future L01 taxa only after approval."
+  },
+  "sources": [
+    {
+      "title": "Kew POWO — Phagnalon rupestre (L.) DC.",
+      "url": "https://powo.science.kew.org/taxon/237593-1",
+      "verification": "direct HTML: accepted Asteraceae; Prodr. 5:396 (1836); basionym Conyza rupestris L. Mant. Pl. 1:113 (1767); native Palestine and Sinai; subshrub"
+    },
+    {
+      "title": "A preliminary classification of the healing potential of medicinal plants, based on a rational analysis of an ethnopharmacological field survey among Bedouins in the Negev desert, Israel",
+      "authors": "J. Friedman; Z. Yaniv; A. Dafni; D. Palewitch",
+      "year": 1986,
+      "journal": "Journal of Ethnopharmacology 16(2–3):275–287",
+      "doi": "10.1016/0378-8741(86)90094-2",
+      "pmid": 3747566,
+      "url": "https://doi.org/10.1016/0378-8741(86)90094-2",
+      "verification": "publisher indexed abstract and university repository concordant: 27 informants, 81 taxa, 41 named/recognized by >3; ROP 100 for Phagnalon reflects relative popularity index, not therapeutic success rate. Full text and voucher not collated."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p.84",
+      "note": "prior P03 textual analysis, no new facsimile; source existing; no claim of biblical attestation"
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Etnobotanica regionale: specie di confronto, non attestazioni bibliche</h2><p>Le indagini etnobotaniche moderne nel Levante documentano tradizioni locali, non necessariamente pratiche di epoca biblica o terapie efficaci.</p><h3>Phagnalon rupestre (L.) DC.</h3><p>Suffrutice delle Asteraceae, presente anche in Palestina e Sinai secondo Kew. Grilli Caiola et al. (2013, p. 84) lo citano nel contesto delle tradizioni medicinali regionali. Friedman et al. (1986) documentano una pratica tradizionale che comporta lesioni da ustione intenzionale. La rilevanza culturale della pratica non costituisce prova di efficacia clinica; le ustioni possono causare danni cutanei, infezioni e cicatrici. Non riprodurre la pratica. Nessuna identificazione botanica specifica nei testi biblici è dimostrata da queste fonti.</p>",
+    "citation_strategy": "three inline links in page to source #775 and two new source records after publication; not atlas relation rows unless page support independently confirmed. No new monograph/identification/image.",
+    "counts": {
+      "new_sources": 2,
+      "reused_sources": 1,
+      "hub_updates": 1,
+      "inline_links": 3,
+      "atlas_relations": 0
+    }
+  },
+  "dedup": "Atlas searches Phagnalon, exact DOI zero, Friedman two unrelated sources (8929,7152); SQL meta check still needed. WPVibe rolling limit recently near exhaustion; use available read-only methods or disclose blocker before write.",
+  "reserves": "All prior preserved; original facsimile Grilli Caiola p84 and Friedman full text and voucher not collated, PubMed direct CAPTCHA, publisher/university abstract concordant; no recipes or instructions. No WP writes for this species.",
+  "progress": {
+    "applied": 1,
+    "pending": 21,
+    "proposals_current": 1
+  },
+  "next": "specific approval, prewrite backup/dedup and snapshot, publish sources, update hub and reread; next Teucrium polium priority; A3 closed, A5–A8 not started"
+}
