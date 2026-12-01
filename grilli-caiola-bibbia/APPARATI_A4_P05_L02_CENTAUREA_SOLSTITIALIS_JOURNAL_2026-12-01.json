@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P05-L02",
   "row": 16,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_local",
   "taxon": "Centaurea solstitialis L.",
   "destination": {
     "id": 6551,
@@ -96,5 +96,162 @@
     "applied": 7,
     "pending": 15
   },
-  "next": "specific approval, verify source metadata and current backup, prewrite snapshot, apply and reread; then Echinops. A3 closed, A5–A8 not started."
+  "next": "specific approval, verify source metadata and current backup, prewrite snapshot, apply and reread; then Echinops. A3 closed, A5–A8 not started.",
+  "closure": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L02",
+    "row": 16,
+    "status": "applied_verified_local",
+    "approval": "explicit, including L01 closure",
+    "record": {
+      "id": 6551,
+      "modified_gmt": "2026-12-01 19:11:46"
+    },
+    "sources": [
+      9934,
+      9936,
+      9938
+    ],
+    "source_readback": [
+      {
+        "id": 9934,
+        "status": "publish",
+        "meta": {
+          "pdb_authors": "Royal Botanic Gardens, Kew",
+          "pdb_title_full": "Kew POWO — Centaurea solstitialis L.",
+          "pdb_year": "2026",
+          "pdb_source_type": "database",
+          "pdb_publisher": "Plants of the World Online",
+          "pdb_edition": "",
+          "pdb_isbn": "",
+          "pdb_doi": "",
+          "pdb_url": "https://powo.science.kew.org/taxon/191626-1",
+          "pdb_rights": "",
+          "pdb_editorial_notes": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      {
+        "id": 9936,
+        "status": "publish",
+        "meta": {
+          "pdb_authors": "P. M. Guarrera; F. Tammaro",
+          "pdb_title_full": "Ethnobotanical research in the Abruzzo and Latium (Central Italy)",
+          "pdb_year": "1991",
+          "pdb_source_type": "atti di convegno",
+          "pdb_publisher": "Ethnopharmacologie: sources, méthodes, objectifs. Actes du 1er Colloque Européen d’Ethnopharmacologie, Metz 1990, SFE-ORSTOM, pp. 168–170",
+          "pdb_edition": "",
+          "pdb_isbn": "",
+          "pdb_doi": "",
+          "pdb_url": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_6/colloques2/34649.pdf",
+          "pdb_rights": "",
+          "pdb_editorial_notes": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      {
+        "id": 9938,
+        "status": "publish",
+        "meta": {
+          "pdb_authors": "Paolo Maria Guarrera; Maria Lucia Leporatti",
+          "pdb_title_full": "Ethnobotanical remarks on Central and Southern Italy",
+          "pdb_year": "2007",
+          "pdb_source_type": "article",
+          "pdb_publisher": "Journal of Ethnobiology and Ethnomedicine 3:23; PMID 17537240",
+          "pdb_edition": "",
+          "pdb_isbn": "",
+          "pdb_doi": "10.1186/1746-4269-3-23",
+          "pdb_url": "https://link.springer.com/article/10.1186/1746-4269-3-23",
+          "pdb_rights": "",
+          "pdb_editorial_notes": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      }
+    ],
+    "reuse": [
+      775,
+      8839
+    ],
+    "relations": [
+      7166,
+      7167,
+      7168,
+      7169
+    ],
+    "relation_readback": [
+      {
+        "id": "7166",
+        "source_id": "9934",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 191626-1",
+        "claim_summary": "Nome accettato, areale e distinzione tassonomica della specie comparativa.",
+        "checked_at": "2026-12-01 20:11:59"
+      },
+      {
+        "id": "7167",
+        "source_id": "9936",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "P. 169, Minor nourishment; riferimento 9, p. 170",
+        "claim_summary": "Testimonianza alimentare dell'alta Maremma laziale; non attestazione biblica.",
+        "checked_at": "2026-12-01 20:12:02"
+      },
+      {
+        "id": "7168",
+        "source_id": "9938",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Results, food uses, Lazio",
+        "claim_summary": "Tradizione alimentare laziale, non prova dell'identificazione dei merorim.",
+        "checked_at": "2026-12-01 20:12:04"
+      },
+      {
+        "id": "7169",
+        "source_id": "8839",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Pp. 398–402; abstract PMID 21527781",
+        "claim_summary": "Neurotossicità equina associata a C. solstitialis; non consente estrapolazioni di sicurezza nell'uomo.",
+        "checked_at": "2026-12-01 20:12:06"
+      }
+    ],
+    "prewrite": {
+      "commit": "8e170f7565e9c8bbd557fe3bc3ac8ec8eb8a4150",
+      "blob": "2ca18b53ec1a17ed959140aaf8f48b911dc18f3e",
+      "backup": "ed0018288f42 last checked same day; fresh check WPVibe blocked",
+      "dedup": "native search zero, DOI scan 877 before and 878 after, five preexisting groups unchanged, SQL unavailable"
+    },
+    "checks": {
+      "exact_append": true,
+      "original_preserved": true,
+      "metadata_unchanged": true,
+      "published": true,
+      "plate": 6571,
+      "relations_total": 21,
+      "local_audit_no_notes": true,
+      "http_anonymous": false
+    },
+    "verification": "POWO direct; Guarrera Tammaro p169 indexed original PDF, screenshot failed IRD maintenance, year 1991 corroborated bibliography; Guarrera Leporatti 2007 publisher HTML, Chang 2012 abstract, no consumption recommendation. #775 existing locator not duplicated.",
+    "reserves": "All preceding maintained, Grilli Caiola p72 and 1991 facsimile not visually collated, unpublished ref9, WPVibe fresh SQL/backup blocked; physical backup/restore untested. No new monograph/identification/image.",
+    "counts": {
+      "applied": 8,
+      "pending": 14,
+      "new_sources": 25,
+      "structured_relations": 9,
+      "inline_links": 30,
+      "internal_crosslinks": 1,
+      "distinct_updated_records": 4
+    },
+    "next": "Echinops row 34",
+    "closure_commit": "da98576b628b661968b90b0e70c9c5a174dc5cec"
+  }
 }
