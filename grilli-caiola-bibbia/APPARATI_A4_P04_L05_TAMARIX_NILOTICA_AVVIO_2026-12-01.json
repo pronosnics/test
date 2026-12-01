@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P04-L05 / 15",
+  "stage": "RICOGNIZIONE IN SOLA LETTURA — proposta non ancora completa",
+  "previous_closure": "d0cc4a7759f30bd2f674fd346827b66ddea8c610",
+  "taxon": "Tamarix nilotica (Ehrenb.) Bunge",
+  "initial_checks": {
+    "powo": "https://powo.science.kew.org/taxon/828178-1",
+    "wp_search": "Nessuna monografia autonoma nei risultati; SQL da eseguire",
+    "comparators": [
+      3749,
+      3750,
+      3798,
+      3799,
+      3817,
+      3818,
+      3856,
+      3857
+    ],
+    "reuse_candidates": [
+      775,
+      3753,
+      3763,
+      3764,
+      3821,
+      3823,
+      3826,
+      3831,
+      4580
+    ],
+    "grilli_caiola": "Tab.6 p.182 rinvia a p.134. Testo mirato da recuperare per distinguere pertinenza a eshel e manna.",
+    "taxonomy_warning": "POWO riconosce T. nilotica e T. senegalensis separatamente; T. mannifera Ehrenb. ex Bunge sinonimo di T. senegalensis secondo POWO, citato come T. nilotica in trattamenti alternativi, già documentato #3821. Non duplicare né trasferire automaticamente identificazioni.",
+    "primary_candidates": [
+      {
+        "pmid": 21284536,
+        "doi": "10.3109/13880209.2010.518971",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21284536/",
+        "claim": "Studio epatoprotettivo sperimentale dei fiori, da leggere"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6100050/",
+        "claim": "2018, polifenoli LC-MS e attività antifibrotica in vivo, materiali Egitto e Arabia Saudita, voucher dichiarato; verificare dati e provenienza"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10207722/",
+        "claim": "2023, profilo chimico e citotossicità in vitro della frazione dei fiori; non efficacia oncologica"
+      }
+    ]
+  },
+  "constraints": "Nessuna scrittura WP, nessuna immagine; A3 chiusa, A5–A8 non avviate; riserve mantenute; relazione aggiuntiva EMA #7197 per Salvia non autorizzata, da valutare separatamente.",
+  "next": "Completare proposta scientifica e apparato bibliografico, poi approvazione e chiusura L05."
+}
