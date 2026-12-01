@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P05-L02",
   "row": 38,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_local",
   "taxon": "Foeniculum vulgare Mill.",
   "destination": {
     "id": 6551,
@@ -76,5 +76,123 @@
     "applied": 9,
     "pending": 13
   },
-  "next": "specific approval, prewrite check, apply/readback; then Reichardia picroides last L02. A3 closed A5–A8 not started."
+  "next": "specific approval, prewrite check, apply/readback; then Reichardia picroides last L02. A3 closed A5–A8 not started.",
+  "closure": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L02",
+    "row": 38,
+    "status": "applied_verified_local",
+    "approval": "explicit",
+    "record": {
+      "id": 6551,
+      "modified_gmt": "2026-12-01 19:28:55"
+    },
+    "sources": [
+      9946,
+      9948
+    ],
+    "source_readback": [
+      {
+        "id": 9946,
+        "status": "publish",
+        "meta": {
+          "pdb_authors": "Royal Botanic Gardens, Kew",
+          "pdb_title_full": "Kew POWO — Foeniculum vulgare Mill.",
+          "pdb_year": "2026",
+          "pdb_source_type": "database",
+          "pdb_publisher": "Plants of the World Online",
+          "pdb_edition": "",
+          "pdb_isbn": "",
+          "pdb_doi": "",
+          "pdb_url": "https://powo.science.kew.org/taxon/842680-1",
+          "pdb_rights": "",
+          "pdb_editorial_notes": "",
+          "pdb_editorial_status": "revisionata"
+        },
+        "body": "Nome accettato, Gard. Dict., ed. 8, n. 1 (1768); Apiaceae, erbacea perenne, presenza nativa in Palestina e Sinai. Distinto da aneto e cumino."
+      },
+      {
+        "id": 9948,
+        "status": "publish",
+        "meta": {
+          "pdb_authors": "Pierre Delaveau",
+          "pdb_title_full": "Histoire et renouveau des plantes médicinales",
+          "pdb_year": "1982",
+          "pdb_source_type": "book",
+          "pdb_publisher": "Paris: Albin Michel, Sciences d'aujourd'hui, 353 p.",
+          "pdb_edition": "",
+          "pdb_isbn": "2226016295",
+          "pdb_doi": "",
+          "pdb_url": "https://wellcomecollection.org/works/nwucuy6z",
+          "pdb_rights": "",
+          "pdb_editorial_notes": "",
+          "pdb_editorial_status": ""
+        },
+        "body": "Dati bibliografici confermati dal catalogo Wellcome Collection e da Unilasalle. Grilli Caiola et al. (2013, p. 72) citano l'opera in relazione al finocchio come possibile aggiunta alla mistura di erbe amare. Riferimento indiretto: testo originale e pagina pertinente non consultati. La scheda non certifica il contenuto dell'opera."
+      }
+    ],
+    "reuse": [
+      775,
+      1063
+    ],
+    "relations": [
+      7173,
+      7174
+    ],
+    "relation_readback": [
+      {
+        "id": "7173",
+        "source_id": "9946",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 842680-1",
+        "claim_summary": "Nome accettato, areale nativo e distinzione botanica da aneto e cumino.",
+        "checked_at": "2026-12-01 20:29:06"
+      },
+      {
+        "id": "7174",
+        "source_id": "9948",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Citazione indiretta in Grilli Caiola et al. 2013, p. 72; originale non consultato",
+        "claim_summary": "Identificazione bibliografica del volume citato per il finocchio; non verifica diretta del contenuto né prova rituale.",
+        "checked_at": "2026-12-01 20:29:08"
+      }
+    ],
+    "prewrite": {
+      "commit": "ff29dcf007f1eb8bf2436bd6e14508c85b5acd2e",
+      "blob": "c3e05a69e1a94065dfb5e56858c313f3e489bea9",
+      "backup": "ed0018288f42 last checked same day; fresh check not repeated due WPVibe limit",
+      "dedup": "native search zero, DOI scan 878 before/after, five unrelated pre-existing groups; SQL not repeated"
+    },
+    "checks": {
+      "exact_append": true,
+      "original_preserved": true,
+      "metadata_unchanged": true,
+      "published": true,
+      "plate": 6571,
+      "relations_total": 26,
+      "local_audit_no_notes": true,
+      "http_anonymous": false,
+      "delaveau_editorial_status": "blank; custom and empty explicit values rejected, omitted on creation",
+      "delaveau_content_unverified": true
+    },
+    "verification": "POWO direct; Grilli Caiola library PDF text p72; Wellcome and Unilasalle bibliographic metadata, ISBN2226016295; original Delaveau passage and locator not consulted. Explicit indirect qualification in source body, relation and monograph. Reuses already linked.",
+    "reserves": "All preceding maintained, original Delaveau not retrieved, Grilli Caiola facsimile not visually inspected, WPVibe fresh SQL/backup not repeated; physical backup/restore untested. No new monograph/identification/image.",
+    "counts": {
+      "applied": 10,
+      "pending": 12,
+      "new_sources": 29,
+      "structured_relations": 14,
+      "inline_links": 30,
+      "internal_crosslinks": 1,
+      "distinct_updated_records": 4
+    },
+    "next": "Reichardia picroides row 75",
+    "closure_commit": "d220bedba01f32af0be426aaa04401af38955c78"
+  }
 }
