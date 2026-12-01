@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L02",
+  "row": 16,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Centaurea solstitialis L.",
+  "destination": {
+    "id": 6551,
+    "type": "pdb_plant",
+    "modified_gmt": "2026-11-26 09:18:31",
+    "title": "Cichorium pumilum Jacq. — Cicoria nana ed erbe amare bibliche",
+    "reason": "Existing bitter herbs comparative monograph, no solstitialis text; source #775 already linked pp72,76. One targeted comparative paragraph only. #1084 already discusses same group, #922 and #942 already distinguish equine toxicity, no further duplication."
+  },
+  "taxonomy": {
+    "accepted": "Centaurea solstitialis L.",
+    "ipni": "191626-1",
+    "publication": "Sp. Pl. 917 (1753)",
+    "family": "Asteraceae",
+    "verification": "POWO indexed accepted and range; native Italy, Lebanon-Syria, Sinai; Palestine not listed in returned native list, no extrapolation."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Centaurea solstitialis L.",
+      "url": "https://powo.science.kew.org/taxon/191626-1",
+      "verification": "indexed accepted record; full direct read before write"
+    },
+    {
+      "title": "Ethnobotanical research in the Abruzzo and Latium (Central Italy)",
+      "authors": "P. M. Guarrera; F. Tammaro",
+      "year": 1991,
+      "publisher": "Ethnopharmacologie: sources, méthodes, objectifs. Actes du 1er Colloque Européen d’Ethnopharmacologie, Metz 1990, SFE-ORSTOM, pp.168–170",
+      "url": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_6/colloques2/34649.pdf",
+      "locator": "p.169, Minor nourishment; reference 9 p.170",
+      "verification": "indexed PDF text retrieved pages 168–170; screenshot attempted, redirected to IRD maintenance. Exact printed page reports upper Maremma of Latium. Ref9 cited as unpublished at time. Year corroborated by 2007 paper bibliography and later author citation; original facsimile not visually collated."
+    },
+    {
+      "title": "Ethnobotanical remarks on Central and Southern Italy",
+      "authors": "P. M. Guarrera; M. L. Leporatti",
+      "year": 2007,
+      "journal": "Journal of Ethnobiology and Ethnomedicine 3:23",
+      "doi": "10.1186/1746-4269-3-23",
+      "url": "https://link.springer.com/article/10.1186/1746-4269-3-23",
+      "locator": "Methods; Results, D) food uses (acquacotta passage)",
+      "verification": "publisher HTML full text; interviews and deposited voucher specimens in general, no specimen-specific accession established; confirms Lazio food tradition not biblical ritual."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p.72",
+      "note": "prior P03 contextual record, original facsimile not newly collated. Existing relation on #6551 covers pp72,76,190,193; no duplicate link."
+    },
+    {
+      "id": 8839,
+      "locator": "Chang et al. 2012, Vet Pathol 49(2):398–402, PMID21527781, DOI10.1177/0300985811406885",
+      "note": "Direct abstract checked, existing relation on #922; propose separate relation to #6551 for safety of comparative species. No evidence of same toxicity in humans; no consumption recommendation."
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Confronto etnobotanico: Centaurea solstitialis</h2><p>Grilli Caiola et al. (2013, p.72) richiamano <em>Centaurea solstitialis</em> L. nel confronto con le erbe spontanee alimentari italiane. Guarrera e Tammaro (1991, p.169) documentano una tradizione alimentare localizzata nell'alta Maremma laziale; Guarrera e Leporatti (2007) riportano l'uso nel Lazio. Si tratta di documentazione etnobotanica italiana, non di una prova dell'impiego nel pasto pasquale biblico o dell'identificazione dei <em>merorim</em>. <em>C. solstitialis</em> è distinta da <em>C. calcitrapa</em> e <em>C. iberica</em>. La neurotossicità equina associata a ingestione protratta è documentata in letteratura veterinaria (Chang et al., 2012); non è una dimostrazione di rischio quantitativo o sicurezza nell'uomo. Il confronto storico non costituisce un consiglio alimentare o di raccolta.</p>",
+    "counts": {
+      "new_sources": 3,
+      "reuse": 2,
+      "new_structured_relations": 4,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO",
+        "object": 6551,
+        "locator": "taxon 191626-1"
+      },
+      {
+        "source": "Guarrera Tammaro",
+        "object": 6551,
+        "locator": "p.169 Minor nourishment; ref.9 p.170"
+      },
+      {
+        "source": "Guarrera Leporatti",
+        "object": 6551,
+        "locator": "Results, food uses, Lazio"
+      },
+      {
+        "source": 8839,
+        "object": 6551,
+        "locator": "pp.398–402; abstract PMID 21527781"
+      }
+    ]
+  },
+  "dedup": "Atlas searches title/DOI no matches, #8839 existing. Native check before write and SQL if available. WPVibe daily limit open.",
+  "reserves": "All L01 reserves preserved; Guarrera/Tammaro screenshot failed IRD maintenance, original 1991 facsimile pending; original source ref9 unpublished, original Grilli p72 not freshly collated; no human safety data. No WP writes before approval.",
+  "progress": {
+    "applied": 7,
+    "pending": 15
+  },
+  "next": "specific approval, verify source metadata and current backup, prewrite snapshot, apply and reread; then Echinops. A3 closed, A5–A8 not started."
+}
