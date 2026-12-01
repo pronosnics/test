@@ -1,0 +1,241 @@
+{
+  "phase": "A4-P05-L03",
+  "date": "2026-12-01",
+  "status": "administratively_closed_with_reserves",
+  "rows": [
+    29,
+    90,
+    107
+  ],
+  "manifest": [
+    {
+      "row": 29,
+      "taxon": "Thymbra capitata (L.) Cav.",
+      "status": "applied_verified_local",
+      "sources": [
+        9958,
+        9959,
+        9960
+      ],
+      "reuse": [
+        775,
+        7151,
+        7154
+      ],
+      "relations": [
+        7179,
+        7180,
+        7181
+      ],
+      "journal": "APPARATI_A4_P05_L03_CORIDOTHYMUS_CAPITATUS_JOURNAL_2026-12-01.json",
+      "checkpoint": "APPARATI_A4_P05_L03_CORIDOTHYMUS_CAPITATUS_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 90,
+      "taxon": "Satureja thymbra L.",
+      "status": "applied_verified_local",
+      "sources": [
+        9965,
+        9967
+      ],
+      "reuse": [
+        775,
+        7151,
+        7154,
+        9959
+      ],
+      "relations": [
+        7182,
+        7183,
+        7184
+      ],
+      "journal": "APPARATI_A4_P05_L03_SATUREJA_THYMBRA_JOURNAL_2026-12-01.json",
+      "checkpoint": "APPARATI_A4_P05_L03_SATUREJA_THYMBRA_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 107,
+      "taxon": "Thymbra spicata L.",
+      "status": "applied_verified_local",
+      "sources": [
+        9970
+      ],
+      "reuse": [
+        775,
+        7151,
+        7154,
+        9959,
+        9967
+      ],
+      "relations": [
+        7185,
+        7186
+      ],
+      "journal": "APPARATI_A4_P05_L03_THYMBRA_SPICATA_JOURNAL_2026-12-01.json",
+      "checkpoint": "APPARATI_A4_P05_L03_THYMBRA_SPICATA_CHIUSURA_2026-12-01.json"
+    }
+  ],
+  "checks": {
+    "exact_three_appends": true,
+    "meta_unchanged": true,
+    "original_18_relations": true,
+    "all_eight_relations": true,
+    "unique_relation_keys": true,
+    "all_six_sources_published": true,
+    "three_journals_applied": true,
+    "total_26": true
+  },
+  "record": {
+    "id": 2140,
+    "plate": 7456,
+    "modified_gmt": "2026-12-01 20:08:51",
+    "relations_before": 18,
+    "relations_after": 26
+  },
+  "sources": [
+    {
+      "id": 9958,
+      "status": "publish",
+      "title": "Kew POWO — Thymbra capitata (L.) Cav.",
+      "doi": ""
+    },
+    {
+      "id": 9959,
+      "status": "publish",
+      "title": "Report on the Medicinal Use of Eleven Lamiaceae Species in Lebanon and Rationalization of Their Antimicrobial Potential by Examination of the Chemical Composition and Antimicrobial Activity of Their Essential Oils",
+      "doi": "10.1155/2016/2547169"
+    },
+    {
+      "id": 9960,
+      "status": "publish",
+      "title": "Chemovarieties of Coridothymus capitatus L. Rchb. Growing in Israel",
+      "doi": "10.1002/jsfa.2740350504"
+    },
+    {
+      "id": 9965,
+      "status": "publish",
+      "title": "Kew POWO — Satureja thymbra L.",
+      "doi": ""
+    },
+    {
+      "id": 9967,
+      "status": "publish",
+      "title": "Extract Analyses of Satureja thymbra L. and Thymbra spicata L. Aromatic Plants of the Holy Land and the Sinai. Part XVII",
+      "doi": "10.1080/10412905.2005.9698822"
+    },
+    {
+      "id": 9970,
+      "status": "publish",
+      "title": "Kew POWO — Thymbra spicata L.",
+      "doi": ""
+    }
+  ],
+  "relations": [
+    {
+      "id": "7179",
+      "source_id": "9958",
+      "object_type": "pdb_plant",
+      "object_id": "2140",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Taxon 460817-1; sinonimo 446280-1",
+      "claim_summary": "Nome accettato, sinonimia con Coridothymus capitatus e areale nativo mediterraneo.",
+      "checked_at": "2026-12-01 20:58:43"
+    },
+    {
+      "id": "7180",
+      "source_id": "9959",
+      "object_type": "pdb_plant",
+      "object_id": "2140",
+      "page_start": "",
+      "page_end": "",
+      "locator": "§2.2, tabelle 1–2, §3.1; voucher MNV191a",
+      "claim_summary": "Polisemia dello zaʿtar e documentazione del campione libanese MNV191a; etnobotanica e dati sperimentali, non prova dell’ezov o di efficacia clinica.",
+      "checked_at": "2026-12-01 20:58:45"
+    },
+    {
+      "id": "7181",
+      "source_id": "9960",
+      "object_type": "pdb_plant",
+      "object_id": "2140",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Abstract; pp.495–499",
+      "claim_summary": "Profili fenolici variabili nelle popolazioni regionali studiate; abstract originale, non prova di identità biblica.",
+      "checked_at": "2026-12-01 20:58:46"
+    },
+    {
+      "id": "7182",
+      "source_id": "9965",
+      "object_type": "pdb_plant",
+      "object_id": "2140",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Taxon 457833-1",
+      "claim_summary": "Nome accettato, areale nativo e autonomia tassonomica di Satureja thymbra.",
+      "checked_at": "2026-12-01 21:03:42"
+    },
+    {
+      "id": "7183",
+      "source_id": "9967",
+      "object_type": "pdb_plant",
+      "object_id": "2140",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Abstract; pp. 32–35",
+      "claim_summary": "Variabilità dei profili aromatici di S. thymbra e T. spicata; riscontro dell’abstract indicizzato, non prova dell'identità dell'ezov.",
+      "checked_at": "2026-12-01 21:03:44"
+    },
+    {
+      "id": "7184",
+      "source_id": "9959",
+      "object_type": "pdb_plant",
+      "object_id": "2140",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabelle 1–2, 4; §3.1; voucher MNV173a",
+      "claim_summary": "Voucher MNV173a (sommità fiorite), denominazioni vernacolari e profilo relativo timolo 44,5%, carvacrolo 5,3%; distinto da MNV191a. Nessuna prova clinica.",
+      "checked_at": "2026-12-01 21:03:45"
+    },
+    {
+      "id": "7185",
+      "source_id": "9970",
+      "object_type": "pdb_plant",
+      "object_id": "2140",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Taxon 460827-1",
+      "claim_summary": "Nome accettato, areale nativo e distinzione tassonomica di Thymbra spicata.",
+      "checked_at": "2026-12-01 21:08:52"
+    },
+    {
+      "id": "7186",
+      "source_id": "9959",
+      "object_type": "pdb_plant",
+      "object_id": "2140",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Pp. 4, 9, 12; tabelle 1–2, 4; voucher MNV191",
+      "claim_summary": "Campione MNV191, foglie; denominazioni vernacolari e profilo relativo carvacrolo 64%, timolo 0,4%; non prova dell’identità biblica né di efficacia clinica.",
+      "checked_at": "2026-12-01 21:08:53"
+    }
+  ],
+  "counts": {
+    "lot_completed": 3,
+    "new_sources": 6,
+    "new_relations": 8,
+    "new_monographs": 0,
+    "new_identifications": 0,
+    "new_images": 0,
+    "cumulative_p05": {
+      "applied": 14,
+      "pending": 8,
+      "new_sources": 38,
+      "structured_relations": 26,
+      "inline_links": 30,
+      "internal_crosslinks": 2,
+      "distinct_updated_records": 5
+    }
+  },
+  "reserves": "All earlier reserves retained; Grilli facsimile, protologues, physical vouchers and Fleisher full texts not collated; historical authority Pall. ex M.Bieb. origin unresolved; WPVibe fresh SQL/backup unavailable, last documented backup ed0018288f42, restore not tested. Local audit not anonymous HTTP. A3 closed; A5–A8 not started.",
+  "next": "A4-P05-L04 row9 Arbutus andrachne"
+}
