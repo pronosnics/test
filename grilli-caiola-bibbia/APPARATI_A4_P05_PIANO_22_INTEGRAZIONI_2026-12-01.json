@@ -335,10 +335,28 @@
             1990
           ],
           "reason": "POWO taxon page opened; source p167 mentions southern Israel thorny species as comparison to L. europaeum. No individual crown of thorns or biblical identification attributed to L. shawii in passage. Add species-specific comparison to #1990; do not transfer medicinal or food uses across taxa.",
-          "execution_status": "pending"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              9981,
+              9983
+            ],
+            "relations": [
+              7192,
+              7193,
+              7194
+            ],
+            "reuse": [
+              775,
+              6745
+            ],
+            "destination": 1990,
+            "checkpoint": "d9d6c9f23bb4abebc002f04737d2d1bf881b769f"
+          }
         }
       ],
-      "execution_status": "in_progress"
+      "execution_status": "administratively_closed_with_reserves",
+      "closure": "APPARATI_A4_P05_L04_VERBALE_CHIUSURA_2026-12-01.json"
     },
     {
       "lot": "P05-L05",
@@ -427,22 +445,21 @@
     "rows": 22,
     "unique": 22,
     "lots": 5,
-    "applied": 16,
-    "pending": 6,
-    "closed_lots": 3,
-    "new_sources": 41,
-    "structured_relations": 31
+    "applied": 17,
+    "pending": 5,
+    "closed_lots": 4,
+    "new_sources": 43,
+    "structured_relations": 34
   },
   "protocol": "For each group read current WP target, confirm existing content and sources/localizers, decide minimal changes and sources/relations, present explicit approval prior to mutation; backup/snapshot, dedup and reread, journal and roadmap. Where apparatus destination not yet identified propose it first; no automatic autonomous monographs, no new images, no A3 reopening, no A5–A8. Retain all reserves, including Centaurea spinosa Griseb., Cistus ladaniferus Stokes, Laurus malabrathum L.; handle separately only if approved. If already covered, document no-op rather than duplicate.",
   "last_reconciled": {
     "date": "2026-12-01",
-    "lot": "P05-L03",
-    "verbale_commit": "156cc268e096d37ef6005a790a283d3447f1e88a",
-    "note": "Original row.lot identifies P03 historical batches; P05 group is canonical execution lot. Rows 90 and 107 included in P05-L03 from inception, not additional entries."
+    "lot": "P05-L04",
+    "verbale_commit": "89ea5053a932ba6d954c6c5b2835e92a5371e3c6"
   },
   "next": {
-    "lot": "P05-L04",
-    "row": 48,
-    "taxon": "Lycium shawii Roem. & Schult."
+    "lot": "P05-L05",
+    "row": 22,
+    "taxon": "Cinnamomum camphora (L.) J. Presl"
   }
 }
