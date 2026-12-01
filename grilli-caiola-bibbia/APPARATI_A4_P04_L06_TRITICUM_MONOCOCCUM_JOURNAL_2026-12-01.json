@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P04-L06 / 16",
   "species": "Triticum monococcum L.",
-  "stage": "APPROVATO; prewrite verificato",
+  "stage": "PUBBLICATO E RILETTO",
   "input": {
     "previous_closure": "7bd19e973b6df7008e98ad7f15d872e9d2bd5a85",
     "roadmap_blob": "a3201d30b33241a5a013208961c1e24071573c81",
@@ -270,7 +270,7 @@
     "Tutte riserve precedenti preservate. Nessuna scrittura WP, nessuna nuova immagine; controllo backup/duplicati da ripetere prima della pubblicazione.",
     "P.231 verificata nel testo inglese indicizzato Library; facsimile non collazionato. Codice insufficient per efficacia terapeutica, dati clinici negativi esplicitati."
   ],
-  "next": "Approvazione delle due monografie, 9 fonti, 6 riusi, 15 relazioni, zero identificazioni; rettifica #4131 e completamento #4032 su approvazione e verifica. Poi Verbascum fruticulosum.",
+  "next": "A4-P04-L06 / 17 Verbascum fruticulosum in sola lettura.",
   "counts": {
     "new_sources": 9,
     "reuse": 6,
@@ -336,5 +336,21 @@
       }
     ],
     "verification": "Arranz-Otaegui e Roe 2023 confermati editore e sito autore; Moldenke 1952 p.231 testo inglese Library, edizione Chronica Botanica Co. Waltham catalogo bibliotecario; Ahmed 2023 PubMed e JIC autori, DOI, Nature indicizzato; Brandolini e Zanini metadati editore; Picascia repertorio UNINA. Riserve sul facsimile e full text mantenute."
+  },
+  "closure": {
+    "file": "APPARATI_A4_P04_L06_TRITICUM_MONOCOCCUM_CHIUSURA_2026-12-01.json",
+    "commit": "5dd6960808c543eaaeae1d71904005f09c491483",
+    "blob": "6bcb0b3ae166996457ded59f9758739820f87f4c"
+  },
+  "counts_cumulative": {
+    "candidates": 18,
+    "proposals": 16,
+    "published_botanical": 16,
+    "published_medicine": 15,
+    "new_sources": 128,
+    "new_bibliographical_relations": 221,
+    "new_identifications": 26,
+    "contextual_pending": 22,
+    "images": 0
   }
 }
