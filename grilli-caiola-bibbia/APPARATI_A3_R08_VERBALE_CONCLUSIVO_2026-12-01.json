@@ -1,7 +1,7 @@
 {
   "phase": "R08-P04",
   "date": "2026-12-01",
-  "status": "completed operationally; closure awaiting approval",
+  "status": "approved and closed with documented reserves",
   "record_readback_blob": "a87052a550d43113fd7bda547020e5b9416515dd",
   "prewrite_blob": "737046747841ccb8e4664e936d47cd4302295698",
   "tests": {
@@ -83,5 +83,10 @@
     "Backup success reported, restore not tested.",
     "WPVibe daily limit resolved without reset; tool call limit for final reconciliation handled in two read-only blocks.",
     "All prior R01–R07 reserves preserved. R09/R10 not started."
-  ]
+  ],
+  "approval": {
+    "user": "perfetto vai",
+    "date": "2026-12-01",
+    "previous_verdict_commit": "fb0dd6d57dafd7add94f9e89c180aaa45b25f6d8"
+  }
 }
