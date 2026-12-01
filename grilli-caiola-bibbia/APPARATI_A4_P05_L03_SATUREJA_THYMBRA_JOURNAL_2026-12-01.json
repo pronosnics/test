@@ -3,7 +3,7 @@
   "phase": "A4-P05-L03",
   "original_matrix_lot": "L09",
   "row": 90,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_local",
   "taxon": "Satureja thymbra L.",
   "destination": {
     "id": 2140,
@@ -82,9 +82,143 @@
   },
   "dedup": "Native title/taxon/DOI-suffix searches empty for two proposed new records; #9959 already published. Repeat prewrite.",
   "progress": {
-    "applied": 12,
-    "pending": 10
+    "applied": 13,
+    "pending": 9,
+    "new_sources": 37,
+    "structured_relations": 24,
+    "inline_links": 30,
+    "internal_crosslinks": 2,
+    "distinct_updated_records": 5
   },
   "reserves": "All preceding maintained, Grilli p99 facsimile/protologue/voucher physical not collated; Fleisher 2005 full text inaccessible direct; WPVibe limit remains; latest documented backup ed0018288f42, restore not tested. No new WP writes for this species.",
-  "next": "specific approval, prewrite, apply/readback; then Thymbra spicata after plan reconciliation."
+  "next": "Thymbra spicata",
+  "applied": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L03",
+    "row": 90,
+    "original_matrix_lot": "L09",
+    "taxon": "Satureja thymbra L.",
+    "status": "applied_verified_local",
+    "record": {
+      "id": 2140,
+      "modified_gmt": "2026-12-01 20:03:41",
+      "plate": 7456,
+      "relations_before": 21,
+      "relations_after": 24
+    },
+    "sources": [
+      9965,
+      9967
+    ],
+    "reuse": [
+      775,
+      7151,
+      7154,
+      9959
+    ],
+    "relations": [
+      7182,
+      7183,
+      7184
+    ],
+    "snapshot": "5e0257bf19f364217609f7c5643a62d107817400",
+    "checks": {
+      "old_html_preserved": true,
+      "exact_append": true,
+      "meta_unchanged": true,
+      "published": true,
+      "sources_publish": true,
+      "old_relations_preserved": true,
+      "new_relations": true,
+      "count": true,
+      "doi_groups_unchanged": true
+    },
+    "doi_scan": {
+      "before": 882,
+      "after": 883,
+      "groups": 5
+    },
+    "audit": {
+      "success": true,
+      "data": {
+        "mode": "local",
+        "items": [
+          {
+            "id": 2140,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 7456,
+              "plate_id": 7456,
+              "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/origanum-syriacum-tavola-colori.webp",
+              "featured_alt": "Illustrazione di Origanum syriacum con foglie opposte verde salvia, fusti pelosi, spighe di brattee verdi e fiori bianchi."
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 4,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 9965,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 9967,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          }
+        ],
+        "count": 3,
+        "public_http_verified": false
+      }
+    },
+    "backup": {
+      "id": "ed0018288f42",
+      "last_documented": "2026-12-01 11:19 Europe/Rome",
+      "fresh_check": false,
+      "restore_tested": false
+    },
+    "source_verification": "Khoury original PDF table 1 p4 and table 4 p12 visually checked; table2 p9 text. EPA HERO confirms Fleisher 2005 metadata, publisher 403.",
+    "reserves": "All preceding maintained. Grilli facsimile/protologue/physical voucher not collated, Fleisher full text inaccessible; WPVibe daily limit previously documented, fresh backup/SQL unavailable, restore untested. Local renderer not anonymous HTTP. No new monograph/identification/image. A3 closed A5–A8 not started.",
+    "counts": {
+      "applied": 13,
+      "pending": 9,
+      "new_sources": 37,
+      "structured_relations": 24,
+      "inline_links": 30,
+      "internal_crosslinks": 2,
+      "distinct_updated_records": 5
+    },
+    "next": "Thymbra spicata"
+  }
 }
