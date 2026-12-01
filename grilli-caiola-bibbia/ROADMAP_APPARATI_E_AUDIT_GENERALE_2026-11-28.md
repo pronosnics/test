@@ -888,3 +888,12 @@ Approvazione esplicita dell'utente per botanica, medicina, fonti e relazioni. Ba
 
 ### 2026-12-01 — A4-P04-L04 / 11 Papaver umbonatum: avvio ricognizione
 - [Avvio in sola lettura](APPARATI_A4_P04_L04_PAPAVER_UMBONATUM_AVVIO_2026-12-01.json) commit 1d2e857d762ac40ea4b73beced3aebd0fec4c83c blob 8ba4f420b047eb39ce2a73e8052e84e7f3f2129e, riletto. POWO indicizza P. umbonatum Boiss. e sinonimo P. subpiriforme Fedde; ricerca WP esatta zero per entrambi, SQL da effettuare. Individuati comparatori #2224/#2240, Cantico #6715/lemma #6713 e fonti #4045/#6685; PMID 41860130 e studio giordano da verificare. Nessuna proposta completa, nessuna scrittura WP, nessuna immagine; contatori invariati. Prossimo: proposta scientifica completa.
+
+
+### 2026-12-01 — Integrazione editoriale futura — Isaia 11:1 (approvata per la roadmap; da eseguire)
+- Ricognizione WordPress in sola lettura: nessuna scheda autonoma del passo emersa dalle ricerche nel CPT pdb_quote (Isaia 11:1, Isaia 11, Iesse, germoglio). Verificare anche varianti del riferimento, stato di pubblicazione, metadati e relazioni prima della creazione.
+- Predisporre una scheda biblica dedicata al germoglio dal ceppo di Iesse, con verifica CEI 2008, testo masoretico e contesto Is 10:33–11:10; confronto con versioni antiche e fonti lessicografiche ed esegetiche documentate.
+- Verificare e integrare, se mancanti e pertinenti, i lemmi חֹטֶר (ḥōṭer, germoglio/ramo), גֶּזַע (gezaʿ, ceppo/tronco), נֵצֶר (nēṣer, virgulto) e שֹׁרֶשׁ (šōreš, radice), previa deduplicazione per grafia e identificativi lessicali.
+- Approfondire il ricaccio vegetativo delle piante legnose (gemme, ceppaia, eventuali polloni radicali) distinguendo spiegazione botanica, metafora e interpretazione messianica. Il testo non identifica una specie: nessuna attribuzione certa all'olivo o ad altro taxon. Valutare collegamenti contestuali con Gb 14:7–9, Is 6:13 e Is 11:10, senza creare identificazioni artificiali.
+- Inserire la ricognizione sistematica delle metafore vegetali prive di fitonimo specifico tra le integrazioni future, in raccordo con A.6 (simbologie), A.7 (filologia) e A.8 (indice versetti), con verifica fonte per fonte, controllo duplicati, backup prima delle scritture, approvazione scientifica e journal/rilettura.
+- Stato: pianificato, non pubblicato. Non interrompe A4-P04 né anticipa A.5–A.8; nessuna modifica WordPress, nessuna nuova immagine, nessuna variazione ai contatori già registrati. Priorità e collocazione operativa definitiva da determinare alla conclusione della fase corrente.
