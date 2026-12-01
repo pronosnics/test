@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P05-L01",
   "row": 98,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_wordpress",
   "taxon": "Teucrium polium L. sensu fontium",
   "destination": {
     "id": 8776,
@@ -105,5 +105,57 @@
     "applied": 2,
     "pending": 20
   },
-  "next": "approval, verify metadata/full text where available, backup and SQL dedup, insert in hub, then Matricaria aurea. A3 closed A5–A8 not started."
+  "next": "approval, verify metadata/full text where available, backup and SQL dedup, insert in hub, then Matricaria aurea. A3 closed A5–A8 not started.",
+  "closure": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L01",
+    "row": 98,
+    "status": "applied_verified_wordpress",
+    "approval": "explicit",
+    "record": {
+      "id": 8776,
+      "modified_gmt": "2026-12-01 17:56:05"
+    },
+    "sources": [
+      9895,
+      9897,
+      9899,
+      9901,
+      9903,
+      9905
+    ],
+    "reuse": [
+      775,
+      9892
+    ],
+    "inline_links": 8,
+    "atlas_relations": 0,
+    "prewrite": {
+      "commit": "85df434f5c684d26ee087889e1b4ce74fce3adc9",
+      "blob": "93ed8abb4028c9f6a93ce9912138e338217d9fa3",
+      "sql_duplicates": 0,
+      "backup": "ed0018288f42 six components; restore not tested"
+    },
+    "checks": {
+      "exact_content": true,
+      "original_preserved": true,
+      "all_other_fields_unchanged": true,
+      "published": true,
+      "featured_media": 8793,
+      "new_sources_publish": true,
+      "http_anonymous": false
+    },
+    "verification": "POWO direct; Ali-Shtayeh table transcription voucher 6501, not independently redetermined; Savvidou abstract; Dag PMC6074566 full HTML; LiverTox NBK548282 reader direct; supplementary 1995 title indexed, 2012 no abstract, 2024 abstract confounders, not added. No automatic transfer of species identity or mechanism.",
+    "reserves": "All previous retained. Grilli Caiola p84 facsimile and p50 index discrepancy, Savvidou full text and actual clinical sample authentication not verified. Dag author spelling as indexed; supplementary full texts not verified. No image, new monograph/identification, structured page links or HTTP anonymous verification.",
+    "counts": {
+      "applied": 3,
+      "pending": 19,
+      "new_sources": 11,
+      "structured_relations": 5,
+      "inline_links": 11,
+      "unique_updated_records": 3
+    },
+    "next": "Matricaria aurea row 51",
+    "closure_commit": "64a5da617177889d2d2742de3ebd47bf7bd90b45"
+  }
 }
