@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L01",
+  "row": 51,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Matricaria aurea (Loefl.) Sch.Bip.",
+  "destination": {
+    "id": 8776,
+    "modified_gmt": "2026-12-01 17:56:05",
+    "section": "Etnobotanica regionale: specie di confronto, non attestazioni bibliche",
+    "coverage": "Phagnalon and Teucrium present, Matricaria absent. Existing Cota palaestina #4774/4775 and Anthemis cotula #4752/4753 are separate taxa; no transfer of evidence or new identification."
+  },
+  "taxonomy": {
+    "accepted": "Matricaria aurea (Loefl.) Sch.Bip.",
+    "family": "Asteraceae",
+    "publication": "Bonplandia (Hannover) 8:369 (1860)",
+    "basionym": "Cotula aurea Loefl., Iter Hispan.:163 (1758)",
+    "habit": "annual",
+    "range": "Mediterranean to NW India and Arabian Peninsula; native Palestine and Sinai",
+    "ipni": "231828-1",
+    "verification": "POWO direct HTML, protologues not collated"
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Matricaria aurea (Loefl.) Sch.Bip.",
+      "url": "https://powo.science.kew.org/taxon/231828-1",
+      "verification": "direct HTML taxonomy, synonyms and distribution"
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p.84",
+      "note": "prior P03 contextual record; facsimile not newly collated"
+    },
+    {
+      "id": 9899,
+      "locator": "table 1 p.223; table 3 p.231",
+      "note": "Ali-Shtayeh et al. 2000, abstract and HTML transcription of table 1: voucher 6503, 36 informants cited use, 17 respiratory, fidelity level 47%; not clinical response. Table 3 other uses not proposed. Herbarium voucher not physically examined."
+    }
+  ],
+  "proposed": {
+    "html": "<h3><em>Matricaria aurea</em> (Loefl.) Sch.Bip.</h3><p>Erba annuale delle Asteraceae, nativa anche in Palestina e Sinai secondo Kew POWO; il nome attuale deriva dal basionimo <em>Cotula aurea</em> Loefl. Grilli Caiola et al. (2013, p.84) la richiamano nel contesto delle tradizioni medicinali regionali. Ali-Shtayeh et al. (2000, tabella 1, p.223, voucher 6503) riportano 36 informatori che ne citano l'uso, 17 per disturbi respiratori. Il 47% è un indice di fedeltà delle citazioni, non un tasso di risposta terapeutica. Non si dimostra efficacia clinica o sicurezza di preparazioni; non trasferire indicazioni dalla camomilla comune o da altre Asteraceae. Non è documentata una specifica attestazione biblica da queste fonti.</p>",
+    "counts": {
+      "new_sources": 1,
+      "reuse": 2,
+      "inline_links": 3,
+      "hub_update": 1,
+      "structured_relations": 0,
+      "new_monographs": 0,
+      "new_images": 0
+    }
+  },
+  "dedup": "Atlas search Matricaria aurea only #9899; exact 231828-1 zero. SQL metadata verification prewrite still needed.",
+  "reserves": "All preceding maintained; article HTML transcription not facsimile, voucher not physically examined, Grilli Caiola p84 and protologues not newly collated. No WP writes Matricaria before approval.",
+  "progress": {
+    "applied": 3,
+    "pending": 19
+  },
+  "next": "specific approval, backup/SQL prewrite, apply/readback; then Paronychia argentea. A3 closed A5–A8 not started."
+}
