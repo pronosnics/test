@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P04-L05 / 14",
   "species": "Salvia hierosolymitana Boiss.",
-  "stage": "APPROVATO; prewrite verificato",
+  "stage": "PUBBLICATO E RILETTO",
   "input": {
     "previous_closure": "aec8eda17d526aa9b1c1e17412243fd98442b639",
     "initial_checkpoint": "531241d1cc441802e27508d8a74849b7b7028287",
@@ -222,7 +222,7 @@
     "Tutte riserve precedenti preservate; nessuna scrittura WP, nessuna nuova immagine; controllo backup/duplicati da ripetere.",
     "EMA pulegone #7197 già esistente, citato nel testo; relazione aggiuntiva non creata rispetto alle 16 approvate. PDF EMA accesso 429, testo indicizzato p.18. Pedreros 1990 ancora da collazionare."
   ],
-  "next": "Approvazione delle due monografie, 7 fonti, 5 riusi, 16 relazioni e 1 identificazione controversa; completare verifiche bibliografiche, prewrite, pubblicazione e rilettura; poi Tamarix nilotica.",
+  "next": "A4-P04-L05 / 15 Tamarix nilotica in sola lettura.",
   "approval": "Utente: approvo",
   "prewrite": {
     "backup": "ed0018288f42 1 dicembre 11:19; sei archivi e checksum nello storico; precede L01, non restore test né verifica fisica archivi",
@@ -233,5 +233,21 @@
       7197
     ],
     "verification": "De Felice PubMed originale confermato PMID 16732524, autori, modello murino e quattro nuovi composti. Formisano bibliografia UNINA/UNIPA e abstract editore confermati. Kew record indicizzato confermato. PeerJ/PMC accesso 403/CAPTCHA, mantenuti riscontri precedenti. EMA/HMPC/258725/2015 Rev.1 (2016), fonte esistente #7197: pagina e PDF indicizzati, apertura PDF 429, nessun facsimile; p.18 organi bersaglio fegato e rene negli animali. Citazione testuale, nessuna relazione extra rispetto alle 16 autorizzate. Pedreros 1990 citazione e abstract indicizzato, non fonte aggiunta."
+  },
+  "closure": {
+    "file": "APPARATI_A4_P04_L05_SALVIA_HIEROSOLYMITANA_CHIUSURA_2026-12-01.json",
+    "commit": "d0cc4a7759f30bd2f674fd346827b66ddea8c610",
+    "blob": "dab4e4ce0045b6af1aa9ad0951dd78522697afaf"
+  },
+  "counts_cumulative": {
+    "candidates": 18,
+    "proposals": 14,
+    "published_botanical": 14,
+    "published_medicine": 13,
+    "new_sources": 112,
+    "new_bibliographical_relations": 190,
+    "new_identifications": 25,
+    "contextual_pending": 22,
+    "images": 0
   }
 }
