@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "phase": "A4-P04-L04 / 10",
-  "stage": "APPROVATO; prewrite verificato",
+  "stage": "PUBBLICATO E RILETTO",
   "species": "Lactuca tuberosa Jacq.",
   "input": {
     "previous_lot_closure": "ed17a0ccb1cb86c3ddaf0f8ee6c1302ab5f96ece",
@@ -225,11 +225,27 @@
     "Stojakowska: voucher e dati quantitativi recuperati da riproduzione testuale integrale; PDF editoriale non collazionato, voucher non ispezionato fisicamente; nessuna sicurezza clinica stabilita, nessuna posologia.",
     "Tutte riserve precedenti intatte incluso DOI SICI #9653. Nessuna immagine; backup storico antecedente, restore non collaudato."
   ],
-  "next": "Approvazione delle due monografie e apparati; completare verifiche mancanti, prewrite, pubblicazione e rilettura; poi Papaver umbonatum.",
+  "next": "A4-P04-L04 / 11 Papaver umbonatum in sola lettura.",
   "approval": "Utente: Approvo",
   "prewrite": {
     "backup": "ed0018288f42 1 dicembre 11:19; sei archivi e checksum nello storico; precede L01, non restore test né verifica fisica archivi",
     "sql_duplicate_candidates": 0,
     "verification": "POWO, IPNI, GRIN, Flora of Iraq, PubMed diretti; screenshot Marouf p364 e Şenkardeş p25; riproduzione testuale articolo integrale Stojakowska via Academia; BHL p307430 accesso 403."
+  },
+  "closure": {
+    "file": "APPARATI_A4_P04_L04_LACTUCA_TUBEROSA_CHIUSURA_2026-12-01.json",
+    "commit": "2de9bb30417fe0e788cb833a9e68d0ef84187e96",
+    "blob": "360ccd9d913f092263c721f2a3dfb6a8ef892f90"
+  },
+  "counts_cumulative": {
+    "candidates": 18,
+    "proposals": 10,
+    "published_botanical": 10,
+    "published_medicine": 9,
+    "new_sources": 85,
+    "new_bibliographical_relations": 140,
+    "new_identifications": 21,
+    "contextual_pending": 22,
+    "images": 0
   }
 }
