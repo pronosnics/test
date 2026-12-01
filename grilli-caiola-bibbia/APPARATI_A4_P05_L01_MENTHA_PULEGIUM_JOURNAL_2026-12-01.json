@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L01",
+  "status": "proposal_pending_specific_approval",
+  "plan_approval": "user approved P04 and P05 plan",
+  "matrix_row": 52,
+  "plan_blob": "f7e011bc1400cc726636b039cf547c6e699548b2",
+  "taxon": "Mentha pulegium L.",
+  "destinations": [
+    {
+      "id": 2006,
+      "type": "pdb_plant",
+      "modified_gmt": "2026-11-26 20:38:21",
+      "existing_citations": 19,
+      "existing_ema_link": 5431
+    },
+    {
+      "id": 7199,
+      "type": "pdb_medicine",
+      "modified_gmt": "2026-11-26 20:19:24",
+      "existing_citations": 6,
+      "existing_ema_link": 5438
+    }
+  ],
+  "coverage": "Both distinguish M. pulegium from M. longifolia, already cover chemotype variability and EMA risk. Gap: specific human pennyroyal poisoning and exact historical locator. No revision of primary taxon or evidence level, no new identification.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kew POWO — Mentha pulegium L.",
+      "url": "https://powo.science.kew.org/taxon/451022-1",
+      "verification": "direct HTML; accepted, Palestine native"
+    },
+    {
+      "id": "S2",
+      "title": "LiverTox — Pennyroyal Oil",
+      "authors": "NIDDK",
+      "year": 2020,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK548673/",
+      "verification": "direct HTML, last update 2020-03-28, clinical hepatotoxicity and mechanism; pennyroyal may refer to Mentha or Hedeoma; avoid attribution of all cases to authenticated M. pulegium"
+    },
+    {
+      "id": "S3",
+      "title": "Pennyroyal toxicity: measurement of toxic metabolite levels in two cases and review of the literature",
+      "authors": "I.B. Anderson; W.H. Mullen; J.E. Meeker; S.C. Khojasteh-Bakht; S. Oishi; S.D. Nelson; P.D. Blanc",
+      "year": 1996,
+      "journal": "Ann Intern Med 124(8):726–734",
+      "doi": "10.7326/0003-4819-124-8-199604150-00004",
+      "pmid": 8633832,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8633832/",
+      "verification": "indexed primary abstract, DOI verified, full text not retrieved"
+    }
+  ],
+  "reuse": [
+    {
+      "id": 7197,
+      "note": "EMA already linked to both; no duplicate link"
+    },
+    {
+      "id": 775,
+      "note": "Grilli Caiola p101 already linked both; earlier text not newly collated"
+    },
+    {
+      "id": 6730,
+      "note": "Pliny already linked #2006 to §§144–151; add distinct locator §§152ff for puleium, verify precise bounds before write; P03 locator XX.133 discrepancy, not silently correct source"
+    }
+  ],
+  "proposed": {
+    "plant_append": "Il puleggio (Mentha pulegium L.) è una specie distinta, presente anche nella flora palestinese (Kew POWO). Il termine latino puleium, discusso da Plinio nella Naturalis historia XX, §152 e seguenti, appartiene alla tradizione botanico-medica antica; non identifica la menta evangelica. L'olio di puleggio ha causato gravi intossicazioni umane; si veda la scheda medicinale per i limiti di questa comparazione.",
+    "medicine_append": "L'olio di puleggio (pennyroyal oil, denominazione commerciale riferibile anche a Hedeoma pulegioides) è associato a intossicazioni umane con necrosi epatica acuta, insufficienza renale, danni neurologici e insufficienza multiorgano, anche fatale. Anderson et al. (1996) documentano metaboliti del pulegone in casi clinici; LiverTox (2020) riassume la casistica. Il pulegone può essere bioattivato a mentofurano e altri metaboliti reattivi. La tossicità dipende da preparazione ed esposizione; non equivale a prova clinica di tossicità di ogni preparazione di M. longifolia. Non ingerire olio di puleggio né impiegarlo come rimedio in gravidanza o nei bambini; sospetta ingestione richiede assistenza urgente. Non stabilire dosi sicure da casi clinici.",
+    "links": [
+      {
+        "object": 2006,
+        "source": "S1"
+      },
+      {
+        "object": 2006,
+        "source": 6730,
+        "locator": "NH XX §152 ss.; precise bounds before write"
+      },
+      {
+        "object": 2006,
+        "source": "S2"
+      },
+      {
+        "object": 7199,
+        "source": "S2"
+      },
+      {
+        "object": 7199,
+        "source": "S3"
+      }
+    ],
+    "counts": {
+      "existing_monographs": 2,
+      "new_sources": 3,
+      "new_relations": 5,
+      "new_monographs": 0,
+      "new_identifications": 0
+    }
+  },
+  "additional_candidate": {
+    "title": "Bakerink et al. 1996 Pediatrics 98:944–947",
+    "doi": "10.1542/peds.98.5.944",
+    "pmid": 8909490,
+    "note": "infant toxicity from mint tea; indexed primary abstract, full text not examined; consider before any addition; not in three-source proposal"
+  },
+  "dedup": "Atlas search no match pennyroyal, exact DOI, NBK548673, 451022-1, Bakerink. SQL metadata confirmation still required; source #6805 on #2006 has two distinct localizers, not delete.",
+  "reserves": "All previous maintained. No new WP writes or image. Backup fresh check and exact metadata/DOI dedup before write, verify Pliny locator, no blanket transfer of safety or treatment.",
+  "next": "approval of targeted integration, verification and readback, then Phagnalon rupestre / Teucrium polium priority; A3 closed, A5–A8 not started",
+  "counts": {
+    "contextual_total": 22,
+    "proposed": 1,
+    "applied": 0
+  }
+}
