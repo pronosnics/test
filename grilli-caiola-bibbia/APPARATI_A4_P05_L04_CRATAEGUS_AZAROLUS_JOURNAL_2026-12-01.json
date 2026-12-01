@@ -3,7 +3,7 @@
   "phase": "A4-P05-L04",
   "row": 30,
   "original_matrix_lot": "L03",
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_local",
   "taxon": "Crataegus azarolus L.",
   "destination": {
     "id": 557,
@@ -84,9 +84,182 @@
   },
   "dedup": "Native searches Crataegus azarolus, C. aronia, taxon IDs 324722-2, 50970769-1, 722954-1 empty. Existing #6062 and #775 reused; no duplicate source. Recheck prewrite.",
   "progress": {
-    "applied": 15,
-    "pending": 7
+    "applied": 16,
+    "pending": 6,
+    "new_sources": 41,
+    "structured_relations": 31,
+    "inline_links": 30,
+    "internal_crosslinks": 3,
+    "distinct_updated_records": 6
   },
   "reserves": "All preceding maintained, Grilli p135 and Benzaquen table facsimiles not visually collated; no physical charcoal reexamination; original protologue not collated; Zohary 1982 p28 not independently checked this turn and not relied on; WPVibe 111/100 zero remaining, backup ed0018288f42 last documented, restore untested. No WP writes for this species before approval.",
-  "next": "specific approval, prewrite, apply/readback; then Lycium shawii"
+  "next": "A4-P05-L04 Lycium shawii",
+  "applied": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L04",
+    "row": 30,
+    "taxon": "Crataegus azarolus L.",
+    "status": "applied_verified_local",
+    "record": {
+      "id": 557,
+      "modified_gmt": "2026-12-01 20:20:56",
+      "plate": 575,
+      "relations_before": 7,
+      "relations_after": 10
+    },
+    "sources": [
+      9976,
+      9978
+    ],
+    "reuse": [
+      775,
+      6062
+    ],
+    "relations": [
+      7189,
+      7190,
+      7191
+    ],
+    "internal_crosslink": 9600,
+    "snapshot": "6606db2b82c8f79fc3078d547f1e9f2393bbb564",
+    "checks": {
+      "old_html_preserved": true,
+      "exact_append": true,
+      "meta_unchanged": true,
+      "published": true,
+      "sources_publish": true,
+      "old_relations_preserved": true,
+      "new_relations": true,
+      "count": true,
+      "doi_groups_unchanged": true,
+      "internal_link": true,
+      "hybrid_unchanged": true
+    },
+    "doi_scan": {
+      "before": 883,
+      "after": 883,
+      "groups": 5
+    },
+    "audit": {
+      "success": true,
+      "data": {
+        "mode": "local",
+        "items": [
+          {
+            "id": 557,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 575,
+              "plate_id": 575,
+              "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/tavola-botanica_pistacia-terebinthus.webp",
+              "featured_alt": "Terebinto Pistacia terebinthus: albero deciduo mediterraneo, foglie pennate, germogli rossastri, piccoli frutti e resina aromatica"
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 4,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 9976,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 9978,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 6062,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 9600,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 2,
+            "missing_alt_count": 0,
+            "warnings": [
+              "plate_not_found_in_main",
+              "plate_featured_metadata_check"
+            ],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          }
+        ],
+        "count": 5,
+        "public_http_verified": false
+      }
+    },
+    "backup": {
+      "id": "ed0018288f42",
+      "last_documented": "2026-12-01 11:19 Europe/Rome",
+      "fresh_check": false,
+      "restore_tested": false
+    },
+    "source_verification": "POWO species, variety and synonym direct HTML confirmed; Benzaquen table 1 original HTML text confirms 24 (2.1%); PDF facsimile not collated.",
+    "reserves": "All preceding maintained, Grilli p135 and Benzaquen table facsimiles not visually collated; no physical charcoal reexamination; original protologue not collated; Zohary 1982 p28 not independently checked this turn and not relied on; WPVibe 111/100 zero remaining, backup ed0018288f42 last documented, restore untested. Applied after explicit approval; renderer local, not anonymous HTTP.",
+    "counts": {
+      "applied": 16,
+      "pending": 6,
+      "new_sources": 41,
+      "structured_relations": 31,
+      "inline_links": 30,
+      "internal_crosslinks": 3,
+      "distinct_updated_records": 6
+    },
+    "next": "A4-P05-L04 Lycium shawii"
+  }
 }
