@@ -1,0 +1,72 @@
+{
+  "id": 9653,
+  "issue": "sanitize_text_field removes literal angle brackets and percent-encoded characters in pdb_doi. Empty dedicated field rather than incorrect DOI; exact identifier escaped in body and URL. Technical reserve, no bypass.",
+  "before": {
+    "success": true,
+    "data": {
+      "id": 9653,
+      "type": "pdb_source",
+      "title": "Effect of Eryngium creticum on the haemolytic activities of snake and scorpion venoms",
+      "body_text": "DOI confermato da riscontri bibliografici; risultati emolitici discordanti riportati nella revisione 2016, originale integrale non acquisito. Phytotherapy Research 11(7):540–542Documento o record bibliografico originale.",
+      "body_html_base64": "PHA+RE9JIGNvbmZlcm1hdG8gZGEgcmlzY29udHJpIGJpYmxpb2dyYWZpY2k7IHJpc3VsdGF0aSBlbW9saXRpY2kgZGlzY29yZGFudGkgcmlwb3J0YXRpIG5lbGxhIHJldmlzaW9uZSAyMDE2LCBvcmlnaW5hbGUgaW50ZWdyYWxlIG5vbiBhY3F1aXNpdG8uIFBoeXRvdGhlcmFweSBSZXNlYXJjaCAxMSg3KTo1NDDigJM1NDI8L3A+PHA+PGEgaHJlZj0iaHR0cHM6Ly9kb2kub3JnLzEwLjEwMDIvKFNJQ0kpMTA5OS0xNTczKDE5OTcxMSkxMTo3JTNDNTQwOjpBSUQtUFRSMTUwJTNFMy4wLkNPOzItOSI+RG9jdW1lbnRvIG8gcmVjb3JkIGJpYmxpb2dyYWZpY28gb3JpZ2luYWxlPC9hPi48L3A+",
+      "excerpt_text": "",
+      "status": "draft",
+      "modified_gmt": "0000-00-00 00:00:00",
+      "url": "https://piantedellabibbia.altervista.org/?post_type=pdb_source&p=9653",
+      "meta": {
+        "pdb_authors": "A. Alkofahi; A. J. Sallal; A. M. Disi",
+        "pdb_title_full": "Effect of Eryngium creticum on the haemolytic activities of snake and scorpion venoms",
+        "pdb_year": "1997",
+        "pdb_source_type": "article",
+        "pdb_publisher": "Phytotherapy Research 11(7):540–542",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "10.1002/(SICI)1099-1573(199711)11:7540::AID-PTR1503.0.CO;2-9",
+        "pdb_url": "https://doi.org/10.1002/(SICI)1099-1573(199711)11:7%3C540::AID-PTR150%3E3.0.CO;2-9",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": "revisionata"
+      }
+    }
+  },
+  "r": {
+    "success": true,
+    "data": {
+      "updated": true,
+      "id": 9653,
+      "status": "draft",
+      "modified_gmt": "2026-12-01 13:15:21",
+      "meta_updated": [
+        "pdb_doi"
+      ]
+    }
+  },
+  "after": {
+    "success": true,
+    "data": {
+      "id": 9653,
+      "type": "pdb_source",
+      "title": "Effect of Eryngium creticum on the haemolytic activities of snake and scorpion venoms",
+      "body_text": "Alkofahi A., Sallal A.J., Disi A.M. (1997), Phytotherapy Research 11(7):540–542. DOI: 10.1002/(SICI)1099-1573(199711)11:7&lt;540::AID-PTR150&gt;3.0.CO;2-9. Risultati emolitici discordanti riportati nella revisione di Kikowska et al. (2016); originale integrale non acquisito.Record DOI.",
+      "body_html_base64": "PHA+QWxrb2ZhaGkgQS4sIFNhbGxhbCBBLkouLCBEaXNpIEEuTS4gKDE5OTcpLCBQaHl0b3RoZXJhcHkgUmVzZWFyY2ggMTEoNyk6NTQw4oCTNTQyLiBET0k6IDEwLjEwMDIvKFNJQ0kpMTA5OS0xNTczKDE5OTcxMSkxMTo3Jmx0OzU0MDo6QUlELVBUUjE1MCZndDszLjAuQ087Mi05LiBSaXN1bHRhdGkgZW1vbGl0aWNpIGRpc2NvcmRhbnRpIHJpcG9ydGF0aSBuZWxsYSByZXZpc2lvbmUgZGkgS2lrb3dza2EgZXQgYWwuICgyMDE2KTsgb3JpZ2luYWxlIGludGVncmFsZSBub24gYWNxdWlzaXRvLjwvcD48cD48YSBocmVmPSJodHRwczovL2RvaS5vcmcvMTAuMTAwMi8oU0lDSSkxMDk5LTE1NzMoMTk5NzExKTExOjclM0M1NDA6OkFJRC1QVFIxNTAlM0UzLjAuQ087Mi05Ij5SZWNvcmQgRE9JPC9hPi48L3A+",
+      "excerpt_text": "",
+      "status": "draft",
+      "modified_gmt": "2026-12-01 13:15:21",
+      "url": "https://piantedellabibbia.altervista.org/?post_type=pdb_source&p=9653",
+      "meta": {
+        "pdb_authors": "A. Alkofahi; A. J. Sallal; A. M. Disi",
+        "pdb_title_full": "Effect of Eryngium creticum on the haemolytic activities of snake and scorpion venoms",
+        "pdb_year": "1997",
+        "pdb_source_type": "article",
+        "pdb_publisher": "Phytotherapy Research 11(7):540–542",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "",
+        "pdb_url": "https://doi.org/10.1002/(SICI)1099-1573(199711)11:7%3C540::AID-PTR150%3E3.0.CO;2-9",
+        "pdb_rights": "",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": "revisionata"
+      }
+    }
+  }
+}
