@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P05-L01",
   "row": 86,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_wordpress",
   "taxon": "Salvia fruticosa Mill.",
   "destination": {
     "id": 8776,
@@ -74,5 +74,56 @@
     "applied": 6,
     "pending": 16
   },
-  "next": "specific approval, backup/SQL prewrite, apply/readback; reconcile seven L01 rows, close lot and prepare L02. A3 closed A5–A8 not started."
+  "next": "specific approval, backup/SQL prewrite, apply/readback; reconcile seven L01 rows, close lot and prepare L02. A3 closed A5–A8 not started.",
+  "closure": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L01",
+    "row": 86,
+    "status": "applied_verified_wordpress",
+    "approval": "explicit",
+    "record": {
+      "id": 8776,
+      "modified_gmt": "2026-12-01 18:53:43"
+    },
+    "sources": [
+      9927,
+      9929,
+      9931
+    ],
+    "reuse": [
+      775,
+      9899
+    ],
+    "inline_links": 5,
+    "atlas_relations": 0,
+    "prewrite": {
+      "commit": "8b3b0d4185ac0dae5db154719db1bb78030ffcdc",
+      "blob": "347108192bfd6aa9af7a1508740a6a0681d6f7da",
+      "backup": "ed0018288f42 last checked previous intervention same day, six components; restore not tested; fresh check WPVibe limit",
+      "dedup": "native searches zero, normalized DOI scan 876 before and 877 after, five unrelated pre-existing groups; SQL blocked"
+    },
+    "checks": {
+      "exact_content": true,
+      "original_preserved": true,
+      "all_other_fields_unchanged": true,
+      "published": true,
+      "featured_media": 8793,
+      "new_sources_publish": true,
+      "http_anonymous": false,
+      "new_doi_groups": 0
+    },
+    "verification": "POWO direct; Ali-Shtayeh HTML transcription voucher 5418 27/20/74%; EMA final report pages 12 and 15 screenshot directly checked, official page confirms no monograph; public statement 429, Elbetieha abstract indexed, full text 403 and PubMed direct CAPTCHA. EMA summary supports animal evidence.",
+    "reserves": "All preceding maintained, protologues, original facsimiles and physical vouchers not collated, Elbetieha full text unavailable, separate public statement 429. Fresh backup/SQL blocked, backup physical integrity/restore untested. No new images/monographs/identifications, no anonymous HTTP verification.",
+    "counts": {
+      "applied": 7,
+      "pending": 15,
+      "new_sources": 22,
+      "structured_relations": 5,
+      "inline_links": 30,
+      "internal_crosslinks": 1,
+      "unique_updated_records": 3
+    },
+    "next": "reconcile L01, then Centaurea solstitialis row 16",
+    "closure_commit": "7b3a8c4ba6fe9a731997f08866982db46bd83ed8"
+  }
 }
