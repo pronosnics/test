@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P04-L06",
+  "number": 17,
+  "status": "proposal_pending_approval",
+  "taxon": "Verbascum fruticulosum Post",
+  "checkpoint_previous": {
+    "plant": 9831,
+    "medicine": 9832,
+    "verified": "WP search publish and roadmap readback"
+  },
+  "a4": {
+    "row": 111,
+    "page": 156,
+    "pdf_page": 158,
+    "previous_journal": "APPARATI_A4_P03_L10_MONOCOCCO_TULIPANO_TIMO_VERBASCHI_2026-12-01.json",
+    "note": "Maillat and Maillat 1999 hypothesis via Grilli Caiola, prior text collation; original Maillat and facsimile not verified."
+  },
+  "wordpress": {
+    "searches": [
+      "Verbascum",
+      "fruticulosum",
+      "sinaiticum",
+      "10.1248/cpb.45.2029",
+      "10.1016/j.eujim.2023.102256",
+      "Alkowni",
+      "Verbasci flos"
+    ],
+    "results": "zero relevant nominal records; search not SQL/meta-level dedup; family taxonomy ID not resolved; no writes"
+  },
+  "new_sources": [
+    {
+      "id": "S1",
+      "title": "Kew POWO — Verbascum fruticulosum Post",
+      "url": "https://powo.science.kew.org/taxon/811107-1",
+      "note": "accepted, subshrub, native Lebanon-Syria, Palestine, Saudi Arabia, Sinai"
+    },
+    {
+      "id": "S2",
+      "title": "IPNI — Verbascum fruticulosum Post",
+      "url": "https://www.ipni.org/n/811107-1",
+      "note": "Bull. Herb. Boissier 1:405 (1893); protologue not collated"
+    },
+    {
+      "id": "S3",
+      "title": "World Flora Online — Verbascum fruticulosum Post",
+      "url": "https://www.worldfloraonline.org/taxon/wfo-0000420684",
+      "note": "name and family confirmed, Saudi Arabia not listed in displayed distribution; follow POWO for range"
+    },
+    {
+      "id": "S4",
+      "title": "Flora of Israel and adjacent areas — Verbascum fruticulosum",
+      "url": "https://flora.org.il/plants/verfru/",
+      "note": "yellow corolla 25–40 mm; capsule 4–6 mm; lower stem leaves not decurrent; woody base; transitions to desert mullein reported"
+    },
+    {
+      "id": "S5",
+      "authors": "Miyase T; Horikoshi C; Yabe S; Miyasaka S; Melek FR; Kusano G",
+      "year": 1997,
+      "title": "Saikosaponin Homologues from Verbascum spp. The Structures of Mulleinsaponins I–VII",
+      "journal": "Chemical and Pharmaceutical Bulletin 45(12):2029–2033",
+      "doi": "10.1248/cpb.45.2029",
+      "pmid": 9433773,
+      "url": "https://www.jstage.jst.go.jp/article/cpb1958/45/12/45_12_2029/_article",
+      "note": "Experimental p2032: material Sinai 1995, compounds 11 buddlejasaponin I, 12 mulleinsaponin IV, 13 mulleinsaponin V. PDF text retrieved, screenshot timeout; no transfer of seven novel compounds to this species."
+    },
+    {
+      "id": "S6",
+      "authors": "Alkowni R; Jaradat N; Fares S",
+      "year": 2023,
+      "title": "Total phenol, flavonoids, and tannin contents, antimicrobial, antioxidant, vital digestion enzymes inhibitory and cytotoxic activities of Verbascum fruticulosum",
+      "journal": "European Journal of Integrative Medicine 60:102256",
+      "doi": "10.1016/j.eujim.2023.102256",
+      "url": "https://staff-beta.najah.edu/media/published_research/2024/01/17/2023-Alkowni_et_al.-fares.pdf",
+      "note": "Original PDF pp2,4 screenshots verified; voucher Pharm-PCT-2593, Nablus June 2019; aerial parts vs leaves wording; screening not structural identification; in vitro only. E. floccosum MIC abstract 3.13 vs table 1.56 mg/mL; HeLa IC50 3.79 mg/mL exceeds maximum tested 0.5 mg/mL; DPPH 0.71 µg/mL below listed minimum 1 µg/mL; omit numerical efficacy conclusions. MTT/MTS terminology inconsistent. Preprint 10.2139/ssrn.4279129 not independent."
+    },
+    {
+      "id": "S7",
+      "title": "EMA — Verbasci flos",
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/verbasci-flos",
+      "note": "regulatory comparison only: thapsus, densiflorum, phlomoides flowers, not fruticulosum"
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "role": "A4 p156, indirect Maillat attribution"
+    },
+    {
+      "id": 3172,
+      "role": "comparative Salvia menorah debate"
+    },
+    {
+      "id": 3173,
+      "role": "comparative Salvia menorah debate"
+    }
+  ],
+  "proposed": {
+    "plant": {
+      "title": "Verbascum fruticulosum Post — Verbasco suffruticoso e analogia con la menorah",
+      "text": "Suffrutice delle Scrophulariaceae, legnoso alla base, con foglie semplici e fiori gialli. Frequenta steppe e ambienti aridi del Levante e del Sinai. La flora regionale descrive corolla 25–40 mm e capsula 4–6 mm; foglie cauline inferiori non decorrenti. Grilli Caiola et al. (2013, p.156) riferiscono la proposta di Maillat e Maillat (1999) di un confronto con la menorah; il testo biblico descrive un manufatto, non nomina il verbasco. L'analogia iconografica non prova un modello storico."
+    },
+    "medicine": {
+      "title": "Verbascum fruticulosum — Saponine triterpeniche e limiti delle evidenze medicinali",
+      "level": "preclinical",
+      "text": "Miyase et al. (1997) riportano isolamento di buddlejasaponina I e mulleinsaponine IV e V dal materiale di Sinai. Alkowni et al. (2023) studiano estratti di materiale palestinese con saggi fitochimici, antimicrobici, antiossidanti, enzimatici e cellulari; risultati in vitro non dimostrano efficacia terapeutica. Non trasferire al taxon indicazioni EMA per altre specie. Sicurezza umana, posologia, interazioni e uso in gravidanza/allattamento non stabiliti; non raccomandare automedicazione o sostituzione di terapie."
+    },
+    "links": {
+      "plant": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        775,
+        3172,
+        3173
+      ],
+      "medicine": [
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "count": 10
+    },
+    "identification": {
+      "quote_id": 3193,
+      "term_id": 3192,
+      "source_id": 775,
+      "classification": "controversial",
+      "scope": "analogia iconografica moderna, non identificazione lessicale o botanica del manufatto"
+    }
+  },
+  "reserves": [
+    "All previous reserves preserved",
+    "Maillat original and Post protologue not collated",
+    "Miyase screenshot timeout",
+    "Alkowni analytical discrepancies and clinical evidence absent",
+    "family term ID and metadata/DOI duplicates must be verified before WP writing",
+    "backup historical ed0018288f42 11:19 not restore-tested; current backup not verified"
+  ],
+  "cumulative": {
+    "published_botanical": 16,
+    "published_medicinal": 15,
+    "new_sources": 128,
+    "relations": 221,
+    "controversial": 26,
+    "contextual_pending": 22,
+    "images": 0
+  },
+  "next": "approval, targeted checks, publication/readback and checkpoint; then Verbascum sinaiticum. A3 closed; A5–A8 not started"
+}
