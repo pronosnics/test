@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P04-L05 / 13",
   "species": "Reichardia tingitana (L.) Roth",
-  "stage": "APPROVATO; prewrite verificato",
+  "stage": "PUBBLICATO E RILETTO",
   "input": {
     "previous_closure": "ebf64d11825fdc56f1419f65d1b0dea614d6e4f3",
     "roadmap_blob": "f6b784205d74267b724bd731377d1cdaba2fd837",
@@ -208,7 +208,7 @@
     "Daniewski 1988 DOI redirect 500, discrepanze catalogo 2014, pagina finale e ultimo autore. Abdel-Mogib 1993 e altri studi da collazionare; Abd-ElGawad integrale non disponibile. Salama 2022 voucher dichiarato, non fisicamente ispezionato; incongruenze classificazione GC-MS, provenienza e larvicida; confronto con possibile sovrapposizione Egyptian J Chem 2022. Nessuna prova clinica.",
     "Tutte riserve precedenti preservate. Nessuna nuova immagine; backup storico antecedente, restore non collaudato."
   ],
-  "next": "Approvazione delle due monografie, 6 fonti nuove, 4 riusi, completamento DOI #3414, 11 relazioni e 2 identificazioni; prewrite e pubblicazione, poi Salvia hierosolymitana.",
+  "next": "A4-P04-L05 / 14 Salvia hierosolymitana; candidati integrativi Reichardia da valutare separatamente.",
   "approval": "Utente: Vai, dopo richiesta di approvazione esplicita",
   "prewrite": {
     "backup": "ed0018288f42 2026-12-01 11:19; sei archivi e checksum nello storico; precede L01, non restore test né verifica fisica archivi",
@@ -232,5 +232,21 @@
       "year": 2022,
       "access": "PDF indicizzato, apertura timeout; campionamento Egitto 2022 distinto, indipendenza non certificata; non aggiunta senza approvazione."
     }
-  ]
+  ],
+  "closure": {
+    "file": "APPARATI_A4_P04_L05_REICHARDIA_TINGITANA_CHIUSURA_2026-12-01.json",
+    "commit": "aec8eda17d526aa9b1c1e17412243fd98442b639",
+    "blob": "83e5aa39d3190f25e683a95968f4dba53a61ddc7"
+  },
+  "counts_cumulative": {
+    "candidates": 18,
+    "proposals": 13,
+    "published_botanical": 13,
+    "published_medicine": 12,
+    "new_sources": 105,
+    "new_bibliographical_relations": 174,
+    "new_identifications": 24,
+    "contextual_pending": 22,
+    "images": 0
+  }
 }
