@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P04-L05 / 15",
+  "species": "Tamarix nilotica (Ehrenb.) Bunge",
+  "stage": "PROPOSTA SCIENTIFICA — in attesa di approvazione; nessuna scrittura WP",
+  "input": {
+    "previous_closure": "d0cc4a7759f30bd2f674fd346827b66ddea8c610",
+    "initial_checkpoint": "e7cddfb2640b2f01c4904dcd2da3cbf6e42a075d",
+    "sql_preliminary": "solo #8106 e #3821 preesistenti nei criteri verificati; seconda ricerca DOI Orabi e WFO zero; nessuna monografia autonoma",
+    "family_id": 80,
+    "comparators": [
+      3749,
+      3750,
+      3798,
+      3799,
+      3817,
+      3818,
+      3856,
+      3857
+    ],
+    "family_check": "SQL diretto conferma 3749,3798,3817,3856 tutte associate a Frankeniaceae #80; Tamaricaceae #77 conservata come riferimento storico; nessuna migrazione necessaria."
+  },
+  "taxonomy": {
+    "accepted": "Tamarix nilotica (Ehrenb.) Bunge",
+    "authority": "https://powo.science.kew.org/taxon/828178-1",
+    "ipni": "828178-1",
+    "publication": "Tent. Gen. Tamar.: 54 (1852)",
+    "basionym": "Tamarix gallica var. nilotica Ehrenb., Linnaea 2:269 (1827)",
+    "family": "Frankeniaceae sensu APG V (2026), incl. Tamaricaceae",
+    "order": "Caryophyllales",
+    "synonym_count": 29,
+    "synonyms": [
+      "Tamarix gallica var. nilotica Ehrenb.",
+      "Tamarix gallica subsp. nilotica (Ehrenb.) Maire",
+      "Tamarix arabica Bunge",
+      "Tamarix maris-mortui Gutmann",
+      "Tamarix scebelensis Chiov."
+    ],
+    "warning": "T. mannifera Ehrenb. ex Bunge non sinonimo secondo POWO (T. senegalensis DC.); GRIN sotto T. nilotica; mantenere divergenza."
+  },
+  "botanical": {
+    "title": "Tamarix nilotica (Ehrenb.) Bunge — Tamerice del Nilo e manna del deserto",
+    "slug": "tamarix-nilotica-tamerice-nilo-manna",
+    "body": [
+      "Identità. Specie accettata da POWO IPNI 828178-1, pubblicata in Tentamen Generis Tamaricum p.54 (1852); basionimo Tamarix gallica var. nilotica Ehrenb., Linnaea 2:269 (1827). Ordine Caryophyllales, famiglia Frankeniaceae secondo APG V (2026), punto 13, che include Tamaricaceae; IPNI, WFO e GRIN mantengono il nome tradizionale. Non si tratta di sinonimia di specie. APG V è fonte già presente nell'Atlante. POWO registra 29 sinonimi, tra cui due omotipici, e T. arabica, T. maris-mortui e T. scebelensis. Protologhi e tipi non collazionati.",
+      "Morfologia. Arbusto o piccolo albero fino a 6 m in Flora of Tropical East Africa e 10 m in Flora of Somalia. Foglie sessili, strette e imbricate, parzialmente amplessicauli, 1–3 mm; racemi allungati (5–9 cm in FTEA, 5–10 cm in Somalia), fiori bianchi o rosati con cinque sepali e petali, generalmente cinque stami (5–7 in FTEA); capsule, semi minuti circa 0,5 mm e ciuffo apicale di peli. Misure regionali, non universali; distinguere da altre tamerici mediante caratteri riproduttivi, non solo portamento. Le descrizioni delle flore sono riprodotte da Kew; pagine cartacee non collazionate.",
+      "Ecologia. POWO: dall'Egeo alla penisola arabica e all'Africa nordorientale e orientale, comprendendo Palestina, Sinai, Egitto; introdotta in Sardegna secondo POWO. FTEA documenta sponde dei corsi stagionali e rive lacustri, da vegetazione arborea decidua a boscaglia semidesertica; dati altitudinali 180–1340 m riferiti all'Africa orientale. Specie di ambienti aridi e salini; non trasferire valori di profondità radicale, fenologia o altezza di T. aphylla da Grilli Caiola. Materiale raccolto a Cairo e Taif nel marzo 2015 nello studio Sekkien 2018, Al-Wahat aprile 2019 nello studio Fayed 2023; documentazione sperimentale, non atlante distributivo.",
+      "Nomenclatura e manna. POWO tratta T. mannifera Ehrenb. ex Bunge come sinonimo di T. senegalensis DC., mentre USDA GRIN, record 80020, lo riconduce a T. nilotica. Grilli Caiola et al. 2013 p.134 seguono Zohary nel collegare i due nomi e segnalano la presenza al sud di Israele; non assumere identità universale dei materiali storici. Zohary 1982 pp.142–143 descrive melata di insetti su tamerici e limita la spiegazione naturalistica della manna; la didascalia del materiale raffigurato riguarda T. nilotica. Danin e la rassegna 2023 sulle mannas documentano il confronto pianta-insetto, non una dimostrazione storica del racconto biblico. La melata non è un essudato della pianta né la manna farmaceutica del frassino.",
+      "Bibbia. Esodo 16:4–15 descrive un nutrimento, non nomina la tamerice. Proposta una relazione controversa con il lemma mān, fonte Zohary #3826, per analogia naturalistica. Non trasferire identificazioni di T. senegalensis o T. aphylla; ʾēšel (Genesi 21:33 e 1 Samuele) non indica una specie determinabile. Grilli Caiola p.134 menziona T. nilotica nel contesto comparativo della voce T. aphylla; non propone una identificazione specifica di ʾēšel o ʿarʿār. Nessuna nuova relazione formale per questi lemmi."
+    ]
+  },
+  "medicine": {
+    "title": "Tamarix nilotica — Ellagitannini, polifenoli e limiti delle evidenze medicinali",
+    "slug": "tamarix-nilotica-ellagitannini-polifenoli-sicurezza",
+    "evidence": "preclinical",
+    "body": [
+      "Tradizione. Abouzid e Sleem 2011 riferiscono uso antisettico nella medicina tradizionale egiziana e attribuzioni ai papiri medici; testimonianza secondaria, papiri non collazionati e identità moderna non dimostrata. Sekkien et al. 2018 riportano ulteriori usi tradizionali citando altre opere; non costituiscono indicazioni cliniche. Distinguere fiori, foglie, parti aeree, melata di insetti e singoli estratti.",
+      "Orabi, Taniguchi e Hatano 2009, Phytochemistry 70(10):1286–1293, DOI 10.1016/j.phytochem.2009.07.019, PMID 19695651: abstract originale PubMed. Da foglie sono isolati un ellagitannino monomerico (nilotinin M1) e tre dimerici (nilotinins D1–D3), oltre a sei tannini già noti, con caratterizzazione spettroscopica e correlazioni chimiche. Non attribuire a tali molecole attività cliniche. Testo integrale e voucher non collazionati; ulteriori lavori dello stesso gruppo su nilotinins da esaminare separatamente.",
+      "Abouzid e Sleem 2011, Pharmaceutical Biology 49(4):392–395, DOI 10.3109/13880209.2010.518971, PMID 21284536: abstract riprodotto nel repertorio EPA HERO 3479766; PubMed CAPTCHA, editore 403. Estratto idroalcolico dei fiori, modello di danno epatico da tetracloruro di carbonio nel ratto e valutazione di marcatori ossidativi in ratti diabetici da allossana. Gli autori riferiscono miglioramento di alcuni marcatori biochimici. Non dimostra terapia dell'epatite, diabete o fibrosi nell'uomo. Voucher, dati tabellari e metodologia completa non verificati.",
+      "Sekkien et al. 2018, Molecules 23(6):1411, DOI 10.3390/molecules23061411, PMID 29891794, PMC6100050: testo originale HTML. Parti aeree in fioritura, campus German University al Cairo e monte Al-Taif, marzo 2015, identificazione Mohamed El Gebaly, erbario Ain Shams University, voucher dichiarato PHG-P-TN194; un solo codice riportato per due provenienze, attribuzione individuale non chiarita. Tabelle 1–2: profili HPLC-HRESI-QTOF-MS/MS della frazione solubile in alcool di estratti acquosi (ETN e STN), 17 annotazioni in ETN, 15 in STN, tra cui acido gallico, quercetina, nilocitin, kaempferolo e derivati solfatati. Identificazioni spettrometriche non necessariamente confermate mediante standard per ciascun composto. Modello di fibrosi epatica indotta da tetracloruro di carbonio, nove gruppi di dieci animali secondo §4.4, ma figure riportano n=6 per diversi endpoint: non presumere numero analizzato identico a quello assegnato. Con trattamento concomitante si osservano variazioni di marcatori epatici, idrossiprolina, α-SMA e mediatori infiammatori; istologia coerente con effetto protettivo nel modello. Non prova regressione di fibrosi già stabilita né efficacia clinica; dosi animali non trasferibili.",
+      "Fayed et al. 2023, BMC Complementary Medicine and Therapies 23:169, DOI 10.1186/s12906-023-03989-8, PMID 37226153: testo originale HTML. Fiori raccolti strada Al-Wahat, Egitto, aprile 2019, identificazione A. A. Fayed, erbario Assiut University; voucher depositato sotto lettera T, senza numero pubblicato. Frazione n-butanolica: 39 metaboliti annotati tentativamente mediante LC-LTQ-MS/MS, ulteriori annotazioni GNPS non sommabili automaticamente, NMR conferma classi chimiche. SRB su Huh-7 e MCF-7, IC50 riportate dagli autori 37 e >100 µg/mL; i valori di vitalità riportati per Huh-7 (51,89% a 10 µg/mL, 7,22% a 100 µg/mL) richiedono prudenza sulla stima IC50 e sul modello di fit, da non ricalcolare senza dati grezzi. Nessuna prova clinica oncologica; nessuna selettività rispetto a cellule normali dimostrata dal confronto fra le due linee tumorali.",
+      "Sicurezza. I tannini idrolizzabili e i polifenoli non dimostrano sicurezza umana; possibile legame dei tannini a proteine e altri composti come cautela generale, non interazione clinica specifica dimostrata. Mancano dati clinici di efficacia, sicurezza, interazioni e dosi specie-specifiche nelle fonti consultate. Non raccomandare estratti concentrati o automedicazione in particolare in gravidanza, allattamento, minori, patologie epatiche o terapie concomitanti. Non trasferire tossicologia o dosi da T. aphylla, T. senegalensis o altre specie. Le rassegne 2020/2024 sono contestuali, non prove autonome di efficacia."
+    ]
+  },
+  "new_sources": [
+    {
+      "key": "S1",
+      "title": "Kew POWO — Tamarix nilotica (Ehrenb.) Bunge",
+      "authors": "Royal Botanic Gardens, Kew",
+      "url": "https://powo.science.kew.org/taxon/828178-1",
+      "locator": "IPNI 828178-1; sinonimia, classificazione, areale",
+      "access": "HTML originale diretto; IPNI record consultato; APG V confermato",
+      "claim": "Nome accettato, 29 sinonimi, areale, Frankeniaceae",
+      "links": [
+        "plant"
+      ]
+    },
+    {
+      "key": "S2",
+      "title": "World Flora Online — Tamarix nilotica (Ehrenb.) Bunge",
+      "authors": "World Flora Online Consortium",
+      "url": "https://www.worldfloraonline.org/taxon/wfo-0000458651",
+      "locator": "WFO-0000458651; classificazione",
+      "access": "Record indicizzato e ricerca WFO, apertura diretta da verificare",
+      "claim": "Confronto tassonomico con classificazione Tamaricaceae",
+      "links": [
+        "plant"
+      ]
+    },
+    {
+      "key": "S3",
+      "title": "Flora of Somalia e Flora of Tropical East Africa — Tamarix nilotica",
+      "authors": "M. Thulin (ed.); D. R. Hunt (Tamaricaceae, Flora of Tropical East Africa, 1966)",
+      "publisher": "Kew POWO, riproduzioni delle descrizioni delle due flore; Flora of Somalia vol.1–4, aggiornamento 2008",
+      "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828178-1/general-information",
+      "locator": "Descriptions: Flora of Somalia; Flora of Tropical East Africa",
+      "access": "HTML diretto Kew; edizioni cartacee non collazionate; record separato perché descrizioni floristiche",
+      "claim": "Morfologia, caratteri riproduttivi, habitat, misure regionali",
+      "links": [
+        "plant"
+      ]
+    },
+    {
+      "key": "S4",
+      "title": "Monomeric and dimeric hydrolysable tannins of Tamarix nilotica",
+      "authors": "Mohamed A. A. Orabi; Shoko Taniguchi; Tsutomu Hatano",
+      "year": 2009,
+      "journal": "Phytochemistry 70(10):1286–1293",
+      "doi": "10.1016/j.phytochem.2009.07.019",
+      "pmid": 19695651,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19695651/",
+      "locator": "Abstract",
+      "access": "PubMed originale diretto; testo integrale e voucher non collazionati",
+      "claim": "Nilotinin M1, nilotinins D1–D3, altri ellagitannini isolati dalle foglie",
+      "links": [
+        "medicine"
+      ]
+    },
+    {
+      "key": "S5",
+      "title": "Hepatoprotective and antioxidant activities of Tamarix nilotica flowers",
+      "authors": "S. Abouzid; A. Sleem",
+      "year": 2011,
+      "journal": "Pharmaceutical Biology 49(4):392–395",
+      "doi": "10.3109/13880209.2010.518971",
+      "pmid": 21284536,
+      "url": "https://hero.epa.gov/reference/3479766/",
+      "locator": "Abstract riprodotto da EPA HERO 3479766",
+      "access": "Repertorio istituzionale diretto, PubMed CAPTCHA, editore 403",
+      "claim": "Estratto dei fiori, modelli animali e marcatori biochimici; non clinica",
+      "links": [
+        "medicine"
+      ]
+    },
+    {
+      "key": "S6",
+      "title": "Polyphenols from Tamarix nilotica: LC–ESI-MSn Profiling and In Vivo Antifibrotic Activity",
+      "authors": "Ahmed Sekkien; Noha Swilam; Sherif S. Ebada; Ahmed Esmat; Ahmed H. El-Khatib; Michael W. Linscheid; Abdel Nasser Singab",
+      "year": 2018,
+      "journal": "Molecules 23(6):1411",
+      "doi": "10.3390/molecules23061411",
+      "pmid": 29891794,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6100050/",
+      "locator": "Tab.1–2; §2.8; §4.1–4.4; fig.7–8",
+      "access": "HTML integrale originale PMC; voucher PHG-P-TN194 dichiarato",
+      "claim": "Profili fenolici comparati e modello nel ratto di fibrosi; limiti del campionamento e n per endpoint",
+      "links": [
+        "medicine"
+      ]
+    },
+    {
+      "key": "S7",
+      "title": "Chemical profiling and cytotoxic potential of the n-butanol fraction of Tamarix nilotica flowers",
+      "authors": "Marwa A. A. Fayed; Riham O. Bakr; Nermeen Yosri; Shaden A. M. Khalifa; Hesham R. El-Seedi; Dalia I. Hamdan; Mohamed S. Refaey",
+      "year": 2023,
+      "journal": "BMC Complementary Medicine and Therapies 23:169",
+      "doi": "10.1186/s12906-023-03989-8",
+      "pmid": 37226153,
+      "url": "https://link.springer.com/article/10.1186/s12906-023-03989-8",
+      "locator": "Methods; Results, tab.1–4; Ethics approval",
+      "access": "HTML integrale originale editore; voucher senza numero",
+      "claim": "Metaboliti tentativamente annotati e citotossicità in vitro, IC50 da interpretare criticamente",
+      "links": [
+        "medicine"
+      ]
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p.134; tab.6 p.182",
+      "links": [
+        "plant"
+      ],
+      "claim": "T. nilotica nel contesto di T. aphylla, sinonimia storica e manna"
+    },
+    {
+      "id": 8106,
+      "locator": "punto 13; elenco famiglie Caryophyllales",
+      "links": [
+        "plant"
+      ],
+      "claim": "APG V include Tamaricaceae nelle Frankeniaceae"
+    },
+    {
+      "id": 3820,
+      "locator": "POWO, IPNI 828162-1",
+      "links": [
+        "plant"
+      ],
+      "claim": "T. mannifera sinonimo di T. senegalensis secondo POWO"
+    },
+    {
+      "id": 3821,
+      "locator": "GRIN 80020/80022",
+      "links": [
+        "plant"
+      ],
+      "claim": "Trattamento alternativo T. mannifera sotto T. nilotica"
+    },
+    {
+      "id": 3826,
+      "locator": "pp.142–143",
+      "links": [
+        "plant"
+      ],
+      "claim": "Manna e melata, confronto naturalistico e limiti"
+    },
+    {
+      "id": 3831,
+      "locator": "Manna From the Desert and From the Bookshelf",
+      "links": [
+        "plant"
+      ],
+      "claim": "Confronto ecologico divulgativo, accesso storico indicizzato"
+    },
+    {
+      "id": 4580,
+      "locator": "Rassegna 2023, PMC10703725",
+      "links": [
+        "plant"
+      ],
+      "claim": "Manna e interazione pianta-insetto, contesto"
+    },
+    {
+      "id": 3763,
+      "locator": "Abstract, DOI 10.1016/j.jep.2019.112245",
+      "links": [
+        "medicine"
+      ],
+      "claim": "Rassegna di genere, non evidenza clinica specifica"
+    },
+    {
+      "id": 3764,
+      "locator": "Abstract, DOI 10.1007/s12272-024-01498-x",
+      "links": [
+        "medicine"
+      ],
+      "claim": "Rassegna di genere, non trasferire composti o efficacia"
+    }
+  ],
+  "identifications": [
+    {
+      "quote_id": 3851,
+      "term_id": 1777,
+      "source_id": 3826,
+      "status": "controversa",
+      "locator": "pp.142–143",
+      "claim": "Confronto naturalistico della melata degli insetti su T. nilotica, non identificazione esclusiva del nutrimento biblico."
+    }
+  ],
+  "reserves": [
+    "Protologhi e tipi non collazionati; WFO indicizzato, flore cartacee non collazionate. APG V e WP famiglia #80 confermati; nessuna migrazione. Grilli Caiola p.134 testo Library, non facsimile; Danin indicizzato e Zohary fonte già verificata nei checkpoint, non ricollazionata ora.",
+    "Orabi 2009 abstract; ulteriori lavori 2009/2013/2021 del gruppo Orabi da esaminare separatamente. Abouzid e Sleem abstract EPA, PubMed CAPTCHA e editore 403, voucher e dati integrali non recuperati. Papiri medici non collazionati.",
+    "Sekkien voucher unico per due provenienze, discrepanza n assegnato e n per endpoint, nessuna prova di regressione clinica. Fayed voucher senza numero e riserva stima IC50, dati grezzi/fit non collazionati, nessun controllo normale nel confronto citato. Nessuna sicurezza clinica o posologia stabilita.",
+    "Tutte riserve precedenti preservate, inclusa relazione aggiuntiva EMA #7197 per Salvia non autorizzata. Nessuna nuova immagine, nessuna scrittura WP; prewrite backup e duplicati da ripetere."
+  ],
+  "next": "Approvazione delle due monografie, 7 fonti, 9 riusi, 16 relazioni, 1 identificazione controversa; verifiche residue, prewrite, pubblicazione e rilettura; chiusura L05, poi L06 Triticum monococcum.",
+  "counts": {
+    "new_sources": 7,
+    "reuse": 9,
+    "botanical_relations": 10,
+    "medicine_relations": 6,
+    "identifications": 1,
+    "bibliographical_relations": 16
+  }
+}
