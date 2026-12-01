@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-01",
+  "status": "published_verified_local",
+  "approval": "explicit",
+  "sources": [
+    9862,
+    9863,
+    9864,
+    9865,
+    9866,
+    9867,
+    9868,
+    9869
+  ],
+  "reuse": [
+    775,
+    3172,
+    3173,
+    9848,
+    9850
+  ],
+  "plant": 9870,
+  "medicine": 9871,
+  "family": {
+    "id": 82,
+    "assigned_verified": true
+  },
+  "relations": [
+    7148,
+    7149,
+    7150,
+    7151,
+    7152,
+    7153,
+    7154,
+    7155,
+    7156,
+    7157,
+    7158,
+    7159,
+    7160
+  ],
+  "identification": {
+    "id": 726,
+    "status": "controversa",
+    "quote": 3193,
+    "term": 3192,
+    "source": 775
+  },
+  "readback": {
+    "all_10_publish": true,
+    "medicine_plant": 9870,
+    "level": "preclinical",
+    "doi": [
+      "10.3897/phytokeys.268.168267",
+      "10.1515/znc-2023-0157",
+      "10.2147/JEP.S437991",
+      "10.1186/s12906-016-1346-z",
+      "10.1186/s40816-026-00430-8"
+    ],
+    "relation_duplicates": 0,
+    "local_main_audit": true,
+    "editorial_notes": 0,
+    "http_anonymous": false,
+    "plate_missing": true
+  },
+  "backup": {
+    "nonce": "ed0018288f42",
+    "six_components": true,
+    "restore_test": false
+  },
+  "verification": [
+    "Elgindi facsimile p1534 confirmed 1999, title and author order Elgindi/Mabry/Melek/Miyase; 2012 digital only",
+    "Miyase p2032 screenshot confirmed V. fruticulosum compounds 11–13; species-specific V. sinaiticum complete assignment not established; no transfer",
+    "Mergia full HTML EM/002 Entoto March 2013, n=5/group, partial parasite reduction, intraperitoneal exposure",
+    "Tegegn indexed abstract and OpenAlex metadata; Dereje indexed abstract and OpenAlex, full text 403; WFO 502 indexed only"
+  ],
+  "reserves": [
+    "All prior reserves retained as historical register; Miyase p2032 screenshot resolved for fruticulosum only",
+    "Original Maillat and protologues not collated; Yemen contradiction retained",
+    "Tegegn and Dereje full texts/vouchers incomplete; additional 2025/2026 candidates not approved",
+    "Physical backup and HTTP anonymous not verified"
+  ],
+  "prewrite_commit": "abd356e1e1e17d793aa59e5440361a3fd165683b",
+  "cumulative": {
+    "botanical": 18,
+    "medicinal": 17,
+    "new_sources": 143,
+    "relations": 244,
+    "controversial": 28,
+    "contextual_pending": 22,
+    "images": 0
+  }
+}
