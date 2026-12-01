@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L02",
+  "row": 38,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Foeniculum vulgare Mill.",
+  "destination": {
+    "id": 6551,
+    "modified_gmt": "2026-12-01 19:19:21",
+    "reason": "#6551 existing comparative bitter herbs treatment; #4727 Anethum and #1485 Cuminum already distinguish fennel botanically; no autonomous fennel record; #1063 Mishnah already linked. No duplicate monographs."
+  },
+  "verification": {
+    "grilli": "Direct textual retrieval from user's Library PDF (Le piante nella Bibbia), printed p72 confirms optional addition to mixture and citation Delaveau 1982; bibliography confirms title Histoire et renouveau des plantes médicinales, Albin Michel Paris 1982. Facsimile not visually inspected; p72 also confirms prior Echinops and Centaurea wording.",
+    "powo": "Direct HTML taxon 842680-1; accepted, Gard.Dict.ed8 n1 (1768); Apiaceae, perennial; native Palestine and Sinai.",
+    "delaveau": "Wellcome catalogue direct HTML confirms author, title, Paris A.Michel [1982], 353 pp, Sciences d'aujourd'hui, ISBN 2226016295. Original text and passage locator not recovered.",
+    "mishnah": "Existing #1063 read; five ritual categories, no explicit modern name Foeniculum; no automatic equivalence. Sefaria search excerpt corroborates; full opened page dynamic loading."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Foeniculum vulgare Mill.",
+      "url": "https://powo.science.kew.org/taxon/842680-1",
+      "status": "direct_verified"
+    },
+    {
+      "title": "Pierre Delaveau — Histoire et renouveau des plantes médicinales (1982)",
+      "authors": "Pierre Delaveau",
+      "year": 1982,
+      "publisher": "Paris: Albin Michel, Sciences d'aujourd'hui, 353 p.",
+      "isbn": "2226016295",
+      "url": "https://wellcomecollection.org/works/nwucuy6z",
+      "status": "catalogue_metadata_only_indirect_citation",
+      "note": "Original content not consulted. Grilli Caiola p72 cites it for optional fennel addition; no page number for Delaveau established. Do not mark as content-verified."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p72",
+      "existing_relation": 4859
+    },
+    {
+      "id": 1063,
+      "locator": "Mishnah Pesaḥim 2:6",
+      "existing_relation": 4869
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Il finocchio nel confronto sulle erbe amare</h2><p>Grilli Caiola et al. (2013, p. 72), richiamando Delaveau (1982), menzionano il finocchio (<em>Foeniculum vulgare</em> Mill.) fra le possibili aggiunte alla mistura di erbe amare. Il riferimento a Delaveau è indiretto: l'edizione è identificata bibliograficamente, ma il passo originale non è stato verificato. Il finocchio è una specie accettata delle Apiaceae, nativa anche in Palestina e nel Sinai secondo Kew POWO, distinta dall'aneto (<em>Anethum graveolens</em>) e dal cumino (<em>Cuminum cyminum</em>). La Mishnah Pesaḥim 2:6 elenca cinque denominazioni rituali, non un elenco di specie linneane; non menziona esplicitamente il nome moderno del finocchio. La testimonianza di Grilli Caiola riguarda una possibile aggiunta e non dimostra l'identificazione con i <em>merorim</em> di Esodo 12:8 o Numeri 9:11, né costituisce una prescrizione rituale o un consiglio di raccolta.</p>",
+    "counts": {
+      "new_sources": 2,
+      "reuse": 2,
+      "new_structured_relations": 2,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO",
+        "object": 6551,
+        "locator": "Taxon 842680-1",
+        "claim": "Accepted name and native distribution, distinct genus."
+      },
+      {
+        "source": "Delaveau",
+        "object": 6551,
+        "locator": "Citazione indiretta in Grilli Caiola et al. 2013, p.72; originale non consultato",
+        "claim": "Bibliographic identification only; no direct proof of ritual usage."
+      }
+    ]
+  },
+  "dedup": "Atlas search Foeniculum, Delaveau, 842680-1 no dedicated source. #1063 and #775 already linked; do not duplicate. Fresh SQL/backup WPVibe blocked at previous check; native prewrite checks required.",
+  "reserves": "All preceding maintained; Delaveau original and locator unrecovered, Grilli Caiola text retrieved but facsimile not visually checked, no expansion into medicinal or regulatory review for contextual row. No WP writes before approval.",
+  "progress": {
+    "applied": 9,
+    "pending": 13
+  },
+  "next": "specific approval, prewrite check, apply/readback; then Reichardia picroides last L02. A3 closed A5–A8 not started."
+}
