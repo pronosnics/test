@@ -1,0 +1,283 @@
+{
+  "phase": "R09",
+  "date": "2026-12-01",
+  "status": "closed with explicit deferred iconographic reserves by user decision",
+  "authorization": "per le immagini sinceramente per ora andrei avanti poi farò io un controllo finale sulle tavole",
+  "matrix_blob": "7786de1412ad007a8a13abc3fe990c01b4cdd349",
+  "concordance": {
+    "rows": 113,
+    "legacy": 101,
+    "operational": 12,
+    "unresolved": [
+      {
+        "id": 6979,
+        "taxon": "Amomum subulatum",
+        "media_id": 6997,
+        "decision": "No exact legacy in register; Cinnamomum and other spices not equivalent",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 6551,
+        "taxon": "Cichorium pumilum",
+        "media_id": 6571,
+        "decision": "Distinct from C. endivia ATL-0063 and C. intybus ATL-0064",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 6177,
+        "taxon": "Triticum turgidum subsp. dicoccum",
+        "media_id": 6192,
+        "decision": "Explicit null legacy, added record 2026-11-25",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 4117,
+        "taxon": "Vicia faba",
+        "media_id": 4119,
+        "decision": "Operational ATL-0274 explicitly documented, legacy absent",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "ATL-0274"
+      },
+      {
+        "id": 5747,
+        "taxon": "Triticum turgidum subsp. durum",
+        "media_id": 5762,
+        "decision": "Not T. aestivum ATL-0260 or dicoccum",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 8330,
+        "taxon": "Typha latifolia",
+        "media_id": 8331,
+        "decision": "Do not copy T. angustata ATL-0265 or generic Typha #3980",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 6599,
+        "taxon": "Mandragora autumnalis",
+        "media_id": 6605,
+        "decision": "ATL-0141 is M. officinarum #5696, separate Kew taxon",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 6332,
+        "taxon": "Malus sylvestris",
+        "media_id": 6337,
+        "decision": "ATL-0139 is M. domestica, different taxon",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 3984,
+        "taxon": "Ulmus minor subsp. canescens",
+        "media_id": 3985,
+        "decision": "QA confirms WP ID, no explicit code in reviewed material",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 3996,
+        "taxon": "Urtica pilulifera",
+        "media_id": 3998,
+        "decision": "No explicit legacy or operational code confirmed, no transfer from other nettles",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 8677,
+        "taxon": "Salvia palaestina",
+        "media_id": 8681,
+        "decision": "Not S. judaica ATL-0222",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 6254,
+        "taxon": "Triticum aestivum subsp. spelta",
+        "media_id": 6256,
+        "decision": "Do not reuse common wheat ATL-0260 as subspecies code",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      }
+    ],
+    "registry": {
+      "blob": "efe34904b1de8c8a180ce7c5745fdf5e0a8559db",
+      "declared_count": 245,
+      "actual_records": 246,
+      "non_null_legacy": 245,
+      "unique_legacy": 245,
+      "null_records": [
+        {
+          "legacy_code": null,
+          "scientific_name_working": "Triticum turgidum subsp. dicoccum",
+          "live_status": "published_verified_2026-11-25",
+          "wp_id": 6177,
+          "verified_at": "2026-11-25",
+          "notes": "Nuova voce Grilli p.55; tavola #6192, codice legacy non assegnato."
+        }
+      ],
+      "interpretation": "245 coded entries plus one new uncoded entry; discrepancy explained, count field semantics not independently documented; preserve source"
+    }
+  },
+  "deferred": {
+    "priority": [
+      {
+        "plant": 427,
+        "media": 493,
+        "taxon": "Cyperus papyrus",
+        "issue": "Historical cap.8 reserve: lettering in plate; active featured=plate confirmed, no new visual inspection",
+        "live": {
+          "post_id": 427,
+          "featured_id": 493,
+          "plate_id": 493,
+          "attachment_id": 493,
+          "available_sizes": [
+            "medium",
+            "large",
+            "thumbnail",
+            "medium_large",
+            "pdb-card",
+            "full"
+          ],
+          "size": "full",
+          "url": "https://piantedellabibbia.altervista.org/wp-content/uploads/pdb-atlante/tavola-botanica_cyperus-papyrus.webp",
+          "bytes": 531300,
+          "sha256": "eb866259ddd650dd4bfef87a08eb84ad36aa258e711063a6008c4e376253fa1b",
+          "mime": "image/webp",
+          "width": 1086,
+          "height": 1448,
+          "alt": "Tavola botanica digitale originale del papiro (Cyperus papyrus L.), con culmi a sezione triangolare, ombrelle e spighette, rizomi e guaine basali",
+          "caption": "Illustrazione originale digitale ispirata alla Flora von Thomé; non facsimile storico.",
+          "metadata_sha256": "ba0f5ab8a0ce34c1f82986e098a931c068d7700c69b1eca1c1152427123daf58",
+          "note": "File locale WordPress; non certifica i byte consegnati dalla CDN/cache o da HTTP pubblico."
+        },
+        "unchanged": true
+      },
+      {
+        "plant": 2336,
+        "media": 2337,
+        "taxon": "Platanus orientalis",
+        "issue": "Historical cap.8 reserve: lettering in plate; active featured=plate confirmed, no new visual inspection",
+        "live": {
+          "post_id": 2336,
+          "featured_id": 2337,
+          "plate_id": 2337,
+          "attachment_id": 2337,
+          "available_sizes": [
+            "medium",
+            "large",
+            "thumbnail",
+            "medium_large",
+            "pdb-card",
+            "full"
+          ],
+          "size": "full",
+          "url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/atl-0161-platanus-orientalis-tavola-botanica.webp",
+          "bytes": 291438,
+          "sha256": "b9d1240da84716d357cba100ede7cc9df2979d3c197012341398306146cee0b4",
+          "mime": "image/webp",
+          "width": 1024,
+          "height": 1536,
+          "alt": "Tavola botanica originale del Platanus orientalis L.: platano orientale con foglie palmate, fiori maschili e femminili, infruttescenze globose pendenti, acheni, corteccia esfoliante e radici su riva fluviale",
+          "caption": "Platanus orientalis L. — platano orientale: tavola botanica originale, dettagli morfologici e paesaggio ripariale.",
+          "metadata_sha256": "1d6619613450ea7bebe2f54e1afbc655d932e6baff8cac3dffb9413515e044d7",
+          "note": "File locale WordPress; non certifica i byte consegnati dalla CDN/cache o da HTTP pubblico."
+        },
+        "unchanged": true
+      },
+      {
+        "plant": 942,
+        "media": 943,
+        "taxon": "Centaurea iberica",
+        "issue": "Cap.9 diagnostic pappus and involucral bracts not satisfactory; three proposed replacements not approved; textual mitigation not a substitute; current featured=plate confirmed",
+        "live": {
+          "post_id": 942,
+          "featured_id": 943,
+          "plate_id": 943,
+          "attachment_id": 943,
+          "available_sizes": [
+            "medium",
+            "large",
+            "thumbnail",
+            "medium_large",
+            "pdb-card",
+            "full"
+          ],
+          "size": "full",
+          "url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/tavola-botanica_centaurea-iberica.webp",
+          "bytes": 323282,
+          "sha256": "d6afc74ec18b668e8cafef2e5ca539f7f1f09f0e88f4d7730ac68653e4e15071",
+          "mime": "image/webp",
+          "width": 1086,
+          "height": 1448,
+          "alt": "Illustrazione botanica di Centaurea iberica con foglie lobate, capolini lilla spinosi, fiori tubulosi e rappresentazione schematica di cipsele e pappo",
+          "caption": "Centaurea iberica Trevir. ex Spreng. — Illustrazione botanica interpretativa; dettagli ingranditi non in scala. Per i caratteri diagnostici dei frutti si vedano le fotografie e le descrizioni delle fonti botaniche.",
+          "metadata_sha256": "015ff0c12480a6d4824f5677ec3c137b11d7998dbca11b76d9c19766348dee4e",
+          "note": "File locale WordPress; non certifica i byte consegnati dalla CDN/cache o da HTTP pubblico."
+        },
+        "unchanged": true
+      }
+    ],
+    "technical": [
+      4841,
+      7038,
+      8321,
+      4889,
+      1258,
+      7397,
+      2040,
+      7402,
+      5762,
+      2494
+    ],
+    "captions": [
+      5762,
+      6739,
+      6605,
+      6337,
+      6785
+    ],
+    "papyrus_candidate": {
+      "journal": "APPARATI_A3_R09_P02_L01_PAPIRO_REVISIONE_2026-12-01.json",
+      "library_file_id": "libfile_cc732c9fe16081919103ae10e5b9c8fe",
+      "approval": "approvo vai (prior turn); replacement not performed, superseded by deferral",
+      "status": "retained for manual review"
+    }
+  },
+  "limits": [
+    "P02 and P03 deferred, not passed or declared resolved; all future image replacements require separate authorization.",
+    "P04 limited reconciliation of documented matrix and active associations, no new visual audit.",
+    "No WordPress writes. All prior reserves retained."
+  ],
+  "next": "R10 bounded final scientific reconciliation; no new cyclical audits or image work"
+}
