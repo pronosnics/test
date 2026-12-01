@@ -1,0 +1,128 @@
+{
+  "phase": "A4-P03-L10",
+  "date": "2026-12-01",
+  "previous_blob": "35c07cd64bd8d27ed068689b698dfa3acf496c1d",
+  "source": 775,
+  "source_access": "native PDF text pages 57,83,101,158; not facsimile",
+  "rows": [
+    {
+      "row": 101,
+      "accepted": "Triticum monococcum L.",
+      "pages": [
+        55
+      ],
+      "pdf": [
+        57
+      ],
+      "decision": "candidate_new_autonomous_monograph",
+      "existing": [
+        6177,
+        6254
+      ],
+      "reason": "Source distinguishes diploid einkorn from emmer and spelt. WP monococcum zero; relevant bodies #6177 and #6254 mention common name and ploidy, #6254 records alternative reading kussem. Kew indexed accepted species and two subspecies; Nature 2023 genomic study supports major early domesticated crop. Candidate autonomous comparative agricultural monograph, not definite scriptural identification. No reliance on source's inaccurate characterization of T. dicoccoides as diploid.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/425811-1",
+        "https://doi.org/10.1038/s41586-023-06389-7"
+      ]
+    },
+    {
+      "row": 105,
+      "historical": "Tulipa polychroma Stapf",
+      "accepted": "Tulipa biflora Pall.",
+      "pages": [
+        81
+      ],
+      "pdf": [
+        83
+      ],
+      "decision": "contextual_coverage_sufficient",
+      "existing": [
+        3966,
+        2585,
+        699
+      ],
+      "reason": "POWO indexed T. biflora synonym list includes T. polychroma; USDA GRIN corroborates; CCDB retains alternative accepted treatment. #3966 already explicitly notes synonymy and Danin's regional observations, #2585/#699 ecological associations. No direct specific biblical identification or duplicate.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/542845-1",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=40756",
+        "https://ccdb.tau.ac.il/Angiosperms/Liliaceae/Tulipa/"
+      ]
+    },
+    {
+      "row": 107,
+      "historical": "Thymbra spicata Pall ex M. Bieb.",
+      "accepted": "Thymbra spicata L.",
+      "pages": [
+        99
+      ],
+      "pdf": [
+        101
+      ],
+      "decision": "contextual_integration_candidate",
+      "existing": [
+        2140
+      ],
+      "reason": "POWO direct name L. 1753, native Palestine; body p99 uses L., table different author. Exact erroneous author attribution not independently resolved. #2140 generic Thymbra/Satureja, add species-level comparison with L03 and L09, not independent ezov identification.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/460827-1"
+      ]
+    },
+    {
+      "row": 111,
+      "accepted": "Verbascum fruticulosum Post",
+      "pages": [
+        156
+      ],
+      "pdf": [
+        158
+      ],
+      "decision": "candidate_new_autonomous_monograph",
+      "existing": [],
+      "related": [
+        3179,
+        8677,
+        467
+      ],
+      "reason": "POWO direct accepted, native Lebanon-Syria, Palestine, Saudi Arabia, Sinai; published Bull. Herb. Boissier 1:405 (1893). p156 attributes possible menorah inspiration to Maillat and Maillat 1999. WP Verbascum, fruticulosum zero; related menorah records checked. Candidate independent comparative iconographic treatment, not historical proof. Original Maillat not recovered.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/811107-1"
+      ]
+    },
+    {
+      "row": 112,
+      "accepted": "Verbascum sinaiticum Benth.",
+      "pages": [
+        156
+      ],
+      "pdf": [
+        158
+      ],
+      "decision": "candidate_new_autonomous_monograph",
+      "existing": [],
+      "related": [
+        3179,
+        8677,
+        467
+      ],
+      "reason": "POWO direct accepted, biennial, native Sinai and Palestine among broader range, published Prodr. 10:236 (1846). Same explicit p156 hypothesis, distinct species, WP sinaiticum and Verbascum zero. Candidate separate comparative monograph, not transfer medicinal claims or demonstrate origin of menorah. Maillat original not recovered.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/770131-1"
+      ]
+    }
+  ],
+  "counts": {
+    "total": 57,
+    "evaluated": 57,
+    "remaining": 0,
+    "cumulative_autonomous_candidates": 18,
+    "cumulative_contextual_sufficient": 14,
+    "cumulative_contextual_integration_candidates": 22,
+    "cumulative_open_reserves": 3,
+    "new_wp_records": 0
+  },
+  "remaining": [],
+  "limits": [
+    "POWO direct for Thymbra and two Verbascum, indexed for Triticum and Tulipa; Nature genomic paper indexed abstract, no full analysis. Maillat and Maillat 1999 original not recovered; no facsimile. Candidate evaluation, not publication approval.",
+    "Previous sources and IDs require verification before reuse; no broad reopening A3. No WP writes, no images."
+  ]
+}
