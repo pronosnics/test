@@ -1,0 +1,341 @@
+{
+  "phase": "A4-P03-L04",
+  "date": "2026-12-01",
+  "previous_blob": "31cd243f5d694b2d7f1ddfccd08315686e39188e",
+  "source": 775,
+  "source_access": "native PDF text pages 74,88,92,123, not facsimile",
+  "rows": [
+    {
+      "row": 32,
+      "accepted": "Cymbopogon schoenanthus (L.) Spreng.",
+      "pages": [
+        90
+      ],
+      "pdf": [
+        92
+      ],
+      "decision": "candidate_new_autonomous_monograph",
+      "existing": [
+        1583,
+        4076
+      ],
+      "wp_search": "schoenanthus #1583 #4076; bodies read, no standalone",
+      "reason": "Distinct accepted Poaceae (POWO indexed). Grilli Caiola p90 reports historical Egyptian tomb evidence in aromatic cane section; #1583 already records Zohary p196 species comparison, Duke, and Schweinfurth 1884 report. Loret historical text indexed under Andropogon schoenanthus (Persée page accessed); original specimens and Schweinfurth full text not reassessed. Candidate on specific interpretive and historical relevance; distinguish evidence of ancient aromatics from identification of biblical qaneh.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/397010-1",
+        "https://www.persee.fr/doc/linly_1160-6436_1888_num_15_1_4842?pageId=T2_52"
+      ]
+    },
+    {
+      "row": 33,
+      "accepted": "Dalbergia melanoxylon Guill. & Perr.",
+      "pages": [
+        121
+      ],
+      "pdf": [
+        123
+      ],
+      "decision": "candidate_new_autonomous_monograph",
+      "existing": [
+        1704,
+        1716
+      ],
+      "wp_search": "Dalbergia and melanoxylon #1704 #1716 only; bodies read",
+      "reason": "Explicit alternative attributed to Hepper for Ezek 27:15, distinct Fabaceae from Asian Diospyros. #1704 already reviews Pulak Uluburun, Cooper 2024, Giachi 2016, archaeological qualifications; reuse after source checks. POWO indexed accepted; UCL confirms Egyptian blackwood historical use. Cooper 2024 indexed text records Gawasis Diospyros instead of expected Dalbergia; direct DOI fetch 403. No exclusive identification; Hepper 1992 original not recovered this lot.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/490328-1",
+        "https://doi.org/10.1163/18741665-bja10025",
+        "https://www.ucl.ac.uk/museums-static/digitalegypt/wood/types.html",
+        "https://freely-given.org/OBD/UBS/Flora/1.7.htm"
+      ]
+    },
+    {
+      "row": 34,
+      "accepted": "Echinops L.",
+      "rank": "genus",
+      "pages": [
+        72
+      ],
+      "pdf": [
+        74
+      ],
+      "decision": "contextual_integration_candidate",
+      "existing": [
+        3482,
+        2080
+      ],
+      "related": [
+        6551,
+        1084
+      ],
+      "wp_search": "Echinops #3482 #2080; both read, no standalone",
+      "reason": "Source p72 explicitly lists genera of thistles in Passover context, no species. Kew accepted genus. Existing #3482/#2080 name Echinops viscosus in independent Zohary p158 barqannim context, not evidence that Grilli Caiola meant same species. Preserve genus-level reference and propose targeted note in bitter herb treatment. No automatic species assignment or new genus post; separate species proposal only if independent source merits it, outside this row decision.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/8731-1"
+      ]
+    },
+    {
+      "row": 35,
+      "accepted": "Elettaria Maton",
+      "rank": "genus",
+      "pages": [
+        86
+      ],
+      "pdf": [
+        88
+      ],
+      "decision": "contextual_coverage_sufficient",
+      "existing": [
+        6979
+      ],
+      "wp_search": "Elettaria #6979 only; body read",
+      "reason": "Source p86 differentiates commercial cardamoms derived from Amomum and Elettaria genera, does not name species. #6979 distinguishes black cardamom from green E. cardamomum. POWO directly accessed lists seven accepted species, consistent with 2024 recircumscription. No conversion of genus mention to species identification or new monograph on this source alone.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/328390-2",
+        "https://doi.org/10.1002/tax.13242"
+      ]
+    },
+    {
+      "row": 37,
+      "accepted": "Eryngium creticum Lam.",
+      "pages": [
+        72
+      ],
+      "pdf": [
+        74
+      ],
+      "decision": "candidate_new_autonomous_monograph",
+      "existing": [],
+      "related": [
+        1807,
+        667,
+        6551,
+        1084
+      ],
+      "wp_search": "creticum zero; Eryngium three broad hits #1807 #1383 #667, none species-specific; bodies read plus #6551/#1084",
+      "reason": "Explicit ethnobotanical association with Passover bitter herbs; Kew indexed accepted Apiaceae, Flora of Israel indexed corroboration (direct access 403), rabbinic sources do not uniquely establish modern binomial. Kikowska et al 2016 abstract and references read; review indexed full-text discussion of Passover and preclinical medicinal research. Candidate, distinguish rabbinic/modern usage from Exodus and Numbers generic merorim; no clinical claims or advice for snake/scorpion bites.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/841737-1",
+        "https://flora.org.il/en/books/plant-stories-2/chapter-e/useful_plants_e1/",
+        "https://www.sefaria.org/Pesachim.39a.10?no_applink=1",
+        "https://doi.org/10.1016/j.bjp.2016.01.008"
+      ]
+    },
+    {
+      "row": 38,
+      "accepted": "Foeniculum vulgare Mill.",
+      "pages": [
+        72
+      ],
+      "pdf": [
+        74
+      ],
+      "decision": "contextual_integration_candidate",
+      "existing": [
+        4727,
+        1485
+      ],
+      "related": [
+        6551,
+        1084
+      ],
+      "wp_search": "Foeniculum #4727 #1485; finocchio also #2063; relevant bodies read, no standalone",
+      "reason": "Kew indexed accepted Apiaceae. Source p72 lists fennel as optional addition to bitter herbs, cites Delaveau 1982, no individual biblical identification. Existing anethum/cumin records distinguish fennel botanically but do not cover this context; propose targeted contextual note alongside Echinops, without autonomous monograph from this source alone. Delaveau original not retrieved.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/842680-1"
+      ]
+    }
+  ],
+  "counts": {
+    "total": 57,
+    "evaluated": 22,
+    "remaining": 35,
+    "cumulative_autonomous_candidates": 7,
+    "cumulative_contextual_sufficient": 6,
+    "cumulative_contextual_integration_candidates": 7,
+    "cumulative_open_reserves": 2,
+    "new_wp_records": 0
+  },
+  "remaining": [
+    {
+      "row": 39,
+      "name": "Gladiolus italicus Miller",
+      "pages": "72"
+    },
+    {
+      "row": 42,
+      "name": "Juncus acutus Torr.",
+      "pages": "142"
+    },
+    {
+      "row": 44,
+      "name": "Lactuca serriola L.",
+      "pages": "72"
+    },
+    {
+      "row": 45,
+      "name": "Lactuca tuberosa Jacq.",
+      "pages": "72"
+    },
+    {
+      "row": 46,
+      "name": "Laurus malabrathum L.",
+      "pages": "84"
+    },
+    {
+      "row": 47,
+      "name": "Linum bienne Mill.",
+      "pages": "48"
+    },
+    {
+      "row": 48,
+      "name": "Lycium shawii Roem. & Schult.",
+      "pages": "167"
+    },
+    {
+      "row": 51,
+      "name": "Matricaria aurea Sch. Bip.",
+      "pages": "84"
+    },
+    {
+      "row": 52,
+      "name": "Mentha pulegium L.",
+      "pages": "101"
+    },
+    {
+      "row": 53,
+      "name": "Morus alba L.",
+      "pages": "67"
+    },
+    {
+      "row": 54,
+      "name": "Nelumbo nucifera L.",
+      "pages": "144"
+    },
+    {
+      "row": 56,
+      "name": "Noaea mucronata (Forssk.) Aschers. & Schweinf",
+      "pages": "81"
+    },
+    {
+      "row": 57,
+      "name": "Nuphar lutea (L.) Sm.",
+      "pages": "144"
+    },
+    {
+      "row": 65,
+      "name": "Papaver subpiriforme Fedde",
+      "pages": "72"
+    },
+    {
+      "row": 66,
+      "name": "Paronychia argentea Lam.",
+      "pages": "84"
+    },
+    {
+      "row": 67,
+      "name": "Petroselinum sativum Hoffm.",
+      "pages": "84"
+    },
+    {
+      "row": 68,
+      "name": "Phagnalon rupestre (L.) D.C.",
+      "pages": "84"
+    },
+    {
+      "row": 71,
+      "name": "Platanus occidentalis L.",
+      "pages": "147"
+    },
+    {
+      "row": 74,
+      "name": "Quercus boissieri Reut.",
+      "pages": "112"
+    },
+    {
+      "row": 75,
+      "name": "Reichardia picroides (L.) Roth.",
+      "pages": "72"
+    },
+    {
+      "row": 76,
+      "name": "Reichardia tingitana (L.) Roth.",
+      "pages": "72"
+    },
+    {
+      "row": 77,
+      "name": "Rhamnus spina-christi L.",
+      "pages": "166"
+    },
+    {
+      "row": 78,
+      "name": "Robinia pseudoacacia L.",
+      "pages": "114"
+    },
+    {
+      "row": 79,
+      "name": "Rubia tenuifolia d’Urv",
+      "pages": "105"
+    },
+    {
+      "row": 85,
+      "name": "Salix viminalis L.",
+      "pages": "45"
+    },
+    {
+      "row": 86,
+      "name": "Salvia fruticosa Mill.",
+      "pages": "84"
+    },
+    {
+      "row": 87,
+      "name": "Salvia hierosolymitana Boiss.",
+      "pages": "164"
+    },
+    {
+      "row": 90,
+      "name": "Satureja thymbra L.",
+      "pages": "99"
+    },
+    {
+      "row": 94,
+      "name": "Tamarix nilotica (Ehrenb.) Bunge",
+      "pages": "134"
+    },
+    {
+      "row": 98,
+      "name": "Teucrium polium L.",
+      "pages": "50, 84"
+    },
+    {
+      "row": 101,
+      "name": "Triticum monococcum L.",
+      "pages": "55"
+    },
+    {
+      "row": 105,
+      "name": "Tulipa polychroma Stapf.",
+      "pages": "81"
+    },
+    {
+      "row": 107,
+      "name": "Thymbra spicata Pall ex M. Bieb.",
+      "pages": "99"
+    },
+    {
+      "row": 111,
+      "name": "Verbascum fruticulosum Post",
+      "pages": "156"
+    },
+    {
+      "row": 112,
+      "name": "Verbascum sinaiticum Benth.",
+      "pages": "156"
+    }
+  ],
+  "limits": [
+    "No WP writes or image changes. No assignment of unspecified genus to species.",
+    "POWO indexed for five taxa, Elettaria genus direct access; not full taxonomic audit. Cooper DOI direct 403; Flora of Israel direct 403. Loret page accessed, historical specimens not checked. Hepper 1992, Hareuveni 1980 and Delaveau 1982 originals not recovered this lot.",
+    "Prior source IDs and DOI references in earlier journals not revalidated in this lot; retain prior reserves, no reopen A3."
+  ]
+}
