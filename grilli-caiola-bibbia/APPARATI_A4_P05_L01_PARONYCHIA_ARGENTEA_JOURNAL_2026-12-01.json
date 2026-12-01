@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L01",
+  "row": 66,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Paronychia argentea Lam.",
+  "destination": {
+    "id": 8776,
+    "modified_gmt": "2026-12-01 18:00:30",
+    "section": "Etnobotanica regionale: specie di confronto, non attestazioni bibliche",
+    "coverage": "Matricaria present, Paronychia absent. No autonomous plant/medicine record found."
+  },
+  "taxonomy": {
+    "accepted": "Paronychia argentea Lam.",
+    "family": "Caryophyllaceae",
+    "publication": "Fl. Franç. 3:230 (1779)",
+    "habit": "annual or subshrub according to POWO",
+    "range": "Canary Islands and Mediterranean to S Central Iraq and Sudan in overview; country list includes Palestine, Sinai and Italy. No independent resolution of overview-country list mismatch for Iraq.",
+    "ipni": "434984-1",
+    "verification": "POWO direct HTML; protologue not collated"
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Paronychia argentea Lam.",
+      "url": "https://powo.science.kew.org/taxon/434984-1",
+      "verification": "direct canonical HTML taxonomy/distribution, 434984-1 not 434983-1 (Schur)"
+    },
+    {
+      "title": "Pharmacological and toxicological effects of Paronychia argentea in experimental calcium oxalate nephrolithiasis in rats",
+      "authors": "S. Bouanani; C. Henchiri; E. Migianu-Griffoni; N. Aouf; M. Lecouvey",
+      "year": 2010,
+      "journal": "Journal of Ethnopharmacology 129(1):38–45",
+      "doi": "10.1016/j.jep.2010.01.056",
+      "pmid": 20138208,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20138208/",
+      "verification": "direct PubMed abstract; Wistar rats, sodium oxalate model, 28 days; butanol extract attenuated creatinine and urea rise, aqueous extract groups ALT +27%, ALP +31–51% and relative liver weight increased; authors interpret as lack of hepatoprotection against oxalate toxicity, not proof human hepatotoxicity. Full text/voucher not collated."
+    },
+    {
+      "title": "[Effect of plant extracts on the in vitro dissolution of cystine stones: a study at the mesoscopic scale]",
+      "authors": "B. Hannache; D. Bazin; A. Boutefnouchet; M. Daudon",
+      "year": 2012,
+      "journal": "Progrès en Urologie 22(10):577–582",
+      "doi": "10.1016/j.purol.2012.06.001",
+      "pmid": 22920336,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22920336/",
+      "verification": "direct English abstract of French article; 8 weeks, extracts including P. argentea flowers, no significant dissolution versus saline control; different mineral type from rat study. French original title/full text/voucher not collated."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p.84",
+      "note": "prior P03 contextual record inflammation and urinary stones, facsimile not newly collated"
+    },
+    {
+      "id": 9899,
+      "locator": "table 1 p223; table 3 p231",
+      "note": "direct HTML transcription table 1: voucher 5410, 31 informants, 23 urinary system and stones, FL 74%; table 3 seven informants prostate disorders; not clinical efficacy. Discussion ROP 72 vs table 74, not use ROP in public text."
+    }
+  ],
+  "proposed": {
+    "html": "<h3><em>Paronychia argentea</em> Lam.</h3><p>Specie delle Caryophyllaceae, nativa anche in Palestina e Sinai secondo Kew POWO. Grilli Caiola et al. (2013, p.84) la richiamano per impieghi medicinali regionali. Ali-Shtayeh et al. (2000, tabella 1, voucher 5410) registrano 31 informatori, 23 per disturbi urinari e calcolosi (indice di fedeltà 74%); la tabella 3 riporta anche sette citazioni per disturbi prostatici. Sono testimonianze, non risultati terapeutici.</p><p><strong>Evidenze e sicurezza.</strong> Bouanani et al. (2010, abstract) riferiscono risultati favorevoli di un estratto butanolico in un modello murino di calcolosi da ossalato di calcio; nei ratti trattati con estratto acquoso sono aumentati alcuni parametri epatici. Ciò non dimostra epatotossicità clinica nell'uomo né sicurezza di altri preparati. Hannache et al. (2012, abstract) non rilevano una dissoluzione significativa dei calcoli di cistina in vitro. I due modelli non sono direttamente confrontabili. Non si dimostra efficacia clinica per calcolosi, disturbi prostatici o altre malattie; evitare automedicazione e ritardi diagnostici. Nessuna attestazione biblica specifica emerge da queste fonti.</p>",
+    "correction": "Use modello nel ratto, not murino generically, in publication; no dosage.",
+    "counts": {
+      "new_sources": 3,
+      "reuse": 2,
+      "inline_links": 5,
+      "hub_update": 1,
+      "structured_relations": 0,
+      "new_monographs": 0,
+      "new_images": 0
+    }
+  },
+  "dedup": "Atlas searches Paronychia, IPNI, both DOI and PMID zero; SQL metadata verification prewrite still needed.",
+  "reserves": "All preceding maintained; Grilli Caiola p84 and protologue facsimile, Ali-Shtayeh original table and physical voucher, Bouanani/Hannache full text/voucher not collated; no human safety or efficacy established. No WP writes Paronychia before approval.",
+  "progress": {
+    "applied": 4,
+    "pending": 18
+  },
+  "next": "specific approval, backup/SQL prewrite, apply/readback; then Petroselinum crispum. A3 closed A5–A8 not started."
+}
