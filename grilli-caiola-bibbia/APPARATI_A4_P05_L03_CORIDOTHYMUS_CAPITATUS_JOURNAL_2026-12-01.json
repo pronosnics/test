@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L03",
+  "row": 29,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Thymbra capitata (L.) Cav.",
+  "historical_name": "Coridothymus capitatus (L.) Rchb.f.",
+  "destination": {
+    "id": 2140,
+    "modified_gmt": "2026-11-27 00:32:35",
+    "url": "https://piantedellabibbia.altervista.org/piante/origano-siriaco-origanum-syriacum-zaatar-e-ezov-biblico/",
+    "reason": "Existing generic zaatar and ezov treatment, no species-specific C.capitatus text. Add comparative section, retain existing O.syriacum evidence/identifications, no separate monograph."
+  },
+  "taxonomy": {
+    "accepted": "Thymbra capitata (L.) Cav., Elench. Pl. Horti Matr.:37 (1803), IPNI460817-1",
+    "synonym": "Coridothymus capitatus (L.) Rchb.f., Oesterr. Bot. Wochenbl.7:161 (1857), IPNI446280-1",
+    "basionym": "Satureja capitata L., Sp.Pl.:568 (1753)",
+    "family": "Lamiaceae",
+    "habit": "subshrub",
+    "range": "Mediterranean, including native Palestine, Lebanon-Syria and Italy; Sinai not listed in current Kew native list",
+    "verification": "both POWO HTML records directly opened; original protologues not collated"
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Thymbra capitata (L.) Cav.",
+      "url": "https://powo.science.kew.org/taxon/460817-1",
+      "verification": "accepted record includes synonym 446280-1 and basionym; synonym record independently opened; one source sufficient"
+    },
+    {
+      "title": "Report on the Medicinal Use of Eleven Lamiaceae Species in Lebanon and Rationalization of Their Antimicrobial Potential by Examination of the Chemical Composition and Antimicrobial Activity of Their Essential Oils",
+      "authors": "Madona Khoury; Didier Stien; Véronique Eparvier; Naïm Ouaini; Marc El Beyrouthy",
+      "year": 2016,
+      "journal": "Evidence-Based Complementary and Alternative Medicine 2016:2547169",
+      "doi": "10.1155/2016/2547169",
+      "pmid": 28053641,
+      "pmcid": "PMC5178328",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1155/2016/2547169",
+      "verification": "publisher full HTML §2.2 table1 Anfeh Koura August2011 flowering tops voucher MNV191a USEK herbarium; table2 names za'atar farisi, za'atar 'assal, za'atar; §3.1 shared vernacular; table1 also documents MNV173a S.thymbra and MNV191 T.spicata for later rows; preserve distinct vouchers. PMC direct captcha; publisher full text read. No clinical inference; physical vouchers not inspected."
+    },
+    {
+      "title": "Chemovarieties of Coridothymus capitatus L. Rchb. Growing in Israel",
+      "authors": "Alexander Fleisher; Zhenia Fleisher; Salman Abu-Rukun",
+      "year": 1984,
+      "journal": "Journal of the Science of Food and Agriculture 35(5):495–499",
+      "doi": "10.1002/jsfa.2740350504",
+      "url": "https://scijournals.onlinelibrary.wiley.com/doi/abs/10.1002/jsfa.2740350504",
+      "verification": "publisher direct abstract reports regional wild populations with thymol-rich, carvacrol-containing and mixed chemotypes; original full text and vouchers not verified. Preserve exact title even though authority incomplete."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p.99 fig.54",
+      "existing_relation": 5389,
+      "note": "user Library PDF printed p99 text directly retrieved; three other taxa named as aromatic/condiment examples, locally qualified names; original facsimile not visually inspected"
+    },
+    {
+      "id": 7151,
+      "locator": "Abstract originale",
+      "existing_relation": 5390,
+      "note": "Fleisher & Fleisher 1988, DOI10.1007/BF02858924, publisher abstract and bibliography directly rechecked; hypothesis carvacrol chemotype of M.syriaca, not evidence for T.capitata as ezov; no duplicate source or relation"
+    },
+    {
+      "id": 7154,
+      "locator": "Negaʿim 14:6",
+      "existing_relation": 5393,
+      "note": "existing rabbinic source and qualified names distinction; no direct modern species determination, no duplicate"
+    }
+  ],
+  "supporting_verification": "Kew MPNS za'atar farisi record independently consulted: refers to both T.capitata and S.cuneifolia using Khoury 2016; does not justify a separate duplicate source record. Flora of Israel indexed only, not necessary to create record.",
+  "proposed": {
+    "html": "<h2>Le aromatiche chiamate zaʿtar: <em>Thymbra capitata</em></h2><p>Grilli Caiola et al. (2013, p. 99) citano <em>Coridothymus capitatus</em> (L.) Rchb.f. fra le aromatiche chiamate localmente zaʿtar con denominazioni anche qualificate. Kew POWO tratta questo nome come sinonimo di <em>Thymbra capitata</em> (L.) Cav., suffrutice delle Lamiaceae nativo del Mediterraneo, compresa la Palestina. Khoury et al. (2016, tabelle 1–2 e §3.1) documentano in Libano i nomi zaʿtar farisi, zaʿtar ʿassal e zaʿtar; il campione analizzato fu raccolto ad Anfeh nel 2011 e registrato all'erbario USEK con voucher MNV191a. La condivisione del nome vernacolare non equivale a identità botanica. Fleisher et al. (1984, abstract) riferiscono la presenza di profili dell'olio essenziale differenti nelle popolazioni regionali, caratterizzati da timolo, carvacrolo o entrambi: un solo costituente non basta a identificare la specie. La proposta di Fleisher e Fleisher (1988) riguarda invece <em>Origanum syriacum</em> (sin. <em>Majorana syriaca</em>) come possibile referente dell'ezov biblico. Anche la distinzione rituale degli issopi qualificati nella Mishnah Negaʿim 14:6 non determina una specie moderna. Le testimonianze alimentari e medicinali contemporanee non dimostrano l'identità dell'ezov né l'efficacia clinica degli oli essenziali.</p>",
+    "counts": {
+      "new_sources": 3,
+      "reuse": 3,
+      "new_structured_relations": 3,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Thymbra capitata",
+        "object": 2140,
+        "locator": "Taxon 460817-1; sinonimo 446280-1"
+      },
+      {
+        "source": "Khoury et al. 2016",
+        "object": 2140,
+        "locator": "§2.2, tabelle 1–2, §3.1; voucher MNV191a"
+      },
+      {
+        "source": "Fleisher et al. 1984",
+        "object": 2140,
+        "locator": "Abstract; pp.495–499"
+      }
+    ]
+  },
+  "dedup": "Atlas searches scientific names, IPNI, DOI, Khoury, voucher, PMID return no dedicated records; #7151 existing, all three reuse relations already present. Native dedup and backup check before write; WPVibe previously capped.",
+  "reserves": "All L01/L02 reserves retained. Grilli facsimile and protologues not visually collated; Fleisher 1984 and 1988 full text not verified; Khoury publisher full HTML, physical voucher not inspected; no WP writes for this species before approval.",
+  "progress": {
+    "applied": 11,
+    "pending": 11
+  },
+  "next": "specific approval, prewrite check, apply/readback; then Satureja thymbra. A3 closed A5–A8 not started."
+}
