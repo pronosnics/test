@@ -304,7 +304,25 @@
             557
           ],
           "reason": "p135 vegetation companion of Palestine terebinth, same context Arbutus from L02; no direct biblical identification. Accepted POWO; Zohary p28 common hawthorn C. aronia as ecological associate (distinct historical taxonomic treatment; POWO C. azarolus var. aronia accepted). Include contextual note with Arbutus; compare as parent in proposed hybrid monograph, not duplicate independent plant on p135 evidence alone.",
-          "execution_status": "pending"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              9976,
+              9978
+            ],
+            "relations": [
+              7189,
+              7190,
+              7191
+            ],
+            "reuse": [
+              775,
+              6062
+            ],
+            "destination": 557,
+            "internal_crosslink": 9600,
+            "checkpoint": "2c1c673bee3e291806841cd6eedc81ea8ef1411d"
+          }
         },
         {
           "row": 48,
@@ -409,11 +427,11 @@
     "rows": 22,
     "unique": 22,
     "lots": 5,
-    "applied": 15,
-    "pending": 7,
+    "applied": 16,
+    "pending": 6,
     "closed_lots": 3,
-    "new_sources": 39,
-    "structured_relations": 28
+    "new_sources": 41,
+    "structured_relations": 31
   },
   "protocol": "For each group read current WP target, confirm existing content and sources/localizers, decide minimal changes and sources/relations, present explicit approval prior to mutation; backup/snapshot, dedup and reread, journal and roadmap. Where apparatus destination not yet identified propose it first; no automatic autonomous monographs, no new images, no A3 reopening, no A5–A8. Retain all reserves, including Centaurea spinosa Griseb., Cistus ladaniferus Stokes, Laurus malabrathum L.; handle separately only if approved. If already covered, document no-op rather than duplicate.",
   "last_reconciled": {
@@ -424,7 +442,7 @@
   },
   "next": {
     "lot": "P05-L04",
-    "row": 30,
-    "taxon": "Crataegus azarolus L."
+    "row": 48,
+    "taxon": "Lycium shawii Roem. & Schult."
   }
 }
