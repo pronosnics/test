@@ -1,0 +1,848 @@
+{
+  "phase": "A4-P03-CHIUSURA_RICOGNIZIONE",
+  "date": "2026-12-01",
+  "status": "inventory_reconciled_pending_editorial_approval",
+  "matrix_blob": "f7418d843841f2ee5ffd73ed731569a3c541ea1d",
+  "initial_inventory": 243,
+  "initial_stats": {
+    "historical_name_candidate": 10,
+    "no_direct_nominal_match": 55,
+    "rank_or_concept_candidate": 14,
+    "nominal_binomial_match": 32,
+    "genus_entry": 2
+  },
+  "journals": [
+    {
+      "filename": "APPARATI_A4_P03_L01_CALAMO_E_PROGENITORI_2026-12-01.json",
+      "blob": "65262af4363f225c7cd2c70d919c47f540518e55",
+      "previous_ok": true,
+      "count": 4
+    },
+    {
+      "filename": "APPARATI_A4_P03_L02_MANDORLO_INCENSO_CARDI_CECE_2026-12-01.json",
+      "blob": "95390a6fc6d5cee301e9915d00ba7a137afc82a0",
+      "previous_ok": true,
+      "count": 6
+    },
+    {
+      "filename": "APPARATI_A4_P03_L03_CANFORA_CISTO_MUGHETTO_TIMO_BIANCOSPINI_2026-12-01.json",
+      "blob": "31cd243f5d694b2d7f1ddfccd08315686e39188e",
+      "previous_ok": true,
+      "count": 6
+    },
+    {
+      "filename": "APPARATI_A4_P03_L04_AROMI_EBANO_ERBE_AMARE_2026-12-01.json",
+      "blob": "9b58e5392901f60a2a8f89bf61ea07b4f6a96436",
+      "previous_ok": true,
+      "count": 6
+    },
+    {
+      "filename": "APPARATI_A4_P03_L05_GLADIOLO_GIUNCO_LATTUGHE_MALABATRO_LINO_2026-12-01.json",
+      "blob": "109bcaa9285113f83d2a4c3cf7ee01ba3df612b1",
+      "previous_ok": true,
+      "count": 6
+    },
+    {
+      "filename": "APPARATI_A4_P03_L06_LICIO_CAMOMILLA_MENTA_GELSO_LOTO_NOAEA_2026-12-01.json",
+      "blob": "b3ed7e70fa035c663408dd27e70cd6394344ff4d",
+      "previous_ok": true,
+      "count": 6
+    },
+    {
+      "filename": "APPARATI_A4_P03_L07_NANNUFARO_PAPAVERO_ETNOBOTANICA_PLATANO_2026-12-01.json",
+      "blob": "499e53580eb3301ab5ebf2487138399e877fee49",
+      "previous_ok": true,
+      "count": 6
+    },
+    {
+      "filename": "APPARATI_A4_P03_L08_QUERCIA_REICHARDIA_SPINACRISTI_ROBINIA_ROBBIA_2026-12-01.json",
+      "blob": "2f6daa8473ec33d46427b169f873100d808f5924",
+      "previous_ok": true,
+      "count": 6
+    },
+    {
+      "filename": "APPARATI_A4_P03_L09_SALICI_SALVIE_ZAATAR_TAMERICE_TEUCRIO_2026-12-01.json",
+      "blob": "35c07cd64bd8d27ed068689b698dfa3acf496c1d",
+      "previous_ok": true,
+      "count": 6
+    },
+    {
+      "filename": "APPARATI_A4_P03_L10_MONOCOCCO_TULIPANO_TIMO_VERBASCHI_2026-12-01.json",
+      "blob": "f6f74b055c37f8bb3f4b78d60a87be650e2ee33e",
+      "previous_ok": true,
+      "count": 5
+    }
+  ],
+  "checks": {
+    "chain": true,
+    "expected": 57,
+    "actual": 57,
+    "unique": 57,
+    "missing": [],
+    "unexpected": [],
+    "verified": true
+  },
+  "counts": {
+    "candidate_new_autonomous_monograph": 18,
+    "contextual_coverage_sufficient": 14,
+    "contextual_integration_candidate": 22,
+    "open_nomenclatural_context_reserve": 3
+  },
+  "overall": {
+    "table_rows": 113,
+    "p02_evaluated": 56,
+    "p02_new_source_links": 26,
+    "p03_evaluated": 57,
+    "remaining": 0,
+    "new_wp_records_p03": 0
+  },
+  "rows": [
+    {
+      "row": 2,
+      "source_name": "Acorus calamus L.",
+      "accepted": "Acorus calamus L.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L01",
+      "existing": [
+        1583,
+        4076
+      ],
+      "related": [],
+      "reason": "Distinct accepted Acoraceae species, explicit historical alternative for aromatic reed in Exodus 30:23 and Dafni–Böck 2019 Table 2 grade C, imported hypothesis. Existing #1583 discusses in detail; #4076 comparative. Standalone candidate for critical treatment, not certain identification; require own sources and safety assessment, approval prior to publication."
+    },
+    {
+      "row": 3,
+      "source_name": "Aegilops tauschii Coss.",
+      "accepted": "Aegilops tauschii Coss.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L01",
+      "existing": [
+        3953,
+        6254
+      ],
+      "related": [],
+      "reason": "Distinct species, donor of D genome of hexaploid wheat; already detailed and modern 2024 evidence present in #3953. No new independent biblical identification in cited contexts; no synonym with #4478, no separate record necessary now."
+    },
+    {
+      "row": 5,
+      "source_name": "Allium oschaninii O. Feltsh",
+      "accepted": "Allium oschaninii O.Fedtsch.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L01",
+      "existing": [
+        627
+      ],
+      "related": [],
+      "reason": "Distinct wild relative, historic attribution O. Feltsh in table is not accepted author form. Mentioned in onion domestication discussion; #627 already contextualizes plastome evidence and cross barriers. Do not equate morphological affinity with direct progenitor or biblical onion."
+    },
+    {
+      "row": 6,
+      "source_name": "Allium vavilovii Popov & Vved",
+      "accepted": "Allium vavilovii Popov & Vved.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L01",
+      "existing": [
+        627
+      ],
+      "related": [],
+      "reason": "Distinct wild relative, genomic 2026 study supports wild progenitor hypothesis, already cited in #627; no direct biblical identification or need for separate monograph based on this source alone."
+    },
+    {
+      "row": 8,
+      "source_name": "Amygdalus ramonensis Danin",
+      "accepted": "Prunus ramonensis (Danin) Eisenman",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L02",
+      "existing": [],
+      "related": [
+        467,
+        3179,
+        8677
+      ],
+      "reason": "The page expressly proposes a wild almond as possible botanical model for almond-flower ornaments on the menorah, Ex 25:31–40 and 37:17–24. No explicit species name in Scripture. A distinct accepted species and homotypic synonym confirmed directly by POWO; no published standalone found. Candidate for botanical and interpretive coverage, not established identification or medicinal use. Original Danin 1980 description indexed, not full text read."
+    },
+    {
+      "row": 9,
+      "source_name": "Arbutus andrachne L.",
+      "accepted": "Arbutus andrachne L.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L02",
+      "existing": [],
+      "related": [
+        2291,
+        557
+      ],
+      "reason": "Mentioned only as woodland companion of P. palaestina in source passage. Flora of Israel regional distribution supports ecological context. No independent biblical proposal on p135. Propose a short ecological note on relevant terebinth record at later authorized integration, not new autonomous plant. POWO indexed record; direct fetch failed."
+    },
+    {
+      "row": 11,
+      "source_name": "Boswellia frereana Birdw",
+      "accepted": "Boswellia frereana Birdw.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L02",
+      "existing": [
+        760
+      ],
+      "related": [
+        5662,
+        5669
+      ],
+      "reason": "Distinct Somali source of commercial frankincense; chewing and burning documented in Flora of Somalia. Already covered in #760 but distinct comparative resin dossier is justified by atlas coverage of B. sacra, B. papyrifera and B. serrata. No proof of specific resin in biblical episodes. Require species-specific analytical and historical evidence, no extrapolated medicinal indications."
+    },
+    {
+      "row": 16,
+      "source_name": "Centaurea solstitialis L.",
+      "accepted": "Centaurea solstitialis L.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L02",
+      "existing": [
+        922,
+        942
+      ],
+      "related": [
+        6551,
+        1084
+      ],
+      "reason": "The passage specifically reports food use in Maremma, not the Levant or an individual biblical species. Accepted name directly checked. Existing atlas mentions species only in comparative toxicology. Propose historically framed comparison in existing bitter-herbs treatment, not new plant from this passage alone; no food or medicinal recommendation."
+    },
+    {
+      "row": 17,
+      "source_name": "Centaurea spinosa Griseb.",
+      "accepted": null,
+      "decision": "open_nomenclatural_context_reserve",
+      "lot": "L02",
+      "existing": [],
+      "related": [
+        942,
+        6551
+      ],
+      "reason": "POWO directly confirms illegitimate later homonym Griseb. is synonym of C. diffusa, not C. spinosa L. Page 72 does not supply author; index does. Context is Israeli Passover edible bitter herb, which is not established by accepted-name mapping. Flora of Israel indexed ethnobotanical account mentions C. iberica, but direct Hareuveni original not recovered; no substitution, no autonomous creation. Verify original citation and regional usage before assigning taxon."
+    },
+    {
+      "row": 19,
+      "source_name": "Cicer pinnatifidum Jaub. and Spach",
+      "accepted": "Cicer pinnatifidum Jaub. & Spach",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L02",
+      "existing": [
+        1031
+      ],
+      "related": [],
+      "reason": "Accepted distinct wild species, source p50 alternative to cultivated chickpea. Existing #1031 discusses Bochart's historical hypothesis for 2 Kgs 6:25, Celsius objection, Dafni–Böck 2025 preference for Prosopis farcta and Post's diagnostic description. This is sufficient contextual coverage; no duplicate monograph from A4 alone. No independent confirmation of biblical identification."
+    },
+    {
+      "row": 22,
+      "source_name": "Cinnamomum camphora (L.) J. Presl",
+      "accepted": "Camphora officinarum Boerh. ex Fabr.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L03",
+      "existing": [
+        1955
+      ],
+      "related": [
+        1133,
+        1104
+      ],
+      "reason": "p91 only Lauraceae comparison; no specific biblical association. #1955 already distinguishes English camphire (henna) from camphor. POWO accepted combination and homotypic synonym directly verified. Candidate for targeted nomenclature update in #1955 and comparison in cinnamon, no autonomous monograph."
+    },
+    {
+      "row": 25,
+      "source_name": "Cistus ladaniferus Stokes",
+      "accepted": null,
+      "decision": "open_nomenclatural_context_reserve",
+      "lot": "L03",
+      "existing": [
+        1167,
+        1198
+      ],
+      "related": [],
+      "reason": "IPNI directly states Stokes 1812 illegitimate later homonym non C. ladanifer L.; cannot assert synonym. Body p161 explicitly attributes C. ladaniferus to Linnaeus and discusses western Mediterranean plant: contextual intent very likely C. ladanifer L., accepted POWO, but exact Stokes concept unresolved. Existing #1167/#1198 cover commercial resin and distribution distinction well; no standalone proposed. WFO exact record lacks taxonomic resolution; direct POWO Stokes inaccessible. Preserve source literal and correct only with documented distinction."
+    },
+    {
+      "row": 28,
+      "source_name": "Convallaria majalis L.",
+      "accepted": "Convallaria majalis L.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L03",
+      "existing": [
+        1966
+      ],
+      "related": [],
+      "reason": "p77 presents historical lily-of-valleys alternative. POWO accepted and native range Europe to Caucasus, no native Israel listed. #1966 explicitly distinguishes modern common name from biblical interpretation. Historical comparative alternative already covered, not strong reason for autonomous monograph; no absolute inference from present distribution. Moldenke original not re-read."
+    },
+    {
+      "row": 29,
+      "source_name": "Coridothymus capitatus (L.) Reich. fil.",
+      "accepted": "Thymbra capitata (L.) Cav.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L03",
+      "existing": [
+        2140
+      ],
+      "related": [],
+      "reason": "POWO directly confirms homotypic synonym C. capitatus (L.) Rchb.f., also Thymus capitatus, Origanum capitatum, Satureja capitata. Source p99 distinguishes other local zaatar names from Origanum syriacum ritual use; not direct individual ezov evidence. Add explicit species comparison to #2140 alongside pending Satureja thymbra and Thymbra spicata review; do not create automatically. Fleisher & Fleisher 1988 bibliographic abstract indexed; Flora of Israel direct access 403."
+    },
+    {
+      "row": 30,
+      "source_name": "Crataegus azarolus L.",
+      "accepted": "Crataegus azarolus L.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L03",
+      "existing": [],
+      "related": [
+        2291,
+        557
+      ],
+      "reason": "p135 vegetation companion of Palestine terebinth, same context Arbutus from L02; no direct biblical identification. Accepted POWO; Zohary p28 common hawthorn C. aronia as ecological associate (distinct historical taxonomic treatment; POWO C. azarolus var. aronia accepted). Include contextual note with Arbutus; compare as parent in proposed hybrid monograph, not duplicate independent plant on p135 evidence alone."
+    },
+    {
+      "row": 31,
+      "source_name": "Crataegus sinaica Boiss.",
+      "accepted": "Crataegus × sinaica Boiss.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L03",
+      "existing": [
+        467,
+        4353,
+        1986
+      ],
+      "related": [],
+      "reason": "POWO accepted hybrid C. azarolus × C. monogyna, native range includes Sinai. Flora of Israel uses C. sinaicus. Grilli Caiola proposes burning bush and menorah floral model; Zohary 1982 pp140–141 attributes burning bush idea to Fonck, notes no linguistic support, prefers senna, and almond section p66 mentions floral model. Text directly accessed, screenshots failed due PDF size. Already comparative in #467, #4353, #1986 but two distinct historical interpretive contexts justify autonomous critical hybrid monograph. No confirmed identification, no extrapolated medicinal indications."
+    },
+    {
+      "row": 32,
+      "source_name": "Cymbopogon schoenanthus (L.) Spreng.",
+      "accepted": "Cymbopogon schoenanthus (L.) Spreng.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L04",
+      "existing": [
+        1583,
+        4076
+      ],
+      "related": [],
+      "reason": "Distinct accepted Poaceae (POWO indexed). Grilli Caiola p90 reports historical Egyptian tomb evidence in aromatic cane section; #1583 already records Zohary p196 species comparison, Duke, and Schweinfurth 1884 report. Loret historical text indexed under Andropogon schoenanthus (Persée page accessed); original specimens and Schweinfurth full text not reassessed. Candidate on specific interpretive and historical relevance; distinguish evidence of ancient aromatics from identification of biblical qaneh."
+    },
+    {
+      "row": 33,
+      "source_name": "Dalbergia melanoxylon Guill. & Perr.",
+      "accepted": "Dalbergia melanoxylon Guill. & Perr.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L04",
+      "existing": [
+        1704,
+        1716
+      ],
+      "related": [],
+      "reason": "Explicit alternative attributed to Hepper for Ezek 27:15, distinct Fabaceae from Asian Diospyros. #1704 already reviews Pulak Uluburun, Cooper 2024, Giachi 2016, archaeological qualifications; reuse after source checks. POWO indexed accepted; UCL confirms Egyptian blackwood historical use. Cooper 2024 indexed text records Gawasis Diospyros instead of expected Dalbergia; direct DOI fetch 403. No exclusive identification; Hepper 1992 original not recovered this lot."
+    },
+    {
+      "row": 34,
+      "source_name": "Echinops",
+      "accepted": "Echinops L.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L04",
+      "existing": [
+        3482,
+        2080
+      ],
+      "related": [
+        6551,
+        1084
+      ],
+      "reason": "Source p72 explicitly lists genera of thistles in Passover context, no species. Kew accepted genus. Existing #3482/#2080 name Echinops viscosus in independent Zohary p158 barqannim context, not evidence that Grilli Caiola meant same species. Preserve genus-level reference and propose targeted note in bitter herb treatment. No automatic species assignment or new genus post; separate species proposal only if independent source merits it, outside this row decision."
+    },
+    {
+      "row": 35,
+      "source_name": "Elettaria",
+      "accepted": "Elettaria Maton",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L04",
+      "existing": [
+        6979
+      ],
+      "related": [],
+      "reason": "Source p86 differentiates commercial cardamoms derived from Amomum and Elettaria genera, does not name species. #6979 distinguishes black cardamom from green E. cardamomum. POWO directly accessed lists seven accepted species, consistent with 2024 recircumscription. No conversion of genus mention to species identification or new monograph on this source alone."
+    },
+    {
+      "row": 37,
+      "source_name": "Eryngium creticum Lam.",
+      "accepted": "Eryngium creticum Lam.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L04",
+      "existing": [],
+      "related": [
+        1807,
+        667,
+        6551,
+        1084
+      ],
+      "reason": "Explicit ethnobotanical association with Passover bitter herbs; Kew indexed accepted Apiaceae, Flora of Israel indexed corroboration (direct access 403), rabbinic sources do not uniquely establish modern binomial. Kikowska et al 2016 abstract and references read; review indexed full-text discussion of Passover and preclinical medicinal research. Candidate, distinguish rabbinic/modern usage from Exodus and Numbers generic merorim; no clinical claims or advice for snake/scorpion bites."
+    },
+    {
+      "row": 38,
+      "source_name": "Foeniculum vulgare Mill.",
+      "accepted": "Foeniculum vulgare Mill.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L04",
+      "existing": [
+        4727,
+        1485
+      ],
+      "related": [
+        6551,
+        1084
+      ],
+      "reason": "Kew indexed accepted Apiaceae. Source p72 lists fennel as optional addition to bitter herbs, cites Delaveau 1982, no individual biblical identification. Existing anethum/cumin records distinguish fennel botanically but do not cover this context; propose targeted contextual note alongside Echinops, without autonomous monograph from this source alone. Delaveau original not retrieved."
+    },
+    {
+      "row": 39,
+      "source_name": "Gladiolus italicus Miller",
+      "accepted": "Gladiolus italicus Mill.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L05",
+      "existing": [],
+      "related": [
+        1855,
+        1966
+      ],
+      "reason": "Explicit possible interpretation of Matthew 6:28–30 field lilies, regional plant confirmed by Flora of Israel indexed and Israeli Nature and Parks Authority indexed. Accepted POWO indexed. Distinct from true lilies and other geophytes; no unique identification. Candidate autonomous critical monograph."
+    },
+    {
+      "row": 42,
+      "source_name": "Juncus acutus Torr.",
+      "accepted": "Juncus acutus L.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L05",
+      "existing": [
+        3329,
+        1910,
+        1906
+      ],
+      "related": [],
+      "reason": "POWO direct accepted L. (1753), native Palestine and Sardinia. Torr. form reported in secondary checklist, exact nomenclatural status not certified from POWO/IPNI. p142 Italian traditional fassonis boat use jointly with Schoenoplectus lacustris; #3329 already documents boats and #1910/#1906 distinguish morphology and Zohary p33 riparian context. Add explicit J. acutus to #3329 only, with author qualification; no autonomous biblical identification from cited page."
+    },
+    {
+      "row": 44,
+      "source_name": "Lactuca serriola L.",
+      "accepted": "Lactuca serriola L.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L05",
+      "existing": [
+        1941
+      ],
+      "related": [],
+      "reason": "POWO direct accepted; L. scariola L. homotypic illegitimate superfluous name. Source explicitly lists as bitter herb and warns about latex, not evidence for specific toxicity. Independent Samaritan maror tradition documented by Encyclopaedia Judaica and Flora of Israel indexed. Genomics 445 accessions (2021) and 2025 review support domestication of cultivated lettuce from this species. Already comparative in #1941; independent ritual use justifies autonomous treatment, not certain biblical identification. Species-specific latex toxicology requires review before publication, not food advice."
+    },
+    {
+      "row": 45,
+      "source_name": "Lactuca tuberosa Jacq.",
+      "accepted": "Lactuca tuberosa Jacq.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L05",
+      "existing": [],
+      "related": [
+        1941,
+        6551,
+        1084
+      ],
+      "reason": "POWO direct accepted perennial, native eastern Mediterranean to Iran and Oman incl Palestine; homotypic Sonchus tuberosus (Jacq.) L., Steptorhamphus tuberosus (Jacq.) Grossh., Wiestia tuberosa (Jacq.) Sch.Bip. Regional Flora of Israel and USDA GRIN indexed; Barari indexed documents Palestinian wild food plants. Grilli Caiola p72 explicit bitter herb proposal; not corroboration of actual ritual use by regional flora or food database. Candidate autonomous critical botanical and ethnobotanical dossier; lower confidence than L. serriola; no inference of toxicity solely from genus or source assertion."
+    },
+    {
+      "row": 46,
+      "source_name": "Laurus malabrathum L.",
+      "accepted": null,
+      "decision": "open_nomenclatural_context_reserve",
+      "lot": "L05",
+      "existing": [],
+      "related": [
+        1104,
+        1133
+      ],
+      "reason": "Source p84 expressly offers alternative quiddach to cassia. Exact spelling and L. attribution not found in searches; do not silently fix. IPNI Laurus malabatrum Burm.f. basionym of Cinnamomum malabatrum (Burm.f.) J.Presl; POWO L. malabathrum Reinw. ex Nees -> C. aromaticum, L. malabathrum Wall. ex Nees -> C. iners. Different names with similar spelling, not proof which intended. Reserve original nomenclature and botanical concept; propose no standalone or synonym link until source recovered. Relevant historical trade terms not equivalent to species."
+    },
+    {
+      "row": 47,
+      "source_name": "Linum bienne Mill.",
+      "accepted": "Linum bienne Mill.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L05",
+      "existing": [
+        1976
+      ],
+      "related": [],
+      "reason": "POWO direct record; Grilli Caiola calls wild progenitor of cultivated flax, proposes Israel origin uncertain. #1976 already detailed nomenclature, domestication, geographic uncertainty, 2012 and 2020 archaeology/genomics. 2025 genome-wide SNP study and 2026 comparative genomics indexed support progenitor; flag for optional future targeted source update, no new monograph and no claim of single Israeli origin."
+    },
+    {
+      "row": 48,
+      "source_name": "Lycium shawii Roem. & Schult.",
+      "accepted": "Lycium shawii Roem. & Schult.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L06",
+      "existing": [],
+      "related": [
+        1990
+      ],
+      "reason": "POWO taxon page opened; source p167 mentions southern Israel thorny species as comparison to L. europaeum. No individual crown of thorns or biblical identification attributed to L. shawii in passage. Add species-specific comparison to #1990; do not transfer medicinal or food uses across taxa."
+    },
+    {
+      "row": 51,
+      "source_name": "Matricaria aurea Sch. Bip.",
+      "accepted": "Matricaria aurea (Loefl.) Sch.Bip.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L06",
+      "existing": [],
+      "related": [],
+      "reason": "POWO page opened, accepted author string includes Loefl. p84 cites regional ethnomedicinal use for respiratory complaints, not biblical identification. Ali-Shtayeh, Yaniv, Mahajna 2000, J Ethnopharmacol 73:221–232, PMID 11025160; abstract and indexed table 2 excerpt confirm popularity and respiratory use, not clinical efficacy. Record in regional ethnobotanical apparatus, not autonomous biblical plant from this page alone."
+    },
+    {
+      "row": 52,
+      "source_name": "Mentha pulegium L.",
+      "accepted": "Mentha pulegium L.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L06",
+      "existing": [
+        2006
+      ],
+      "related": [],
+      "reason": "POWO direct page, native Palestine. p101 reports classical medicinal comparisons in Pliny NH XX.133, not explicit identification of gospel mint. #2006 already distinguishes species and risks, but priority targeted safety integration: NIH LiverTox pennyroyal oil documents severe hepatotoxicity and fatalities; EMA adopted statement 2016 concerns pulegone/menthofuran. Do not reproduce ancient remedies as instructions; no extrapolation to all preparations. No autonomous monograph on passage alone. Original Pliny passage not independently reread in this lot."
+    },
+    {
+      "row": 53,
+      "source_name": "Morus alba L.",
+      "accepted": "Morus alba L.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L06",
+      "existing": [
+        2011
+      ],
+      "related": [],
+      "reason": "POWO opened. Source compares white and black mulberries, sericulture and uncertainty of its biblical-period local existence; #2011 already explicitly addresses origin, fruit colour not sufficient, silk imports not proof of local mulberry cultivation. No autonomous monograph justified here."
+    },
+    {
+      "row": 54,
+      "source_name": "Nelumbo nucifera L.",
+      "accepted": "Nelumbo nucifera Gaertn.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L06",
+      "existing": [
+        2134,
+        2129,
+        2114
+      ],
+      "related": [],
+      "reason": "POWO direct accepted Gaertn., not L., Nelumbonaceae, distinct from Nymphaea. p144 excludes Indian lotus claiming absent Egypt and Palestine; Pommerening, Marinova, Hendrickx 2010 Chronique d'Égypte 85:14–40, botanical identification text via Academia HTML, suggests Egyptian introduction probably not before Persian occupation. Distinguish native absence, possible late introduction, and chronological incompatibility with early iconography, not blanket absence in antiquity. Existing three Nymphaea records distinguish taxonomy, add narrowly scoped historical note, not autonomous biblical identification. No original page facsimile checked."
+    },
+    {
+      "row": 56,
+      "source_name": "Noaea mucronata (Forssk.) Aschers. & Schweinf",
+      "accepted": "Noaea mucronata (Forssk.) Asch. & Schweinf.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L06",
+      "existing": [
+        2585,
+        699
+      ],
+      "related": [],
+      "reason": "POWO opened, native Sinai and Palestine, homotypic Salsola mucronata Forssk. p81 describes plant community on north-facing slopes in Sinai, not biblical referent. Both relevant Ranunculus and Anemone records already document Danin ecology accurately. No autonomous monograph."
+    },
+    {
+      "row": 57,
+      "source_name": "Nuphar lutea (L.) Sm.",
+      "accepted": "Nuphar lutea (L.) Sm.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L07",
+      "existing": [
+        2114,
+        2129,
+        2134
+      ],
+      "related": [],
+      "reason": "POWO directly confirms accepted name, native Palestine, basionym Nymphaea lutea L. Grilli Caiola p144 compares local water plants. #2114 explicitly documents p144 and Tristram 1867 p465 presence in upper Jordan marshes and exclusion from scriptural lilies; #2129/#2134 also include comparison. Tristram original not reread in this lot. No independent positive biblical identification from passage; no new monograph."
+    },
+    {
+      "row": 65,
+      "source_name": "Papaver subpiriforme Fedde",
+      "accepted": "Papaver umbonatum Boiss.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L07",
+      "existing": [],
+      "related": [
+        2224,
+        699,
+        2585,
+        3966
+      ],
+      "reason": "POWO direct synonym record published Bull. Herb. Boissier ser.2 5:169 (1905); heterotypic synonym of P. umbonatum Boiss. Flora of Israel indexed same synonym. Source p72 names plant among red spring flowers in Cant 2:12 general nitzanim context, no specific biblical taxon. Existing #2224 P. somniferum is distinct, other records mention papavers generically. Candidate autonomous critical monograph, assess alternative taxonomic treatments and original description, no transfer of opioid pharmacology or definitive scriptural identification."
+    },
+    {
+      "row": 66,
+      "source_name": "Paronychia argentea Lam.",
+      "accepted": "Paronychia argentea Lam.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L07",
+      "existing": [],
+      "related": [],
+      "reason": "POWO direct record. p84 cites regional traditional uses for inflammation and urinary stones, not biblical identification. Ali-Shtayeh, Yaniv, Mahajna 2000 J Ethnopharmacol 73:221–232 abstract indexed confirms popularity; indexed table 3 also reports prostate-disorder use. No evidence of clinical efficacy from ethnobotanical survey. Include regional ethnobotanical apparatus, not autonomous biblical plant from this page alone."
+    },
+    {
+      "row": 67,
+      "source_name": "Petroselinum sativum Hoffm.",
+      "accepted": "Petroselinum crispum subsp. crispum",
+      "decision": "contextual_integration_candidate",
+      "lot": "L07",
+      "existing": [],
+      "related": [
+        1358
+      ],
+      "reason": "POWO direct exact historical name, first published Gen. Pl. Umbell.:177 (1814), synonym of P. crispum subsp. crispum. Separate Hoffm. ex Gaudin entry is superfluous name. p84 reports traditional urinary/prostate use per Ali-Shtayeh 2000, abstract and table 3 indexed support traditional popularity and prostate-use reporting, not efficacy. Regional ethnobotanical apparatus; distinguish edible parsley from toxic Conium, without advice to identify by tasting. No individual biblical identification."
+    },
+    {
+      "row": 68,
+      "source_name": "Phagnalon rupestre (L.) D.C.",
+      "accepted": "Phagnalon rupestre (L.) DC.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L07",
+      "existing": [],
+      "related": [],
+      "reason": "POWO direct page, native Sinai and Palestine; basionym Conyza rupestris L. Grilli Caiola p84 summarizes regional arthritis-related use. Friedman, Yaniv, Dafni, Palewitch 1986 J Ethnopharmacol 16:275–287 DOI 10.1016/0378-8741(86)90094-2, PMID 3747566, publisher and PubMed indexed abstract describes deliberate burns as historical folk practice; not evidence of efficacy, not recommended. Priority safety qualification in regional ethnobotanical apparatus, no procedural description or autonomous biblical monograph from this source."
+    },
+    {
+      "row": 71,
+      "source_name": "Platanus occidentalis L.",
+      "accepted": "Platanus occidentalis L.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L07",
+      "existing": [
+        367
+      ],
+      "related": [
+        2336
+      ],
+      "reason": "POWO direct accepted species. Grilli Caiola p147 mentions it as American parent of ornamental Platanus × hybrida, now P. × hispanica, with P. orientalis. Kew hybrid page confirms formula P. occidentalis × P. orientalis. #2336 already distinguishes hybrid and synonym, but does not name American parent in inspected content; #367 already contrasts American sycamore with Ficus sycomorus. Add explicit parentage in #2336, no autonomous biblical plant."
+    },
+    {
+      "row": 74,
+      "source_name": "Quercus boissieri Reut.",
+      "accepted": "Quercus infectoria subsp. veneris (A.Kern.) Meikle",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L08",
+      "existing": [],
+      "related": [
+        2567,
+        2525
+      ],
+      "reason": "POWO directly confirms Q. boissieri Reut. (1853) as synonym of accepted subspecies. International Oak Society and Flora of Israel indexed corroboration. Source p112 records northern cool-site oak woodlands including Hermon; no species-specific biblical identification. Existing #2567 critically distinguishes historical Q. lusitanica concepts including Q. infectoria subsp. veneris, #2525 discusses Duke's regional oaks. Candidate comparative autonomous monograph to represent major native Levant oak and clarify historical names; not a new certain biblical identification, not transfer gall pharmacology across taxa."
+    },
+    {
+      "row": 75,
+      "source_name": "Reichardia picroides (L.) Roth.",
+      "accepted": "Reichardia picroides (L.) Roth",
+      "decision": "contextual_integration_candidate",
+      "lot": "L08",
+      "existing": [],
+      "related": [
+        6551,
+        1084
+      ],
+      "reason": "POWO direct accepted perennial Mediterranean species, basionym Scorzonera picroides L. Grilli Caiola p72 reports comparative food use in central/southern Italy, not a direct ritual or biblical identification. Add comparative paragraph to future R. tingitana monograph or existing bitter herbs apparatus; not new autonomous plant from passage alone."
+    },
+    {
+      "row": 76,
+      "source_name": "Reichardia tingitana (L.) Roth.",
+      "accepted": "Reichardia tingitana (L.) Roth",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L08",
+      "existing": [
+        6551,
+        2743,
+        1941,
+        1084,
+        1057
+      ],
+      "related": [],
+      "reason": "POWO direct accepted annual species, native Egypt, Sinai and Palestine. Source p72 lists bitter herbs; Zohary 1982 p100 Dwarf Chicory/Reichardia indexed excerpt explicitly discusses it as an example not exclusive, UBS online bitter herbs entry read corroborates. Existing five records already cite it contextually. Candidate autonomous critical monograph with Ex 12:8 and Num 9:11, distinct from R. picroides; no exclusive identification or food/medicinal safety inference. Zohary page indexed only this lot, no new PDF analysis or facsimile verification."
+    },
+    {
+      "row": 77,
+      "source_name": "Rhamnus spina-christi L.",
+      "accepted": "Ziziphus spina-christi (L.) Desf.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L08",
+      "existing": [
+        4269
+      ],
+      "related": [
+        2159
+      ],
+      "reason": "POWO directly confirms synonym and accepted combination; original Rhamnus name Sp. Pl. 195 (1753) basionym. #4269 explicitly contains basionym and homotypic synonyms. Grilli Caiola p166 correctly warns not to conflate Paliurus spina-christi with Ziziphus; no duplicate record. Flag for later provenance mapping to #4269 only if relevant source relationship absent and authorized; no write now."
+    },
+    {
+      "row": 78,
+      "source_name": "Robinia pseudoacacia L.",
+      "accepted": "Robinia pseudoacacia L.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L08",
+      "existing": [
+        4409
+      ],
+      "related": [],
+      "reason": "POWO direct record; source p114 expressly excludes North American Robinia from biblical acacias. #4409 repeats this exact distinction. No new monograph or new independent biblical identification."
+    },
+    {
+      "row": 79,
+      "source_name": "Rubia tenuifolia d’Urv",
+      "accepted": "Rubia tenuifolia d'Urv.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L08",
+      "existing": [],
+      "related": [
+        2689
+      ],
+      "reason": "POWO direct accepted species native eastern Mediterranean including Palestine and Sinai, three accepted subspecies. Source p105 associates roots with dye production alongside R. tinctorum/R. peregrina. #2689 treats R. peregrina but not R. tenuifolia. Add historical comparative dye note, clearly attributed to source; species-specific analytical confirmation of alizarin/ruberythric acid not obtained this lot, no inference from genus or evidence on R. tinctorum. No autonomous biblical plant from passage alone."
+    },
+    {
+      "row": 85,
+      "source_name": "Salix viminalis L.",
+      "accepted": "Salix viminalis L.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L09",
+      "existing": [
+        3016,
+        3050
+      ],
+      "related": [],
+      "reason": "p45 attributes cultivation of willows for wicker and vine ties to Varro RR 1.23.5, specifically associates S. viminalis. #3016 distinguishes wicker willow; #3050 cites it in experimental comparative context. Not a specific biblical identification. Varro original not reread; avoid attributing Linnaean species concept to Varro."
+    },
+    {
+      "row": 86,
+      "source_name": "Salvia fruticosa Mill.",
+      "accepted": "Salvia fruticosa Mill.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L09",
+      "existing": [],
+      "related": [],
+      "reason": "p84 regional folk medicinal uses, not biblical identification; WP fruticosa broad results no dedicated species. Ali-Shtayeh, Yaniv, Mahajna 2000, J Ethnopharmacol 73:221–232 abstract confirms popularity, not efficacy. Include regional ethnobotanical apparatus."
+    },
+    {
+      "row": 87,
+      "source_name": "Salvia hierosolymitana Boiss.",
+      "accepted": "Salvia hierosolymitana Boiss.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L09",
+      "existing": [
+        8677,
+        3179
+      ],
+      "related": [],
+      "reason": "p164 explicitly associates branching of S. palaestina, S. judaica and S. hierosolymitana with menorah, attributing to Hareuveni 1980. Existing #8677 and #3179 mention it, no own record. POWO indexed accepted; Flora of Israel corroborates taxon. Candidate comparative symbolic monograph, not historical proof. Hareuveni original not recovered."
+    },
+    {
+      "row": 90,
+      "source_name": "Satureja thymbra L.",
+      "accepted": "Satureja thymbra L.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L09",
+      "existing": [
+        2140
+      ],
+      "related": [],
+      "reason": "p99 identifies alternate local zaatar names including Satureja, Thymbra spicata and Coridothymus capitatus. #2140 only generic Satureja/Thymbra. Fleisher & Fleisher 1988 bibliographic abstract in FAO AGRIS supports their proposal of carvacrol chemotype of Origanum syriacum, not proof of Satureja as biblical ezov. Explicit species-level comparison with L03 and forthcoming Thymbra spicata, not autonomous on this evidence alone."
+    },
+    {
+      "row": 94,
+      "source_name": "Tamarix nilotica (Ehrenb.) Bunge",
+      "accepted": "Tamarix nilotica (Ehrenb.) Bunge",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L09",
+      "existing": [
+        3817,
+        3749,
+        3856,
+        3798
+      ],
+      "related": [],
+      "reason": "p134 equates T. nilotica and T. mannifera (Zohary). POWO accepted T. nilotica separate from T. senegalensis and lists T. mannifera Ehrenb. ex Bunge under latter; USDA GRIN maps T. mannifera (Ehrenb.) Bunge to T. nilotica. #3817 correctly documents disagreement, #3749 etc distinguish species. Zohary indexed passage explicitly links Nile tamarisk to manna hypothesis; Danin regional text indexed documents honeydew on T. nilotica in Sinai. Candidate separate autonomous critical monograph with comparative ecology and manna hypothesis, no synonym merger or transfer of uses, no proof biblical manna. Kew current placement Frankeniaceae; traditional Tamaricaceae retained as historical label."
+    },
+    {
+      "row": 98,
+      "source_name": "Teucrium polium L.",
+      "accepted": "Teucrium polium L.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L09",
+      "existing": [],
+      "related": [],
+      "reason": "Native text table p182 indeed lists 50,84, but p50 (chickpea) contains no Teucrium; p84 twice names ethnomedicinal regional use. Record discrepancy, not alter source. POWO accepted name indexed; Ali-Shtayeh 2000 abstract corroborates popularity. Savvidou et al. 2007 Eur J Gastroenterol Hepatol 19:507–511, PMID 17489062, DOI 10.1097/01.meg.0000252634.26538.eb, abstract directly read: two hepatitis cases after consumption of herbal preparations, recovery on cessation; 2015 PMID 25971830 peripartum cases, 2012 PMID 22295888 pediatric, 2024 PMID 38694375 case with hepatic/renal injury and other findings, causality limitations. LiverTox indexed result, direct blocked CAPTCHA. Priority safety note in regional ethnobotanical apparatus; do not recommend oral use; not a direct biblical identification. No independent taxonomic verification of case materials this stage."
+    },
+    {
+      "row": 101,
+      "source_name": "Triticum monococcum L.",
+      "accepted": "Triticum monococcum L.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L10",
+      "existing": [
+        6177,
+        6254
+      ],
+      "related": [],
+      "reason": "Source distinguishes diploid einkorn from emmer and spelt. WP monococcum zero; relevant bodies #6177 and #6254 mention common name and ploidy, #6254 records alternative reading kussem. Kew indexed accepted species and two subspecies; Nature 2023 genomic study supports major early domesticated crop. Candidate autonomous comparative agricultural monograph, not definite scriptural identification. No reliance on source's inaccurate characterization of T. dicoccoides as diploid."
+    },
+    {
+      "row": 105,
+      "source_name": "Tulipa polychroma Stapf.",
+      "accepted": "Tulipa biflora Pall.",
+      "decision": "contextual_coverage_sufficient",
+      "lot": "L10",
+      "existing": [
+        3966,
+        2585,
+        699
+      ],
+      "related": [],
+      "reason": "POWO indexed T. biflora synonym list includes T. polychroma; USDA GRIN corroborates; CCDB retains alternative accepted treatment. #3966 already explicitly notes synonymy and Danin's regional observations, #2585/#699 ecological associations. No direct specific biblical identification or duplicate."
+    },
+    {
+      "row": 107,
+      "source_name": "Thymbra spicata Pall ex M. Bieb.",
+      "accepted": "Thymbra spicata L.",
+      "decision": "contextual_integration_candidate",
+      "lot": "L10",
+      "existing": [
+        2140
+      ],
+      "related": [],
+      "reason": "POWO direct name L. 1753, native Palestine; body p99 uses L., table different author. Exact erroneous author attribution not independently resolved. #2140 generic Thymbra/Satureja, add species-level comparison with L03 and L09, not independent ezov identification."
+    },
+    {
+      "row": 111,
+      "source_name": "Verbascum fruticulosum Post",
+      "accepted": "Verbascum fruticulosum Post",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L10",
+      "existing": [],
+      "related": [
+        3179,
+        8677,
+        467
+      ],
+      "reason": "POWO direct accepted, native Lebanon-Syria, Palestine, Saudi Arabia, Sinai; published Bull. Herb. Boissier 1:405 (1893). p156 attributes possible menorah inspiration to Maillat and Maillat 1999. WP Verbascum, fruticulosum zero; related menorah records checked. Candidate independent comparative iconographic treatment, not historical proof. Original Maillat not recovered."
+    },
+    {
+      "row": 112,
+      "source_name": "Verbascum sinaiticum Benth.",
+      "accepted": "Verbascum sinaiticum Benth.",
+      "decision": "candidate_new_autonomous_monograph",
+      "lot": "L10",
+      "existing": [],
+      "related": [
+        3179,
+        8677,
+        467
+      ],
+      "reason": "POWO direct accepted, biennial, native Sinai and Palestine among broader range, published Prodr. 10:236 (1846). Same explicit p156 hypothesis, distinct species, WP sinaiticum and Verbascum zero. Candidate separate comparative monograph, not transfer medicinal claims or demonstrate origin of menorah. Maillat original not recovered."
+    }
+  ],
+  "limits": [
+    "Administrative reconciliation only; does not certify external citations, URLs, taxonomic sources or publication readiness. Earlier journals contain external references that must be directly verified before reuse. Preserve three open nomenclatural reserves plus all earlier scientific/technical reserves.",
+    "Candidates subject to editorial approval; lower-strength comparative or cultural candidates must remain explicitly distinguished from scriptural attestations. No new WP writes, no images, no A3 reopening, P04 not started."
+  ]
+}
