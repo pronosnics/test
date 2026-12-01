@@ -1,0 +1,28 @@
+{
+  "phase": "R09-P02-L01",
+  "date": "2026-12-01",
+  "status": "candidate generated; pending scientific and user approval; no WordPress upload or replacement",
+  "preflight": "APPARATI_A3_R09_P02_L01_PAPIRO_PREFLIGHT_2026-12-01.json",
+  "preflight_commit": "e3676f788e9e6871bdd14a3279871afd7e1002ce",
+  "candidate": {
+    "file_id": "file_000000001a7c8210b4fdab4fd3113e92",
+    "filename": "a_detailed_botanical_illustration_on_a_warm_cream.png",
+    "generation_id": "29bf0f76-3aa8-42ad-ae22-2ab4d916814d",
+    "sha256": "15daa6d9fad01f9749469b08d3803ba340d1f489841eee1edd84fd3ad9f0089b",
+    "bytes": 3112247,
+    "width": 1024,
+    "height": 1536,
+    "mime": "image/png",
+    "provenance": "Contemporary generated illustration, not historical facsimile or herbarium specimen"
+  },
+  "screening": {
+    "text": "No lettering evident in candidate preview",
+    "status": "Preliminary visual screening only; not certified diagnostic or histological rendering. Verify shape of spikelets, glumes and nutlet, interpretation of juvenile shoots; no scale."
+  },
+  "wordpress": {
+    "plant_id": 427,
+    "retained_attachment": 493,
+    "changed": false
+  },
+  "next": "Obtain approval after critical visual comparison; then prepare WebP and snapshot, upload via supported controlled mechanism, verify hash and association. If morphology is inadequate, retain prior plate and reserve; do not generate indefinitely."
+}
