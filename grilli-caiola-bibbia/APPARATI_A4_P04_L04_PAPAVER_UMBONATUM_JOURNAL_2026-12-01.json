@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P04-L04 / 11",
   "species": "Papaver umbonatum Boiss.",
-  "stage": "APPROVATO; prewrite verificato",
+  "stage": "PUBBLICATO E RILETTO",
   "input": {
     "previous_closure": "2de9bb30417fe0e788cb833a9e68d0ef84187e96",
     "initial_checkpoint": "1d2e857d762ac40ea4b73beced3aebd0fec4c83c",
@@ -198,11 +198,27 @@
     "Alkaram 2026 abstract originale confermato, editore e Figshare 403; voucher, parte e dettagli completi da verificare. Obeidat testo HTML originale, voucher dichiarato non ispezionato fisicamente. Nessuna efficacia clinica stabilita.",
     "Nessuna nuova immagine; backup storico antecedente, restore non collaudato; tutte riserve precedenti preservate."
   ],
-  "next": "Approvazione proposta, completamento bibliografia/prewrite, pubblicazione e rilettura; poi Quercus infectoria subsp. veneris.",
+  "next": "A4-P04-L04 / 12 Quercus infectoria subsp. veneris in sola lettura.",
   "approval": "Utente: Approvo procediamo",
   "prewrite": {
     "backup": "ed0018288f42 1 dicembre 11:19; sei archivi e checksum nello storico; precede L01, non restore test né verifica fisica archivi",
     "sql_duplicate_candidates": 0,
     "verification": "POWO e IPNI, archivio RBGE DOI 10.24823/nrbge.1989.3524 (22-02-1989), bibliografia personale autore LMU 1989; testo PDF p.267 recuperato, screenshot 42 e 0 falliti per limite 10MB. Obeidat testo originale; PubMed Alkaram autori, DOI, PMID e abstract confermati; Figshare 403. Elvebakk-Bjerke §7.4 testo diretto."
+  },
+  "closure": {
+    "file": "APPARATI_A4_P04_L04_PAPAVER_UMBONATUM_CHIUSURA_2026-12-01.json",
+    "commit": "b654c5d04950248ef8648979b7159360f242f01d",
+    "blob": "599c1427990e406d786c28f7bedcf4458a56fcb1"
+  },
+  "counts_cumulative": {
+    "candidates": 18,
+    "proposals": 11,
+    "published_botanical": 11,
+    "published_medicine": 10,
+    "new_sources": 92,
+    "new_bibliographical_relations": 150,
+    "new_identifications": 22,
+    "contextual_pending": 22,
+    "images": 0
   }
 }
