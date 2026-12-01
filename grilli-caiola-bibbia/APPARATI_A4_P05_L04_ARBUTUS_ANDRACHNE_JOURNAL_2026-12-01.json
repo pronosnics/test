@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L04",
+  "row": 9,
+  "original_matrix_lot": "L02",
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Arbutus andrachne L.",
+  "destination": {
+    "id": 557,
+    "modified_gmt": "2026-11-24 17:25:42",
+    "reason": "The cited companion vegetation belongs to the Palestinian terebinth historical concept now included in P. terebinthus; #557 has source #775 relation 6896 p135. #2291 is P. atlantica, already distinguishes habitats, no duplicate modification."
+  },
+  "taxonomy": {
+    "accepted": "Arbutus andrachne L.",
+    "family": "Ericaceae",
+    "habit": "shrub or tree",
+    "range": "E Mediterranean to N Iraq, Palestine native",
+    "verification": "POWO general-information 326280-2 opened; alternate indexed POWO 77513086-1 includes native list, direct fetch failed. IPNI 326280-2 gives Syst. Nat. ed.10 2:1024 (1759); POWO gives Sp.Pl.ed.2:566 (1762). Original publications not collated; do not assert a first publication date in public text."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Arbutus andrachne L.",
+      "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326280-2/general-information",
+      "verification": "direct accepted name, family, habit and range; alternate indexed native list; chronology discrepancy reserved"
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "existing_relation": 6896,
+      "locator": "p.135 (PDF137)",
+      "verification": "P03 matrix recorded companion species; original facsimile not reread in this turn, prior source relation present."
+    },
+    {
+      "id": 6062,
+      "locator": "p.43, Geographical settings",
+      "verification": "Original article text via Academia HTML, DOI 10.1080/03344355.2019.1586383. Lists Arbutus andrachne and Pistacia palaestina as elements of regional forest/maquis, citing Zohary 1973:135 and Danin 2004. Not a reported charcoal identification of A. andrachne on this evidence."
+    }
+  ],
+  "supporting_verification": "Flora of Israel Woodlands on Limestone indexed excerpt confirms A. andrachne as mesophytic companion in Upper Galilee Quercus calliprinos–Pistacia palaestina maquis; direct access 403; no new source needed. POWO vs IPNI chronology to resolve, no duplicate record.",
+  "proposed": {
+    "html": "<h2>Il corbezzolo orientale nella vegetazione del Levante</h2><p>Nel confronto fra i terebinti, Grilli Caiola, Guarrera e Travaglini (2013, p. 135) menzionano <em>Arbutus andrachne</em> L. fra le specie associate alla vegetazione del terebinto palestinese, nome storico <em>Pistacia palaestina</em> Boiss., oggi ricondotto da Kew a <em>Pistacia terebinthus</em> L. Il corbezzolo orientale è un albero o arbusto delle Ericaceae, distinto dai terebinti delle Anacardiaceae, nativo del Mediterraneo orientale fino all'Iraq settentrionale. Benzaquen, Finkelstein e Langgut (2019, p. 43, sezione Geographical settings) lo includono, insieme al terebinto palestinese, fra gli elementi della vegetazione forestale e di macchia nell'area di Megiddo. Questa descrizione del contesto floristico, basata sulla letteratura regionale, non costituisce di per sé un ritrovamento archeobotanico di corbezzolo nel sito. L'associazione vegetazionale aiuta a comprendere il paesaggio del Levante ma non dimostra l'identificazione di <em>A. andrachne</em> con un fitonimo biblico né consente di trasferirgli gli usi del terebinto.</p>",
+    "counts": {
+      "new_sources": 1,
+      "reuse": 2,
+      "new_structured_relations": 2,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Arbutus andrachne",
+        "object": 557,
+        "locator": "Taxon 326280-2; general information"
+      },
+      {
+        "source": 6062,
+        "object": 557,
+        "locator": "p.43, Geographical settings",
+        "claim_summary": "Regional contemporary forest/maquis context including A. andrachne and P. palaestina; not direct archaeological or biblical evidence."
+      }
+    ]
+  },
+  "dedup": "Atlas source/plant searches Arbutus andrachne empty; source #6062 already publish; #557 has #775 at p135 but no #6062 relation. Recheck prewrite.",
+  "progress": {
+    "applied": 14,
+    "pending": 8
+  },
+  "reserves": "All preceding maintained, Grilli p135 facsimile not reread in this turn, primary nomenclatural publications and IPNI/POWO chronology unresolved, Flora of Israel direct 403, original article inspected as HTML not facsimile. WPVibe daily limit previously documented; fresh backup check unavailable, restore untested. No WP writes for this species before approval.",
+  "next": "specific approval, prewrite, apply/readback; then Crataegus azarolus"
+}
