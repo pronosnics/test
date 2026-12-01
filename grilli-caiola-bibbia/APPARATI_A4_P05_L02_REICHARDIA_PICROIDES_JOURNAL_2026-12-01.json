@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L02",
+  "row": 75,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Reichardia picroides (L.) Roth",
+  "destination": {
+    "id": 6551,
+    "modified_gmt": "2026-12-01 19:28:55",
+    "reason": "#6551 compares R. tingitana in bitter herbs but no R. picroides; consistent with previous L02 contextual additions. #9774 already states distinction and comparison in Grilli p72; no change to #9774 or #1084. Add one internal link to #9774."
+  },
+  "taxonomy": {
+    "accepted": "Reichardia picroides (L.) Roth",
+    "ipni": "241243-1",
+    "publication": "Bot. Abh. Beobacht.:35 (1787)",
+    "basionym": "Scorzonera picroides L., Sp. Pl.:792 (1753)",
+    "family": "Asteraceae",
+    "habit": "perennial",
+    "native": "Mediterranean; Italy, Lebanon-Syria listed; Palestine/Sinai not listed as native",
+    "comparison": "R. tingitana (L.) Roth IPNI 241247-1 annual; distinct species, Palestine/Sinai native according to POWO and existing #9768. Do not equate geographic vicariance with strictly disjoint ranges.",
+    "verification": "POWO direct HTML records; original protologues not collated"
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Reichardia picroides (L.) Roth",
+      "url": "https://powo.science.kew.org/taxon/241243-1",
+      "verification": "direct accepted record, basionym, habit, distribution"
+    },
+    {
+      "title": "Wild food plants used in traditional vegetable mixtures in Italy",
+      "authors": "P. M. Guarrera; V. Savo",
+      "year": 2016,
+      "journal": "Journal of Ethnopharmacology 185:202–234",
+      "doi": "10.1016/j.jep.2016.02.050",
+      "pmid": 26944238,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26944238/",
+      "verification": "indexed original abstract identifies R. picroides among most cited plants; publisher full text 403 and PubMed direct no readable lines; no exact counts or geographical claims inferred"
+    },
+    {
+      "title": "Traditional Salads and Soups with Wild Plants as a Source of Antioxidants: A Comparative Chemical Analysis of Five Species Growing in Central Italy",
+      "authors": "Valentina Savo; Francois Salomone; Elena Mattoni; Daniela Tofani; Giulia Caneva",
+      "year": 2019,
+      "journal": "Evidence-Based Complementary and Alternative Medicine 2019:6782472",
+      "doi": "10.1155/2019/6782472",
+      "pmid": 30949221,
+      "pmcid": "PMC6425424",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6425424/",
+      "verification": "full HTML §§2.1,3.1, four specimens of each species collected in Tolfa area; local food tradition and chemical assays. R. picroides not among three species also tested after cooking in §3.1; no extrapolation to health or R. tingitana; herbarium voucher accession not established in inspected methods."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p.72",
+      "existing_relation": 4859,
+      "note": "user Library PDF text directly retrieved, explicit comparison as vicariante of R. tingitana in Centro-Sud Italy. Facsimile not visually inspected."
+    },
+    {
+      "id": 9768,
+      "locator": "Taxon 241247-1",
+      "note": "existing POWO record R. tingitana verified live; new link in #6551 for comparative distinction."
+    }
+  ],
+  "internal_crosslink": {
+    "id": 9774,
+    "url": "https://piantedellabibbia.altervista.org/piante/reichardia-tingitana-grattalingua-marocchina-erbe-amare/",
+    "note": "existing full monograph distinct species, no change"
+  },
+  "proposed": {
+    "html": "<h2>Confronto etnobotanico: <em>Reichardia picroides</em></h2><p>Grilli Caiola et al. (2013, p. 72) menzionano <em>Reichardia picroides</em> (L.) Roth nel quadro delle erbe spontanee alimentari dell'Italia centro-meridionale, come vicariante di <a href=\"https://piantedellabibbia.altervista.org/piante/reichardia-tingitana-grattalingua-marocchina-erbe-amare/\"><em>R. tingitana</em></a>. Kew POWO riconosce due specie distinte: <em>R. picroides</em> è perenne e mediterranea, mentre <em>R. tingitana</em> è annuale e ha un areale più ampio comprendente Palestina e Sinai. Il termine vicariante descrive qui il confronto etnobotanico, non implica areali completamente separati. Guarrera e Savo (2016, abstract) includono <em>R. picroides</em> fra le specie più citate nelle miscele vegetali tradizionali italiane; Savo et al. (2019, §§2.1, 3.1) documentano campioni raccolti sui Monti della Tolfa e la relativa tradizione alimentare locale. Le misure antiossidanti in vitro non provano benefici clinici né sono trasferibili a <em>R. tingitana</em>. L'analogia alimentare italiana non dimostra l'identificazione con i <em>merorim</em> biblici e non è una raccomandazione di raccolta o consumo.</p>",
+    "counts": {
+      "new_sources": 3,
+      "reuse": 2,
+      "new_structured_relations": 4,
+      "internal_crosslinks": 1,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO R. picroides",
+        "object": 6551,
+        "locator": "Taxon 241243-1"
+      },
+      {
+        "source": "Guarrera Savo 2016",
+        "object": 6551,
+        "locator": "Abstract; PMID26944238"
+      },
+      {
+        "source": "Savo et al. 2019",
+        "object": 6551,
+        "locator": "§§2.1, 3.1; PMCID PMC6425424"
+      },
+      {
+        "source": 9768,
+        "object": 6551,
+        "locator": "Taxon 241247-1; confronto R. picroides"
+      }
+    ]
+  },
+  "dedup": "Atlas searches Reichardia picroides, 241243-1, titles and identifiers no new source matches; #775/#9768 existing. SQL/backup fresh not available previous WPVibe limit; verify prewrite.",
+  "reserves": "All preceding maintained; protologues, Grilli p72 facsimile, Guarrera Savo 2016 full text 403/PubMed direct unreadable, physical vouchers not collated; no clinical extrapolation, no reconciliation of R. tingitana voucher SA85 here. No WP writes before approval.",
+  "progress": {
+    "applied": 10,
+    "pending": 12
+  },
+  "next": "specific approval, prewrite check, apply/readback; reconcile 4/4 L02 and then L03 Coridothymus capitatus. A3 closed A5–A8 not started."
+}
