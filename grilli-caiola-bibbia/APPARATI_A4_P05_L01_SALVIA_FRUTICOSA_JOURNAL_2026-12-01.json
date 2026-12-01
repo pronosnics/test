@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L01",
+  "row": 86,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Salvia fruticosa Mill.",
+  "destination": {
+    "id": 8776,
+    "modified_gmt": "2026-12-01 18:43:53",
+    "section": "Etnobotanica regionale: specie di confronto, non attestazioni bibliche",
+    "coverage": "Petroselinum present; Salvia fruticosa absent. #9791 Salvia hierosolymitana mentions taxon, not dedicated; no identification or evidence transfer."
+  },
+  "taxonomy": {
+    "accepted": "Salvia fruticosa Mill.",
+    "family": "Lamiaceae",
+    "publication": "Gard. Dict. ed.8 n.5 (1768)",
+    "synonym": "Salvia triloba L.f., Suppl. Pl.:88 (1782)",
+    "range": "Central and eastern Mediterranean, native Palestine, Lebanon-Syria and Italy",
+    "ipni": "456249-1",
+    "verification": "POWO direct HTML, protologues not collated"
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Salvia fruticosa Mill.",
+      "url": "https://powo.science.kew.org/taxon/456249-1",
+      "verification": "direct accepted record, distribution and synonyms"
+    },
+    {
+      "title": "Assessment report on Salvia fruticosa Mill., folium",
+      "authors": "EMA/HMPC",
+      "year": 2016,
+      "reference": "EMA/HMPC/599992/2014",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-salvia-fruticosa-mill-folium_en.pdf",
+      "verification": "15-page adopted final PDF dated 31 May 2016, screenshots pp4,12,15 checked. No clinical data for efficacy/safety at assessment; inadequate longstanding and well-established use documentation, no EU monograph adopted; insufficient pregnancy/lactation safety. Public statement separate PDF returned HTTP429, outcome confirmed official HTML page."
+    },
+    {
+      "title": "Reproductive toxicity potentials of Salvia fruticosa (Labiatae) in rats",
+      "authors": "A. Elbetieha; M. H. Al-Hamood; A. Alkofahi; H. Bataineh",
+      "year": 1998,
+      "journal": "Journal of Ethnopharmacology 61(1):67–74",
+      "doi": "10.1016/S0378-8741(98)00016-6",
+      "pmid": 9687083,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378874198000166",
+      "verification": "publisher indexed abstract and author order, PMID concordant except presentation order; animal reproductive effects with specific extracts, no human inference; full text and voucher not collated"
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p.84",
+      "note": "prior P03 contextual record, original facsimile not newly collated"
+    },
+    {
+      "id": 9899,
+      "locator": "table 1 p223 and table 2 p229",
+      "note": "HTML transcription: Salvia fruticosa L. incorrect authority in study, voucher 5418, 27 informants, 20 digestive use, FL74%; not clinical response. No physical voucher."
+    }
+  ],
+  "proposed": {
+    "html": "<h3><em>Salvia fruticosa</em> Mill.</h3><p>Arbusto delle Lamiaceae del Mediterraneo centrale e orientale, nativo anche della Palestina secondo Kew POWO; <em>S. triloba</em> L.f. è un sinonimo. Grilli Caiola et al. (2013, p.84) la richiamano nella tradizione medicinale regionale. Ali-Shtayeh et al. (2000, tabella 1, voucher 5418) riportano 27 informatori, 20 per disturbi digestivi (indice di fedeltà 74%); non è una misura di efficacia clinica.</p><p><strong>Evidenze e sicurezza.</strong> Nel rapporto finale EMA/HMPC del 2016, i dati clinici e la documentazione d'uso non erano sufficienti per stabilire una monografia europea per le foglie. Il rapporto descrive oli essenziali contenenti tra l'altro cineolo, canfora e tujone. Elbetieha et al. (1998, abstract) riferiscono effetti riproduttivi avversi nel ratto con specifici estratti; non si possono dedurre effetti clinici nell'uomo. Il rapporto EMA sconsiglia l'uso medicinale in gravidanza e allattamento per insufficienza dei dati. Non assimilare preparazioni concentrate agli usi alimentari né trasferire proprietà da altre specie di salvia. Nessuna attestazione biblica specifica emerge da queste fonti.</p>",
+    "counts": {
+      "new_sources": 3,
+      "reuse": 2,
+      "inline_links": 5,
+      "hub_update": 1,
+      "structured_relations": 0,
+      "new_monographs": 0,
+      "new_images": 0
+    }
+  },
+  "dedup": "Atlas search Salvia fruticosa only #9791 (mention); triloba, IPNI, EMA reference, Elbetieha no matches. SQL metadata verification prewrite still needed.",
+  "reserves": "All preceding maintained; protologues, Grilli Caiola p84 and Ali-Shtayeh facsimile/voucher not collated, Elbetieha full text/voucher not examined, EMA separate public statement PDF HTTP429; no blanket claim about absence of newer clinical research. No WP writes Salvia before approval.",
+  "progress": {
+    "applied": 6,
+    "pending": 16
+  },
+  "next": "specific approval, backup/SQL prewrite, apply/readback; reconcile seven L01 rows, close lot and prepare L02. A3 closed A5–A8 not started."
+}
