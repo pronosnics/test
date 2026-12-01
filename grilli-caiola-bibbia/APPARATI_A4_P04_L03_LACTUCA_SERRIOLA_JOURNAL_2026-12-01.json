@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P04-L03 / 09",
   "species": "Lactuca serriola L.",
-  "stage": "APPROVATO; prewrite verificato",
+  "stage": "PUBBLICATO E RILETTO",
   "input": {
     "previous_closure": "24e4828127ed451fec046930a1a92031abf95ed2",
     "existing_comparator": 1941,
@@ -239,5 +239,22 @@
     "sql_duplicate_candidates": 0,
     "verified_evidence_enum": "preclinical",
     "bibliography": "DOI/PMID ricontrollati; POWO 40 sinonimi; Flora Italia accesso diretto; Chadha/Florentine, Besharat autori; Wei WUR; Danin data e testimonianza indiretta, accesso 403; voucher Ilgün non riportato; restano riserve facsimile/protologo/full text Wei e accessi Flora Israel"
-  }
+  },
+  "closure": {
+    "file": "APPARATI_A4_P04_L03_LACTUCA_SERRIOLA_CHIUSURA_2026-12-01.json",
+    "commit": "9c501592cdd528bb508422c1822bbed448b1832c",
+    "blob": "0c9119735997c4a3e4e441838c6fc3cfa721abba"
+  },
+  "counts_cumulative": {
+    "candidates": 18,
+    "proposals": 9,
+    "published_botanical": 9,
+    "published_medicine": 8,
+    "new_sources": 78,
+    "new_bibliographical_relations": 128,
+    "new_identifications": 19,
+    "contextual_pending": 22,
+    "images": 0
+  },
+  "next": "Riconciliare L03 e individuare prossimo taxon nella matrice P04; A3 chiusa, A5–A8 non avviate."
 }
