@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P05-L01",
   "row": 66,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_wordpress",
   "taxon": "Paronychia argentea Lam.",
   "destination": {
     "id": 8776,
@@ -77,5 +77,54 @@
     "applied": 4,
     "pending": 18
   },
-  "next": "specific approval, backup/SQL prewrite, apply/readback; then Petroselinum crispum. A3 closed A5–A8 not started."
+  "next": "specific approval, backup/SQL prewrite, apply/readback; then Petroselinum crispum. A3 closed A5–A8 not started.",
+  "closure": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L01",
+    "row": 66,
+    "status": "applied_verified_wordpress",
+    "approval": "explicit",
+    "record": {
+      "id": 8776,
+      "modified_gmt": "2026-12-01 18:06:01"
+    },
+    "sources": [
+      9911,
+      9913,
+      9915
+    ],
+    "reuse": [
+      775,
+      9899
+    ],
+    "inline_links": 5,
+    "atlas_relations": 0,
+    "prewrite": {
+      "commit": "4e241933098137cd888e64cb28eb14502beede97",
+      "blob": "fcf7b7f7ea3132fecef514a29f4d0312cbaec643",
+      "sql_duplicates": 0,
+      "backup": "ed0018288f42 six components; restore not tested"
+    },
+    "checks": {
+      "exact_content": true,
+      "original_preserved": true,
+      "all_other_fields_unchanged": true,
+      "published": true,
+      "featured_media": 8793,
+      "new_sources_publish": true,
+      "http_anonymous": false
+    },
+    "verification": "POWO direct HTML; Ali-Shtayeh table transcription voucher 5410, 31/23/74%; Bouanani full HTML transcript §2.2 voucher Pa1.Ill.2007 (transcription spelling), liver parameters contextualized as lack of protection from oxalate; Hannache French title confirmed by publisher and full HTML transcript, no significant cystine dissolution versus control.",
+    "reserves": "All preceding maintained, Grilli Caiola p84 and protologue facsimile, physical vouchers and original study facsimiles not inspected; Hannache material authentication not independently verified. Backup physical integrity/restore untested. No new images/monographs/identifications, no anonymous HTTP verification.",
+    "counts": {
+      "applied": 5,
+      "pending": 17,
+      "new_sources": 15,
+      "structured_relations": 5,
+      "inline_links": 19,
+      "unique_updated_records": 3
+    },
+    "next": "Petroselinum crispum row 67",
+    "closure_commit": "995a0596bec8d6006943abab78064be06ab2fcd8"
+  }
 }
