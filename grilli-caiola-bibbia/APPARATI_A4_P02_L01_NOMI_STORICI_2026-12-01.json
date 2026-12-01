@@ -1,0 +1,436 @@
+{
+  "phase": "A4-P02-L01",
+  "date": "2026-12-01",
+  "status": "10 historical candidates reviewed; no duplicate plant; five direct source links proposed, pending authorization and fresh prewrite",
+  "matrix_blob": "f7418d843841f2ee5ffd73ed731569a3c541ea1d",
+  "rows": [
+    {
+      "row": 1,
+      "original": {
+        "row": 1,
+        "name": "Acacia tortilis (Forssk.) Hayne",
+        "pages": "112",
+        "column": "left",
+        "key": "acacia tortilis",
+        "classification": "historical_name_candidate",
+        "candidate_ids": [
+          4409
+        ],
+        "candidates": [
+          {
+            "id": 4409,
+            "name": "Vachellia tortilis (Forssk.) Galasso & Banfi",
+            "title": "Vachellia tortilis (sin. Acacia tortilis) — L'acacia a ombrello e il legno di shittim"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_id": 4409,
+      "status": "publish",
+      "disposition": "existing_synonym",
+      "reason": "Acacia tortilis is synonym of Vachellia tortilis; p112 treats A. raddiana and A. tortilis separately as desert trees, modern infraspecific treatment already explained; do not identify biblical wood to subspecies.",
+      "authority": [
+        "https://powo.science.kew.org/taxon/471662-1"
+      ],
+      "pages_read": [
+        112
+      ],
+      "relation_count": 18,
+      "book_relation_ids": [
+        "5683"
+      ],
+      "action": "existing source #775 includes p112 context; no additional link required"
+    },
+    {
+      "row": 15,
+      "original": {
+        "row": 15,
+        "name": "Cassia senna L.",
+        "pages": "150",
+        "column": "left",
+        "key": "cassia senna",
+        "classification": "historical_name_candidate",
+        "candidate_ids": [
+          3447
+        ],
+        "candidates": [
+          {
+            "id": 3447,
+            "name": "Senna alexandrina Mill.",
+            "title": "Senna alexandrina Mill. — Senna alessandrina e roveto ardente"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_id": 3447,
+      "status": "publish",
+      "disposition": "existing_synonym",
+      "reason": "Cassia senna L. is synonym of Senna alexandrina Mill.; p150 reports Zohary's seneh hypothesis, not proof; live text already covers hypothesis and nomenclature.",
+      "authority": [
+        "https://powo.science.kew.org/taxon/485206-1"
+      ],
+      "pages_read": [
+        150
+      ],
+      "relation_count": 18,
+      "book_relation_ids": [],
+      "action": "direct #775 link justified"
+    },
+    {
+      "row": 23,
+      "original": {
+        "row": 23,
+        "name": "Cinnamomum cassia Blume",
+        "pages": "84, 92",
+        "column": "left",
+        "key": "cinnamomum cassia",
+        "classification": "historical_name_candidate",
+        "candidate_ids": [
+          1104
+        ],
+        "candidates": [
+          {
+            "id": 1104,
+            "name": "Cinnamomum aromaticum",
+            "title": "Cinnamomum aromaticum Nees — Cassia cinese e qiddāh biblico"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_id": 1104,
+      "status": "publish",
+      "disposition": "contextual_not_synonym",
+      "reason": "Table author Blume ambiguous; exact Nees ex Blume illegitimate later homonym = C. burmanni in POWO indexed text; p92 explicitly treats C. aromaticum, and p84 an uncertain aromatic identification, no proof authors intended C. burmanni. Kew accepts C. aromaticum; live #1104 already explicitly distinguishes C. cassia homonyms. No separate plant justified by this row alone.",
+      "authority": [
+        "https://powo.science.kew.org/taxon/463347-1",
+        "https://powo.science.kew.org/taxon/463328-1",
+        "https://powo.science.kew.org/taxon/463288-1"
+      ],
+      "pages_read": [
+        84,
+        92
+      ],
+      "relation_count": 22,
+      "book_relation_ids": [
+        "5309"
+      ],
+      "action": "existing #775 p92; maintain authorial ambiguity, do not transfer pharmacology"
+    },
+    {
+      "row": 27,
+      "original": {
+        "row": 27,
+        "name": "Commiphora molmol Engl. ex Tschirch",
+        "pages": "84",
+        "column": "left",
+        "key": "commiphora molmol",
+        "classification": "historical_name_candidate",
+        "candidate_ids": [
+          1326
+        ],
+        "candidates": [
+          {
+            "id": 1326,
+            "name": "Commiphora myrrha (T.Nees) Engl.",
+            "title": "Commiphora myrrha (T.Nees) Engl. — Mirra biblica e resina aromatica"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_id": 1326,
+      "status": "publish",
+      "disposition": "existing_synonym",
+      "reason": "Commiphora molmol (Engl.) Engl. ex Tschirch = C. myrrha according to POWO; p84 reports alternative balsam attribution, not proof of identity or clinical effectiveness. Existing text recognizes historical molmol and distinguishes C. gileadensis. No duplicate.",
+      "authority": [
+        "https://powo.science.kew.org/taxon/127731-1"
+      ],
+      "pages_read": [
+        84
+      ],
+      "relation_count": 18,
+      "book_relation_ids": [
+        "5444",
+        "5934"
+      ],
+      "action": "source #775 already connected; p84 extra locator could be added only if needed for specific balsam claim"
+    },
+    {
+      "row": 41,
+      "original": {
+        "row": 41,
+        "name": "Iris pseudoacorus L.",
+        "pages": "24, 77, 144",
+        "column": "left",
+        "key": "iris pseudoacorus",
+        "classification": "historical_name_candidate",
+        "candidate_ids": [
+          1897
+        ],
+        "candidates": [
+          {
+            "id": 1897,
+            "name": "Iris pseudacorus L.",
+            "title": "Iris pseudacorus L. — Giaggiolo acquatico e gigli biblici"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_id": 1897,
+      "status": "publish",
+      "disposition": "orthographic_variant",
+      "reason": "Iris pseudoacorus in historical p24 and p144 refers to accepted Iris pseudacorus L., not distinct species. Text discusses lily hypotheses and habitat; no certainty for shoushan.",
+      "authority": [
+        "https://powo.science.kew.org/taxon/438992-1"
+      ],
+      "pages_read": [
+        24,
+        144
+      ],
+      "relation_count": 6,
+      "book_relation_ids": [],
+      "action": "direct #775 link justified"
+    },
+    {
+      "row": 49,
+      "original": {
+        "row": 49,
+        "name": "Loranthus acaciae Zucc.",
+        "pages": "150",
+        "column": "left",
+        "key": "loranthus acaciae",
+        "classification": "historical_name_candidate",
+        "candidate_ids": [
+          1986
+        ],
+        "candidates": [
+          {
+            "id": 1986,
+            "name": "Plicosepalus acaciae (Zucc.) Wiens & Polhill",
+            "title": "Plicosepalus acaciae — Vischio dell’acacia e roveto ardente"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_id": 1986,
+      "status": "publish",
+      "disposition": "existing_synonym",
+      "reason": "Loranthus acaciae Zucc. synonym of Plicosepalus acaciae; p150 reports Smith hypothesis of red-flowering hemiparasite on acacia; live text already covers it, not evidence that miracle was botanical event.",
+      "authority": [
+        "https://powo.science.kew.org/taxon/548983-1"
+      ],
+      "pages_read": [
+        150
+      ],
+      "relation_count": 11,
+      "book_relation_ids": [],
+      "action": "direct #775 link justified"
+    },
+    {
+      "row": 81,
+      "original": {
+        "row": 81,
+        "name": "Rubus sanctus Kuntze",
+        "pages": "150",
+        "column": "right",
+        "key": "rubus sanctus",
+        "classification": "historical_name_candidate",
+        "candidate_ids": [
+          2708
+        ],
+        "candidates": [
+          {
+            "id": 2708,
+            "name": "Rubus creticus Tourn. ex L.",
+            "title": "Rovo sacro — Rubus creticus (Rubus sanctus) e i roveti biblici"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_id": 2708,
+      "status": "publish",
+      "disposition": "contextual_not_synonym",
+      "reason": "Rubus sanctus Kuntze, exact author in table, is illegitimate later homonym and unplaced in POWO indexed record 739962-1; direct open failed. R. sanctus Schreb. = R. creticus per POWO; p150 says Levantine R. sanguineus previously called R. sanctus, distinct from European R. fruticosus aggregate. Existing #2708 explicitly covers Schreb. and sanguineus with nomenclatural reserve; contextual referent, not synonym of exact Kuntze name. No duplicate.",
+      "authority": [
+        "https://powo.science.kew.org/taxon/739962-1",
+        "https://powo.science.kew.org/taxon/739961-1",
+        "https://powo.science.kew.org/taxon/77205547-1"
+      ],
+      "pages_read": [
+        150
+      ],
+      "relation_count": 16,
+      "book_relation_ids": [
+        "6248"
+      ],
+      "action": "p154 source already; keep specific Kuntze authorship reserve"
+    },
+    {
+      "row": 93,
+      "original": {
+        "row": 93,
+        "name": "Tamarix mannifera ( Ehrenb.) Bunge",
+        "pages": "134",
+        "column": "right",
+        "key": "tamarix mannifera",
+        "classification": "historical_name_candidate",
+        "candidate_ids": [
+          3817
+        ],
+        "candidates": [
+          {
+            "id": 3817,
+            "name": "Tamarix senegalensis DC.",
+            "title": "Tamarix senegalensis DC. (sin. Tamarix mannifera) — Tamerice della manna"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_id": 3817,
+      "status": "publish",
+      "disposition": "existing_synonym_with_alternative",
+      "reason": "Tamarix mannifera Ehrenb. ex Bunge = T. senegalensis in POWO; p134 uses Zohary's T. nilotica synonymy, conflicting with current Kew where T. nilotica accepted separately. Existing #3817 distinguishes USDA GRIN alternative. Row94 remains separate P03 candidate; no automatic identification of Sinai manna to a modern species.",
+      "authority": [
+        "https://powo.science.kew.org/taxon/828162-1",
+        "https://powo.science.kew.org/taxon/828178-1"
+      ],
+      "pages_read": [
+        134
+      ],
+      "relation_count": 19,
+      "book_relation_ids": [],
+      "action": "direct #775 link justified; preserve alternative treatment"
+    },
+    {
+      "row": 106,
+      "original": {
+        "row": 106,
+        "name": "Tulipa sharonensis Dinsm",
+        "pages": "82",
+        "column": "right",
+        "key": "tulipa sharonensis",
+        "classification": "historical_name_candidate",
+        "candidate_ids": [
+          3962
+        ],
+        "candidates": [
+          {
+            "id": 3962,
+            "name": "Tulipa agenensis",
+            "title": "Tulipa agenensis Redouté — Tulipano di Saron (sin. Tulipa sharonensis)"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_id": 3962,
+      "status": "publish",
+      "disposition": "existing_synonym",
+      "reason": "Tulipa sharonensis Dinsm. in synonymy of T. agenensis; p82 explicitly treats it thus while contrasting T. montana; existing text records phenological inconsistencies and speculative rose of Sharon hypothesis.",
+      "authority": [
+        "https://powo.science.kew.org/taxon/542811-1"
+      ],
+      "pages_read": [
+        82
+      ],
+      "relation_count": 14,
+      "book_relation_ids": [
+        "4984"
+      ],
+      "action": "source #775 already has p82"
+    },
+    {
+      "row": 113,
+      "original": {
+        "row": 113,
+        "name": "Zyziphus lotus (L.) Lam.",
+        "pages": "112, 150, 166, 192",
+        "column": "right",
+        "key": "zyziphus lotus",
+        "classification": "historical_name_candidate",
+        "candidate_ids": [
+          4243
+        ],
+        "candidates": [
+          {
+            "id": 4243,
+            "name": "Ziziphus lotus (L.) Lam.",
+            "title": "Ziziphus lotus (L.) Lam. — Il loto spinoso, Giobbe 40:21–22 e la favola di Iotam"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_id": 4243,
+      "status": "publish",
+      "disposition": "orthographic_variant",
+      "reason": "Zyziphus lotus (L.) Lam. historical spelling, p112 and p150 use Ziziphus lotus and p166 Zyziphus lotus, same species contrasted with Z. spina-christi. POWO accepted Ziziphus lotus; live text distinguishes homonym Blanco. p192 indexed locator not independently reverified.",
+      "authority": [
+        "https://powo.science.kew.org/taxon/719341-1"
+      ],
+      "pages_read": [
+        112,
+        150,
+        166
+      ],
+      "relation_count": 17,
+      "book_relation_ids": [],
+      "action": "direct #775 link justified"
+    }
+  ],
+  "proposed_links": [
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 3447,
+      "page_start": "150",
+      "page_end": "150",
+      "locator": "Cap. 9, p.150 (PDF152); Tab.6 p.182",
+      "claim_summary": "Gli autori riportano l'ipotesi di Zohary sul seneh di Esodo 3:1–4 sotto il nome Cassia senna, oggi Senna alexandrina secondo POWO; interpretazione storica, non identificazione certa."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 1897,
+      "page_start": "24",
+      "page_end": "24",
+      "locator": "p.24 (PDF26); p.144 (PDF146), Tab.6 p.182",
+      "claim_summary": "Iris pseudoacorus nel volume, grafia di Iris pseudacorus, è proposto come possibile referente di denominazioni floreali; p.144 richiama l'ipotesi shoushan/iris, non identificazione certa."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 1986,
+      "page_start": "150",
+      "page_end": "150",
+      "locator": "Cap. 9, p.150 (PDF152); Tab.6 p.182",
+      "claim_summary": "Ipotesi storica attribuita a Smith (1877): fiori rossi di Loranthus acaciae, oggi Plicosepalus acaciae, su acacia; non prova dell'identità del roveto."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 3817,
+      "page_start": "134",
+      "page_end": "134",
+      "locator": "Cap.7, p.134 (PDF136); Tab.6 p.182",
+      "claim_summary": "Il volume segue la sinonimia storica T. nilotica/T. mannifera attribuita a Zohary; POWO attuale associa T. mannifera a T. senegalensis e accetta T. nilotica separatamente. Non trasferire automaticamente la provenienza della manna."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 4243,
+      "page_start": "112",
+      "page_end": "112",
+      "locator": "pp.112,150,166 (PDF114,152,168); Tab.6 p.182",
+      "claim_summary": "Contesto ecologico e confronto fra Ziziphus lotus e Z. spina-christi; grafia Zyziphus in p.166, senza implicare attribuzione specifica certa dei passi biblici."
+    }
+  ],
+  "limits": [
+    "Full live plant records read, targeted passages and source relations inspected, not exhaustive recollation of all historical references or clinical literature.",
+    "Native original text selected pages, no visual facsimile; listed but not reread pages remain historical locators only.",
+    "POWO exact Kuntze and Nees ex Blume records retrieved in indexed text; direct open failed. Other named synonym/accepted pages opened. No new claim of precise name identity for the two contextual matches.",
+    "No WP writes, no image generation, previous A3 unchanged. No links automatically added or duplicate source created."
+  ]
+}
