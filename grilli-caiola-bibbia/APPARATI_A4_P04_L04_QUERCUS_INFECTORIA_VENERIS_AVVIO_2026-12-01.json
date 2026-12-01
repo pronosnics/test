@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P04-L04 / 12",
+  "stage": "RICOGNIZIONE IN SOLA LETTURA — proposta non ancora completa",
+  "previous_closure": "b654c5d04950248ef8648979b7159360f242f01d",
+  "taxon": "Quercus infectoria subsp. veneris (A.Kern.) Meikle",
+  "initial_checks": {
+    "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:924449-1",
+    "synonym": "Quercus boissieri Reut., POWO 295860-1",
+    "wp_search": "Quercus infectoria, Q. boissieri, Q. veneris: nessuna scheda autonoma tra risultati; SQL da effettuare",
+    "reuse_candidates": [
+      {
+        "id": 2559,
+        "claim": "POWO sottospecie, URL esatto; non duplicare"
+      },
+      {
+        "id": 2561,
+        "claim": "POWO specie nominale, non attribuire automaticamente alla sottospecie"
+      },
+      {
+        "id": 7894,
+        "claim": "Jawarneh 2013 Q. infectoria in Giordania, rango infraspecifico da verificare"
+      },
+      {
+        "id": 8200,
+        "claim": "Castagneri 2017 Q. boissieri e anatomia xilema, abstract e dati indicizzati; full text non verificato"
+      },
+      {
+        "id": 775,
+        "claim": "p.112 e indice p.182: Q. boissieri in stazioni fresche settentrionali, Monte Ermon; testo consultato. Pertinenza ecologico-contestuale, non attribuzione specifica alle querce di Basan"
+      }
+    ],
+    "comparators": [
+      2567,
+      2569,
+      2525,
+      2540,
+      2464,
+      2455
+    ],
+    "potential_sources": [
+      "International Oak Society, Species Spotlight, Quercus infectoria subsp. veneris, https://www.internationaloaksociety.org/content/species-spotlight-quercus-infectoria-subsp-veneris-kern-meikle",
+      "PMID 33217520 review Q. infectoria galls: attribuzione infraspecifica non confermata, eventuale solo confronto",
+      "PMC13753892 revisione recente sulle galle: verificare identificazione botanica, dati primari e pertinenza"
+    ]
+  },
+  "constraints": "Nessuna scrittura WP, nessuna immagine; non duplicare POWO #2559; distinguere specie nominale, sottospecie e materiali commerciali delle galle; non trasferire attività o profilo di sicurezza senza identificazione. A3 chiusa, A5–A8 non avviate; riserve mantenute.",
+  "next": "Completare proposta scientifica, fonti e relazioni verificabili; valutare pertinenza dei passi senza associazione automatica."
+}
