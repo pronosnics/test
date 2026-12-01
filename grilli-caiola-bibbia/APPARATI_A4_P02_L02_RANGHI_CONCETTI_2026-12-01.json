@@ -1,0 +1,568 @@
+{
+  "phase": "A4-P02-L02",
+  "date": "2026-12-01",
+  "status": "14 complex entries assessed; three proposed links pending approval",
+  "matrix_blob": "f7418d843841f2ee5ffd73ed731569a3c541ea1d",
+  "rows": [
+    {
+      "row": 4,
+      "original": {
+        "row": 4,
+        "name": "Allium ampeloprasum L.",
+        "pages": "60",
+        "column": "left",
+        "key": "allium ampeloprasum",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          4632
+        ],
+        "candidates": [
+          {
+            "id": 4632,
+            "name": "Allium porrum L.",
+            "title": "Allium porrum L. — Porro, ḥāṣîr e alimenti dell'Egitto biblico"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        4632
+      ],
+      "disposition": "distinct_taxon_context_covered",
+      "reason": "A. ampeloprasum accepted separately from A. porrum under POWO; p60 explicitly treats wild relative/proposed progenitor, not leek identity; #4632 covers distinction and alternative GRIN treatment. Retain contextual coverage.",
+      "authority": "https://powo.science.kew.org/taxon/332079-2",
+      "pages_read": [
+        60
+      ],
+      "book_relations": [
+        4659
+      ]
+    },
+    {
+      "row": 24,
+      "original": {
+        "row": 24,
+        "name": "Cistus incanus L.",
+        "pages": "161",
+        "column": "left",
+        "key": "cistus incanus",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          1167
+        ],
+        "candidates": [
+          {
+            "id": 1167,
+            "name": "Cistus creticus L.",
+            "title": "Cistus creticus L. — Cisto di Creta, ladano e Genesi"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        1167
+      ],
+      "disposition": "historical_concept_not_synonym",
+      "reason": "Cistus × incanus L. accepted hybrid C. albidus × C. crispus; p161 uses broad concept C. creticus includes C. incanus, existing #1167 explains historic infraspecific combinations and hybrid distinction. No separate hybrid dossier solely for this historical usage.",
+      "authority": "https://powo.science.kew.org/taxon/168315-1",
+      "pages_read": [
+        161
+      ],
+      "book_relations": [
+        5405
+      ]
+    },
+    {
+      "row": 59,
+      "original": {
+        "row": 59,
+        "name": "Nymphaea caerulea Auct.",
+        "pages": "144",
+        "column": "left",
+        "key": "nymphaea caerulea",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          2129
+        ],
+        "candidates": [
+          {
+            "id": 2129,
+            "name": "Nymphaea nouchali var. caerulea",
+            "title": "Nymphaea nouchali var. caerulea (Savigny) Verdc. — Ninfea azzurra d'Egitto"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        2129
+      ],
+      "disposition": "contextual_synonym",
+      "reason": "Auct. not precise author, p144 explicitly N. caerulea Savigny, POWO synonym of N. nouchali var. caerulea, existing #2129 correct and linked; not transfer properties of other varieties.",
+      "authority": "https://powo.science.kew.org/taxon/605514-1",
+      "pages_read": [
+        144
+      ],
+      "book_relations": [
+        6146
+      ]
+    },
+    {
+      "row": 61,
+      "original": {
+        "row": 61,
+        "name": "Olea europaea L. subsp. oleaster (Hoffmanns. & Link) Negodi",
+        "pages": "36",
+        "column": "right",
+        "key": "olea europaea",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          129
+        ],
+        "candidates": [
+          {
+            "id": 129,
+            "name": "Olea europaea",
+            "title": "Olea europaea L. — Olivo, olio e simboli biblici"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        129
+      ],
+      "disposition": "synonym_infraspecific",
+      "reason": "Exact name subsp. oleaster (Hoffmanns. & Link) Negodi synonym of subsp. europaea; p36 wild form, ecological/agronomic distinction preserved in #129, no independent taxon dossier.",
+      "authority": "https://powo.science.kew.org/taxon/77255988-1",
+      "pages_read": [
+        36
+      ],
+      "book_relations": [
+        4377
+      ]
+    },
+    {
+      "row": 69,
+      "original": {
+        "row": 69,
+        "name": "Pistacia palaestina Boiss.",
+        "pages": "111, 135",
+        "column": "right",
+        "key": "pistacia palaestina",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          557
+        ],
+        "candidates": [
+          {
+            "id": 557,
+            "name": "Pistacia terebinthus",
+            "title": "Pistacia terebinthus L. — Terebinto e grandi alberi biblici"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        557
+      ],
+      "disposition": "synonym",
+      "reason": "Pistacia palaestina Boiss. synonym of P. terebinthus in POWO; p135 contrasts Palestinian terebinth with atlantica; actual p111 is chapter list, p112 contains forest context. Source locator p111 historical mismatch, retain p135/112 explicitly. #557 covers synonym and lacks direct #775.",
+      "authority": "https://powo.science.kew.org/taxon/70266-1",
+      "pages_read": [
+        111,
+        112,
+        135
+      ],
+      "book_relations": []
+    },
+    {
+      "row": 73,
+      "original": {
+        "row": 73,
+        "name": "Quercus aegilops L.",
+        "pages": "141",
+        "column": "right",
+        "key": "quercus aegilops",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          2455,
+          2540
+        ],
+        "candidates": [
+          {
+            "id": 2455,
+            "name": "Quercus ithaburensis subsp. macrolepis (Kotschy) Hedge & Yalt.",
+            "title": "Quercus ithaburensis subsp. macrolepis (Kotschy) Hedge & Yalt. — Quercia vallonea"
+          },
+          {
+            "id": 2540,
+            "name": "Quercus ithaburensis Decne. subsp. ithaburensis",
+            "title": "Quercia del Tabor — Quercus ithaburensis subsp. ithaburensis: botanica e Bibbia"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        2455
+      ],
+      "disposition": "synonym_specific_subspecies",
+      "reason": "Q. aegilops L. = Q. ithaburensis subsp. macrolepis per POWO, not nominal subsp. ithaburensis #2540; p141 reports cupules for ink/tanning. Historical trade category does not diagnose specimen. #2455 lacks #775.",
+      "authority": "https://powo.science.kew.org/taxon/332138-2",
+      "pages_read": [
+        141
+      ],
+      "book_relations": []
+    },
+    {
+      "row": 80,
+      "original": {
+        "row": 80,
+        "name": "Rubus fruticosus L.",
+        "pages": "150, 154",
+        "column": "right",
+        "key": "rubus fruticosus",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          2708,
+          2732
+        ],
+        "candidates": [
+          {
+            "id": 2708,
+            "name": "Rubus creticus Tourn. ex L.",
+            "title": "Rovo sacro — Rubus creticus (Rubus sanctus) e i roveti biblici"
+          },
+          {
+            "id": 2732,
+            "name": "Rubus ulmifolius Schott",
+            "title": "Rubus ulmifolius Schott — Rovo a foglie d'olmo e rovi biblici"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        2708,
+        2732
+      ],
+      "disposition": "historical_aggregate_context_covered",
+      "reason": "R. fruticosus L. is accepted distinct species in POWO; p150 explicit collective usage absent Israel, p154 Cultrera historical hypothesis. #2708 and #2732 distinguish group, no equivalence or biblical certainty. No additional species dossier for comparative collective mention.",
+      "authority": "https://powo.science.kew.org/taxon/736933-1",
+      "pages_read": [
+        150,
+        154
+      ],
+      "book_relations": [
+        6248
+      ]
+    },
+    {
+      "row": 95,
+      "original": {
+        "row": 95,
+        "name": "Tamarix palaestina Bertol.",
+        "pages": "134",
+        "column": "right",
+        "key": "tamarix palaestina",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          3856
+        ],
+        "candidates": [
+          {
+            "id": 3856,
+            "name": "Tamarix tetragyna Ehrenb.",
+            "title": "Tamarix tetragyna Ehrenb. — Tamerice tetrogina e Bibbia"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        3856
+      ],
+      "disposition": "distinct_taxon_context_only",
+      "reason": "T. palaestina accepted separate species per indexed POWO (direct open cache miss); p134 expressly lists separately from T. tetragyna; #3856 contains no palaestina mention. No equivalence. Brief comparative context candidate for Tamarix group rather than automatic standalone; no direct biblical identification in p134; hold as distinct documented contextual reserve.",
+      "authority": "https://powo.science.kew.org/taxon/828185-1",
+      "pages_read": [
+        134
+      ],
+      "book_relations": []
+    },
+    {
+      "row": 97,
+      "original": {
+        "row": 97,
+        "name": "Taraxacum officinale Weber",
+        "pages": "72",
+        "column": "right",
+        "key": "taraxacum officinale",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          3875
+        ],
+        "candidates": [
+          {
+            "id": 3875,
+            "name": "Taraxacum sect. Taraxacum F.H.Wigg.",
+            "title": "Taraxacum officinale (Taraxacum sect. Taraxacum) — Tarassaco ed erbe amare della Bibbia"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        3875
+      ],
+      "disposition": "section_context",
+      "reason": "T. officinale Weber in table; POWO name F.H.Wigg. synonym of sect. Taraxacum, p72 common dandelion in list of bitter herbs. #3875 explicitly distinguishes aggregate/section, no microspecies determination, lacks #775.",
+      "authority": "https://powo.science.kew.org/taxon/1003018-2",
+      "pages_read": [
+        72
+      ],
+      "book_relations": []
+    },
+    {
+      "row": 100,
+      "original": {
+        "row": 100,
+        "name": "Triticum dicoccoides (Körn. ex Asch. & Graebn.) Aarons",
+        "pages": "55",
+        "column": "right",
+        "key": "triticum dicoccoides",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          6177,
+          5747
+        ],
+        "candidates": [
+          {
+            "id": 5747,
+            "name": "Triticum turgidum subsp. durum",
+            "title": "Triticum turgidum subsp. durum (Desf.) Husn. — Grano duro nella Bibbia"
+          },
+          {
+            "id": 6177,
+            "name": "Triticum turgidum subsp. dicoccum (Schrank ex Schübl.) Thell.",
+            "title": "Triticum turgidum subsp. dicoccum (Schrank ex Schübl.) Thell. — Farro dicocco"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        6177,
+        5747
+      ],
+      "disposition": "distinct_infraspecific_context_covered",
+      "reason": "T. dicoccoides mapped to T. turgidum subsp. dicoccoides (Asch. & Graebn.) Thell. in POWO; table author form not individually validated. p55 incorrectly describes diploid ancestry; #6177 correctly identifies already allotetraploid wild emmer as distinct from domesticated dicoccum; no automatic standalone dossier for ancestry mention.",
+      "authority": "https://powo.science.kew.org/taxon/77189291-1",
+      "pages_read": [
+        55
+      ],
+      "book_relations": [
+        4611
+      ]
+    },
+    {
+      "row": 102,
+      "original": {
+        "row": 102,
+        "name": "Triticum turanicum Jakubz.",
+        "pages": "55",
+        "column": "right",
+        "key": "triticum turanicum",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          5747,
+          6177
+        ],
+        "candidates": [
+          {
+            "id": 5747,
+            "name": "Triticum turgidum subsp. durum",
+            "title": "Triticum turgidum subsp. durum (Desf.) Husn. — Grano duro nella Bibbia"
+          },
+          {
+            "id": 6177,
+            "name": "Triticum turgidum subsp. dicoccum (Schrank ex Schübl.) Thell.",
+            "title": "Triticum turgidum subsp. dicoccum (Schrank ex Schübl.) Thell. — Farro dicocco"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        5747,
+        6177
+      ],
+      "disposition": "distinct_infraspecific_context_reserve",
+      "reason": "T. turanicum synonym of T. turgidum subsp. turanicum, not durum or dicoccum. p55 compares Goncharov treatment and Khorasan wheat; existing candidates do not provide explicit dedicated turanicum account in reviewed excerpts. No explicit biblical identification; propose comparative note in wheat context if necessary, not automatically a new taxon record. Distinct conceptual reserve.",
+      "authority": "https://powo.science.kew.org/taxon/425990-1",
+      "pages_read": [
+        55
+      ],
+      "book_relations": []
+    },
+    {
+      "row": 103,
+      "original": {
+        "row": 103,
+        "name": "Triticum turgidum L.",
+        "pages": "55, 57, 62",
+        "column": "right",
+        "key": "triticum turgidum",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          5747,
+          6177
+        ],
+        "candidates": [
+          {
+            "id": 5747,
+            "name": "Triticum turgidum subsp. durum",
+            "title": "Triticum turgidum subsp. durum (Desf.) Husn. — Grano duro nella Bibbia"
+          },
+          {
+            "id": 6177,
+            "name": "Triticum turgidum subsp. dicoccum (Schrank ex Schübl.) Thell.",
+            "title": "Triticum turgidum subsp. dicoccum (Schrank ex Schübl.) Thell. — Farro dicocco"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        5747,
+        6177
+      ],
+      "disposition": "parent_species_context",
+      "reason": "T. turgidum accepted species includes eight subspecies under POWO; p55 mixes broad group with oriental wheat discussion, pp57/62 tetraploid parent in bread wheat ancestry. Existing durum/dicoccum distinguish ranks and group; no claim that either covers entire species; no separate parent taxon record solely from table. Retain broad contextual coverage.",
+      "authority": "https://powo.science.kew.org/taxon/316216-2",
+      "pages_read": [
+        55,
+        57,
+        62
+      ],
+      "book_relations": [
+        4365,
+        4611
+      ]
+    },
+    {
+      "row": 108,
+      "original": {
+        "row": 108,
+        "name": "Typha australis Schumac.",
+        "pages": "143",
+        "column": "right",
+        "key": "typha australis",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          3980,
+          3970,
+          8330
+        ],
+        "candidates": [
+          {
+            "id": 3970,
+            "name": "Typha angustifolia L. (nome storico Typha angustata Bory & Chaub.)",
+            "title": "Typha angustifolia L. — Tifa e canna evangelica (sin. Typha angustata)"
+          },
+          {
+            "id": 3980,
+            "name": "Typha L. (genere)",
+            "title": "Typha L. — Le tife, il Nilo e le canne bibliche: confronto scientifico"
+          },
+          {
+            "id": 8330,
+            "name": "Typha latifolia L.",
+            "title": "Typha latifolia L. — Lisca maggiore e canna nei Vangeli"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        3980,
+        3970,
+        8330
+      ],
+      "disposition": "distinct_taxon_covered_in_genus",
+      "reason": "T. australis Schumach. synonym of T. domingensis Pers., not T. angustifolia or T. latifolia; p143 compares regional vegetation, no species diagnosis of biblical reed. #3980 genus dossier explicitly treats T. domingensis and historical synonym, #3970/#8330 explicitly distinguish. No new standalone automatically.",
+      "authority": "https://powo.science.kew.org/taxon/836820-1",
+      "pages_read": [
+        143
+      ],
+      "book_relations": [
+        6140,
+        6139
+      ]
+    },
+    {
+      "row": 109,
+      "original": {
+        "row": 109,
+        "name": "Ulmus minor L.",
+        "pages": "126",
+        "column": "right",
+        "key": "ulmus minor",
+        "classification": "rank_or_concept_candidate",
+        "candidate_ids": [
+          3984
+        ],
+        "candidates": [
+          {
+            "id": 3984,
+            "name": "Ulmus minor Mill. subsp. canescens Bartolucci & Galasso",
+            "title": "Ulmus minor subsp. canescens Bartolucci & Galasso — Olmo canescente nella Bibbia"
+          }
+        ],
+        "note": "Initial concordance only; historical reference, nomenclature, rank and actual content require verification."
+      },
+      "plant_ids": [
+        3984
+      ],
+      "disposition": "parent_species_context",
+      "reason": "U. minor Mill. accepted species includes subsp. canescens; p126 treats U. canescens and uncertain historical ranks, #3984 explicitly distinguishes modern rank and collective biblical term. No entire species equivalence or separate dossier required for this context.",
+      "authority": "https://powo.science.kew.org/taxon/856890-1",
+      "pages_read": [
+        126
+      ],
+      "book_relations": [
+        5935
+      ]
+    }
+  ],
+  "proposed_links": [
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 557,
+      "page_start": "135",
+      "page_end": "135",
+      "locator": "Cap.7, p.135 (PDF137); contesto p.112 (PDF114); Tab.6 p.182",
+      "claim_summary": "Pistacia palaestina è il terebinto palestinese distinto nel volume da P. atlantica; POWO lo colloca nella sinonimia di P. terebinthus. Il contesto non dimostra l'identità di singoli alberi biblici."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 2455,
+      "page_start": "141",
+      "page_end": "141",
+      "locator": "Cap.8, p.141 (PDF143); Tab.6 p.182",
+      "claim_summary": "Il volume cita le cupole di Quercus aegilops L. per gli usi tintori, conciari e dell'inchiostro; il nome linneano è ricondotto da POWO a Q. ithaburensis subsp. macrolepis, senza attribuzione certa di tutti i materiali storici alla sottospecie."
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "source_id": 775,
+      "object_id": 3875,
+      "page_start": "72",
+      "page_end": "72",
+      "locator": "Cap.4, p.72 (PDF74); Tab.6 p.182",
+      "claim_summary": "Il tarassaco è compreso fra le erbe amare in un elenco comparativo; il nome storico T. officinale corrisponde alla sezione Taraxacum nel trattamento POWO, non a una microspecie determinata o a una prescrizione biblica specifica."
+    }
+  ],
+  "limits": [
+    "Selected original pages via native text, not visual facsimile; p111 locator inconsistent with actual mention p112, documented.",
+    "POWO indexed records and selected direct pages; T. palaestina direct fetch cache miss, acceptance confirmed in indexed record; no new family assignment, older cached family label not a basis to reopen R08.",
+    "Reviewed live plant body excerpts and relations for 17 candidate records; not exhaustive synonym/content search across full atlas.",
+    "No new plant proposed from rank or comparison alone. T. palaestina and T. turanicum distinct contextual reserves, not treated as covered synonym; optional comparative note requires separate editorial decision, no indefinite audit.",
+    "No WP writes in L02; no image work."
+  ]
+}
