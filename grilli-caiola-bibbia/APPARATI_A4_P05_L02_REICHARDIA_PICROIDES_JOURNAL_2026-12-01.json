@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P05-L02",
   "row": 75,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_local",
   "taxon": "Reichardia picroides (L.) Roth",
   "destination": {
     "id": 6551,
@@ -107,5 +107,168 @@
     "applied": 10,
     "pending": 12
   },
-  "next": "specific approval, prewrite check, apply/readback; reconcile 4/4 L02 and then L03 Coridothymus capitatus. A3 closed A5–A8 not started."
+  "next": "specific approval, prewrite check, apply/readback; reconcile 4/4 L02 and then L03 Coridothymus capitatus. A3 closed A5–A8 not started.",
+  "closure": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L02",
+    "row": 75,
+    "status": "applied_verified_local",
+    "approval": "explicit",
+    "record": {
+      "id": 6551,
+      "modified_gmt": "2026-12-01 19:38:45"
+    },
+    "sources": [
+      9951,
+      9953,
+      9955
+    ],
+    "source_readback": [
+      {
+        "id": 9951,
+        "status": "publish",
+        "meta": {
+          "pdb_authors": "Royal Botanic Gardens, Kew",
+          "pdb_title_full": "Kew POWO — Reichardia picroides (L.) Roth",
+          "pdb_year": "2026",
+          "pdb_source_type": "database",
+          "pdb_publisher": "Plants of the World Online",
+          "pdb_edition": "",
+          "pdb_isbn": "",
+          "pdb_doi": "",
+          "pdb_url": "https://powo.science.kew.org/taxon/241243-1",
+          "pdb_rights": "",
+          "pdb_editorial_notes": "",
+          "pdb_editorial_status": "revisionata"
+        },
+        "body": "Nome accettato, Bot. Abh. Beobacht.:35 (1787), basionimo Scorzonera picroides L., Sp. Pl.:792 (1753). Perenne mediterranea, distinta da R. tingitana. Italia e Libano-Siria nativi; Palestina e Sinai non elencati nell'areale nativo POWO."
+      },
+      {
+        "id": 9953,
+        "status": "publish",
+        "meta": {
+          "pdb_authors": "P. M. Guarrera; V. Savo",
+          "pdb_title_full": "Wild food plants used in traditional vegetable mixtures in Italy",
+          "pdb_year": "2016",
+          "pdb_source_type": "article",
+          "pdb_publisher": "Journal of Ethnopharmacology 185:202–234; PMID 26944238",
+          "pdb_edition": "",
+          "pdb_isbn": "",
+          "pdb_doi": "10.1016/j.jep.2016.02.050",
+          "pdb_url": "https://pubmed.ncbi.nlm.nih.gov/26944238/",
+          "pdb_rights": "",
+          "pdb_editorial_notes": "",
+          "pdb_editorial_status": "revisionata"
+        },
+        "body": "Abstract originale indicizzato: R. picroides fra le specie più citate nelle miscele vegetali tradizionali italiane. Testo integrale non consultato; non prova di ritualità biblica o efficacia clinica."
+      },
+      {
+        "id": 9955,
+        "status": "publish",
+        "meta": {
+          "pdb_authors": "Valentina Savo; Francois Salomone; Elena Mattoni; Daniela Tofani; Giulia Caneva",
+          "pdb_title_full": "Traditional Salads and Soups with Wild Plants as a Source of Antioxidants: A Comparative Chemical Analysis of Five Species Growing in Central Italy",
+          "pdb_year": "2019",
+          "pdb_source_type": "article",
+          "pdb_publisher": "Evidence-Based Complementary and Alternative Medicine 2019:6782472; PMID 30949221; PMCID PMC6425424",
+          "pdb_edition": "",
+          "pdb_isbn": "",
+          "pdb_doi": "10.1155/2019/6782472",
+          "pdb_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6425424/",
+          "pdb_rights": "",
+          "pdb_editorial_notes": "",
+          "pdb_editorial_status": "revisionata"
+        },
+        "body": "Testo integrale HTML, §§2.1, 3.1: quattro esemplari per ciascuna delle cinque specie raccolti sui Monti della Tolfa. R. picroides compresa nelle analisi di campioni freschi, non fra le tre specie analizzate anche cotte. Saggi antiossidanti e fenolici in vitro, non prova di beneficio clinico; voucher fisico non verificato."
+      }
+    ],
+    "reuse": [
+      775,
+      9768
+    ],
+    "relations": [
+      7175,
+      7176,
+      7177,
+      7178
+    ],
+    "relation_readback": [
+      {
+        "id": "7175",
+        "source_id": "9951",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 241243-1",
+        "claim_summary": "Nome accettato, perenne mediterranea, distinta da R. tingitana.",
+        "checked_at": "2026-12-01 20:38:56"
+      },
+      {
+        "id": "7176",
+        "source_id": "9953",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Abstract; PMID 26944238",
+        "claim_summary": "R. picroides fra le specie più citate nelle miscele vegetali tradizionali italiane.",
+        "checked_at": "2026-12-01 20:38:59"
+      },
+      {
+        "id": "7177",
+        "source_id": "9955",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "§§2.1, 3.1; PMCID PMC6425424",
+        "claim_summary": "Campioni dei Monti della Tolfa e contesto alimentare; saggi in vitro, non prova clinica.",
+        "checked_at": "2026-12-01 20:39:01"
+      },
+      {
+        "id": "7178",
+        "source_id": "9768",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 241247-1; confronto R. picroides",
+        "claim_summary": "R. tingitana distinta, annuale e nativa anche in Palestina e Sinai.",
+        "checked_at": "2026-12-01 20:39:02"
+      }
+    ],
+    "internal_crosslinks": [
+      9774
+    ],
+    "prewrite": {
+      "commit": "5b037f214510ea01c87a069e4f27ce9aee97d2fe",
+      "blob": "bf39202c899357be80c12b9a12139ef9e5034500",
+      "backup": "ed0018288f42 last checked same day; fresh check not repeated due WPVibe limit",
+      "dedup": "native search zero, DOI scan 878/880, five unrelated pre-existing groups; SQL not repeated"
+    },
+    "checks": {
+      "exact_append": true,
+      "original_preserved": true,
+      "metadata_unchanged": true,
+      "published": true,
+      "plate": 6571,
+      "relations_total": 30,
+      "local_audit_no_notes": true,
+      "http_anonymous": false
+    },
+    "verification": "POWO two taxa direct; Guarrera Savo 2016 indexed abstract, full text blocked 403; Savo et al 2019 PMC full HTML §§2.1,3.1, R.picroides not tested cooked; Grilli p72 library text previous turn. No clinical or ritual extrapolation.",
+    "reserves": "All preceding maintained, protologues and physical vouchers uncollated, Guarrera Savo full text inaccessible, Grilli facsimile not visually inspected, WPVibe fresh SQL/backup not repeated; physical backup/restore untested. No new monograph/identification/image.",
+    "counts": {
+      "applied": 11,
+      "pending": 11,
+      "new_sources": 32,
+      "structured_relations": 18,
+      "inline_links": 30,
+      "internal_crosslinks": 2,
+      "distinct_updated_records": 4
+    },
+    "next": "reconcile L02 then Coridothymus capitatus row29",
+    "closure_commit": "461b27993ab0e7a47ddc9b9439336d068d627e2e"
+  }
 }
