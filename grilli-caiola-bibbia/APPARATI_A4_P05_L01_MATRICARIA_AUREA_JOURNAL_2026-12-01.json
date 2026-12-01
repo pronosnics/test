@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P05-L01",
   "row": 51,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_wordpress",
   "taxon": "Matricaria aurea (Loefl.) Sch.Bip.",
   "destination": {
     "id": 8776,
@@ -57,5 +57,52 @@
     "applied": 3,
     "pending": 19
   },
-  "next": "specific approval, backup/SQL prewrite, apply/readback; then Paronychia argentea. A3 closed A5–A8 not started."
+  "next": "specific approval, backup/SQL prewrite, apply/readback; then Paronychia argentea. A3 closed A5–A8 not started.",
+  "closure": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L01",
+    "row": 51,
+    "status": "applied_verified_wordpress",
+    "approval": "explicit",
+    "record": {
+      "id": 8776,
+      "modified_gmt": "2026-12-01 18:00:30"
+    },
+    "sources": [
+      9908
+    ],
+    "reuse": [
+      775,
+      9899
+    ],
+    "inline_links": 3,
+    "atlas_relations": 0,
+    "prewrite": {
+      "commit": "97b4949022da9754b7181b0c26bd6edf136ce2ed",
+      "blob": "cdaa15548d602f874c6809c1e847a6065eb9a092",
+      "sql_duplicates": 0,
+      "backup": "ed0018288f42 six components; restore not tested"
+    },
+    "checks": {
+      "exact_content": true,
+      "original_preserved": true,
+      "all_other_fields_unchanged": true,
+      "published": true,
+      "featured_media": 8793,
+      "new_sources_publish": true,
+      "http_anonymous": false
+    },
+    "verification": "POWO direct HTML; Ali-Shtayeh table 1 transcription 36 informants, 17 respiratory, FL 47%, voucher 6503. No clinical extrapolation.",
+    "reserves": "All preceding maintained, Grilli Caiola p84 facsimile, protologues, original table facsimile and physical voucher not collated, backup restore untested; no new images/monographs/identifications, no anonymous HTTP verification.",
+    "counts": {
+      "applied": 4,
+      "pending": 18,
+      "new_sources": 12,
+      "structured_relations": 5,
+      "inline_links": 14,
+      "unique_updated_records": 3
+    },
+    "next": "Paronychia argentea row 66",
+    "closure_commit": "6e2c3497aeb8e3dd2922625a01d33c99ee7531e7"
+  }
 }
