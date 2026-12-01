@@ -275,7 +275,22 @@
             557
           ],
           "reason": "Mentioned only as woodland companion of P. palaestina in source passage. Flora of Israel regional distribution supports ecological context. No independent biblical proposal on p135. Propose a short ecological note on relevant terebinth record at later authorized integration, not new autonomous plant. POWO indexed record; direct fetch failed.",
-          "execution_status": "pending"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              9973
+            ],
+            "relations": [
+              7187,
+              7188
+            ],
+            "reuse": [
+              775,
+              6062
+            ],
+            "destination": 557,
+            "checkpoint": "d6afe3ffd229e368c797c8ef63aafdd81487b5b9"
+          }
         },
         {
           "row": 30,
@@ -305,7 +320,7 @@
           "execution_status": "pending"
         }
       ],
-      "execution_status": "pending"
+      "execution_status": "in_progress"
     },
     {
       "lot": "P05-L05",
@@ -394,11 +409,11 @@
     "rows": 22,
     "unique": 22,
     "lots": 5,
-    "applied": 14,
-    "pending": 8,
+    "applied": 15,
+    "pending": 7,
     "closed_lots": 3,
-    "new_sources": 38,
-    "structured_relations": 26
+    "new_sources": 39,
+    "structured_relations": 28
   },
   "protocol": "For each group read current WP target, confirm existing content and sources/localizers, decide minimal changes and sources/relations, present explicit approval prior to mutation; backup/snapshot, dedup and reread, journal and roadmap. Where apparatus destination not yet identified propose it first; no automatic autonomous monographs, no new images, no A3 reopening, no A5–A8. Retain all reserves, including Centaurea spinosa Griseb., Cistus ladaniferus Stokes, Laurus malabrathum L.; handle separately only if approved. If already covered, document no-op rather than duplicate.",
   "last_reconciled": {
@@ -409,7 +424,7 @@
   },
   "next": {
     "lot": "P05-L04",
-    "row": 9,
-    "taxon": "Arbutus andrachne L."
+    "row": 30,
+    "taxon": "Crataegus azarolus L."
   }
 }
