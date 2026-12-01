@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P05-L01",
   "row": 68,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_wordpress",
   "taxon": "Phagnalon rupestre (L.) DC.",
   "destination": {
     "id": 8776,
@@ -55,5 +55,51 @@
     "pending": 21,
     "proposals_current": 1
   },
-  "next": "specific approval, prewrite backup/dedup and snapshot, publish sources, update hub and reread; next Teucrium polium priority; A3 closed, A5–A8 not started"
+  "next": "specific approval, prewrite backup/dedup and snapshot, publish sources, update hub and reread; next Teucrium polium priority; A3 closed, A5–A8 not started",
+  "closure": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L01",
+    "row": 68,
+    "status": "applied_verified_wordpress",
+    "approval": "explicit",
+    "record": {
+      "id": 8776,
+      "modified_gmt": "2026-12-01 17:45:48"
+    },
+    "sources": [
+      9890,
+      9892
+    ],
+    "reuse": [
+      775
+    ],
+    "inline_links": 3,
+    "atlas_relations": 0,
+    "prewrite": {
+      "commit": "526b8ccdad082763971ec65b8a882f87d20f387a",
+      "blob": "2230f8ec3928b044df5fe212d30f8267af17c1b8",
+      "sql_duplicates": 0,
+      "backup": "ed0018288f42 six components; restore not tested"
+    },
+    "checks": {
+      "exact_content": true,
+      "original_preserved": true,
+      "all_other_fields_unchanged": true,
+      "published": true,
+      "featured_media": 8793,
+      "new_sources_publish": true,
+      "http_anonymous": false
+    },
+    "reserves": "All previous retained. Friedman abstract indexed plus publisher and university, not full text/voucher; Grilli Caiola p84 original facsimile not newly collated. No new image, no new monograph/identification, structured page links not verified.",
+    "counts": {
+      "applied": 2,
+      "pending": 20,
+      "new_sources": 5,
+      "structured_relations": 5,
+      "inline_links": 3,
+      "unique_updated_records": 3
+    },
+    "next": "Teucrium polium row 98",
+    "closure_commit": "d20a803df702e61badee9fc51b39a889236f29de"
+  }
 }
