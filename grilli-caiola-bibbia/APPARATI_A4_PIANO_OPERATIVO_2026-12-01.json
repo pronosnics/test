@@ -19,7 +19,7 @@
     },
     {
       "id": "A4-P02",
-      "status": "in progress: L01 closed, 5 links verified; L02 14 complex concepts assessed, 3 proposed links pending approval; 32 nominal candidates remaining",
+      "status": "56/56 reviewed; L01 and L02 closed, 8 links verified; L03 18 source link proposals pending authorization",
       "scope": "Verify 56 nominal/historical/rank candidates; consult primary contextual pages and current nomenclatural authorities; classify actual coverage, distinct infraspecific concepts and synonyms; verify #775 relations only if justified; no automatic WP writes.",
       "rows": [
         1,
@@ -103,9 +103,7 @@
         102,
         103,
         108,
-        109
-      ],
-      "remaining_rows": [
+        109,
         7,
         10,
         12,
@@ -139,11 +137,27 @@
         104,
         110
       ],
+      "remaining_rows": [],
       "journal": "APPARATI_A4_P02_L01_NOMI_STORICI_2026-12-01.json",
       "proposed_source_775_links": [
-        557,
-        2455,
-        3875
+        737,
+        4799,
+        5662,
+        5669,
+        874,
+        973,
+        1745,
+        1855,
+        1910,
+        2159,
+        2187,
+        2743,
+        3179,
+        3212,
+        2104,
+        3670,
+        3856,
+        3940
       ],
       "L01_closure": "APPARATI_A4_P02_L01_CHIUSURA_2026-12-01.json",
       "L01_relation_ids": [
@@ -153,7 +167,14 @@
         6894,
         6895
       ],
-      "L02_journal": "APPARATI_A4_P02_L02_RANGHI_CONCETTI_2026-12-01.json"
+      "L02_journal": "APPARATI_A4_P02_L02_RANGHI_CONCETTI_2026-12-01.json",
+      "L02_closure": "APPARATI_A4_P02_L02_CHIUSURA_2026-12-01.json",
+      "L02_relation_ids": [
+        6896,
+        6897,
+        6898
+      ],
+      "L03_journal": "APPARATI_A4_P02_L03_NOMINALI_2026-12-01.json"
     },
     {
       "id": "A4-P03",
