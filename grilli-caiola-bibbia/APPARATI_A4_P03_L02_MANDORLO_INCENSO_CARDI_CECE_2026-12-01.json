@@ -1,0 +1,377 @@
+{
+  "phase": "A4-P03-L02",
+  "date": "2026-12-01",
+  "previous_blob": "65262af4363f225c7cd2c70d919c47f540518e55",
+  "source": 775,
+  "source_access": "native PDF text pages 52,74,125,137,158; original facsimile not examined",
+  "rows": [
+    {
+      "row": 8,
+      "accepted": "Prunus ramonensis (Danin) Eisenman",
+      "historical": "Amygdalus ramonensis Danin",
+      "page": 156,
+      "pdf": 158,
+      "wp_search": "ramonensis 0; #467 #3179 #8677 inspected",
+      "existing": [],
+      "related": [
+        467,
+        3179,
+        8677
+      ],
+      "decision": "candidate_new_autonomous_monograph",
+      "reason": "The page expressly proposes a wild almond as possible botanical model for almond-flower ornaments on the menorah, Ex 25:31–40 and 37:17–24. No explicit species name in Scripture. A distinct accepted species and homotypic synonym confirmed directly by POWO; no published standalone found. Candidate for botanical and interpretive coverage, not established identification or medicinal use. Original Danin 1980 description indexed, not full text read.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/77149446-1",
+        "https://powo.science.kew.org/taxon/721435-1",
+        "https://flora.org.il/plants/amyram/",
+        "https://journals.rbge.org.uk/notes/article/download/3210/3030/13198"
+      ]
+    },
+    {
+      "row": 9,
+      "accepted": "Arbutus andrachne L.",
+      "page": 135,
+      "pdf": 137,
+      "wp_search": "andrachne 0; #2291 and #557 inspected; no matching term",
+      "related": [
+        2291,
+        557
+      ],
+      "decision": "contextual_integration_candidate",
+      "reason": "Mentioned only as woodland companion of P. palaestina in source passage. Flora of Israel regional distribution supports ecological context. No independent biblical proposal on p135. Propose a short ecological note on relevant terebinth record at later authorized integration, not new autonomous plant. POWO indexed record; direct fetch failed.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/326280-2",
+        "https://flora.org.il/en/plants/arband/"
+      ]
+    },
+    {
+      "row": 11,
+      "accepted": "Boswellia frereana Birdw.",
+      "page": 123,
+      "pdf": 125,
+      "wp_search": "frereana #760 only; content verified",
+      "existing": [
+        760
+      ],
+      "related": [
+        5662,
+        5669
+      ],
+      "decision": "candidate_new_autonomous_monograph",
+      "reason": "Distinct Somali source of commercial frankincense; chewing and burning documented in Flora of Somalia. Already covered in #760 but distinct comparative resin dossier is justified by atlas coverage of B. sacra, B. papyrifera and B. serrata. No proof of specific resin in biblical episodes. Require species-specific analytical and historical evidence, no extrapolated medicinal indications.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/127043-1",
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127043-1/general-information",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13667002/"
+      ]
+    },
+    {
+      "row": 16,
+      "accepted": "Centaurea solstitialis L.",
+      "page": 72,
+      "pdf": 74,
+      "wp_search": "solstitialis #942 #922; both mention distinct equine toxicity comparison",
+      "existing": [
+        922,
+        942
+      ],
+      "related": [
+        6551,
+        1084
+      ],
+      "decision": "contextual_integration_candidate",
+      "reason": "The passage specifically reports food use in Maremma, not the Levant or an individual biblical species. Accepted name directly checked. Existing atlas mentions species only in comparative toxicology. Propose historically framed comparison in existing bitter-herbs treatment, not new plant from this passage alone; no food or medicinal recommendation.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/191626-1"
+      ]
+    },
+    {
+      "row": 17,
+      "historical": "Centaurea spinosa Griseb.",
+      "accepted_nomenclatural": "Centaurea diffusa Lam.",
+      "page": 72,
+      "pdf": 74,
+      "wp_search": "Centaurea spinosa 7 broad text matches, no standalone; Centaurea diffusa #6551 broad match, exact body term absent",
+      "related": [
+        942,
+        6551
+      ],
+      "decision": "open_nomenclatural_context_reserve",
+      "reason": "POWO directly confirms illegitimate later homonym Griseb. is synonym of C. diffusa, not C. spinosa L. Page 72 does not supply author; index does. Context is Israeli Passover edible bitter herb, which is not established by accepted-name mapping. Flora of Israel indexed ethnobotanical account mentions C. iberica, but direct Hareuveni original not recovered; no substitution, no autonomous creation. Verify original citation and regional usage before assigning taxon.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/191656-1",
+        "https://powo.science.kew.org/taxon/190370-1",
+        "https://powo.science.kew.org/taxon/191657-1/general-information",
+        "https://flora.org.il/en/books/plant-stories-2/chapter-m/useful_plants_m1/"
+      ]
+    },
+    {
+      "row": 19,
+      "accepted": "Cicer pinnatifidum Jaub. & Spach",
+      "page": 50,
+      "pdf": 52,
+      "wp_search": "pinnatifidum #1031 only, Cicer sintenisii zero; #1031 text read",
+      "existing": [
+        1031
+      ],
+      "decision": "contextual_coverage_sufficient",
+      "reason": "Accepted distinct wild species, source p50 alternative to cultivated chickpea. Existing #1031 discusses Bochart's historical hypothesis for 2 Kgs 6:25, Celsius objection, Dafni–Böck 2025 preference for Prosopis farcta and Post's diagnostic description. This is sufficient contextual coverage; no duplicate monograph from A4 alone. No independent confirmation of biblical identification.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/486379-1",
+        "https://journals.sagepub.com/doi/10.1177/02780771251325398"
+      ]
+    }
+  ],
+  "counts": {
+    "total": 57,
+    "evaluated": 10,
+    "remaining": 47,
+    "cumulative_autonomous_candidates": 3,
+    "cumulative_contextual_sufficient": 4,
+    "cumulative_contextual_integration_candidates": 2,
+    "cumulative_open_reserves": 1,
+    "new_wp_records": 0
+  },
+  "remaining": [
+    {
+      "row": 22,
+      "name": "Cinnamomum camphora (L.) J. Presl",
+      "pages": "91"
+    },
+    {
+      "row": 25,
+      "name": "Cistus ladaniferus Stokes",
+      "pages": "161"
+    },
+    {
+      "row": 28,
+      "name": "Convallaria majalis L.",
+      "pages": "77"
+    },
+    {
+      "row": 29,
+      "name": "Coridothymus capitatus (L.) Reich. fil.",
+      "pages": "99"
+    },
+    {
+      "row": 30,
+      "name": "Crataegus azarolus L.",
+      "pages": "135"
+    },
+    {
+      "row": 31,
+      "name": "Crataegus sinaica Boiss.",
+      "pages": "150, 156"
+    },
+    {
+      "row": 32,
+      "name": "Cymbopogon schoenanthus (L.) Spreng.",
+      "pages": "90"
+    },
+    {
+      "row": 33,
+      "name": "Dalbergia melanoxylon Guill. & Perr.",
+      "pages": "121"
+    },
+    {
+      "row": 34,
+      "name": "Echinops",
+      "pages": "72"
+    },
+    {
+      "row": 35,
+      "name": "Elettaria",
+      "pages": "86"
+    },
+    {
+      "row": 37,
+      "name": "Eryngium creticum Lam.",
+      "pages": "72"
+    },
+    {
+      "row": 38,
+      "name": "Foeniculum vulgare Mill.",
+      "pages": "72"
+    },
+    {
+      "row": 39,
+      "name": "Gladiolus italicus Miller",
+      "pages": "72"
+    },
+    {
+      "row": 42,
+      "name": "Juncus acutus Torr.",
+      "pages": "142"
+    },
+    {
+      "row": 44,
+      "name": "Lactuca serriola L.",
+      "pages": "72"
+    },
+    {
+      "row": 45,
+      "name": "Lactuca tuberosa Jacq.",
+      "pages": "72"
+    },
+    {
+      "row": 46,
+      "name": "Laurus malabrathum L.",
+      "pages": "84"
+    },
+    {
+      "row": 47,
+      "name": "Linum bienne Mill.",
+      "pages": "48"
+    },
+    {
+      "row": 48,
+      "name": "Lycium shawii Roem. & Schult.",
+      "pages": "167"
+    },
+    {
+      "row": 51,
+      "name": "Matricaria aurea Sch. Bip.",
+      "pages": "84"
+    },
+    {
+      "row": 52,
+      "name": "Mentha pulegium L.",
+      "pages": "101"
+    },
+    {
+      "row": 53,
+      "name": "Morus alba L.",
+      "pages": "67"
+    },
+    {
+      "row": 54,
+      "name": "Nelumbo nucifera L.",
+      "pages": "144"
+    },
+    {
+      "row": 56,
+      "name": "Noaea mucronata (Forssk.) Aschers. & Schweinf",
+      "pages": "81"
+    },
+    {
+      "row": 57,
+      "name": "Nuphar lutea (L.) Sm.",
+      "pages": "144"
+    },
+    {
+      "row": 65,
+      "name": "Papaver subpiriforme Fedde",
+      "pages": "72"
+    },
+    {
+      "row": 66,
+      "name": "Paronychia argentea Lam.",
+      "pages": "84"
+    },
+    {
+      "row": 67,
+      "name": "Petroselinum sativum Hoffm.",
+      "pages": "84"
+    },
+    {
+      "row": 68,
+      "name": "Phagnalon rupestre (L.) D.C.",
+      "pages": "84"
+    },
+    {
+      "row": 71,
+      "name": "Platanus occidentalis L.",
+      "pages": "147"
+    },
+    {
+      "row": 74,
+      "name": "Quercus boissieri Reut.",
+      "pages": "112"
+    },
+    {
+      "row": 75,
+      "name": "Reichardia picroides (L.) Roth.",
+      "pages": "72"
+    },
+    {
+      "row": 76,
+      "name": "Reichardia tingitana (L.) Roth.",
+      "pages": "72"
+    },
+    {
+      "row": 77,
+      "name": "Rhamnus spina-christi L.",
+      "pages": "166"
+    },
+    {
+      "row": 78,
+      "name": "Robinia pseudoacacia L.",
+      "pages": "114"
+    },
+    {
+      "row": 79,
+      "name": "Rubia tenuifolia d’Urv",
+      "pages": "105"
+    },
+    {
+      "row": 85,
+      "name": "Salix viminalis L.",
+      "pages": "45"
+    },
+    {
+      "row": 86,
+      "name": "Salvia fruticosa Mill.",
+      "pages": "84"
+    },
+    {
+      "row": 87,
+      "name": "Salvia hierosolymitana Boiss.",
+      "pages": "164"
+    },
+    {
+      "row": 90,
+      "name": "Satureja thymbra L.",
+      "pages": "99"
+    },
+    {
+      "row": 94,
+      "name": "Tamarix nilotica (Ehrenb.) Bunge",
+      "pages": "134"
+    },
+    {
+      "row": 98,
+      "name": "Teucrium polium L.",
+      "pages": "50, 84"
+    },
+    {
+      "row": 101,
+      "name": "Triticum monococcum L.",
+      "pages": "55"
+    },
+    {
+      "row": 105,
+      "name": "Tulipa polychroma Stapf.",
+      "pages": "81"
+    },
+    {
+      "row": 107,
+      "name": "Thymbra spicata Pall ex M. Bieb.",
+      "pages": "99"
+    },
+    {
+      "row": 111,
+      "name": "Verbascum fruticulosum Post",
+      "pages": "156"
+    },
+    {
+      "row": 112,
+      "name": "Verbascum sinaiticum Benth.",
+      "pages": "156"
+    }
+  ],
+  "limits": [
+    "No new WP writes or image changes; candidates not approval or publication.",
+    "POWO direct records verified for Prunus ramonensis, Boswellia frereana, Centaurea solstitialis, C. spinosa Griseb., C. diffusa, Cicer pinnatifidum; Arbutus direct fetch unavailable, indexed and regional flora support.",
+    "Source native text not facsimile; Danin protologue indexed only, Hareuveni original not recovered, historical evidence not exhaustively reviewed. All previous reserves remain."
+  ]
+}
