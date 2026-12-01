@@ -1,0 +1,87 @@
+{
+  "phase": "R08-P04",
+  "date": "2026-12-01",
+  "status": "completed operationally; closure awaiting approval",
+  "record_readback_blob": "a87052a550d43113fd7bda547020e5b9416515dd",
+  "prewrite_blob": "737046747841ccb8e4664e936d47cd4302295698",
+  "tests": {
+    "families_4_4": true,
+    "historical_term_preserved": true,
+    "records_7_7": true,
+    "relations_preserved": true,
+    "relation_counts_match": true,
+    "new_links_match": true,
+    "prior_total": 92,
+    "final_total": 97,
+    "new_ids": [
+      "6886",
+      "6890",
+      "6887",
+      "6888",
+      "6889"
+    ]
+  },
+  "families": [
+    {
+      "id": 3749,
+      "assigned_ids": [
+        80
+      ],
+      "ok": true,
+      "historical_term": {
+        "id": 77,
+        "name": "Tamaricaceae",
+        "slug": "tamaricaceae",
+        "count": 0
+      }
+    },
+    {
+      "id": 3798,
+      "assigned_ids": [
+        80
+      ],
+      "ok": true,
+      "historical_term": {
+        "id": 77,
+        "name": "Tamaricaceae",
+        "slug": "tamaricaceae",
+        "count": 0
+      }
+    },
+    {
+      "id": 3817,
+      "assigned_ids": [
+        80
+      ],
+      "ok": true,
+      "historical_term": {
+        "id": 77,
+        "name": "Tamaricaceae",
+        "slug": "tamaricaceae",
+        "count": 0
+      }
+    },
+    {
+      "id": 3856,
+      "assigned_ids": [
+        80
+      ],
+      "ok": true,
+      "historical_term": {
+        "id": 77,
+        "name": "Tamaricaceae",
+        "slug": "tamaricaceae",
+        "count": 0
+      }
+    }
+  ],
+  "ok": true,
+  "reset_consumed": false,
+  "limits": [
+    "Targeted reconciliation of seven records and four family assignments only; no global taxonomy audit.",
+    "Historical family term retained and historical nomenclature contextualized.",
+    "Backup success reported, restore not tested.",
+    "WPVibe daily limit resolved without reset; tool call limit for final reconciliation handled in two read-only blocks.",
+    "All prior R01–R07 reserves preserved. R09/R10 not started."
+  ]
+}
