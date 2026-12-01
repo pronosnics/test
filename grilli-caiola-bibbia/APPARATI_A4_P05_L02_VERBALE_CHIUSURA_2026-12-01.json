@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L02",
+  "status": "administratively_closed_with_reserves",
+  "manifest_blob": "f6730a4908d10744d175a927fb9f3f58606b7ec4",
+  "manifest": [
+    {
+      "name": "CENTAUREA_SOLSTITIALIS",
+      "row": 16,
+      "status": "applied_verified_local",
+      "journal_status": "applied_verified_local",
+      "sources": [
+        9934,
+        9936,
+        9938
+      ],
+      "reuse": [
+        775,
+        8839
+      ],
+      "relations": [
+        7166,
+        7167,
+        7168,
+        7169
+      ],
+      "crosslinks": [],
+      "closure": "APPARATI_A4_P05_L02_CENTAUREA_SOLSTITIALIS_CHIUSURA_2026-12-01.json",
+      "closure_blob": "a40aaad9e6b885e3b0e5754da8ae13865809c982",
+      "journal": "APPARATI_A4_P05_L02_CENTAUREA_SOLSTITIALIS_JOURNAL_2026-12-01.json",
+      "journal_blob": "93fdef6cf1f367f469a1433df5bf81e9039b2b0a",
+      "reserves": "All preceding maintained, Grilli Caiola p72 and 1991 facsimile not visually collated, unpublished ref9, WPVibe fresh SQL/backup blocked; physical backup/restore untested. No new monograph/identification/image."
+    },
+    {
+      "name": "ECHINOPS",
+      "row": 34,
+      "status": "applied_verified_local",
+      "journal_status": "applied_verified_local",
+      "sources": [
+        9941,
+        9943
+      ],
+      "reuse": [
+        775,
+        1554
+      ],
+      "relations": [
+        7170,
+        7171,
+        7172
+      ],
+      "crosslinks": [],
+      "closure": "APPARATI_A4_P05_L02_ECHINOPS_CHIUSURA_2026-12-01.json",
+      "closure_blob": "76ca28a8b40cbe065d2cf50b0af8cad0ddeaef09",
+      "journal": "APPARATI_A4_P05_L02_ECHINOPS_JOURNAL_2026-12-01.json",
+      "journal_blob": "dde4ca2e2c39a3d0226a7642d4e872bb309017dd",
+      "reserves": "All preceding maintained, Grilli Caiola p72 and Zohary facsimile not visually collated, protologues and specimens not collated, WPVibe fresh SQL/backup blocked; physical backup/restore untested. No new monograph/identification/image."
+    },
+    {
+      "name": "FOENICULUM_VULGARE",
+      "row": 38,
+      "status": "applied_verified_local",
+      "journal_status": "applied_verified_local",
+      "sources": [
+        9946,
+        9948
+      ],
+      "reuse": [
+        775,
+        1063
+      ],
+      "relations": [
+        7173,
+        7174
+      ],
+      "crosslinks": [],
+      "closure": "APPARATI_A4_P05_L02_FOENICULUM_VULGARE_CHIUSURA_2026-12-01.json",
+      "closure_blob": "6064a0e7fdf9508c7b1abd09a21595f0c25ff6a9",
+      "journal": "APPARATI_A4_P05_L02_FOENICULUM_VULGARE_JOURNAL_2026-12-01.json",
+      "journal_blob": "1e5e5798eecc4a4f1245dd5659a1d9a5e528f0f6",
+      "reserves": "All preceding maintained, original Delaveau not retrieved, Grilli Caiola facsimile not visually inspected, WPVibe fresh SQL/backup not repeated; physical backup/restore untested. No new monograph/identification/image."
+    },
+    {
+      "name": "REICHARDIA_PICROIDES",
+      "row": 75,
+      "status": "applied_verified_local",
+      "journal_status": "applied_verified_local",
+      "sources": [
+        9951,
+        9953,
+        9955
+      ],
+      "reuse": [
+        775,
+        9768
+      ],
+      "relations": [
+        7175,
+        7176,
+        7177,
+        7178
+      ],
+      "crosslinks": [
+        9774
+      ],
+      "closure": "APPARATI_A4_P05_L02_REICHARDIA_PICROIDES_CHIUSURA_2026-12-01.json",
+      "closure_blob": "805b329b67b01642749217aa6a213311daa64656",
+      "journal": "APPARATI_A4_P05_L02_REICHARDIA_PICROIDES_JOURNAL_2026-12-01.json",
+      "journal_blob": "fc831c017194927581a8992290f9a09b81d6bcc7",
+      "reserves": "All preceding maintained, protologues and physical vouchers uncollated, Guarrera Savo full text inaccessible, Grilli facsimile not visually inspected, WPVibe fresh SQL/backup not repeated; physical backup/restore untested. No new monograph/identification/image."
+    }
+  ],
+  "baseline_blob": "2ca18b53ec1a17ed959140aaf8f48b911dc18f3e",
+  "verification": {
+    "checks": {
+      "all_sources_publish": true,
+      "unique_sources": true,
+      "all_relations_live": true,
+      "unique_relation_keys": true,
+      "original_content_preserved": true,
+      "metadata_unchanged": true,
+      "previous_relations_preserved": true,
+      "all_four_sections": true,
+      "four_new_headings": true,
+      "internal_link": true,
+      "all_journals_match": true,
+      "total_relations": true,
+      "delaveau_unverified": true
+    },
+    "sources": [
+      {
+        "id": 9934,
+        "status": "publish",
+        "title": "Kew POWO — Centaurea solstitialis L.",
+        "doi": "",
+        "editorial": "revisionata"
+      },
+      {
+        "id": 9936,
+        "status": "publish",
+        "title": "Ethnobotanical research in the Abruzzo and Latium (Central Italy)",
+        "doi": "",
+        "editorial": "revisionata"
+      },
+      {
+        "id": 9938,
+        "status": "publish",
+        "title": "Ethnobotanical remarks on Central and Southern Italy",
+        "doi": "10.1186/1746-4269-3-23",
+        "editorial": "revisionata"
+      },
+      {
+        "id": 9941,
+        "status": "publish",
+        "title": "Kew POWO — Echinops L.",
+        "doi": "",
+        "editorial": "revisionata"
+      },
+      {
+        "id": 9943,
+        "status": "publish",
+        "title": "Kew POWO — Echinops viscosus DC., sinonimia",
+        "doi": "",
+        "editorial": "revisionata"
+      },
+      {
+        "id": 9946,
+        "status": "publish",
+        "title": "Kew POWO — Foeniculum vulgare Mill.",
+        "doi": "",
+        "editorial": "revisionata"
+      },
+      {
+        "id": 9948,
+        "status": "publish",
+        "title": "Pierre Delaveau — Histoire et renouveau des plantes médicinales (1982)",
+        "doi": "",
+        "editorial": ""
+      },
+      {
+        "id": 9951,
+        "status": "publish",
+        "title": "Kew POWO — Reichardia picroides (L.) Roth",
+        "doi": "",
+        "editorial": "revisionata"
+      },
+      {
+        "id": 9953,
+        "status": "publish",
+        "title": "Wild food plants used in traditional vegetable mixtures in Italy",
+        "doi": "10.1016/j.jep.2016.02.050",
+        "editorial": "revisionata"
+      },
+      {
+        "id": 9955,
+        "status": "publish",
+        "title": "Traditional Salads and Soups with Wild Plants as a Source of Antioxidants: A Comparative Chemical Analysis of Five Species Growing in Central Italy",
+        "doi": "10.1155/2019/6782472",
+        "editorial": "revisionata"
+      }
+    ],
+    "relations": [
+      {
+        "id": "7166",
+        "source_id": "9934",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 191626-1",
+        "claim_summary": "Nome accettato, areale e distinzione tassonomica della specie comparativa.",
+        "checked_at": "2026-12-01 20:11:59"
+      },
+      {
+        "id": "7167",
+        "source_id": "9936",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "P. 169, Minor nourishment; riferimento 9, p. 170",
+        "claim_summary": "Testimonianza alimentare dell'alta Maremma laziale; non attestazione biblica.",
+        "checked_at": "2026-12-01 20:12:02"
+      },
+      {
+        "id": "7168",
+        "source_id": "9938",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Results, food uses, Lazio",
+        "claim_summary": "Tradizione alimentare laziale, non prova dell'identificazione dei merorim.",
+        "checked_at": "2026-12-01 20:12:04"
+      },
+      {
+        "id": "7169",
+        "source_id": "8839",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Pp. 398–402; abstract PMID 21527781",
+        "claim_summary": "Neurotossicità equina associata a C. solstitialis; non consente estrapolazioni di sicurezza nell'uomo.",
+        "checked_at": "2026-12-01 20:12:06"
+      },
+      {
+        "id": "7170",
+        "source_id": "9941",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 8731-1",
+        "claim_summary": "Genere accettato delle Asteraceae; presenza nativa in Palestina e Sinai, non identificazione a livello di specie.",
+        "checked_at": "2026-12-01 20:19:33"
+      },
+      {
+        "id": "7171",
+        "source_id": "9943",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 202726-1; accettato 77180191-1",
+        "claim_summary": "Sinonimia moderna del nome Echinops viscosus DC. usato da Zohary.",
+        "checked_at": "2026-12-01 20:19:35"
+      },
+      {
+        "id": "7172",
+        "source_id": "1554",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "p. 158, Syrian/Holy/Globe Thistle (PDF p. 159)",
+        "claim_summary": "Candidatura controversa per barqannim, distinta dal contesto delle erbe amare pasquali.",
+        "checked_at": "2026-12-01 20:19:37"
+      },
+      {
+        "id": "7173",
+        "source_id": "9946",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 842680-1",
+        "claim_summary": "Nome accettato, areale nativo e distinzione botanica da aneto e cumino.",
+        "checked_at": "2026-12-01 20:29:06"
+      },
+      {
+        "id": "7174",
+        "source_id": "9948",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Citazione indiretta in Grilli Caiola et al. 2013, p. 72; originale non consultato",
+        "claim_summary": "Identificazione bibliografica del volume citato per il finocchio; non verifica diretta del contenuto né prova rituale.",
+        "checked_at": "2026-12-01 20:29:08"
+      },
+      {
+        "id": "7175",
+        "source_id": "9951",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 241243-1",
+        "claim_summary": "Nome accettato, perenne mediterranea, distinta da R. tingitana.",
+        "checked_at": "2026-12-01 20:38:56"
+      },
+      {
+        "id": "7176",
+        "source_id": "9953",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Abstract; PMID 26944238",
+        "claim_summary": "R. picroides fra le specie più citate nelle miscele vegetali tradizionali italiane.",
+        "checked_at": "2026-12-01 20:38:59"
+      },
+      {
+        "id": "7177",
+        "source_id": "9955",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "§§2.1, 3.1; PMCID PMC6425424",
+        "claim_summary": "Campioni dei Monti della Tolfa e contesto alimentare; saggi in vitro, non prova clinica.",
+        "checked_at": "2026-12-01 20:39:01"
+      },
+      {
+        "id": "7178",
+        "source_id": "9768",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 241247-1; confronto R. picroides",
+        "claim_summary": "R. tingitana distinta, annuale e nativa anche in Palestina e Sinai.",
+        "checked_at": "2026-12-01 20:39:02"
+      }
+    ],
+    "record": {
+      "id": 6551,
+      "version": "2026-12-01 19:38:45",
+      "plate": "6571",
+      "total_relations": 30
+    }
+  },
+  "counts": {
+    "lot_completed": 4,
+    "new_sources": 10,
+    "new_relations": 13,
+    "internal_crosslinks": 1,
+    "distinct_updated_records": 1,
+    "new_monographs": 0,
+    "new_identifications": 0,
+    "new_images": 0,
+    "cumulative_p05": {
+      "applied": 11,
+      "pending": 11,
+      "new_sources": 32,
+      "structured_relations": 18,
+      "inline_links": 30,
+      "internal_crosslinks": 2,
+      "distinct_updated_records": 4
+    }
+  },
+  "reserves": "All individual and L01 reserves retained. WPVibe daily limit: fresh SQL and backup not repeated; backup ed0018288f42 last checked same day; snapshots and native checks used; physical integrity and restore untested. Guarrera/Tammaro and Zohary facsimiles unavailable; Delaveau indirect content not verified; Guarrera/Savo abstract only; original facsimiles/protologues/specimens not collated. Authenticated local renderer, not anonymous HTTP. A3 closed; A5–A8 not started.",
+  "next": "A4-P05-L03 row29 Coridothymus capitatus"
+}
