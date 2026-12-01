@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L04",
+  "row": 48,
+  "original_matrix_lot": "L06",
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Lycium shawii Roem. & Schult.",
+  "destination": {
+    "id": 1990,
+    "modified_gmt": "2026-11-28 06:39:23"
+  },
+  "taxonomy": {
+    "accepted": "Lycium shawii Roem. & Schult., Syst. Veg., ed. 15bis, 4:693 (1819)",
+    "family": "Solanaceae",
+    "habit": "shrub or tree",
+    "range": "Sicily to Crete, Egypt to southern Africa and western India; Palestine and Sinai native",
+    "verification": "POWO direct HTML 816629-1 and general-information. Flora of Tropical East Africa (2012) calyx comparison; Flora of Somalia notes distinction needs study. Original protologue not collated."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Lycium shawii Roem. & Schult.",
+      "url": "https://powo.science.kew.org/taxon/816629-1",
+      "verification": "Direct taxon and general-information HTML; one record covers taxonomy and embedded flora descriptions."
+    },
+    {
+      "title": "Phytosociological survey of the desert vegetation of Sinai, Egypt",
+      "authors": "Mohamed Z. Hatim; John A. M. Janssen; Ricarda Pätsch; Kamal Shaltout; Joop H. J. Schaminée",
+      "year": 2021,
+      "journal": "Applied Vegetation Science 24(4):e12627",
+      "doi": "10.1111/avsc.12627",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/avsc.12627",
+      "verification": "Publisher original full HTML §3.2.3 M2G14: 19 relevés, gravel plains and wadis, focus southern Sinai. Database combines published and own surveys; not 19 individuals or ancient evidence."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "existing_relation": 6370,
+      "locator": "p.167/PDF169",
+      "verification": "P03 matrix recorded comparison; facsimile not recollated in this turn."
+    },
+    {
+      "id": 6745,
+      "locator": "p.304 (PDF p.50), Lycium shawii",
+      "verification": "Indexed PDF original text page 304, stony/rocky slopes and wadis; direct PDF fetch 403, facsimile not inspected. Source already published."
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Il licio arabo: confronto ecologico con <em>Lycium shawii</em></h2><p>Grilli Caiola, Guarrera e Travaglini (2013, p. 167) ricordano <em>Lycium shawii</em> Roem. &amp; Schult. nel confronto con le specie spinose del settore meridionale del Levante. Kew POWO accetta il nome, pubblicato in <em>Systema Vegetabilium</em> 4: 693 (1819), per un arbusto o piccolo albero delle Solanaceae, diffuso in ambienti aridi, con presenza nativa anche in Palestina e Sinai. Il repertorio riporta, dalla <em>Flora of Tropical East Africa</em> (2012), il calice fiorale relativamente stretto e allungato come carattere utile per distinguerlo dal calice più ampio di <em>L. europaeum</em>; la <em>Flora of Somalia</em> segnala tuttavia la necessità di approfondire la delimitazione delle due specie. Non è prudente identificarle soltanto per la presenza di spine o per il colore delle bacche. Danin, Shmida e Liston (1985, p. 304) documentano <em>L. shawii</em> su pendii pietrosi e rocciosi e negli alvei dei wadis del Sinai, secondo la checklist storica. Hatim et al. (2021, § 3.2.3, gruppo M2G14) descrivono una comunità vegetale a prevalenza di <em>L. shawii</em>, sulla base di 19 rilievi fitosociologici in pianure ghiaiose e wadis, soprattutto nel Sinai meridionale. Queste testimonianze ecologiche non determinano la specie indicata da ʾaṭād, non provano il collegamento toponomastico con Azeka e non identificano la pianta della corona di spine evangelica. Gli usi alimentari e medicinali delle diverse specie di <em>Lycium</em> non sono automaticamente intercambiabili.</p>",
+    "counts": {
+      "new_sources": 2,
+      "reuse": 2,
+      "new_structured_relations": 3,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Lycium shawii",
+        "object": 1990,
+        "locator": "Taxon 816629-1; General information, Flora of Tropical East Africa and Flora of Somalia"
+      },
+      {
+        "source": "Hatim et al. 2021",
+        "object": 1990,
+        "locator": "§3.2.3, M2G14 (Lycium shawii group)"
+      },
+      {
+        "source": 6745,
+        "object": 1990,
+        "locator": "p.304 (PDF p.50), Lycium shawii",
+        "claim_summary": "Historical Sinai checklist records rocky/stony slopes and wadis; indexed original text, PDF facsimile not checked."
+      }
+    ]
+  },
+  "dedup": "Native searches Lycium shawii, 816629-1, 12627, Phytosociological survey, Hatim empty. Existing #775 relation 6370; #6745 already publish, no relation to #1990. Repeat prewrite.",
+  "progress": {
+    "applied": 16,
+    "pending": 6
+  },
+  "reserves": "All preceding maintained, Grilli p167 facsimile not recollated; original protologue not collated; Danin et al. 1985 indexed PDF text, direct access 403; species delimitation qualified by Flora of Somalia; no voucher reexamination. WPVibe 111/100, zero available, backup ed0018288f42 last documented, restore untested. No WP writes before approval.",
+  "next": "specific approval, prewrite, apply/readback; reconcile L04 three rows, then L05 Cinnamomum camphora"
+}
