@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L05",
+  "row": 22,
+  "original_matrix_lot": "L03",
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Camphora officinarum Boerh. ex Fabr.",
+  "historical_name": "Cinnamomum camphora (L.) J.Presl",
+  "destination": {
+    "id": 1955,
+    "modified_gmt": "2026-11-29 18:55:40",
+    "reason": "Existing camphire distinction updated without rewriting #1133/#1104 or creating standalone monograph."
+  },
+  "taxonomy": {
+    "accepted": "Camphora officinarum Boerh. ex Fabr., Enum. Meth. Pl., ed. 2:400 (1763)",
+    "synonym": "Cinnamomum camphora (L.) J.Presl, Přir. Rostlin Aneb. Rostl. 2:36 (1825)",
+    "older_name": "Laurus camphora L., Sp. Pl. 369 (1753)",
+    "family": "Lauraceae",
+    "range": "POWO native Korea (Jejudo), W Central & S Japan to E & S Taiwan; China South-Central/SE listed introduced by POWO",
+    "verification": "POWO accepted 77328940-1 and synonym 463336-1 directly opened. Yang et al. 2022 use Nees; follow POWO authority, original nomenclatural publications not collated."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Camphora officinarum Boerh. ex Fabr.",
+      "url": "https://powo.science.kew.org/taxon/77328940-1",
+      "verification": "Accepted and synonym records opened; a single source sufficient, taxon 463336-1 explicitly listed."
+    },
+    {
+      "title": "Phylogeny and taxonomy of Cinnamomum (Lauraceae)",
+      "authors": "Zhi Yang; Bing Liu; Yong Yang; David K. Ferguson",
+      "year": 2022,
+      "journal": "Ecology and Evolution 12(10):e9378",
+      "doi": "10.1002/ece3.9378",
+      "pmid": 36203627,
+      "pmcid": "PMC9526118",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9526118/",
+      "verification": "Full PMC HTML, abstract, introduction, figs 1–4 captions and treatment Camphora officinarum (Nees). Distinguish from POWO authority. 2025 phylogeny PMID39941137 abstract signals plastid/nuclear discordance; no universal agreement asserted."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "existing_relation": 5822,
+      "locator": "p.91 (new locator distinct from p.120)",
+      "verification": "P03 matrix comparison of Lauraceae; original p91 facsimile not rechecked this turn; confirm before writing if accessible."
+    },
+    {
+      "id": 2042,
+      "existing_relation": 5823,
+      "locator": "pp.339–340",
+      "verification": "Existing relation explicitly distinguishes henna, camphor and cypress; no duplicate."
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Canfora botanica e camphire: aggiornamento nomenclaturale</h2><p>Nel confronto fra le Lauraceae, Grilli Caiola, Guarrera e Travaglini (2013, p. 91) menzionano <em>Cinnamomum camphora</em> (L.) J.Presl. Kew POWO tratta oggi questo nome come sinonimo omotipico di <em>Camphora officinarum</em> Boerh. ex Fabr., albero delle Lauraceae; entrambi sono collegati al nome linneano <em>Laurus camphora</em> L. (1753). Yang et al. (2022), sulla base di dati molecolari e caratteri morfologici, propongono di riconoscere separatamente i generi <em>Camphora</em> e <em>Cinnamomum</em>; nel loro trattamento utilizzano l'attribuzione Nees per <em>C. officinarum</em>, mentre qui si segue l'autorità nomenclaturale riportata da Kew. L'areale nativo indicato da POWO comprende la Corea (Jeju), il Giappone e Taiwan, distinto dalle aree di introduzione. La canfora, prodotto aromatico, non identifica il <em>camphire</em> della traduzione inglese storica del Cantico 1:14 e 4:13, riferito all'henné (<em>Lawsonia inermis</em>, Lythraceae). Il confronto con le Lauraceae non costituisce inoltre un'identificazione della cannella o della cassia biblica con l'albero della canfora. Restano distinti i taxa, le sostanze aromatiche e le denominazioni storiche.</p>",
+    "counts": {
+      "new_sources": 2,
+      "reuse": 2,
+      "new_structured_relations": 3,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Camphora officinarum",
+        "object": 1955,
+        "locator": "Taxon 77328940-1; sinonimo 463336-1"
+      },
+      {
+        "source": "Yang et al. 2022",
+        "object": 1955,
+        "locator": "Abstract; trattamento Camphora officinarum; figg.1–4",
+        "claim_summary": "Proposed generic split based on molecular/morphological evidence; author attribution Nees differs from Kew."
+      },
+      {
+        "source": 775,
+        "object": 1955,
+        "locator": "p.91, confronto Lauraceae",
+        "claim_summary": "Comparative mention, not individual biblical identification; distinct from p120 relation 5822."
+      }
+    ]
+  },
+  "dedup": "Native source searches Camphora officinarum, Cinnamomum camphora, taxon identifiers, Ormerod, camphor, 9378 and title empty. #775 and #2042 already present. Recheck prewrite.",
+  "progress": {
+    "applied": 17,
+    "pending": 5
+  },
+  "reserves": "All earlier reserves maintained; p91 facsimile not newly collated, original nomenclatural publications not collated, difference of authority Nees vs Boerh. ex Fabr., plastid/nuclear discordance noted in later literature. WPVibe 111/100 zero remaining, backup ed0018288f42 last documented, restore untested. No WP writes before approval.",
+  "next": "specific approval, prewrite, apply/readback; then Juncus acutus"
+}
