@@ -1,0 +1,264 @@
+{
+  "phase": "A4-P03-L06",
+  "date": "2026-12-01",
+  "previous_blob": "109bcaa9285113f83d2a4c3cf7ee01ba3df612b1",
+  "source": 775,
+  "source_access": "native PDF text pages 83,86,103,69,146,169, not facsimile",
+  "rows": [
+    {
+      "row": 48,
+      "accepted": "Lycium shawii Roem. & Schult.",
+      "pages": [
+        167
+      ],
+      "pdf": [
+        169
+      ],
+      "decision": "contextual_integration_candidate",
+      "related": [
+        1990
+      ],
+      "wp_search": "shawii zero; #1990 body inspected",
+      "reason": "POWO taxon page opened; source p167 mentions southern Israel thorny species as comparison to L. europaeum. No individual crown of thorns or biblical identification attributed to L. shawii in passage. Add species-specific comparison to #1990; do not transfer medicinal or food uses across taxa.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/816629-1"
+      ]
+    },
+    {
+      "row": 51,
+      "accepted": "Matricaria aurea (Loefl.) Sch.Bip.",
+      "historical": "Matricaria aurea Sch.Bip.",
+      "pages": [
+        84
+      ],
+      "pdf": [
+        86
+      ],
+      "decision": "contextual_integration_candidate",
+      "existing": [],
+      "wp_search": "Matricaria aurea zero",
+      "reason": "POWO page opened, accepted author string includes Loefl. p84 cites regional ethnomedicinal use for respiratory complaints, not biblical identification. Ali-Shtayeh, Yaniv, Mahajna 2000, J Ethnopharmacol 73:221–232, PMID 11025160; abstract and indexed table 2 excerpt confirm popularity and respiratory use, not clinical efficacy. Record in regional ethnobotanical apparatus, not autonomous biblical plant from this page alone.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/231828-1",
+        "https://pubmed.ncbi.nlm.nih.gov/11025160/",
+        "https://www.sciencedirect.com/science/article/abs/pii/S0378874100003160",
+        "https://www.academia.edu/16596342/Ethnobotanical_survey_in_the_Palestinian_area_a_classification_of_the_healing_potential_of_medicinal_plants"
+      ]
+    },
+    {
+      "row": 52,
+      "accepted": "Mentha pulegium L.",
+      "pages": [
+        101
+      ],
+      "pdf": [
+        103
+      ],
+      "decision": "contextual_integration_candidate",
+      "existing": [
+        2006
+      ],
+      "wp_search": "Mentha pulegium and puleggio #2006 only; body inspected",
+      "reason": "POWO direct page, native Palestine. p101 reports classical medicinal comparisons in Pliny NH XX.133, not explicit identification of gospel mint. #2006 already distinguishes species and risks, but priority targeted safety integration: NIH LiverTox pennyroyal oil documents severe hepatotoxicity and fatalities; EMA adopted statement 2016 concerns pulegone/menthofuran. Do not reproduce ancient remedies as instructions; no extrapolation to all preparations. No autonomous monograph on passage alone. Original Pliny passage not independently reread in this lot.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/451022-1",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK548673/",
+        "https://www.ema.europa.eu/en/scientific-guidelines/use-herbal-medicinal-products-containing-pulegone-menthofuran"
+      ]
+    },
+    {
+      "row": 53,
+      "accepted": "Morus alba L.",
+      "pages": [
+        67
+      ],
+      "pdf": [
+        69
+      ],
+      "decision": "contextual_coverage_sufficient",
+      "existing": [
+        2011
+      ],
+      "wp_search": "Morus alba #2011 #2402 #2336; #2011 inspected",
+      "reason": "POWO opened. Source compares white and black mulberries, sericulture and uncertainty of its biblical-period local existence; #2011 already explicitly addresses origin, fruit colour not sufficient, silk imports not proof of local mulberry cultivation. No autonomous monograph justified here.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30051955-2"
+      ]
+    },
+    {
+      "row": 54,
+      "historical": "Nelumbo nucifera L. (table); Gaertn. (body)",
+      "accepted": "Nelumbo nucifera Gaertn.",
+      "pages": [
+        144
+      ],
+      "pdf": [
+        146
+      ],
+      "decision": "contextual_integration_candidate",
+      "existing": [
+        2134,
+        2129,
+        2114
+      ],
+      "wp_search": "Nelumbo three records, all bodies inspected",
+      "reason": "POWO direct accepted Gaertn., not L., Nelumbonaceae, distinct from Nymphaea. p144 excludes Indian lotus claiming absent Egypt and Palestine; Pommerening, Marinova, Hendrickx 2010 Chronique d'Égypte 85:14–40, botanical identification text via Academia HTML, suggests Egyptian introduction probably not before Persian occupation. Distinguish native absence, possible late introduction, and chronological incompatibility with early iconography, not blanket absence in antiquity. Existing three Nymphaea records distinguish taxonomy, add narrowly scoped historical note, not autonomous biblical identification. No original page facsimile checked.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605422-1",
+        "https://www.academia.edu/9326156/The_Early_Dynastic_origin_of_the_Water_lily_motif_Chronique_d_%C3%89gypte_LXXXV_fasc_169_170_2010_S_14_40"
+      ]
+    },
+    {
+      "row": 56,
+      "accepted": "Noaea mucronata (Forssk.) Asch. & Schweinf.",
+      "pages": [
+        81
+      ],
+      "pdf": [
+        83
+      ],
+      "decision": "contextual_coverage_sufficient",
+      "existing": [
+        2585,
+        699
+      ],
+      "wp_search": "Noaea #2585 #699, both read",
+      "reason": "POWO opened, native Sinai and Palestine, homotypic Salsola mucronata Forssk. p81 describes plant community on north-facing slopes in Sinai, not biblical referent. Both relevant Ranunculus and Anemone records already document Danin ecology accurately. No autonomous monograph.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/166200-1"
+      ]
+    }
+  ],
+  "counts": {
+    "total": 57,
+    "evaluated": 34,
+    "remaining": 23,
+    "cumulative_autonomous_candidates": 10,
+    "cumulative_contextual_sufficient": 9,
+    "cumulative_contextual_integration_candidates": 12,
+    "cumulative_open_reserves": 3,
+    "new_wp_records": 0
+  },
+  "remaining": [
+    {
+      "row": 57,
+      "name": "Nuphar lutea (L.) Sm.",
+      "pages": "144"
+    },
+    {
+      "row": 65,
+      "name": "Papaver subpiriforme Fedde",
+      "pages": "72"
+    },
+    {
+      "row": 66,
+      "name": "Paronychia argentea Lam.",
+      "pages": "84"
+    },
+    {
+      "row": 67,
+      "name": "Petroselinum sativum Hoffm.",
+      "pages": "84"
+    },
+    {
+      "row": 68,
+      "name": "Phagnalon rupestre (L.) D.C.",
+      "pages": "84"
+    },
+    {
+      "row": 71,
+      "name": "Platanus occidentalis L.",
+      "pages": "147"
+    },
+    {
+      "row": 74,
+      "name": "Quercus boissieri Reut.",
+      "pages": "112"
+    },
+    {
+      "row": 75,
+      "name": "Reichardia picroides (L.) Roth.",
+      "pages": "72"
+    },
+    {
+      "row": 76,
+      "name": "Reichardia tingitana (L.) Roth.",
+      "pages": "72"
+    },
+    {
+      "row": 77,
+      "name": "Rhamnus spina-christi L.",
+      "pages": "166"
+    },
+    {
+      "row": 78,
+      "name": "Robinia pseudoacacia L.",
+      "pages": "114"
+    },
+    {
+      "row": 79,
+      "name": "Rubia tenuifolia d’Urv",
+      "pages": "105"
+    },
+    {
+      "row": 85,
+      "name": "Salix viminalis L.",
+      "pages": "45"
+    },
+    {
+      "row": 86,
+      "name": "Salvia fruticosa Mill.",
+      "pages": "84"
+    },
+    {
+      "row": 87,
+      "name": "Salvia hierosolymitana Boiss.",
+      "pages": "164"
+    },
+    {
+      "row": 90,
+      "name": "Satureja thymbra L.",
+      "pages": "99"
+    },
+    {
+      "row": 94,
+      "name": "Tamarix nilotica (Ehrenb.) Bunge",
+      "pages": "134"
+    },
+    {
+      "row": 98,
+      "name": "Teucrium polium L.",
+      "pages": "50, 84"
+    },
+    {
+      "row": 101,
+      "name": "Triticum monococcum L.",
+      "pages": "55"
+    },
+    {
+      "row": 105,
+      "name": "Tulipa polychroma Stapf.",
+      "pages": "81"
+    },
+    {
+      "row": 107,
+      "name": "Thymbra spicata Pall ex M. Bieb.",
+      "pages": "99"
+    },
+    {
+      "row": 111,
+      "name": "Verbascum fruticulosum Post",
+      "pages": "156"
+    },
+    {
+      "row": 112,
+      "name": "Verbascum sinaiticum Benth.",
+      "pages": "156"
+    }
+  ],
+  "limits": [
+    "No WP writes or image changes. All candidates pending final approval.",
+    "Six POWO pages opened this lot; Ali-Shtayeh abstract and indexed table excerpt, not full original journal facsimile; Pliny original not reread; Pommerening et al text via HTML mirror, not original facsimile. EMA current guideline landing page and NIH LiverTox read, not EMA PDF analysis.",
+    "Earlier journal identifiers and supporting links not revalidated this lot; verify them against actual source before use/publication, without reopening A3. Previous reserves remain."
+  ]
+}
