@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P04-L06",
   "number": 17,
-  "status": "proposal_pending_approval",
+  "status": "published_verified_local",
   "taxon": "Verbascum fruticulosum Post",
   "checkpoint_previous": {
     "plant": 9831,
@@ -147,5 +147,90 @@
     "contextual_pending": 22,
     "images": 0
   },
-  "next": "approval, targeted checks, publication/readback and checkpoint; then Verbascum sinaiticum. A3 closed; A5–A8 not started"
+  "next": "approval, targeted checks, publication/readback and checkpoint; then Verbascum sinaiticum. A3 closed; A5–A8 not started",
+  "closure": {
+    "date": "2026-12-01",
+    "status": "published_verified_local",
+    "approval": "explicit",
+    "sources": [
+      9844,
+      9845,
+      9846,
+      9847,
+      9848,
+      9849,
+      9850
+    ],
+    "reuse": [
+      775,
+      3172,
+      3173
+    ],
+    "plant": 9851,
+    "medicine": 9852,
+    "family": {
+      "id": 82,
+      "created": true,
+      "assigned_verified": true
+    },
+    "relations": [
+      7138,
+      7139,
+      7140,
+      7141,
+      7142,
+      7143,
+      7144,
+      7145,
+      7146,
+      7147
+    ],
+    "identification": {
+      "id": 725,
+      "status": "controversa",
+      "quote": 3193,
+      "term": 3192,
+      "source": 775
+    },
+    "readback": {
+      "all_9_publish": true,
+      "medicine_plant": 9851,
+      "level": "preclinical",
+      "doi": [
+        "10.1248/cpb.45.2029",
+        "10.1016/j.eujim.2023.102256"
+      ],
+      "relation_duplicates": 0,
+      "local_main_audit": true,
+      "editorial_notes": 0,
+      "http_anonymous": false,
+      "plate_missing": true
+    },
+    "backup": {
+      "nonce": "ed0018288f42",
+      "six_components": true,
+      "restore_test": false
+    },
+    "reserves": [
+      "All previous retained",
+      "Maillat 1999 catalogue confirmed, original passage not collated",
+      "Post protologue not collated; Egyptian flora index p403 differs from IPNI p405",
+      "Miyase PDF retry timeout; earlier journal used",
+      "Flora regional retry 403; earlier journal used",
+      "Alkowni DOI confirmed, quantitative discrepancies retained",
+      "backup physical files not tested"
+    ],
+    "prewrite_commit": "c01bd965396b7fffd79989412abb3bf366fa2adb",
+    "cumulative": {
+      "botanical": 17,
+      "medicinal": 16,
+      "new_sources": 135,
+      "relations": 231,
+      "controversial": 27,
+      "contextual_pending": 22,
+      "images": 0
+    },
+    "next": "Verbascum sinaiticum, read-only proposal; A3 closed, A5–A8 not started"
+  },
+  "closure_commit": "afa63e5b8af3a05f66925938d335728350072218"
 }
