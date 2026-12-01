@@ -1,0 +1,33 @@
+{
+  "plant": {
+    "success": true,
+    "data": {
+      "created": true,
+      "id": 9600,
+      "status": "draft",
+      "type": "pdb_plant",
+      "url": "https://piantedellabibbia.altervista.org/?post_type=pdb_plant&p=9600"
+    }
+  },
+  "medicine": {
+    "success": true,
+    "data": {
+      "created": true,
+      "id": 9601,
+      "status": "draft",
+      "type": "pdb_medicine",
+      "url": "https://piantedellabibbia.altervista.org/?post_type=pdb_medicine&p=9601"
+    }
+  },
+  "fam": {
+    "success": true,
+    "data": {
+      "post_id": 9600,
+      "assigned_ids": [
+        24
+      ],
+      "verified": true
+    }
+  },
+  "evidence_level_note": "laboratory, valore già verificato nel sito; evidenza animale specificata nel testo"
+}
