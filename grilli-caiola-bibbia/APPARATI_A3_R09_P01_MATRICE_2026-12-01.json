@@ -1,0 +1,893 @@
+{
+  "phase": "R09-P01",
+  "date": "2026-12-01",
+  "scope": "Original approved R09 completion ATL concordance and iconographic reserves; R10 separate",
+  "registry": {
+    "blob": "efe34904b1de8c8a180ce7c5745fdf5e0a8559db",
+    "declared_count": 245,
+    "actual_records": 246,
+    "non_null_legacy": 245,
+    "unique_legacy": 245,
+    "null_records": [
+      {
+        "legacy_code": null,
+        "scientific_name_working": "Triticum turgidum subsp. dicoccum",
+        "live_status": "published_verified_2026-11-25",
+        "wp_id": 6177,
+        "verified_at": "2026-11-25",
+        "notes": "Nuova voce Grilli p.55; tavola #6192, codice legacy non assegnato."
+      }
+    ],
+    "interpretation": "245 coded entries plus one new uncoded entry; discrepancy explained, count field semantics not independently documented; preserve source"
+  },
+  "concordance": {
+    "blob": "99c5446c93e68d12cd9b8fa36170554cd7aaf253",
+    "rows": [
+      {
+        "id": 4328,
+        "legacy": "ATL-0001",
+        "operational": "non accertato",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 4409,
+        "legacy": "ATL-0004",
+        "operational": "non accertato",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 628,
+        "legacy": "ATL-0017",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 1949,
+        "legacy": "ATL-0126",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 666,
+        "legacy": "ATL-0019",
+        "operational": "non accertato",
+        "source": "roadmap cap.10 + registro storico (nome)"
+      },
+      {
+        "id": 700,
+        "legacy": "ATL-0029",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 6979,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "da verificare"
+      },
+      {
+        "id": 699,
+        "legacy": "ATL-0024",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 4727,
+        "legacy": "ATL-0025",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 4774,
+        "legacy": "ATL-0027",
+        "operational": "non accertato",
+        "source": "registro storico, sinonimia POWO (Anthemis palaestina → Cota palaestina), match nominale"
+      },
+      {
+        "id": 4836,
+        "legacy": "ATL-0031",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 4914,
+        "legacy": "ATL-0034",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 4940,
+        "legacy": "ATL-0037",
+        "operational": "non accertato",
+        "source": "roadmap cap.8 + registro storico (nome)"
+      },
+      {
+        "id": 1307,
+        "legacy": "ATL-0074",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 4880,
+        "legacy": "ATL-0033",
+        "operational": "non accertato",
+        "source": "roadmap cap.8 + registro storico (nome)"
+      },
+      {
+        "id": 1583,
+        "legacy": "ATL-0091",
+        "operational": "non accertato",
+        "source": "moldenke-bible-plants/ATL-0091_CYMBOPOGON_MARTINI_DOSSIER_2026-11-19.md"
+      },
+      {
+        "id": 2243,
+        "legacy": "ATL-0171",
+        "operational": "ATL-0155",
+        "source": "moldenke-bible-plants/STATO_ATLANTE_CODICI_OPERATIVI_2026-11-21_ATL0155.md"
+      },
+      {
+        "id": 1133,
+        "legacy": "ATL-0066",
+        "operational": "non accertato",
+        "source": "moldenke-bible-plants/ATL-0066_CINNAMOMUM_VERUM_DOSSIER_2026-11-18.md"
+      },
+      {
+        "id": 889,
+        "legacy": "ATL-0053",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 3937,
+        "legacy": "ATL-0255",
+        "operational": "non accertato",
+        "source": "roadmap cap.10 + registro storico (nome)"
+      },
+      {
+        "id": 3482,
+        "legacy": "ATL-0235",
+        "operational": "non accertato",
+        "source": "grilli-caiola-bibbia/VERBALE_AUDIT_CONCLUSIVO_CAPITOLO_9_2026-11-27.md"
+      },
+      {
+        "id": 2080,
+        "legacy": "ATL-0157",
+        "operational": "non accertato",
+        "source": "grilli-caiola-bibbia/VERBALE_AUDIT_CONCLUSIVO_CAPITOLO_9_2026-11-27.md"
+      },
+      {
+        "id": 992,
+        "legacy": "ATL-0060",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 1104,
+        "legacy": "ATL-0065",
+        "operational": "non accertato",
+        "source": "moldenke-bible-plants/ATL-0065_CINNAMOMUM_AROMATICUM_DOSSIER_2026-11-18.md"
+      },
+      {
+        "id": 1031,
+        "legacy": "ATL-0062",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 1271,
+        "legacy": "ATL-0072",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 266,
+        "legacy": "ATL-0055",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 942,
+        "legacy": "ATL-0057",
+        "operational": "non accertato",
+        "source": "grilli-caiola-bibbia/VERBALE_AUDIT_CONCLUSIVO_CAPITOLO_9_2026-11-27.md"
+      },
+      {
+        "id": 1477,
+        "legacy": "ATL-0087",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 1057,
+        "legacy": "ATL-0063",
+        "operational": "non accertato",
+        "source": "moldenke-bible-plants/ATL-0063_CICHORIUM_ENDIVIA_DOSSIER_2026-11-18.md"
+      },
+      {
+        "id": 6551,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "da verificare"
+      },
+      {
+        "id": 1358,
+        "legacy": "ATL-0078",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 627,
+        "legacy": "ATL-0015",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 1551,
+        "legacy": "ATL-0089",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 1955,
+        "legacy": "ATL-0127",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 1257,
+        "legacy": "ATL-0071",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 1227,
+        "legacy": "ATL-0070",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 1383,
+        "legacy": "ATL-0079",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 1791,
+        "legacy": "ATL-0108",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 1485,
+        "legacy": "ATL-0088",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 1704,
+        "legacy": "ATL-0095",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 1819,
+        "legacy": "ATL-0110",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 6177,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "registro storico; legacy null"
+      },
+      {
+        "id": 4117,
+        "legacy": "non accertato",
+        "operational": "ATL-0274",
+        "source": "dossier ATL-0274_VICIA_FABA_DOSSIER_2026-11-23.md, ID esplicito; legacy non presente nel JSON"
+      },
+      {
+        "id": 152,
+        "legacy": "ATL-0105",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 3953,
+        "legacy": "ATL-0260",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 1756,
+        "legacy": "ATL-0104",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 1807,
+        "legacy": "ATL-0109",
+        "operational": "non accertato",
+        "source": "roadmap cap.10 + registro storico (nome)"
+      },
+      {
+        "id": 2011,
+        "legacy": "ATL-0143",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 1966,
+        "legacy": "ATL-0132",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 2610,
+        "legacy": "ATL-0194",
+        "operational": "ATL-0174-RR",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 3329,
+        "legacy": "ATL-0226",
+        "operational": "non accertato",
+        "source": "roadmap cap.8 + registro storico (nome)"
+      },
+      {
+        "id": 5747,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "da verificare"
+      },
+      {
+        "id": 760,
+        "legacy": "ATL-0045",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 2140,
+        "legacy": "ATL-0163",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 1167,
+        "legacy": "ATL-0067",
+        "operational": "non accertato",
+        "source": "roadmap cap.10 + registro storico (nome)"
+      },
+      {
+        "id": 2525,
+        "legacy": "ATL-0190",
+        "operational": "ATL-0170-QI",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 1961,
+        "legacy": "ATL-0131",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 597,
+        "legacy": "ATL-0176",
+        "operational": "non accertato",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 1976,
+        "legacy": "ATL-0134",
+        "operational": "non accertato",
+        "source": "roadmap cap.10 + registro storico (nome)"
+      },
+      {
+        "id": 8330,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "da verificare"
+      },
+      {
+        "id": 2114,
+        "legacy": "ATL-0158",
+        "operational": "non accertato",
+        "source": "roadmap cap.8 + registro storico (nome)"
+      },
+      {
+        "id": 2129,
+        "legacy": "ATL-0159",
+        "operational": "non accertato",
+        "source": "roadmap cap.8 + registro storico (nome)"
+      },
+      {
+        "id": 2134,
+        "legacy": "ATL-0160",
+        "operational": "non accertato",
+        "source": "roadmap cap.8 + registro storico (nome)"
+      },
+      {
+        "id": 2000,
+        "legacy": "ATL-0140",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 467,
+        "legacy": "ATL-0184",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 6599,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "da verificare"
+      },
+      {
+        "id": 6332,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "da verificare"
+      },
+      {
+        "id": 212,
+        "legacy": "ATL-0186",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 2006,
+        "legacy": "ATL-0142",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 2206,
+        "legacy": "ATL-0167",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 1326,
+        "legacy": "ATL-0076",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 525,
+        "legacy": "ATL-0147",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 2016,
+        "legacy": "ATL-0148",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 2022,
+        "legacy": "ATL-0150",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 1901,
+        "legacy": "ATL-0118",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 2038,
+        "legacy": "ATL-0154",
+        "operational": "non accertato",
+        "source": "roadmap cap.8 + registro storico (nome)"
+      },
+      {
+        "id": 129,
+        "legacy": "ATL-0161",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 3984,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "da verificare"
+      },
+      {
+        "id": 3996,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "da verificare"
+      },
+      {
+        "id": 1834,
+        "legacy": "ATL-0113",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 308,
+        "legacy": "ATL-0170",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 427,
+        "legacy": "ATL-0093",
+        "operational": "non accertato",
+        "source": "roadmap cap.8 + registro storico (nome)"
+      },
+      {
+        "id": 2391,
+        "legacy": "ATL-0181",
+        "operational": "ATL-0163",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 2312,
+        "legacy": "ATL-0178",
+        "operational": "ATL-0160",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 2336,
+        "legacy": "ATL-0179",
+        "operational": "ATL-0161",
+        "source": "registro storico"
+      },
+      {
+        "id": 4632,
+        "legacy": "ATL-0016",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 2540,
+        "legacy": "ATL-0191",
+        "operational": "ATL-0171-QT",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 2464,
+        "legacy": "ATL-0188",
+        "operational": "ATL-0168",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 2619,
+        "legacy": "ATL-0195",
+        "operational": "non accertato",
+        "source": "roadmap cap.10 + registro storico (nome)"
+      },
+      {
+        "id": 2585,
+        "legacy": "ATL-0193",
+        "operational": "ATL-0173-RA",
+        "source": "registro storico"
+      },
+      {
+        "id": 2639,
+        "legacy": "ATL-0196",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 2689,
+        "legacy": "ATL-0201",
+        "operational": "non accertato",
+        "source": "moldenke-bible-plants/QA_REGISTRO_ANTI_RIPETIZIONI_2026-11-24.md, 25/11, ID esplicito"
+      },
+      {
+        "id": 2677,
+        "legacy": "ATL-0200",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 2708,
+        "legacy": "ATL-0202",
+        "operational": "non accertato",
+        "source": "grilli-caiola-bibbia/VERBALE_AUDIT_CONCLUSIVO_CAPITOLO_9_2026-11-27.md"
+      },
+      {
+        "id": 2766,
+        "legacy": "ATL-0206",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 3016,
+        "legacy": "ATL-0215",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 8677,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "da verificare"
+      },
+      {
+        "id": 2441,
+        "legacy": "ATL-0185",
+        "operational": "ATL-0166",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 807,
+        "legacy": "ATL-0047",
+        "operational": "non accertato",
+        "source": "registro storico, sinonimia POWO (Brassica nigra → Mutarda nigra), match nominale"
+      },
+      {
+        "id": 367,
+        "legacy": "ATL-0106",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 3561,
+        "legacy": "ATL-0239",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 6254,
+        "legacy": "non accertato",
+        "operational": "non accertato",
+        "source": "da verificare"
+      },
+      {
+        "id": 4269,
+        "legacy": "ATL-0280",
+        "operational": "non accertato",
+        "source": "registro storico"
+      },
+      {
+        "id": 1990,
+        "legacy": "ATL-0138",
+        "operational": "non accertato",
+        "source": "roadmap cap.10 + registro storico (nome)"
+      },
+      {
+        "id": 3252,
+        "legacy": "ATL-0224",
+        "operational": "non accertato",
+        "source": "roadmap cap.10 + registro storico (nome)"
+      },
+      {
+        "id": 5690,
+        "legacy": "ATL-0135",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 3749,
+        "legacy": "ATL-0250",
+        "operational": "non accertato",
+        "source": "roadmap cap.7"
+      },
+      {
+        "id": 2291,
+        "legacy": "ATL-0175",
+        "operational": "ATL-0159",
+        "source": "registro storico; roadmap cap.7"
+      },
+      {
+        "id": 3962,
+        "legacy": "ATL-0263",
+        "operational": "non accertato",
+        "source": "registro storico Tulipa sharonensis; sinonimia POWO, match nominale distinto da ATL-0262/0264"
+      },
+      {
+        "id": 143,
+        "legacy": "ATL-0276",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 1432,
+        "legacy": "ATL-0082",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      },
+      {
+        "id": 1981,
+        "legacy": "ATL-0136",
+        "operational": "non accertato",
+        "source": "registro storico: concordanza nominale univoca, ID non esplicito"
+      }
+    ],
+    "legacy": 101,
+    "operational": 12,
+    "unresolved_decisions": [
+      {
+        "id": 6979,
+        "taxon": "Amomum subulatum",
+        "media_id": 6997,
+        "decision": "No exact legacy in register; Cinnamomum and other spices not equivalent",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 6551,
+        "taxon": "Cichorium pumilum",
+        "media_id": 6571,
+        "decision": "Distinct from C. endivia ATL-0063 and C. intybus ATL-0064",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 6177,
+        "taxon": "Triticum turgidum subsp. dicoccum",
+        "media_id": 6192,
+        "decision": "Explicit null legacy, added record 2026-11-25",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 4117,
+        "taxon": "Vicia faba",
+        "media_id": 4119,
+        "decision": "Operational ATL-0274 explicitly documented, legacy absent",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "ATL-0274"
+      },
+      {
+        "id": 5747,
+        "taxon": "Triticum turgidum subsp. durum",
+        "media_id": 5762,
+        "decision": "Not T. aestivum ATL-0260 or dicoccum",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 8330,
+        "taxon": "Typha latifolia",
+        "media_id": 8331,
+        "decision": "Do not copy T. angustata ATL-0265 or generic Typha #3980",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 6599,
+        "taxon": "Mandragora autumnalis",
+        "media_id": 6605,
+        "decision": "ATL-0141 is M. officinarum #5696, separate Kew taxon",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 6332,
+        "taxon": "Malus sylvestris",
+        "media_id": 6337,
+        "decision": "ATL-0139 is M. domestica, different taxon",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 3984,
+        "taxon": "Ulmus minor subsp. canescens",
+        "media_id": 3985,
+        "decision": "QA confirms WP ID, no explicit code in reviewed material",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 3996,
+        "taxon": "Urtica pilulifera",
+        "media_id": 3998,
+        "decision": "No explicit legacy or operational code confirmed, no transfer from other nettles",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 8677,
+        "taxon": "Salvia palaestina",
+        "media_id": 8681,
+        "decision": "Not S. judaica ATL-0222",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      },
+      {
+        "id": 6254,
+        "taxon": "Triticum aestivum subsp. spelta",
+        "media_id": 6256,
+        "decision": "Do not reuse common wheat ATL-0260 as subspecies code",
+        "live_status": "publish",
+        "featured_matches_plate": true,
+        "legacy": "not attested",
+        "operational": "not attested"
+      }
+    ],
+    "limit": "No new codes proven in historical register, operational updates, queue and QA; selected dossier search not exhaustive across all repository history; unknown codes remain reserves rather than invented."
+  },
+  "iconography": {
+    "confirmed_open": [
+      {
+        "plant": 427,
+        "media": 493,
+        "taxon": "Cyperus papyrus",
+        "issue": "Historical cap.8 reserve: lettering in plate; active featured=plate confirmed, no new visual inspection"
+      },
+      {
+        "plant": 2336,
+        "media": 2337,
+        "taxon": "Platanus orientalis",
+        "issue": "Historical cap.8 reserve: lettering in plate; active featured=plate confirmed, no new visual inspection"
+      },
+      {
+        "plant": 942,
+        "media": 943,
+        "taxon": "Centaurea iberica",
+        "issue": "Cap.9 diagnostic pappus and involucral bracts not satisfactory; three proposed replacements not approved; textual mitigation not a substitute; current featured=plate confirmed"
+      }
+    ],
+    "quality_screen_media": [
+      4841,
+      7038,
+      8321,
+      4889,
+      1258,
+      7397,
+      2040,
+      7402,
+      5762,
+      2494
+    ],
+    "caption_candidates": [
+      5762,
+      6739,
+      6605,
+      6337,
+      6785
+    ],
+    "limit": "Prior technical flags only, not proof of botanical error; historic plates preserve provenance; do not automatically replace."
+  },
+  "plan": [
+    {
+      "id": "R09-P01",
+      "status": "completed initial reconciliation with reserves",
+      "scope": "113 existing rows; 12 legacy gaps documented, 245+1 explained; no WP write"
+    },
+    {
+      "id": "R09-P02",
+      "scope": "three active priority plates only, inspect actual files and reference flora; propose compliant replacements one by one; verify morphology, no text, provenance; explicit approval before replacing; if unsuccessful preserve reserve"
+    },
+    {
+      "id": "R09-P03",
+      "scope": "10 technical quality flags and 5 caption candidates, check overlap/current state; retain unless real need; no blanket regeneration"
+    },
+    {
+      "id": "R09-P04",
+      "scope": "single final reconciliation and closure with unresolved codes and images expressly identified; do not open R10 until approval"
+    }
+  ],
+  "stop_rule": "No new ATL codes without evidence. One bounded attempt per priority plate after references; no indefinite generation loop. Preserve previous records and reserves."
+}
