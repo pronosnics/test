@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P04-L04 / 12",
   "species": "Quercus infectoria subsp. veneris (A.Kern.) Meikle",
-  "stage": "APPROVATO; prewrite verificato",
+  "stage": "PUBBLICATO E RILETTO",
   "input": {
     "previous_closure": "b654c5d04950248ef8648979b7159360f242f01d",
     "initial_checkpoint": "0baae47e5b77697bcfe39d57be91705a29039715",
@@ -222,7 +222,7 @@
     "Saltan p.200 tab.2 primaria verificata visivamente, M solvente incoerente; assegnazione ESSE 36/37 non univoca; base quantitativa da chiarire. Banc tab.1 e tabella fitochimica discordanti; Elham abstract, non trasferire dati su galle s.l. Nessuna prova clinica specifica.",
     "Nessuna nuova identificazione formale; backup storico antecedente, restore non collaudato. Nessuna immagine; tutte riserve precedenti preservate."
   ],
-  "next": "Approvazione delle due monografie, 7 fonti, 5 riusi, 13 relazioni, zero identificazioni; prewrite, pubblicazione e rilettura; riconciliazione L04, poi L05 Reichardia tingitana.",
+  "next": "Riconciliazione L04, poi L05 Reichardia tingitana in sola lettura.",
   "approval": "Utente: vai (dopo richiesta esplicita di approvazione)",
   "prewrite": {
     "backup": "ed0018288f42 1 dicembre 11:19; sei archivi e checksum nello storico; precede L01, non restore test né verifica fisica archivi",
@@ -232,5 +232,21 @@
       2561
     ],
     "verification": "POWO e IPNI confermano combinazione 1985; Saltan PDF ufficiale p.200 tab.2 screenshot ricontrollato, valori campione 4 confermati; Banc tabella fitochimica HTML diretta; Elham PubMed autori DOI PMID confermati; Stephan 2018 DOI e metadati indicizzati; Douaihy 2020 editore 403, estratti indicizzati e riproduzione testuale disponibile, non facsimile."
+  },
+  "closure": {
+    "file": "APPARATI_A4_P04_L04_QUERCUS_INFECTORIA_VENERIS_CHIUSURA_2026-12-01.json",
+    "commit": "6f805c1e93d1ce769a3fd3accdf7bccf70b59256",
+    "blob": "cc396a4cb47b579f38c6c1544e6418c5f6d33a42"
+  },
+  "counts_cumulative": {
+    "candidates": 18,
+    "proposals": 12,
+    "published_botanical": 12,
+    "published_medicine": 11,
+    "new_sources": 99,
+    "new_bibliographical_relations": 163,
+    "new_identifications": 22,
+    "contextual_pending": 22,
+    "images": 0
   }
 }
