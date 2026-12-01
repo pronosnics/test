@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P04-L04",
+  "stage": "CHIUSO — riconciliazione diretta WP e checkpoint GitHub",
+  "species": [
+    {
+      "name": "Lactuca tuberosa",
+      "plant": 9721,
+      "medicine": 9722,
+      "source_ids": [
+        9714,
+        9715,
+        9716,
+        9717,
+        9718,
+        9719,
+        9720
+      ],
+      "expected": [
+        9,
+        3,
+        2
+      ],
+      "closure_blob": "360ccd9d913f092263c721f2a3dfb6a8ef892f90",
+      "checks": [
+        {
+          "kind": "source_citations",
+          "object": 9721,
+          "total": 9,
+          "ids": [
+            7045,
+            7046,
+            7047,
+            7048,
+            7049,
+            7050,
+            7051,
+            7052,
+            7053
+          ],
+          "statuses": [],
+          "duplicates": []
+        },
+        {
+          "kind": "source_citations",
+          "object": 9722,
+          "total": 3,
+          "ids": [
+            7054,
+            7055,
+            7056
+          ],
+          "statuses": [],
+          "duplicates": []
+        },
+        {
+          "kind": "identifications",
+          "object": 9721,
+          "total": 2,
+          "ids": [
+            718,
+            719
+          ],
+          "statuses": [
+            "controversa",
+            "controversa"
+          ],
+          "duplicates": []
+        }
+      ]
+    },
+    {
+      "name": "Papaver umbonatum",
+      "plant": 9739,
+      "medicine": 9740,
+      "source_ids": [
+        9732,
+        9733,
+        9734,
+        9735,
+        9736,
+        9737,
+        9738
+      ],
+      "expected": [
+        7,
+        3,
+        1
+      ],
+      "closure_blob": "599c1427990e406d786c28f7bedcf4458a56fcb1",
+      "checks": [
+        {
+          "kind": "source_citations",
+          "object": 9739,
+          "total": 7,
+          "ids": [
+            7057,
+            7058,
+            7059,
+            7060,
+            7061,
+            7062,
+            7063
+          ],
+          "statuses": [],
+          "duplicates": []
+        },
+        {
+          "kind": "source_citations",
+          "object": 9740,
+          "total": 3,
+          "ids": [
+            7064,
+            7065,
+            7066
+          ],
+          "statuses": [],
+          "duplicates": []
+        },
+        {
+          "kind": "identifications",
+          "object": 9739,
+          "total": 1,
+          "ids": [
+            720
+          ],
+          "statuses": [
+            "controversa"
+          ],
+          "duplicates": []
+        }
+      ]
+    },
+    {
+      "name": "Quercus infectoria subsp. veneris",
+      "plant": 9757,
+      "medicine": 9758,
+      "source_ids": [
+        9750,
+        9751,
+        9752,
+        9753,
+        9754,
+        9755,
+        9756
+      ],
+      "expected": [
+        9,
+        4,
+        0
+      ],
+      "closure_blob": "cc396a4cb47b579f38c6c1544e6418c5f6d33a42",
+      "checks": [
+        {
+          "kind": "source_citations",
+          "object": 9757,
+          "total": 9,
+          "ids": [
+            7067,
+            7068,
+            7069,
+            7070,
+            7071,
+            7072,
+            7073,
+            7074,
+            7075
+          ],
+          "statuses": [],
+          "duplicates": []
+        },
+        {
+          "kind": "source_citations",
+          "object": 9758,
+          "total": 4,
+          "ids": [
+            7076,
+            7077,
+            7078,
+            7079
+          ],
+          "statuses": [],
+          "duplicates": []
+        },
+        {
+          "kind": "identifications",
+          "object": 9757,
+          "total": 0,
+          "ids": [],
+          "statuses": [],
+          "duplicates": []
+        }
+      ]
+    }
+  ],
+  "live_sql_counts": {
+    "pdb_source_publish": 21,
+    "pdb_plant_publish": 3,
+    "pdb_medicine_publish": 3
+  },
+  "relations": {
+    "bibliography": [
+      7045,
+      7046,
+      7047,
+      7048,
+      7049,
+      7050,
+      7051,
+      7052,
+      7053,
+      7054,
+      7055,
+      7056,
+      7057,
+      7058,
+      7059,
+      7060,
+      7061,
+      7062,
+      7063,
+      7064,
+      7065,
+      7066,
+      7067,
+      7068,
+      7069,
+      7070,
+      7071,
+      7072,
+      7073,
+      7074,
+      7075,
+      7076,
+      7077,
+      7078,
+      7079
+    ],
+    "identifications": [
+      718,
+      719,
+      720
+    ]
+  },
+  "lot_totals": {
+    "botanical": 3,
+    "medicine": 3,
+    "new_sources": 21,
+    "relations": 35,
+    "identifications": 3
+  },
+  "cumulative": {
+    "published_botanical": 12,
+    "published_medicine": 11,
+    "new_sources": 99,
+    "relations": 163,
+    "identifications": 22,
+    "contextual_pending": 22,
+    "images": 0
+  },
+  "reserves": "Tutte le riserve dei tre journal e precedenti mantenute. Backup antecedente L01 non collaudato. Audit locale non HTTP anonimo. Nessuna nuova immagine.",
+  "next": "A4-P04-L05: Reichardia tingitana, Salvia hierosolymitana, Tamarix nilotica; sola lettura. A3 chiusa, A5–A8 non avviate."
+}
