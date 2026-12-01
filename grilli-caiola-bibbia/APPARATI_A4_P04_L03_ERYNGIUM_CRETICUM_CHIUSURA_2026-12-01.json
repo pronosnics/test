@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-01",
+  "stage": "published and verified",
+  "approval": "explicit",
+  "prewrite": {
+    "commit": "72230c1efc5b0fd0ccba5b6af5bc22be76cf75b6",
+    "blob": "343842ec8f3a831c77e64940d7a9d7c4ab77efec"
+  },
+  "backup": {
+    "nonce": "ed0018288f42",
+    "success": 1,
+    "errors": [],
+    "prior_to_L01": true,
+    "restore_test": false
+  },
+  "source_drafts": {
+    "commit": "1e36d5cfbfb90aaf4aba46cf65d5970acf36f69d",
+    "blob": "8bb3377bf9b97d2f278ae40c375ae8b6bc185cf9"
+  },
+  "doi_technical_reserve": {
+    "id": 9653,
+    "commit": "f14dea4b81bead7c19778331f867fe3661daf4a0",
+    "blob": "d7c29d4793194eb81458a2b90761d4f1c4b4d4e2",
+    "description": "DOI SICI altered by sanitization; dedicated field empty, full identifier in body and encoded DOI URL. No bypass."
+  },
+  "source_published": [
+    {
+      "ids": [
+        9648,
+        9649,
+        9650,
+        9651,
+        9652,
+        9653
+      ],
+      "commit": "056355a0ff5ba56ae84d2b038aa285f851e99cef",
+      "blob": "b49a375e7bd9f46f074167b8573fedbaa5576ac6"
+    },
+    {
+      "ids": [
+        9654,
+        9655,
+        9656
+      ],
+      "commit": "7bbfdd0853d6703dbb8e5e049bb8275fc552fdd8",
+      "blob": "ebdd9d226164d6f171e430c470b5da224ff67629"
+    }
+  ],
+  "monographs": {
+    "plant": 9666,
+    "medicine": 9667,
+    "family": 54,
+    "evidence_level": "laboratory",
+    "commit": "c8a8c4bb09d73c26140494ae9e60f807b57ece0b",
+    "blob": "178c51409c9341f8c1610976305adcc99a8f02e0",
+    "verified": true
+  },
+  "relations": {
+    "source_citations": [
+      7003,
+      7004,
+      7005,
+      7006,
+      7007,
+      7008,
+      7009,
+      7010,
+      7011,
+      7012,
+      7013,
+      7014,
+      7015,
+      7016,
+      7017
+    ],
+    "identifications": [
+      712,
+      713
+    ]
+  },
+  "prior_records": [
+    {
+      "id": 775,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 1061,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 1063,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 1065,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 1066,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 1067,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 5180,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 1057,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 1941,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 6551,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 1807,
+      "body": true,
+      "meta": true,
+      "status": true
+    },
+    {
+      "id": 2743,
+      "body": true,
+      "meta": true,
+      "status": true
+    }
+  ],
+  "scientific_followup": "GRIN 15714 direct and POWO Jan ex Guss. synonym E. triquetrum subsp. triquetrum; Alkofahi DOI confirmed by bibliographic sources, original not acquired; Kasabri pp.245–254 reproduced full text, voucher deposited University Jordan, negative glucose diffusion result retained; Elsbaey four authors verified, voucher reported by indexed ACS original; no new determination of material. No antidote claim. All unresolved prior reserves retained, including protologue, Hareuveni, Feliks original edition, local Italian status and formal IUCN, Afifi and Alkofahi full texts, Elsbaey full text. No extra sources, no additional identifications.",
+  "counts": {
+    "approved": 7,
+    "published_botanical": 7,
+    "published_medicine": 6,
+    "new_sources": 60,
+    "new_bibliographical_relations": 101,
+    "new_identifications": 15,
+    "contextual_pending": 22,
+    "images": 0
+  },
+  "next": "Gladiolus italicus proposal"
+}
