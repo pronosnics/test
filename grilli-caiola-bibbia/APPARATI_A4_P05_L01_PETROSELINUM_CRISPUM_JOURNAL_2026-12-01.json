@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L01",
+  "row": 67,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Petroselinum crispum subsp. crispum",
+  "destination": {
+    "id": 8776,
+    "modified_gmt": "2026-12-01 18:06:01",
+    "section": "Etnobotanica regionale: specie di confronto, non attestazioni bibliche",
+    "coverage": "Paronychia present, Petroselinum absent. No autonomous record; #1358 Conium maculatum already warns against confusion with parsley, no need to change #1358."
+  },
+  "taxonomy": {
+    "historical": "Petroselinum sativum Hoffm., Gen. Pl. Umbell.:177 (1814), IPNI 845876-1",
+    "accepted": "Petroselinum crispum subsp. crispum, IPNI 77230977-1",
+    "family": "Apiaceae",
+    "range": "POWO native Greece and NW Balkan Peninsula; do not infer native Palestine from cultivation/ethnobotany; Sinai listed introduced",
+    "verification": "direct POWO HTML, protologues not collated"
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Petroselinum sativum Hoffm.",
+      "url": "https://powo.science.kew.org/taxon/845876-1",
+      "verification": "direct synonym record"
+    },
+    {
+      "title": "Kew POWO — Petroselinum crispum subsp. crispum",
+      "url": "https://powo.science.kew.org/taxon/77230977-1",
+      "verification": "direct accepted record and native range"
+    },
+    {
+      "title": "Maternal Reproductive Toxicity of Some Essential Oils and Their Constituents",
+      "authors": "Noura S. Dosoky; William N. Setzer",
+      "year": 2021,
+      "journal": "International Journal of Molecular Sciences 22(5):2380",
+      "doi": "10.3390/ijms22052380",
+      "url": "https://www.mdpi.com/1422-0067/22/5/2380",
+      "verification": "publisher HTML section 6, table 1; review of historical and experimental toxicology; primary historical case sources not collated, no dose inference"
+    },
+    {
+      "title": "TGA — Proposed changes to the Permissible Ingredients Determination: Low-negligible risk changes 2024-25 (outcome)",
+      "authors": "Therapeutic Goods Administration",
+      "year": 2024,
+      "url": "https://consultations.tga.gov.au/medicines-regulation-division/copy-of-low-neg-risk-2024-2025/",
+      "verification": "direct HTML final decisions updated 2 Dec 2024, pregnancy warnings on medicinal parsley products with exceptions for very low concentrations; implementation 1 March 2025; no claim about current consolidated regulation, no threshold advice, food distinct"
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "locator": "p.84",
+      "note": "prior P03 contextual record, original facsimile not newly collated"
+    },
+    {
+      "id": 9899,
+      "locator": "table 1 p223",
+      "note": "author-uploaded HTML full-text transcription, 28 informants, voucher 6506, urination intermittence and prostate disorders; do not infer exact subcounts from scrambled columns; no clinical effect"
+    }
+  ],
+  "internal_crosslink": {
+    "id": 1358,
+    "note": "Existing Conium maculatum botanical monograph directly read: warns resemblance to edible Apiaceae, no tasting. Not a source record or new identification; no update to #1358."
+  },
+  "proposed": {
+    "html": "<h3><em>Petroselinum crispum</em> subsp. <em>crispum</em> — prezzemolo</h3><p>Il nome storico <em>Petroselinum sativum</em> Hoffm. (1814) è trattato da Kew POWO come sinonimo di <em>P. crispum</em> subsp. <em>crispum</em>, originaria della penisola balcanica secondo la stessa fonte. Grilli Caiola et al. (2013, p.84) e Ali-Shtayeh et al. (2000, tabella 1, voucher 6506) documentano tradizioni regionali; 28 informatori citano il prezzemolo, tra gli usi riportati disturbi della minzione e prostatici. Non costituiscono prove cliniche.</p><p><strong>Sicurezza.</strong> L'impiego alimentare ordinario non è equivalente a quello degli oli essenziali o preparati concentrati. La revisione di Dosoky e Setzer (2021, §6) documenta rischi di tossicità riproduttiva associati all'apiolo; nel 2024 la TGA australiana ha annunciato specifiche avvertenze per medicinali contenenti prezzemolo, con eccezioni per prodotti a concentrazione molto bassa. Evitare oli essenziali e preparati concentrati per automedicazione, particolarmente in gravidanza. Non raccogliere Apiaceae selvatiche non identificate: il prezzemolo può essere confuso con la cicuta maggiore, pianta gravemente velenosa. Nessuna attestazione biblica specifica emerge da queste fonti.</p>",
+    "counts": {
+      "new_sources": 4,
+      "reuse": 2,
+      "inline_bibliographic_links": 6,
+      "internal_crosslinks": 1,
+      "hub_update": 1,
+      "structured_relations": 0,
+      "new_monographs": 0,
+      "new_images": 0
+    }
+  },
+  "dedup": "Atlas search Petroselinum, both IPNI, review DOI and title zero; TGA only unrelated #9002. SQL metadata verification prewrite still needed.",
+  "reserves": "All preceding maintained; Grilli Caiola p84 and protologues not collated, table original facsimile and voucher not physically examined; review primary historical sources not collated; TGA final outcome HTML not current consolidated legal text. No WP writes Petroselinum before approval.",
+  "progress": {
+    "applied": 5,
+    "pending": 17
+  },
+  "next": "specific approval, backup/SQL prewrite, apply/readback; then Salvia fruticosa last L01. A3 closed A5–A8 not started."
+}
