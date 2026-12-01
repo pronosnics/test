@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L03",
+  "original_matrix_lot": "L10",
+  "row": 107,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Thymbra spicata L.",
+  "destination": {
+    "id": 2140,
+    "modified_gmt": "2026-12-01 20:03:41"
+  },
+  "taxonomy": {
+    "accepted": "Thymbra spicata L., Sp. Pl. 569 (1753)",
+    "family": "Lamiaceae",
+    "range": "Greece to W Iran including Palestine",
+    "subspecies": [
+      "spicata",
+      "intricata (P.H.Davis) R.Morales"
+    ],
+    "historical_attribution": "Pall. ex M. Bieb. in matrix; origin unresolved; POWO accepted authority L.",
+    "verification": "POWO HTML direct; original protologue not collated"
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Thymbra spicata L.",
+      "url": "https://powo.science.kew.org/taxon/460827-1",
+      "verification": "direct"
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "existing_relation": 5389
+    },
+    {
+      "id": 7151,
+      "existing_relation": 5390
+    },
+    {
+      "id": 7154,
+      "existing_relation": 5393
+    },
+    {
+      "id": 9967,
+      "existing_relation": 7183,
+      "verification": "ResearchGate abstract direct, EPA HERO metadata direct, publisher 403; both species explicitly covered by existing relation"
+    },
+    {
+      "id": 9959,
+      "existing_relations": [
+        7180,
+        7184
+      ],
+      "new_locator": true,
+      "verification": "PDF tables 1 p4, 2 p9, 4 p12 visually collated; voucher MNV191 leaves Nahr Ibrahim June 2012, thymol 0.4%, carvacrol 64.0%. Distinct from MNV191a/MNV173a."
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Le aromatiche chiamate zaʿtar: <em>Thymbra spicata</em></h2><p>Grilli Caiola et al. (2013, p. 99) menzionano <em>Thymbra spicata</em> fra le aromatiche chiamate localmente zaʿtar. Kew POWO accetta <em>Thymbra spicata</em> L. (Species Plantarum, p. 569, 1753), suffrutice delle Lamiaceae nativo dalla Grecia all'Iran occidentale, compresa la Palestina, con due sottospecie riconosciute. È distinta da <em>Thymbra capitata</em> e <em>Satureja thymbra</em>. Khoury et al. (2016, pp. 4, 9, 12, tabelle 1, 2 e 4) documentano i nomi zaʿtar khlat, zaʿtar bou khlayt e zaʿtar; le foglie del campione MNV191, raccolto a Nahr Ibrahim nel giugno 2012, hanno fornito un olio essenziale con carvacrolo al 64,0% e timolo allo 0,4% della composizione relativa. Questi dati riguardano il materiale analizzato e non tutte le popolazioni. Fleisher e Fleisher (2005, abstract) riferiscono per entrambe le specie <em>S. thymbra</em> e <em>T. spicata</em> profili aromatici variabili, con chemiotipi contenenti timolo o carvacrolo. La polisemia dei nomi vernacolari e le affinità fitochimiche non dimostrano l'identità dell'ezov biblico. La documentazione etnomedicinale moderna e i saggi in vitro non costituiscono indicazioni terapeutiche cliniche.</p>",
+    "counts": {
+      "new_sources": 1,
+      "reuse": 5,
+      "new_structured_relations": 2,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Thymbra spicata",
+        "object": 2140,
+        "locator": "Taxon 460827-1"
+      },
+      {
+        "source": 9959,
+        "object": 2140,
+        "locator": "Pp. 4, 9, 12; tabelle 1–2, 4; voucher MNV191",
+        "note": "Distinct claim and sample from 7180/7184"
+      }
+    ]
+  },
+  "dedup": "Native search IPNI empty, taxon name only returns #9967; repeat prewrite. Existing #9967 relation covers both taxa, no duplicate.",
+  "progress": {
+    "applied": 13,
+    "pending": 9
+  },
+  "reserves": "All preceding maintained, Grilli p99 facsimile/protologue/physical vouchers not collated, historical attribution origin unresolved, Fleisher 2005 full text inaccessible; WPVibe daily limit previously documented, fresh backup check unavailable, restore untested. No WP writes for this species before approval.",
+  "next": "specific approval, prewrite, apply/readback; reconcile 3 thematic integrations L03 and matrix lots L09/L10, then identify next residual item."
+}
