@@ -42,3 +42,7 @@ Non sommare conteggi sovrapposti di monografie, fonti e relazioni di fasi divers
 
 ## Prossimo passaggio
 Dopo approvazione del presente verbale, A.3 operativamente/editorialmente chiuso con riserve. A.4 (tabella 6, p.182/PDF184, 113 voci di approfondimento) è il prossimo apparato della roadmap; non avviato qui, non sommare automaticamente alle 110 voci illustrate o creare 113 schede. A.5–A.8 ancora distinti. Non dichiarare completato l'intero Atlante o tutto il volume sulla base di R10.
+
+
+## Approvazione definitiva — 1 dicembre 2026
+L'utente approva il verbale («approvo vai») e autorizza A.4. A.3 definitivamente chiuso sul piano operativo/editoriale con tutte le riserve ancora aperte e il rinvio iconografico documentato. Non riaprire R01–R10 senza nuove evidenze sostanziali.
