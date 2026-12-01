@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P05-L01",
   "row": 67,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_wordpress",
   "taxon": "Petroselinum crispum subsp. crispum",
   "destination": {
     "id": 8776,
@@ -80,5 +80,59 @@
     "applied": 5,
     "pending": 17
   },
-  "next": "specific approval, backup/SQL prewrite, apply/readback; then Salvia fruticosa last L01. A3 closed A5–A8 not started."
+  "next": "specific approval, backup/SQL prewrite, apply/readback; then Salvia fruticosa last L01. A3 closed A5–A8 not started.",
+  "closure": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L01",
+    "row": 67,
+    "status": "applied_verified_wordpress",
+    "approval": "explicit",
+    "record": {
+      "id": 8776,
+      "modified_gmt": "2026-12-01 18:43:53"
+    },
+    "sources": [
+      9918,
+      9920,
+      9922,
+      9924
+    ],
+    "reuse": [
+      775,
+      9899
+    ],
+    "inline_links": 6,
+    "internal_crosslinks": [
+      1358
+    ],
+    "atlas_relations": 0,
+    "prewrite": {
+      "commit": "dde28377f3a48314804a59f32ae41bf1f906e17e",
+      "blob": "9d8f4d967eac702ed996fd51e8188af303b05082",
+      "sql_duplicates": 0,
+      "backup": "ed0018288f42 six components; restore not tested"
+    },
+    "checks": {
+      "exact_content": true,
+      "original_preserved": true,
+      "all_other_fields_unchanged": true,
+      "published": true,
+      "featured_media": 8793,
+      "new_sources_publish": true,
+      "http_anonymous": false
+    },
+    "verification": "POWO synonym and accepted record; Ali-Shtayeh table transcription voucher 6506, 28 informants, urinary/prostate uses. Dosoky and Setzer review publisher; TGA historical decision 2024, further changes March 2026 confirmed official notice, June 2026 legislation indexed, current consolidated text not fully collated. No extra record. Conium #1358 crosslink only.",
+    "reserves": "All preceding maintained, protologues, original facsimiles and physical vouchers not collated, primary historical reproductive toxicity sources not independently collated, current consolidated Australian rules not fully checked. Backup physical integrity/restore untested. No new images/monographs/identifications, no anonymous HTTP verification.",
+    "counts": {
+      "applied": 6,
+      "pending": 16,
+      "new_sources": 19,
+      "structured_relations": 5,
+      "inline_links": 25,
+      "internal_crosslinks": 1,
+      "unique_updated_records": 3
+    },
+    "next": "Salvia fruticosa row 86",
+    "closure_commit": "e2aa7ebc323c0b040f36f4ad6fe6ee4a73fba4a6"
+  }
 }
