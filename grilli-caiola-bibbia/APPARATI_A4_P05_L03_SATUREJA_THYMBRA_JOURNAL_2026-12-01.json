@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-01",
+  "phase": "A4-P05-L03",
+  "original_matrix_lot": "L09",
+  "row": 90,
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Satureja thymbra L.",
+  "destination": {
+    "id": 2140,
+    "modified_gmt": "2026-12-01 19:58:42"
+  },
+  "taxonomy": {
+    "accepted": "Satureja thymbra L., Sp. Pl. 567 (1753)",
+    "family": "Lamiaceae",
+    "range": "S Sardinia to E Mediterranean",
+    "source": "https://powo.science.kew.org/taxon/457833-1",
+    "verification": "POWO HTML opened; protologue not collated"
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Satureja thymbra L.",
+      "url": "https://powo.science.kew.org/taxon/457833-1"
+    },
+    {
+      "title": "Extract Analyses of Satureja thymbra L. and Thymbra spicata L. Aromatic Plants of the Holy Land and the Sinai. Part XVII",
+      "authors": "Zhenia Fleisher; Alexander Fleisher",
+      "year": 2005,
+      "journal": "Journal of Essential Oil Research 17(1):32–35",
+      "doi": "10.1080/10412905.2005.9698822",
+      "verification": "Publisher abstract indexed, EPA HERO metadata corroboration; direct full HTML 403, full text not collated."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "existing_relation": 5389
+    },
+    {
+      "id": 7151,
+      "existing_relation": 5390
+    },
+    {
+      "id": 7154,
+      "existing_relation": 5393
+    },
+    {
+      "id": 9959,
+      "existing_relation": 7180,
+      "new_locator": true,
+      "verification": "Publisher HTML tables 1–2,4, §3.1; voucher MNV173a flowering tops; thymol 44.5%, carvacrol 5.3%; qualified names; not clinical evidence."
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Le aromatiche chiamate zaʿtar: <em>Satureja thymbra</em></h2><p>Grilli Caiola et al. (2013, p. 99) menzionano <em>Satureja thymbra</em> L. fra le aromatiche chiamate localmente zaʿtar. Kew POWO la riconosce come specie distinta, un suffrutice delle Lamiaceae nativo dalla Sardegna meridionale al Mediterraneo orientale. Khoury et al. (2016, tabelle 1–2 e 4, §3.1) documentano le denominazioni vernacolari zaʿtar, zaʿtar rumi e zaʿtar franji, fra le altre, e il campione di sommità fiorite MNV173a, distinto da MNV191a di <em>Thymbra capitata</em>. Nell'olio essenziale di questo campione il timolo rappresentava il 44,5% e il carvacrolo il 5,3% della composizione relativa. Fleisher e Fleisher (2005, abstract, pp. 32–35) documentano variabilità dei profili a timolo e carvacrolo in <em>S. thymbra</em> e <em>T. spicata</em>. La somiglianza aromatica e la condivisione di nomi popolari non provano la loro identità botanica né l'identificazione con l'ezov biblico. Le testimonianze etnomedicinali e i saggi in vitro non costituiscono prove di efficacia clinica; gli oli essenziali concentrati non sono equivalenti agli impieghi alimentari tradizionali.</p>",
+    "counts": {
+      "new_sources": 2,
+      "reuse": 4,
+      "new_structured_relations": 3,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Satureja thymbra",
+        "object": 2140,
+        "locator": "Taxon 457833-1"
+      },
+      {
+        "source": "Fleisher & Fleisher 2005",
+        "object": 2140,
+        "locator": "Abstract; pp. 32–35"
+      },
+      {
+        "source": 9959,
+        "object": 2140,
+        "locator": "Tabelle 1–2, 4; §3.1; voucher MNV173a",
+        "note": "Different claim and specimen than relation 7180; no duplicate source."
+      }
+    ]
+  },
+  "dedup": "Native title/taxon/DOI-suffix searches empty for two proposed new records; #9959 already published. Repeat prewrite.",
+  "progress": {
+    "applied": 12,
+    "pending": 10
+  },
+  "reserves": "All preceding maintained, Grilli p99 facsimile/protologue/voucher physical not collated; Fleisher 2005 full text inaccessible direct; WPVibe limit remains; latest documented backup ed0018288f42, restore not tested. No new WP writes for this species.",
+  "next": "specific approval, prewrite, apply/readback; then Thymbra spicata after plan reconciliation."
+}
