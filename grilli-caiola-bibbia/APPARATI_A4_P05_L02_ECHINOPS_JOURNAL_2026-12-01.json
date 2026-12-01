@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "phase": "A4-P05-L02",
   "row": 34,
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_local",
   "taxon": "Echinops L. (genus)",
   "destination": {
     "id": 6551,
@@ -74,5 +74,135 @@
     "applied": 8,
     "pending": 14
   },
-  "next": "specific approval, prewrite check, apply/readback; then Foeniculum vulgare. A3 closed A5–A8 not started."
+  "next": "specific approval, prewrite check, apply/readback; then Foeniculum vulgare. A3 closed A5–A8 not started.",
+  "closure": {
+    "date": "2026-12-01",
+    "phase": "A4-P05-L02",
+    "row": 34,
+    "status": "applied_verified_local",
+    "approval": "explicit",
+    "record": {
+      "id": 6551,
+      "modified_gmt": "2026-12-01 19:19:21"
+    },
+    "sources": [
+      9941,
+      9943
+    ],
+    "source_readback": [
+      {
+        "id": 9941,
+        "status": "publish",
+        "meta": {
+          "pdb_authors": "Royal Botanic Gardens, Kew",
+          "pdb_title_full": "Kew POWO — Echinops L.",
+          "pdb_year": "2026",
+          "pdb_source_type": "database",
+          "pdb_publisher": "Plants of the World Online",
+          "pdb_edition": "",
+          "pdb_isbn": "",
+          "pdb_doi": "",
+          "pdb_url": "https://powo.science.kew.org/taxon/8731-1",
+          "pdb_rights": "",
+          "pdb_editorial_notes": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      {
+        "id": 9943,
+        "status": "publish",
+        "meta": {
+          "pdb_authors": "Royal Botanic Gardens, Kew",
+          "pdb_title_full": "Kew POWO — Echinops viscosus DC., sinonimia",
+          "pdb_year": "2026",
+          "pdb_source_type": "database",
+          "pdb_publisher": "Plants of the World Online",
+          "pdb_edition": "",
+          "pdb_isbn": "",
+          "pdb_doi": "",
+          "pdb_url": "https://powo.science.kew.org/taxon/202726-1",
+          "pdb_rights": "",
+          "pdb_editorial_notes": "",
+          "pdb_editorial_status": "revisionata"
+        }
+      }
+    ],
+    "reuse": [
+      775,
+      1554
+    ],
+    "relations": [
+      7170,
+      7171,
+      7172
+    ],
+    "relation_readback": [
+      {
+        "id": "7170",
+        "source_id": "9941",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 8731-1",
+        "claim_summary": "Genere accettato delle Asteraceae; presenza nativa in Palestina e Sinai, non identificazione a livello di specie.",
+        "checked_at": "2026-12-01 20:19:33"
+      },
+      {
+        "id": "7171",
+        "source_id": "9943",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Taxon 202726-1; accettato 77180191-1",
+        "claim_summary": "Sinonimia moderna del nome Echinops viscosus DC. usato da Zohary.",
+        "checked_at": "2026-12-01 20:19:35"
+      },
+      {
+        "id": "7172",
+        "source_id": "1554",
+        "object_type": "pdb_plant",
+        "object_id": "6551",
+        "page_start": "",
+        "page_end": "",
+        "locator": "p. 158, Syrian/Holy/Globe Thistle (PDF p. 159)",
+        "claim_summary": "Candidatura controversa per barqannim, distinta dal contesto delle erbe amare pasquali.",
+        "checked_at": "2026-12-01 20:19:37"
+      }
+    ],
+    "prewrite": {
+      "commit": "a317ad493b9cc267e57c549111c27eb335f7ca6f",
+      "blob": "998036de7a760c73078eb906078b72152339e45b",
+      "backup": "ed0018288f42 last checked same day; fresh check WPVibe blocked",
+      "dedup": "native search no dedicated source; DOI scan 878 before/after, five unrelated pre-existing groups; SQL unavailable"
+    },
+    "checks": {
+      "exact_append": true,
+      "original_preserved": true,
+      "metadata_unchanged": true,
+      "published": true,
+      "plate": 6571,
+      "relations_total": 24,
+      "local_audit_no_notes": true,
+      "http_anonymous": false,
+      "source1554_distinct_locators": [
+        "p100",
+        "p158"
+      ]
+    },
+    "verification": "POWO genus and synonym and accepted subspecies direct HTML; Zohary p158 indexed text read, screenshot failed due 29646287 bytes; genus-level Grilli p72 distinct from barqannim species hypothesis. #775 existing locator not duplicated.",
+    "reserves": "All preceding maintained, Grilli Caiola p72 and Zohary facsimile not visually collated, protologues and specimens not collated, WPVibe fresh SQL/backup blocked; physical backup/restore untested. No new monograph/identification/image.",
+    "counts": {
+      "applied": 9,
+      "pending": 13,
+      "new_sources": 27,
+      "structured_relations": 12,
+      "inline_links": 30,
+      "internal_crosslinks": 1,
+      "distinct_updated_records": 4
+    },
+    "next": "Foeniculum vulgare row 38",
+    "closure_commit": "4485a148ba35b65f2df854240f3323f0ba92d568"
+  }
 }
