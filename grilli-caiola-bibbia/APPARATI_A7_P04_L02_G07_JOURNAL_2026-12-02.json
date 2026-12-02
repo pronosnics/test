@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G07",
   "date": "2026-12-02",
-  "status": "scientific_proposal_final_pending_approval",
+  "status": "applied_verified_local_report_pending_approval",
   "user_instruction": "Ok procedi: completamento della verifica e della proposta definitiva; nessuna pubblicazione G07.",
   "proposal": {
     "path": "APPARATI_A7_P04_L02_G07_PROPOSTA_2026-12-02.json",
@@ -67,7 +67,8 @@
     "No critical apparatus, no physical backup verification or restore, no HTTP renderer check in proposal phase, no exhaustive semantic duplicate guarantee.",
     "myrtos and βάλανος remain separate candidates, no automatic consolidation.",
     "G07 direct source-entry access δρῦς remains reserved; relevant sense verified on linked Scaife page.",
-    "Gen 12:6 candidate quote creation requires separate approval; not authorized or created."
+    "Gen 12:6 candidate quote creation requires separate approval; not authorized or created.",
+    "All three LSJ standalone pages inaccessible at recheck; indexed senses confirmed and δρῦς linked passage directly read; local renderer only; checkpoint recovered without repeated writes."
   ],
   "constraints": {
     "wordpress_writes": 0,
@@ -77,5 +78,41 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Approvazione esplicita della proposta G07; poi ricontrollo versioni e duplicati, pubblicazione controllata, rilettura e renderer. Genesi 12:6 separato."
+  "next": "Complete G08 residual preflight and final proposal; no WordPress writes until approved.",
+  "formal_approval": "User approved G06 report and G07 final proposal",
+  "application": {
+    "commit": "6c46b91a5ea6f11d5bf5c76b498ad06bdef5a33e",
+    "blob": "7571f38723b61de8f6eda0d1bbd2438862bf4d20",
+    "verified": true,
+    "ids": [
+      10405,
+      10406,
+      10407,
+      10408,
+      10409,
+      10410,
+      10411,
+      10412,
+      10413
+    ],
+    "relations": [
+      7467,
+      7468,
+      7469,
+      7470,
+      7471,
+      7472,
+      7473,
+      7474,
+      7475
+    ],
+    "renderer": "local 9/9; HTTP not verified",
+    "source775_unchanged": true
+  },
+  "next_proposal": {
+    "path": "APPARATI_A7_P04_L02_G08_PROPOSTA_2026-12-02.json",
+    "commit": "c252181e0f49fa8689a97ac75220f3e5264188a4",
+    "blob": "9b4e05bd2a341ac7b029b4395d0540cc37fb62b0",
+    "verified": true
+  }
 }
