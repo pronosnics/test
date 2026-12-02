@@ -3,7 +3,7 @@
   "phase": "A4-P05-L05",
   "row": 54,
   "original_matrix_lot": "L06",
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_local",
   "taxon": "Nelumbo nucifera Gaertn.",
   "historical_name": "Nelumbo nucifera L.",
   "destination": {
@@ -80,9 +80,194 @@
   },
   "dedup": "Native source searches Nelumbo nucifera, Nelumbo, 605422-1, 0198333 and article title empty; #2137 existing reused; recheck prewrite.",
   "progress": {
-    "applied": 19,
-    "pending": 3
+    "applied": 20,
+    "pending": 2,
+    "new_sources": 51,
+    "structured_relations": 44,
+    "inline_links": 30,
+    "internal_crosslinks": 3,
+    "distinct_updated_records": 10
   },
   "reserves": "All preceding maintained; Grilli p144 facsimile, protologue, Pommerening facsimile not visually collated (HTML original text consulted); de Vartavan/Asensi Amoros 1997 p180 and primary archaeological reports not checked, no specimen redetermination. No absolute date of introduction. UpdraftPlus history checked 02/12, physical files/checksum recomputation/restore not tested. No WP writes before approval.",
-  "next": "specific approval, prewrite, apply/readback; then Platanus occidentalis"
+  "next": "A4-P05-L05 Platanus occidentalis",
+  "applied": {
+    "date": "2026-12-02",
+    "phase": "A4-P05-L05",
+    "row": 54,
+    "taxon": "Nelumbo nucifera Gaertn.",
+    "status": "applied_verified_local",
+    "record": {
+      "id": 2134,
+      "modified_gmt": "2026-12-02 07:24:39",
+      "plate": "2135",
+      "relations_before": 8,
+      "relations_after": 11
+    },
+    "sources": [
+      10000,
+      10002
+    ],
+    "reuse": [
+      775,
+      2137
+    ],
+    "completed_source": {
+      "id": 2137,
+      "meta": {
+        "pdb_authors": "Tanja Pommerening; Elena Marinova; Stan Hendrickx",
+        "pdb_title_full": "The Early Dynastic origin of the water-lily motif",
+        "pdb_year": "2010",
+        "pdb_source_type": "article",
+        "pdb_publisher": "Chronique d’Égypte 85 (169–170):14–40",
+        "pdb_doi": "10.1484/J.CDE.1.102018",
+        "pdb_url": "https://doi.org/10.1484/J.CDE.1.102018",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_unchanged": true
+    },
+    "relations": [
+      7202,
+      7203,
+      7204
+    ],
+    "snapshot": "537f39b74dba59bbf60ea8c391b8185489b8ca7e",
+    "checks": {
+      "old_html_preserved": true,
+      "exact_append": true,
+      "meta_unchanged": true,
+      "published": true,
+      "sources_publish": true,
+      "old_relations_preserved": true,
+      "new_relations": true,
+      "count": true,
+      "doi_groups_unchanged": true,
+      "source_body_unchanged": true,
+      "source_metadata": true,
+      "source_other_metadata": true
+    },
+    "doi_scan": {
+      "before": 885,
+      "after": 887,
+      "groups": 5
+    },
+    "audit": {
+      "success": true,
+      "data": {
+        "mode": "local",
+        "items": [
+          {
+            "id": 2134,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 2135,
+              "plate_id": 2135,
+              "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/tavola-botanica_nymphaea-lotus-atl-0148.webp",
+              "featured_alt": "Nymphaea lotus L.: tavola botanica originale con fiore bianco, foglie galleggianti dentate, bocciolo, rizoma, frutto e semi."
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 4,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 2137,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 10000,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 10002,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 775,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          }
+        ],
+        "count": 5,
+        "public_http_verified": false
+      }
+    },
+    "backup": {
+      "id": "ed0018288f42",
+      "history_checked": true,
+      "history": "**WP-CLI:** `wp option get`\n**Tier:** read | **Exit code:** 0\n\n```json\n{\n  \"1796120347\": {\n    \"plugins\": [\n      \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-plugins.zip\"\n    ],\n    \"plugins-size\": 25519183,\n    \"themes\": [\n      \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-themes.zip\"\n    ],\n    \"themes-size\": 7282049,\n    \"uploads\": [\n      \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-uploads.zip\"\n    ],\n    \"uploads-size\": 277269651,\n    \"mu-plugins\": [\n      \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-mu-plugins.zip\"\n    ],\n    \"mu-plugins-size\": 2324,\n    \"others\": [\n      \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-others.zip\"\n    ],\n    \"others-size\": 2010252,\n    \"db\": \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-db.gz\",\n    \"db-size\": 15854121,\n    \"checksums\": {\n      \"sha1\": {\n        \"plugins0\": \"3317216b51215b77ec062115d17fc19327d9b596\",\n        \"themes0\": \"01305a6795bfc1daeddddb526b61610875ef433c\",\n        \"uploads0\": \"175b05a9dc61ff299524d5aa4121b7a459d4232f\",\n        \"mu-plugins0\": \"59a7268e9a9c880660f873956b5fd681aed4126f\",\n        \"others0\": \"86be989fd89667ff45b59efff49d32f72f2dcca5\",\n        \"db0\": \"4300b3bbc7c0210eed7de30aabaeb37e1b25772f\"\n      },\n      \"sha256\": {\n        \"plugins0\": \"24492808404ae0d440d2ad836b102e8754228cf4b505c9e83c8569a578068f5c\",\n        \"themes0\": \"afc281462e7d43859cd064b2d00dafaa7de457747093c7076812ac743e5305d0\",\n        \"uploads0\": \"5579e1b9d968fab22a7ea17297a1b7df979f6ea058c3c07062e385982fc1ba32\",\n        \"mu-plugins0\": \"b63af2a6ba5a3ddd04b50c97ac9249e2d261fcb150dfd1d9825b1e53456a1b40\",\n        \"others0\": \"5251210c207c729adaa49d46401e82ffa105ab9f739cdb744fac636ff057c347\",\n        \"db0\": \"406f8d8f662d701a655d36f87fcc8f3d66890958aac3edd46da75c021730bca4\"\n      }\n    },\n    \"nonce\": \"ed0018288f42\",\n    \"service\": [],\n    \"service_instance_ids\": [],\n    \"always_keep\": false,\n    \"files_enumerated_at\": {\n      \"plugins\": 1796120347,\n      \"themes\": 1796120352,\n      \"uploads\": 1796120354,\n      \"mu-plugins\": 1796120361,\n      \"others\": 1796120361\n    },\n    \"created_by_version\": \"1.26.16\",\n    \"last_saved_by_version\": \"1.26.16\",\n    \"is_multisite\": false\n  }\n}\n```",
+      "physical_files_checked": false,
+      "restore_tested": false
+    },
+    "source_verification": "POWO, PLOS original HTML, Pommerening original text via Academia pp14 and 28 n89 verified 02/12; Wellcome and BnF catalog confirm Codex 1997; p180 not available. No facsimile collated.",
+    "reserves": "All preceding maintained; Grilli p144 facsimile, protologue, Pommerening facsimile not visually collated (HTML original text consulted); de Vartavan/Asensi Amoros 1997 p180 and primary archaeological reports not checked, no specimen redetermination. No absolute date of introduction. UpdraftPlus history checked 02/12, physical files/checksum recomputation/restore not tested. Applied after explicit approval; renderer local, not anonymous HTTP.",
+    "counts": {
+      "applied": 20,
+      "pending": 2,
+      "new_sources": 51,
+      "structured_relations": 44,
+      "inline_links": 30,
+      "internal_crosslinks": 3,
+      "distinct_updated_records": 10
+    },
+    "next": "A4-P05-L05 Platanus occidentalis"
+  }
 }
