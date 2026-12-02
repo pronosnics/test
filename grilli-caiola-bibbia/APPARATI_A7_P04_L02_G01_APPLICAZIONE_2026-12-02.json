@@ -1,0 +1,234 @@
+{
+  "phase": "A7-P04-L02-G01",
+  "date": "2026-12-02",
+  "status": "applied_verified_pending_report_approval",
+  "approval": "User explicitly approved G01 three new lemmas, five sources, three reused sources and nine bibliographic links.",
+  "proposal_blob": "87287bffde9f0b83587b10d3d16e38090f9e5b71",
+  "backup": {
+    "success": true,
+    "data": {
+      "status": "recent_success_database_reported",
+      "updraft_runtime_detected": true,
+      "backup_started_utc": "2026-12-02T08:56:19+00:00",
+      "backup_started_site": "2026-12-02T09:56:19+01:00",
+      "age_seconds": 15561,
+      "max_age_hours": 24,
+      "last_success_flag": true,
+      "history_record_present": true,
+      "job_identity_matches": true,
+      "manifest_consistent": true,
+      "history_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "last_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "all_standard_components_reported": true,
+      "recorded_messages_count": 0,
+      "physical_files_verified": false,
+      "restore_tested": false,
+      "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+    }
+  },
+  "checkpoint_blobs": {
+    "APPARATI_A7_P04_L02_G01_PREFLIGHT_FONTI_2026-12-02.json": "3d0a84b9b4f0cfa4079365a5d287c97a8cd29c28",
+    "APPARATI_A7_P04_L02_G01_PREFLIGHT_2026-12-02.json": "2c844491e5d6c69df0457cf205b7ebd9331c8fe8",
+    "APPARATI_A7_P04_L02_G01_VERIFICA_BOZZE_2026-12-02.json": "e3563b02740ba608236af850736d5afc11f58097",
+    "APPARATI_A7_P04_L02_G01_PUBBLICAZIONE_FONTI1_2026-12-02.json": "8b81b5d1332d0591f9ecc0a03bdbcafc89cca924",
+    "APPARATI_A7_P04_L02_G01_PUBBLICAZIONE_RESTO_2026-12-02.json": "4d5b21e9dc6ef702dd0fa8e670d61ec8eacb712d",
+    "APPARATI_A7_P04_L02_G01_RILETTURA_2026-12-02.json": "8169f50b823950b64ccfb342e40292abe2c58205",
+    "APPARATI_A7_P04_L02_G01_VERIFICA_RELAZIONI_RENDERER_2026-12-02.json": "ed01a385633bf2b6ce2e207ef7c70b9dddaccb4b"
+  },
+  "checks": {
+    "preflight": true,
+    "source_scan": true,
+    "bozze": true,
+    "publication": true,
+    "readback": true,
+    "links": true,
+    "renderer": true
+  },
+  "records": [
+    {
+      "key": "thayer-g4808-syke",
+      "id": 10303,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/thayer-g4808-syke/",
+      "modified_gmt": "2026-12-02 13:17:59"
+    },
+    {
+      "key": "thayer-g1636-elaia",
+      "id": 10304,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/thayer-g1636-elaia/",
+      "modified_gmt": "2026-12-02 13:18:00"
+    },
+    {
+      "key": "greco-romani-11-17-elaia",
+      "id": 10305,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/greco-romani-11-17-elaia/",
+      "modified_gmt": "2026-12-02 13:18:03"
+    },
+    {
+      "key": "bdb-h1063-bikkurah",
+      "id": 10306,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/bdb-h1063-bikkurah/",
+      "modified_gmt": "2026-12-02 13:18:05"
+    },
+    {
+      "key": "settanta-swete-isaia-28-4",
+      "id": 10307,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-isaia-28-4/",
+      "modified_gmt": "2026-12-02 13:18:17"
+    },
+    {
+      "key": "G4808",
+      "id": 10308,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/syke-g4808/",
+      "modified_gmt": "2026-12-02 13:18:19"
+    },
+    {
+      "key": "G1636",
+      "id": 10309,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/elaia-g1636/",
+      "modified_gmt": "2026-12-02 13:18:21"
+    },
+    {
+      "key": "H1063",
+      "id": 10310,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/bikkurah-h1063/",
+      "modified_gmt": "2026-12-02 13:18:23"
+    }
+  ],
+  "relations": [
+    {
+      "id": "7412",
+      "source_id": "10303",
+      "object_type": "pdb_term",
+      "object_id": "10308",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Thayer, voce G4808 συκῆ",
+      "claim_summary": "Albero di fico; distinto da σῦκον",
+      "checked_at": "2026-12-02 14:19:00"
+    },
+    {
+      "id": "7413",
+      "source_id": "10229",
+      "object_type": "pdb_term",
+      "object_id": "10308",
+      "page_start": "",
+      "page_end": "",
+      "locator": "1Mac 14:12, συκῆν",
+      "claim_summary": "Attestazione greca dell'albero nel passo",
+      "checked_at": "2026-12-02 14:19:02"
+    },
+    {
+      "id": "7414",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10308",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.191, Ficus carica",
+      "claim_summary": "Concordanza storica delle denominazioni, non prova tassonomica",
+      "checked_at": "2026-12-02 14:19:04"
+    },
+    {
+      "id": "7415",
+      "source_id": "10304",
+      "object_type": "pdb_term",
+      "object_id": "10309",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Thayer, voce G1636 ἐλαία",
+      "claim_summary": "Distinzione albero/frutto",
+      "checked_at": "2026-12-02 14:19:06"
+    },
+    {
+      "id": "7416",
+      "source_id": "10305",
+      "object_type": "pdb_term",
+      "object_id": "10309",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Rm 11:17, ἐλαίας; Nestle 1904 / Scrivener 1894",
+      "claim_summary": "Attestazione genitivo singolare nel passo",
+      "checked_at": "2026-12-02 14:19:08"
+    },
+    {
+      "id": "7417",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10309",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.192, Olea europaea",
+      "claim_summary": "Concordanza storica delle denominazioni",
+      "checked_at": "2026-12-02 14:19:23"
+    },
+    {
+      "id": "7418",
+      "source_id": "10306",
+      "object_type": "pdb_term",
+      "object_id": "10310",
+      "page_start": "",
+      "page_end": "",
+      "locator": "BDB, voce בִּכּוּרָה, Is 28:4; Os 9:10; Mi 7:1",
+      "claim_summary": "Femminile del fico precoce, distinto da H1061",
+      "checked_at": "2026-12-02 14:19:24"
+    },
+    {
+      "id": "7419",
+      "source_id": "10225",
+      "object_type": "pdb_term",
+      "object_id": "10310",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Is 28:4, כְּבִכּוּרָהּ, H1063",
+      "claim_summary": "Attestazione testuale e codifica del testimone interlineare",
+      "checked_at": "2026-12-02 14:19:27"
+    },
+    {
+      "id": "7420",
+      "source_id": "10307",
+      "object_type": "pdb_term",
+      "object_id": "10310",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Is 28:4, πρόδρομος σύκου",
+      "claim_summary": "Esplicitazione del fico nella resa greca",
+      "checked_at": "2026-12-02 14:19:29"
+    }
+  ],
+  "counts": {
+    "new_terms": 3,
+    "new_sources": 5,
+    "reused_sources": 3,
+    "bibliographic_links": 9,
+    "renderer": 8,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0
+  },
+  "reserves": [
+    "All prior reserves including A1–A6, BIB-R05, A7-P01–P03 and L01 retained. Backup metadata only, not physical files or restore. Renderer local only, no anonymous HTTP or head/CSS/JS/remote links.",
+    "Two rendered titles show HTML apostrophe entity &#8217; rather than straight apostrophe, normalized for title comparison; body and metadata exact. Schema inventory whitelist partial; all approved metadata verified in draft and published readback.",
+    "Exact dedup does not certify semantic equivalence; no source titles/editions inferred beyond proposal. H1061 separate candidate; #10260 and #748/#749 unchanged, deferred L03."
+  ],
+  "constraints": {
+    "wpvibe_calls": 0,
+    "images": 0,
+    "deletions": 0,
+    "A1_A6": "closed",
+    "A8": "not_started"
+  }
+}
