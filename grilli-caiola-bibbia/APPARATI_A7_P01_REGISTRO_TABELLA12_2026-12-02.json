@@ -1,7 +1,7 @@
 {
   "phase": "A7-P01",
   "date": "2026-12-02",
-  "status": "register_complete_pending_approval",
+  "status": "approved_complete_with_reserves",
   "source": {
     "wp_id": 775,
     "title": "Le piante nella Bibbia",
@@ -2450,5 +2450,10 @@
     "Counts of form entries refer only to this working split, not distinct biblical lexemes or occurrences; languages are source columns, not validated classifications.",
     "No live WordPress matching or writes in P01, no WPVibe, no images generated. A8 not started."
   ],
-  "next": "A7-P02 unique read-only inventory and concordance after approval; use existing candidate queue, no repeated A6 audit."
+  "next": "A7-P02 performed; see concordance and journal.",
+  "formal_approval": {
+    "date": "2026-12-02",
+    "statement": "User explicitly approved A7-P01 report and 81-row Table 12 register; authorized A7-P02 read-only inventory.",
+    "previous_blob": "d1c501db77e6bca24d8f173ce0b11239178d7a2c"
+  }
 }
