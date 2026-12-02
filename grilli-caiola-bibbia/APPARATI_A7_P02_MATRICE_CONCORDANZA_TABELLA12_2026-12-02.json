@@ -1,7 +1,7 @@
 {
   "phase": "A7-P02",
   "date": "2026-12-02",
-  "status": "concordance_preliminary_pending_approval",
+  "status": "approved_complete_with_reserves",
   "source": {
     "file": "APPARATI_A7_P01_REGISTRO_TABELLA12_2026-12-02.json",
     "blob": "d1c501db77e6bca24d8f173ce0b11239178d7a2c"
@@ -8504,7 +8504,7 @@
     "Initial inventory execution exceeded tool call limit after saving term, quote, plant and passage_terms; passage_terms reread unnecessarily during attempted save, identifications re-exported once for persistence. No repeated scientific audit, no writes WP; logical snapshot not transactional.",
     "First referential check treated nullable quote_id on relation #63 as dangling; corrected after direct detailed read. Optional null not an orphan. No non-null target missing among inventoried relations. No claim that nullable relationship is scientifically correct."
   ],
-  "next": "A7-P03 targeted review and proposals, no mutation.",
+  "next": "A7-P03 review and draft P04 proposals; see P03 journal and register.",
   "relation_duplicate_candidates": {
     "passage_terms": [],
     "identifications": [
@@ -8538,5 +8538,10 @@
       }
     ],
     "note": "Repeated tuples may document different sources or localizers. No deletion or merger approved."
+  },
+  "formal_approval": {
+    "date": "2026-12-02",
+    "statement": "User explicitly approved A7-P02 report and concordance matrix; authorized A7-P03 read-only review and proposals, no WordPress modifications.",
+    "previous_blob": "5161ec1415ca96def2765a81c0d01c674bb67115"
   }
 }
