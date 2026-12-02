@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-02",
+  "phase": "A4-P05-L05",
+  "row": 71,
+  "original_matrix_lot": "L07",
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Platanus occidentalis L.",
+  "destination": {
+    "id": 2336,
+    "modified_gmt": "2026-11-27 17:07:49",
+    "reason": "Existing hybrid synonym comparison and #775 p147 relation; add explicit parentage only. #367 Ficus sycomorus unchanged."
+  },
+  "taxonomy": {
+    "accepted": "Platanus occidentalis L., Sp. Pl. 999 (1753)",
+    "family": "Platanaceae",
+    "range": "SE Canada to central and eastern USA",
+    "hybrid": "Platanus × hispanica Mill. ex Münchh., Hausvater 5:229 (1770); P. occidentalis × P. orientalis; heterotypic synonyms P. × hybrida Brot. (1804) and P. × acerifolia (Aiton) Willd. (1805)",
+    "verification": "POWO 685871-1 and 685854-1 direct HTML; no protologue collation."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Platanus occidentalis L.",
+      "authors": "Royal Botanic Gardens, Kew",
+      "url": "https://powo.science.kew.org/taxon/685871-1",
+      "locator": "Taxon 685871-1; nome accettato e distribuzione"
+    },
+    {
+      "title": "Kew POWO — Platanus × hispanica Mill. ex Münchh.",
+      "authors": "Royal Botanic Gardens, Kew",
+      "url": "https://powo.science.kew.org/taxon/685854-1",
+      "locator": "Taxon 685854-1; formula ibrida e sinonimi"
+    },
+    {
+      "title": "Molecular markers as a tool for the identification of hybrid plane trees",
+      "authors": "Paola Cennamo; Donata Cafasso",
+      "year": 2002,
+      "journal": "Delpinoa, n.s. 44:89–94",
+      "url": "https://www.ortobotaniconapoli.it/images/Delpinoa/Delpinoa_n_s_44_2002_%5B2003%5D/Delpinoa_n_s_44_2002_%5B2003%5D_089-094.pdf",
+      "locator": "pp. 90–93, Material and methods, Results and Discussion, fig. 2",
+      "verification": "Original PDF text, visually inspected pp89–92, institutional repository https://hdl.handle.net/20.500.12570/2515 corroborates. Four Kew hybrid specimens; nuclear ITS and cpDNA markers, maternal inference only in examined samples. No DOI verified; volume printed 2002, archive folder [2003]."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "existing_relation": 6164,
+      "locator": "p.147 (PDF149), fig.96",
+      "verification": "P03 matrix companion entry and existing relation; original facsimile not newly collated."
+    },
+    {
+      "id": 2339,
+      "existing_relation": 1373,
+      "locator": "Kew POWO urn685873-1",
+      "verification": "Existing source for P. orientalis; no duplicate link."
+    },
+    {
+      "id": 8369,
+      "existing_relation": 6167,
+      "locator": "Results, Discussion; DOI 10.1093/aobpla/plz002",
+      "verification": "Original OUP full text confirms modern horticultural hybrid and distinguishes relict P. orientalis populations; no duplicate link."
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Il platano americano e l'origine del platano ibrido ornamentale</h2><p>Nel confronto con il platano orientale, Grilli Caiola, Guarrera e Travaglini (2013, p. 147) richiamano <em>Platanus occidentalis</em> L. come specie parentale del platano ibrido ornamentale. Kew POWO accetta <em>P. occidentalis</em> L. (<em>Species Plantarum</em>, p. 999, 1753), albero delle Platanaceae nativo del Canada sudorientale e degli Stati Uniti centrali e orientali. Il platano ornamentale è trattato da Kew come <em>Platanus × hispanica</em> Mill. ex Münchh. (1770), con formula ibrida <em>P. occidentalis</em> × <em>P. orientalis</em>; <em>P. × hybrida</em> Brot. e <em>P. × acerifolia</em> (Aiton) Willd. ne sono sinonimi eterotipici. Cennamo e Cafasso (2002, pp. 90–93, fig. 2) hanno analizzato quattro esemplari di platano ibrido dei Royal Botanic Gardens, Kew, confrontandoli con materiale delle due specie parentali. Le sequenze ITS nucleari sostengono l'origine ibrida degli individui esaminati; i marcatori plastidiali sono coerenti con una linea materna di <em>P. orientalis</em> per quei campioni, senza dimostrare un'unica direzione dell'incrocio per tutti i platani coltivati. Il riferimento storico all'introduzione europea del platano americano riguarda l'età moderna; non rende questa specie né l'ibrido ornamentale candidati al nome ebraico ʿarmôn. Il nome inglese <em>sycamore</em> riferito a <em>P. occidentalis</em> non identifica il sicomoro biblico <em>Ficus sycomorus</em> (Moraceae). Queste distinzioni evitano di confondere i taxa ornamentali moderni con le piante del Levante antico.</p>",
+    "counts": {
+      "new_sources": 3,
+      "reuse": 3,
+      "new_structured_relations": 3,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Platanus occidentalis",
+        "object": 2336,
+        "locator": "Taxon 685871-1; nome accettato e distribuzione"
+      },
+      {
+        "source": "POWO Platanus × hispanica",
+        "object": 2336,
+        "locator": "Taxon 685854-1; formula ibrida e sinonimi"
+      },
+      {
+        "source": "Cennamo e Cafasso 2002",
+        "object": 2336,
+        "locator": "pp. 90–93, Material and methods, Results and Discussion, fig. 2"
+      }
+    ]
+  },
+  "dedup": "Native source searches Platanus occidentalis, Platanus hispanica, Platanus hybrida, taxon IDs 685871-1 and 685854-1, Cennamo, Cafasso, article title, repository handle empty. Existing #775/#2339/#8369 relations retained. Recheck prewrite.",
+  "progress": {
+    "applied": 20,
+    "pending": 2
+  },
+  "reserves": "All preceding maintained; Grilli p147 and historical protologues not recollated; no generalization of maternal lineage or single place/date of hybrid origin; four specimens not physically reexamined. Original article p93 text inspected; screenshots pp89–92. UpdraftPlus history checked 02/12, files/restore untested. No WP writes for this species before approval.",
+  "next": "specific approval, prewrite, apply/readback; then Rubia tenuifolia"
+}
