@@ -1,0 +1,180 @@
+{
+  "phase": "A4-P05-L05",
+  "date": "2026-12-02",
+  "status": "administratively_closed_with_reserves",
+  "verification_scope": "Five individual checkpoints with exact HTML, source publications and metadata checks, plus live reread of relations for all five destinations. No repeated full audit.",
+  "manifest": [
+    {
+      "row": 22,
+      "taxon": "Camphora officinarum Boerh. ex Fabr.",
+      "destination": 1955,
+      "sources": [
+        9986,
+        9988
+      ],
+      "reuse": [
+        775,
+        2042
+      ],
+      "relations": [
+        7195,
+        7196,
+        7197
+      ],
+      "completed_source": null,
+      "checkpoint": "APPARATI_A4_P05_L05_CINNAMOMUM_CAMPHORA_CHIUSURA_2026-12-02.json",
+      "journal": "APPARATI_A4_P05_L05_CINNAMOMUM_CAMPHORA_JOURNAL_2026-12-01.json"
+    },
+    {
+      "row": 42,
+      "taxon": "Juncus acutus L.",
+      "destination": 3329,
+      "sources": [
+        9991,
+        9993,
+        9995,
+        9997
+      ],
+      "reuse": [
+        775,
+        8390,
+        8392
+      ],
+      "relations": [
+        7198,
+        7199,
+        7200,
+        7201
+      ],
+      "completed_source": null,
+      "checkpoint": "APPARATI_A4_P05_L05_JUNCUS_ACUTUS_CHIUSURA_2026-12-02.json",
+      "journal": "APPARATI_A4_P05_L05_JUNCUS_ACUTUS_JOURNAL_2026-12-02.json"
+    },
+    {
+      "row": 54,
+      "taxon": "Nelumbo nucifera Gaertn.",
+      "destination": 2134,
+      "sources": [
+        10000,
+        10002
+      ],
+      "reuse": [
+        775,
+        2137
+      ],
+      "relations": [
+        7202,
+        7203,
+        7204
+      ],
+      "completed_source": {
+        "id": 2137,
+        "meta": {
+          "pdb_authors": "Tanja Pommerening; Elena Marinova; Stan Hendrickx",
+          "pdb_title_full": "The Early Dynastic origin of the water-lily motif",
+          "pdb_year": "2010",
+          "pdb_source_type": "article",
+          "pdb_publisher": "Chronique d’Égypte 85 (169–170):14–40",
+          "pdb_doi": "10.1484/J.CDE.1.102018",
+          "pdb_url": "https://doi.org/10.1484/J.CDE.1.102018",
+          "pdb_editorial_status": "revisionata"
+        },
+        "body_unchanged": true
+      },
+      "checkpoint": "APPARATI_A4_P05_L05_NELUMBO_NUCIFERA_CHIUSURA_2026-12-02.json",
+      "journal": "APPARATI_A4_P05_L05_NELUMBO_NUCIFERA_JOURNAL_2026-12-02.json"
+    },
+    {
+      "row": 71,
+      "taxon": "Platanus occidentalis L.",
+      "destination": 2336,
+      "sources": [
+        10005,
+        10007,
+        10009
+      ],
+      "reuse": [
+        775,
+        2339,
+        8369
+      ],
+      "relations": [
+        7205,
+        7206,
+        7207
+      ],
+      "completed_source": null,
+      "checkpoint": "APPARATI_A4_P05_L05_PLATANUS_OCCIDENTALIS_CHIUSURA_2026-12-02.json",
+      "journal": "APPARATI_A4_P05_L05_PLATANUS_OCCIDENTALIS_JOURNAL_2026-12-02.json"
+    },
+    {
+      "row": 79,
+      "taxon": "Rubia tenuifolia d'Urv.",
+      "destination": 2689,
+      "sources": [
+        10012,
+        10014
+      ],
+      "reuse": [
+        775,
+        2685
+      ],
+      "relations": [
+        7208,
+        7209,
+        7210
+      ],
+      "completed_source": {
+        "id": 2685,
+        "meta": {
+          "pdb_title_full": "Early evidence (late 2nd millennium BCE) of plant-based dyeing of textiles from Timna, Israel",
+          "pdb_publisher": "PLOS ONE 12(6):e0179014",
+          "pdb_doi": "10.1371/journal.pone.0179014"
+        },
+        "body_unchanged": true
+      },
+      "checkpoint": "APPARATI_A4_P05_L05_RUBIA_TENUIFOLIA_CHIUSURA_2026-12-02.json",
+      "journal": "APPARATI_A4_P05_L05_RUBIA_TENUIFOLIA_JOURNAL_2026-12-02.json"
+    }
+  ],
+  "checks": {
+    "five_checkpoints": true,
+    "relations_present": true,
+    "counts": true,
+    "unique_keys": true,
+    "sources_unique": true,
+    "relations_unique": true
+  },
+  "counts": {
+    "lot_completed": 5,
+    "new_sources": 13,
+    "new_relations": 16,
+    "completed_existing_sources": 2,
+    "new_images": 0,
+    "new_monographs": 0,
+    "new_identifications": 0
+  },
+  "reserves": [
+    {
+      "row": 22,
+      "reserves": "All preceding reserves retained, except backup history accessible again and checked; physical files/checksum recomputation and restore untested. Grilli facsimile/protologues not collated; repeat PMC targeted retrieval CAPTCHA, previously documented treatment retained. Local renderer not anonymous HTTP; no new image. A3 closed; A5–A8 not started."
+    },
+    {
+      "row": 42,
+      "reserves": "All previous reserves retained; Grilli p142 facsimile and Torrey p156 original not collated; no specimen determination for boat fibers; World Plants secondary listing not a formal nomenclatural ruling. UpdraftPlus history checked 2026-12-02 for backup ed0018288f42; physical files/checksum recomputation/restore not tested. Applied after explicit approval; renderer local, not anonymous HTTP."
+    },
+    {
+      "row": 54,
+      "reserves": "All preceding maintained; Grilli p144 facsimile, protologue, Pommerening facsimile not visually collated (HTML original text consulted); de Vartavan/Asensi Amoros 1997 p180 and primary archaeological reports not checked, no specimen redetermination. No absolute date of introduction. UpdraftPlus history checked 02/12, physical files/checksum recomputation/restore not tested. Applied after explicit approval; renderer local, not anonymous HTTP."
+    },
+    {
+      "row": 71,
+      "reserves": "All preceding maintained; Grilli p147 and historical protologues not recollated; no generalization of maternal lineage or single place/date of hybrid origin; four specimens not physically reexamined. Original article p93 text inspected; screenshots pp89–92. UpdraftPlus history checked 02/12, files/restore untested. Applied after explicit approval; renderer local, not anonymous HTTP."
+    },
+    {
+      "row": 79,
+      "reserves": "All preceding maintained; Grilli p105 facsimile and protologue not collated; no vouchers/reperto reexamined; specific confirmation of ruberythric acid not obtained; both articles use incorrect authorship L.; species attribution of archaeological residues remains unresolved. UpdraftPlus history checked 02/12; files/restore untested. Applied after approval; renderer local, not anonymous HTTP."
+    }
+  ],
+  "next": "Reconcile P05; A3 closed, A5–A8 not started"
+}
