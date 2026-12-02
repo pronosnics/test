@@ -1,0 +1,340 @@
+{
+  "relations": [
+    {
+      "id": 10359,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 3,
+          "items": [
+            {
+              "id": "7439",
+              "source_id": "10353",
+              "object_type": "pdb_term",
+              "object_id": "10359",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Gb 30:4, ἅλιμα",
+              "claim_summary": "Attestazione testuale della forma",
+              "checked_at": "2026-12-02 15:06:06"
+            },
+            {
+              "id": "7440",
+              "source_id": "10354",
+              "object_type": "pdb_term",
+              "object_id": "10359",
+              "page_start": "",
+              "page_end": "",
+              "locator": "LSJ, s.v. ἅλιμος, II, sostantivo ἅλιμον",
+              "claim_summary": "Significato lessicografico e varianti; non prova tassonomica",
+              "checked_at": "2026-12-02 15:06:09"
+            },
+            {
+              "id": "7441",
+              "source_id": "775",
+              "object_type": "pdb_term",
+              "object_id": "10359",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Tabella 12, p.190, Atriplex halimus",
+              "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+              "checked_at": "2026-12-02 15:06:11"
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10360,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 3,
+          "items": [
+            {
+              "id": "7442",
+              "source_id": "10355",
+              "object_type": "pdb_term",
+              "object_id": "10360",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Gb 8:11, πάπυρος",
+              "claim_summary": "Attestazione testuale della forma",
+              "checked_at": "2026-12-02 15:06:12"
+            },
+            {
+              "id": "7443",
+              "source_id": "10356",
+              "object_type": "pdb_term",
+              "object_id": "10360",
+              "page_start": "",
+              "page_end": "",
+              "locator": "LSJ, s.v. πάπυρος",
+              "claim_summary": "Significato lessicografico e varianti; non prova tassonomica",
+              "checked_at": "2026-12-02 15:06:15"
+            },
+            {
+              "id": "7444",
+              "source_id": "775",
+              "object_type": "pdb_term",
+              "object_id": "10360",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Tabella 12, p.191, Cyperus papyrus",
+              "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+              "checked_at": "2026-12-02 15:06:16"
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10361,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 3,
+          "items": [
+            {
+              "id": "7445",
+              "source_id": "10357",
+              "object_type": "pdb_term",
+              "object_id": "10361",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Is 44:4, ἰτέα",
+              "claim_summary": "Attestazione testuale della forma",
+              "checked_at": "2026-12-02 15:06:19"
+            },
+            {
+              "id": "7446",
+              "source_id": "10358",
+              "object_type": "pdb_term",
+              "object_id": "10361",
+              "page_start": "",
+              "page_end": "",
+              "locator": "LSJ, s.v. ἰτέα",
+              "claim_summary": "Significato lessicografico e varianti; non prova tassonomica",
+              "checked_at": "2026-12-02 15:06:20"
+            },
+            {
+              "id": "7447",
+              "source_id": "775",
+              "object_type": "pdb_term",
+              "object_id": "10361",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Tabella 12, p.192, Salix alba",
+              "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+              "checked_at": "2026-12-02 15:06:22"
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": 10359,
+      "count": 3,
+      "exact": true
+    },
+    {
+      "id": 10360,
+      "count": 3,
+      "exact": true
+    },
+    {
+      "id": 10361,
+      "count": 3,
+      "exact": true
+    }
+  ],
+  "audit": {
+    "success": true,
+    "data": {
+      "mode": "local",
+      "items": [
+        {
+          "id": 10353,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 10354,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 10355,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 10356,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 10357,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 10358,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 10359,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 10360,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 10361,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        }
+      ],
+      "count": 9,
+      "public_http_verified": false
+    }
+  }
+}
