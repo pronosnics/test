@@ -1,0 +1,170 @@
+{
+  "phase": "A7-P04-L02-G08",
+  "date": "2026-12-02",
+  "status": "preliminary_scientific_proposal_no_wordpress_writes",
+  "register_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
+  "terms": [
+    {
+      "key": "karyon",
+      "lemma": "κάρυον",
+      "transliteration": "káryon",
+      "row": "T12-005",
+      "page": 190,
+      "taxon": "Amygdalus communis",
+      "attestation": "κάρυα",
+      "locator": "Gen 43:11",
+      "gloss": "Frutto a guscio / noce in senso generico",
+      "assessment": "Il plurale neutro κάρυα è letto direttamente fra i doni in Gen 43:11. Non equivale necessariamente al mandorlo; distinguere il nome del frutto dalla specie botanica. Scaife lemma 13707 conferma significato generico e morfologia; non attribuire lettura integrale LSJ."
+    },
+    {
+      "key": "thymiama",
+      "lemma": "θυμίαμα",
+      "transliteration": "thymíama",
+      "row": "T12-024",
+      "page": 190,
+      "taxon": "Commiphora gileadensis",
+      "attestation": "θυμίαμα",
+      "locator": "Es 30:35,37",
+      "gloss": "Incenso, sostanza o miscela aromatica da bruciare",
+      "assessment": "Swete Es 30:34–37 distingue componenti e preparato; LSJ conferma significato generico e usi rituali. Non sinonimo di Commiphora gileadensis o di una singola resina; confrontare #768 senza modificare."
+    },
+    {
+      "key": "terebinthos",
+      "lemma": "τερέβινθος",
+      "transliteration": "terébinthos",
+      "variants": "τερέμινθος; τέρμινθος",
+      "row": "T12-059",
+      "page": 192,
+      "taxon": "Pistacia atlantica; Pistacia palaestina",
+      "attestation": "τερέβινθον (Gen 35:4); τερέμινθον (Gen 43:11)",
+      "locator": "Gen 35:4; confronto Gen 43:11",
+      "gloss": "Terebinto, denominazione storica; referente specifico incerto",
+      "assessment": "Swete Gen 35:4 presenta τερέβινθον, Gen 43:11 τερέμινθον; quest'ultimo contesto riguarda prodotti offerti, non necessariamente il medesimo referente specifico. LSJ s.v. τέρμινθος documenta le varianti e Pistacia terebinthus nel lessico classico. Non fondere automaticamente taxa moderni o termini ebraici."
+    }
+  ],
+  "sources": [
+    {
+      "key": "karyon_swete",
+      "title": "Settanta (Swete) — Genesi 43:11, κάρυα",
+      "url": "https://biblehub.com/sepd/genesis/43.htm",
+      "verification": "testo letto direttamente",
+      "locator": "Gen 43:11"
+    },
+    {
+      "key": "karyon_lex",
+      "title": "Scaife ATLAS — κάρυον, lemma e morfologia",
+      "url": "https://atlas.perseus.tufts.edu/lemma/13707/",
+      "verification": "pagina lemma letta direttamente, non intera voce LSJ",
+      "locator": "lemma 13707"
+    },
+    {
+      "key": "thymiama_swete",
+      "title": "Settanta (Swete) — Esodo 30:35,37, θυμίαμα",
+      "url": "https://biblehub.com/sepd/exodus/30.htm",
+      "verification": "testo letto direttamente",
+      "locator": "Es 30:34–37"
+    },
+    {
+      "key": "thymiama_lsj",
+      "title": "Liddell–Scott–Jones — θυμίαμα",
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n49377/",
+      "verification": "sensi pertinenti in risultato indicizzato",
+      "locator": "s.v. θυμίαμα"
+    },
+    {
+      "key": "terebinthos_swete",
+      "title": "Settanta (Swete) — Genesi 35:4, τερέβινθος",
+      "url": "https://biblehub.com/sepd/genesis/35.htm",
+      "verification": "testo letto direttamente",
+      "locator": "Gen 35:4"
+    },
+    {
+      "key": "terebinthos_lsj",
+      "title": "Liddell–Scott–Jones — τέρμινθος e varianti",
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n103172/",
+      "verification": "sensi e varianti pertinenti in risultato indicizzato",
+      "locator": "s.v. τέρμινθος"
+    }
+  ],
+  "source_links": [
+    {
+      "term": "karyon",
+      "source_key": "karyon_swete",
+      "locator": "Gen 43:11"
+    },
+    {
+      "term": "karyon",
+      "source_key": "karyon_lex",
+      "locator": "lemma 13707"
+    },
+    {
+      "term": "karyon",
+      "source_id": 775,
+      "locator": "Tabella 12, p.190, Amygdalus communis"
+    },
+    {
+      "term": "thymiama",
+      "source_key": "thymiama_swete",
+      "locator": "Es 30:34–37"
+    },
+    {
+      "term": "thymiama",
+      "source_key": "thymiama_lsj",
+      "locator": "s.v. θυμίαμα"
+    },
+    {
+      "term": "thymiama",
+      "source_id": 775,
+      "locator": "Tabella 12, p.190, Commiphora gileadensis"
+    },
+    {
+      "term": "terebinthos",
+      "source_key": "terebinthos_swete",
+      "locator": "Gen 35:4"
+    },
+    {
+      "term": "terebinthos",
+      "source_key": "terebinthos_lsj",
+      "locator": "s.v. τέρμινθος"
+    },
+    {
+      "term": "terebinthos",
+      "source_id": 775,
+      "locator": "Tabella 12, p.192, Pistacia atlantica; Pistacia palaestina"
+    },
+    {
+      "term": "terebinthos",
+      "source_key": "karyon_swete",
+      "locator": "Gen 43:11, τερέμινθον",
+      "claim": "Attestazione della variante, contesto di prodotti"
+    }
+  ],
+  "counts": {
+    "terms": 3,
+    "new_source_candidates": 6,
+    "reused_sources": [
+      775
+    ],
+    "link_candidates": 10
+  },
+  "preflight": {
+    "live_terms": 231,
+    "normalized_candidate_matches": 0,
+    "source_records": 2599,
+    "exact_url_matches": 0,
+    "limitation": "Title, variant URLs, semantic equivalents, current comparison snapshots and full payload to be finalized; LSJ excerpt only for two entries."
+  },
+  "reserves": [
+    "All prior reservations retained.",
+    "Gen 12:6 separate and not created.",
+    "No botanical species inference from a generic fruit or incense; historical taxon labels retained as such.",
+    "Gen 43:11 source shared, no duplicate; extra crosslink to terebinthos proposed, not applied.",
+    "No new passage_terms, quotes, identifications, images or WPVibe."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "B": "not_started"
+  }
+}
