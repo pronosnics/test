@@ -1,0 +1,787 @@
+{
+  "proposal_blob": "87287bffde9f0b83587b10d3d16e38090f9e5b71",
+  "backup": {
+    "success": true,
+    "data": {
+      "status": "recent_success_database_reported",
+      "updraft_runtime_detected": true,
+      "backup_started_utc": "2026-12-02T08:56:19+00:00",
+      "backup_started_site": "2026-12-02T09:56:19+01:00",
+      "age_seconds": 15561,
+      "max_age_hours": 24,
+      "last_success_flag": true,
+      "history_record_present": true,
+      "job_identity_matches": true,
+      "manifest_consistent": true,
+      "history_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "last_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "all_standard_components_reported": true,
+      "recorded_messages_count": 0,
+      "physical_files_verified": false,
+      "restore_tested": false,
+      "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+    }
+  },
+  "schema": {
+    "success": true,
+    "data": {
+      "post_types": {
+        "pdb_plant": {
+          "exists": true,
+          "fields": {
+            "pdb_editorial_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_scientific_name": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_authorship": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_taxon_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_taxon_authority": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_vernacular_names": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            }
+          }
+        },
+        "pdb_quote": {
+          "exists": true,
+          "fields": {
+            "pdb_editorial_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_bible_book": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_chapter": {
+              "registered": true,
+              "type": "integer",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_verse_start": {
+              "registered": true,
+              "type": "integer",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_verse_end": {
+              "registered": true,
+              "type": "integer",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_reference_label": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_testament": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_translation_name": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            }
+          }
+        },
+        "pdb_term": {
+          "exists": true,
+          "fields": {
+            "pdb_editorial_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_language": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_original_script": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_transliteration": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_gloss": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_lexicon_ref": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            }
+          }
+        },
+        "pdb_medicine": {
+          "exists": true,
+          "fields": {
+            "pdb_editorial_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            }
+          }
+        },
+        "pdb_source": {
+          "exists": true,
+          "fields": {
+            "pdb_editorial_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_authors": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_title_full": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_year": {
+              "registered": true,
+              "type": "integer",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_source_type": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_publisher": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_edition": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_doi": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_isbn": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_url": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            }
+          }
+        }
+      },
+      "observed_values": {
+        "pdb_bible_book": {
+          "values": [
+            {
+              "value": "1 Cronache",
+              "records": "2"
+            },
+            {
+              "value": "1 Re",
+              "records": "2"
+            },
+            {
+              "value": "1CH",
+              "records": "5"
+            },
+            {
+              "value": "1CO",
+              "records": "1"
+            },
+            {
+              "value": "1KI",
+              "records": "16"
+            },
+            {
+              "value": "1MA",
+              "records": "3"
+            },
+            {
+              "value": "1SA",
+              "records": "7"
+            },
+            {
+              "value": "1TI",
+              "records": "1"
+            },
+            {
+              "value": "2 Cronache",
+              "records": "1"
+            },
+            {
+              "value": "2 Esdras (4 Esdra)",
+              "records": "2"
+            },
+            {
+              "value": "2 Maccabei",
+              "records": "1"
+            },
+            {
+              "value": "2 Samuele",
+              "records": "1"
+            },
+            {
+              "value": "2CH",
+              "records": "8"
+            },
+            {
+              "value": "2ES",
+              "records": "1"
+            },
+            {
+              "value": "2JN",
+              "records": "1"
+            },
+            {
+              "value": "2KI",
+              "records": "7"
+            },
+            {
+              "value": "2MA",
+              "records": "1"
+            },
+            {
+              "value": "2SA",
+              "records": "5"
+            },
+            {
+              "value": "3JN",
+              "records": "1"
+            },
+            {
+              "value": "ACT",
+              "records": "1"
+            },
+            {
+              "value": "AMO",
+              "records": "5"
+            },
+            {
+              "value": "Baruc",
+              "records": "1"
+            },
+            {
+              "value": "Cantico dei Cantici",
+              "records": "3"
+            },
+            {
+              "value": "DAN",
+              "records": "1"
+            },
+            {
+              "value": "DEU",
+              "records": "10"
+            },
+            {
+              "value": "Ebrei",
+              "records": "1"
+            },
+            {
+              "value": "ECC",
+              "records": "3"
+            },
+            {
+              "value": "Esodo",
+              "records": "2"
+            },
+            {
+              "value": "EST",
+              "records": "3"
+            },
+            {
+              "value": "EXO",
+              "records": "20"
+            },
+            {
+              "value": "EZE",
+              "records": "1"
+            },
+            {
+              "value": "EZK",
+              "records": "15"
+            },
+            {
+              "value": "EZR",
+              "records": "1"
+            },
+            {
+              "value": "GEN",
+              "records": "30"
+            },
+            {
+              "value": "Genesi",
+              "records": "1"
+            },
+            {
+              "value": "Giosuè",
+              "records": "1"
+            },
+            {
+              "value": "Giovanni",
+              "records": "2"
+            },
+            {
+              "value": "HAB",
+              "records": "1"
+            },
+            {
+              "value": "HAG",
+              "records": "1"
+            },
+            {
+              "value": "HEB",
+              "records": "1"
+            },
+            {
+              "value": "HOS",
+              "records": "7"
+            },
+            {
+              "value": "ISA",
+              "records": "34"
+            },
+            {
+              "value": "JAS",
+              "records": "2"
+            },
+            {
+              "value": "JDG",
+              "records": "11"
+            },
+            {
+              "value": "JDT",
+              "records": "1"
+            },
+            {
+              "value": "JER",
+              "records": "12"
+            },
+            {
+              "value": "JHN",
+              "records": "6"
+            },
+            {
+              "value": "JOB",
+              "records": "10"
+            },
+            {
+              "value": "JOL",
+              "records": "1"
+            },
+            {
+              "value": "JON",
+              "records": "2"
+            },
+            {
+              "value": "JOS",
+              "records": "2"
+            },
+            {
+              "value": "LAM",
+              "records": "1"
+            },
+            {
+              "value": "LEV",
+              "records": "6"
+            },
+            {
+              "value": "Levitico",
+              "records": "1"
+            },
+            {
+              "value": "LUK",
+              "records": "13"
+            },
+            {
+              "value": "MAL",
+              "records": "1"
+            },
+            {
+              "value": "MAT",
+              "records": "13"
+            },
+            {
+              "value": "MIC",
+              "records": "3"
+            },
+            {
+              "value": "MRK",
+              "records": "7"
+            },
+            {
+              "value": "NAM",
+              "records": "1"
+            },
+            {
+              "value": "NEH",
+              "records": "1"
+            },
+            {
+              "value": "NUM",
+              "records": "14"
+            },
+            {
+              "value": "Numeri",
+              "records": "1"
+            },
+            {
+              "value": "OBA",
+              "records": "1"
+            },
+            {
+              "value": "Osea",
+              "records": "1"
+            },
+            {
+              "value": "PRO",
+              "records": "7"
+            },
+            {
+              "value": "PSA",
+              "records": "13"
+            },
+            {
+              "value": "REV",
+              "records": "7"
+            },
+            {
+              "value": "ROM",
+              "records": "1"
+            },
+            {
+              "value": "Rut",
+              "records": "2"
+            },
+            {
+              "value": "Salmi",
+              "records": "1"
+            },
+            {
+              "value": "SIR",
+              "records": "6"
+            },
+            {
+              "value": "Siracide",
+              "records": "2"
+            },
+            {
+              "value": "SNG",
+              "records": "23"
+            },
+            {
+              "value": "TOB",
+              "records": "1"
+            },
+            {
+              "value": "WIS",
+              "records": "1"
+            },
+            {
+              "value": "ZEC",
+              "records": "3"
+            },
+            {
+              "value": "ZEP",
+              "records": "1"
+            }
+          ],
+          "truncated": false
+        },
+        "pdb_language": {
+          "values": [
+            {
+              "value": "arc",
+              "records": "3"
+            },
+            {
+              "value": "ebraico",
+              "records": "7"
+            },
+            {
+              "value": "ebraico biblico",
+              "records": "10"
+            },
+            {
+              "value": "el",
+              "records": "6"
+            },
+            {
+              "value": "grc",
+              "records": "43"
+            },
+            {
+              "value": "greco antico",
+              "records": "1"
+            },
+            {
+              "value": "greco biblico",
+              "records": "1"
+            },
+            {
+              "value": "hbo",
+              "records": "25"
+            },
+            {
+              "value": "he",
+              "records": "108"
+            },
+            {
+              "value": "heb",
+              "records": "4"
+            },
+            {
+              "value": "hebrew",
+              "records": "2"
+            }
+          ],
+          "truncated": false
+        }
+      },
+      "limitations": "Valori osservati non equivalgono a enum ammessi. Meta registrato non certifica validazione privata di atlas-create-draft/atlas-update; nessuna simulazione di scrittura."
+    }
+  },
+  "pages": [
+    {
+      "after": 0,
+      "count": 200,
+      "complete": false
+    },
+    {
+      "after": 10100,
+      "count": 10,
+      "complete": true
+    }
+  ],
+  "term_count": 210,
+  "matches": [
+    {
+      "key": "G4808",
+      "exact": []
+    },
+    {
+      "key": "G1636",
+      "exact": []
+    },
+    {
+      "key": "H1063",
+      "exact": []
+    }
+  ],
+  "reused_sources": [
+    {
+      "id": 775,
+      "result": {
+        "success": true,
+        "data": {
+          "id": 775,
+          "type": "pdb_source",
+          "title": "Grilli Caiola, Guarrera e Travaglini — Le piante nella Bibbia (2013)",
+          "body_text": "Il volume e il suo ruolo nell’Atlante\nMaria Grilli Caiola, Paolo Maria Guarrera, Alessandro Travaglini, Le piante nella Bibbia, Gangemi Editore, Roma, 2013, ISBN 9788849227550. L’opera esamina le specie vegetali menzionate nelle Scritture attraverso botanica, storia, geografia e tradizioni culturali. È una fonte di approfondimento italiana che affianchiamo alle opere di Moldenke e Duke, senza confondere la testimonianza degli autori con l’identificazione scientifica attuale.\nLe piante della Terra Promessa e il fico\nIl capitolo 1, «Piante della Terra Promessa», alle pp. 31–40, illustra l'importanza dei cereali, della vite, del fico, del melograno, dell'olivo e della palma da dattero nel contesto storico e religioso di Deuteronomio 8:7–8. La voce dedicata al fico (Ficus carica L.) (p. 33) approfondisce la struttura del siconio, l'impollinazione, il caprifico e gli usi storici del frutto.\nContributi per le schede botaniche\nLe sette specie della Terra Promessa: frumento, orzo, vite, fico, melograno, olivo e palma da dattero (quest’ultima attraverso l’interpretazione tradizionale del «miele»); Deuteronomio 8:7–8 e 11:13–17, Numeri 13:23–24.Fico: struttura del siconio, caprifico, fiori a stilo lungo e breve, impollinatore Blastophaga psenes, fioroni e produzioni successive, caprificazione e partenocarpia; Numeri 20:5.Miele: distinzione fra proposta tradizionale dello sciroppo di datteri e prove archeologiche dell’apicoltura nell’antico Levante; nessuna attribuzione esclusiva alla palma.\nConfronto storico-botanico\nI contenuti botanici e le identificazioni delle specie sono confrontati con la nomenclatura scientifica attuale. La distinzione tra fioroni del fico commestibile e profichi del caprifico, per esempio, richiede di integrare l'esposizione storica con studi botanici recenti.\nConfronto bibliografico: H. N. e A. L. Moldenke, Plants of the Bible (1952); James A. Duke, Duke’s Handbook of Medicinal Plants of the Bible (2008); ricerche botaniche contemporanee su Ficus carica.\nCataloghi: Università di Roma Tor Vergata; OPAC Rovigo.Struttura e apparati del volumeIl volume è organizzato in dieci percorsi tematici (pp. 31–168), dalle specie della Terra Promessa a quelle dei luoghi umidi, dalle piante alimentari e aromatiche alle tradizioni religiose. Nelle note conclusive (pp. 171–172) gli autori distinguono 110 schede illustrate e 113 ulteriori voci menzionate senza descrizione autonoma. Questi repertori non equivalgono a un elenco di specie bibliche identificate con certezza. Gli apparati comprendono elenchi botanici (pp. 174–182), conteggi delle citazioni (pp. 183–187), simbologie (pp. 188–189), denominazioni in più lingue (pp. 190–193) e indice dei versetti (da p. 194).Capitolo 4 — Piante da frutto (pp. 65–70)Il capitolo riunisce nove voci: cedro agrume, fico, gelso nero, mandorlo, melo, melograno, noce, olivo e vite. L'Atlante distingue il melo selvatico Malus sylvestris, proposto dagli autori, dal melo coltivato Malus domestica, senza considerare dimostrata l'identificazione specifica del tappûaḥ. Le voci contrassegnate da asterisco rinviano ad altre parti del volume; per il cedro si veda in particolare il capitolo sulle Capanne, pp. 41–43.Le pp. 65–66 trattano la diversità botanica delle strutture fruttifere, la conservazione alimentare, le bevande e il valore simbolico dei frutti. Genesi 1:11, Deuteronomio 20:19–20 e Levitico 19:23–25 riguardano gli alberi da frutto in generale, non una singola specie. Le descrizioni storiche sono confrontate con la morfologia e la nomenclatura attuali: siconio, pomo, sorosio, drupa e seme edule non sono strutture equivalenti. Le affermazioni nutrizionali e mediche richiedono fonti contemporanee specifiche.Note conclusive: criteri di lettura e riferimenti bibliciLe pp. 171–173 distinguono denominazioni comuni, gruppi vegetali e descrizioni ambientali. L'Atlante mantiene separati i fitonimi, le merci vegetali, gli antroponimi, i toponimi e le immagini letterarie: né il nome generico né il numero di citazioni determinano da soli una specie o l'estensione storica del suo areale. La minore varietà di nomi nel Nuovo Testamento va interpretata anche considerando genere letterario, ampiezza e finalità dei testi, oltre alla storia ambientale.Per la collazione con la CEI 2008 si precisano alcuni riferimenti di p. 171: Salmo 129(128),6 per l'erba dei tetti (non 29,6); Esodo 10,12 e 10,15 per la vegetazione divorata dalle cavallette (non 10,25); Ezechiele 34,14 e 34,29 rispettivamente per i pascoli e la vegetazione rigogliosa; 1 Cronache 10,12 per la sepoltura di Iabes (non 11,12). Il contesto di ciascun passo è essenziale per distinguere una descrizione materiale da una metafora o da una categoria vegetale.Fra i nomi personali di p. 173, Dikla compare in Genesi 10,27, Oren in 1 Cronache 2,25 e Cassia è la seconda delle figlie di Giobbe (42,14). Bet-Zait in 1 Maccabei 7,19 è un luogo. Questi riferimenti appartengono alla storia linguistica e culturale, non costituiscono altrettante attestazioni di specie botaniche.",
+          "body_html_base64": "PGgyPklsIHZvbHVtZSBlIGlsIHN1byBydW9sbyBuZWxs4oCZQXRsYW50ZTwvaDI+CjxwPjxzdHJvbmc+TWFyaWEgR3JpbGxpIENhaW9sYSwgUGFvbG8gTWFyaWEgR3VhcnJlcmEsIEFsZXNzYW5kcm8gVHJhdmFnbGluaTwvc3Ryb25nPiwgPGVtPkxlIHBpYW50ZSBuZWxsYSBCaWJiaWE8L2VtPiwgR2FuZ2VtaSBFZGl0b3JlLCBSb21hLCAyMDEzLCBJU0JOIDxzdHJvbmc+OTc4ODg0OTIyNzU1MDwvc3Ryb25nPi4gTOKAmW9wZXJhIGVzYW1pbmEgbGUgc3BlY2llIHZlZ2V0YWxpIG1lbnppb25hdGUgbmVsbGUgU2NyaXR0dXJlIGF0dHJhdmVyc28gYm90YW5pY2EsIHN0b3JpYSwgZ2VvZ3JhZmlhIGUgdHJhZGl6aW9uaSBjdWx0dXJhbGkuIMOIIHVuYSBmb250ZSBkaSBhcHByb2ZvbmRpbWVudG8gaXRhbGlhbmEgY2hlIGFmZmlhbmNoaWFtbyBhbGxlIG9wZXJlIGRpIE1vbGRlbmtlIGUgRHVrZSwgc2VuemEgY29uZm9uZGVyZSBsYSB0ZXN0aW1vbmlhbnphIGRlZ2xpIGF1dG9yaSBjb24gbOKAmWlkZW50aWZpY2F6aW9uZSBzY2llbnRpZmljYSBhdHR1YWxlLjwvcD4KPGgyPkxlIHBpYW50ZSBkZWxsYSBUZXJyYSBQcm9tZXNzYSBlIGlsIGZpY288L2gyPgo8cD5JbCBjYXBpdG9sbyAxLCDCq1BpYW50ZSBkZWxsYSBUZXJyYSBQcm9tZXNzYcK7LCBhbGxlIDxzdHJvbmc+cHAuIDMx4oCTNDA8L3N0cm9uZz4sIGlsbHVzdHJhIGwnaW1wb3J0YW56YSBkZWkgY2VyZWFsaSwgZGVsbGEgdml0ZSwgZGVsIGZpY28sIGRlbCBtZWxvZ3Jhbm8sIGRlbGwnb2xpdm8gZSBkZWxsYSBwYWxtYSBkYSBkYXR0ZXJvIG5lbCBjb250ZXN0byBzdG9yaWNvIGUgcmVsaWdpb3NvIGRpIERldXRlcm9ub21pbyA4OjfigJM4LiBMYSB2b2NlIGRlZGljYXRhIGFsIDxzdHJvbmc+ZmljbyAoPGVtPkZpY3VzIGNhcmljYTwvZW0+IEwuKTwvc3Ryb25nPiAocC4gMzMpIGFwcHJvZm9uZGlzY2UgbGEgc3RydXR0dXJhIGRlbCBzaWNvbmlvLCBsJ2ltcG9sbGluYXppb25lLCBpbCBjYXByaWZpY28gZSBnbGkgdXNpIHN0b3JpY2kgZGVsIGZydXR0by48L3A+CjxoMj5Db250cmlidXRpIHBlciBsZSBzY2hlZGUgYm90YW5pY2hlPC9oMj4KPHVsPjxsaT48c3Ryb25nPkxlIHNldHRlIHNwZWNpZSBkZWxsYSBUZXJyYSBQcm9tZXNzYTo8L3N0cm9uZz4gZnJ1bWVudG8sIG9yem8sIHZpdGUsIGZpY28sIG1lbG9ncmFubywgb2xpdm8gZSBwYWxtYSBkYSBkYXR0ZXJvIChxdWVzdOKAmXVsdGltYSBhdHRyYXZlcnNvIGzigJlpbnRlcnByZXRhemlvbmUgdHJhZGl6aW9uYWxlIGRlbCDCq21pZWxlwrspOyBEZXV0ZXJvbm9taW8gODo34oCTOCBlIDExOjEz4oCTMTcsIE51bWVyaSAxMzoyM+KAkzI0LjwvbGk+PGxpPjxzdHJvbmc+Rmljbzo8L3N0cm9uZz4gc3RydXR0dXJhIGRlbCBzaWNvbmlvLCBjYXByaWZpY28sIGZpb3JpIGEgc3RpbG8gbHVuZ28gZSBicmV2ZSwgaW1wb2xsaW5hdG9yZSA8ZW0+Qmxhc3RvcGhhZ2EgcHNlbmVzPC9lbT4sIGZpb3JvbmkgZSBwcm9kdXppb25pIHN1Y2Nlc3NpdmUsIGNhcHJpZmljYXppb25lIGUgcGFydGVub2NhcnBpYTsgTnVtZXJpIDIwOjUuPC9saT48bGk+PHN0cm9uZz5NaWVsZTo8L3N0cm9uZz4gZGlzdGluemlvbmUgZnJhIHByb3Bvc3RhIHRyYWRpemlvbmFsZSBkZWxsbyBzY2lyb3BwbyBkaSBkYXR0ZXJpIGUgcHJvdmUgYXJjaGVvbG9naWNoZSBkZWxs4oCZYXBpY29sdHVyYSBuZWxs4oCZYW50aWNvIExldmFudGU7IG5lc3N1bmEgYXR0cmlidXppb25lIGVzY2x1c2l2YSBhbGxhIHBhbG1hLjwvbGk+PC91bD4KPGgyPkNvbmZyb250byBzdG9yaWNvLWJvdGFuaWNvPC9oMj4KPHA+SSBjb250ZW51dGkgYm90YW5pY2kgZSBsZSBpZGVudGlmaWNhemlvbmkgZGVsbGUgc3BlY2llIHNvbm8gY29uZnJvbnRhdGkgY29uIGxhIG5vbWVuY2xhdHVyYSBzY2llbnRpZmljYSBhdHR1YWxlLiBMYSBkaXN0aW56aW9uZSB0cmEgZmlvcm9uaSBkZWwgZmljbyBjb21tZXN0aWJpbGUgZSBwcm9maWNoaSBkZWwgY2FwcmlmaWNvLCBwZXIgZXNlbXBpbywgcmljaGllZGUgZGkgaW50ZWdyYXJlIGwnZXNwb3NpemlvbmUgc3RvcmljYSBjb24gc3R1ZGkgYm90YW5pY2kgcmVjZW50aS48L3A+CjxwPjxzdHJvbmc+Q29uZnJvbnRvIGJpYmxpb2dyYWZpY286PC9zdHJvbmc+IEguIE4uIGUgQS4gTC4gTW9sZGVua2UsIDxlbT5QbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDE5NTIpOyBKYW1lcyBBLiBEdWtlLCA8ZW0+RHVrZeKAmXMgSGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMjAwOCk7IHJpY2VyY2hlIGJvdGFuaWNoZSBjb250ZW1wb3JhbmVlIHN1IDxlbT5GaWN1cyBjYXJpY2E8L2VtPi48L3A+CjxwPjxzdHJvbmc+Q2F0YWxvZ2hpOjwvc3Ryb25nPiA8YSBocmVmPSJodHRwczovL2FydC50b3J2ZXJnYXRhLml0L2hhbmRsZS8yMTA4LzEwNzAyNyI+VW5pdmVyc2l0w6AgZGkgUm9tYSBUb3IgVmVyZ2F0YTwvYT47IDxhIGhyZWY9Imh0dHBzOi8vb3BhY25vdy5wcm92aW5jaWEucm92aWdvLml0L2l0L25vdy9jb2xsZXR0aXZvL3JlY29yZC9STUwwMzYxNjE0Ij5PUEFDIFJvdmlnbzwvYT4uPC9wPjxoMj5TdHJ1dHR1cmEgZSBhcHBhcmF0aSBkZWwgdm9sdW1lPC9oMj48cD5JbCB2b2x1bWUgw6ggb3JnYW5penphdG8gaW4gZGllY2kgcGVyY29yc2kgdGVtYXRpY2kgKHBwLiAzMeKAkzE2OCksIGRhbGxlIHNwZWNpZSBkZWxsYSBUZXJyYSBQcm9tZXNzYSBhIHF1ZWxsZSBkZWkgbHVvZ2hpIHVtaWRpLCBkYWxsZSBwaWFudGUgYWxpbWVudGFyaSBlIGFyb21hdGljaGUgYWxsZSB0cmFkaXppb25pIHJlbGlnaW9zZS4gTmVsbGUgbm90ZSBjb25jbHVzaXZlIChwcC4gMTcx4oCTMTcyKSBnbGkgYXV0b3JpIGRpc3Rpbmd1b25vIDExMCBzY2hlZGUgaWxsdXN0cmF0ZSBlIDExMyB1bHRlcmlvcmkgdm9jaSBtZW56aW9uYXRlIHNlbnphIGRlc2NyaXppb25lIGF1dG9ub21hLiBRdWVzdGkgcmVwZXJ0b3JpIG5vbiBlcXVpdmFsZ29ubyBhIHVuIGVsZW5jbyBkaSBzcGVjaWUgYmlibGljaGUgaWRlbnRpZmljYXRlIGNvbiBjZXJ0ZXp6YS4gR2xpIGFwcGFyYXRpIGNvbXByZW5kb25vIGVsZW5jaGkgYm90YW5pY2kgKHBwLiAxNzTigJMxODIpLCBjb250ZWdnaSBkZWxsZSBjaXRhemlvbmkgKHBwLiAxODPigJMxODcpLCBzaW1ib2xvZ2llIChwcC4gMTg44oCTMTg5KSwgZGVub21pbmF6aW9uaSBpbiBwacO5IGxpbmd1ZSAocHAuIDE5MOKAkzE5MykgZSBpbmRpY2UgZGVpIHZlcnNldHRpIChkYSBwLiAxOTQpLjwvcD48aDI+Q2FwaXRvbG8gNCDigJQgUGlhbnRlIGRhIGZydXR0byAocHAuIDY14oCTNzApPC9oMj48cD5JbCBjYXBpdG9sbyByaXVuaXNjZSBub3ZlIHZvY2k6IGNlZHJvIGFncnVtZSwgZmljbywgZ2Vsc28gbmVybywgbWFuZG9ybG8sIG1lbG8sIG1lbG9ncmFubywgbm9jZSwgb2xpdm8gZSB2aXRlLiBMJ0F0bGFudGUgZGlzdGluZ3VlIGlsIG1lbG8gc2VsdmF0aWNvIDxlbT5NYWx1cyBzeWx2ZXN0cmlzPC9lbT4sIHByb3Bvc3RvIGRhZ2xpIGF1dG9yaSwgZGFsIG1lbG8gY29sdGl2YXRvIDxlbT5NYWx1cyBkb21lc3RpY2E8L2VtPiwgc2VuemEgY29uc2lkZXJhcmUgZGltb3N0cmF0YSBsJ2lkZW50aWZpY2F6aW9uZSBzcGVjaWZpY2EgZGVsIDxlbT50YXBww7th4bilPC9lbT4uIExlIHZvY2kgY29udHJhc3NlZ25hdGUgZGEgYXN0ZXJpc2NvIHJpbnZpYW5vIGFkIGFsdHJlIHBhcnRpIGRlbCB2b2x1bWU7IHBlciBpbCBjZWRybyBzaSB2ZWRhIGluIHBhcnRpY29sYXJlIGlsIGNhcGl0b2xvIHN1bGxlIENhcGFubmUsIHBwLiA0MeKAkzQzLjwvcD48cD5MZSBwcC4gNjXigJM2NiB0cmF0dGFubyBsYSBkaXZlcnNpdMOgIGJvdGFuaWNhIGRlbGxlIHN0cnV0dHVyZSBmcnV0dGlmZXJlLCBsYSBjb25zZXJ2YXppb25lIGFsaW1lbnRhcmUsIGxlIGJldmFuZGUgZSBpbCB2YWxvcmUgc2ltYm9saWNvIGRlaSBmcnV0dGkuIEdlbmVzaSAxOjExLCBEZXV0ZXJvbm9taW8gMjA6MTnigJMyMCBlIExldml0aWNvIDE5OjIz4oCTMjUgcmlndWFyZGFubyBnbGkgYWxiZXJpIGRhIGZydXR0byBpbiBnZW5lcmFsZSwgbm9uIHVuYSBzaW5nb2xhIHNwZWNpZS4gTGUgZGVzY3Jpemlvbmkgc3RvcmljaGUgc29ubyBjb25mcm9udGF0ZSBjb24gbGEgbW9yZm9sb2dpYSBlIGxhIG5vbWVuY2xhdHVyYSBhdHR1YWxpOiBzaWNvbmlvLCBwb21vLCBzb3Jvc2lvLCBkcnVwYSBlIHNlbWUgZWR1bGUgbm9uIHNvbm8gc3RydXR0dXJlIGVxdWl2YWxlbnRpLiBMZSBhZmZlcm1hemlvbmkgbnV0cml6aW9uYWxpIGUgbWVkaWNoZSByaWNoaWVkb25vIGZvbnRpIGNvbnRlbXBvcmFuZWUgc3BlY2lmaWNoZS48L3A+PGgyPk5vdGUgY29uY2x1c2l2ZTogY3JpdGVyaSBkaSBsZXR0dXJhIGUgcmlmZXJpbWVudGkgYmlibGljaTwvaDI+PHA+TGUgcHAuIDE3MeKAkzE3MyBkaXN0aW5ndW9ubyBkZW5vbWluYXppb25pIGNvbXVuaSwgZ3J1cHBpIHZlZ2V0YWxpIGUgZGVzY3JpemlvbmkgYW1iaWVudGFsaS4gTCdBdGxhbnRlIG1hbnRpZW5lIHNlcGFyYXRpIGkgZml0b25pbWksIGxlIG1lcmNpIHZlZ2V0YWxpLCBnbGkgYW50cm9wb25pbWksIGkgdG9wb25pbWkgZSBsZSBpbW1hZ2luaSBsZXR0ZXJhcmllOiBuw6kgaWwgbm9tZSBnZW5lcmljbyBuw6kgaWwgbnVtZXJvIGRpIGNpdGF6aW9uaSBkZXRlcm1pbmFubyBkYSBzb2xpIHVuYSBzcGVjaWUgbyBsJ2VzdGVuc2lvbmUgc3RvcmljYSBkZWwgc3VvIGFyZWFsZS4gTGEgbWlub3JlIHZhcmlldMOgIGRpIG5vbWkgbmVsIE51b3ZvIFRlc3RhbWVudG8gdmEgaW50ZXJwcmV0YXRhIGFuY2hlIGNvbnNpZGVyYW5kbyBnZW5lcmUgbGV0dGVyYXJpbywgYW1waWV6emEgZSBmaW5hbGl0w6AgZGVpIHRlc3RpLCBvbHRyZSBhbGxhIHN0b3JpYSBhbWJpZW50YWxlLjwvcD48cD5QZXIgbGEgY29sbGF6aW9uZSBjb24gbGEgQ0VJIDIwMDggc2kgcHJlY2lzYW5vIGFsY3VuaSByaWZlcmltZW50aSBkaSBwLiAxNzE6IDxhIGhyZWY9Imh0dHBzOi8vd3d3LmJpYmJpYWVkdS5pdC9DRUkyMDA4L2F0L1NhbC8xMjkvIj5TYWxtbyAxMjkoMTI4KSw2PC9hPiBwZXIgbCdlcmJhIGRlaSB0ZXR0aSAobm9uIDI5LDYpOyA8YSBocmVmPSJodHRwczovL3d3dy5iaWJiaWFlZHUuaXQvQ0VJMjAwOC9hdC9Fcy8xMC8iPkVzb2RvIDEwLDEyIGUgMTAsMTU8L2E+IHBlciBsYSB2ZWdldGF6aW9uZSBkaXZvcmF0YSBkYWxsZSBjYXZhbGxldHRlIChub24gMTAsMjUpOyA8YSBocmVmPSJodHRwczovL3d3dy5iaWJiaWFlZHUuaXQvQ0VJMjAwOC9hdC9Fei8zNC8iPkV6ZWNoaWVsZSAzNCwxNCBlIDM0LDI5PC9hPiByaXNwZXR0aXZhbWVudGUgcGVyIGkgcGFzY29saSBlIGxhIHZlZ2V0YXppb25lIHJpZ29nbGlvc2E7IDxhIGhyZWY9Imh0dHBzOi8vd3d3LmJpYmJpYWVkdS5pdC9DRUkyMDA4L2F0LzFDci8xMC8iPjEgQ3JvbmFjaGUgMTAsMTI8L2E+IHBlciBsYSBzZXBvbHR1cmEgZGkgSWFiZXMgKG5vbiAxMSwxMikuIElsIGNvbnRlc3RvIGRpIGNpYXNjdW4gcGFzc28gw6ggZXNzZW56aWFsZSBwZXIgZGlzdGluZ3VlcmUgdW5hIGRlc2NyaXppb25lIG1hdGVyaWFsZSBkYSB1bmEgbWV0YWZvcmEgbyBkYSB1bmEgY2F0ZWdvcmlhIHZlZ2V0YWxlLjwvcD48cD5GcmEgaSBub21pIHBlcnNvbmFsaSBkaSBwLiAxNzMsIERpa2xhIGNvbXBhcmUgaW4gR2VuZXNpIDEwLDI3LCBPcmVuIGluIDEgQ3JvbmFjaGUgMiwyNSBlIENhc3NpYSDDqCBsYSBzZWNvbmRhIGRlbGxlIGZpZ2xpZSBkaSBHaW9iYmUgKDQyLDE0KS4gQmV0LVphaXQgaW4gMSBNYWNjYWJlaSA3LDE5IMOoIHVuIGx1b2dvLiBRdWVzdGkgcmlmZXJpbWVudGkgYXBwYXJ0ZW5nb25vIGFsbGEgc3RvcmlhIGxpbmd1aXN0aWNhIGUgY3VsdHVyYWxlLCBub24gY29zdGl0dWlzY29ubyBhbHRyZXR0YW50ZSBhdHRlc3RhemlvbmkgZGkgc3BlY2llIGJvdGFuaWNoZS48L3A+",
+          "excerpt_text": "Monografia italiana di botanica biblica (2013): dieci percorsi tematici, schede illustrate, repertori tassonomici, citazioni bibliche e usi storici.",
+          "status": "publish",
+          "modified_gmt": "2026-11-28 08:20:48",
+          "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/grilli-caiola-guarrera-travaglini-le-piante-nella-bibbia/",
+          "meta": {
+            "pdb_authors": "Maria Grilli Caiola; Paolo Maria Guarrera; Alessandro Travaglini",
+            "pdb_title_full": "Le piante nella Bibbia",
+            "pdb_year": "2013",
+            "pdb_source_type": "book",
+            "pdb_publisher": "Gangemi Editore, Roma",
+            "pdb_edition": "",
+            "pdb_isbn": "9788849227550",
+            "pdb_doi": "",
+            "pdb_url": "",
+            "pdb_rights": "",
+            "pdb_editorial_notes": "Grilli Caiola, Maria; Guarrera, Paolo Maria; Travaglini, Alessandro. Le piante nella Bibbia. Gangemi Editore, Roma, 2013, ISBN 9788849227550. Capitoli pp. 31–168; apparati pp. 169–206. Confronto critico con tassonomia e letteratura moderna.",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "id": 10225,
+      "result": {
+        "success": true,
+        "data": {
+          "id": 10225,
+          "type": "pdb_source",
+          "title": "Testo ebraico interlineare — Isaia 28:4",
+          "body_text": "Riscontro lessicale nella presentazione interlineare: bikkūrāh H1061, non təʾēnāh. Repertorio digitale, non facsimile di edizione critica.Riferimento: Isaia 28:4; bikkūrāh H1061, non təʾēnāh.",
+          "body_html_base64": "PHA+UmlzY29udHJvIGxlc3NpY2FsZSBuZWxsYSBwcmVzZW50YXppb25lIGludGVybGluZWFyZTogYmlra8WrcsSBaCBIMTA2MSwgbm9uIHTJmcq+xJNuxIFoLiBSZXBlcnRvcmlvIGRpZ2l0YWxlLCBub24gZmFjc2ltaWxlIGRpIGVkaXppb25lIGNyaXRpY2EuPC9wPjxwPjxzdHJvbmc+UmlmZXJpbWVudG86PC9zdHJvbmc+IDxhIGhyZWY9Imh0dHBzOi8vYmlibGVodWIuY29tL2ludGVybGluZWFyL2lzYWlhaC8yOC00Lmh0bSI+SXNhaWEgMjg6NDsgYmlra8WrcsSBaCBIMTA2MSwgbm9uIHTJmcq+xJNuxIFoPC9hPi48L3A+",
+          "excerpt_text": "",
+          "status": "publish",
+          "modified_gmt": "2026-12-02 11:15:30",
+          "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/testo-ebraico-interlineare-isaia-284/",
+          "meta": {
+            "pdb_authors": "Tradizione del testo masoretico; Bible Hub (repertorio digitale)",
+            "pdb_title_full": "Testo ebraico interlineare — Isaia 28:4",
+            "pdb_year": "0",
+            "pdb_source_type": "website",
+            "pdb_publisher": "Bible Hub",
+            "pdb_edition": "",
+            "pdb_isbn": "",
+            "pdb_doi": "",
+            "pdb_url": "https://biblehub.com/interlinear/isaiah/28-4.htm",
+            "pdb_rights": "Analisi originale di singoli lemmi e rinvio al testo.",
+            "pdb_editorial_notes": "",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "id": 10229,
+      "result": {
+        "success": true,
+        "data": {
+          "id": 10229,
+          "type": "pdb_source",
+          "title": "Settanta — 1 Maccabei 14:12, vite e fico",
+          "body_text": "Il testo greco distingue ἄμπελος (vite) e συκῆ (albero di fico). Testimone digitale della tradizione greca, non edizione critica identificata.Riferimento: 1Mac14:12, riga 53.",
+          "body_html_base64": "PHA+SWwgdGVzdG8gZ3JlY28gZGlzdGluZ3VlIOG8hM68z4DOtc67zr/PgiAodml0ZSkgZSDPg8+Fzrrhv4YgKGFsYmVybyBkaSBmaWNvKS4gVGVzdGltb25lIGRpZ2l0YWxlIGRlbGxhIHRyYWRpemlvbmUgZ3JlY2EsIG5vbiBlZGl6aW9uZSBjcml0aWNhIGlkZW50aWZpY2F0YS48L3A+PHA+PHN0cm9uZz5SaWZlcmltZW50bzo8L3N0cm9uZz4gPGEgaHJlZj0iaHR0cHM6Ly93d3cuc2VwdHVhZ2ludC5iaWJsZS8tL21ha2thYmFpb24tYS1rZXBoYWxhaW8tMTQiPjFNYWMxNDoxMiwgcmlnYSA1MzwvYT4uPC9wPg==",
+          "excerpt_text": "",
+          "status": "publish",
+          "modified_gmt": "2026-12-02 11:15:44",
+          "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-1-maccabei-1412-vite-e-fico/",
+          "meta": {
+            "pdb_authors": "Tradizione greca della Settanta; The Septuagint: LXX",
+            "pdb_title_full": "Settanta — 1 Maccabei 14:12, vite e fico",
+            "pdb_year": "0",
+            "pdb_source_type": "website",
+            "pdb_publisher": "The Septuagint: LXX",
+            "pdb_edition": "",
+            "pdb_isbn": "",
+            "pdb_doi": "",
+            "pdb_url": "https://www.septuagint.bible/-/makkabaion-a-kephalaio-14",
+            "pdb_rights": "Analisi originale di singoli termini greci; rinvio al testo.",
+            "pdb_editorial_notes": "",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    }
+  ],
+  "checks": {
+    "backup": true,
+    "complete": true,
+    "duplicates": true,
+    "refs": true,
+    "schema": true
+  },
+  "notes": "Variants, lexical notes and rights are not exposed by schema inventory whitelist; verified during draft readback before publishing."
+}
