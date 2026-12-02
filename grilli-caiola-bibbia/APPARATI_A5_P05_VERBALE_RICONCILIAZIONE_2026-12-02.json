@@ -1,7 +1,7 @@
 {
   "phase": "A5-P05",
   "date": "2026-12-02",
-  "status": "reconciliation_complete_pending_user_approval",
+  "status": "closed_definitively_user_approved_with_all_reserves",
   "method": "Read-only delta reconciliation using approved P01–P04 checkpoints and PDB live inventories; no recursive full audit; no WP mutation in P05.",
   "checkpoints": [
     "APPARATI_A5_P01_REGISTRO_JOURNAL_2026-12-02.json",
@@ -195,5 +195,24 @@
     "CEI Nm6:3 direct-access reservation, LXX repeated wording variants; digital not critical facsimile; exact title/URL dedup not equivalence of editions. H8328 opened directly in L03. No full public HTTP or CSS/SEO audit; backup metadata only, no physical restoration test.",
     "H1534/H5488 and G4808/G4810/G1636 remain A7 candidates; no A6–A8 started."
   ],
-  "decision": "All 250 data rows classified in structured matrix; differences explained or reserved. All authorized P04 delta IDs verified. Proposed single closure of A5 subject to explicit approval; no automatic further audit or phase advancement."
+  "decision": "All 250 data rows classified in structured matrix; differences explained or reserved. All authorized P04 delta IDs verified. Proposed single closure of A5 subject to explicit approval; no automatic further audit or phase advancement.",
+  "closure_approval": {
+    "date": "2026-12-02",
+    "previous_checkpoint": {
+      "commit": "eb9a0cfdee467ff83cacef798cca6289881c995e",
+      "blob": "f2d2d3a3af3453e611f16a5d07fe056291730ecf"
+    },
+    "user_instruction": "Approvo il verbale conclusivo A5-P05 e la chiusura definitiva della fase A5, mantenendo tutte le riserve. Aggiorna journal, matrice e roadmap GitHub e predisponi il piano operativo della fase A6 dedicata alle simbologie bibliche, senza effettuare ancora modifiche WordPress. Utilizza esclusivamente il nostro plugin, nessuna chiamata WPVibe, nessuna nuova immagine, A7 e A8 non avviate.",
+    "all_previous_reserves_retained": true,
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "no_recursive_audit": true,
+    "a6": "plan_prepared_not_started",
+    "a6_plan": "APPARATI_A6_PIANO_OPERATIVO_2026-12-02.md",
+    "a6_plan_commit": "e199ab0713b81204fc553aa4b0e1e9ec01c51ede",
+    "a7": "not_started",
+    "a8": "not_started",
+    "bib_r05": "retained"
+  }
 }
