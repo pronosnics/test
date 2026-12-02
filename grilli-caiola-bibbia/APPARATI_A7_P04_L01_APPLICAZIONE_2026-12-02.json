@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L01",
   "date": "2026-12-02",
-  "status": "applied_pending_final_journal",
+  "status": "applied_verified_pending_approval",
   "approval": "User explicitly approved A7-P03 and L01 six editorial appends plus four reused source links; no other writes.",
   "backup": {
     "status": "recent_success_database_reported",
@@ -21,7 +21,9 @@
     "APPARATI_A7_P04_L01_APPLICAZIONE_GRUPPO2_2026-12-02.json": "9d071dbd56ff4333b5e0e3c7cd8d2c80272269b7",
     "APPARATI_A7_P04_L01_APPLICAZIONE_GRUPPO3_2026-12-02.json": "1c73f16e4d23a3b4edb25a554bdf8e09bae97025",
     "APPARATI_A7_P04_L01_NUOVE_RELAZIONI_2026-12-02.json": "b35367736fc1148805e0b4becb355292b7173a60",
-    "APPARATI_A7_P04_L01_VERIFICA_RENDERER_FONTI_2026-12-02.json": "95c090fbd4b52380a560494a2f15ea1477443be6"
+    "APPARATI_A7_P04_L01_VERIFICA_RENDERER_FONTI_2026-12-02.json": "95c090fbd4b52380a560494a2f15ea1477443be6",
+    "APPARATI_A7_P04_L01_VERIFICA_PASSAGE_TERMS_2026-12-02.json": "4e88e37f059801d811d6131b607132c098ecee18",
+    "APPARATI_A7_P04_L01_VERIFICA_IDENTIFICAZIONI_2026-12-02.json": "7a0c6533b175fb1ccbbeacc90ad11e0aea754ad9"
   },
   "checks": {
     "preflight_records": true,
@@ -30,7 +32,9 @@
     "sources": true,
     "body": true,
     "source_delta": true,
-    "renderer": true
+    "renderer": true,
+    "VERIFICA_PASSAGE_TERMS": true,
+    "VERIFICA_IDENTIFICAZIONI": true
   },
   "updated_records": [
     {
@@ -157,7 +161,9 @@
     "new_sources": 0,
     "new_terms": 0,
     "new_identifications": 0,
-    "local_renderer": 6
+    "local_renderer": 6,
+    "VERIFICA_PASSAGE_TERMS": 497,
+    "VERIFICA_IDENTIFICAZIONI": 750
   },
   "reserves": [
     "Three existing sources #4305,#4069,#4300 have incomplete structured bibliographic metadata; #1554 also lacks publisher/edition. No metadata modifications authorized or made. Reused documented localizers, not independently recollated old works in L01.",
