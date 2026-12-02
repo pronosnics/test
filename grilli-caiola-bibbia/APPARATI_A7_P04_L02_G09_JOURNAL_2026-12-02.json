@@ -126,7 +126,7 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "G09 remains open. Await approval of DRAFT-AUDIT-01 technical proposal and obtain exact plugin source package; implement and test in staging, separate approved installation and live read-only preview gate. No G09 remainder or G10 application before gate.",
+  "next": "Obtain original ZIP bytes directly attached or actual verified source in GitHub; implement/test already-approved DRAFT-AUDIT-01. G09 remains open; no publication or installation before respective gates.",
   "formal_approval": "User approved G09 final proposal and textual classification; specifically required draft renderer before publication.",
   "application": {
     "commit": "7f5a200e19c7c688d1302a0ea96ba80a7a09cae5",
@@ -174,7 +174,7 @@
     "commit": "aa85bd43ea65b5d995df1af9ea53714a34b2f2b5",
     "blob": "258c5b04867e4ac837af5404f54969ccd7bfd2d6",
     "verified": true,
-    "status": "proposed_not_implemented",
+    "status": "approved_build_blocked_source_bytes",
     "ability": "pdb/atlas-draft-audit",
     "live_recheck": {
       "id": 10441,
@@ -184,7 +184,15 @@
       "plugin": "0.2.15"
     },
     "source_code_available": false,
-    "approval_required": true,
-    "wordpress_writes": 0
+    "approval_required": false,
+    "wordpress_writes": 0,
+    "formal_approval": "User approved technical design and build; deployment not approved.",
+    "build_preflight": {
+      "path": "PDB_AUTONOMIA_MCP_AUDIT_BOZZE_BUILD_PREFLIGHT_2026-12-02.json",
+      "commit": "15af39dd086c012f5bc3c42786db4a13f193af4e",
+      "blob": "63e6e92250defa9438a841dc8fa8192298d6646a",
+      "verified": true
+    },
+    "deployment_approval_required": true
   }
 }
