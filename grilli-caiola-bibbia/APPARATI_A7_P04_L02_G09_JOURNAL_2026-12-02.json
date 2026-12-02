@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G09",
   "date": "2026-12-02",
-  "status": "partially_applied_verified_draft_gate_passed_pending_continuation",
+  "status": "applied_verified_local_report_pending_approval",
   "user_instruction": "Verbale G08 approvato. G09 verifica e proposta definitiva, nessuna pubblicazione prima di nuova approvazione.",
   "proposal": {
     "path": "APPARATI_A7_P04_L02_G09_PROPOSTA_2026-12-02.json",
@@ -116,7 +116,8 @@
     "Locution classified textually, no dedicated structured field exposed; actual draft validation deferred until approval.",
     "No physical backup verification/restore, no public renderer check in proposal phase, no exhaustive semantic duplicate guarantee.",
     "No new passage terms, quotes, identifications, images or WPVibe. Gen12:6 and eleventh link separate.",
-    "G09 draft renderer unavailable; no bypass. Two dependent sources and four links held. G10 writes not authorized."
+    "Live draft gate verified for #10441; no independent anonymous/role test, global cache/network/write instrumentation or full staging certification. Local renderer not HTTP/browser/head/CSS/JS.",
+    "Bevacqua original facsimile reserve maintained; no fresh independent collation during residual application."
   ],
   "constraints": {
     "wordpress_writes": 0,
@@ -126,7 +127,7 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "G09 remains open. Await explicit continuation approval; recheck backup/schema/snapshots/duplicates and fingerprint before applying only remaining 2 sources, #10441 publication, 4 approved links. No G10 application before closure.",
+  "next": "Approve final G09 report and G10 proposal; recheck preflight before G10 writes.",
   "formal_approval": "User approved G09 final proposal and textual classification; specifically required draft renderer before publication.",
   "application": {
     "commit": "7f5a200e19c7c688d1302a0ea96ba80a7a09cae5",
@@ -165,8 +166,8 @@
   },
   "next_proposal": {
     "path": "APPARATI_A7_P04_L02_G10_PROPOSTA_2026-12-02.json",
-    "commit": "9271dbbf2792a5fe790a266ae2813eefd4c07190",
-    "blob": "b841b37ce0b2fbb8cfb133ac00479ae049ae4fe2",
+    "commit": "b555a085c9d6c7b289bd4e4e5823422ad6bb1f46",
+    "blob": "6292b5cb39b2f5e67f376ddcc0dd674dce4bad58",
     "verified": true
   },
   "technical_proposal": {
@@ -174,7 +175,7 @@
     "commit": "aa85bd43ea65b5d995df1af9ea53714a34b2f2b5",
     "blob": "258c5b04867e4ac837af5404f54969ccd7bfd2d6",
     "verified": true,
-    "status": "live_draft_gate_passed_limited_scope",
+    "status": "approved_live_gate_used_successfully",
     "ability": "pdb/atlas-draft-audit",
     "live_recheck": {
       "id": 10441,
@@ -206,6 +207,79 @@
       "blob": "78f852d24577b656856a502ed1bc5ea6f45ed656",
       "verified": true
     },
-    "deployment_observed": true
+    "deployment_observed": true,
+    "formal_live_approval": "User approved live DRAFT-AUDIT-01 and residual G09."
+  },
+  "final_application": {
+    "path": "APPARATI_A7_P04_L02_G09_VERBALE_CONCLUSIVO_2026-12-02.json",
+    "commit": "77b23823da50508783420cc959d356e3f355bb5b",
+    "blob": "8302d46749954bfa62220ca63ab28f205dc862c3",
+    "verified": true,
+    "counts": {
+      "terms_published": 2,
+      "locution_published": 1,
+      "sources_published": 5,
+      "links_applied": 10,
+      "quotes": 0,
+      "identifications": 0,
+      "passage_terms": 0,
+      "images": 0,
+      "wpvibe": 0
+    },
+    "records": [
+      {
+        "id": 10442,
+        "key": "elate_swete",
+        "modified_gmt": "2026-12-02 17:00:30"
+      },
+      {
+        "id": 10443,
+        "key": "elate_lsj",
+        "modified_gmt": "2026-12-02 17:00:32"
+      },
+      {
+        "id": 10444,
+        "key": "balanos_lsj",
+        "modified_gmt": "2026-12-02 17:00:33"
+      },
+      {
+        "id": 10453,
+        "key": "xyla_swete",
+        "modified_gmt": "2026-12-02 18:29:00"
+      },
+      {
+        "id": 10454,
+        "key": "bevacqua",
+        "modified_gmt": "2026-12-02 18:29:03"
+      },
+      {
+        "id": 10445,
+        "key": "elate",
+        "modified_gmt": "2026-12-02 17:00:35"
+      },
+      {
+        "id": 10446,
+        "key": "balanos",
+        "modified_gmt": "2026-12-02 17:00:37"
+      },
+      {
+        "id": 10441,
+        "key": "xyla_asepta",
+        "modified_gmt": "2026-12-02 18:29:06"
+      }
+    ],
+    "relation_ids": [
+      7486,
+      7487,
+      7488,
+      7489,
+      7490,
+      7491,
+      7492,
+      7493,
+      7494,
+      7495
+    ],
+    "audit": "8/8 local main, H1 unique, no warnings or notes; no HTTP/browser certification"
   }
 }
