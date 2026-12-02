@@ -1,0 +1,70 @@
+{
+  "phase": "A7-P04-L02-G14",
+  "date": "2026-12-02",
+  "status": "scientific_proposal_pending_approval_and_residual_checks",
+  "proposal": {
+    "path": "grilli-caiola-bibbia/APPARATI_A7_P04_L02_G14_PROPOSTA_2026-12-02.json",
+    "commit": "353f76d8e72226f7db0a2cf2d0d1128476feeb29",
+    "blob": "482ceabd32b29d727db541ec14b737fbf7cbe6bb",
+    "verified": true
+  },
+  "counts": {
+    "terms": 2,
+    "new_sources": 4,
+    "reused_sources": [
+      775,
+      10499
+    ],
+    "bibliographic_links": 6,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0
+  },
+  "preflight": {
+    "live_terms": 249,
+    "live_sources": 2633,
+    "term_inventory_complete": true,
+    "term_matches_exact": 0,
+    "related_non_equivalent": [
+      10310,
+      10376,
+      10464
+    ],
+    "source_search_complete": true,
+    "source_queries": 20,
+    "new_candidate_matches": 0,
+    "reused_url_matches": [
+      10499
+    ],
+    "comparison_versions": {
+      "775": "2026-11-28 08:20:48",
+      "10260": "2026-12-02 11:17:32",
+      "10310": "2026-12-02 13:18:23",
+      "10376": "2026-12-02 14:53:07",
+      "10464": "2026-12-02 18:42:15",
+      "10499": "2026-12-02 19:13:58"
+    }
+  },
+  "decisions": [
+    "G14 two candidates only, not a forced group of three. F034 separate contextual adjective; H1061 explicitly listed as extra priority in P03, distinct from H1063.",
+    "Reuse #10499 actual verse URL supporting H1061 although existing source title focuses on H1643; no edit to source.",
+    "Defer L03 rectification #10260 and #748/#749; do not correct automatically here. Reconcile entire 73-form register after G14 before closure; contextual/nonbotanical and unresolved forms not automatically published."
+  ],
+  "reserves": [
+    "All previous reserves retained including H5669 and H6016.",
+    "Ap15:6 variants not collated; no fabricated Strong number for Greek adjective.",
+    "H1061/H1063 indexing discrepancy maintained; Is28:4 direct interlinear H1063, no H1061 association to it. BDB online forms index not identical to lexical article.",
+    "Facsimiles and critical apparatus not collated; Swete digital edition year unspecified.",
+    "Before application verify new-source titles/URL variants, backup/schema, snapshots, verse aliases and relations; authenticated draft audit and fingerprint reconfirmation."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A7": "open",
+    "A8": "not_started",
+    "B": "not_started"
+  },
+  "next": "Approvazione verbale G13 e proposta G14; preflight e applicazione esclusivamente autorizzata; successivamente riconciliazione 73 forme e G01–G14 prima di L03."
+}
