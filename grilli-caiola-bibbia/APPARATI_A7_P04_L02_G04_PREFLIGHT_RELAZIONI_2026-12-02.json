@@ -1,0 +1,116 @@
+{
+  "map": {
+    "settanta-swete-giobbe-30-4-alimon": 10353,
+    "lsj-halimos-halimon": 10354,
+    "settanta-swete-giobbe-8-11-papiro": 10355,
+    "lsj-papyros": 10356,
+    "settanta-swete-isaia-44-4-salice": 10357,
+    "lsj-itea": 10358,
+    "halimon": 10359,
+    "papyros": 10360,
+    "itea": 10361
+  },
+  "before": [
+    {
+      "id": 10359,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10360,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10361,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "term": "halimon",
+      "source_key": "settanta-swete-giobbe-30-4-alimon",
+      "locator": "Gb 30:4, ἅλιμα",
+      "claim": "Attestazione testuale della forma"
+    },
+    {
+      "term": "halimon",
+      "source_key": "lsj-halimos-halimon",
+      "locator": "LSJ, s.v. ἅλιμος, II, sostantivo ἅλιμον",
+      "claim": "Significato lessicografico e varianti; non prova tassonomica"
+    },
+    {
+      "term": "halimon",
+      "source_id": 775,
+      "locator": "Tabella 12, p.190, Atriplex halimus",
+      "claim": "Denominazione storica comparativa, non identificazione esclusiva"
+    },
+    {
+      "term": "papyros",
+      "source_key": "settanta-swete-giobbe-8-11-papiro",
+      "locator": "Gb 8:11, πάπυρος",
+      "claim": "Attestazione testuale della forma"
+    },
+    {
+      "term": "papyros",
+      "source_key": "lsj-papyros",
+      "locator": "LSJ, s.v. πάπυρος",
+      "claim": "Significato lessicografico e varianti; non prova tassonomica"
+    },
+    {
+      "term": "papyros",
+      "source_id": 775,
+      "locator": "Tabella 12, p.191, Cyperus papyrus",
+      "claim": "Denominazione storica comparativa, non identificazione esclusiva"
+    },
+    {
+      "term": "itea",
+      "source_key": "settanta-swete-isaia-44-4-salice",
+      "locator": "Is 44:4, ἰτέα",
+      "claim": "Attestazione testuale della forma"
+    },
+    {
+      "term": "itea",
+      "source_key": "lsj-itea",
+      "locator": "LSJ, s.v. ἰτέα",
+      "claim": "Significato lessicografico e varianti; non prova tassonomica"
+    },
+    {
+      "term": "itea",
+      "source_id": 775,
+      "locator": "Tabella 12, p.192, Salix alba",
+      "claim": "Denominazione storica comparativa, non identificazione esclusiva"
+    }
+  ]
+}
