@@ -1,0 +1,441 @@
+{
+  "phase": "A7-P04-L02-G11",
+  "date": "2026-12-02",
+  "status": "applied_verified_local_report_pending_approval",
+  "proposal_blob": "6c34fdc813aef5f119a1cca52c16ecf3f0b10fde",
+  "preflight": {
+    "snapshot_matches": 10,
+    "source_scan": 2616,
+    "term_scan": 240,
+    "quote_scan": 390,
+    "quote_coordinate_results": {
+      "Gen41:35": [],
+      "Gdc15:5": [],
+      "Gen42:1": []
+    },
+    "exact_source_duplicates": 0,
+    "backup_metadata_only": true,
+    "scientific": "six digital resources reread directly, no original facsimile collation"
+  },
+  "draft_gate": {
+    "extension": "0.1.1",
+    "audit_blob": "0563b160207af50deb5cff52ca6c1b7a479f4f2c",
+    "verified": true,
+    "count": 9,
+    "repeat_fingerprint_match": 9
+  },
+  "records": [
+    {
+      "id": 10476,
+      "key": "bar_bdb",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:56:13",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/bar-bdb-lessico-cerealicolo/"
+    },
+    {
+      "id": 10477,
+      "key": "bar_text",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:56:17",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/bar-text-lessico-cerealicolo/"
+    },
+    {
+      "id": 10478,
+      "key": "qamah_bdb",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:56:22",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/qamah-bdb-lessico-cerealicolo/"
+    },
+    {
+      "id": 10479,
+      "key": "qamah_text",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:56:25",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/qamah-text-lessico-cerealicolo/"
+    },
+    {
+      "id": 10480,
+      "key": "sheber_bdb",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:56:30",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/sheber-bdb-lessico-cerealicolo/"
+    },
+    {
+      "id": 10481,
+      "key": "sheber_text",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:56:34",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/sheber-text-lessico-cerealicolo/"
+    },
+    {
+      "id": 10482,
+      "key": "bar",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:56:37",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/bar-h1250/"
+    },
+    {
+      "id": 10483,
+      "key": "qamah",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:56:41",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/qamah-h7054/"
+    },
+    {
+      "id": 10484,
+      "key": "sheber",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:56:44",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/sheber-h7668/"
+    }
+  ],
+  "relations": [
+    {
+      "term": "bar",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7505",
+            "source_id": "10476",
+            "object_type": "pdb_term",
+            "object_id": "10482",
+            "page_start": "",
+            "page_end": "",
+            "locator": "H1250",
+            "claim_summary": "Significato lessicografico cerealicolo e distinzione dei sensi",
+            "checked_at": "2026-12-02 19:57:15"
+          },
+          {
+            "id": "7506",
+            "source_id": "10477",
+            "object_type": "pdb_term",
+            "object_id": "10482",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Gen 41:35",
+            "claim_summary": "Attestazione della forma ebraica nel contesto cerealicolo",
+            "checked_at": "2026-12-02 19:57:17"
+          },
+          {
+            "id": "7507",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10482",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p. 193, Triticum sp.",
+            "claim_summary": "Concordanza storica del lessico cerealicolo; non identificazione botanica automatica",
+            "checked_at": "2026-12-02 19:57:18"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    },
+    {
+      "term": "qamah",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7508",
+            "source_id": "10478",
+            "object_type": "pdb_term",
+            "object_id": "10483",
+            "page_start": "",
+            "page_end": "",
+            "locator": "H7054",
+            "claim_summary": "Significato lessicografico cerealicolo e distinzione dei sensi",
+            "checked_at": "2026-12-02 19:57:20"
+          },
+          {
+            "id": "7509",
+            "source_id": "10479",
+            "object_type": "pdb_term",
+            "object_id": "10483",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Gdc 15:5",
+            "claim_summary": "Attestazione della forma ebraica nel contesto cerealicolo",
+            "checked_at": "2026-12-02 19:57:22"
+          },
+          {
+            "id": "7510",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10483",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p. 193, Triticum sp.",
+            "claim_summary": "Concordanza storica del lessico cerealicolo; non identificazione botanica automatica",
+            "checked_at": "2026-12-02 19:57:24"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    },
+    {
+      "term": "sheber",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7511",
+            "source_id": "10480",
+            "object_type": "pdb_term",
+            "object_id": "10484",
+            "page_start": "",
+            "page_end": "",
+            "locator": "H7668",
+            "claim_summary": "Significato lessicografico cerealicolo e distinzione dei sensi",
+            "checked_at": "2026-12-02 19:57:26"
+          },
+          {
+            "id": "7512",
+            "source_id": "10481",
+            "object_type": "pdb_term",
+            "object_id": "10484",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Gen 42:1",
+            "claim_summary": "Attestazione della forma ebraica nel contesto cerealicolo",
+            "checked_at": "2026-12-02 19:57:28"
+          },
+          {
+            "id": "7513",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10484",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p. 193, Triticum sp.",
+            "claim_summary": "Concordanza storica del lessico cerealicolo; non identificazione botanica automatica",
+            "checked_at": "2026-12-02 19:57:30"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    }
+  ],
+  "audit": {
+    "mode": "local",
+    "items": [
+      {
+        "id": 10476,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10477,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10478,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10479,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10480,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10481,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10482,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10483,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10484,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      }
+    ],
+    "count": 9,
+    "public_http_verified": false
+  },
+  "reused_source_775_unchanged": true,
+  "counts": {
+    "terms_published": 3,
+    "sources_published": 6,
+    "links_applied": 9,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0,
+    "images": 0,
+    "wpvibe": 0
+  },
+  "reserves": [
+    "All previous reserves retained.",
+    "BDB digitized text and interlinear read; original facsimiles not collated.",
+    "Do not conflate grain, standing crops and commodity with specific Triticum taxa. No new associations or identifications.",
+    "No WordPress writes G11 before approval. G10 report formal approval pending.",
+    "No original facsimile collation. Exact duplicate search is not exhaustive semantic identity. Local renderer not HTTP/browser/head/CSS/JS. Backup metadata only, no physical verification or restore. Live draft audit validated for term and source types, not global role/cache/side-effect instrumentation. Three absent quote coordinates reserved for separate approval."
+  ],
+  "verified": true
+}
