@@ -406,10 +406,13 @@
       "alternate_matches": [],
       "generic_chapter_candidates": [],
       "flags": [],
-      "review_classification": "preface_context_standalone_absent",
+      "review_classification": "context_present_partial_range",
       "targeted_review": {
-        "class": "preface_context_standalone_absent",
-        "reason": "Printed pp7–8 preface: linen in preface; not automatic standalone monograph."
+        "class": "context_present_partial_range",
+        "reason": "Ap19:8 present in linen monograph; not proof all vv8–14 addressed.",
+        "plant_ids": [
+          "1976"
+        ]
       }
     },
     {
@@ -7672,7 +7675,14 @@
       "alternate_matches": [],
       "generic_chapter_candidates": [],
       "flags": [],
-      "review_classification": "no_direct_coordinate_match"
+      "review_classification": "context_present_no_standalone",
+      "targeted_review": {
+        "class": "context_present_no_standalone",
+        "plant_ids": [
+          "1976"
+        ],
+        "reason": "Lk23:53 explicitly treated in linen monograph."
+      }
     },
     {
       "id": "I260",
@@ -8027,7 +8037,15 @@
       "alternate_matches": [],
       "generic_chapter_candidates": [],
       "flags": [],
-      "review_classification": "no_direct_coordinate_match"
+      "review_classification": "refuso_corrected_in_existing_context",
+      "targeted_review": {
+        "class": "refuso_corrected_in_existing_context",
+        "plant_ids": [
+          "1976"
+        ],
+        "reason": "Printed p156 incorrectly cites Mk15:26 for shroud; CEI/Greek NT Mk15:46 has linen, correctly cited in #1976. No new standalone automatically.",
+        "url": "https://www.bibbiaedu.it/CEI2008/nt/Mc/15/"
+      }
     },
     {
       "id": "I273",
@@ -8876,7 +8894,14 @@
       "alternate_matches": [],
       "generic_chapter_candidates": [],
       "flags": [],
-      "review_classification": "no_direct_coordinate_match"
+      "review_classification": "context_present_no_standalone",
+      "targeted_review": {
+        "class": "context_present_no_standalone",
+        "plant_ids": [
+          "1976"
+        ],
+        "reason": "Mt27:59 explicitly treated in linen monograph."
+      }
     },
     {
       "id": "I305",
@@ -9435,12 +9460,16 @@
       "alternate_matches": [],
       "generic_chapter_candidates": [],
       "flags": [],
-      "review_classification": "standalone_coordinate_absent_context_verified",
+      "review_classification": "context_present_no_standalone",
       "targeted_review": {
-        "class": "standalone_coordinate_absent_context_verified",
+        "class": "context_present_no_standalone",
         "ids": [],
-        "reason": "Printed pp72 and 74 explicitly quote 1Pt1:24–25; p74 links field flowers; no 1 Peter book code or title in saved quote inventory. Scientific relevance candidate; not corpus-wide absence.",
-        "url": "https://www.bibbiaedu.it/CEI2008/nt/1Pt/1/"
+        "reason": "1Pt1:24–25 explicitly quoted on printed pp72,74, already discussed in two plant monographs; no autonomous pdb_quote, no scientific omission proved.",
+        "url": "https://www.bibbiaedu.it/CEI2008/nt/1Pt/1/",
+        "plant_ids": [
+          "4774",
+          "4752"
+        ]
       }
     },
     {
@@ -11648,17 +11677,19 @@
   "review_counts": {
     "partial_overlap": 48,
     "exact_coordinate": 134,
-    "preface_context_standalone_absent": 12,
+    "preface_context_standalone_absent": 11,
     "invalid_verse_context_verified": 1,
-    "no_direct_coordinate_match": 144,
+    "context_present_partial_range": 1,
+    "no_direct_coordinate_match": 141,
     "covered_by_interval_or_union": 49,
     "known_A1_refuso_existing": 1,
     "known_contextual_refuso_candidate": 1,
     "known_A1_refuso_existing_or_contextual": 1,
     "refuso_candidate_source_context_verified": 1,
     "generic_reference": 3,
+    "context_present_no_standalone": 3,
+    "refuso_corrected_in_existing_context": 1,
     "canonical_numbering_equivalence": 1,
-    "standalone_coordinate_absent_context_verified": 1,
     "invalid_range_context_verified": 1
   },
   "targeted_native_printed_pages": [
