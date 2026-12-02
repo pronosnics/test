@@ -1,0 +1,83 @@
+{
+  "phase": "A6-P04-L01",
+  "date": "2026-12-02",
+  "status": "proposal_pending_approval",
+  "approval": "A6-P03 approved, P04-L01 proposal only authorized",
+  "proposal": {
+    "file": "APPARATI_A6_P04_L01_PROPOSTA_2026-12-02.json",
+    "commit": "e4577cf1eb9bf892a2696bdb2219157f7b8c1ed8",
+    "blob": "38fd2a994c24dcf686726f8a28550c5d786eed56"
+  },
+  "checkpoints": [
+    {
+      "file": "APPARATI_A6_P04_L01_DEDUP_FONTI_2026-12-02.json",
+      "blob": "a0855c3527f8d2632f538381315d42cbcf66d676"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_SNAPSHOT_2026-12-02.json",
+      "blob": "26ae556f672a619e501bb3916d086ec5cad0c7cd"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_RELAZIONI_2026-12-02.json",
+      "blob": "eda113435f004779f85f9c28240d89b53e0b498c"
+    }
+  ],
+  "counts": {
+    "entries": 13,
+    "associations": 22,
+    "source_candidates": 12,
+    "new_links": 24,
+    "new_links_existing_sources": 10,
+    "new_links_new_sources": 14,
+    "existing_775": 5,
+    "existing_relations_read": 55
+  },
+  "checks": {
+    "all_22_ids": true,
+    "unique_ids": true,
+    "all_published": true,
+    "no_heading_duplicate": true,
+    "no_duplicate_pair": true,
+    "all_relations_complete": true,
+    "no_write_approval": true,
+    "all_candidate_exact_queries_clear": true
+  },
+  "source_verification": {
+    "direct_CEI": "11 chapters opened and verse text located; Is55:12–13, Sir24:14–15 and Ger11:16–17 directly confirmed; exact URL and verse localizer recorded in proposal",
+    "Naude2018": "Direct article examples 4 and 8; existing #7753; DOI verified",
+    "Irenaeus": "Direct translated III.9.2, Roberts and Rambaut, ANF 1, 1885; edition metadata read",
+    "Greek": "Septuagint.bible institutional digital witness Sir24:14–15; not critical edition; wording directly checked",
+    "BenSira2023": "metadata and abstract only, DOI 10.2307/jj.10574839.20; excluded from new records",
+    "dedup": "two complete native exact scans, 2522 all statuses six pages each, 17 initial queries + 24 exact candidate title/URL queries; no candidate exact matches; live source inventory title scan; not exhaustive semantic equivalence"
+  },
+  "reserves": [
+    "All prior reserves retained, including facsimile and pdb_symbolism renderer/write. No new links to taxa or lemmas; galbanum #1758/#1756 already linked; #531 oil-tree and #532 conifer caution; #2051 olivo no automatic identification. No changes to meta or template.",
+    "Direct CEI chapter verse text checked in this turn, Ger11:16–17 resolved direct; Greek witness institutional digital text, not critical edition; Irenaeus translation, not Greek critical edition. 2023 chapter abstract only. No claims of independent full source collation in prior P03; current targeted rechecks documented.",
+    "Exact source search 2522 all statuses, six pages; separate live source inventory title scan; no semantic exhaustive dedup. Candidate exact titles to recheck before applying; backup not yet checked because no mutation authorized.",
+    "Contextual related IDs are references for editor, not authorized changes; the exact text of proposed paragraphs is stored. CEI chapter source for #2051 cited in prose, no duplicate source record. No WP writes, WPVibe calls or images."
+  ],
+  "excluded_or_deferred": {
+    "context_only": [
+      "T11-08-S01-R1 (Susanna, separate lemma proposal)"
+    ],
+    "retain_or_context": [
+      "T11-19-S01-R1",
+      "T11-21-S01-R1"
+    ],
+    "reserve_only": [
+      "Sir24:19",
+      "Gb29:19"
+    ],
+    "new_passages": "later lot",
+    "ben_sira_2023": "Naudé & Miller-Naudé, Biblical plant hermeneutics and the translation of plants and plant products in the book of Ben Sira 24:13–17, in Like Nails Firmly Fixed (Qoh 12:11), Peeters 2023 pp295–325, DOI10.2307/jj.10574839.20; metadata/abstract only, not proposed as new source; full text not obtained"
+  },
+  "operations": {
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "a1_a5": "closed",
+    "a7_a8": "not_started",
+    "bib_r05": "retained"
+  },
+  "next": "After explicit approval, check backup, freshness, exact candidate-title and relation dedup, apply only approved additions, reread and audit local renderer, update journal/matrix/roadmap."
+}
