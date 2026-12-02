@@ -126,7 +126,7 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Resolve G09 draft preview gate: user can manually verify authenticated preview or authorize a scoped plugin preview ability. Do not publish 10441 without gate. G10 preliminary only.",
+  "next": "G09 remains open. Await approval of DRAFT-AUDIT-01 technical proposal and obtain exact plugin source package; implement and test in staging, separate approved installation and live read-only preview gate. No G09 remainder or G10 application before gate.",
   "formal_approval": "User approved G09 final proposal and textual classification; specifically required draft renderer before publication.",
   "application": {
     "commit": "7f5a200e19c7c688d1302a0ea96ba80a7a09cae5",
@@ -168,5 +168,23 @@
     "commit": "9271dbbf2792a5fe790a266ae2813eefd4c07190",
     "blob": "b841b37ce0b2fbb8cfb133ac00479ae049ae4fe2",
     "verified": true
+  },
+  "technical_proposal": {
+    "path": "PDB_AUTONOMIA_MCP_AUDIT_BOZZE_PROPOSTA_2026-12-02.md",
+    "commit": "aa85bd43ea65b5d995df1af9ea53714a34b2f2b5",
+    "blob": "258c5b04867e4ac837af5404f54969ccd7bfd2d6",
+    "verified": true,
+    "status": "proposed_not_implemented",
+    "ability": "pdb/atlas-draft-audit",
+    "live_recheck": {
+      "id": 10441,
+      "status": "draft",
+      "source_citations": 0,
+      "audit_error": "not_public",
+      "plugin": "0.2.15"
+    },
+    "source_code_available": false,
+    "approval_required": true,
+    "wordpress_writes": 0
   }
 }
