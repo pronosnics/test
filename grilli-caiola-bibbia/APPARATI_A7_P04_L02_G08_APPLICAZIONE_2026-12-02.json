@@ -1,0 +1,440 @@
+{
+  "phase": "A7-P04-L02-G08",
+  "date": "2026-12-02",
+  "status": "applied_verified_local_report_pending_approval",
+  "proposal_blob": "f7343f469402b5acff3ea68d63b6841d95cebdbf",
+  "preflight": {
+    "snapshot_matches": 22,
+    "register_blobs_match": 3,
+    "source_scan": 2599,
+    "term_scan": 231,
+    "exact_duplicates": 0,
+    "backup_metadata_only": true,
+    "scientific_verification": "Three Swete texts directly rechecked; three Scaife pages unavailable on direct recheck, indexed Scaife and corroborating lexicon results confirm relevant senses."
+  },
+  "records": [
+    {
+      "id": 10423,
+      "key": "karyon_swete",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 16:44:27",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-karyon-genesi-43-11/"
+    },
+    {
+      "id": 10424,
+      "key": "karyon_lex",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 16:44:28",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/scaife-karyon-lemma-13707/"
+    },
+    {
+      "id": 10425,
+      "key": "thymiama_swete",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 16:44:30",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-thymiama-esodo-30/"
+    },
+    {
+      "id": 10426,
+      "key": "thymiama_lsj",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 16:44:32",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-thymiama/"
+    },
+    {
+      "id": 10427,
+      "key": "terebinthos_swete",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 16:44:33",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-terebinthos-genesi-35-4/"
+    },
+    {
+      "id": 10428,
+      "key": "terebinthos_lsj",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 16:44:34",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-terminthos-varianti/"
+    },
+    {
+      "id": 10429,
+      "key": "karyon",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 16:44:36",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/karyon/"
+    },
+    {
+      "id": 10430,
+      "key": "thymiama",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 16:44:38",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/thymiama/"
+    },
+    {
+      "id": 10431,
+      "key": "terebinthos",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 16:44:39",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/terebinthos/"
+    }
+  ],
+  "relations": [
+    {
+      "term": "karyon",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7476",
+            "source_id": "10423",
+            "object_type": "pdb_term",
+            "object_id": "10429",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Gen 43:11",
+            "claim_summary": "Attestazione testuale della denominazione greca",
+            "checked_at": "2026-12-02 17:45:07"
+          },
+          {
+            "id": "7477",
+            "source_id": "10424",
+            "object_type": "pdb_term",
+            "object_id": "10429",
+            "page_start": "",
+            "page_end": "",
+            "locator": "lemma 13707",
+            "claim_summary": "Significato generale e morfologia del lemma",
+            "checked_at": "2026-12-02 17:45:08"
+          },
+          {
+            "id": "7478",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10429",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p.190, Amygdalus communis",
+            "claim_summary": "Concordanza storica comparativa, non determinazione botanica",
+            "checked_at": "2026-12-02 17:45:10"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    },
+    {
+      "term": "thymiama",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7479",
+            "source_id": "10425",
+            "object_type": "pdb_term",
+            "object_id": "10430",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Es 30:34–37",
+            "claim_summary": "Attestazione testuale della denominazione greca",
+            "checked_at": "2026-12-02 17:45:13"
+          },
+          {
+            "id": "7480",
+            "source_id": "10426",
+            "object_type": "pdb_term",
+            "object_id": "10430",
+            "page_start": "",
+            "page_end": "",
+            "locator": "s.v. θυμίαμα",
+            "claim_summary": "Significati lessicografici storici e limiti dell’identificazione specifica",
+            "checked_at": "2026-12-02 17:45:14"
+          },
+          {
+            "id": "7481",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10430",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p.190, Commiphora gileadensis",
+            "claim_summary": "Concordanza storica comparativa, non determinazione botanica",
+            "checked_at": "2026-12-02 17:45:16"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    },
+    {
+      "term": "terebinthos",
+      "read": {
+        "kind": "source_citations",
+        "total": 4,
+        "items": [
+          {
+            "id": "7482",
+            "source_id": "10427",
+            "object_type": "pdb_term",
+            "object_id": "10431",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Gen 35:4",
+            "claim_summary": "Attestazione testuale della denominazione greca",
+            "checked_at": "2026-12-02 17:45:18"
+          },
+          {
+            "id": "7483",
+            "source_id": "10428",
+            "object_type": "pdb_term",
+            "object_id": "10431",
+            "page_start": "",
+            "page_end": "",
+            "locator": "s.v. τέρμινθος",
+            "claim_summary": "Significati lessicografici storici e limiti dell’identificazione specifica",
+            "checked_at": "2026-12-02 17:45:20"
+          },
+          {
+            "id": "7484",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10431",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p.192, Pistacia atlantica; Pistacia palaestina",
+            "claim_summary": "Concordanza storica comparativa, non determinazione botanica",
+            "checked_at": "2026-12-02 17:45:21"
+          },
+          {
+            "id": "7485",
+            "source_id": "10423",
+            "object_type": "pdb_term",
+            "object_id": "10431",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Gen 43:11, τερέμινθον",
+            "claim_summary": "Attestazione della variante, contesto di prodotti",
+            "checked_at": "2026-12-02 17:45:23"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    }
+  ],
+  "audit": {
+    "mode": "local",
+    "items": [
+      {
+        "id": 10423,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10424,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10425,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10426,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10427,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10428,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10429,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10430,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10431,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      }
+    ],
+    "count": 9,
+    "public_http_verified": false
+  },
+  "reused_source_775_unchanged": true,
+  "counts": {
+    "terms": 3,
+    "sources": 6,
+    "links": 10,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0,
+    "images": 0,
+    "wpvibe": 0
+  },
+  "reserves": [
+    "All prior reservations retained.",
+    "Gen 12:6 separate and not created.",
+    "No botanical species inference from a generic fruit or incense; historical taxon labels retained as such.",
+    "Gen 43:11 source shared, no duplicate; extra crosslink to terebinthos proposed, not applied.",
+    "No new passage_terms, quotes, identifications, images or WPVibe.",
+    "All previous A1–A6, BIB-R05, A7 and G01–G07 reservations retained.",
+    "LSJ κάρυον page not accessible; direct morphological lemma page supports gloss and form. LSJ τέρμινθος autonomous page not accessible, two pertinent indexed excerpts only. LSJ θυμίαμα read directly.",
+    "No physical backup verification or restore; no public HTTP renderer test in proposal phase; no exhaustive semantic duplicate guarantee or complete critical apparatus.",
+    "The potential extra θυμίαμα–Gen 43:11 source link is excluded from approved ten-link scope until separately authorized."
+  ],
+  "additional_reserves": [
+    "Direct recheck of all three Scaife URLs unavailable, earlier direct reading reported by proposal not independently repeated; relevant indexed results corroborated.",
+    "No exhaustive semantic equivalence, physical backup or restore verification, no public HTTP renderer verification.",
+    "Gen 12:6 and eleventh link excluded."
+  ],
+  "verified": true
+}
