@@ -1,0 +1,175 @@
+{
+  "phase": "A7-P04-L02-G07",
+  "date": "2026-12-02",
+  "status": "preliminary_scientific_proposal_no_wordpress_writes",
+  "register": "APPARATI_A7_P03_REGISTRO_VERIFICA_73_FORME_2026-12-02.json",
+  "register_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
+  "terms": [
+    {
+      "key": "kedros",
+      "lemma": "κέδρος",
+      "transliteration": "kédros",
+      "language": "grc",
+      "gloss": "Cedro o conifera designata dal termine greco storico",
+      "body": "Il testo greco di Ezechiele 27:5 secondo Swete menziona il legno proveniente dal Senir nella descrizione della nave di Tiro. Il LSJ documenta anche usi classici riferiti a ginepri: non si può dedurre automaticamente Cedrus libani da ogni occorrenza del lemma. Distinguere il testo greco dalla tradizione ebraica e dalla tassonomia moderna.",
+      "register_row": "T12-013",
+      "attestation": "κέδρος ἐκ Σενείρ",
+      "locator": "Ez 27:5"
+    },
+    {
+      "key": "myrsine",
+      "lemma": "μυρσίνη",
+      "transliteration": "myrsínē",
+      "language": "grc",
+      "gloss": "Mirto; nel greco classico anche corona di mirto",
+      "body": "In Isaia 55:13 secondo Swete, il mirto compare nella trasformazione simbolica della vegetazione. Il LSJ distingue anche usi derivati relativi alle corone di mirto. Il referente botanico tradizionale è Myrtus communis, senza trasferire automaticamente la determinazione specifica a ogni uso del lemma.",
+      "register_row": "T12-050",
+      "attestation": "μυρσίνη",
+      "locator": "Is 55:13"
+    },
+    {
+      "key": "drys",
+      "lemma": "δρῦς",
+      "transliteration": "drŷs",
+      "language": "grc",
+      "gloss": "Quercia; in usi storici anche albero in senso ampio",
+      "body": "La Settanta secondo Swete descrive il grande albero presso Sichem in Genesi 12:6. Il lemma greco è generalmente riferito alla quercia, ma il suo campo storico è più ampio. Non equivale necessariamente a una particolare specie di Quercus e va distinto da πρῖνος e dai diversi termini ebraici.",
+      "register_row": "T12-063",
+      "attestation": "δρῦν τὴν ὑψηλήν",
+      "locator": "Gen 12:6"
+    }
+  ],
+  "sources": [
+    {
+      "key": "kedros_swete",
+      "title": "Settanta (Swete) — Ez 27:5",
+      "author": "H. B. Swete (ed.)",
+      "url": "https://biblehub.com/sepd/ezekiel/27.htm",
+      "locator": "Ez 27:5",
+      "verification": "testo greco letto direttamente"
+    },
+    {
+      "key": "kedros_lsj",
+      "title": "LSJ — κέδρος",
+      "author": "H. G. Liddell, R. Scott, H. S. Jones",
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n56384/",
+      "locator": "s.v. κέδρος",
+      "verification": "voce letta direttamente"
+    },
+    {
+      "key": "myrsine_swete",
+      "title": "Settanta (Swete) — Is 55:13",
+      "author": "H. B. Swete (ed.)",
+      "url": "https://biblehub.com/sepd/isaiah/55.htm",
+      "locator": "Is 55:13",
+      "verification": "testo greco letto direttamente"
+    },
+    {
+      "key": "myrsine_lsj",
+      "title": "LSJ — μυρσίνη",
+      "author": "H. G. Liddell, R. Scott, H. S. Jones",
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n69389/",
+      "locator": "s.v. μυρσίνη",
+      "verification": "voce letta direttamente; Is 41:19 attestato anche nel testo greco consultato, non aggiungere una fonte senza dedup separato"
+    },
+    {
+      "key": "drys_swete",
+      "title": "Settanta (Swete) — Gen 12:6",
+      "author": "H. B. Swete (ed.)",
+      "url": "https://biblehub.com/sepd/genesis/12.htm",
+      "locator": "Gen 12:6",
+      "verification": "testo greco letto direttamente"
+    },
+    {
+      "key": "drys_lsj",
+      "title": "LSJ — δρῦς",
+      "author": "H. G. Liddell, R. Scott, H. S. Jones",
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n28512/",
+      "locator": "s.v. δρῦς",
+      "verification": "estratto LSJ indicizzato consultato, apertura integrale Scaife fallita; riserva esplicita, completare prima di pubblicare"
+    }
+  ],
+  "source_links": [
+    {
+      "term": "kedros",
+      "source_key": "kedros_swete",
+      "locator": "Ez 27:5",
+      "claim": "Attestazione testuale della forma κέδρος ἐκ Σενείρ"
+    },
+    {
+      "term": "kedros",
+      "source_key": "kedros_lsj",
+      "locator": "s.v. κέδρος",
+      "claim": "Significato lessicografico storico e limiti tassonomici"
+    },
+    {
+      "term": "kedros",
+      "source_id": 775,
+      "locator": "Tabella 12, T12-013",
+      "claim": "Concordanza storica comparativa; verificare pagina e localizzatore definitivo"
+    },
+    {
+      "term": "myrsine",
+      "source_key": "myrsine_swete",
+      "locator": "Is 55:13",
+      "claim": "Attestazione testuale della forma μυρσίνη"
+    },
+    {
+      "term": "myrsine",
+      "source_key": "myrsine_lsj",
+      "locator": "s.v. μυρσίνη",
+      "claim": "Significato lessicografico storico e limiti tassonomici"
+    },
+    {
+      "term": "myrsine",
+      "source_id": 775,
+      "locator": "Tabella 12, T12-050",
+      "claim": "Concordanza storica comparativa; verificare pagina e localizzatore definitivo"
+    },
+    {
+      "term": "drys",
+      "source_key": "drys_swete",
+      "locator": "Gen 12:6",
+      "claim": "Attestazione testuale della forma δρῦν τὴν ὑψηλήν"
+    },
+    {
+      "term": "drys",
+      "source_key": "drys_lsj",
+      "locator": "s.v. δρῦς",
+      "claim": "Significato lessicografico storico e limiti tassonomici"
+    },
+    {
+      "term": "drys",
+      "source_id": 775,
+      "locator": "Tabella 12, T12-063",
+      "claim": "Concordanza storica comparativa; verificare pagina e localizzatore definitivo"
+    }
+  ],
+  "counts": {
+    "terms": 3,
+    "new_source_candidates": 6,
+    "reused_sources": [
+      775
+    ],
+    "link_candidates": 9
+  },
+  "preflight": {
+    "live_terms": 228,
+    "normalized_candidate_matches": 0,
+    "source_records": 2593,
+    "exact_url_matches": 0,
+    "scope": "all statuses; title and semantic comparison pending"
+  },
+  "reserves": [
+    "Completare controllo titoli, equivalenze editoriali, URL varianti e localizzatori cartacei; LSJ δρῦς solo estratto indicizzato, non accesso integrale; definire payload finale e verifiche snapshot/backup prima della pubblicazione.",
+    "Non creare nuove associazioni passo–lemma o identificazioni botaniche, né attribuire codici Strong non documentati.",
+    "Tutte le riserve precedenti restano aperte."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A8": "not_started"
+  }
+}
