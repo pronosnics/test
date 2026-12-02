@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G12",
   "date": "2026-12-02",
-  "status": "scientific_proposal_pending_approval_and_residual_checks",
+  "status": "applied_verified_pending_formal_report_approval",
   "proposal": {
     "path": "APPARATI_A7_P04_L02_G12_PROPOSTA_2026-12-02.json",
     "commit": "8447c6738aafc78046941081a90ebe89a5d53c18",
@@ -55,16 +55,89 @@
     "All previous reserves retained.",
     "BDB digitized text and four interlinears read; original facsimiles not collated.",
     "Avur BDB transcription discrepancy: printed construct עֲבוּד vs attested מֵעֲבוּר; distinguish H5668; verify facsimile independently. Joshua 5:12, Lev 2:16 and Ex 16:36 cited via BDB, not directly reopened.",
-    "No automatic species identifications or measure-to-litre conversion; distinguish both omer senses. No new associations or quotes.",
-    "No WordPress writes G12 before approval. G11 report formal approval pending."
+    "No automatic species identifications or measure-to-litre conversion; distinguish both omer senses. No new associations or quotes."
   ],
   "constraints": {
-    "wordpress_writes": 0,
+    "wordpress_writes": "10 drafts, 10 links, 10 publications, approved only",
     "wpvibe_calls": 0,
     "images": 0,
     "A1_A6": "closed",
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Await explicit approval before any WordPress writes; verify source variants, quote book aliases, backup/schema/snapshots/duplicates and render drafts."
+  "next": "G13 preliminary dossier: carmel H3759, shemen H8081, okel H400 subject to inventory and register; no publication until approval. Myrtos unresolved.",
+  "approval": {
+    "G11_report": "approved",
+    "G12_proposal": "approved",
+    "date": "2026-12-02"
+  },
+  "residual_checks": {
+    "backup": "recent_success_database_reported; 2026-12-02 09:56:19 CET, five components; physical files and restore not verified",
+    "schema": "registered term/source fields checked; no changes",
+    "snapshot_versions_matched": 13,
+    "source_scan": 2622,
+    "source_queries": 33,
+    "exact_matches": 0,
+    "term_scan": 243,
+    "term_matches": 0,
+    "quote_scan": 390,
+    "quote_alias_coordinate_matches": 0,
+    "scientific_sources_reopened": 7
+  },
+  "execution": {
+    "sources": [
+      10494,
+      10495,
+      10496,
+      10497,
+      10498,
+      10499,
+      10500
+    ],
+    "terms": [
+      10501,
+      10502,
+      10503
+    ],
+    "relations": {
+      "10501": [
+        7514,
+        7515,
+        7516
+      ],
+      "10502": [
+        7517,
+        7518,
+        7519,
+        7523
+      ],
+      "10503": [
+        7520,
+        7521,
+        7522
+      ]
+    },
+    "draft_audits": 10,
+    "fingerprint_reconfirmations": 10,
+    "fingerprints": {
+      "10494": "c4244cefa66b15b76f963c3ff79fe8e2dd6cb9656884a08b441b47dd6d2dad31",
+      "10495": "7bc0e524eb50196667555931309997c8891945df97ab2414f302c57fee36ed18",
+      "10496": "27b9878e7b745092adec39ab56522c45e913ada85b1e067ffcf55d2e13d1244c",
+      "10497": "5fce38427b34a88a0c5bb84cec21a4a0f59a45f1f179f4da63b638c5702e5e52",
+      "10498": "5dd821b1b31a7c69398fd786526399a4722a4792ccdd1ae580fea499463a67ea",
+      "10499": "5b77c2826518c63a464885af2d6425ab57d53f12fdd29bd78bb425a8faaf6bef",
+      "10500": "e1b8446d29fbc65e558081dbcf709b2a165698390a95027c05489452c7cd4ac0",
+      "10501": "7c0bcef575c663de5406e2fa3147b2c00706dd5837790a448083de5f1ed50ec8",
+      "10502": "d908bf25fc9a5f88b3aff9ba6636d9f833d1bddef9d4a41b90966502fadbf080",
+      "10503": "d59d982f429b17f5d31c11d279eb33e6b5ea438a2a76311cdd1c3e4e37c21620"
+    },
+    "published": 10,
+    "post_publish_exact_title_html_meta": 10,
+    "relations_verified": 10,
+    "relation_duplicate_candidates": 0,
+    "local_renderer": 10,
+    "h1_unique": 10,
+    "warnings": 0,
+    "public_http_verified": false
+  }
 }
