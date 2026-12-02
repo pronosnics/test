@@ -1,0 +1,456 @@
+{
+  "phase": "A8-P02",
+  "date": "2026-12-02",
+  "status": "completed_logical_inventory_with_reserves_pending_approval",
+  "P01_approval_commit": "7b7bb0a282957a637f7c85577a716d2974c81d43",
+  "plan_commit": "443f918e4dd16ea3724db510d43d068f92fa3e46",
+  "plugin": "pdb-atlante 0.2.15",
+  "manifest": [
+    {
+      "kind": "pdb_plant",
+      "file": "APPARATI_A8_P02_INV_pdb_plant_2026-12-02.json",
+      "blob": "c4f07f46d63ee06fc4447e454ae635b2e45e81a6",
+      "rows": 261,
+      "complete": true
+    },
+    {
+      "kind": "pdb_quote",
+      "file": "APPARATI_A8_P02_INV_pdb_quote_2026-12-02.json",
+      "blob": "e39e68c8dae5edff3be418acc8ee1c56685738d6",
+      "rows": 390,
+      "complete": true
+    },
+    {
+      "kind": "pdb_term",
+      "file": "APPARATI_A8_P02_INV_pdb_term_2026-12-02.json",
+      "blob": "3609b6178acda4b1f1dba7e562e9304470ae1f5b",
+      "rows": 251,
+      "complete": true
+    },
+    {
+      "kind": "pdb_medicine",
+      "file": "APPARATI_A8_P02_INV_pdb_medicine_2026-12-02.json",
+      "blob": "4a105b7e180191f58b8144226a88fbeefcd14370",
+      "rows": 219,
+      "complete": true
+    },
+    {
+      "kind": "pdb_source",
+      "file": "APPARATI_A8_P02_INV_pdb_source_B01_2026-12-02.json",
+      "blob": "a70d5792d69c0987ac8194c6e22481522c932dde",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "kind": "pdb_source",
+      "file": "APPARATI_A8_P02_INV_pdb_source_B02_2026-12-02.json",
+      "blob": "c83d53ef99efc65bb8fb94a3dcf010cd34978208",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "kind": "pdb_source",
+      "file": "APPARATI_A8_P02_INV_pdb_source_B03_2026-12-02.json",
+      "blob": "495dedde4339bee70324a7dcd39a2cb74562bfbe",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "kind": "pdb_source",
+      "file": "APPARATI_A8_P02_INV_pdb_source_B04_2026-12-02.json",
+      "blob": "1da11097787abdd0980904068f428fdf5292448f",
+      "rows": 237,
+      "complete": true
+    },
+    {
+      "kind": "passage_terms",
+      "file": "APPARATI_A8_P02_INV_passage_terms_B01_2026-12-02.json",
+      "blob": "f21204ead2cdf1534ef2b09ceac74bfed6175a2b",
+      "rows": 500,
+      "complete": true
+    },
+    {
+      "kind": "identifications",
+      "file": "APPARATI_A8_P02_INV_identifications_B01_2026-12-02.json",
+      "blob": "e9cbe24f1cf3aaa7d4c772f9315a7533232d5814",
+      "rows": 750,
+      "complete": true
+    },
+    {
+      "file": "APPARATI_A8_P02_INV_source_citations_B01_2026-12-02.json",
+      "blob": "fdbb392f14b2f20184f8e818061eaf3a82ea8c9b",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "file": "APPARATI_A8_P02_INV_source_citations_B02_2026-12-02.json",
+      "blob": "cd0ab3819d259d1a69d038ab0a02662b3cc83146",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "file": "APPARATI_A8_P02_INV_source_citations_B03_2026-12-02.json",
+      "blob": "1de988d9fd6d813768c1ff36c5cd10a68a0a7292",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "file": "APPARATI_A8_P02_INV_source_citations_B04_2026-12-02.json",
+      "blob": "ff761f56a899f7cb03d8ca29e44d6dcca7827c88",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "file": "APPARATI_A8_P02_INV_source_citations_B05_2026-12-02.json",
+      "blob": "5c2f500a387748135a7fc11c7a6d2c2c4c782b69",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "file": "APPARATI_A8_P02_INV_source_citations_B06_2026-12-02.json",
+      "blob": "bcb2206683db7a9effe2d01d3ce0ca2d32c7eced",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "file": "APPARATI_A8_P02_INV_source_citations_B07_2026-12-02.json",
+      "blob": "e3c65d802ab4287b062113707922505f99d35d00",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "file": "APPARATI_A8_P02_INV_source_citations_B08_2026-12-02.json",
+      "blob": "f5eda7f9c4ea5b75c67ef8063f88802713be0188",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "file": "APPARATI_A8_P02_INV_source_citations_B09_2026-12-02.json",
+      "blob": "509e187d7a66a9c83a7c39eed0f1bdd601ab904b",
+      "rows": 800,
+      "complete": false
+    },
+    {
+      "file": "APPARATI_A8_P02_INV_source_citations_B10_2026-12-02.json",
+      "blob": "c951ec2c4debd8135333f1466125bf0fe67c739a",
+      "rows": 199,
+      "complete": true
+    }
+  ],
+  "audit_files": [
+    {
+      "name": "APPARATI_A8_P02_AUDIT_CPT_REL_2026-12-02.json",
+      "sha": "675b705a29a61e5cbe138ff66700483575f41caa"
+    },
+    {
+      "name": "APPARATI_A8_P02_AUDIT_FONTI_RELAZIONI_2026-12-02.json",
+      "sha": "a9f5be0f5a47856bffb50934c7b5582b173ac1e8"
+    },
+    {
+      "name": "APPARATI_A8_P02_VERIFICHE_MIRATE_2026-12-02.json",
+      "sha": "14c785a8f427b8a0e49d93379c3115bf91606c18"
+    }
+  ],
+  "counts": {
+    "pdb_plant": {
+      "publish": 261
+    },
+    "pdb_quote": {
+      "publish": 390
+    },
+    "pdb_term": {
+      "publish": 251
+    },
+    "pdb_medicine": {
+      "publish": 218,
+      "draft": 1
+    },
+    "pdb_source": {
+      "publish": 2636,
+      "draft": 1
+    }
+  },
+  "total_cpt": 3758,
+  "published_cpt": 3756,
+  "relations": {
+    "passage_terms": 500,
+    "identifications": 750,
+    "source_citations": 7399,
+    "total": 8649
+  },
+  "identification_statuses": {
+    "consolidata": 118,
+    "probabile": 117,
+    "controversa": 515
+  },
+  "source_775": {
+    "pdb_plant": 184,
+    "pdb_quote": 132,
+    "pdb_term": 80,
+    "pdb_medicine": 67
+  },
+  "coverage": {
+    "pdb_plant": {
+      "total": 261,
+      "with_sources": 261,
+      "without_sources": 0
+    },
+    "pdb_quote": {
+      "total": 390,
+      "with_sources": 389,
+      "without_sources": 1
+    },
+    "pdb_term": {
+      "total": 251,
+      "with_sources": 236,
+      "without_sources": 15
+    },
+    "pdb_medicine": {
+      "total": 218,
+      "with_sources": 218,
+      "without_sources": 0
+    },
+    "pdb_source": {
+      "total": 2636,
+      "with_sources": 2607,
+      "without_sources": 29
+    }
+  },
+  "coverage_absent": {
+    "pdb_source": [
+      "4035",
+      "4061",
+      "4204",
+      "4205",
+      "4206",
+      "4207",
+      "4335",
+      "4711",
+      "7098",
+      "8349",
+      "9890",
+      "9892",
+      "9895",
+      "9897",
+      "9899",
+      "9901",
+      "9903",
+      "9905",
+      "9908",
+      "9911",
+      "9913",
+      "9915",
+      "9918",
+      "9920",
+      "9922",
+      "9924",
+      "9927",
+      "9929",
+      "9931"
+    ],
+    "pdb_term": [
+      "6393",
+      "6397",
+      "7202",
+      "7227",
+      "7229",
+      "8138",
+      "8710",
+      "8712",
+      "8714",
+      "8716",
+      "8718",
+      "8720",
+      "8722",
+      "8724",
+      "8726"
+    ],
+    "pdb_quote": [
+      "8740"
+    ]
+  },
+  "duplicates": {
+    "pdb_plant": {
+      "title": 0,
+      "slug": 0,
+      "duplicate_meta": 0,
+      "truncated": 0,
+      "scientific_name": 0
+    },
+    "pdb_quote": {
+      "title": 0,
+      "slug": 0,
+      "duplicate_meta": 0,
+      "truncated": 0,
+      "coordinates": 3
+    },
+    "pdb_term": {
+      "title": 0,
+      "slug": 0,
+      "duplicate_meta": 0,
+      "truncated": 0,
+      "lexicon_ref": 1,
+      "script_language": 1
+    },
+    "pdb_medicine": {
+      "title": 0,
+      "slug": 0,
+      "duplicate_meta": 0,
+      "truncated": 0
+    },
+    "pdb_source": {
+      "title": 0,
+      "slug": 0,
+      "duplicate_meta": 0,
+      "truncated": 0,
+      "doi": 5,
+      "isbn": 2,
+      "url": 25,
+      "full_title": 16
+    }
+  },
+  "relation_candidates": {
+    "same_entities": 4,
+    "duplicate_source_object_pairs": 188
+  },
+  "anomalies": {
+    "source_citations_missing_targets": [
+      {
+        "row": {
+          "id": "1056",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1924"
+        },
+        "source_exists": true,
+        "object_exists": false
+      },
+      {
+        "row": {
+          "id": "1057",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "1924"
+        },
+        "source_exists": true,
+        "object_exists": false
+      },
+      {
+        "row": {
+          "id": "1058",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "1924"
+        },
+        "source_exists": true,
+        "object_exists": false
+      },
+      {
+        "row": {
+          "id": "1059",
+          "source_id": "1928",
+          "object_type": "pdb_plant",
+          "object_id": "1924"
+        },
+        "source_exists": false,
+        "object_exists": false
+      }
+    ],
+    "source_citations_to_draft": [
+      {
+        "row": {
+          "id": "4280",
+          "source_id": "4011",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      },
+      {
+        "row": {
+          "id": "4281",
+          "source_id": "4012",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      },
+      {
+        "row": {
+          "id": "4282",
+          "source_id": "4010",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      },
+      {
+        "row": {
+          "id": "4283",
+          "source_id": "4020",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      },
+      {
+        "row": {
+          "id": "4284",
+          "source_id": "4007",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      },
+      {
+        "row": {
+          "id": "4285",
+          "source_id": "4006",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      }
+    ],
+    "identification_nullable_fields": 132,
+    "verified_1924_1928": "Both atlas-get summary returned Scheda non trovata; scope plugin, cause unknown."
+  },
+  "checks": {
+    "all_eight_kinds_complete": true,
+    "inventory_blocks": 20,
+    "inventory_blocks_exact_readback": 20,
+    "inventory_cursor_checks": "passed",
+    "global_cpt_id_duplicates": 0,
+    "relation_duplicate_ids": 0,
+    "non_null_dangling_passage_terms_or_identifications": 0,
+    "coverage_matches_A7_and_start_end": true,
+    "version_fields_saved": true,
+    "full_version_comparison_A7": false
+  },
+  "reserves": [
+    "Logical paginated snapshot non-transactional; no full content or claim/locator export. Coverage stable before and after, not proof of no concurrent changes.",
+    "A7 reconciliation by counts and coverage; attempt fetch A7 delta blob 79a6d361430adeaceaeb443b279d5dde1312cd5d returned 404, no full ID/version comparison claimed.",
+    "Source block export hit per-execution tool call limit after verified B03; resumed at 9808, B04 complete; no lost saved block. Initial two-row plant probe followed by full export.",
+    "Four source citations #1056–1059 reference absent plant #1924, fourth also absent source #1928. Direct checks return not found, cause and replacement not established. No deletion/reassignment.",
+    "Nullable identification terms 131 and quote 1 not orphan by themselves; six source citations to draft #5599 retained; drafts #5599 and #3415.",
+    "188 source-object pairs and all metadata/coordinate/DOI/URL groups are candidates only; source-citation claims and locators unavailable in inventory, case-folded URLs may be different.",
+    "All previous reserves preserved including BIB-R05, A8-P01-FAC/REF/BIB, H5669/H6016, H1061/H1063, Ap15:6, myrtos, 28 comparative/unresolved and 4 contextual unpublished; physical backup/restore and HTTP/browser not certified."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "A8": "P02_completed_with_reserves",
+    "P03": "not_started",
+    "B": "not_started"
+  },
+  "next": "Approval P02; P03 concordance index and bibliography to WP, targeted source #775; do not resolve structural candidates until P04 proposal/approval.",
+  "journal_commit": "0b4b6a2c5545230fde36f5b18bd920a545f14348"
+}
