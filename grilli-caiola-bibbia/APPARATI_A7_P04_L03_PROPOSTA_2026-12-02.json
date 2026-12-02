@@ -1,0 +1,200 @@
+{
+  "phase": "A7-P04-L03",
+  "date": "2026-12-02",
+  "status": "proposal_pending_approval_and_residual_checks",
+  "parent_proposal_blob": "2d361b2d07efb24ebd7df5722660755afecd9ddf",
+  "candidate_passage_terms": [
+    {
+      "quote_id": 10259,
+      "term_id": 10308,
+      "note": "1Mac 14:12: συκῆν (G4808), albero di fico; #10229."
+    },
+    {
+      "quote_id": 5952,
+      "term_id": 10309,
+      "note": "Rm 11:17: ἐλαίας (G1636), genitivo singolare; #10305."
+    },
+    {
+      "quote_id": 10260,
+      "term_id": 10310,
+      "note": "Is 28:4: כְּבִכּוּרָהּ (H1063 nell'interlineare consultato); #10225 e #10306. Distinguere H1061."
+    }
+  ],
+  "candidate_reconciliations": [
+    {
+      "kind": "identifications",
+      "id": 748,
+      "patch": {
+        "term_id": 10308
+      },
+      "preserve_status": "probabile"
+    },
+    {
+      "kind": "identifications",
+      "id": 749,
+      "patch": {
+        "term_id": 10310
+      },
+      "preserve_status": "probabile"
+    },
+    {
+      "kind": "source_citations",
+      "id": 7379,
+      "patch": {
+        "locator": "Isaia 28:4; bikkūrāh H1063 nell’interlineare consultato, non təʾēnāh"
+      },
+      "scope": "additional targeted correction subject to explicit approval"
+    }
+  ],
+  "unchanged_identifications": [
+    747,
+    568
+  ],
+  "unchanged_source_citation": 7419,
+  "content_updates": [
+    {
+      "id": 10260,
+      "expected_modified_gmt": "2026-12-02 11:17:32",
+      "exact_old": "Bikkūrāh (H1061)",
+      "exact_new": "Bikkūrāh (H1063 nell’interlineare consultato; H1061 in alcune concordanze)",
+      "occurrences": 1,
+      "before_html": "<h2>Parafrasi italiana originale</h2><p>L'ornamento caduco di Efraim è paragonato a un frutto precoce divorato appena colto.</p><h2>Simbologia nel contesto</h2><p>La figura del fico primaticcio nella CEI 2008 esprime la rapidità con cui scompare lo splendore di Efraim; il v.5 contrappone la gloria del Signore. La Tabella 11 collega il fico alla gloria, ma qui il valore è soprattutto la caducità. Bikkūrāh (H1061) indica il frutto precoce, non contiene il nome specifico təʾēnāh. Il fico comune è proposta tradizionale coerente con la traduzione, non identificazione univoca.</p><h2>Fonti e metodo</h2><p>Grilli Caiola, Guarrera e Travaglini, <em>Le piante nella Bibbia</em> (2013), Tabella 11, pp. 188–189; <a href=\"https://www.bibbiaedu.it/CEI2008/at/Is/28/\">CEI 2008, Isaia 28:1–6</a>. Confronto lessicale con il testo originale tramite i riferimenti bibliografici collegati. Nessuna riproduzione integrale della traduzione moderna.</p>",
+      "after_html": "<h2>Parafrasi italiana originale</h2><p>L'ornamento caduco di Efraim è paragonato a un frutto precoce divorato appena colto.</p><h2>Simbologia nel contesto</h2><p>La figura del fico primaticcio nella CEI 2008 esprime la rapidità con cui scompare lo splendore di Efraim; il v.5 contrappone la gloria del Signore. La Tabella 11 collega il fico alla gloria, ma qui il valore è soprattutto la caducità. Bikkūrāh (H1063 nell’interlineare consultato; H1061 in alcune concordanze) indica il frutto precoce, non contiene il nome specifico təʾēnāh. Il fico comune è proposta tradizionale coerente con la traduzione, non identificazione univoca.</p><h2>Fonti e metodo</h2><p>Grilli Caiola, Guarrera e Travaglini, <em>Le piante nella Bibbia</em> (2013), Tabella 11, pp. 188–189; <a href=\"https://www.bibbiaedu.it/CEI2008/at/Is/28/\">CEI 2008, Isaia 28:1–6</a>. Confronto lessicale con il testo originale tramite i riferimenti bibliografici collegati. Nessuna riproduzione integrale della traduzione moderna.</p>",
+      "preserve_meta": {
+        "pdb_bible_book": "ISA",
+        "pdb_chapter": "28",
+        "pdb_verse_start": "4",
+        "pdb_verse_end": "4",
+        "pdb_testament": "AT",
+        "pdb_reference_label": "Isaia 28:4",
+        "pdb_pericope": "",
+        "pdb_translation_name": "CEI 2008 (riferimento); parafrasi editoriale originale",
+        "pdb_translation_rights": "Parafrasi originale, nessuna trascrizione integrale di traduzione moderna.",
+        "pdb_verse_text": "L'ornamento caduco di Efraim è paragonato a un frutto precoce divorato appena colto.",
+        "pdb_public_summary": "L'ornamento caduco di Efraim è paragonato a un frutto precoce divorato appena colto.",
+        "pdb_historical_context": "",
+        "pdb_symbolism": "",
+        "pdb_notes": "",
+        "pdb_editorial_status": "revisionata"
+      },
+      "scope": "original L03 correction"
+    },
+    {
+      "id": 10225,
+      "expected_modified_gmt": "2026-12-02 11:15:30",
+      "exact_old": "bikkūrāh H1061",
+      "exact_new": "bikkūrāh H1063 nell’interlineare consultato",
+      "occurrences": 2,
+      "before_html": "<p>Riscontro lessicale nella presentazione interlineare: bikkūrāh H1061, non təʾēnāh. Repertorio digitale, non facsimile di edizione critica.</p><p><strong>Riferimento:</strong> <a href=\"https://biblehub.com/interlinear/isaiah/28-4.htm\">Isaia 28:4; bikkūrāh H1061, non təʾēnāh</a>.</p>",
+      "after_html": "<p>Riscontro lessicale nella presentazione interlineare: bikkūrāh H1063 nell’interlineare consultato, non təʾēnāh. Repertorio digitale, non facsimile di edizione critica.</p><p><strong>Riferimento:</strong> <a href=\"https://biblehub.com/interlinear/isaiah/28-4.htm\">Isaia 28:4; bikkūrāh H1063 nell’interlineare consultato, non təʾēnāh</a>.</p>",
+      "preserve_meta": {
+        "pdb_authors": "Tradizione del testo masoretico; Bible Hub (repertorio digitale)",
+        "pdb_title_full": "Testo ebraico interlineare — Isaia 28:4",
+        "pdb_year": "0",
+        "pdb_source_type": "website",
+        "pdb_publisher": "Bible Hub",
+        "pdb_edition": "",
+        "pdb_isbn": "",
+        "pdb_doi": "",
+        "pdb_url": "https://biblehub.com/interlinear/isaiah/28-4.htm",
+        "pdb_rights": "Analisi originale di singoli lemmi e rinvio al testo.",
+        "pdb_editorial_notes": "",
+        "pdb_editorial_status": "revisionata"
+      },
+      "scope": "additional targeted correction subject to explicit approval"
+    }
+  ],
+  "snapshots": {
+    "5952": {
+      "modified_gmt": "2026-11-25 10:31:57",
+      "title": "Romani 11:17–24 — L&#8217;innesto dell&#8217;olivo selvatico",
+      "status": "publish"
+    },
+    "10225": {
+      "modified_gmt": "2026-12-02 11:15:30",
+      "title": "Testo ebraico interlineare — Isaia 28:4",
+      "status": "publish"
+    },
+    "10229": {
+      "modified_gmt": "2026-12-02 11:15:44",
+      "title": "Settanta — 1 Maccabei 14:12, vite e fico",
+      "status": "publish"
+    },
+    "10259": {
+      "modified_gmt": "2026-12-02 11:17:28",
+      "title": "1 Maccabei 14:12 — Vite e fico come immagini della pace",
+      "status": "publish"
+    },
+    "10260": {
+      "modified_gmt": "2026-12-02 11:17:32",
+      "title": "Isaia 28:4 — Il fico primaticcio e la gloria che svanisce",
+      "status": "publish"
+    },
+    "10305": {
+      "modified_gmt": "2026-12-02 13:18:03",
+      "title": "Testo greco — Romani 11:17, ἐλαία",
+      "status": "publish"
+    },
+    "10306": {
+      "modified_gmt": "2026-12-02 13:18:05",
+      "title": "Brown–Driver–Briggs — בִּכּוּרָה (H1063), fico primaticcio",
+      "status": "publish"
+    },
+    "10308": {
+      "modified_gmt": "2026-12-02 13:18:19",
+      "title": "Sykê — συκῆ (G4808): l&#8217;albero di fico nel greco biblico",
+      "status": "publish"
+    },
+    "10309": {
+      "modified_gmt": "2026-12-02 13:18:21",
+      "title": "Elaía — ἐλαία (G1636): l&#8217;olivo e il suo frutto nel greco biblico",
+      "status": "publish"
+    },
+    "10310": {
+      "modified_gmt": "2026-12-02 13:18:23",
+      "title": "Bikkūrāh — בִּכּוּרָה (H1063): il fico primaticcio",
+      "status": "publish"
+    }
+  },
+  "evidence": [
+    {
+      "source_id": 10229,
+      "url": "https://www.septuagint.bible/-/makkabaion-a-kephalaio-14",
+      "locator": "1Mac14:12, συκῆν",
+      "direct": true
+    },
+    {
+      "source_id": 10305,
+      "url": "https://biblehub.com/text/romans/11-17.htm",
+      "locator": "Rm11:17, ἐλαίας; G1636",
+      "direct": true,
+      "note": "Bible Hub parallel text; source #10305 URL openbible.com, same verse, no inference of independent witness"
+    },
+    {
+      "source_id": 10225,
+      "url": "https://biblehub.com/interlinear/isaiah/28-4.htm",
+      "locator": "Is28:4, H1063",
+      "direct": true
+    },
+    {
+      "source_id": 10306,
+      "url": "https://biblehub.com/bdb/1063.htm",
+      "locator": "H1063 feminine noun, Is28:4",
+      "direct": true
+    }
+  ],
+  "reserves": [
+    "All previous reserves remain. H1061 discrepancy in indices; no global A6 audit reopening. #568 Rm11 existing probable identification remains unchanged; no new identification for same quote/plant.",
+    "Reconcile-preview creates proposal only; WordPress plugin specifies approval exclusively in admin panel. No preview created before approval. Verify relation snapshots/fingerprints and actual capability; do not bypass admin gate.",
+    "Repeat backup/schema/snapshot/duplicate checks before applying. No physical backup/restore or full browser verification."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "images": 0,
+    "wpvibe_calls": 0,
+    "A1_A6": "closed",
+    "A7": "open",
+    "A8": "not_started",
+    "B": "not_started"
+  }
+}
