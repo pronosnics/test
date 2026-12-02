@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G09",
   "date": "2026-12-02",
-  "status": "scientific_proposal_final_pending_approval",
+  "status": "partially_applied_verified_blocked_on_draft_renderer",
   "user_instruction": "Verbale G08 approvato. G09 verifica e proposta definitiva, nessuna pubblicazione prima di nuova approvazione.",
   "proposal": {
     "path": "APPARATI_A7_P04_L02_G09_PROPOSTA_2026-12-02.json",
@@ -115,7 +115,8 @@
     "LSJ βάλανος standalone page unavailable, indexed pertinent sense checked; Bevacqua institutional facsimile restricted; extended text HTML read, no original page-by-page collation.",
     "Locution classified textually, no dedicated structured field exposed; actual draft validation deferred until approval.",
     "No physical backup verification/restore, no public renderer check in proposal phase, no exhaustive semantic duplicate guarantee.",
-    "No new passage terms, quotes, identifications, images or WPVibe. Gen12:6 and eleventh link separate."
+    "No new passage terms, quotes, identifications, images or WPVibe. Gen12:6 and eleventh link separate.",
+    "G09 draft renderer unavailable; no bypass. Two dependent sources and four links held. G10 writes not authorized."
   ],
   "constraints": {
     "wordpress_writes": 0,
@@ -125,5 +126,47 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Approvazione esplicita G09; ricontrollo versioni/dedup/backup/schema; verificare locuzione mediante bozza riletta e renderer locale prima di pubblicare. Nessuna modifica schema autorizzata."
+  "next": "Resolve G09 draft preview gate: user can manually verify authenticated preview or authorize a scoped plugin preview ability. Do not publish 10441 without gate. G10 preliminary only.",
+  "formal_approval": "User approved G09 final proposal and textual classification; specifically required draft renderer before publication.",
+  "application": {
+    "commit": "7f5a200e19c7c688d1302a0ea96ba80a7a09cae5",
+    "blob": "0f31f0ec8c64e2efe1d91216326d7b23ba373aa6",
+    "verified_partial": true,
+    "ids": [
+      10442,
+      10443,
+      10444,
+      10445,
+      10446
+    ],
+    "relations": [
+      7486,
+      7487,
+      7488,
+      7489,
+      7490,
+      7491
+    ],
+    "renderer": "local 5/5; HTTP not verified",
+    "draft_10441": {
+      "readback": "exact",
+      "renderer": "not_public / Scheda pubblica non disponibile"
+    },
+    "reused_sources_unchanged": [
+      775,
+      10425,
+      10427
+    ],
+    "held_source_keys": [
+      "xyla_swete",
+      "bevacqua"
+    ],
+    "held_links": 4
+  },
+  "next_proposal": {
+    "path": "APPARATI_A7_P04_L02_G10_PROPOSTA_2026-12-02.json",
+    "commit": "9271dbbf2792a5fe790a266ae2813eefd4c07190",
+    "blob": "b841b37ce0b2fbb8cfb133ac00479ae049ae4fe2",
+    "verified": true
+  }
 }
