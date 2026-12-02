@@ -1,0 +1,140 @@
+{
+  "phase": "A6-P02",
+  "date": "2026-12-02",
+  "status": "complete_pending_user_approval",
+  "approval": "A6-P01 approved explicitly; A6-P02 read-only authorized.",
+  "matrix": {
+    "file": "APPARATI_A6_P02_MATRICE_CONCORDANZA_2026-12-02.json",
+    "commit": "a36a10197382c53dd3b07e0020dd258e3c9b1e5f",
+    "blob": "348331a2cad5f93f1543290463be0695282a98db"
+  },
+  "checkpoints": [
+    {
+      "file": "APPARATI_A6_P02_CHECKPOINT_COORDINATE_2026-12-02.json",
+      "blob": "4177c79f7a3d0aca6ced6d088e52f417111c67eb"
+    },
+    {
+      "file": "APPARATI_A6_P02_LETTURE_L01_2026-12-02.json",
+      "blob": "dea8ed090c113b5fdc722e20e2d9fd5658828c98"
+    },
+    {
+      "file": "APPARATI_A6_P02_LETTURE_L02_2026-12-02.json",
+      "blob": "05de378113f17dbd28ab7b13e444d8b71ae78591"
+    },
+    {
+      "file": "APPARATI_A6_P02_LETTURE_L03_2026-12-02.json",
+      "blob": "cf6962bafc1b9fc48606a97f24d1bbdb80cadec1"
+    },
+    {
+      "file": "APPARATI_A6_P02_RELAZIONI_LEMMI_IDENTIFICAZIONI_2026-12-02.json",
+      "blob": "816d99982c0034082c01b62b2de8705817528c89"
+    },
+    {
+      "file": "APPARATI_A6_P02_FONTI_L01_2026-12-02.json",
+      "blob": "bfecd1716b783c80335c9b6793bb9e4e325bbd3b"
+    },
+    {
+      "file": "APPARATI_A6_P02_FONTI_L02_2026-12-02.json",
+      "blob": "c78a1e25cdca08f9384317bb7dacca1d556422bb"
+    },
+    {
+      "file": "APPARATI_A6_P02_ENTITA_CANDIDATE_2026-12-02.json",
+      "blob": "219b01bfba71315b1c409e7e20fe7fc70bcc1c8b"
+    },
+    {
+      "file": "APPARATI_A6_P02_MONOGRAFIE_L01_2026-12-02.json",
+      "blob": "5d5e0eeb5bef8ee32597d8eacfa2f2c334972f18"
+    },
+    {
+      "file": "APPARATI_A6_P02_MONOGRAFIE_L02_2026-12-02.json",
+      "blob": "800f725c742a9988292752c1e41d1e7be3b9d537"
+    },
+    {
+      "file": "APPARATI_A6_P02_VARIANTI_E_CAMPO_2026-12-02.json",
+      "blob": "1fdd1bdbb1d229ade72511b7563a34c6d1277e51"
+    }
+  ],
+  "counts": {
+    "reference_links": 67,
+    "assertions": 53,
+    "unique_reference_strings": 49,
+    "unique_coordinates_direct": 29,
+    "additional_alias_coordinates": 3,
+    "no_direct_or_alias": 17,
+    "quote_records_read": 34,
+    "nonempty_symbolism": 10,
+    "empty_symbolism": 24,
+    "passage_terms": 59,
+    "identifications": 91,
+    "source_relations": 121,
+    "quote_records_with_775": 13,
+    "unique_sources": 50,
+    "monographs_read": 26,
+    "by_reference_link": {
+      "C": 22,
+      "L": 16,
+      "P": 23,
+      "R": 6
+    },
+    "by_assertion": {
+      "C": 17,
+      "mixed": 7,
+      "P": 17,
+      "L": 8,
+      "R": 4
+    },
+    "focused_lemma_bodies": 9
+  },
+  "checks": {
+    "all_67_ids_and_refs": true,
+    "unique_ids": true,
+    "assertions": true,
+    "all_read_quotes_unique": true,
+    "all_selected_quotes_resolved": true,
+    "all_categories_sum": true,
+    "all_checkpoints_json_parse": true
+  },
+  "aliases": {
+    "1Re 5:13": [
+      271,
+      2146
+    ],
+    "Sal 92:13": [
+      274
+    ],
+    "Sal 52:10": [
+      5992
+    ]
+  },
+  "field": {
+    "id": 139,
+    "method": "local main decoded",
+    "exact_meta_phrase_rendered": false,
+    "body_discussion_of_symbolism_rendered": true,
+    "public_http": false
+  },
+  "schema_note": "pdb_symbolism readable via atlas-get meta, not listed in atlas-schema quote whitelist; write validation and display not demonstrated",
+  "footnote": {
+    "id": "T11-F01",
+    "status": "R",
+    "related_quote": 605,
+    "lemma": 1859,
+    "note": "Name Susanna not equivalent to botanical occurrence; #605 different verses; #1859 lexical uncertainty; verify original etymology and Greek tradition in P03."
+  },
+  "reserves": [
+    "All A1–A5 reserves and A6-P01 reserves retained. No facsimile review, no independent biblical text or exegesis in P02.",
+    "Coordinate comparison uses observed aliases, direct intervals, title scan and three confirmed alternate-numbering coordinates; missing means no appropriate independent sheet located, not absence from whole site. Coverage of wide ranges and semantic relevance distinguished; no creation quota.",
+    "26 monographs were read and excerpts retained; no all-site full-text search; all baseline linked lemma/plant IDs resolved, nine specific lemma bodies reread; source relations checked but individual editions/primary sources not reread in P02.",
+    "pdb_symbolism readable but not listed in atlas-schema quote fields; exact field text not located in local main of #139, where body discussion appears. No conclusion about write support or universal renderer behavior; no HTTP/head/CSS audit. Prefer scientific proposals for visible body, pending P03/P04.",
+    "No WP modifications, WPVibe calls or images; A1–A5 closed, A7–A8 not started, BIB-R05 retained."
+  ],
+  "decision": "Proceed to A6-P03 targeted scientific exegesis only after approval; focus on 23 partial,16 candidate gaps,6 problematic associations, review already documented only where evidence requires. No automatic creation; 67 links all classified; 17 refs without direct/alternate match are not 17 proven missing biblical contents.",
+  "operations": {
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "a1_a5": "closed",
+    "a7_a8": "not_started",
+    "bib_r05": "retained"
+  }
+}
