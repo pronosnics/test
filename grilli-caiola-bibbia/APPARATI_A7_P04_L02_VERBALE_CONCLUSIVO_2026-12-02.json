@@ -1,0 +1,55 @@
+{
+  "phase": "A7-P04-L02",
+  "date": "2026-12-02",
+  "status": "applied_reconciled_pending_formal_approval",
+  "groups": 14,
+  "counts": {
+    "lexical_records": 41,
+    "lemmas": 40,
+    "locutions": 1,
+    "new_sources": 77,
+    "source_citations": 127,
+    "relation_ids": "7412–7538",
+    "forms": 73,
+    "forms_with_published_correspondence": 41,
+    "unique_records_for_forms": 39,
+    "extra_priority_lemmas": 2,
+    "contextual_nonbotanical_unpublished": 4,
+    "comparative_or_unresolved_reserves": 28,
+    "unmatched_supported": 0
+  },
+  "artifacts": {
+    "G14_report": "9aa324aa74bee84b9f984c6bff2c8e97db481eef",
+    "G14_journal": "932588a44d530622a60aea8ad477227c9b8ea662",
+    "G01_G07": "d7e52f381ab6ebb59d1b80e47e3373199c839665",
+    "G08_G14": "e7d6d5acff30098c9f1880be26cbca694feb7c76",
+    "register_73": "2c340b9237c2c504dde74bdb1c41b9f85567c7f7",
+    "L03_proposal": "0d811ede406c7a109c6c967c0c8a6dfb6c7fb939"
+  },
+  "checks": {
+    "live_term_inventory": 251,
+    "live_published_terms": 251,
+    "group_proposals_compared": 14,
+    "group_problems": 0,
+    "scope": "titles/slug/status, exported meta, object/source pair multiset; not full HTML, locator/claim or repeated renderer for every old record; rely on individual approved audits",
+    "G14_exact_reread": 6,
+    "G14_authenticated_audits": 6,
+    "G14_fingerprint_reconfirmations": 6,
+    "G14_local_renderer": 6
+  },
+  "reserves": [
+    "All prior reserves including H5669 H6016; 28 unresolved and 4 contextual forms preserved; no absence-from-corpus inference.",
+    "H1061/H1063: #10260, #10225 and relation #7379 still contain outdated H1061; targeted correction proposed L03, not executed. #7419 already H1063; unchanged.",
+    "No physical backup/restore or public HTTP/browser verified. Audit and publishing separate; no atomicity guarantee. No A6 reopened."
+  ],
+  "next": "Approve G14 and L02 concluding reports, and L03 proposal (3 passage-term links, 2 identification updates, 2 targeted content updates and 1 locator update; admin approval for reconcile where required).",
+  "constraints": {
+    "A1_A6": "closed",
+    "A7": "open",
+    "A8": "not_started",
+    "B": "not_started",
+    "wpvibe_calls": 0,
+    "images": 0,
+    "L03_wordpress_writes": 0
+  }
+}
