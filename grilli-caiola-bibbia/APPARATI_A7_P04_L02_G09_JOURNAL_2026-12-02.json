@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G09",
   "date": "2026-12-02",
-  "status": "partially_applied_verified_blocked_on_draft_renderer",
+  "status": "partially_applied_verified_draft_gate_passed_pending_continuation",
   "user_instruction": "Verbale G08 approvato. G09 verifica e proposta definitiva, nessuna pubblicazione prima di nuova approvazione.",
   "proposal": {
     "path": "APPARATI_A7_P04_L02_G09_PROPOSTA_2026-12-02.json",
@@ -126,7 +126,7 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Review candidate 0.1.1; controlled staging/installation and live draft audit gate pending. #10441 remains draft. G09 stays open; no publication or G10 application.",
+  "next": "G09 remains open. Await explicit continuation approval; recheck backup/schema/snapshots/duplicates and fingerprint before applying only remaining 2 sources, #10441 publication, 4 approved links. No G10 application before closure.",
   "formal_approval": "User approved G09 final proposal and textual classification; specifically required draft renderer before publication.",
   "application": {
     "commit": "7f5a200e19c7c688d1302a0ea96ba80a7a09cae5",
@@ -174,7 +174,7 @@
     "commit": "aa85bd43ea65b5d995df1af9ea53714a34b2f2b5",
     "blob": "258c5b04867e4ac837af5404f54969ccd7bfd2d6",
     "verified": true,
-    "status": "candidate_built_fixture_verified_not_integration_certified",
+    "status": "live_draft_gate_passed_limited_scope",
     "ability": "pdb/atlas-draft-audit",
     "live_recheck": {
       "id": 10441,
@@ -199,6 +199,13 @@
       "commit": "efe6ef5bcbb412c6bad33abd8261d51a8a8dc29d",
       "blob": "bf3b84a79e9169be312ed14bbdbdac20f8606d7e",
       "verified": true
-    }
+    },
+    "live_test": {
+      "path": "PDB_AUTONOMIA_MCP_AUDIT_BOZZE_COLLAUDO_LIVE_2026-12-02.json",
+      "commit": "d6e6356d1d7f4c21edee87ec631920ec4cf2baaa",
+      "blob": "78f852d24577b656856a502ed1bc5ea6f45ed656",
+      "verified": true
+    },
+    "deployment_observed": true
   }
 }
