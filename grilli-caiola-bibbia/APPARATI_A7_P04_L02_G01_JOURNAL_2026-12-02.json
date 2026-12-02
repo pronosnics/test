@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G01",
   "date": "2026-12-02",
-  "status": "applied_verified_pending_report_approval",
+  "status": "approved_complete_with_reserves",
   "L01_approval": {
     "file": "APPARATI_A7_P04_L01_JOURNAL_2026-12-02.json",
     "commit": "5d88d28303d78c66e190dda88e6267043d65507b",
@@ -246,5 +246,10 @@
     "A1_A6": "closed",
     "A8": "not_started"
   },
-  "next": "Approve G01 report and G02 proposal separately; apply only 3 terms, 5 sources, 9 bibliography links after preflight."
+  "next": "G02 applied; see G02 journal and G03 proposal.",
+  "formal_approval": {
+    "date": "2026-12-02",
+    "statement": "User explicitly approved G01 final report and G02 proposal.",
+    "previous_blob": "6f3c8643af89ba1e7ce3dd724759ec7d56824827"
+  }
 }
