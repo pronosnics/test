@@ -1,0 +1,948 @@
+{
+  "phase": "A6-P03",
+  "date": "2026-12-02",
+  "status": "review_complete_with_reserves_pending_approval",
+  "basis": "A6-P02 matrix a36a10197382c53dd3b07e0020dd258e3c9b1e5f",
+  "counts": {
+    "reviewed": 45,
+    "reused": 22,
+    "total": 67,
+    "verdicts": {
+      "Q": 19,
+      "E": 21,
+      "T": 3,
+      "R": 2
+    },
+    "actions": {
+      "new_candidate": 18,
+      "integrate_candidate": 22,
+      "context_only": 1,
+      "reserve_only": 2,
+      "retain_or_context": 2
+    }
+  },
+  "verdict_key": {
+    "E": "explicit_or_contextually_supported",
+    "Q": "qualified_or_reframed",
+    "T": "documented_reception_or_literary_onomastics",
+    "R": "unresolved_or_reference_not_supported"
+  },
+  "lots": [
+    {
+      "file": "APPARATI_A6_P03_L01_VERIFICA_2026-12-02.json",
+      "commit": "31a08c500619920d015ce03e207035134a19c206",
+      "blob": "71a83ca1b304f2ef25fe7656931d9cf3d0212baa",
+      "verified": true,
+      "count": 22
+    },
+    {
+      "file": "APPARATI_A6_P03_L02_VERIFICA_2026-12-02.json",
+      "commit": "d4a33f1ea9bf974f8d27f52475e15abb099d31ed",
+      "blob": "517032b68da2cd78b40bfedf536b08d7ea5565c1",
+      "verified": true,
+      "count": 14
+    },
+    {
+      "file": "APPARATI_A6_P03_L03_VERIFICA_2026-12-02.json",
+      "commit": "3ae594d99cc2868fb0afd51b123da8c7227589f2",
+      "blob": "2a843beecb28244d755149431ed5a6e26c13d904",
+      "verified": true,
+      "count": 9
+    }
+  ],
+  "rows": [
+    {
+      "id": "T11-02-S01-R1",
+      "ref": "Pr 5:4–5",
+      "label": "Assenzio",
+      "original_attribution": "amarezza associata a violenza, morte e ingiustizia",
+      "previous_status": "L",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Pr5:3–6: contrasto miele/olio e amarezza della relazione adulterina, esito di morte. Crudeltà e ingiustizia non sono qui categorie esplicite; non attribuire tossicità o specie certa.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Pr/5/"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Pr5:4–5",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-03-S01-R1",
+      "ref": "Am 2:9",
+      "label": "Cedro del Libano",
+      "original_attribution": "forza e grandezza",
+      "previous_status": "L",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Am2:9: statura degli Amorrei paragonata ai cedri, forza alle querce; frutti e radici distrutti, memoria della vittoria divina e ammonimento a Israele. Non assegnare al cedro da solo la forza attribuita alla quercia.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Am/2/",
+        "https://hts.org.za/index.php/hts/article/view/5042/11974"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Am2:9",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-03-S01-R2",
+      "ref": "1Re 5:13",
+      "label": "Cedro del Libano",
+      "original_attribution": "forza e grandezza",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "1Re5:9–14: ampiezza della conoscenza di Salomone, dal cedro all'issopo; grandezza relativa del cedro non potenza regale come simbolo autonomo. Numerazione 4:33 Diodati.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/1Re/5/",
+        "https://hts.org.za/index.php/hts/article/view/5042/11974"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#271/#2146",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-03-S01-R4",
+      "ref": "Ez 17:3",
+      "label": "Cedro del Libano",
+      "original_attribution": "forza e grandezza",
+      "previous_status": "L",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Ez17:3–4,12: cima del cedro come figura di Ioiachin e della dinastia di Giuda, aquila Nabucodonosor; grandezza regale non forza biologica. Distinguere vv22–24.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Ez/17/",
+        "https://hts.org.za/index.php/hts/article/view/5042/11974"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Ez17:3–4",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-03-S02-R1",
+      "ref": "Gdc 9:15",
+      "label": "Cedro del Libano",
+      "original_attribution": "gloria",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Gdc9:14–20: minaccia del rovo ai cedri, immagine del potere sterile contro i grandi; gloria soltanto inferenza letteraria, non titolo assoluto del cedro.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Gdc/9/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#270/#2720",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-03-S02-R2",
+      "ref": "Ez 31:3–10",
+      "label": "Cedro del Libano",
+      "original_attribution": "gloria",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Ez31:2–14: Assiria come cedro, ammonimento al faraone; magnificenza e altezza sfociano in superbia e abbattimento. #2353 tratta soprattutto v8 e platano; evitare confusione fra protagonista e termini del confronto.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Ez/31/",
+        "https://hts.org.za/index.php/hts/article/view/5042/11974"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Ez31:3–10; rinvio #2353",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-03-S03-R1",
+      "ref": "Ct 5:15",
+      "label": "Cedro del Libano",
+      "original_attribution": "nobiltà",
+      "previous_status": "L",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Ct5:10–16: descrizione amorosa dell'amato, statura e magnificenza come il Libano e i cedri; nobiltà è sintesi interpretativa, non status sociale.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Ct/5/",
+        "https://hts.org.za/index.php/hts/article/view/5042/11974"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Ct5:15",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-03-S04-R2",
+      "ref": "Is 41:19",
+      "label": "Cedro del Libano",
+      "original_attribution": "manifestazione della potenza di Dio",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "E",
+      "analysis": "Is41:17–20: l'intero paesaggio restituito alla vita rivela l'opera divina; cedro compartecipe, non attributo isolato.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Is/41/",
+        "https://hts.org.za/index.php/hts/article/view/5042/11974"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#531",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-05-S01-R1",
+      "ref": "Is 55:12–13",
+      "label": "Cipresso",
+      "original_attribution": "esultanza",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "E",
+      "analysis": "Is55:12–13: esultanza del ritorno e sostituzione delle piante spinose; bərôš ha identificazione variabile, cipresso nella CEI.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Is/55/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#532",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-06-S01-R1",
+      "ref": "1Mac 14:12",
+      "label": "Fico",
+      "original_attribution": "prosperità terrena",
+      "previous_status": "L",
+      "lot": "L01",
+      "verdict": "E",
+      "analysis": "1Mac14:11–12: pace, sicurezza e prosperità nel governo di Simone; vite e fico insieme, non semplice ricchezza.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/1Mac/14/"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "1Mac14:12 (unico per fico e vite)",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-06-S02-R1",
+      "ref": "Gdc 9:10–11",
+      "label": "Fico",
+      "original_attribution": "gloria",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Gdc9:10–11: dolcezza e frutto buono contrapposti all'aspirazione al regno; gloria generica non esplicita.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Gdc/9/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#191",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-06-S02-R2",
+      "ref": "Is 28:4",
+      "label": "Fico",
+      "original_attribution": "gloria",
+      "previous_status": "L",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Is28:1–6: fico precoce rapidamente divorato, immagine della caducità della gloria di Samaria; vera gloria del Signore al v5, non identica alla figura del fico.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Is/28/"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Is28:4",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-07-S01-R1",
+      "ref": "Sir 24:1–15",
+      "label": "Gàlbano",
+      "original_attribution": "sapienza",
+      "previous_status": "P",
+      "lot": "L02",
+      "verdict": "E",
+      "analysis": "Sir24:15: χαλβάνη, prodotto aromatico nella similitudine della Sapienza; il greco non diagnostica Ferula. Integrare #1144 e collegare #1758/#1756 previa dedup.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Sir/24/",
+        "https://www.bibbiaedu.it/GRECO_LXX/at/Sir/24/",
+        "https://www.researchgate.net/publication/375952078_BIBLICAL_PLANT_HERMENEUTICS_AND_THE_TRANSLATION_OF_PLANTS_AND_PLANT_PRODUCTS_IN_THE_BOOK_OF_BEN_SIRA_2413-17"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#1144",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-08-S01-R1",
+      "ref": "Dn 13:2–3",
+      "label": "Giglio",
+      "original_attribution": "innocenza e purezza",
+      "previous_status": "R",
+      "lot": "L02",
+      "verdict": "T",
+      "analysis": "Dn13:2–3: Susanna è nome proprio, non fiore nominato. Kanonge (2018) collega etimologia giglio/loto a caratterizzazione di purezza e giustizia; lettura letteraria documentata, non attestazione Lilium. Nota T11-F01 compresa.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Dn/13/",
+        "https://hts.org.za/index.php/hts/article/view/4940/11478"
+      ],
+      "candidate_action": "context_only",
+      "target": "#1859 / #605 (vv54–59 distinti)",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-08-S01-R2",
+      "ref": "Ct 6:2",
+      "label": "Giglio",
+      "original_attribution": "innocenza e purezza",
+      "previous_status": "P",
+      "lot": "L02",
+      "verdict": "Q",
+      "analysis": "Ct6:2–3: giardino e gigli nella poesia della relazione amorosa; bellezza e amore, non innocenza/purezza esplicite. Kanonge richiama Exum 2005 indirettamente.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Ct/6/",
+        "https://hts.org.za/index.php/hts/article/view/4940/11478"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#1858",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-09-S01-R1",
+      "ref": "Mt 2:11",
+      "label": "Incenso",
+      "original_attribution": "divinità",
+      "previous_status": "P",
+      "lot": "L02",
+      "verdict": "T",
+      "analysis": "Mt2:11: dono regale e adorazione, significato incenso=divinità documentato in Ireneo Adv. haer. III.9.2 (ricezione del II secolo), non spiegazione esplicita di Matteo; prodotto non specie.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/nt/Mt/2/",
+        "https://www.newadvent.org/fathers/0103309.htm"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#773",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-09-S02-R1",
+      "ref": "Sir 24:1–15",
+      "label": "Incenso",
+      "original_attribution": "sapienza",
+      "previous_status": "P",
+      "lot": "L02",
+      "verdict": "E",
+      "analysis": "Sir24:15: λιβάνου ἀτμίς, profumo/fumo dell'incenso nella tenda; immagine cultuale della Sapienza, non prova di Boswellia sacra esclusiva.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Sir/24/",
+        "https://www.bibbiaedu.it/GRECO_LXX/at/Sir/24/",
+        "https://www.researchgate.net/publication/375952078_BIBLICAL_PLANT_HERMENEUTICS_AND_THE_TRANSLATION_OF_PLANTS_AND_PLANT_PRODUCTS_IN_THE_BOOK_OF_BEN_SIRA_2413-17"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#1144",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-10-S01-R1",
+      "ref": "1Re 5:13",
+      "label": "Issòpo",
+      "original_attribution": "umiltà",
+      "previous_status": "P",
+      "lot": "L02",
+      "verdict": "Q",
+      "analysis": "1Re5:13: contrasto tra grande cedro e piccola pianta di muro, estensione del sapere salomonico. Umiltà interpretativa, non esplicita; non inferire specie da ezov.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/1Re/5/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#271/#2146",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-11-S01-R1",
+      "ref": "Mt 2:11",
+      "label": "Mirra",
+      "original_attribution": "morte",
+      "previous_status": "P",
+      "lot": "L02",
+      "verdict": "T",
+      "analysis": "Mt2:11: dono di mirra. Ireneo III.9.2 associa il prodotto alla morte e sepoltura di Cristo; distinguere ricezione e testo, confrontare lemma #1333.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/nt/Mt/2/",
+        "https://www.newadvent.org/fathers/0103309.htm"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#773",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-12-S02-R1",
+      "ref": "Is 55:12–13",
+      "label": "Mirto",
+      "original_attribution": "esultanza",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "E",
+      "analysis": "Is55:12–13: mirto sostituisce vegetazione pungente, gioia e pace della restaurazione nella pericope.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Is/55/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#532",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-12-S03-R1",
+      "ref": "Is 41:19",
+      "label": "Mirto",
+      "original_attribution": "potenza di Dio",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "E",
+      "analysis": "Is41:19–20: mirto nell'insieme della trasformazione operata da Dio, non simbolo esclusivo; integrare con generosità già documentata.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Is/41/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#531",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-14-S01-R2",
+      "ref": "Is 41:19",
+      "label": "Olivo",
+      "original_attribution": "bellezza e grazia",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Is41:19: ulivo nell'elenco della restaurazione, bellezza e grazia non attribuite specificamente nel versetto. Os14:7 già documentato.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Is/41/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#531 (non ripetere Os14:7)",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-14-S02-R1",
+      "ref": "Sir 24:19",
+      "label": "Olivo",
+      "original_attribution": "fedeltà di Dio",
+      "previous_status": "R",
+      "lot": "L02",
+      "verdict": "R",
+      "analysis": "Sir24:19 CEI e greco BibbiaEDU: invito a nutrirsi dei frutti della Sapienza, nessun olivo nominato. Olivo al v14; non correggere in automatico verso 14 o altra edizione e non creare attribuzione fedeltà all'olivo al v19. Sal52:10 distinto già documentato.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Sir/24/",
+        "https://www.bibbiaedu.it/GRECO_LXX/at/Sir/24/"
+      ],
+      "candidate_action": "reserve_only",
+      "target": "Sir24:19; verificare fonte/edizione",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-14-S03-R1",
+      "ref": "Gdc 9:8–9",
+      "label": "Olivo",
+      "original_attribution": "gloria",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "E",
+      "analysis": "Gdc9:8–9: l'olio onora dèi e uomini; significato legato al prodotto, dignità del servizio rispetto all'ambizione politica.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Gdc/9/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#191",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-14-S04-R1",
+      "ref": "Ger 11:16",
+      "label": "Olivo",
+      "original_attribution": "maestà",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Ger11:16–17: olivo verde, bello e fruttifero sottoposto a giudizio per infedeltà; maestà non assoluta.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Ger/11/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#5994",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-14-S06-R1",
+      "ref": "Is 41:19",
+      "label": "Olivo",
+      "original_attribution": "potenza di Dio",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "E",
+      "analysis": "Is41:19–20: anche ulivo nel segno collettivo della potenza restauratrice; distinguere il nome tradotto dall'identità botanica.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Is/41/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#531",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-14-S07-R1",
+      "ref": "Sir 24:1–14",
+      "label": "Olivo",
+      "original_attribution": "sapienza",
+      "previous_status": "P",
+      "lot": "L02",
+      "verdict": "E",
+      "analysis": "Sir24:14: ἐλαία εὐπρεπής, olivo maestoso nella pianura, una fra le similitudini della Sapienza. Sviluppare nella scheda esistente senza nuovo passo.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Sir/24/",
+        "https://www.bibbiaedu.it/GRECO_LXX/at/Sir/24/",
+        "https://www.researchgate.net/publication/375952078_BIBLICAL_PLANT_HERMENEUTICS_AND_THE_TRANSLATION_OF_PLANTS_AND_PLANT_PRODUCTS_IN_THE_BOOK_OF_BEN_SIRA_2413-17"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#2051",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-15-S01-R1",
+      "ref": "2Re 7:1",
+      "label": "Orzo",
+      "original_attribution": "povertà",
+      "previous_status": "R",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "2Re7:1,16–18: annuncio e compimento del calo dei prezzi dopo assedio e fame; povertà è contesto economico, non simbolo intrinseco dell'orzo.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/2Re/7/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#6022",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-16-S03-R1",
+      "ref": "Gb 29:19",
+      "label": "Palma da dattero",
+      "original_attribution": "longevità",
+      "previous_status": "R",
+      "lot": "L02",
+      "verdict": "R",
+      "analysis": "Gb29:18–19: CEI2008 fenice al v18, radici e rugiada al v19. NET note v18 e studio Palm, Sand, or Phoenix? (2019) documentano חוֹל e resa palma/fenice/sabbia. Vulgata/LXX come riferite dalla letteratura, non collazionate direttamente qui. Non accertata palma da dattero in v19; mantenere riserva e possibile nota filologica contestuale.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Gb/29/",
+        "https://classic.net.bible.org/passage.php/xml/passage.php?passage=Job+29%3A18-20",
+        "https://www.reformatusszemle.ro/en/article/2019/112-2/113-142"
+      ],
+      "candidate_action": "reserve_only",
+      "target": "Gb29:19; variante v18",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-19-S01-R1",
+      "ref": "Is 6:13",
+      "label": "Quercia",
+      "original_attribution": "immortalità",
+      "previous_status": "R",
+      "lot": "L02",
+      "verdict": "Q",
+      "analysis": "Is6:13: ceppo/seme santo, giudizio e tema del resto (nota CEI); non immortalità della quercia. Identificazione specie-specifica non consentita; #568 già contestualizza.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Is/6/"
+      ],
+      "candidate_action": "retain_or_context",
+      "target": "#568",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-21-S01-R1",
+      "ref": "Is 6:13",
+      "label": "Terebinto",
+      "original_attribution": "immortalità",
+      "previous_status": "R",
+      "lot": "L02",
+      "verdict": "Q",
+      "analysis": "Is6:13: stesso ceppo e resto; non immortalità del terebinto né prova di P. atlantica; mantenere alternative #2291/#557.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Is/6/"
+      ],
+      "candidate_action": "retain_or_context",
+      "target": "#568",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-22-S01-R1",
+      "ref": "1Mac 14:12",
+      "label": "Vite",
+      "original_attribution": "prosperità terrena",
+      "previous_status": "L",
+      "lot": "L01",
+      "verdict": "E",
+      "analysis": "1Mac14:11–12: vite e fico insieme esprimono sicurezza e pace; condividere unica scheda.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/1Mac/14/"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "1Mac14:12 (unico per fico e vite)",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-22-S02-R1",
+      "ref": "Gdc 9:12–13",
+      "label": "Vite",
+      "original_attribution": "gloria",
+      "previous_status": "P",
+      "lot": "L01",
+      "verdict": "Q",
+      "analysis": "Gdc9:12–13: mosto che rallegra dèi e uomini, rifiuto del regno; gloria è lettura generica da precisare.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Gdc/9/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#191",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-22-S03-R1",
+      "ref": "Os 10:1",
+      "label": "Vite",
+      "original_attribution": "figura del popolo ebraico",
+      "previous_status": "L",
+      "lot": "L01",
+      "verdict": "E",
+      "analysis": "Os10:1–2: Israele è vite rigogliosa, ma prosperità moltiplica altari idolatrici; non lettura celebrativa indistinta.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Os/10/"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Os10:1",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-22-S04-R1",
+      "ref": "Sir 24:1–17",
+      "label": "Vite",
+      "original_attribution": "sapienza",
+      "previous_status": "L",
+      "lot": "L02",
+      "verdict": "E",
+      "analysis": "Sir24:17: ἄμπελος, germogli/fiori/frutti della Sapienza, gloria e ricchezza; lacuna specifica già richiamata #143. Distinguere da vv13–16.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Sir/24/",
+        "https://www.bibbiaedu.it/GRECO_LXX/at/Sir/24/",
+        "https://www.researchgate.net/publication/375952078_BIBLICAL_PLANT_HERMENEUTICS_AND_THE_TRANSLATION_OF_PLANTS_AND_PLANT_PRODUCTS_IN_THE_BOOK_OF_BEN_SIRA_2413-17"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Sir24:17",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-23-S01-R1",
+      "ref": "Ct 4:13–14",
+      "label": "Zafferano",
+      "original_attribution": "matrimonio e fecondità",
+      "previous_status": "P",
+      "lot": "L02",
+      "verdict": "Q",
+      "analysis": "Ct4:8–5:1: invito alla sposa, giardino di aromi e frutti; nozze/amore nel quadro poetico, fecondità come interpretazione d'insieme, non proprietà simbolica autonoma dello zafferano né specie certa.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Ct/4/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#717/#244",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-N01-R1",
+      "ref": "Gen 3:1–7",
+      "label": "Albero della conoscenza",
+      "original_attribution": "conoscenza",
+      "previous_status": "P",
+      "lot": "L03",
+      "verdict": "E",
+      "analysis": "Gen2:9,17 e 3:1–7: conoscenza del bene e del male, limite e trasgressione; frutto non identificato, foglie di fico distinte. Proposta autonoma sui vv1–7 con rinvio a #153.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Gen/2/",
+        "https://www.bibbiaedu.it/CEI2008/at/Gen/3/"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Gen3:1–7",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-N02-R1",
+      "ref": "Dt 12:2–3",
+      "label": "Alberi e pali sacri",
+      "original_attribution": "culti di divinità non israelitiche",
+      "previous_status": "L",
+      "lot": "L03",
+      "verdict": "E",
+      "analysis": "Dt12:2–3: luogo cultuale sotto alberi verdi e pali sacri da distinguere; asherim oggetti cultuali, non specie o identificazione automatica con una dea in ogni uso. CEI e studio storico (estratto indicizzato).",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Dt/12/",
+        "https://www.doria.fi/bitstream/handle/10024/181206/huoponen_kirsi.pdf?isAllowed=y&sequence=1"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Dt12:2–3",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-N02-R2",
+      "ref": "Es 34:13",
+      "label": "Alberi e pali sacri",
+      "original_attribution": "culti di divinità non israelitiche",
+      "previous_status": "L",
+      "lot": "L03",
+      "verdict": "E",
+      "analysis": "Es34:12–14: interdizione dell'alleanza cultuale, abbattimento dei pali; oggetto cultuale non taxon. Non retroproiettare giudizi storici sulla botanica.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Es/34/",
+        "https://www.doria.fi/bitstream/handle/10024/181206/huoponen_kirsi.pdf?isAllowed=y&sequence=1"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Es34:13",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-N03-R1",
+      "ref": "Gen 2:9",
+      "label": "Albero della vita",
+      "original_attribution": "vita",
+      "previous_status": "L",
+      "lot": "L03",
+      "verdict": "E",
+      "analysis": "Gen2:9: albero della vita distinto da quello della conoscenza; immagine narrativa del dono della vita, nessuna specie.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Gen/2/",
+        "https://academic.oup.com/book/5292/chapter-abstract/148025973"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Gen2:9",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-N03-R2",
+      "ref": "Gen 3:24",
+      "label": "Albero della vita",
+      "original_attribution": "vita",
+      "previous_status": "L",
+      "lot": "L03",
+      "verdict": "E",
+      "analysis": "Gen3:22–24: accesso alla vita senza fine impedito, custodia della via all'albero; nessun taxon.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Gen/3/",
+        "https://academic.oup.com/book/5292/chapter-abstract/148025973"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Gen3:24 (contesto 22–24)",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-N03-R3",
+      "ref": "Pr 11:30",
+      "label": "Albero della vita",
+      "original_attribution": "vita",
+      "previous_status": "L",
+      "lot": "L03",
+      "verdict": "E",
+      "analysis": "Pr11:30: frutto del giusto come albero di vita; metafora sapienziale e beneficio vivificante, non oggetto botanico. Interpretazione intertestuale con Eden da distinguere dal testo.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Pr/11/",
+        "https://www.thegospelcoalition.org/themelios/article/the-tree-of-life-in-the-book-of-proverbs/"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Pr11:30",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-N03-R4",
+      "ref": "Ap 22:2",
+      "label": "Albero della vita",
+      "original_attribution": "vita",
+      "previous_status": "L",
+      "lot": "L03",
+      "verdict": "E",
+      "analysis": "Ap22:1–5: albero di vita e guarigione delle nazioni, immagine escatologica della vita restituita; frutti mensili non calendario agronomico, nessuna specie.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/nt/Ap/22/",
+        "https://academic.oup.com/book/5292/chapter-abstract/148025973"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Ap22:2",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-N04-R1",
+      "ref": "Sal 1:3",
+      "label": "Albero presso corsi d'acqua",
+      "original_attribution": "figura del giusto",
+      "previous_status": "L",
+      "lot": "L03",
+      "verdict": "E",
+      "analysis": "Sal1:1–6: il giusto radicato nella legge, prosperità e frutto a tempo debito; contrasto con pula; nessuna specie identificabile.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Sal/1/"
+      ],
+      "candidate_action": "new_candidate",
+      "target": "Sal1:3",
+      "approved_for_write": false
+    },
+    {
+      "id": "T11-N05-R1",
+      "ref": "Gen 3:18",
+      "label": "Vegetazione spinosa",
+      "original_attribution": "peccato",
+      "previous_status": "P",
+      "lot": "L03",
+      "verdict": "Q",
+      "analysis": "Gen3:17–19: spine e cardi conseguenza della trasgressione e immagine della fatica del suolo; non equivalenza universale spine=peccato, nessun taxon certo.",
+      "sources": [
+        "https://www.bibbiaedu.it/CEI2008/at/Gen/3/"
+      ],
+      "candidate_action": "integrate_candidate",
+      "target": "#929",
+      "approved_for_write": false
+    }
+  ],
+  "reused": [
+    {
+      "id": "T11-01-S01-R1",
+      "ref": "Nm 11:5",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-02-S01-R2",
+      "ref": "Am 6:12",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-03-S01-R3",
+      "ref": "2Re 14:9",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-03-S04-R1",
+      "ref": "Sal 29:5",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-03-S05-R1",
+      "ref": "Sir 24:1–13",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-03-S06-R1",
+      "ref": "Sal 92:13",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-04-S01-R1",
+      "ref": "Nm 11:5",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-05-S02-R1",
+      "ref": "Sir 24:1–13",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-11-S02-R1",
+      "ref": "Sir 24:1–15",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-12-S01-R1",
+      "ref": "Is 41:19",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-13-S01-R1",
+      "ref": "Is 35:1–2",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-14-S01-R1",
+      "ref": "Os 14:7",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-14-S02-R2",
+      "ref": "Sal 52:10",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-14-S05-R1",
+      "ref": "Gen 8:11",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-16-S01-R1",
+      "ref": "Ct 7:8",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-16-S02-R1",
+      "ref": "Gv 12:12–13",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-16-S04-R1",
+      "ref": "Sir 24:1–14",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-16-S05-R1",
+      "ref": "Sal 92:13",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-17-S01-R1",
+      "ref": "Nm 11:5",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-18-S01-R1",
+      "ref": "Sir 24:1–14",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-20-S01-R1",
+      "ref": "Sir 24:1–14",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    },
+    {
+      "id": "T11-21-S02-R1",
+      "ref": "Sir 24:1–16",
+      "prior_status": "C",
+      "decision": "reuse P02; no repeated audit, not newly exegetically certified"
+    }
+  ],
+  "footnote": {
+    "id": "T11-F01",
+    "covered_by": "T11-08-S01-R1",
+    "no_taxon": true
+  },
+  "reserves": [
+    "All prior reservations retained. P03 checks focus on passage and interpretation, no fresh verification of every taxonomy or individual bibliography.",
+    "Some source passages available only as indexed extracts; no complete critical apparatus, direct primary-language collation only targeted Sir24 and reported Job variant. Secondary academic citations contextual, not independent authority on every verse. No page facsimile read. Source access register in journal.",
+    "No WordPress access or mutation this turn; no WPVibe; no new images; A1–A5 closed, A7–A8 not started, BIB-R05 retained.",
+    "All actions are candidates, not approvals; no automatic creation. 2 unresolved coordinates Sir24:19 and Gb29:19; no silent amendment."
+  ]
+}
