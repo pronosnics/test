@@ -252,10 +252,11 @@
       "alternate_matches": [],
       "generic_chapter_candidates": [],
       "flags": [],
-      "review_classification": "preface_context_standalone_absent",
+      "review_classification": "invalid_verse_context_verified",
       "targeted_review": {
-        "class": "preface_context_standalone_absent",
-        "reason": "Printed pp7–8 preface: linen in preface; check reference rather than assert textile in 8:16; not automatic standalone monograph."
+        "class": "invalid_verse_context_verified",
+        "reason": "Printed p8 preface associates Ap8:16 with fine linen; CEI 2008 and Greek NT chapter 8 end at verse 13. Do not silently substitute Ap19:8/14 or Ap18:16.",
+        "url": "https://www.bibbiaedu.it/CEI2008/nt/Ap/8/"
       }
     },
     {
@@ -11647,7 +11648,8 @@
   "review_counts": {
     "partial_overlap": 48,
     "exact_coordinate": 134,
-    "preface_context_standalone_absent": 13,
+    "preface_context_standalone_absent": 12,
+    "invalid_verse_context_verified": 1,
     "no_direct_coordinate_match": 144,
     "covered_by_interval_or_union": 49,
     "known_A1_refuso_existing": 1,
