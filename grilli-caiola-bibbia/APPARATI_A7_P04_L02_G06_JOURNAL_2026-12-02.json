@@ -1,0 +1,70 @@
+{
+  "phase": "A7-P04-L02-G06",
+  "date": "2026-12-02",
+  "status": "applied_verified_local_report_pending_approval",
+  "G05_approval": "483fad1beb4358aed1cb884966752f703e298bb3",
+  "application": {
+    "path": "APPARATI_A7_P04_L02_G06_APPLICAZIONE_2026-12-02.json",
+    "commit": "ce2a598fac3a480fd913b9916dfb210e453f55b4",
+    "blob": "744d571acfa1965ae09cf0cc5939efae6d5e38e8"
+  },
+  "counts": {
+    "terms": 3,
+    "sources": 6,
+    "reused_sources": [
+      775,
+      10353
+    ],
+    "links": 10,
+    "readback": 9,
+    "renderer": 9
+  },
+  "checks": {
+    "backup": "UpdraftPlus recent_success_database_reported; 2026-12-02 09:56:19 local, 5/5 components; physical files and restore not verified",
+    "schema": "pdb-atlante 0.2.15",
+    "snapshots": "proposal and sources/lemmas blobs match; reused source metadata unchanged",
+    "duplicate_scan": "2587 source records; 225 terms; no exact title/URL or normalized lemma matches; no exhaustive semantic certification",
+    "readback": "9/9 exact HTML/title/meta; 10/10 exact links; no candidate duplicates",
+    "renderer": "9/9 local; single H1; no warnings or candidate notes; public HTTP not verified"
+  },
+  "next_proposal": {
+    "path": "APPARATI_A7_P04_L02_G07_PROPOSTA_2026-12-02.json",
+    "commit": "8953e0697459f6a8df6d2954ee5ab7ec79139743",
+    "blob": "65bd3f7b0a41cd6441ecdb4688aaa3d673823c45",
+    "verified": true,
+    "status": "preliminary_not_authorized_for_publication"
+  },
+  "reserves": {
+    "previous": [
+      "All prior A1–A6, BIB-R05, A7 and L01/G01–G04 reservations retained. Backup metadata only, not physical file verification or restore. Renderer local only, no anonymous HTTP or head/CSS/JS/remote links.",
+      "Exact URL/title and term search plus targeted related-source review #5724/#5714/#2072: no new duplicate identified. #5724 has incomplete bibliographic fields and attributes a different edition; exact edition equivalence not certified. Reused #10307 chapter URL, title/body focused on verse 4, not changed.",
+      "G3043 summary heading λίνων differs from Thayer and attested λίνον. Ap15:6 textual variants not critically collated; Es9:31 cited through Thayer. LSJ Atropa secondary sense supported by indexed excerpt; full subentry could not be reopened, reserve explicit. No new passage associations or identification/quote changes; H1061 and #748/#749 remain pending.",
+      "G06: exact URL preflight 2587 sources, 225 lemmas, one existing exact source #10353 reused and zero exact new-source or term candidates. Complete title/equivalence checks before writing. Source #10353 title/body focused on Gb30:4 but URL contains entire chapter; link v7 without modifying existing source. Distinguish μῆλον B from animal homograph A; retain kolucunti unresolved. Direct Swete Giona text resolves false negative of initial string search. G5434 independently verified in Acts28:3; generic material, not Urtica. No new passage/identification associations."
+    ],
+    "G06": [
+      "LSJ φακός and all prior reserves maintained",
+      "kolucunti not resolved",
+      "source #10353 reused without altering title/body focused on Job 30:4",
+      "no artificial Strong code for μῆλον and κολοκύνθη",
+      "not an exhaustive semantic duplicate audit",
+      "no public HTTP/head/CSS/JS check",
+      "physical backup/restore unverified"
+    ],
+    "G07": [
+      "Completare controllo titoli, equivalenze editoriali, URL varianti e localizzatori cartacei; LSJ δρῦς solo estratto indicizzato, non accesso integrale; definire payload finale e verifiche snapshot/backup prima della pubblicazione.",
+      "Non creare nuove associazioni passo–lemma o identificazioni botaniche, né attribuire codici Strong non documentati.",
+      "Tutte le riserve precedenti restano aperte."
+    ]
+  },
+  "constraints": {
+    "wpvibe_calls": 0,
+    "images": 0,
+    "deletions": 0,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0,
+    "A1_A6": "closed",
+    "A8": "not_started"
+  },
+  "next": "Complete G07 residual preflight and final proposal; user approval before WordPress writes."
+}
