@@ -1,0 +1,67 @@
+{
+  "phase": "A7-P04-L02-G11",
+  "date": "2026-12-02",
+  "status": "scientific_proposal_pending_approval_and_residual_title_check",
+  "proposal": {
+    "path": "APPARATI_A7_P04_L02_G11_PROPOSTA_2026-12-02.json",
+    "commit": "dbe8c164623b99e8a33aa576518e5057bdc6aa34",
+    "blob": "6c34fdc813aef5f119a1cca52c16ecf3f0b10fde",
+    "verified": true
+  },
+  "counts": {
+    "terms": 3,
+    "new_sources": 6,
+    "reused_sources": [
+      775
+    ],
+    "bibliographic_links": 9,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0
+  },
+  "preflight": {
+    "live_terms": 240,
+    "live_sources": 2616,
+    "source_url_queries": 18,
+    "exact_url_matches": 0,
+    "normalized_term_matches": 0,
+    "source_search_complete": true,
+    "term_inventory_complete": true,
+    "targeted_source_search": "H1250/H7054/H7668/Genesi 41:35/Giudici 15:5/Genesi 42:1: zero results",
+    "comparison_versions": {
+      "775": "2026-11-28 08:20:48",
+      "3953": "2026-11-26 09:52:35",
+      "5747": "2026-11-25 10:12:15",
+      "5750": "2026-11-25 13:48:24",
+      "6177": "2026-11-25 16:00:43",
+      "6178": "2026-11-25 15:49:17",
+      "6254": "2026-11-25 16:00:40",
+      "9831": "2026-12-01 16:58:42",
+      "10038": "2026-12-02 09:12:19",
+      "10099": "2026-12-02 09:30:19"
+    },
+    "quote_inventory": 390,
+    "quote_candidates_reviewed": [
+      837,
+      838,
+      5751,
+      5875
+    ],
+    "limitation": "Exact URL and normalized lemma scans; definitive title scan of authored source titles pending before application. Quote coordinate verification to be completed separately. No exhaustive semantic equivalence."
+  },
+  "reserves": [
+    "All previous reserves retained.",
+    "BDB digitized text and interlinear read; original facsimiles not collated.",
+    "Do not conflate grain, standing crops and commodity with specific Triticum taxa. No new associations or identifications.",
+    "No WordPress writes G11 before approval. G10 report formal approval pending."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "B": "not_started"
+  },
+  "next": "Await explicit approval before any WordPress writes; verify exact source titles, quote coordinates, backup/schema/snapshots/duplicates and render drafts."
+}
