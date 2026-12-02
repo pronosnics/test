@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G10",
   "date": "2026-12-02",
-  "status": "scientific_proposal_final_pending_approval",
+  "status": "applied_verified_local_report_pending_approval",
   "proposal": {
     "path": "APPARATI_A7_P04_L02_G10_PROPOSTA_2026-12-02.json",
     "commit": "b555a085c9d6c7b289bd4e4e5823422ad6bb1f46",
@@ -48,7 +48,8 @@
     "G09 fully applied and verified; formal final report approval pending.",
     "Three textile lemmas do not assert plant identity; BDB digital text and interlinear read, original facsimile not collated.",
     "No new passage terms, quotes, identifications, images or WPVibe. Missing coordinates to review separately.",
-    "Gen12:6 and thymiama eleventh link separate."
+    "Gen12:6 and thymiama eleventh link separate.",
+    "No original facsimile collation. Exact duplicate search is not exhaustive semantic identity. Local renderer not HTTP/browser/head/CSS/JS. Backup metadata only, no physical verification or restore. Live draft audit validated for term and source types, not global role/cache/side-effect instrumentation."
   ],
   "constraints": {
     "wordpress_writes": 0,
@@ -56,5 +57,87 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Await explicit approval before any WordPress writes; verify backup/schema/snapshots/duplicates and render drafts using new ability where supported."
+  "next": "Approve final G10 report and G11 proposal; complete exact title and quote checks and repeat preflight before G11 writes.",
+  "approval": "User explicitly approved G10 proposal and authorized draft audit and publication.",
+  "final_application": {
+    "path": "APPARATI_A7_P04_L02_G10_VERBALE_CONCLUSIVO_2026-12-02.json",
+    "commit": "aca9a1bfb3bdd5fb2bfaae526d3c825532c91ce7",
+    "blob": "32c2e79d97b33c50f982e39d388df0d37ce042e1",
+    "verified": true,
+    "counts": {
+      "terms_published": 3,
+      "sources_published": 6,
+      "links_applied": 9,
+      "quotes": 0,
+      "identifications": 0,
+      "passage_terms": 0,
+      "images": 0,
+      "wpvibe": 0
+    },
+    "records": [
+      {
+        "id": 10458,
+        "key": "bad_bdb",
+        "modified_gmt": "2026-12-02 18:42:06"
+      },
+      {
+        "id": 10459,
+        "key": "bad_text",
+        "modified_gmt": "2026-12-02 18:42:07"
+      },
+      {
+        "id": 10460,
+        "key": "buts_bdb",
+        "modified_gmt": "2026-12-02 18:42:09"
+      },
+      {
+        "id": 10461,
+        "key": "buts_text",
+        "modified_gmt": "2026-12-02 18:42:11"
+      },
+      {
+        "id": 10462,
+        "key": "shesh_bdb",
+        "modified_gmt": "2026-12-02 18:42:12"
+      },
+      {
+        "id": 10463,
+        "key": "shesh_text",
+        "modified_gmt": "2026-12-02 18:42:14"
+      },
+      {
+        "id": 10464,
+        "key": "bad",
+        "modified_gmt": "2026-12-02 18:42:15"
+      },
+      {
+        "id": 10465,
+        "key": "buts",
+        "modified_gmt": "2026-12-02 18:42:17"
+      },
+      {
+        "id": 10466,
+        "key": "shesh",
+        "modified_gmt": "2026-12-02 18:42:19"
+      }
+    ],
+    "relation_ids": [
+      7496,
+      7497,
+      7498,
+      7499,
+      7500,
+      7501,
+      7502,
+      7503,
+      7504
+    ],
+    "audit": "9/9 draft repeated fingerprints; 9/9 local final main audit, H1 unique, no warnings or notes; no HTTP/browser certification"
+  },
+  "next_proposal": {
+    "path": "APPARATI_A7_P04_L02_G11_PROPOSTA_2026-12-02.json",
+    "commit": "dbe8c164623b99e8a33aa576518e5057bdc6aa34",
+    "blob": "6c34fdc813aef5f119a1cca52c16ecf3f0b10fde",
+    "verified": true
+  }
 }
