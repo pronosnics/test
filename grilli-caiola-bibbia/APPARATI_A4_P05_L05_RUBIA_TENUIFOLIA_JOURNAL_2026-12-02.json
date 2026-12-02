@@ -3,7 +3,7 @@
   "phase": "A4-P05-L05",
   "row": 79,
   "original_matrix_lot": "L08",
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_local",
   "taxon": "Rubia tenuifolia d'Urv.",
   "destination": {
     "id": 2689,
@@ -85,9 +85,189 @@
   },
   "dedup": "Native searches Rubia tenuifolia, 765362-1, 0292264, Davin, Plant-based red colouration empty. DOI 0179014 identifies existing #2685. Recheck prewrite.",
   "progress": {
-    "applied": 21,
-    "pending": 1
+    "applied": 22,
+    "pending": 0,
+    "new_sources": 56,
+    "structured_relations": 50,
+    "inline_links": 30,
+    "internal_crosslinks": 3,
+    "distinct_updated_records": 12
   },
   "reserves": "All preceding maintained; Grilli p105 facsimile and protologue not collated; no vouchers/reperto reexamined; specific confirmation of ruberythric acid not obtained; both articles use incorrect authorship L.; species attribution of archaeological residues remains unresolved. UpdraftPlus history checked 02/12; files/restore untested. No WP writes for Rubia before approval.",
-  "next": "specific approval, prewrite, apply/readback; reconcile five L05 integrations; close A4-P05 with reconciliation of all 22 rows and existing reserves, without starting A5–A8."
+  "next": "Reconcile L05 and P05",
+  "applied": {
+    "date": "2026-12-02",
+    "phase": "A4-P05-L05",
+    "row": 79,
+    "taxon": "Rubia tenuifolia d'Urv.",
+    "status": "applied_verified_local",
+    "record": {
+      "id": 2689,
+      "modified_gmt": "2026-12-02 07:59:14",
+      "plate": "2696",
+      "relations_before": 25,
+      "relations_after": 28
+    },
+    "sources": [
+      10012,
+      10014
+    ],
+    "reuse": [
+      775,
+      2685
+    ],
+    "completed_source": {
+      "id": 2685,
+      "meta": {
+        "pdb_title_full": "Early evidence (late 2nd millennium BCE) of plant-based dyeing of textiles from Timna, Israel",
+        "pdb_publisher": "PLOS ONE 12(6):e0179014",
+        "pdb_doi": "10.1371/journal.pone.0179014"
+      },
+      "body_unchanged": true
+    },
+    "relations": [
+      7208,
+      7209,
+      7210
+    ],
+    "snapshot": "62b5dd036a80cb7bdc5bba29e6794eaa959e015b",
+    "checks": {
+      "old_html_preserved": true,
+      "exact_append": true,
+      "meta_unchanged": true,
+      "published": true,
+      "sources_publish": true,
+      "old_relations_preserved": true,
+      "new_relations": true,
+      "count": true,
+      "doi_groups_unchanged": true,
+      "source_body_unchanged": true,
+      "source_metadata": true,
+      "source_other_metadata": true
+    },
+    "doi_scan": {
+      "before": 887,
+      "after": 889,
+      "groups": 5
+    },
+    "audit": {
+      "success": true,
+      "data": {
+        "mode": "local",
+        "items": [
+          {
+            "id": 2689,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 2696,
+              "plate_id": 2696,
+              "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/atl-0179-rt-rubia-tinctorum-tavola-botanica.webp",
+              "featured_alt": "Rubia tinctorum L.: fusti scabri, foglie verticillate, piccoli fiori gialli, frutti scuri e radici tintorie rosse"
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 1,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 2685,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 10012,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 10014,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 775,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          }
+        ],
+        "count": 5,
+        "public_http_verified": false
+      }
+    },
+    "backup": {
+      "id": "ed0018288f42",
+      "history_checked": true,
+      "history": "**WP-CLI:** `wp option get`\n**Tier:** read | **Exit code:** 0\n\n```json\n{\n  \"1796120347\": {\n    \"plugins\": [\n      \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-plugins.zip\"\n    ],\n    \"plugins-size\": 25519183,\n    \"themes\": [\n      \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-themes.zip\"\n    ],\n    \"themes-size\": 7282049,\n    \"uploads\": [\n      \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-uploads.zip\"\n    ],\n    \"uploads-size\": 277269651,\n    \"mu-plugins\": [\n      \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-mu-plugins.zip\"\n    ],\n    \"mu-plugins-size\": 2324,\n    \"others\": [\n      \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-others.zip\"\n    ],\n    \"others-size\": 2010252,\n    \"db\": \"backup_2026-12-01-1119_Piante_della_Bibbia_ed0018288f42-db.gz\",\n    \"db-size\": 15854121,\n    \"checksums\": {\n      \"sha1\": {\n        \"plugins0\": \"3317216b51215b77ec062115d17fc19327d9b596\",\n        \"themes0\": \"01305a6795bfc1daeddddb526b61610875ef433c\",\n        \"uploads0\": \"175b05a9dc61ff299524d5aa4121b7a459d4232f\",\n        \"mu-plugins0\": \"59a7268e9a9c880660f873956b5fd681aed4126f\",\n        \"others0\": \"86be989fd89667ff45b59efff49d32f72f2dcca5\",\n        \"db0\": \"4300b3bbc7c0210eed7de30aabaeb37e1b25772f\"\n      },\n      \"sha256\": {\n        \"plugins0\": \"24492808404ae0d440d2ad836b102e8754228cf4b505c9e83c8569a578068f5c\",\n        \"themes0\": \"afc281462e7d43859cd064b2d00dafaa7de457747093c7076812ac743e5305d0\",\n        \"uploads0\": \"5579e1b9d968fab22a7ea17297a1b7df979f6ea058c3c07062e385982fc1ba32\",\n        \"mu-plugins0\": \"b63af2a6ba5a3ddd04b50c97ac9249e2d261fcb150dfd1d9825b1e53456a1b40\",\n        \"others0\": \"5251210c207c729adaa49d46401e82ffa105ab9f739cdb744fac636ff057c347\",\n        \"db0\": \"406f8d8f662d701a655d36f87fcc8f3d66890958aac3edd46da75c021730bca4\"\n      }\n    },\n    \"nonce\": \"ed0018288f42\",\n    \"service\": [],\n    \"service_instance_ids\": [],\n    \"always_keep\": false,\n    \"files_enumerated_at\": {\n      \"plugins\": 1796120347,\n      \"themes\": 1796120352,\n      \"uploads\": 1796120354,\n      \"mu-plugins\": 1796120361,\n      \"others\": 1796120361\n    },\n    \"created_by_version\": \"1.26.16\",\n    \"last_saved_by_version\": \"1.26.16\",\n    \"is_multisite\": false\n  }\n}\n```",
+      "physical_files_checked": false,
+      "restore_tested": false
+    },
+    "source_verification": "POWO direct HTML, PLOS 2017 original HTML results fig9–10 lower alizarin, pale orange-brown; PLOS 2023 original HTML fig8–10/S1 roots near Jerusalem and no definite identification. Authors/title/DOI of #2685 verified. Grilli facsimile/protologue not collated.",
+    "reserves": "All preceding maintained; Grilli p105 facsimile and protologue not collated; no vouchers/reperto reexamined; specific confirmation of ruberythric acid not obtained; both articles use incorrect authorship L.; species attribution of archaeological residues remains unresolved. UpdraftPlus history checked 02/12; files/restore untested. Applied after approval; renderer local, not anonymous HTTP.",
+    "counts": {
+      "applied": 22,
+      "pending": 0,
+      "new_sources": 56,
+      "structured_relations": 50,
+      "inline_links": 30,
+      "internal_crosslinks": 3,
+      "distinct_updated_records": 12
+    },
+    "next": "Reconcile L05 and P05"
+  }
 }
