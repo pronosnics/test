@@ -1,0 +1,7591 @@
+{
+  "phase": "A8-P03",
+  "source_id": 775,
+  "counts": {
+    "total": 463,
+    "unique_ids": 463,
+    "locator_missing": 0,
+    "claim_missing": 0,
+    "flags": {
+      "table_reference": 160,
+      "index_reference": 2,
+      "pdf_numbering_explicit": 34
+    },
+    "claim_tags": {
+      "historical_or_traditional": 154,
+      "comparative_or_qualified": 148,
+      "medical_evidence_caution": 27,
+      "reported_or_indirect_candidate": 12
+    },
+    "quote_relations_with_index_coordinate_match": 93,
+    "quote_relations_with_index_page_intersection": 63
+  },
+  "method": "Conservative parsing of explicit page fields and p./pp. markers; not exhaustive parsing of lists; table refs not silently converted; heuristic tags not independently validated. Page intersection is a locator candidate, not proof of claim. All IDs/type/object matched exactly P02, no added/missing.",
+  "rows": [
+    {
+      "id": "442",
+      "object_id": "152",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        33,
+        65,
+        66,
+        183,
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "443",
+      "object_id": "218",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        32
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I043"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "444",
+      "object_id": "218",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        31,
+        32
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I043"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4365",
+      "object_id": "5747",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        34
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4366",
+      "object_id": "3953",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        34
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4367",
+      "object_id": "5750",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        34
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4368",
+      "object_id": "5751",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        34
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I146"
+      ],
+      "index_page_intersections": [
+        "I146"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4369",
+      "object_id": "218",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I043"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4370",
+      "object_id": "212",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        35,
+        65,
+        66,
+        183,
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4371",
+      "object_id": "213",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        35
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4372",
+      "object_id": "214",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4373",
+      "object_id": "141",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        36
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4374",
+      "object_id": "140",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4375",
+      "object_id": "139",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        36
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I118"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4376",
+      "object_id": "193",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        36
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4377",
+      "object_id": "129",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        36,
+        65,
+        66,
+        183,
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4378",
+      "object_id": "1834",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        37,
+        183
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4379",
+      "object_id": "1840",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        37
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4380",
+      "object_id": "1839",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4381",
+      "object_id": "1838",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        37
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I060"
+      ],
+      "index_page_intersections": [
+        "I060"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4382",
+      "object_id": "1836",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        37
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4383",
+      "object_id": "1837",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        37
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I175"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4389",
+      "object_id": "308",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        183
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4390",
+      "object_id": "309",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        38
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4391",
+      "object_id": "310",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4392",
+      "object_id": "311",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4395",
+      "object_id": "5791",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        38
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4401",
+      "object_id": "143",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        39,
+        65,
+        66,
+        183,
+        189,
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4402",
+      "object_id": "146",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        39
+      ],
+      "flags": [],
+      "claim_tags": [
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4403",
+      "object_id": "145",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        39
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4404",
+      "object_id": "190",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        39
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4405",
+      "object_id": "5809",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        39
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I143",
+        "I144"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4406",
+      "object_id": "5811",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        39
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I149"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4463",
+      "object_id": "5960",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        36
+      ],
+      "flags": [],
+      "claim_tags": [
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4464",
+      "object_id": "5962",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        36
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4488",
+      "object_id": "6022",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4495",
+      "object_id": "1271",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        41,
+        42,
+        43
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4496",
+      "object_id": "1279",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        43
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4497",
+      "object_id": "1274",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        41,
+        42,
+        43,
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4498",
+      "object_id": "316",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        41,
+        42
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I234",
+        "I235"
+      ],
+      "index_page_intersections": [
+        "I235"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4499",
+      "object_id": "319",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        43,
+        196
+      ],
+      "flags": [
+        "index_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I307"
+      ],
+      "index_page_intersections": [
+        "I307"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4516",
+      "object_id": "525",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        42,
+        43,
+        44
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4517",
+      "object_id": "530",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        44
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4518",
+      "object_id": "528",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4519",
+      "object_id": "529",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        44
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4520",
+      "object_id": "531",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I219"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4521",
+      "object_id": "532",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        44
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I223"
+      ],
+      "index_page_intersections": [
+        "I223"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4522",
+      "object_id": "533",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        44
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I395"
+      ],
+      "index_page_intersections": [
+        "I395"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4523",
+      "object_id": "534",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        44
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I087"
+      ],
+      "index_page_intersections": [
+        "I087"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4531",
+      "object_id": "308",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        41,
+        42
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4532",
+      "object_id": "3016",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        42,
+        45
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4533",
+      "object_id": "2976",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        45
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4534",
+      "object_id": "2402",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        45
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4535",
+      "object_id": "3028",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        45
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4536",
+      "object_id": "2408",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        45,
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4537",
+      "object_id": "2409",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        45
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4538",
+      "object_id": "2411",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        45
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I373"
+      ],
+      "index_page_intersections": [
+        "I373"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4539",
+      "object_id": "2412",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        45
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I091"
+      ],
+      "index_page_intersections": [
+        "I091"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4544",
+      "object_id": "628",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        49
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4545",
+      "object_id": "640",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        49
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4546",
+      "object_id": "631",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        49
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4547",
+      "object_id": "626",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        49
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I309"
+      ],
+      "index_page_intersections": [
+        "I309"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4553",
+      "object_id": "1031",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        50,
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4554",
+      "object_id": "1040",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        50
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4555",
+      "object_id": "1038",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        50
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I211"
+      ],
+      "index_page_intersections": [
+        "I211"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4556",
+      "object_id": "4121",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        50
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I381",
+        "I382"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4562",
+      "object_id": "1477",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        51,
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4563",
+      "object_id": "1469",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        51
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4564",
+      "object_id": "1456",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        51
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4565",
+      "object_id": "1459",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        51
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I199"
+      ],
+      "index_page_intersections": [
+        "I199"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4566",
+      "object_id": "353",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        51
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I154"
+      ],
+      "index_page_intersections": [
+        "I154"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4567",
+      "object_id": "1460",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        51,
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4568",
+      "object_id": "1461",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        51
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4569",
+      "object_id": "1480",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        51
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4572",
+      "object_id": "627",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        52,
+        188,
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4573",
+      "object_id": "639",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        52
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4574",
+      "object_id": "630",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4588",
+      "object_id": "1257",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        53,
+        184
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4589",
+      "object_id": "1260",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        53
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4590",
+      "object_id": "1264",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        53
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4600",
+      "object_id": "1791",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        54,
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4601",
+      "object_id": "1793",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        54
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I085"
+      ],
+      "index_page_intersections": [
+        "I085"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4602",
+      "object_id": "1794",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        54,
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4603",
+      "object_id": "1795",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        54
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4611",
+      "object_id": "6177",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        55
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4612",
+      "object_id": "6178",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        55
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4626",
+      "object_id": "4117",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        56
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4627",
+      "object_id": "4118",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        56
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4628",
+      "object_id": "4120",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        56
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4629",
+      "object_id": "2214",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        56
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I089"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4634",
+      "object_id": "6224",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        57
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I241"
+      ],
+      "index_page_intersections": [
+        "I241"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4641",
+      "object_id": "1961",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        58,
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4642",
+      "object_id": "5455",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4643",
+      "object_id": "5453",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        58
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I135"
+      ],
+      "index_page_intersections": [
+        "I135"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4653",
+      "object_id": "2206",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        59
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4654",
+      "object_id": "2216",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        59
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4655",
+      "object_id": "2220",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        59
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4656",
+      "object_id": "1488",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        59
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I209"
+      ],
+      "index_page_intersections": [
+        "I209"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4658",
+      "object_id": "6254",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        62
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4659",
+      "object_id": "4632",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        60
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4660",
+      "object_id": "3561",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        61
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4661",
+      "object_id": "1981",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        63
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4670",
+      "object_id": "978",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        63
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I290"
+      ],
+      "index_page_intersections": [
+        "I290"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4671",
+      "object_id": "979",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        63
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4674",
+      "object_id": "4633",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        60
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4675",
+      "object_id": "4645",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        60
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4677",
+      "object_id": "2149",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        61
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I185"
+      ],
+      "index_page_intersections": [
+        "I185"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4695",
+      "object_id": "2011",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        65,
+        66,
+        67,
+        183,
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4696",
+      "object_id": "6306",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        67
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I260"
+      ],
+      "index_page_intersections": [
+        "I260"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4700",
+      "object_id": "6308",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        67
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4707",
+      "object_id": "467",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        65,
+        66,
+        183,
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4711",
+      "object_id": "469",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        68
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4716",
+      "object_id": "1995",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        65,
+        66,
+        183,
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4718",
+      "object_id": "6332",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        69,
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4724",
+      "object_id": "222",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        69
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I164"
+      ],
+      "index_page_intersections": [
+        "I164"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4725",
+      "object_id": "2428",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        69
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4738",
+      "object_id": "1901",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        65,
+        66,
+        183,
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4741",
+      "object_id": "5454",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        70
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I030"
+      ],
+      "index_page_intersections": [
+        "I030"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4742",
+      "object_id": "5456",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        70
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4757",
+      "object_id": "6395",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        39,
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4787",
+      "object_id": "2430",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        69
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I024"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4789",
+      "object_id": "2431",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        69
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4791",
+      "object_id": "2432",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        69
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4793",
+      "object_id": "2433",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        69
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4795",
+      "object_id": "2434",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        69
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4819",
+      "object_id": "699",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        71,
+        72,
+        73,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        183
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4829",
+      "object_id": "708",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        72,
+        73
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4831",
+      "object_id": "712",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        72,
+        73
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I276",
+        "I277",
+        "I278"
+      ],
+      "index_page_intersections": [
+        "I277"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4833",
+      "object_id": "713",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        72,
+        73
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I248"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4843",
+      "object_id": "4774",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72,
+        73,
+        74,
+        175
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4845",
+      "object_id": "889",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        75
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4847",
+      "object_id": "895",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        75
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4849",
+      "object_id": "478",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        75
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I330"
+      ],
+      "index_page_intersections": [
+        "I330"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4851",
+      "object_id": "894",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        75
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4859",
+      "object_id": "6551",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72,
+        76,
+        190,
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4870",
+      "object_id": "1057",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4872",
+      "object_id": "1084",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4874",
+      "object_id": "1065",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I063"
+      ],
+      "index_page_intersections": [
+        "I063"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4876",
+      "object_id": "1066",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I308"
+      ],
+      "index_page_intersections": [
+        "I308"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4878",
+      "object_id": "1068",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4887",
+      "object_id": "1091",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        76
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4888",
+      "object_id": "1067",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        72,
+        190
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4890",
+      "object_id": "1966",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        77,
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4900",
+      "object_id": "1859",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        77
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4901",
+      "object_id": "1857",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        77
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I023"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4902",
+      "object_id": "1858",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        77
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4903",
+      "object_id": "5496",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        77
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4905",
+      "object_id": "6599",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        78,
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4923",
+      "object_id": "5696",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        78
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4925",
+      "object_id": "5710",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        78
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4927",
+      "object_id": "5711",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        78
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I137"
+      ],
+      "index_page_intersections": [
+        "I137"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4929",
+      "object_id": "5712",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        78
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I031"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4943",
+      "object_id": "2016",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        79,
+        177
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4954",
+      "object_id": "2192",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        79,
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I214"
+      ],
+      "index_page_intersections": [
+        "I214"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4955",
+      "object_id": "2193",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        79,
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4958",
+      "object_id": "3996",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        80
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4961",
+      "object_id": "4000",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        80
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4965",
+      "object_id": "6659",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        80
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4968",
+      "object_id": "6661",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        80
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4973",
+      "object_id": "2585",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        81
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4979",
+      "object_id": "2587",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        81
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4980",
+      "object_id": "6682",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        81
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I157"
+      ],
+      "index_page_intersections": [
+        "I157"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4984",
+      "object_id": "3962",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        82,
+        178
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4989",
+      "object_id": "3957",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        82
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4991",
+      "object_id": "3966",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        82
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4994",
+      "object_id": "2699",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        82
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I394"
+      ],
+      "index_page_intersections": [
+        "I394"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "4998",
+      "object_id": "6700",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        82
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I216",
+        "I217"
+      ],
+      "index_page_intersections": [
+        "I216"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5002",
+      "object_id": "6711",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        80
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5004",
+      "object_id": "6713",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        82
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5006",
+      "object_id": "6715",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        82
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I025",
+        "I026"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5214",
+      "object_id": "700",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        85
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5217",
+      "object_id": "711",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        85
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5225",
+      "object_id": "6979",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        86
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5232",
+      "object_id": "6990",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        86
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5234",
+      "object_id": "1143",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        86
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I011",
+        "I012"
+      ],
+      "index_page_intersections": [
+        "I011"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5240",
+      "object_id": "7002",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        86
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5243",
+      "object_id": "4727",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        87,
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5249",
+      "object_id": "4728",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        87
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5253",
+      "object_id": "1490",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        87
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I296"
+      ],
+      "index_page_intersections": [
+        "I296"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5254",
+      "object_id": "4836",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        88
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5255",
+      "object_id": "4837",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        88
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5267",
+      "object_id": "4914",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        89
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5270",
+      "object_id": "4916",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        89
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5272",
+      "object_id": "4912",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        89
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5275",
+      "object_id": "606",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        89
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I142"
+      ],
+      "index_page_intersections": [
+        "I142"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5276",
+      "object_id": "474",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        89
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I147"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5277",
+      "object_id": "1307",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        83,
+        116
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5282",
+      "object_id": "1313",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        116
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5287",
+      "object_id": "1583",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        90
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5292",
+      "object_id": "1589",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        90
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5298",
+      "object_id": "1586",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        90
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5300",
+      "object_id": "1142",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        90
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I078",
+        "I079"
+      ],
+      "index_page_intersections": [
+        "I079"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5301",
+      "object_id": "1133",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        91
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5306",
+      "object_id": "1147",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        91
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5309",
+      "object_id": "1104",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        92
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5315",
+      "object_id": "1116",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        92
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5319",
+      "object_id": "1358",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        93
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5325",
+      "object_id": "1369",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        93
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5329",
+      "object_id": "1227",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        94
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5336",
+      "object_id": "1241",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        94
+      ],
+      "flags": [],
+      "claim_tags": [
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5339",
+      "object_id": "1383",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        95
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5348",
+      "object_id": "1391",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        95
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5353",
+      "object_id": "1485",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        96
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5356",
+      "object_id": "1493",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        96
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5359",
+      "object_id": "2063",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        96
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5362",
+      "object_id": "2067",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        96
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5365",
+      "object_id": "1819",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        97
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5371",
+      "object_id": "1823",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        97
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5376",
+      "object_id": "1821",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        97
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I262"
+      ],
+      "index_page_intersections": [
+        "I262"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5378",
+      "object_id": "1756",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        98
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5379",
+      "object_id": "1759",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        98
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5389",
+      "object_id": "2140",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        99
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5396",
+      "object_id": "2152",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        99
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5402",
+      "object_id": "7161",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        99
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5404",
+      "object_id": "7163",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        99
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I053"
+      ],
+      "index_page_intersections": [
+        "I053"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5405",
+      "object_id": "1167",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        83,
+        161
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5414",
+      "object_id": "1198",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        161
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5417",
+      "object_id": "1177",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        161
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5420",
+      "object_id": "2000",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        100
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5424",
+      "object_id": "7188",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        100
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5432",
+      "object_id": "2006",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        101
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5435",
+      "object_id": "7199",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        101
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5444",
+      "object_id": "1326",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        102
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5447",
+      "object_id": "1338",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        102
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5456",
+      "object_id": "2022",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        103
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5459",
+      "object_id": "7225",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        103
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5469",
+      "object_id": "2639",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        104
+      ],
+      "flags": [],
+      "claim_tags": [
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5472",
+      "object_id": "2640",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        104
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5480",
+      "object_id": "2689",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        105
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5482",
+      "object_id": "2690",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        105
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "reported_or_indirect_candidate"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5491",
+      "object_id": "2766",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        106
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5493",
+      "object_id": "2768",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        106
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5507",
+      "object_id": "807",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        107
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5511",
+      "object_id": "4986",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        107
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5521",
+      "object_id": "5690",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        108
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5525",
+      "object_id": "7293",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        108
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5540",
+      "object_id": "1432",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        109
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5544",
+      "object_id": "1439",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        109
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5668",
+      "object_id": "4328",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        112,
+        113
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5683",
+      "object_id": "4409",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        112,
+        114
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5692",
+      "object_id": "1949",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        115
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5700",
+      "object_id": "7680",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        115
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5728",
+      "object_id": "992",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        117
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5737",
+      "object_id": "998",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        117
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5762",
+      "object_id": "266",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        118,
+        183,
+        184,
+        188,
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5775",
+      "object_id": "269",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        118,
+        188,
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5776",
+      "object_id": "271",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5777",
+      "object_id": "295",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        118
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I205"
+      ],
+      "index_page_intersections": [
+        "I205"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5778",
+      "object_id": "274",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5779",
+      "object_id": "296",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5780",
+      "object_id": "7755",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I388"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5784",
+      "object_id": "1551",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        119,
+        183,
+        184
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5818",
+      "object_id": "7777",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        119
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I371"
+      ],
+      "index_page_intersections": [
+        "I371"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5822",
+      "object_id": "1955",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        120
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5853",
+      "object_id": "7812",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        120
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I022"
+      ],
+      "index_page_intersections": [
+        "I022"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5855",
+      "object_id": "1704",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        121
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5878",
+      "object_id": "2610",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        122
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5889",
+      "object_id": "760",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        123
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5900",
+      "object_id": "2525",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        124
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5912",
+      "object_id": "597",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        125
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5934",
+      "object_id": "1326",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        111,
+        112
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5935",
+      "object_id": "3984",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        126
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5952",
+      "object_id": "2391",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        127
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5966",
+      "object_id": "2312",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        128
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5980",
+      "object_id": "2540",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        129
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5983",
+      "object_id": "8056",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        129,
+        130
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I127"
+      ],
+      "index_page_intersections": [
+        "I127"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5985",
+      "object_id": "2464",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        130
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5991",
+      "object_id": "8069",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        130
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I130"
+      ],
+      "index_page_intersections": [
+        "I130"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5994",
+      "object_id": "2677",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        131
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5995",
+      "object_id": "2678",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        131
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "5996",
+      "object_id": "2666",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        131
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I384"
+      ],
+      "index_page_intersections": [
+        "I384"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6000",
+      "object_id": "2441",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        132
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6001",
+      "object_id": "2450",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        132
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6002",
+      "object_id": "2453",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        132
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I036"
+      ],
+      "index_page_intersections": [
+        "I036"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6003",
+      "object_id": "2452",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        132
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I038"
+      ],
+      "index_page_intersections": [
+        "I038"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6008",
+      "object_id": "367",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        133
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6020",
+      "object_id": "381",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        133
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I365"
+      ],
+      "index_page_intersections": [
+        "I365"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6021",
+      "object_id": "382",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        133
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6022",
+      "object_id": "383",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        133
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I004",
+        "I005"
+      ],
+      "index_page_intersections": [
+        "I004"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6023",
+      "object_id": "384",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        133
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I255",
+        "I256"
+      ],
+      "index_page_intersections": [
+        "I255"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6024",
+      "object_id": "3749",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        134
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6025",
+      "object_id": "3750",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        134
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "reported_or_indirect_candidate",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6031",
+      "object_id": "3786",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        134
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I132"
+      ],
+      "index_page_intersections": [
+        "I132"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6032",
+      "object_id": "3787",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        134
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I377"
+      ],
+      "index_page_intersections": [
+        "I377"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6033",
+      "object_id": "3788",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        134
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I378"
+      ],
+      "index_page_intersections": [
+        "I378"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6034",
+      "object_id": "2291",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        135
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6035",
+      "object_id": "2301",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        135
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6036",
+      "object_id": "568",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        135
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I202"
+      ],
+      "index_page_intersections": [
+        "I202"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6037",
+      "object_id": "569",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        135
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I318"
+      ],
+      "index_page_intersections": [
+        "I318"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6038",
+      "object_id": "570",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        135
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I383"
+      ],
+      "index_page_intersections": [
+        "I383"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6039",
+      "object_id": "572",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        135
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [
+        "I190"
+      ],
+      "index_page_intersections": [
+        "I190"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6059",
+      "object_id": "8140",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        135
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I342"
+      ],
+      "index_page_intersections": [
+        "I342"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6060",
+      "object_id": "574",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        135
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I090"
+      ],
+      "index_page_intersections": [
+        "I090"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6061",
+      "object_id": "3789",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        135
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [
+        "I034"
+      ],
+      "index_page_intersections": [
+        "I034"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6133",
+      "object_id": "4940",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        139
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6136",
+      "object_id": "4880",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        140
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6137",
+      "object_id": "2243",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        141
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6138",
+      "object_id": "3329",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        142
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6139",
+      "object_id": "8330",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        143
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6140",
+      "object_id": "3980",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        143
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6145",
+      "object_id": "2134",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        144
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6146",
+      "object_id": "2129",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        144
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6147",
+      "object_id": "2114",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        144
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6150",
+      "object_id": "2038",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        145
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6152",
+      "object_id": "427",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        138,
+        140
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6153",
+      "object_id": "427",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        146,
+        148
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6162",
+      "object_id": "427",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        183,
+        184,
+        185,
+        186,
+        187
+      ],
+      "flags": [
+        "pdf_numbering_explicit",
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6163",
+      "object_id": "427",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        191,
+        193
+      ],
+      "flags": [
+        "pdf_numbering_explicit",
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6164",
+      "object_id": "2336",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        147,
+        149
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6170",
+      "object_id": "2336",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        183,
+        184,
+        185
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6171",
+      "object_id": "2336",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        189,
+        190,
+        191,
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6187",
+      "object_id": "2080",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        151
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6188",
+      "object_id": "2095",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        151
+      ],
+      "flags": [],
+      "claim_tags": [
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6195",
+      "object_id": "2080",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6205",
+      "object_id": "3482",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        152
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6209",
+      "object_id": "3483",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        152
+      ],
+      "flags": [],
+      "claim_tags": [
+        "reported_or_indirect_candidate",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6219",
+      "object_id": "3482",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        192,
+        193,
+        194,
+        195
+      ],
+      "flags": [
+        "pdf_numbering_explicit",
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6230",
+      "object_id": "942",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        153
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6234",
+      "object_id": "946",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        153
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6248",
+      "object_id": "2708",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        154
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6249",
+      "object_id": "2709",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        154
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6269",
+      "object_id": "666",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        158
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6287",
+      "object_id": "3937",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        159
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6305",
+      "object_id": "1807",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        160
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6352",
+      "object_id": "1976",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        162
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6355",
+      "object_id": "8670",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        162
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6356",
+      "object_id": "2619",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        163
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6361",
+      "object_id": "8677",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        156,
+        164
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6364",
+      "object_id": "3252",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        165
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6366",
+      "object_id": "4269",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        166
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6370",
+      "object_id": "1990",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        167
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6375",
+      "object_id": "8728",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        159
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I317"
+      ],
+      "index_page_intersections": [
+        "I317"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6376",
+      "object_id": "8730",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        162
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I253"
+      ],
+      "index_page_intersections": [
+        "I253"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6377",
+      "object_id": "8732",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        156
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I274"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6378",
+      "object_id": "8734",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        163
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [
+        "I150"
+      ],
+      "index_page_intersections": [
+        "I150"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6379",
+      "object_id": "8736",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        164
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I340"
+      ],
+      "index_page_intersections": [
+        "I340"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6380",
+      "object_id": "8738",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        167
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I374"
+      ],
+      "index_page_intersections": [
+        "I374"
+      ],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6383",
+      "object_id": "3953",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        57
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6384",
+      "object_id": "308",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        38
+      ],
+      "flags": [
+        "pdf_numbering_explicit"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6866",
+      "object_id": "9487",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        67
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6873",
+      "object_id": "9506",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        58
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6883",
+      "object_id": "9507",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        57
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6891",
+      "object_id": "3447",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        150,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6892",
+      "object_id": "1897",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        24,
+        144,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6893",
+      "object_id": "1986",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        150,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6894",
+      "object_id": "3817",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        134,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6895",
+      "object_id": "4243",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        112,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6896",
+      "object_id": "557",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        112,
+        135,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6897",
+      "object_id": "2455",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        141,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6898",
+      "object_id": "3875",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6899",
+      "object_id": "737",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        10,
+        158,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6900",
+      "object_id": "4799",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6901",
+      "object_id": "5662",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        123,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6902",
+      "object_id": "5669",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        123,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6903",
+      "object_id": "874",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        112,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6904",
+      "object_id": "973",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        63,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6905",
+      "object_id": "1745",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6906",
+      "object_id": "1855",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        77,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "reported_or_indirect_candidate",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6907",
+      "object_id": "1910",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        138,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6908",
+      "object_id": "2159",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        166,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6909",
+      "object_id": "2187",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        24,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6910",
+      "object_id": "2743",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "reported_or_indirect_candidate",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6911",
+      "object_id": "3179",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        164,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "reported_or_indirect_candidate",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6912",
+      "object_id": "3212",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        132,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6913",
+      "object_id": "2104",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        150,
+        151,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6914",
+      "object_id": "3670",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        138,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "reported_or_indirect_candidate",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6915",
+      "object_id": "3856",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        134,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6916",
+      "object_id": "3940",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        112,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6917",
+      "object_id": "9544",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        90
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6933",
+      "object_id": "9558",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        156
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6939",
+      "object_id": "9574",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        123
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6952",
+      "object_id": "9600",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        150
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6953",
+      "object_id": "9600",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        156
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6974",
+      "object_id": "9622",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        90
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "reported_or_indirect_candidate",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "6989",
+      "object_id": "9644",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        121
+      ],
+      "flags": [],
+      "claim_tags": [
+        "reported_or_indirect_candidate"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7007",
+      "object_id": "9666",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [
+        "reported_or_indirect_candidate"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7021",
+      "object_id": "9678",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7036",
+      "object_id": "9700",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7044",
+      "object_id": "9701",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [
+        "historical_or_traditional",
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7051",
+      "object_id": "9721",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72,
+        182
+      ],
+      "flags": [
+        "index_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7056",
+      "object_id": "9722",
+      "object_type": "pdb_medicine",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [
+        "medical_evidence_caution"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7062",
+      "object_id": "9739",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7073",
+      "object_id": "9757",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        112,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7084",
+      "object_id": "9774",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        72
+      ],
+      "flags": [],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7101",
+      "object_id": "9791",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        164,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7114",
+      "object_id": "9809",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        134,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7132",
+      "object_id": "9831",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        55,
+        182
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7142",
+      "object_id": "9851",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        156
+      ],
+      "flags": [],
+      "claim_tags": [
+        "reported_or_indirect_candidate"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7151",
+      "object_id": "9870",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        156
+      ],
+      "flags": [],
+      "claim_tags": [
+        "reported_or_indirect_candidate"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7197",
+      "object_id": "1955",
+      "object_type": "pdb_plant",
+      "parsed_printed_pages": [
+        91
+      ],
+      "flags": [],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7215",
+      "object_id": "10044",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        186
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7222",
+      "object_id": "10045",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        186
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7228",
+      "object_id": "10046",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        186
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7234",
+      "object_id": "10047",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        186
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7239",
+      "object_id": "10048",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        187
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7266",
+      "object_id": "10106",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        186
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7276",
+      "object_id": "10107",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        186
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7284",
+      "object_id": "10108",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        186
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7291",
+      "object_id": "10109",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        187
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7338",
+      "object_id": "270",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I195",
+        "I196"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7343",
+      "object_id": "191",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188,
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I195"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7345",
+      "object_id": "1144",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I388",
+        "I390"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7349",
+      "object_id": "773",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I275"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7351",
+      "object_id": "5994",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7353",
+      "object_id": "2051",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I388",
+        "I389"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7356",
+      "object_id": "717",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I028"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7358",
+      "object_id": "929",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I112",
+        "I113"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7359",
+      "object_id": "10254",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7362",
+      "object_id": "10255",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7365",
+      "object_id": "10256",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7368",
+      "object_id": "10257",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7371",
+      "object_id": "10258",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7374",
+      "object_id": "10259",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188,
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7377",
+      "object_id": "10260",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        188
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7380",
+      "object_id": "10261",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7383",
+      "object_id": "10262",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I388"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7385",
+      "object_id": "10263",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I111"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7388",
+      "object_id": "10264",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7391",
+      "object_id": "10265",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7394",
+      "object_id": "10266",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I107",
+        "I108",
+        "I109"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7396",
+      "object_id": "10267",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7398",
+      "object_id": "10268",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7400",
+      "object_id": "10269",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I014"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7402",
+      "object_id": "10270",
+      "object_type": "pdb_quote",
+      "parsed_printed_pages": [
+        189
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [],
+      "index_candidates": [
+        "I355"
+      ],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7414",
+      "object_id": "10308",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7417",
+      "object_id": "10309",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7423",
+      "object_id": "10324",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7426",
+      "object_id": "10325",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7429",
+      "object_id": "10326",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7432",
+      "object_id": "10341",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7435",
+      "object_id": "10342",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7438",
+      "object_id": "10343",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7441",
+      "object_id": "10359",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7444",
+      "object_id": "10360",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7447",
+      "object_id": "10361",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7450",
+      "object_id": "10376",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7453",
+      "object_id": "10377",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7456",
+      "object_id": "10378",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7459",
+      "object_id": "10393",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7462",
+      "object_id": "10394",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7466",
+      "object_id": "10395",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7469",
+      "object_id": "10411",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7472",
+      "object_id": "10412",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7475",
+      "object_id": "10413",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7478",
+      "object_id": "10429",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7481",
+      "object_id": "10430",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7484",
+      "object_id": "10431",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7488",
+      "object_id": "10445",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7491",
+      "object_id": "10446",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7495",
+      "object_id": "10441",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        190
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7498",
+      "object_id": "10464",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7501",
+      "object_id": "10465",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7504",
+      "object_id": "10466",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7507",
+      "object_id": "10482",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7510",
+      "object_id": "10483",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7513",
+      "object_id": "10484",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7516",
+      "object_id": "10501",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7519",
+      "object_id": "10502",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7522",
+      "object_id": "10503",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7526",
+      "object_id": "10518",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7529",
+      "object_id": "10519",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        192
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7532",
+      "object_id": "10520",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        193
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    },
+    {
+      "id": "7535",
+      "object_id": "10532",
+      "object_type": "pdb_term",
+      "parsed_printed_pages": [
+        191
+      ],
+      "flags": [
+        "table_reference"
+      ],
+      "claim_tags": [
+        "historical_or_traditional",
+        "comparative_or_qualified"
+      ],
+      "index_candidates": [],
+      "index_page_intersections": [],
+      "claim_review": "metadata_only_not_full_text_certification"
+    }
+  ]
+}
