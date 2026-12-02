@@ -1,0 +1,599 @@
+{
+  "phase": "A6-P04-L01",
+  "date": "2026-12-02",
+  "status": "proposal_pending_user_approval",
+  "counts": {
+    "entries": 13,
+    "associations": 22,
+    "source_candidates": 12,
+    "new_links": 24,
+    "new_links_existing_sources": 10,
+    "new_links_new_sources": 14,
+    "existing_775": 5,
+    "existing_relations_read": 55
+  },
+  "checks": {
+    "all_22_ids": true,
+    "unique_ids": true,
+    "all_published": true,
+    "no_heading_duplicate": true,
+    "no_duplicate_pair": true,
+    "all_relations_complete": true,
+    "no_write_approval": true
+  },
+  "entries": [
+    {
+      "id": 271,
+      "title": "1 Re 4:33 — Dal cedro del Libano all&#8217;isopo del muro",
+      "expected_modified_gmt": "2026-11-17 10:54:11",
+      "assertion_ids": [
+        "T11-03-S01-R2",
+        "T11-10-S01-R1"
+      ],
+      "append_html": "<h2>Simbologia nel contesto della sapienza di Salomone</h2><p>Il contrasto fra il grande cedro del Libano e il piccolo vegetale che spunta dal muro esprime l'ampiezza del sapere attribuito a Salomone. Grilli Caiola, Guarrera e Travaglini (2013, tab. 11, p. 188) collegano al cedro forza e grandezza e all'issopo umiltà; quest'ultima è una lettura interpretativa, non un attributo esplicito del testo. La CEI 2008 numera il passo 1 Re 5:13, mentre la Diodati lo colloca a 4:33. Naudé e Miller-Naudé (2018, esempio 8) mettono in evidenza il contrasto fra le dimensioni vegetali e confrontano ebraico e greco. Il nome ʾēzōḇ non basta a identificare una specie moderna.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_1Re_5",
+          "locator": "1Re5:9–14, spec. v13",
+          "already_present": false
+        },
+        {
+          "source": 7753,
+          "locator": "Esempio 8, 1Re5:13/4:33 LXX",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [
+        {
+          "relation_id": 5776,
+          "locator": "p.118 e tabella11 p.188; CEI2008 1Re5:13"
+        }
+      ],
+      "contextual_related_ids": [
+        2146
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 270,
+      "title": "Giudici 9:15 — Il rovo e i cedri del Libano",
+      "expected_modified_gmt": "2026-11-17 10:54:09",
+      "assertion_ids": [
+        "T11-03-S02-R1"
+      ],
+      "append_html": "<h2>Il cedro nella critica del potere</h2><p>Nella favola di Iotam il rovo minaccia di distruggere perfino i cedri del Libano. La grandezza degli alberi rende più incisiva l'immagine del potere sterile e minaccioso, che introduce la denuncia della condotta di Abimelec e dei signori di Sichem. La gloria attribuita al cedro da Grilli Caiola e collaboratori (2013, tab. 11, p. 188) va intesa in questo contesto figurativo, non come qualità simbolica invariabile della specie.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_Gdc_9",
+          "locator": "Gdc9:8–20",
+          "already_present": false
+        },
+        {
+          "source": 775,
+          "locator": "Tab.11 p.188",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [],
+      "contextual_related_ids": [
+        2720,
+        191
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 531,
+      "title": "Isaia 41:19 — Il mirto nel deserto e la promessa di rinascita",
+      "expected_modified_gmt": "2026-11-27 09:26:01",
+      "assertion_ids": [
+        "T11-03-S04-R2",
+        "T11-12-S03-R1",
+        "T11-14-S01-R2",
+        "T11-14-S06-R1"
+      ],
+      "append_html": "<h2>La vegetazione come segno della restaurazione</h2><p>In Isaia 41:17–20 la promessa di acqua e alberi culmina nel riconoscimento dell'azione divina. Cedro, mirto e l'albero reso «ulivo» nella CEI 2008 partecipano alla stessa immagine di restaurazione; generosità e potenza divina riguardano il quadro complessivo. La bellezza e la grazia dell'olivo, ricordate da Grilli Caiola e collaboratori (2013, tab. 11, p. 188), non sono attribuite specificamente a questo albero nel versetto. Naudé e Miller-Naudé (2018, esempio 4) mostrano differenze fra la serie ebraica e quella greca e propongono per ʿēṣ šemen un referente diverso dall'olivo comune. La resa italiana non autorizza quindi una nuova identificazione certa con Olea europaea.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_Is_41",
+          "locator": "Is41:17–20",
+          "already_present": false
+        },
+        {
+          "source": 7753,
+          "locator": "Esempio 4, Is41:19",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [
+        {
+          "relation_id": 4520,
+          "locator": "tab.11 p.188"
+        }
+      ],
+      "contextual_related_ids": [
+        532,
+        5990
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 532,
+      "title": "Isaia 55:13 — Il mirto sostituisce l&#8217;ortica: significato e botanica",
+      "expected_modified_gmt": "2026-11-25 21:39:02",
+      "assertion_ids": [
+        "T11-05-S01-R1",
+        "T11-12-S02-R1"
+      ],
+      "append_html": "<h2>Gioia del ritorno e rinnovamento</h2><p>Nel contesto di Isaia 55:12–13 il ritorno in pace è accompagnato dall'esultanza della natura. La sostituzione degli spini e delle ortiche con alberi e arbusti favorevoli rappresenta il rinnovamento e la permanenza del segno divino. Grilli Caiola e collaboratori (2013, tab. 11, p. 188) associano alla gioia il cipresso e il mirto. La CEI 2008 usa questi nomi, ma il referente del termine ebraico bərôš rimane discusso: il significato poetico non comporta una determinazione certa di Cupressus sempervirens.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_Is_55",
+          "locator": "Is55:12–13",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [
+        {
+          "relation_id": 4521,
+          "locator": "p.44"
+        }
+      ],
+      "contextual_related_ids": [
+        531
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 191,
+      "title": "Giudici 9:8–13 — Olivo, fico e vite nella favola degli alberi",
+      "expected_modified_gmt": "2026-11-16 21:46:45",
+      "assertion_ids": [
+        "T11-06-S02-R1",
+        "T11-14-S03-R1",
+        "T11-22-S02-R1"
+      ],
+      "append_html": "<h2>Il valore dei frutti e la critica dell'ambizione</h2><p>Nella favola di Iotam l'olivo richiama l'onore reso mediante l'olio, il fico la dolcezza del suo frutto e la vite la gioia legata al mosto. Gli alberi rifiutano di abbandonare il proprio compito per regnare. La gloria che Grilli Caiola e collaboratori (2013, tab. 11, pp. 188–189) attribuiscono a queste piante è dunque da precisare attraverso le diverse funzioni dei loro prodotti e la critica narrativa dell'ambizione politica.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_Gdc_9",
+          "locator": "Gdc9:8–20",
+          "already_present": false
+        },
+        {
+          "source": 775,
+          "locator": "Tab.11 pp.188–189",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [],
+      "contextual_related_ids": [
+        270,
+        2720
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 1144,
+      "title": "Siracide 24:15 — Cannella, aspálathos e profumi della Sapienza",
+      "expected_modified_gmt": "2026-11-23 20:55:32",
+      "assertion_ids": [
+        "T11-07-S01-R1",
+        "T11-09-S02-R1"
+      ],
+      "append_html": "<h2>Galbano e incenso nella poesia della Sapienza</h2><p>Nel greco di Siracide 24:15 figurano χαλβάνη (galbano) e λιβάνου ἀτμίς (fumo o vapore d'incenso). Come le altre sostanze odorose del versetto, evocano la fragranza della Sapienza personificata e il contesto cultuale della tenda. Grilli Caiola e collaboratori (2013, tab. 11, p. 188) riportano entrambe le immagini fra le attribuzioni sapienziali. Si tratta di prodotti aromatici: il testo non determina in modo esclusivo Ferula gummosa o Boswellia sacra. La relazione già esistente con il lemma del galbano resta distinta dal problema del nome greco.</p>",
+      "bibliographic_links": [
+        {
+          "source": "LXX_SIR24",
+          "locator": "Sir24:14–15, testo greco digitale, l.51",
+          "already_present": false
+        },
+        {
+          "source": 775,
+          "locator": "Tab.11 p.188",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [],
+      "contextual_related_ids": [
+        1756,
+        1758,
+        760,
+        2051
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 1858,
+      "title": "Cantico 6:2–3 — Il giardino e la raccolta dei gigli",
+      "expected_modified_gmt": "2026-11-25 23:05:01",
+      "assertion_ids": [
+        "T11-08-S01-R2"
+      ],
+      "append_html": "<h2>Il giglio nella poesia amorosa</h2><p>In Cantico 6:2–3 il giardino e i fiori tradizionalmente resi come gigli accompagnano l'immagine della reciprocità amorosa. La purezza e l'innocenza indicate da Grilli Caiola e collaboratori (2013, tab. 11, p. 188) sono possibili letture simboliche, non significati dichiarati dal versetto. È inoltre necessario distinguere il lessico floreale del Cantico dalle identificazioni botaniche controverse e dalle successive tradizioni iconografiche.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_Ct_6",
+          "locator": "Ct6:2–3",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [
+        {
+          "relation_id": 4902,
+          "locator": "Giglio bianco, p.77"
+        }
+      ],
+      "contextual_related_ids": [
+        1859
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 773,
+      "title": "Matteo 2:11 — I Magi offrono oro, incenso e mirra",
+      "expected_modified_gmt": "2026-11-18 09:34:58",
+      "assertion_ids": [
+        "T11-09-S01-R1",
+        "T11-11-S01-R1"
+      ],
+      "append_html": "<h2>I doni dei Magi nella ricezione cristiana</h2><p>Matteo 2:11 descrive l'adorazione e i doni offerti al bambino, senza esplicitare una corrispondenza simbolica distinta per ogni sostanza. La nota CEI richiama il contesto dei doni regali. Un'interpretazione già attestata nel II secolo si legge in Ireneo di Lione, Adversus haereses III, 9, 2: l'oro richiama la regalità, l'incenso la divinità e la mirra la futura morte e sepoltura. È in questa ricezione teologica che trovano riscontro le attribuzioni di Grilli Caiola e collaboratori (2013, tab. 11, p. 188). Non sono prove dell'identità botanica esclusiva delle resine, né una spiegazione esplicita dell'evangelista.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_Mt_2",
+          "locator": "Mt2:11 e nota",
+          "already_present": false
+        },
+        {
+          "source": "IRENEO_III9",
+          "locator": "III, 9, 2; traduzione inglese, edizione 1885; l.19 e l.29",
+          "already_present": false
+        },
+        {
+          "source": 775,
+          "locator": "Tab.11 p.188",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [],
+      "contextual_related_ids": [
+        766,
+        1333,
+        760,
+        1326
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 5994,
+      "title": "Geremia 11:16 — L&#8217;olivo verde e il giudizio",
+      "expected_modified_gmt": "2026-11-25 10:54:07",
+      "assertion_ids": [
+        "T11-14-S04-R1"
+      ],
+      "append_html": "<h2>Maestà e giudizio</h2><p>In Geremia 11:16–17 l'immagine dell'olivo verde e maestoso viene rovesciata dal giudizio annunciato contro Israele e Giuda per la loro infedeltà. La maestà, richiamata nella Tabella 11 di Grilli Caiola e collaboratori (2013, p. 188), appartiene alla figura letteraria del popolo prima della rovina. Non descrive una proprietà biologica assoluta dell'olivo né una fitopatia.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_Ger_11",
+          "locator": "Ger11:16–17",
+          "already_present": false
+        },
+        {
+          "source": 775,
+          "locator": "Tab.11 p.188",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [],
+      "contextual_related_ids": [
+        129
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 2051,
+      "title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+      "expected_modified_gmt": "2026-11-25 09:08:55",
+      "assertion_ids": [
+        "T11-14-S07-R1"
+      ],
+      "append_html": "<h2>L'olivo nella rappresentazione della Sapienza</h2><p>Siracide 24:14 accosta la palma, le piante di rosa, l'olivo e il platano nella poesia della Sapienza. L'espressione greca ἐλαία εὐπρεπής presenta l'olivo come figura di bellezza e imponenza; la CEI 2008 lo rende con un'immagine di maestà. Grilli Caiola e collaboratori (2013, tab. 11, p. 188) lo associano alla Sapienza. La similitudine non identifica una cultivar o un esemplare concreto e non risolve il distinto problema delle rose di Gerico.</p>",
+      "bibliographic_links": [
+        {
+          "source": "LXX_SIR24",
+          "locator": "Sir24:14–15, testo greco digitale, l.51",
+          "already_present": false
+        },
+        {
+          "source": 775,
+          "locator": "Tab.11 p.188",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [],
+      "contextual_related_ids": [
+        129,
+        1144,
+        7755
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 6022,
+      "title": "2 Re 7:1 — I prezzi dell&#8217;orzo dopo l&#8217;assedio",
+      "expected_modified_gmt": "2026-11-25 11:09:37",
+      "assertion_ids": [
+        "T11-15-S01-R1"
+      ],
+      "append_html": "<h2>L'orzo nel racconto della carestia</h2><p>L'annuncio di Eliseo in 2 Re 7:1 e il suo compimento ai vv. 16–18 descrivono il mutamento dei prezzi dopo l'assedio di Samaria. L'orzo è parte del quadro economico della crisi e del ritorno dell'approvvigionamento. La povertà, richiamata nella Tabella 11 (p. 188), va quindi letta come condizione narrativa, non come simbolo intrinseco del cereale o indice nutrizionale.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_2Re_7",
+          "locator": "2Re7:1,16–18",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [
+        {
+          "relation_id": 4488,
+          "locator": "tab. 11, p. 188"
+        }
+      ],
+      "contextual_related_ids": [
+        1834
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 717,
+      "title": "Cantico 4:14 — Aloe, cannella, zafferano e aromi del giardino",
+      "expected_modified_gmt": "2026-11-27 07:06:07",
+      "assertion_ids": [
+        "T11-23-S01-R1"
+      ],
+      "append_html": "<h2>Aromi e immagini nuziali</h2><p>Nel Cantico 4:8–16 il giardino ricco di frutti e aromi è inserito nell'invito rivolto alla sposa. Lo zafferano tradizionalmente identificato con il karkôm partecipa al linguaggio poetico dell'amore. Nozze e fecondità, associate al prodotto da Grilli Caiola e collaboratori (2013, tab. 11, p. 189), appartengono alla lettura complessiva della scena; non costituiscono un significato esclusivo del singolo aroma, né dimostrano l'identità botanica certa di Crocus sativus.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_Ct_4",
+          "locator": "Ct4:8–16, spec. 13–14 e nota",
+          "already_present": false
+        },
+        {
+          "source": 775,
+          "locator": "Tab.11 p.189",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [],
+      "contextual_related_ids": [
+        244,
+        910,
+        1432
+      ],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    },
+    {
+      "id": 929,
+      "title": "Genesi 3:18 — Spine e cardi: quale pianta?",
+      "expected_modified_gmt": "2026-11-27 18:02:47",
+      "assertion_ids": [
+        "T11-N05-R1"
+      ],
+      "append_html": "<h2>Spine e cardi dopo la trasgressione</h2><p>Genesi 3:17–19 presenta la vegetazione spinosa nel quadro della fatica del lavoro e della condizione umana dopo la trasgressione. Grilli Caiola e collaboratori (2013, tab. 11, nota p. 189) vi riconoscono un'immagine del peccato. Più precisamente, nel racconto le spine sono una conseguenza della trasgressione; non ogni pianta spinosa assume questo significato negli altri passi biblici. Il riferimento rimane generico e non permette una determinazione a livello di specie.</p>",
+      "bibliographic_links": [
+        {
+          "source": "CEI_Gen_3",
+          "locator": "Gen3:17–19",
+          "already_present": false
+        },
+        {
+          "source": 775,
+          "locator": "Tab.11 nota p.189",
+          "already_present": false
+        }
+      ],
+      "source_775_existing": [],
+      "contextual_related_ids": [],
+      "scope": "append only; preserve existing body, metadata, title, slug, existing links and identification status; related IDs not automatic new relations",
+      "approved_for_write": false
+    }
+  ],
+  "source_candidates": [
+    {
+      "key": "CEI_1Re_5",
+      "title": "La Sacra Bibbia, CEI 2008 — 1 Re 5:9–14",
+      "authors": "Conferenza Episcopale Italiana",
+      "year": "2008",
+      "publisher": "BibbiaEDU",
+      "type": "website",
+      "url": "https://www.bibbiaedu.it/CEI2008/at/1Re/5/",
+      "locator": "1Re5:9–14, spec. v13",
+      "body": "Contesto della sapienza di Salomone e contrasto fra cedro e issopo; CEI 5:13, Diodati 4:33.",
+      "rights": "Traduzione moderna protetta; parafrasi originale e collegamento, nessuna riproduzione integrale.",
+      "access": "direct passage checked 2026-12-02"
+    },
+    {
+      "key": "CEI_Gdc_9",
+      "title": "La Sacra Bibbia, CEI 2008 — Giudici 9:8–20",
+      "authors": "Conferenza Episcopale Italiana",
+      "year": "2008",
+      "publisher": "BibbiaEDU",
+      "type": "website",
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gdc/9/",
+      "locator": "Gdc9:8–20",
+      "body": "Favola di Iotam, prodotti degli alberi e minaccia del rovo; critica del potere.",
+      "rights": "Traduzione moderna protetta; parafrasi originale e collegamento, nessuna riproduzione integrale.",
+      "access": "direct passage checked 2026-12-02"
+    },
+    {
+      "key": "CEI_Is_41",
+      "title": "La Sacra Bibbia, CEI 2008 — Isaia 41:17–20",
+      "authors": "Conferenza Episcopale Italiana",
+      "year": "2008",
+      "publisher": "BibbiaEDU",
+      "type": "website",
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Is/41/",
+      "locator": "Is41:17–20",
+      "body": "Trasformazione del deserto e riconoscimento dell'opera divina; elenco vegetale tradotto con denominazioni diverse.",
+      "rights": "Traduzione moderna protetta; parafrasi originale e collegamento, nessuna riproduzione integrale.",
+      "access": "direct passage checked 2026-12-02"
+    },
+    {
+      "key": "CEI_Is_55",
+      "title": "La Sacra Bibbia, CEI 2008 — Isaia 55:12–13",
+      "authors": "Conferenza Episcopale Italiana",
+      "year": "2008",
+      "publisher": "BibbiaEDU",
+      "type": "website",
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Is/55/",
+      "locator": "Is55:12–13",
+      "body": "Gioia del ritorno e sostituzione delle piante spinose; segno dell'opera divina.",
+      "rights": "Traduzione moderna protetta; parafrasi originale e collegamento, nessuna riproduzione integrale.",
+      "access": "direct passage checked 2026-12-02"
+    },
+    {
+      "key": "CEI_Ct_6",
+      "title": "La Sacra Bibbia, CEI 2008 — Cantico dei Cantici 6:2–3",
+      "authors": "Conferenza Episcopale Italiana",
+      "year": "2008",
+      "publisher": "BibbiaEDU",
+      "type": "website",
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ct/6/",
+      "locator": "Ct6:2–3",
+      "body": "Giardino, gigli e reciprocità amorosa; non attribuzione esplicita di purezza.",
+      "rights": "Traduzione moderna protetta; parafrasi originale e collegamento, nessuna riproduzione integrale.",
+      "access": "direct passage checked 2026-12-02"
+    },
+    {
+      "key": "CEI_Mt_2",
+      "title": "La Sacra Bibbia, CEI 2008 — Matteo 2:11",
+      "authors": "Conferenza Episcopale Italiana",
+      "year": "2008",
+      "publisher": "BibbiaEDU",
+      "type": "website",
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Mt/2/",
+      "locator": "Mt2:11 e nota",
+      "body": "Adorazione e doni dei Magi; la nota CEI propone il contesto dei doni regali.",
+      "rights": "Traduzione moderna protetta; parafrasi originale e collegamento, nessuna riproduzione integrale.",
+      "access": "direct passage checked 2026-12-02"
+    },
+    {
+      "key": "CEI_Ger_11",
+      "title": "La Sacra Bibbia, CEI 2008 — Geremia 11:16–17",
+      "authors": "Conferenza Episcopale Italiana",
+      "year": "2008",
+      "publisher": "BibbiaEDU",
+      "type": "website",
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ger/11/",
+      "locator": "Ger11:16–17",
+      "body": "Olivo verde e maestoso, poi giudizio per l'infedeltà di Israele e Giuda.",
+      "rights": "Traduzione moderna protetta; parafrasi originale e collegamento, nessuna riproduzione integrale.",
+      "access": "direct passage checked 2026-12-02"
+    },
+    {
+      "key": "CEI_2Re_7",
+      "title": "La Sacra Bibbia, CEI 2008 — 2 Re 7:1,16–18",
+      "authors": "Conferenza Episcopale Italiana",
+      "year": "2008",
+      "publisher": "BibbiaEDU",
+      "type": "website",
+      "url": "https://www.bibbiaedu.it/CEI2008/at/2Re/7/",
+      "locator": "2Re7:1,16–18",
+      "body": "Annuncio e compimento del mutamento dei prezzi dopo l'assedio.",
+      "rights": "Traduzione moderna protetta; parafrasi originale e collegamento, nessuna riproduzione integrale.",
+      "access": "direct passage checked 2026-12-02"
+    },
+    {
+      "key": "CEI_Ct_4",
+      "title": "La Sacra Bibbia, CEI 2008 — Cantico dei Cantici 4:8–16",
+      "authors": "Conferenza Episcopale Italiana",
+      "year": "2008",
+      "publisher": "BibbiaEDU",
+      "type": "website",
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ct/4/",
+      "locator": "Ct4:8–16, spec. 13–14 e nota",
+      "body": "Invito alla sposa, giardino poetico, frutti e aromi; zafferano nell'elenco.",
+      "rights": "Traduzione moderna protetta; parafrasi originale e collegamento, nessuna riproduzione integrale.",
+      "access": "direct passage checked 2026-12-02"
+    },
+    {
+      "key": "CEI_Gen_3",
+      "title": "La Sacra Bibbia, CEI 2008 — Genesi 3:17–19",
+      "authors": "Conferenza Episcopale Italiana",
+      "year": "2008",
+      "publisher": "BibbiaEDU",
+      "type": "website",
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gen/3/",
+      "locator": "Gen3:17–19",
+      "body": "Fatica del suolo e vegetazione spinosa dopo la trasgressione.",
+      "rights": "Traduzione moderna protetta; parafrasi originale e collegamento, nessuna riproduzione integrale.",
+      "access": "direct passage checked 2026-12-02"
+    },
+    {
+      "key": "LXX_SIR24",
+      "title": "Settanta — Siracide 24:14–15, olivo e aromi della Sapienza",
+      "authors": "Tradizione greca della Settanta; Greek Orthodox Archdiocese of America e Hellenic Bible Society",
+      "year": "",
+      "publisher": "The Septuagint: LXX",
+      "type": "website",
+      "url": "https://www.septuagint.bible/-/sophia-seirach-kephalaio-24",
+      "locator": "Sir24:14–15, testo greco digitale, l.51",
+      "body": "Il testo greco distingue ἐλαία εὐπρεπής al v14 e χαλβάνη, λιβάνου ἀτμίς al v15. Testimone digitale della tradizione greca, non edizione critica Rahlfs-Hanhart accertata. La localizzazione della palma presenta varianti, non riesaminate in questo lotto.",
+      "rights": "Analisi originale di singoli termini greci; non riprodurre integralmente il testo digitale.",
+      "access": "opened direct text lines 47–52; institutional project confirmed"
+    },
+    {
+      "key": "IRENEO_III9",
+      "title": "Ireneo di Lione — Adversus haereses III, 9, 2: i doni dei Magi",
+      "authors": "Ireneo di Lione; trad. Alexander Roberts e William Rambaut; edd. Alexander Roberts, James Donaldson, A. Cleveland Coxe",
+      "year": "1885",
+      "publisher": "Ante-Nicene Fathers, vol. 1, Christian Literature Publishing Co., Buffalo, NY; edizione digitale New Advent, Kevin Knight",
+      "type": "book",
+      "url": "https://www.newadvent.org/fathers/0103309.htm",
+      "locator": "III, 9, 2; traduzione inglese, edizione 1885; l.19 e l.29",
+      "body": "Testimonianza patristica del II secolo: Ireneo distingue il significato regale dell'oro, divino dell'incenso e funerario della mirra. La data 1885 è dell'edizione inglese consultata, non dell'opera antica. Interpretazione della ricezione, non affermazione esplicita di Matteo.",
+      "rights": "Parafrasi originale, nessuna riproduzione della traduzione digitale.",
+      "access": "direct passage and edition metadata read"
+    }
+  ],
+  "existing_sources": {
+    "560": "Sir24:16-specific source not reused for v14; no new duplicate URL; #2051 cite CEI chapter in body and new Greek witness",
+    "775": "primary table source; reuse only; 5 pairs already exist, no duplicate; exact tab11 locator present in proposed body",
+    "1140": "already linked #1144, CEI Sir24:15 and Greek/Vulgate comparison; no duplicate link",
+    "2342": "existing #2051 Greek platano-specific source retained",
+    "7753": "Naudé & Miller-Naudé 2018 HTS 74(3) a5042 DOI 10.4102/hts.v74i3.5042; direct examples 4 and 8"
+  },
+  "excluded_or_deferred": {
+    "context_only": [
+      "T11-08-S01-R1 (Susanna, separate lemma proposal)"
+    ],
+    "retain_or_context": [
+      "T11-19-S01-R1",
+      "T11-21-S01-R1"
+    ],
+    "reserve_only": [
+      "Sir24:19",
+      "Gb29:19"
+    ],
+    "new_passages": "later lot",
+    "ben_sira_2023": "Naudé & Miller-Naudé, Biblical plant hermeneutics and the translation of plants and plant products in the book of Ben Sira 24:13–17, in Like Nails Firmly Fixed (Qoh 12:11), Peeters 2023 pp295–325, DOI10.2307/jj.10574839.20; metadata/abstract only, not proposed as new source; full text not obtained"
+  },
+  "reserves": [
+    "All prior reserves retained, including facsimile and pdb_symbolism renderer/write. No new links to taxa or lemmas; galbanum #1758/#1756 already linked; #531 oil-tree and #532 conifer caution; #2051 olivo no automatic identification. No changes to meta or template.",
+    "Direct CEI chapter verse text checked in this turn, Ger11:16–17 resolved direct; Greek witness institutional digital text, not critical edition; Irenaeus translation, not Greek critical edition. 2023 chapter abstract only. No claims of independent full source collation in prior P03; current targeted rechecks documented.",
+    "Exact source search 2522 all statuses, six pages; separate live source inventory title scan; no semantic exhaustive dedup. Candidate exact titles to recheck before applying; backup not yet checked because no mutation authorized.",
+    "Contextual related IDs are references for editor, not authorized changes; the exact text of proposed paragraphs is stored. CEI chapter source for #2051 cited in prose, no duplicate source record. No WP writes, WPVibe calls or images."
+  ],
+  "next": "After explicit approval, check backup, freshness, exact candidate-title and relation dedup, apply only approved additions, reread and audit local renderer, update journal/matrix/roadmap."
+}
