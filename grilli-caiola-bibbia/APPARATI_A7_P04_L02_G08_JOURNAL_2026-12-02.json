@@ -1,0 +1,102 @@
+{
+  "phase": "A7-P04-L02-G08",
+  "date": "2026-12-02",
+  "status": "scientific_proposal_final_pending_approval",
+  "user_instruction": "Verbale G07 approvato; G08 soltanto verifica e proposta definitiva, nessuna pubblicazione prima dell'approvazione.",
+  "proposal": {
+    "path": "APPARATI_A7_P04_L02_G08_PROPOSTA_2026-12-02.json",
+    "commit": "3fb8bf1c118d43cac7ee641ca6b042453a7c9199",
+    "blob": "f7343f469402b5acff3ea68d63b6841d95cebdbf",
+    "verified": true
+  },
+  "counts": {
+    "new_terms": 3,
+    "new_sources": 6,
+    "reused_sources": 1,
+    "bibliographic_links": 10,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0
+  },
+  "preflight": {
+    "live_terms": 231,
+    "normalized_candidate_matches": 0,
+    "source_records": 2599,
+    "exact_title_url_matches": 0,
+    "source_related_review": [
+      2330,
+      2329,
+      559,
+      763,
+      2315,
+      5687
+    ],
+    "source_775_modified_gmt": "2026-11-28 08:20:48",
+    "comparison_versions": {
+      "467": "2026-11-29 15:42:22",
+      "470": "2026-11-17 15:53:59",
+      "471": "2026-11-25 17:42:30",
+      "474": "2026-11-27 21:35:16",
+      "557": "2026-12-01 20:20:56",
+      "559": "2026-11-17 17:26:46",
+      "561": "2026-11-27 11:57:31",
+      "562": "2026-11-17 17:26:50",
+      "563": "2026-11-28 07:58:49",
+      "566": "2026-11-17 17:27:01",
+      "763": "2026-11-18 09:34:46",
+      "768": "2026-11-27 21:35:25",
+      "775": "2026-11-28 08:20:48",
+      "1307": "2026-11-28 07:59:18",
+      "2291": "2026-11-27 14:46:34",
+      "2315": "2026-11-27 10:27:43",
+      "2329": "2026-11-21 13:44:06",
+      "2330": "2026-11-21 13:44:09",
+      "5687": "2026-11-24 22:33:06",
+      "7698": "2026-11-27 02:13:33",
+      "7700": "2026-11-27 02:13:37",
+      "10413": "2026-12-02 15:44:06"
+    },
+    "backup": {
+      "status": "recent_success_database_reported",
+      "started_site": "2026-12-02T09:56:19+01:00",
+      "components_reported": 5,
+      "physical_files_verified": false,
+      "restore_tested": false
+    },
+    "schema": "pdb_term and pdb_source registered; extra metadata confirmed only at creation/readback",
+    "register_blob": "b12781de72a4ac1d00b8c1de69272f583a2fb7b7",
+    "matrix_blob": "3b7557d832ed529943990327e272ed30436fe9b1",
+    "p03_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
+    "quote_inventory": 390,
+    "genesis_43_11_matches": [
+      474
+    ],
+    "limitation": "Exact title and URL variant checks, normalized terms, targeted review of related sources; not exhaustive semantic equivalence."
+  },
+  "decisions": [
+    "Preserve ten proposed links exactly; Gen 43:11 also attests θυμίαμα, a possible eleventh link to shared Swete source noted for separate approval, not included.",
+    "Existing #2330 BiblIndex on Gen 43:11 has different platform and focus, unspecified edition; distinct Swete edition reference proposed, not independent witness or exhaustive proof of editorial non-equivalence. Keep #2330 unchanged.",
+    "Existing quotes #474, #768, #566: no creation or associations in G08. Gen 12:6 separate.",
+    "No forced Strong numbers or plant identifications. Historical labels from Tabella 12 not taxonomic assertions."
+  ],
+  "reserves": [
+    "All prior reservations retained.",
+    "Gen 12:6 separate and not created.",
+    "No botanical species inference from a generic fruit or incense; historical taxon labels retained as such.",
+    "Gen 43:11 source shared, no duplicate; extra crosslink to terebinthos proposed, not applied.",
+    "No new passage_terms, quotes, identifications, images or WPVibe.",
+    "All previous A1–A6, BIB-R05, A7 and G01–G07 reservations retained.",
+    "LSJ κάρυον page not accessible; direct morphological lemma page supports gloss and form. LSJ τέρμινθος autonomous page not accessible, two pertinent indexed excerpts only. LSJ θυμίαμα read directly.",
+    "No physical backup verification or restore; no public HTTP renderer test in proposal phase; no exhaustive semantic duplicate guarantee or complete critical apparatus.",
+    "The potential extra θυμίαμα–Gen 43:11 source link is excluded from approved ten-link scope until separately authorized."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "B": "not_started"
+  },
+  "next": "Approvazione esplicita proposta G08; ripetere verifiche backup, schema, versioni e duplicati prima di creare bozze. Gen 12:6 separato."
+}
