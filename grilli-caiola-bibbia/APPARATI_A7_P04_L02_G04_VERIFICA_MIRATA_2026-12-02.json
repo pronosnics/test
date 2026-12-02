@@ -1,0 +1,496 @@
+{
+  "register_rows": [
+    {
+      "id": "T12-009",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 9,
+      "taxon_label": "Atriplex halimus",
+      "italian_label": "Atrìplice",
+      "forms": {
+        "hebrew_column": [
+          "maluah",
+          "malouah"
+        ],
+        "greek_column": [
+          "àlimon"
+        ],
+        "latin_column": [
+          "halimus"
+        ],
+        "arabic_column": [
+          "mulah"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-029",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 5,
+      "taxon_label": "Cyperus papyrus",
+      "italian_label": "Papiro",
+      "forms": {
+        "hebrew_column": [
+          "gomeh",
+          "gome’"
+        ],
+        "greek_column": [
+          "papyros"
+        ],
+        "latin_column": [
+          "papyrus"
+        ],
+        "arabic_column": [
+          "burdi",
+          "berdi",
+          "bardy"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-069",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 21,
+      "taxon_label": "Salix alba",
+      "italian_label": "Salice",
+      "forms": {
+        "hebrew_column": [
+          "aravim",
+          "arabim",
+          "aravah",
+          "tsaftsafah"
+        ],
+        "greek_column": [
+          "iteai"
+        ],
+        "latin_column": [
+          "salices"
+        ],
+        "arabic_column": [
+          "khilaf"
+        ]
+      },
+      "editorial_flags": [
+        "plurali",
+        "aravah e tsaftsafah ebraico moderno secondo tabella"
+      ],
+      "status": "unmatched_pending_P02"
+    }
+  ],
+  "records": [
+    {
+      "id": 1602,
+      "result": {
+        "success": true,
+        "data": {
+          "id": 1602,
+          "type": "pdb_term",
+          "title": "Mallûaḥ — מַלּוּחַ (H4408): l’erba salata di Giobbe 30:4",
+          "body_text": "L'ebraico מַלּוּחַ (mallûaḥ, H4408) compare in Giobbe 30:4 come erba raccolta nei luoghi aridi o salmastri. Diverse traduzioni oscillano fra «malva» e «erba salata». Il riferimento a un ambiente desertico e il confronto linguistico con nomi arabi di piante alofile rendono particolarmente interessante l'identificazione proposta da Michael Zohary, Plants of the Bible (1982), p.145: l'atriplice arbustiva, Atriplex halimus L., le cui foglie erano raccolte come alimento d'emergenza.Questo lemma indica l'erba raccolta nella prima parte del versetto; non è un nome scientifico di Cynomorium coccineum. La proposta del cynomorio riguarda soprattutto l'interpretazione delle radici nella seconda parte e va mantenuta distinta. Fonti: Zohary p.145; H. N. e A. L. Moldenke (1952), voce90 pp.91–92; lessico H4408.",
+          "body_html_base64": "PHA+TCdlYnJhaWNvIDxzdHJvbmc+157Wt9ec1rzXlda815fWtyAoPGVtPm1hbGzDu2HhuKU8L2VtPiwgSDQ0MDgpPC9zdHJvbmc+IGNvbXBhcmUgaW4gPHN0cm9uZz5HaW9iYmUgMzA6NDwvc3Ryb25nPiBjb21lIGVyYmEgcmFjY29sdGEgbmVpIGx1b2doaSBhcmlkaSBvIHNhbG1hc3RyaS4gRGl2ZXJzZSB0cmFkdXppb25pIG9zY2lsbGFubyBmcmEgwqttYWx2YcK7IGUgPHN0cm9uZz7Cq2VyYmEgc2FsYXRhwrs8L3N0cm9uZz4uIElsIHJpZmVyaW1lbnRvIGEgdW4gYW1iaWVudGUgZGVzZXJ0aWNvIGUgaWwgY29uZnJvbnRvIGxpbmd1aXN0aWNvIGNvbiBub21pIGFyYWJpIGRpIHBpYW50ZSBhbG9maWxlIHJlbmRvbm8gcGFydGljb2xhcm1lbnRlIGludGVyZXNzYW50ZSBsJ2lkZW50aWZpY2F6aW9uZSBwcm9wb3N0YSBkYSA8c3Ryb25nPk1pY2hhZWwgWm9oYXJ5LCA8ZW0+UGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgxOTgyKSwgcC4xNDU8L3N0cm9uZz46IGwnPHN0cm9uZz5hdHJpcGxpY2UgYXJidXN0aXZhLCA8ZW0+QXRyaXBsZXggaGFsaW11czwvZW0+IEwuPC9zdHJvbmc+LCBsZSBjdWkgZm9nbGllIGVyYW5vIHJhY2NvbHRlIGNvbWUgYWxpbWVudG8gZCdlbWVyZ2VuemEuPC9wPjxwPlF1ZXN0byBsZW1tYSBpbmRpY2EgbCc8c3Ryb25nPmVyYmEgcmFjY29sdGE8L3N0cm9uZz4gbmVsbGEgcHJpbWEgcGFydGUgZGVsIHZlcnNldHRvOyBub24gw6ggdW4gbm9tZSBzY2llbnRpZmljbyBkaSA8ZW0+Q3lub21vcml1bSBjb2NjaW5ldW08L2VtPi4gTGEgcHJvcG9zdGEgZGVsIGN5bm9tb3JpbyByaWd1YXJkYSBzb3ByYXR0dXR0byBsJ2ludGVycHJldGF6aW9uZSBkZWxsZSByYWRpY2kgbmVsbGEgc2Vjb25kYSBwYXJ0ZSBlIHZhIG1hbnRlbnV0YSBkaXN0aW50YS4gRm9udGk6IFpvaGFyeSBwLjE0NTsgSC4gTi4gZSBBLiBMLiBNb2xkZW5rZSAoMTk1MiksIHZvY2U5MCBwcC45MeKAkzkyOyA8YSBocmVmPSJodHRwczovL3d3dy5ibHVlbGV0dGVyYmlibGUub3JnL2xleGljb24vaDQ0MDgvd2xjL3dsYy8iPmxlc3NpY28gSDQ0MDg8L2E+LjwvcD4=",
+          "excerpt_text": "Mallûaḥ H4408, Giobbe 30:4, è tradotto erba salata o malva; Zohary lo collega ad Atriplex halimus, pianta alofila.",
+          "status": "publish",
+          "modified_gmt": "2026-11-19 18:54:01",
+          "url": "https://piantedellabibbia.altervista.org/nomi-biblici/mallua%e1%b8%a5-%d7%9e%d6%b7%d7%9c%d6%bc%d7%95%d6%bc%d7%97%d6%b7-h4408-lerba-salata-di-giobbe-304/",
+          "meta": {
+            "pdb_language": "heb",
+            "pdb_original_script": "מַלּוּחַ",
+            "pdb_transliteration": "mallûaḥ / malluah",
+            "pdb_variants": "מַלּוּחַ; mallûaḥ; malluah; malûh; H4408; saltwort; saltbush; orache; mallow (traduzioni storiche ambigue).",
+            "pdb_gloss": "Erba salata di Giobbe 30:4; Atriplex halimus è una proposta botanica plausibile ma non certa, distinta dalla malva e dalla ginestra rōṯem.",
+            "pdb_lexical_notes": "Giobbe 30:4; Zohary 1982 p145, Moldenke 1952 p53, Duke 2008 p57, Tristram 1867 p466, UBS Hebrew Dictionary. Distinto da ḥallāmût Giobbe 6:6 e rōṯem H7574 della seconda metà del versetto.",
+            "pdb_lexicon_ref": "https://www.blueletterbible.org/lexicon/h4408/kjv/wlc/0-1/",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "id": 433,
+      "result": {
+        "success": true,
+        "data": {
+          "id": 433,
+          "type": "pdb_term",
+          "title": "Gōmeʾ — גֹּמֶא: il papiro nella lingua ebraica",
+          "body_text": "La parola che individua il papiroIl sostantivo ebraico גֹּמֶא, traslitterato gōmeʾ e classificato nei lessici come H1573, indica una pianta di ambienti palustri generalmente ricondotta al papiro Cyperus papyrus L. Il termine ricorre nella storia della cesta di Mosè in Esodo 2:3, nell'immagine della crescita dipendente dall'acqua in Giobbe 8:11 e nei vascelli leggeri di Isaia 18:2. In Isaia 35:7 il paesaggio che torna a essere umido è nuovamente associato a vegetazione identificabile con il papiro. Si tratta di un insieme di contesti coerenti: materiale per intrecci, ambiente palustre e possibilità di usare culmi leggeri in strutture galleggianti.La specie e la traduzione italianaUn lessico ebraico non è un campione botanico; l'identificazione moderna deriva dal confronto con la flora egiziana, l'uso dei culmi e la storia delle lavorazioni. L'equivalenza fra gōmeʾ e Cyperus papyrus è comunque tra le più sostenute fra le piante acquatiche bibliche. Traduzioni storiche italiane e inglesi rendono spesso la parola con «giunchi», «canne», «papiro», «bulrushes» o «rushes»: la resa generica può nascondere il taxon probabile. È appropriato indicare a margine la specie, senza sostituire dentro le virgolette il testo di un'edizione biblica storica.Il problema del termine diverso sûphEsodo 2:3 distingue il materiale del contenitore, denominato gōmeʾ, dalla vegetazione lungo il fiume nella quale viene nascosto, indicata con il sostantivo sûph. La seconda parola può designare vegetazione acquatica più genericamente e non equivale automaticamente allo stesso taxon. Se la cesta è verosimilmente di papiro, non segue che ogni pianta visibile sulle rive fosse papiro. La distinzione è documentata dai lessici e dalle linee guida per la traduzione, ed è importante per attribuire correttamente le relazioni botaniche dell'Atlante.FontiH1573, gōmeʾ; Translation Insights, Papyrus; Moldenke, Plants of the Bible (1952), voce 91 pp.92–94; Duke (2008), «Papyrus» pp.172–174; Kew, Cyperus papyrus L.",
+          "body_html_base64": "PGgyPkxhIHBhcm9sYSBjaGUgaW5kaXZpZHVhIGlsIHBhcGlybzwvaDI+PHA+SWwgc29zdGFudGl2byBlYnJhaWNvIDxzcGFuIGxhbmc9ImhlIiBkaXI9InJ0bCI+15LWuda8157WtteQPC9zcGFuPiwgdHJhc2xpdHRlcmF0byA8ZW0+Z8WNbWXKvjwvZW0+IGUgY2xhc3NpZmljYXRvIG5laSBsZXNzaWNpIGNvbWUgSDE1NzMsIGluZGljYSB1bmEgcGlhbnRhIGRpIGFtYmllbnRpIHBhbHVzdHJpIGdlbmVyYWxtZW50ZSByaWNvbmRvdHRhIGFsIHBhcGlybyA8ZW0+Q3lwZXJ1cyBwYXB5cnVzPC9lbT4gTC4gSWwgdGVybWluZSByaWNvcnJlIG5lbGxhIHN0b3JpYSBkZWxsYSBjZXN0YSBkaSBNb3PDqCBpbiBFc29kbyAyOjMsIG5lbGwnaW1tYWdpbmUgZGVsbGEgY3Jlc2NpdGEgZGlwZW5kZW50ZSBkYWxsJ2FjcXVhIGluIEdpb2JiZSA4OjExIGUgbmVpIHZhc2NlbGxpIGxlZ2dlcmkgZGkgSXNhaWEgMTg6Mi4gSW4gSXNhaWEgMzU6NyBpbCBwYWVzYWdnaW8gY2hlIHRvcm5hIGEgZXNzZXJlIHVtaWRvIMOoIG51b3ZhbWVudGUgYXNzb2NpYXRvIGEgdmVnZXRhemlvbmUgaWRlbnRpZmljYWJpbGUgY29uIGlsIHBhcGlyby4gU2kgdHJhdHRhIGRpIHVuIGluc2llbWUgZGkgY29udGVzdGkgY29lcmVudGk6IG1hdGVyaWFsZSBwZXIgaW50cmVjY2ksIGFtYmllbnRlIHBhbHVzdHJlIGUgcG9zc2liaWxpdMOgIGRpIHVzYXJlIGN1bG1pIGxlZ2dlcmkgaW4gc3RydXR0dXJlIGdhbGxlZ2dpYW50aS48L3A+PGgyPkxhIHNwZWNpZSBlIGxhIHRyYWR1emlvbmUgaXRhbGlhbmE8L2gyPjxwPlVuIGxlc3NpY28gZWJyYWljbyBub24gw6ggdW4gY2FtcGlvbmUgYm90YW5pY287IGwnaWRlbnRpZmljYXppb25lIG1vZGVybmEgZGVyaXZhIGRhbCBjb25mcm9udG8gY29uIGxhIGZsb3JhIGVnaXppYW5hLCBsJ3VzbyBkZWkgY3VsbWkgZSBsYSBzdG9yaWEgZGVsbGUgbGF2b3JhemlvbmkuIEwnZXF1aXZhbGVuemEgZnJhIDxlbT5nxY1tZcq+PC9lbT4gZSA8ZW0+Q3lwZXJ1cyBwYXB5cnVzPC9lbT4gw6ggY29tdW5xdWUgdHJhIGxlIHBpw7kgc29zdGVudXRlIGZyYSBsZSBwaWFudGUgYWNxdWF0aWNoZSBiaWJsaWNoZS4gVHJhZHV6aW9uaSBzdG9yaWNoZSBpdGFsaWFuZSBlIGluZ2xlc2kgcmVuZG9ubyBzcGVzc28gbGEgcGFyb2xhIGNvbiDCq2dpdW5jaGnCuywgwqtjYW5uZcK7LCDCq3BhcGlyb8K7LCDCq2J1bHJ1c2hlc8K7IG8gwqtydXNoZXPCuzogbGEgcmVzYSBnZW5lcmljYSBwdcOyIG5hc2NvbmRlcmUgaWwgdGF4b24gcHJvYmFiaWxlLiDDiCBhcHByb3ByaWF0byBpbmRpY2FyZSBhIG1hcmdpbmUgbGEgc3BlY2llLCBzZW56YSBzb3N0aXR1aXJlIGRlbnRybyBsZSB2aXJnb2xldHRlIGlsIHRlc3RvIGRpIHVuJ2VkaXppb25lIGJpYmxpY2Egc3RvcmljYS48L3A+PGgyPklsIHByb2JsZW1hIGRlbCB0ZXJtaW5lIGRpdmVyc28gc8O7cGg8L2gyPjxwPkVzb2RvIDI6MyBkaXN0aW5ndWUgaWwgbWF0ZXJpYWxlIGRlbCBjb250ZW5pdG9yZSwgZGVub21pbmF0byA8ZW0+Z8WNbWXKvjwvZW0+LCBkYWxsYSB2ZWdldGF6aW9uZSBsdW5nbyBpbCBmaXVtZSBuZWxsYSBxdWFsZSB2aWVuZSBuYXNjb3N0bywgaW5kaWNhdGEgY29uIGlsIHNvc3RhbnRpdm8gPGVtPnPDu3BoPC9lbT4uIExhIHNlY29uZGEgcGFyb2xhIHB1w7IgZGVzaWduYXJlIHZlZ2V0YXppb25lIGFjcXVhdGljYSBwacO5IGdlbmVyaWNhbWVudGUgZSBub24gZXF1aXZhbGUgYXV0b21hdGljYW1lbnRlIGFsbG8gc3Rlc3NvIHRheG9uLiBTZSBsYSBjZXN0YSDDqCB2ZXJvc2ltaWxtZW50ZSBkaSBwYXBpcm8sIG5vbiBzZWd1ZSBjaGUgb2duaSBwaWFudGEgdmlzaWJpbGUgc3VsbGUgcml2ZSBmb3NzZSBwYXBpcm8uIExhIGRpc3Rpbnppb25lIMOoIGRvY3VtZW50YXRhIGRhaSBsZXNzaWNpIGUgZGFsbGUgbGluZWUgZ3VpZGEgcGVyIGxhIHRyYWR1emlvbmUsIGVkIMOoIGltcG9ydGFudGUgcGVyIGF0dHJpYnVpcmUgY29ycmV0dGFtZW50ZSBsZSByZWxhemlvbmkgYm90YW5pY2hlIGRlbGwnQXRsYW50ZS48L3A+PGgyPkZvbnRpPC9oMj48cD48YSBocmVmPSJodHRwczovL2JpYmxlaHViLmNvbS9oZWJyZXcvMTU3My5odG0iPkgxNTczLCBnxY1tZcq+PC9hPjsgPGEgaHJlZj0iaHR0cHM6Ly9vbGQtdGlwcy50cmFuc2xhdGlvbi5iaWJsZS9zdG9yeS9wYXB5cnVzLyI+VHJhbnNsYXRpb24gSW5zaWdodHMsIFBhcHlydXM8L2E+OyBNb2xkZW5rZSwgPGVtPlBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMTk1MiksIHZvY2UgOTEgcHAuOTLigJM5NDsgRHVrZSAoMjAwOCksIMKrUGFweXJ1c8K7IHBwLjE3MuKAkzE3NDsgS2V3LCA8ZW0+Q3lwZXJ1cyBwYXB5cnVzPC9lbT4gTC48L3A+",
+          "excerpt_text": "Papiro / giunco di palude per materiale intrecciato e imbarcazioni; forte identificazione con Cyperus papyrus.",
+          "status": "publish",
+          "modified_gmt": "2026-11-17 14:03:14",
+          "url": "https://piantedellabibbia.altervista.org/nomi-biblici/gome-papiro-ebraico-biblia/",
+          "meta": {
+            "pdb_language": "he",
+            "pdb_original_script": "גֹּמֶא",
+            "pdb_transliteration": "gōmeʾ",
+            "pdb_variants": "",
+            "pdb_gloss": "Papiro / giunco di palude per materiale intrecciato e imbarcazioni; forte identificazione con Cyperus papyrus.",
+            "pdb_lexical_notes": "Il riferimento al papiro va classificato per grado di certezza, non basta la traduzione italiana generica «giunco».",
+            "pdb_lexicon_ref": "https://biblehub.com/hebrew/1573.htm",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "id": 2408,
+      "result": {
+        "success": true,
+        "data": {
+          "id": 2408,
+          "type": "pdb_term",
+          "title": "ʿĂrāḇîm — עֲרָבִים: i salici di Babilonia e il pioppo dell&#8217;Eufrate",
+          "body_text": "Forma ebraica עֲרָבִים (ʿărāḇîm); identificazione specifica controversa. Salmo137:2 e Lev23:40; BDB H6155. Zohary p130 argomenta P. euphratica per Babilonia, ma Lev23:40 delle quattro specie rituali è riferito ai salici autentici. Distinguere le due occorrenze. Non identificare automaticamente aravim con pioppo in tutti i passi. Fonte lessicografica BDB/Strong.Le forme del lemma H6155 ricorrono in Levitico 23:40, Giobbe 40:22, Isaia 15:7 e 44:4 e Salmo 137:2. L’espressione ʿarvē naḥal è la forma costrutta plurale in Levitico; il passo di Isaia 15:7 può indicare anche un toponimo. La tabella 12 di Grilli Caiola et al. (2013, p.192) registra denominazioni greche e latine come iteai e salices accanto alle forme ebraiche. La tradizione rabbinica di Sukkah 34a distingue il ramo rituale dal tzaf tzafah; il lemma H6851 di Ezechiele resta distinto.",
+          "body_html_base64": "PHA+Rm9ybWEgZWJyYWljYSA8c3BhbiBsYW5nPSJoZSI+16LWsteo1rjXkda015nXnTwvc3Bhbj4gKMq/xINyxIHhuIfDrm0pOyA8c3Ryb25nPmlkZW50aWZpY2F6aW9uZSBzcGVjaWZpY2EgY29udHJvdmVyc2E8L3N0cm9uZz4uIFNhbG1vMTM3OjIgZSBMZXYyMzo0MDsgQkRCIEg2MTU1LiBab2hhcnkgcDEzMCBhcmdvbWVudGEgUC4gZXVwaHJhdGljYSBwZXIgQmFiaWxvbmlhLCBtYSBMZXYyMzo0MCBkZWxsZSBxdWF0dHJvIHNwZWNpZSByaXR1YWxpIMOoIHJpZmVyaXRvIGFpIHNhbGljaSBhdXRlbnRpY2kuIERpc3Rpbmd1ZXJlIGxlIGR1ZSBvY2NvcnJlbnplLiBOb24gaWRlbnRpZmljYXJlIGF1dG9tYXRpY2FtZW50ZSBhcmF2aW0gY29uIHBpb3BwbyBpbiB0dXR0aSBpIHBhc3NpLiBGb250ZSBsZXNzaWNvZ3JhZmljYSA8YSBocmVmPSJodHRwczovL3d3dy5ibHVlbGV0dGVyYmlibGUub3JnL2xleGljb24vaDYxNTUvbHMvd2xjLyI+QkRCL1N0cm9uZzwvYT4uPC9wPjxwPkxlIGZvcm1lIGRlbCBsZW1tYSBINjE1NSByaWNvcnJvbm8gaW4gTGV2aXRpY28gMjM6NDAsIEdpb2JiZSA0MDoyMiwgSXNhaWEgMTU6NyBlIDQ0OjQgZSBTYWxtbyAxMzc6Mi4gTOKAmWVzcHJlc3Npb25lIDxlbT7Kv2FydsSTIG5h4bilYWw8L2VtPiDDqCBsYSBmb3JtYSBjb3N0cnV0dGEgcGx1cmFsZSBpbiBMZXZpdGljbzsgaWwgcGFzc28gZGkgSXNhaWEgMTU6NyBwdcOyIGluZGljYXJlIGFuY2hlIHVuIHRvcG9uaW1vLiBMYSB0YWJlbGxhIDEyIGRpIEdyaWxsaSBDYWlvbGEgZXQgYWwuICgyMDEzLCBwLjE5MikgcmVnaXN0cmEgZGVub21pbmF6aW9uaSBncmVjaGUgZSBsYXRpbmUgY29tZSA8ZW0+aXRlYWk8L2VtPiBlIDxlbT5zYWxpY2VzPC9lbT4gYWNjYW50byBhbGxlIGZvcm1lIGVicmFpY2hlLiBMYSB0cmFkaXppb25lIHJhYmJpbmljYSBkaSBTdWtrYWggMzRhIGRpc3Rpbmd1ZSBpbCByYW1vIHJpdHVhbGUgZGFsIDxlbT50emFmIHR6YWZhaDwvZW0+OyBpbCBsZW1tYSBINjg1MSBkaSBFemVjaGllbGUgcmVzdGEgZGlzdGludG8uPC9wPg==",
+          "excerpt_text": "",
+          "status": "publish",
+          "modified_gmt": "2026-11-25 12:24:07",
+          "url": "https://piantedellabibbia.altervista.org/nomi-biblici/%ca%bfara%e1%b8%87im-%d7%a2%d6%b2%d7%a8%d6%b8%d7%91%d6%b4%d7%99%d7%9d-i-salici-di-babilonia-e-il-pioppo-delleufrate/",
+          "meta": {
+            "pdb_language": "he",
+            "pdb_original_script": "עֲרָבִים",
+            "pdb_transliteration": "ʿărāḇîm",
+            "pdb_variants": "ʿaravim; ʿărāḇîm; aravah/aravot; arābîm; H6155",
+            "pdb_gloss": "Salici / alberi dei corsi d'acqua; per Salmo137 possibile identificazione ecologica controversa con Populus euphratica, non nome di specie certo.",
+            "pdb_lexical_notes": "H6155 ʿārāḇ (pl. ʿărāḇîm): Levitico23:40, Isaia44:4, Giobbe40:22, Isaia15:7 (valle/torrente), Salmo137:2. BDB H6155; Zohary1982 pp130-131 propone Salix acmophylla o Salix alba per i salici di Palestina, mentre favorisce Populus euphratica per Salmo137 in Babilonia. Non identificare automaticamente tutte le occorrenze con la stessa specie.",
+            "pdb_lexicon_ref": "https://www.blueletterbible.org/lexicon/h6155/ls/wlc/",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "id": 2409,
+      "result": {
+        "success": true,
+        "data": {
+          "id": 2409,
+          "type": "pdb_term",
+          "title": "Ṣapṣāpâ — צַפְצָפָה: salice o pioppo in Ezechiele 17:5",
+          "body_text": "Forma ebraica צַפְצָפָה (ṣapṣāpâ); identificazione specifica controversa. Ezechiele17:5 unico uso del lemma H6851. Zohary1982 p130 riconosce esplicitamente salice o pioppo, non certezza. Il testo è una similitudine viticola e politica. Fonte lessicografica BDB/Strong.Grilli Caiola et al. (2013, p.45) riportano il passo nella discussione dei salici e del pioppo dell’Eufrate. Zohary (1982, p.130) richiama l’ambiguità dei nomi arabi regionali safsaf e gharab, che non costituiscono equivalenze filologiche certe. La Settanta interpreta il termine nel contesto di una pianta presso le acque, non come nome scientifico.",
+          "body_html_base64": "PHA+Rm9ybWEgZWJyYWljYSA8c3BhbiBsYW5nPSJoZSI+16bWt9ek1rDXpta416TWuNeUPC9zcGFuPiAo4bmjYXDhuaPEgXDDoik7IDxzdHJvbmc+aWRlbnRpZmljYXppb25lIHNwZWNpZmljYSBjb250cm92ZXJzYTwvc3Ryb25nPi4gRXplY2hpZWxlMTc6NSB1bmljbyB1c28gZGVsIGxlbW1hIEg2ODUxLiBab2hhcnkxOTgyIHAxMzAgcmljb25vc2NlIGVzcGxpY2l0YW1lbnRlIHNhbGljZSBvIHBpb3Bwbywgbm9uIGNlcnRlenphLiBJbCB0ZXN0byDDqCB1bmEgc2ltaWxpdHVkaW5lIHZpdGljb2xhIGUgcG9saXRpY2EuIEZvbnRlIGxlc3NpY29ncmFmaWNhIDxhIGhyZWY9Imh0dHBzOi8vd3d3LmJsdWVsZXR0ZXJiaWJsZS5vcmcvbGV4aWNvbi9oNjg1MS9ubHQvd2xjLyI+QkRCL1N0cm9uZzwvYT4uPC9wPjxwPkdyaWxsaSBDYWlvbGEgZXQgYWwuICgyMDEzLCBwLjQ1KSByaXBvcnRhbm8gaWwgcGFzc28gbmVsbGEgZGlzY3Vzc2lvbmUgZGVpIHNhbGljaSBlIGRlbCBwaW9wcG8gZGVsbOKAmUV1ZnJhdGUuIFpvaGFyeSAoMTk4MiwgcC4xMzApIHJpY2hpYW1hIGzigJlhbWJpZ3VpdMOgIGRlaSBub21pIGFyYWJpIHJlZ2lvbmFsaSA8ZW0+c2Fmc2FmPC9lbT4gZSA8ZW0+Z2hhcmFiPC9lbT4sIGNoZSBub24gY29zdGl0dWlzY29ubyBlcXVpdmFsZW56ZSBmaWxvbG9naWNoZSBjZXJ0ZS4gTGEgU2V0dGFudGEgaW50ZXJwcmV0YSBpbCB0ZXJtaW5lIG5lbCBjb250ZXN0byBkaSB1bmEgcGlhbnRhIHByZXNzbyBsZSBhY3F1ZSwgbm9uIGNvbWUgbm9tZSBzY2llbnRpZmljby48L3A+",
+          "excerpt_text": "",
+          "status": "publish",
+          "modified_gmt": "2026-11-25 12:24:11",
+          "url": "https://piantedellabibbia.altervista.org/nomi-biblici/%e1%b9%a3ap%e1%b9%a3apa-%d7%a6%d6%b7%d7%a4%d6%b0%d7%a6%d6%b8%d7%a4%d6%b8%d7%94-salice-o-pioppo-in-ezechiele-175/",
+          "meta": {
+            "pdb_language": "he",
+            "pdb_original_script": "צַפְצָפָה",
+            "pdb_transliteration": "ṣapṣāpâ",
+            "pdb_variants": "tsaphtsaphah; tzaftzafah; ṣapṣāpâ; H6851",
+            "pdb_gloss": "Salice nei lessici tradizionali; in discussioni botaniche proposto anche Populus euphratica per le foglie giovanili.",
+            "pdb_lexical_notes": "Ezechiele17:5 unico uso del lemma H6851. Zohary1982 p130 riconosce esplicitamente salice o pioppo, non certezza. Il testo è una similitudine viticola e politica.",
+            "pdb_lexicon_ref": "https://www.blueletterbible.org/lexicon/h6851/nlt/wlc/",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "id": 1601,
+      "result": {
+        "success": true,
+        "data": {
+          "id": 1601,
+          "type": "pdb_quote",
+          "title": "Giobbe 30:4 — Erbe salate e radici della ginestra nel deserto",
+          "body_text": "Giobbe 30:3–4 descrive la condizione di persone affamate che si aggirano in territori desolati, raccolgono piante spontanee e ricorrono alle radici di un arbusto del deserto. Per interpretare il versetto bisogna distinguere due nomi ebraici: מַלּוּחַ (mallûaḥ, H4408), «erba salata» o, nelle versioni tradizionali, «malva», e רֹתֶם (rōṯem, H7574), nome collegato alla ginestra bianca del deserto. Le traduzioni possono interpretare le radici come cibo o combustibile, cambiando il senso della scena.Due interpretazioni storico-botanicheH. N. e A. L. Moldenke, Plants of the Bible (1952), voce 90, pp. 91–92, propongono che il cynomorio scarlatto, Cynomorium coccineum, pianta carnosa parassita di radici, possa essere stato confuso con le radici di un arbusto e raccolto durante una carestia. È un'interpretazione congetturale, non una specie identificata dal testo stesso.Michael Zohary, Plants of the Bible (1982), pp.144–145, interpreta invece il nome dell'arbusto come Retama raetam e il nome dell'erba salata come Atriplex halimus. Le foglie dell'atriplice potevano essere raccolte per nutrirsi; le radici della ginestra fornivano legna da ardere per riscaldarsi. Duke, Handbook of Medicinal Plants of the Bible (2008), «Maltese Mushroom», pp.171–172, confronta le versioni KJV, RSV e NWT e riporta entrambe le letture. L'identificazione con Cynomorium coccineum è classificata come controversa.",
+          "body_html_base64": "PHA+PHN0cm9uZz5HaW9iYmUgMzA6M+KAkzQ8L3N0cm9uZz4gZGVzY3JpdmUgbGEgY29uZGl6aW9uZSBkaSBwZXJzb25lIGFmZmFtYXRlIGNoZSBzaSBhZ2dpcmFubyBpbiB0ZXJyaXRvcmkgZGVzb2xhdGksIHJhY2NvbGdvbm8gcGlhbnRlIHNwb250YW5lZSBlIHJpY29ycm9ubyBhbGxlIHJhZGljaSBkaSB1biBhcmJ1c3RvIGRlbCBkZXNlcnRvLiBQZXIgaW50ZXJwcmV0YXJlIGlsIHZlcnNldHRvIGJpc29nbmEgZGlzdGluZ3VlcmUgZHVlIG5vbWkgZWJyYWljaTogPHN0cm9uZz7Xnta315zWvNeV1rzXl9a3ICg8ZW0+bWFsbMO7YeG4pTwvZW0+LCBINDQwOCk8L3N0cm9uZz4sIMKrZXJiYSBzYWxhdGHCuyBvLCBuZWxsZSB2ZXJzaW9uaSB0cmFkaXppb25hbGksIMKrbWFsdmHCuywgZSA8c3Ryb25nPteo1rnXqta2150gKDxlbT5yxY3hua9lbTwvZW0+LCBINzU3NCk8L3N0cm9uZz4sIG5vbWUgY29sbGVnYXRvIGFsbGEgPHN0cm9uZz5naW5lc3RyYSBiaWFuY2EgZGVsIGRlc2VydG88L3N0cm9uZz4uIExlIHRyYWR1emlvbmkgcG9zc29ubyBpbnRlcnByZXRhcmUgbGUgcmFkaWNpIGNvbWUgPHN0cm9uZz5jaWJvIG8gY29tYnVzdGliaWxlPC9zdHJvbmc+LCBjYW1iaWFuZG8gaWwgc2Vuc28gZGVsbGEgc2NlbmEuPC9wPjxoMj5EdWUgaW50ZXJwcmV0YXppb25pIHN0b3JpY28tYm90YW5pY2hlPC9oMj48cD5ILiBOLiBlIEEuIEwuIE1vbGRlbmtlLCA8ZW0+UGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgxOTUyKSwgPHN0cm9uZz52b2NlIDkwLCBwcC4gOTHigJM5Mjwvc3Ryb25nPiwgcHJvcG9uZ29ubyBjaGUgaWwgPHN0cm9uZz5jeW5vbW9yaW8gc2NhcmxhdHRvLCA8ZW0+Q3lub21vcml1bSBjb2NjaW5ldW08L2VtPjwvc3Ryb25nPiwgcGlhbnRhIGNhcm5vc2EgcGFyYXNzaXRhIGRpIHJhZGljaSwgcG9zc2EgZXNzZXJlIHN0YXRvIGNvbmZ1c28gY29uIGxlIHJhZGljaSBkaSB1biBhcmJ1c3RvIGUgcmFjY29sdG8gZHVyYW50ZSB1bmEgY2FyZXN0aWEuIMOIIHVuJ2ludGVycHJldGF6aW9uZSBjb25nZXR0dXJhbGUsIG5vbiB1bmEgc3BlY2llIGlkZW50aWZpY2F0YSBkYWwgdGVzdG8gc3Rlc3NvLjwvcD48cD5NaWNoYWVsIFpvaGFyeSwgPGVtPlBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMTk4MiksIDxzdHJvbmc+cHAuMTQ04oCTMTQ1PC9zdHJvbmc+LCBpbnRlcnByZXRhIGludmVjZSBpbCBub21lIGRlbGwnPHN0cm9uZz5hcmJ1c3RvPC9zdHJvbmc+IGNvbWUgPGVtPlJldGFtYSByYWV0YW08L2VtPiBlIGlsIG5vbWUgZGVsbCc8c3Ryb25nPmVyYmEgc2FsYXRhPC9zdHJvbmc+IGNvbWUgPGVtPkF0cmlwbGV4IGhhbGltdXM8L2VtPi4gTGUgZm9nbGllIGRlbGwnYXRyaXBsaWNlIHBvdGV2YW5vIGVzc2VyZSByYWNjb2x0ZSBwZXIgbnV0cmlyc2k7IGxlIHJhZGljaSBkZWxsYSBnaW5lc3RyYSBmb3JuaXZhbm8gbGVnbmEgZGEgYXJkZXJlIHBlciByaXNjYWxkYXJzaS4gRHVrZSwgPGVtPkhhbmRib29rIG9mIE1lZGljaW5hbCBQbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDIwMDgpLCA8c3Ryb25nPsKrTWFsdGVzZSBNdXNocm9vbcK7LCBwcC4xNzHigJMxNzI8L3N0cm9uZz4sIGNvbmZyb250YSBsZSB2ZXJzaW9uaSBLSlYsIFJTViBlIE5XVCBlIHJpcG9ydGEgZW50cmFtYmUgbGUgbGV0dHVyZS4gTCdpZGVudGlmaWNhemlvbmUgY29uIDxlbT5DeW5vbW9yaXVtIGNvY2NpbmV1bTwvZW0+IMOoIGNsYXNzaWZpY2F0YSBjb21lIDxzdHJvbmc+Y29udHJvdmVyc2E8L3N0cm9uZz4uPC9wPg==",
+          "excerpt_text": "Giobbe 30:4: malluach H4408 e rothem H7574, le letture di Zohary su Atriplex e Retama, e l'ipotesi storica del cynomorio.",
+          "status": "publish",
+          "modified_gmt": "2026-11-19 18:53:58",
+          "url": "https://piantedellabibbia.altervista.org/citazioni/giobbe-304-erbe-salate-e-radici-della-ginestra-nel-deserto/",
+          "meta": {
+            "pdb_bible_book": "JOB",
+            "pdb_chapter": "30",
+            "pdb_verse_start": "4",
+            "pdb_verse_end": "4",
+            "pdb_testament": "AT",
+            "pdb_reference_label": "Giobbe 30:4",
+            "pdb_pericope": "Gli emarginati del deserto, erbe salate e radici del rōṯem",
+            "pdb_translation_name": "Parafrasi editoriale italiana originale",
+            "pdb_translation_rights": "Parafrasi originale, senza trascrizione di traduzioni moderne protette",
+            "pdb_verse_text": "Parafrasi: persone affamate raccolgono vegetali spontanei nel deserto e sono menzionate le radici della ginestra; l'uso come cibo o combustibile resta dibattuto.",
+            "pdb_public_summary": "Il rōṯem (H7574) allude probabilmente alla ginestra del deserto, ma il riferimento alle sue radici non prova che fossero mangiate come alimento; il loro uso come combustibile è documentato.",
+            "pdb_historical_context": "Moldenke1952 pp201–202 solleva obiezione all'uso alimentare delle radici e ipotizza Cynomorium coccineum; Zohary1982 p144 le collega a combustibile, Balfour1857 pp50–51 e Tristram1867 p360 registrano tradizioni ottocentesche non concordanti. La pianta oloparassita Cynomorium non è un sinonimo della ginestra.",
+            "pdb_symbolism": "Desolazione, marginalità sociale, scarsità e sopravvivenza nel deserto.",
+            "pdb_notes": "Il termine rōṯem è comunemente riferito alla ginestra bianca del deserto (Retama raetam); Moldenke discute anche l'ipotesi Cynomorium coccineum per la questione delle radici. L'identificazione botanica del cespuglio è plausibile, mentre l'uso alimentare delle radici rimane controverso.",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "id": 437,
+      "result": {
+        "success": true,
+        "data": {
+          "id": 437,
+          "type": "pdb_quote",
+          "title": "Giobbe 8:11 — Il papiro può crescere senza palude?",
+          "body_text": "Estratto testuale verificato — Diodati 1649«Il giunco sorgerà egli senza pantano?»Giovanni Diodati, Bibbia storica 1649, estratto breve dei versetti indicatiTrascrizione controllata il 17/11/2026: testo biblico. I passi sono citati solo in parte; il commento sottostante è originale.La domanda sapienzialeGiobbe 8:11 propone una domanda retorica sul rapporto fra una pianta di palude e l'acqua necessaria alla sua crescita. Il sostantivo ebraico riconducibile a gōmeʾ viene spesso tradotto come papiro, giunco o canna. Il paragone non prova che il parlante abbia studiato una specie in un luogo definito, ma si avvale di un'esperienza ecologica riconoscibile: certe piante dei margini fluviali si sviluppano soltanto dove il suolo conserva sufficiente umidità. Il contesto è sapienziale e mette la realtà delle piante al servizio dell'argomentazione.La botanica del papiroCyperus papyrus L. vive in ambienti palustri caldi, con rizomi che mantengono numerosi fusti verdi e slanciati. I culmi portano alla sommità infiorescenze aperte come grandi ombrelle, in modo molto diverso dalle vere canne graminacee. La crescita è strettamente legata alla disponibilità di acqua e a condizioni termiche adeguate. Questo insieme di caratteristiche rende il papiro una buona identificazione del gōmeʾ menzionato nel libro di Giobbe. Non bisogna però affermare che ogni pianta palustre senza acqua morirebbe nello stesso intervallo o con il medesimo comportamento, né leggere il versetto come una misurazione sperimentale.La questione delle traduzioniDiverse versioni bibliche hanno usato per questo termine denominazioni equivalenti a «rush» o «papyrus», e Moldenke (pp.93–94) cita i cambiamenti fra King James, Goodspeed, Moffatt, Jastrow e altre edizioni. Queste differenze derivano anche dal fatto che «giunco» può essere in italiano un termine ampio di forma o ambiente, non un nome scientifico. Una lettura filologica conserva la forma ebraica e il taxon probabile. Anche il termine di un'altra pianta nel medesimo contesto può richiedere una determinazione autonoma, senza presupporre che le due piante siano identiche.Valore del paragone e bibliografiaIl lettore dell'Atlante trova così due informazioni diverse: l'uso morale e retorico della pianta in una discussione del libro di Giobbe e la relazione botanica fra papiro e zone umide. Nessuna delle due richiede una ricostruzione materiale dell'autore del discorso. Fonti: Giobbe 8:11; Moldenke, Plants of the Bible (1952) pp.92–94; Duke, «Papyrus» pp.172–174; H1573 gōmeʾ; Kew POWO e Bibelmuseum Münster.",
+          "body_html_base64": "PGgyPkVzdHJhdHRvIHRlc3R1YWxlIHZlcmlmaWNhdG8g4oCUIERpb2RhdGkgMTY0OTwvaDI+PGJsb2NrcXVvdGU+PHA+wqtJbCBnaXVuY28gc29yZ2Vyw6AgZWdsaSBzZW56YSBwYW50YW5vP8K7PC9wPjxjaXRlPkdpb3Zhbm5pIERpb2RhdGksIEJpYmJpYSBzdG9yaWNhIDE2NDksIGVzdHJhdHRvIGJyZXZlIGRlaSB2ZXJzZXR0aSBpbmRpY2F0aTwvY2l0ZT48L2Jsb2NrcXVvdGU+PHA+PHNtYWxsPlRyYXNjcml6aW9uZSBjb250cm9sbGF0YSBpbCAxNy8xMS8yMDI2OiA8YSBocmVmPSJodHRwczovL2JpYmxpYS5jb20vYmlibGUvaXQtZGlvZGF0aTE2NDkvam9iLzgvMTEiPnRlc3RvIGJpYmxpY288L2E+LiBJIHBhc3NpIHNvbm8gY2l0YXRpIHNvbG8gaW4gcGFydGU7IGlsIGNvbW1lbnRvIHNvdHRvc3RhbnRlIMOoIG9yaWdpbmFsZS48L3NtYWxsPjwvcD48aDI+TGEgZG9tYW5kYSBzYXBpZW56aWFsZTwvaDI+PHA+R2lvYmJlIDg6MTEgcHJvcG9uZSB1bmEgZG9tYW5kYSByZXRvcmljYSBzdWwgcmFwcG9ydG8gZnJhIHVuYSBwaWFudGEgZGkgcGFsdWRlIGUgbCdhY3F1YSBuZWNlc3NhcmlhIGFsbGEgc3VhIGNyZXNjaXRhLiBJbCBzb3N0YW50aXZvIGVicmFpY28gcmljb25kdWNpYmlsZSBhIDxlbT5nxY1tZcq+PC9lbT4gdmllbmUgc3Blc3NvIHRyYWRvdHRvIGNvbWUgcGFwaXJvLCBnaXVuY28gbyBjYW5uYS4gSWwgcGFyYWdvbmUgbm9uIHByb3ZhIGNoZSBpbCBwYXJsYW50ZSBhYmJpYSBzdHVkaWF0byB1bmEgc3BlY2llIGluIHVuIGx1b2dvIGRlZmluaXRvLCBtYSBzaSBhdnZhbGUgZGkgdW4nZXNwZXJpZW56YSBlY29sb2dpY2Egcmljb25vc2NpYmlsZTogY2VydGUgcGlhbnRlIGRlaSBtYXJnaW5pIGZsdXZpYWxpIHNpIHN2aWx1cHBhbm8gc29sdGFudG8gZG92ZSBpbCBzdW9sbyBjb25zZXJ2YSBzdWZmaWNpZW50ZSB1bWlkaXTDoC4gSWwgY29udGVzdG8gw6ggc2FwaWVuemlhbGUgZSBtZXR0ZSBsYSByZWFsdMOgIGRlbGxlIHBpYW50ZSBhbCBzZXJ2aXppbyBkZWxsJ2FyZ29tZW50YXppb25lLjwvcD48aDI+TGEgYm90YW5pY2EgZGVsIHBhcGlybzwvaDI+PHA+PGVtPkN5cGVydXMgcGFweXJ1czwvZW0+IEwuIHZpdmUgaW4gYW1iaWVudGkgcGFsdXN0cmkgY2FsZGksIGNvbiByaXpvbWkgY2hlIG1hbnRlbmdvbm8gbnVtZXJvc2kgZnVzdGkgdmVyZGkgZSBzbGFuY2lhdGkuIEkgY3VsbWkgcG9ydGFubyBhbGxhIHNvbW1pdMOgIGluZmlvcmVzY2VuemUgYXBlcnRlIGNvbWUgZ3JhbmRpIG9tYnJlbGxlLCBpbiBtb2RvIG1vbHRvIGRpdmVyc28gZGFsbGUgdmVyZSBjYW5uZSBncmFtaW5hY2VlLiBMYSBjcmVzY2l0YSDDqCBzdHJldHRhbWVudGUgbGVnYXRhIGFsbGEgZGlzcG9uaWJpbGl0w6AgZGkgYWNxdWEgZSBhIGNvbmRpemlvbmkgdGVybWljaGUgYWRlZ3VhdGUuIFF1ZXN0byBpbnNpZW1lIGRpIGNhcmF0dGVyaXN0aWNoZSByZW5kZSBpbCBwYXBpcm8gdW5hIGJ1b25hIGlkZW50aWZpY2F6aW9uZSBkZWwgPGVtPmfFjW1lyr48L2VtPiBtZW56aW9uYXRvIG5lbCBsaWJybyBkaSBHaW9iYmUuIE5vbiBiaXNvZ25hIHBlcsOyIGFmZmVybWFyZSBjaGUgb2duaSBwaWFudGEgcGFsdXN0cmUgc2VuemEgYWNxdWEgbW9yaXJlYmJlIG5lbGxvIHN0ZXNzbyBpbnRlcnZhbGxvIG8gY29uIGlsIG1lZGVzaW1vIGNvbXBvcnRhbWVudG8sIG7DqSBsZWdnZXJlIGlsIHZlcnNldHRvIGNvbWUgdW5hIG1pc3VyYXppb25lIHNwZXJpbWVudGFsZS48L3A+PGgyPkxhIHF1ZXN0aW9uZSBkZWxsZSB0cmFkdXppb25pPC9oMj48cD5EaXZlcnNlIHZlcnNpb25pIGJpYmxpY2hlIGhhbm5vIHVzYXRvIHBlciBxdWVzdG8gdGVybWluZSBkZW5vbWluYXppb25pIGVxdWl2YWxlbnRpIGEgwqtydXNowrsgbyDCq3BhcHlydXPCuywgZSBNb2xkZW5rZSAocHAuOTPigJM5NCkgY2l0YSBpIGNhbWJpYW1lbnRpIGZyYSBLaW5nIEphbWVzLCBHb29kc3BlZWQsIE1vZmZhdHQsIEphc3Ryb3cgZSBhbHRyZSBlZGl6aW9uaS4gUXVlc3RlIGRpZmZlcmVuemUgZGVyaXZhbm8gYW5jaGUgZGFsIGZhdHRvIGNoZSDCq2dpdW5jb8K7IHB1w7IgZXNzZXJlIGluIGl0YWxpYW5vIHVuIHRlcm1pbmUgYW1waW8gZGkgZm9ybWEgbyBhbWJpZW50ZSwgbm9uIHVuIG5vbWUgc2NpZW50aWZpY28uIFVuYSBsZXR0dXJhIGZpbG9sb2dpY2EgY29uc2VydmEgbGEgZm9ybWEgZWJyYWljYSBlIGlsIHRheG9uIHByb2JhYmlsZS4gQW5jaGUgaWwgdGVybWluZSBkaSB1bidhbHRyYSBwaWFudGEgbmVsIG1lZGVzaW1vIGNvbnRlc3RvIHB1w7IgcmljaGllZGVyZSB1bmEgZGV0ZXJtaW5hemlvbmUgYXV0b25vbWEsIHNlbnphIHByZXN1cHBvcnJlIGNoZSBsZSBkdWUgcGlhbnRlIHNpYW5vIGlkZW50aWNoZS48L3A+PGgyPlZhbG9yZSBkZWwgcGFyYWdvbmUgZSBiaWJsaW9ncmFmaWE8L2gyPjxwPklsIGxldHRvcmUgZGVsbCdBdGxhbnRlIHRyb3ZhIGNvc8OsIGR1ZSBpbmZvcm1hemlvbmkgZGl2ZXJzZTogbCd1c28gbW9yYWxlIGUgcmV0b3JpY28gZGVsbGEgcGlhbnRhIGluIHVuYSBkaXNjdXNzaW9uZSBkZWwgbGlicm8gZGkgR2lvYmJlIGUgbGEgcmVsYXppb25lIGJvdGFuaWNhIGZyYSBwYXBpcm8gZSB6b25lIHVtaWRlLiBOZXNzdW5hIGRlbGxlIGR1ZSByaWNoaWVkZSB1bmEgcmljb3N0cnV6aW9uZSBtYXRlcmlhbGUgZGVsbCdhdXRvcmUgZGVsIGRpc2NvcnNvLiBGb250aTogR2lvYmJlIDg6MTE7IE1vbGRlbmtlLCA8ZW0+UGxhbnRzIG9mIHRoZSBCaWJsZTwvZW0+ICgxOTUyKSBwcC45MuKAkzk0OyBEdWtlLCDCq1BhcHlydXPCuyBwcC4xNzLigJMxNzQ7IDxhIGhyZWY9Imh0dHBzOi8vYmlibGVodWIuY29tL2hlYnJldy8xNTczLmh0bSI+SDE1NzMgZ8WNbWXKvjwvYT47IEtldyBQT1dPIGUgQmliZWxtdXNldW0gTcO8bnN0ZXIuPC9wPg==",
+          "excerpt_text": "La crescita del papiro dipende dall'acqua: il paragone di Giobbe 8:11 usa una pianta palustre come immagine della dipendenza dalle condizioni.",
+          "status": "publish",
+          "modified_gmt": "2026-11-27 17:16:18",
+          "url": "https://piantedellabibbia.altervista.org/citazioni/giobbe-8-11-papiro-palude/",
+          "meta": {
+            "pdb_bible_book": "JOB",
+            "pdb_chapter": "8",
+            "pdb_verse_start": "11",
+            "pdb_verse_end": "11",
+            "pdb_testament": "AT",
+            "pdb_reference_label": "Giobbe 8:11",
+            "pdb_pericope": "",
+            "pdb_translation_name": "Giovanni Diodati, Bibbia storica 1649",
+            "pdb_translation_rights": "Estratto breve da edizione storica in pubblico dominio, verificato con Biblia.com/it-diodati1649 il 17/11/2026.",
+            "pdb_verse_text": "«Il giunco sorgerà egli senza pantano?»",
+            "pdb_public_summary": "La crescita del papiro dipende dall'acqua: il paragone di Giobbe 8:11 usa una pianta palustre come immagine della dipendenza dalle condizioni.",
+            "pdb_historical_context": "Giobbe 8:11 propone una domanda retorica sul rapporto fra una pianta di palude e l'acqua necessaria alla sua crescita. Il sostantivo ebraico riconducibile a gōmeʾ viene spesso tradotto come papiro, giunco o canna. Il paragone non prova che il parlante abbia studiato una specie in un luogo definito, ma si avvale di un'esperienza ecologica riconoscibile: certe piante dei margini fluviali si sviluppano soltanto dove il suolo conserva sufficiente umidità. Il contesto è sapienziale e mette la realtà delle piante al servizio dell'argomentazione.",
+            "pdb_symbolism": "Cyperus papyrus L. vive in ambienti palustri caldi, con rizomi che mantengono numerosi fusti verdi e slanciati. I culmi portano alla sommità infiorescenze aperte come grandi ombrelle, in modo molto diverso dalle vere canne graminacee. La crescita è strettamente legata alla disponibilità di acqua e a condizioni termiche adeguate. Questo insieme di caratteristiche rende il papiro una buona identificazione del gōmeʾ menzionato nel libro di Giobbe. Non bisogna però affermare che ogni pianta palustre senza acqua morirebbe nello stesso intervallo o c",
+            "pdb_notes": "Estratto breve controllato contro https://biblia.com/bible/it-diodati1649/job/8/11",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "id": 2978,
+      "result": {
+        "success": true,
+        "data": {
+          "id": 2978,
+          "type": "pdb_quote",
+          "title": "Isaia 44:3–4 — Salici presso i corsi d’acqua",
+          "body_text": "Salici, acqua e crescitaIl profeta annuncia una benedizione per la discendenza e paragona la crescita rigogliosa degli alberi ai salici presso corsi d’acqua, in ebraico עֲרָבִים (ʿărāḇîm, H6155). La vegetazione delle rive offre un'immagine efficace di rinnovamento e disponibilità di risorse.Identificazione botanicaIl termine è compatibile con il genere Salix, ma non identifica una specie. Fra i salici autoctoni della Palestina, Salix acmophylla Boiss. è adatta alle zone più calde e Salix alba L. alle aree più fresche: entrambe sono candidate secondo Zohary, Plants of the Bible (1982, p. 131). Alcune traduzioni rendono ʿărāḇîm con «pioppi»: questa variabilità va distinta dalla situazione specifica del Salmo 137, per il quale Zohary favorisce Populus euphratica. Fonti: BDB H6155; Moldenke 1952 pp. 216–217; Zohary 1982 p. 131.",
+          "body_html_base64": "PHNlY3Rpb24gY2xhc3M9ImF0bGFudGUtc2NoZWRhIj48aDI+U2FsaWNpLCBhY3F1YSBlIGNyZXNjaXRhPC9oMj48cD5JbCBwcm9mZXRhIGFubnVuY2lhIHVuYSBiZW5lZGl6aW9uZSBwZXIgbGEgZGlzY2VuZGVuemEgZSBwYXJhZ29uYSBsYSBjcmVzY2l0YSByaWdvZ2xpb3NhIGRlZ2xpIGFsYmVyaSBhaSA8c3Ryb25nPnNhbGljaSBwcmVzc28gY29yc2kgZOKAmWFjcXVhPC9zdHJvbmc+LCBpbiBlYnJhaWNvIDxzdHJvbmc+16LWsteo1rjXkda015nXnTwvc3Ryb25nPiAoPGVtPsq/xINyxIHhuIfDrm08L2VtPiwgSDYxNTUpLiBMYSB2ZWdldGF6aW9uZSBkZWxsZSByaXZlIG9mZnJlIHVuJ2ltbWFnaW5lIGVmZmljYWNlIGRpIHJpbm5vdmFtZW50byBlIGRpc3BvbmliaWxpdMOgIGRpIHJpc29yc2UuPC9wPjxoMj5JZGVudGlmaWNhemlvbmUgYm90YW5pY2E8L2gyPjxwPklsIHRlcm1pbmUgw6ggY29tcGF0aWJpbGUgY29uIGlsIGdlbmVyZSA8ZW0+U2FsaXg8L2VtPiwgbWEgPHN0cm9uZz5ub24gaWRlbnRpZmljYSB1bmEgc3BlY2llPC9zdHJvbmc+LiBGcmEgaSBzYWxpY2kgYXV0b2N0b25pIGRlbGxhIFBhbGVzdGluYSwgPGVtPlNhbGl4IGFjbW9waHlsbGE8L2VtPiBCb2lzcy4gw6ggYWRhdHRhIGFsbGUgem9uZSBwacO5IGNhbGRlIGUgPGVtPlNhbGl4IGFsYmE8L2VtPiBMLiBhbGxlIGFyZWUgcGnDuSBmcmVzY2hlOiBlbnRyYW1iZSBzb25vIGNhbmRpZGF0ZSBzZWNvbmRvIFpvaGFyeSwgPGVtPlBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMTk4MiwgcC4gMTMxKS4gQWxjdW5lIHRyYWR1emlvbmkgcmVuZG9ubyA8ZW0+yr/Eg3LEgeG4h8OubTwvZW0+IGNvbiDCq3Bpb3BwacK7OiBxdWVzdGEgdmFyaWFiaWxpdMOgIHZhIGRpc3RpbnRhIGRhbGxhIHNpdHVhemlvbmUgc3BlY2lmaWNhIGRlbCBTYWxtbyAxMzcsIHBlciBpbCBxdWFsZSBab2hhcnkgZmF2b3Jpc2NlIDxlbT5Qb3B1bHVzIGV1cGhyYXRpY2E8L2VtPi4gRm9udGk6IEJEQiBINjE1NTsgTW9sZGVua2UgMTk1MiBwcC4gMjE24oCTMjE3OyBab2hhcnkgMTk4MiBwLiAxMzEuPC9wPjwvc2VjdGlvbj4=",
+          "excerpt_text": "Il profeta paragona la crescita della discendenza benedetta ai salici lungo l'acqua: ʿărāḇîm H6155, senza identificazione di specie.",
+          "status": "publish",
+          "modified_gmt": "2026-11-22 13:12:07",
+          "url": "https://piantedellabibbia.altervista.org/citazioni/isaia-44-3-4-salici-corsi-acqua/",
+          "meta": {
+            "pdb_bible_book": "ISA",
+            "pdb_chapter": "44",
+            "pdb_verse_start": "3",
+            "pdb_verse_end": "4",
+            "pdb_testament": "AT",
+            "pdb_reference_label": "Isaia 44:3–4",
+            "pdb_pericope": "",
+            "pdb_translation_name": "Parafrasi redazionale del testo ebraico",
+            "pdb_translation_rights": "Contenuto esplicativo originale, senza citazione estesa di versioni protette",
+            "pdb_verse_text": "",
+            "pdb_public_summary": "La crescita dei salici vicino ai corsi d'acqua è immagine della benedizione; H6155, identificazione di specie non determinabile.",
+            "pdb_historical_context": "Paesaggio ripariale del Levante; Salix acmophylla e S. alba candidati; Populus euphratica non universalmente escluso da tutte le traduzioni.",
+            "pdb_symbolism": "Acqua, fertilità e rinnovamento della discendenza.",
+            "pdb_notes": "H6155; Zohary 1982 p.131; Moldenke1952 pp216-217. Qualsiasi associazione a S. acmophylla è controversa/non esclusiva.",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    }
+  ],
+  "search": [
+    {
+      "query": "ἅλιμον",
+      "result": {
+        "success": true,
+        "data": {
+          "items": [],
+          "count": 0
+        }
+      }
+    },
+    {
+      "query": "πάπυρος",
+      "result": {
+        "success": true,
+        "data": {
+          "items": [],
+          "count": 0
+        }
+      }
+    },
+    {
+      "query": "ἰτέα",
+      "result": {
+        "success": true,
+        "data": {
+          "items": [],
+          "count": 0
+        }
+      }
+    },
+    {
+      "query": "Giobbe 30:4",
+      "result": {
+        "success": true,
+        "data": {
+          "items": [
+            {
+              "id": 7848,
+              "type": "pdb_source",
+              "title": "Brown–Driver–Briggs — Rōṯem H7574 e Riṯmâ H7575",
+              "status": "publish",
+              "modified_gmt": "2026-11-27 04:23:58"
+            },
+            {
+              "id": 5280,
+              "type": "pdb_source",
+              "title": "Post (1896), p. 715 — Cynomorium coccineum nella flora salmastra",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 15:37:52"
+            },
+            {
+              "id": 5279,
+              "type": "pdb_source",
+              "title": "Kew POWO — Cynomorium coccineum, Cynomoriaceae e sottospecie",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 15:37:50"
+            },
+            {
+              "id": 5128,
+              "type": "pdb_source",
+              "title": "Duke (2008), pp.266–269 — High Mallow e lemmi di Giobbe",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 13:31:41"
+            },
+            {
+              "id": 4925,
+              "type": "pdb_source",
+              "title": "UBS — Mallûaḥ (H4408) in Giobbe 30:4",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 11:07:02"
+            },
+            {
+              "id": 4924,
+              "type": "pdb_source",
+              "title": "Tristram (1867), p.466 — Sea purslane e mallûaḥ",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 11:07:00"
+            },
+            {
+              "id": 4923,
+              "type": "pdb_source",
+              "title": "Duke (2008), p.57 — Sea Orache Atriplex halimus",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 11:06:59"
+            },
+            {
+              "id": 4922,
+              "type": "pdb_source",
+              "title": "Moldenke (1952), p.53 — Quattro Atriplex e Giobbe 30:4",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 11:06:58"
+            },
+            {
+              "id": 4921,
+              "type": "pdb_source",
+              "title": "Zohary (1982), pp.144–145 — Atriplex halimus e mallûaḥ",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 11:06:56"
+            },
+            {
+              "id": 1605,
+              "type": "pdb_source",
+              "title": "Cynomorium coccineum — Moldenke pp.91–92, Duke pp.171–172, Zohary pp.144–145",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 15:36:44"
+            },
+            {
+              "id": 1554,
+              "type": "pdb_source",
+              "title": "Michael Zohary — Plants of the Bible (1982): fonte botanica e identificazioni",
+              "status": "publish",
+              "modified_gmt": "2026-11-27 03:06:33"
+            }
+          ],
+          "count": 11
+        }
+      }
+    },
+    {
+      "query": "Giobbe 8:11",
+      "result": {
+        "success": true,
+        "data": {
+          "items": [
+            {
+              "id": 5207,
+              "type": "pdb_source",
+              "title": "Duke (2008), pp.221–224 — Soft Rush, Juncus effusus",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 14:41:49"
+            },
+            {
+              "id": 4863,
+              "type": "pdb_source",
+              "title": "Moldenke (1952) — Arundo donax e le canne bibliche, pp. 50–51",
+              "status": "publish",
+              "modified_gmt": "2026-11-24 10:29:06"
+            },
+            {
+              "id": 4300,
+              "type": "pdb_source",
+              "title": "Moldenke 1952 — Zostera marina voce230 p249, Giona 2:5 e sûf",
+              "status": "publish",
+              "modified_gmt": "2026-11-23 16:19:11"
+            },
+            {
+              "id": 3340,
+              "type": "pdb_source",
+              "title": "Moldenke 1952 — Scirpus holoschoenus var. linnaei, voce 117 pp. 120–121",
+              "status": "publish",
+              "modified_gmt": "2026-11-22 18:13:36"
+            },
+            {
+              "id": 833,
+              "type": "pdb_source",
+              "title": "BDB H260 — ʾāḥû, vegetazione palustre in Genesi e Giobbe",
+              "status": "publish",
+              "modified_gmt": "2026-11-18 11:00:14"
+            },
+            {
+              "id": 431,
+              "type": "pdb_source",
+              "title": "Bibelmuseum Münster — Il papiro biblico fra Esodo, Giobbe e Isaia",
+              "status": "publish",
+              "modified_gmt": "2026-11-17 14:03:11"
+            },
+            {
+              "id": 430,
+              "type": "pdb_source",
+              "title": "Translation Insights — Il papiro e la resa dei nomi di giunchi nella Bibbia",
+              "status": "publish",
+              "modified_gmt": "2026-11-17 14:03:09"
+            }
+          ],
+          "count": 7
+        }
+      }
+    },
+    {
+      "query": "Isaia 44:4",
+      "result": {
+        "success": true,
+        "data": {
+          "items": [
+            {
+              "id": 2955,
+              "type": "pdb_source",
+              "title": "Brown–Driver–Briggs — ʿārāḇ H6155 e salici dei corsi d&#8217;acqua",
+              "status": "publish",
+              "modified_gmt": "2026-11-22 13:02:33"
+            }
+          ],
+          "count": 1
+        }
+      }
+    }
+  ]
+}
