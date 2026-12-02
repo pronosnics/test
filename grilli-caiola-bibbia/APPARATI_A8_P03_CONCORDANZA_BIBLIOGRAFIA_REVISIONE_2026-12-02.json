@@ -409,7 +409,14 @@
       "candidates": [],
       "candidate_total": 0,
       "high_total": 0,
-      "review_classification": "no_candidate_by_heuristic"
+      "review_classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "7109"
+        ],
+        "note": "Columella De re rustica XII, 59, scoped original text; 1977 edition not certified."
+      }
     },
     {
       "id": "B030",
@@ -1240,7 +1247,14 @@
       "candidates": [],
       "candidate_total": 0,
       "high_total": 0,
-      "review_classification": "no_candidate_by_heuristic"
+      "review_classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "7053"
+        ],
+        "note": "Josephus Antiquitates Judaicae passages; 1998 Moraldi edition not certified."
+      }
     },
     {
       "id": "B059",
@@ -2300,7 +2314,14 @@
       "candidates": [],
       "candidate_total": 0,
       "high_total": 0,
-      "review_classification": "no_candidate_by_heuristic"
+      "review_classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "7310"
+        ],
+        "note": "Satyricon LX, passage record; 2002 Reverdito edition not certified."
+      }
     },
     {
       "id": "B116",
@@ -2538,7 +2559,15 @@
       "candidates": [],
       "candidate_total": 0,
       "high_total": 0,
-      "review_classification": "no_candidate_by_heuristic"
+      "review_classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "7024",
+          "7257"
+        ],
+        "note": "Liber medicinalis sections XVII/LVII; 1996 Ruffato edition not certified."
+      }
     },
     {
       "id": "B136",
@@ -3405,10 +3434,11 @@
     }
   ],
   "review_counts": {
-    "no_candidate_by_heuristic": 110,
+    "no_candidate_by_heuristic": 106,
     "matching_work_metadata": 26,
     "weak_candidate": 7,
     "edition_fragment_existing": 1,
+    "work_present_edition_reserve": 7,
     "compound_modified_version_existing": 2,
     "metadata_existing_indirect_content_reserve": 1,
     "internal_cross_reference": 1,
@@ -3416,10 +3446,9 @@
     "same_title_different_work_rejected": 1,
     "indirect_citation_in_775": 2,
     "edition_not_matched": 1,
-    "work_present_edition_reserve": 3,
     "historical_domain_not_found": 10,
     "modern_related_resource_not_historical_url": 1,
     "historical_domain_candidate": 2
   },
-  "review_method": "Review of all strong candidates and selected known indirect, edition and web cases. Heuristic weak/unmatched rows retained as unresolved; not proof of missing work in content or composite source. BIB-R05 retained."
+  "review_method": "Review of all strong candidates and selected known indirect, edition and web cases. Heuristic weak/unmatched rows retained as unresolved; not proof of missing work in content or composite source. BIB-R05 retained. Second-pass rare-word search reviewed: 119 entries, 23 with alternate candidates; four classical work matches retained with edition reserve; related different works not assimilated."
 }
