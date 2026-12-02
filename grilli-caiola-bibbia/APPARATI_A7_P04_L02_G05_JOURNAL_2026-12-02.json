@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G05",
   "date": "2026-12-02",
-  "status": "applied_verified_pending_report_approval",
+  "status": "report_approved_G06_applied",
   "G04_approval": {
     "file": "APPARATI_A7_P04_L02_G04_JOURNAL_2026-12-02.json",
     "commit": "e7241f6c7082432e7fba131b007683207816b944",
@@ -230,7 +230,7 @@
       "identification_changes": 0,
       "quote_changes": 0
     },
-    "status": "proposal_only_pending_approval"
+    "status": "approved_applied_verified_local"
   },
   "reserves": [
     "All prior A1–A6, BIB-R05, A7 and L01/G01–G04 reservations retained. Backup metadata only, not physical file verification or restore. Renderer local only, no anonymous HTTP or head/CSS/JS/remote links.",
@@ -245,5 +245,10 @@
     "A1_A6": "closed",
     "A8": "not_started"
   },
-  "next": "Approve G05 report and G06 proposal separately; apply only 3 terms, 6 sources, 10 bibliography links after preflight."
+  "next": "G06 applicato; verbale G06 e G07 da approvare separatamente.",
+  "G05_approval": {
+    "date": "2026-12-02",
+    "approved": true,
+    "scope": "Verbale G05 e proposta G06 integralmente approvati"
+  }
 }
