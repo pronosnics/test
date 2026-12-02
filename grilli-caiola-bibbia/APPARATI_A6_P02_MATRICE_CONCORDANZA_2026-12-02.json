@@ -1,0 +1,5789 @@
+{
+  "phase": "A6-P02",
+  "date": "2026-12-02",
+  "status": "complete_targeted_concordance_pending_approval",
+  "method": "Read-only native plugin. C = documented in atlas (not exegetical approval); P = partial/contextual; L = no appropriate autonomous quote found (not proof of absence from all bodies); R = problematic attribution/reference requiring P03. Status per assertion-reference link, not per verse. Direct candidates may be irrelevant to the plant; selected records distinguished. Multiple references and overlapping ranges retained. 34 quote bodies and meta read, 26 selected monographs read with targeted excerpts; all linked lemma/plant IDs resolved in inventories, 8 focused lemma readings plus native variant links; no full re-audit of all lemma bodies or sources.",
+  "counts": {
+    "reference_links": 67,
+    "assertions": 53,
+    "unique_reference_strings": 49,
+    "unique_coordinates_direct": 29,
+    "additional_alias_coordinates": 3,
+    "no_direct_or_alias": 17,
+    "quote_records_read": 34,
+    "nonempty_symbolism": 10,
+    "empty_symbolism": 24,
+    "passage_terms": 59,
+    "identifications": 91,
+    "source_relations": 121,
+    "quote_records_with_775": 13,
+    "unique_sources": 50,
+    "monographs_read": 26,
+    "by_reference_link": {
+      "C": 22,
+      "L": 16,
+      "P": 23,
+      "R": 6
+    },
+    "by_assertion": {
+      "C": 17,
+      "mixed": 7,
+      "P": 17,
+      "L": 8,
+      "R": 4
+    }
+  },
+  "aliases": {
+    "1Re 5:13": [
+      271,
+      2146
+    ],
+    "Sal 92:13": [
+      274
+    ],
+    "Sal 52:10": [
+      5992
+    ]
+  },
+  "footnote": {
+    "id": "T11-F01",
+    "status": "R",
+    "related_quote": 605,
+    "lemma": 1859,
+    "note": "Name Susanna not equivalent to botanical occurrence; #605 different verses; #1859 lexical uncertainty; verify original etymology and Greek tradition in P03."
+  },
+  "field": {
+    "id": 139,
+    "method": "local main decoded",
+    "exact_meta_phrase_rendered": false,
+    "body_discussion_of_symbolism_rendered": true,
+    "public_http": false
+  },
+  "schema_note": "pdb_symbolism readable via atlas-get meta, not listed in atlas-schema quote whitelist; write validation and display not demonstrated",
+  "assertion_summary": [
+    {
+      "id": "T11-01-S01",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-02-S01",
+      "states": [
+        "L",
+        "C"
+      ],
+      "classification": "mixed"
+    },
+    {
+      "id": "T11-03-S01",
+      "states": [
+        "L",
+        "P",
+        "C"
+      ],
+      "classification": "mixed"
+    },
+    {
+      "id": "T11-03-S02",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-03-S03",
+      "states": [
+        "L"
+      ],
+      "classification": "L"
+    },
+    {
+      "id": "T11-03-S04",
+      "states": [
+        "C",
+        "P"
+      ],
+      "classification": "mixed"
+    },
+    {
+      "id": "T11-03-S05",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-03-S06",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-04-S01",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-05-S01",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-05-S02",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-06-S01",
+      "states": [
+        "L"
+      ],
+      "classification": "L"
+    },
+    {
+      "id": "T11-06-S02",
+      "states": [
+        "P",
+        "L"
+      ],
+      "classification": "mixed"
+    },
+    {
+      "id": "T11-07-S01",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-08-S01",
+      "states": [
+        "R",
+        "P"
+      ],
+      "classification": "mixed"
+    },
+    {
+      "id": "T11-09-S01",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-09-S02",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-10-S01",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-11-S01",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-11-S02",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-12-S01",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-12-S02",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-12-S03",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-13-S01",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-14-S01",
+      "states": [
+        "C",
+        "P"
+      ],
+      "classification": "mixed"
+    },
+    {
+      "id": "T11-14-S02",
+      "states": [
+        "R",
+        "C"
+      ],
+      "classification": "mixed"
+    },
+    {
+      "id": "T11-14-S03",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-14-S04",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-14-S05",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-14-S06",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-14-S07",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-15-S01",
+      "states": [
+        "R"
+      ],
+      "classification": "R"
+    },
+    {
+      "id": "T11-16-S01",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-16-S02",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-16-S03",
+      "states": [
+        "R"
+      ],
+      "classification": "R"
+    },
+    {
+      "id": "T11-16-S04",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-16-S05",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-17-S01",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-18-S01",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-19-S01",
+      "states": [
+        "R"
+      ],
+      "classification": "R"
+    },
+    {
+      "id": "T11-20-S01",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-21-S01",
+      "states": [
+        "R"
+      ],
+      "classification": "R"
+    },
+    {
+      "id": "T11-21-S02",
+      "states": [
+        "C"
+      ],
+      "classification": "C"
+    },
+    {
+      "id": "T11-22-S01",
+      "states": [
+        "L"
+      ],
+      "classification": "L"
+    },
+    {
+      "id": "T11-22-S02",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-22-S03",
+      "states": [
+        "L"
+      ],
+      "classification": "L"
+    },
+    {
+      "id": "T11-22-S04",
+      "states": [
+        "L"
+      ],
+      "classification": "L"
+    },
+    {
+      "id": "T11-23-S01",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-N01",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    },
+    {
+      "id": "T11-N02",
+      "states": [
+        "L"
+      ],
+      "classification": "L"
+    },
+    {
+      "id": "T11-N03",
+      "states": [
+        "L"
+      ],
+      "classification": "L"
+    },
+    {
+      "id": "T11-N04",
+      "states": [
+        "L"
+      ],
+      "classification": "L"
+    },
+    {
+      "id": "T11-N05",
+      "states": [
+        "P"
+      ],
+      "classification": "P"
+    }
+  ],
+  "rows": [
+    {
+      "id": "T11-01-S01-R1",
+      "assertion_id": "T11-01-S01",
+      "label": "Aglio",
+      "taxon_source": "Allium sativum L.",
+      "symbolism_source": "memoria di condizioni di vita favorevoli",
+      "ref": "Nm 11:5",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Memoria alimentare già trattata; non benessere oggettivo certificato.",
+      "plant_candidates": [
+        628
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 626,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 626,
+          "status": "publish",
+          "title": "Numeri 11:5–6 — Cipolle, aglio e porri nella memoria dell&#8217;Egitto",
+          "symbolism": "Memoria dei cibi egiziani e desiderio nel deserto.",
+          "passage_terms": [
+            {
+              "id": 106,
+              "term_id": 630
+            },
+            {
+              "id": 107,
+              "term_id": 631
+            },
+            {
+              "id": 161,
+              "term_id": 1260
+            },
+            {
+              "id": 190,
+              "term_id": 1460
+            },
+            {
+              "id": 365,
+              "term_id": 4645
+            }
+          ],
+          "identifications": [
+            {
+              "id": 113,
+              "term_id": 630,
+              "plant_id": 627,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 114,
+              "term_id": 631,
+              "plant_id": 628,
+              "status": "probabile",
+              "source_id": 135
+            },
+            {
+              "id": 191,
+              "term_id": 1260,
+              "plant_id": 1257,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 220,
+              "term_id": 1460,
+              "plant_id": 1456,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 222,
+              "term_id": 1260,
+              "plant_id": 1469,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 223,
+              "term_id": 1460,
+              "plant_id": 1477,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 494,
+              "term_id": 4645,
+              "plant_id": 4632,
+              "status": "controversa",
+              "source_id": 4028
+            },
+            {
+              "id": 495,
+              "term_id": 4645,
+              "plant_id": 3949,
+              "status": "controversa",
+              "source_id": 4028
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 344,
+              "source_id": 135,
+              "locator": "Moldenke pp32-34, Numbers 11:5"
+            },
+            {
+              "relation_id": 345,
+              "source_id": 136,
+              "locator": "Duke Onion p16, Leek p21, Garlic p23"
+            },
+            {
+              "relation_id": 346,
+              "source_id": 217,
+              "locator": "Diodati 1649 Numeri 11:5"
+            },
+            {
+              "relation_id": 353,
+              "source_id": 635,
+              "locator": "BDB H1211/H7762"
+            },
+            {
+              "relation_id": 742,
+              "source_id": 1262,
+              "locator": "Numeri 11:5, testo ebraico H20 e LXX"
+            },
+            {
+              "relation_id": 878,
+              "source_id": 1473,
+              "locator": "Numeri11:5 H20 ʾăvaṭṭiḥîm e H7180 qiššuʾîm"
+            },
+            {
+              "relation_id": 885,
+              "source_id": 1481,
+              "locator": "BDB H7180, Numeri 11:5; Janick et al 2007"
+            },
+            {
+              "relation_id": 3660,
+              "source_id": 4611,
+              "locator": "Moldenke 1952 p32"
+            },
+            {
+              "relation_id": 3682,
+              "source_id": 4028,
+              "locator": "Moldenke1952 p34"
+            },
+            {
+              "relation_id": 3683,
+              "source_id": 4638,
+              "locator": "BDB H2682"
+            },
+            {
+              "relation_id": 3684,
+              "source_id": 4639,
+              "locator": "UBS Flora Leek 3.2.3"
+            },
+            {
+              "relation_id": 4547,
+              "source_id": 775,
+              "locator": "p.49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-02-S01-R1",
+      "assertion_id": "T11-02-S01",
+      "label": "Assenzio",
+      "taxon_source": "Artemisia herba-alba Asso",
+      "symbolism_source": "amarezza associata a violenza, morte e ingiustizia",
+      "ref": "Pr 5:4–5",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "L",
+      "note": "Pr 5:4–5 citato nella monografia #4836, ma nessuna scheda autonoma alle coordinate; distinguere seduzione e amarezza.",
+      "plant_candidates": [
+        4836
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-02-S01-R2",
+      "assertion_id": "T11-02-S01",
+      "label": "Assenzio",
+      "taxon_source": "Artemisia herba-alba Asso",
+      "symbolism_source": "amarezza associata a violenza, morte e ingiustizia",
+      "ref": "Am 6:12",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Ingiustizia e amarezza documentate, specie non certa.",
+      "plant_candidates": [
+        4836
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 1361,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 1361,
+          "status": "publish",
+          "title": "Amos 6:12 — Giustizia mutata in veleno e amarezza",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 177,
+              "term_id": 1364
+            },
+            {
+              "id": 178,
+              "term_id": 1365
+            }
+          ],
+          "identifications": [
+            {
+              "id": 214,
+              "term_id": 1364,
+              "plant_id": 1358,
+              "status": "controversa",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 810,
+              "source_id": 136,
+              "locator": "Duke Poison Hemlock Notes p135, Amos6:12 KJV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S01-R1",
+      "assertion_id": "T11-03-S01",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "forza e grandezza",
+      "ref": "Am 2:9",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "L",
+      "note": "Nessun passo autonomo a Am 2:9.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-03-S01-R2",
+      "assertion_id": "T11-03-S01",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "forza e grandezza",
+      "ref": "1Re 5:13",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Variante 4:33/5:13; contrasto dimensionale e sapienza di Salomone, non automaticamente potenza.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": [
+        {
+          "id": 271,
+          "status": "publish",
+          "title": "1 Re 4:33 — Dal cedro del Libano all&#8217;isopo del muro",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 34,
+              "term_id": 269
+            }
+          ],
+          "identifications": [
+            {
+              "id": 38,
+              "term_id": 269,
+              "plant_id": 266,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 85,
+              "source_id": 135,
+              "locator": "Moldenke, Plants of the Bible, voce 55 pp.66–70"
+            },
+            {
+              "relation_id": 86,
+              "source_id": 217,
+              "locator": "Bibbia Diodati storica 1649, versetto nel titolo"
+            },
+            {
+              "relation_id": 5776,
+              "source_id": 775,
+              "locator": "p.118 e tabella11 p.188; CEI2008 1Re5:13"
+            }
+          ]
+        },
+        {
+          "id": 2146,
+          "status": "publish",
+          "title": "1 Re 4:33 — L&#8217;ezov che cresce sul muro",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 372,
+              "term_id": 2142
+            }
+          ],
+          "identifications": [
+            {
+              "id": 281,
+              "term_id": 2142,
+              "plant_id": 2140,
+              "status": "controversa",
+              "source_id": 1554
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 4231,
+              "source_id": 5035,
+              "locator": "Tristram, Hyssop; 1 Re 4:33"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S01-R3",
+      "assertion_id": "T11-03-S01",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "forza e grandezza",
+      "ref": "2Re 14:9",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Grandezza e forza nella favola politica.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 293,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 293,
+          "status": "publish",
+          "title": "2 Re 14:9 — Lo spino sfida il cedro del Libano",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 39,
+              "term_id": 269
+            },
+            {
+              "id": 460,
+              "term_id": 2093
+            }
+          ],
+          "identifications": [
+            {
+              "id": 43,
+              "term_id": 269,
+              "plant_id": 266,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 156,
+              "term_id": null,
+              "plant_id": 922,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 160,
+              "term_id": 2093,
+              "plant_id": 942,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 164,
+              "term_id": null,
+              "plant_id": 957,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 436,
+              "term_id": 2093,
+              "plant_id": 3482,
+              "status": "controversa",
+              "source_id": 3456
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 95,
+              "source_id": 135,
+              "locator": ""
+            },
+            {
+              "relation_id": 96,
+              "source_id": 217,
+              "locator": "Giovanni Diodati, testo del 1649, libro capitolo e versetto nel titolo della scheda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S01-R4",
+      "assertion_id": "T11-03-S01",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "forza e grandezza",
+      "ref": "Ez 17:3",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "L",
+      "note": "Ez 17:3 assente come scheda autonoma; #275 tratta vv22–24, #2412 vv5–6, non equivalenti.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-03-S02-R1",
+      "assertion_id": "T11-03-S02",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "gloria",
+      "ref": "Gdc 9:15",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Cedri e potere politico già discussi; gloria da verificare.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 270,
+          "match": "covers_interval"
+        },
+        {
+          "id": 2720,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 270,
+          "status": "publish",
+          "title": "Giudici 9:15 — Il rovo e i cedri del Libano",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 33,
+              "term_id": 269
+            }
+          ],
+          "identifications": [
+            {
+              "id": 37,
+              "term_id": 269,
+              "plant_id": 266,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 83,
+              "source_id": 135,
+              "locator": "Moldenke, Plants of the Bible, voce 55 pp.66–70"
+            },
+            {
+              "relation_id": 84,
+              "source_id": 217,
+              "locator": "Bibbia Diodati storica 1649, versetto nel titolo"
+            }
+          ]
+        },
+        {
+          "id": 2720,
+          "status": "publish",
+          "title": "Giudici 9:14–15 — Il rovo che diventa re nella favola di Iotam",
+          "symbolism": "Ambizione, minaccia e potere sterile",
+          "passage_terms": [
+            {
+              "id": 303,
+              "term_id": 2712
+            }
+          ],
+          "identifications": [
+            {
+              "id": 471,
+              "term_id": 2712,
+              "plant_id": 4243,
+              "status": "controversa",
+              "source_id": 4250
+            },
+            {
+              "id": 472,
+              "term_id": 2712,
+              "plant_id": 4269,
+              "status": "controversa",
+              "source_id": 4250
+            },
+            {
+              "id": 518,
+              "term_id": 2712,
+              "plant_id": 1990,
+              "status": "controversa",
+              "source_id": 5133
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 1870,
+              "source_id": 2706,
+              "locator": "Judges9:14–15 atad H329"
+            },
+            {
+              "relation_id": 1871,
+              "source_id": 2042,
+              "locator": "Tristram1867 p424"
+            },
+            {
+              "relation_id": 3390,
+              "source_id": 4246,
+              "locator": "Kew POWO Ziziphus lotus"
+            },
+            {
+              "relation_id": 3391,
+              "source_id": 4250,
+              "locator": "Zohary1982 pp154–155"
+            },
+            {
+              "relation_id": 3392,
+              "source_id": 4252,
+              "locator": "BDB H329"
+            },
+            {
+              "relation_id": 3393,
+              "source_id": 4249,
+              "locator": "Post1896 p201"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S02-R2",
+      "assertion_id": "T11-03-S02",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "gloria",
+      "ref": "Ez 31:3–10",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Solo v8, protagonista distinto dal platano; splendore regale già contestualizzato.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 2353,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 2353,
+          "status": "publish",
+          "title": "Ezechiele 31:8 — Gli ʿarmôn: platani o castagni nel giardino di Dio?",
+          "symbolism": "Grandezza, splendore ed elevazione messi in contrasto con una figura regale o imperiale; paragone letterario, non inventario forestale geolocalizzato.",
+          "passage_terms": [
+            {
+              "id": 266,
+              "term_id": 2351
+            }
+          ],
+          "identifications": [
+            {
+              "id": 316,
+              "term_id": 2351,
+              "plant_id": 2336,
+              "status": "probabile",
+              "source_id": 1554
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 1397,
+              "source_id": 2340,
+              "locator": "BDB H6196 Ez31:8 plurale"
+            },
+            {
+              "relation_id": 1398,
+              "source_id": 1554,
+              "locator": "Zohary p129 Ezekiel31:8"
+            },
+            {
+              "relation_id": 1399,
+              "source_id": 135,
+              "locator": "Moldenke voce164"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S03-R1",
+      "assertion_id": "T11-03-S03",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "nobiltà",
+      "ref": "Ct 5:15",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "L",
+      "note": "Ct 5:15 senza scheda autonoma.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-03-S04-R1",
+      "assertion_id": "T11-03-S04",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "manifestazione della potenza di Dio",
+      "ref": "Sal 29:5",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Potenza della voce divina esplicita nel corpo.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 296,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 296,
+          "status": "publish",
+          "title": "Salmo 29:5 — La voce del Signore spezza i cedri",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 42,
+              "term_id": 269
+            }
+          ],
+          "identifications": [
+            {
+              "id": 46,
+              "term_id": 269,
+              "plant_id": 266,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 101,
+              "source_id": 135,
+              "locator": ""
+            },
+            {
+              "relation_id": 102,
+              "source_id": 217,
+              "locator": "Giovanni Diodati, testo del 1649, libro capitolo e versetto nel titolo della scheda"
+            },
+            {
+              "relation_id": 5779,
+              "source_id": 775,
+              "locator": "Tabella11, Cedrus: Potenza divina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S04-R2",
+      "assertion_id": "T11-03-S04",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "manifestazione della potenza di Dio",
+      "ref": "Is 41:19",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Restaurazione divina nel deserto, scheda centrata sul mirto; non trasferire identificazioni.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 531,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 531,
+          "status": "publish",
+          "title": "Isaia 41:19 — Il mirto nel deserto e la promessa di rinascita",
+          "symbolism": "Restaurazione, ritorno della vita e generosità divina.",
+          "passage_terms": [
+            {
+              "id": 83,
+              "term_id": 528
+            },
+            {
+              "id": 134,
+              "term_id": 854
+            },
+            {
+              "id": 201,
+              "term_id": 1556
+            },
+            {
+              "id": 212,
+              "term_id": 1726
+            },
+            {
+              "id": 346,
+              "term_id": 4097
+            },
+            {
+              "id": 359,
+              "term_id": 4373
+            }
+          ],
+          "identifications": [
+            {
+              "id": 95,
+              "term_id": 528,
+              "plant_id": 525,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 144,
+              "term_id": 854,
+              "plant_id": 849,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 145,
+              "term_id": 854,
+              "plant_id": 850,
+              "status": "controversa",
+              "source_id": 136
+            },
+            {
+              "id": 234,
+              "term_id": 1556,
+              "plant_id": 1551,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 246,
+              "term_id": null,
+              "plant_id": 1723,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 301,
+              "term_id": 1726,
+              "plant_id": 2260,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 305,
+              "term_id": 1726,
+              "plant_id": 2271,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 459,
+              "term_id": 4097,
+              "plant_id": 4094,
+              "status": "controversa",
+              "source_id": 4100
+            },
+            {
+              "id": 484,
+              "term_id": 4373,
+              "plant_id": 4381,
+              "status": "controversa",
+              "source_id": 4388
+            },
+            {
+              "id": 487,
+              "term_id": 4373,
+              "plant_id": 4409,
+              "status": "controversa",
+              "source_id": 4384
+            },
+            {
+              "id": 679,
+              "term_id": 4097,
+              "plant_id": 3984,
+              "status": "controversa",
+              "source_id": 4104
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 258,
+              "source_id": 135,
+              "locator": "Moldenke 1952, p.144, Isaia 41:19"
+            },
+            {
+              "relation_id": 259,
+              "source_id": 136,
+              "locator": "Duke 2008, p.279, Isaia 41:19"
+            },
+            {
+              "relation_id": 269,
+              "source_id": 217,
+              "locator": "https://biblia.com/bible/it-diodati1649/isaiah/41/19"
+            },
+            {
+              "relation_id": 480,
+              "source_id": 136,
+              "locator": "Voce e pagine verificate su PDF originale o fonte tassonomica"
+            },
+            {
+              "relation_id": 1307,
+              "source_id": 1554,
+              "locator": ""
+            },
+            {
+              "relation_id": 3181,
+              "source_id": 4100,
+              "locator": "Zohary 1982 p112"
+            },
+            {
+              "relation_id": 3182,
+              "source_id": 4101,
+              "locator": "Tristram1867 p386"
+            },
+            {
+              "relation_id": 3183,
+              "source_id": 4102,
+              "locator": "Moldenke1952 pp174–175"
+            },
+            {
+              "relation_id": 3184,
+              "source_id": 4104,
+              "locator": "BDB H8410"
+            },
+            {
+              "relation_id": 3513,
+              "source_id": 4384,
+              "locator": "Moldenke 1952, pp. 24–25"
+            },
+            {
+              "relation_id": 3514,
+              "source_id": 4388,
+              "locator": "Duke 2008, p. 6"
+            },
+            {
+              "relation_id": 3515,
+              "source_id": 4386,
+              "locator": "Balfour 1857, p. 31"
+            },
+            {
+              "relation_id": 3524,
+              "source_id": 4387,
+              "locator": "Zohary1982 p116"
+            },
+            {
+              "relation_id": 4520,
+              "source_id": 775,
+              "locator": "tab.11 p.188"
+            },
+            {
+              "relation_id": 5813,
+              "source_id": 1554,
+              "locator": "Zohary1982, berosh e conifere bibliche"
+            },
+            {
+              "relation_id": 5814,
+              "source_id": 4337,
+              "locator": "BDBH1265, Isaia41:19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S05-R1",
+      "assertion_id": "T11-03-S05",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–13",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "V13 documenta similitudine sapienziale e #775.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 7755,
+          "status": "publish",
+          "title": "Siracide 24:13 — Il cedro del Libano e il cipresso dell’Ermon",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 447,
+              "term_id": 7781
+            }
+          ],
+          "identifications": [
+            {
+              "id": 674,
+              "term_id": null,
+              "plant_id": 266,
+              "status": "probabile",
+              "source_id": 7753
+            },
+            {
+              "id": 675,
+              "term_id": 7781,
+              "plant_id": 1551,
+              "status": "controversa",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 5780,
+              "source_id": 775,
+              "locator": "Tabella11; Sapienza,Siracide24:1–13"
+            },
+            {
+              "relation_id": 5781,
+              "source_id": 7753,
+              "locator": "An analysis, esempio2:Sirach24:13"
+            },
+            {
+              "relation_id": 5815,
+              "source_id": 135,
+              "locator": "Moldenke1952, Siracide24:13 e50:10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S06-R1",
+      "assertion_id": "T11-03-S06",
+      "label": "Cedro del Libano",
+      "taxon_source": "Cedrus libani A. Richard",
+      "symbolism_source": "figura del giusto",
+      "ref": "Sal 92:13",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Numerazione 92:12 Diodati/92:13; figura del giusto.",
+      "plant_candidates": [
+        266
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": [
+        {
+          "id": 274,
+          "status": "publish",
+          "title": "Salmo 92:12 — Il giusto cresce come il cedro del Libano",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 37,
+              "term_id": 269
+            },
+            {
+              "id": 52,
+              "term_id": 310
+            }
+          ],
+          "identifications": [
+            {
+              "id": 41,
+              "term_id": 269,
+              "plant_id": 266,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 57,
+              "term_id": 310,
+              "plant_id": 308,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 91,
+              "source_id": 135,
+              "locator": "Moldenke, Plants of the Bible, voce 55 pp.66–70"
+            },
+            {
+              "relation_id": 92,
+              "source_id": 217,
+              "locator": "Bibbia Diodati storica 1649, versetto nel titolo"
+            },
+            {
+              "relation_id": 5778,
+              "source_id": 775,
+              "locator": "Tabella11, Cedrus: Uomo giusto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-04-S01-R1",
+      "assertion_id": "T11-04-S01",
+      "label": "Cipolla",
+      "taxon_source": "Allium cepa L.",
+      "symbolism_source": "memoria di condizioni di vita favorevoli",
+      "ref": "Nm 11:5",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Memoria alimentare contestualizzata.",
+      "plant_candidates": [
+        627
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 626,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 626,
+          "status": "publish",
+          "title": "Numeri 11:5–6 — Cipolle, aglio e porri nella memoria dell&#8217;Egitto",
+          "symbolism": "Memoria dei cibi egiziani e desiderio nel deserto.",
+          "passage_terms": [
+            {
+              "id": 106,
+              "term_id": 630
+            },
+            {
+              "id": 107,
+              "term_id": 631
+            },
+            {
+              "id": 161,
+              "term_id": 1260
+            },
+            {
+              "id": 190,
+              "term_id": 1460
+            },
+            {
+              "id": 365,
+              "term_id": 4645
+            }
+          ],
+          "identifications": [
+            {
+              "id": 113,
+              "term_id": 630,
+              "plant_id": 627,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 114,
+              "term_id": 631,
+              "plant_id": 628,
+              "status": "probabile",
+              "source_id": 135
+            },
+            {
+              "id": 191,
+              "term_id": 1260,
+              "plant_id": 1257,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 220,
+              "term_id": 1460,
+              "plant_id": 1456,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 222,
+              "term_id": 1260,
+              "plant_id": 1469,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 223,
+              "term_id": 1460,
+              "plant_id": 1477,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 494,
+              "term_id": 4645,
+              "plant_id": 4632,
+              "status": "controversa",
+              "source_id": 4028
+            },
+            {
+              "id": 495,
+              "term_id": 4645,
+              "plant_id": 3949,
+              "status": "controversa",
+              "source_id": 4028
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 344,
+              "source_id": 135,
+              "locator": "Moldenke pp32-34, Numbers 11:5"
+            },
+            {
+              "relation_id": 345,
+              "source_id": 136,
+              "locator": "Duke Onion p16, Leek p21, Garlic p23"
+            },
+            {
+              "relation_id": 346,
+              "source_id": 217,
+              "locator": "Diodati 1649 Numeri 11:5"
+            },
+            {
+              "relation_id": 353,
+              "source_id": 635,
+              "locator": "BDB H1211/H7762"
+            },
+            {
+              "relation_id": 742,
+              "source_id": 1262,
+              "locator": "Numeri 11:5, testo ebraico H20 e LXX"
+            },
+            {
+              "relation_id": 878,
+              "source_id": 1473,
+              "locator": "Numeri11:5 H20 ʾăvaṭṭiḥîm e H7180 qiššuʾîm"
+            },
+            {
+              "relation_id": 885,
+              "source_id": 1481,
+              "locator": "BDB H7180, Numeri 11:5; Janick et al 2007"
+            },
+            {
+              "relation_id": 3660,
+              "source_id": 4611,
+              "locator": "Moldenke 1952 p32"
+            },
+            {
+              "relation_id": 3682,
+              "source_id": 4028,
+              "locator": "Moldenke1952 p34"
+            },
+            {
+              "relation_id": 3683,
+              "source_id": 4638,
+              "locator": "BDB H2682"
+            },
+            {
+              "relation_id": 3684,
+              "source_id": 4639,
+              "locator": "UBS Flora Leek 3.2.3"
+            },
+            {
+              "relation_id": 4547,
+              "source_id": 775,
+              "locator": "p.49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-05-S01-R1",
+      "assertion_id": "T11-05-S01",
+      "label": "Cipresso",
+      "taxon_source": "Cupressus sempervirens L.",
+      "symbolism_source": "esultanza",
+      "ref": "Is 55:12–13",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "V13, rinnovamento e variante conifera; gioia di v12 non direttamente sviluppata.",
+      "plant_candidates": [
+        1551
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 532,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 532,
+          "status": "publish",
+          "title": "Isaia 55:13 — Il mirto sostituisce l&#8217;ortica: significato e botanica",
+          "symbolism": "Sostituzione del negativo con il positivo, rinnovamento e segno durevole.",
+          "passage_terms": [
+            {
+              "id": 84,
+              "term_id": 528
+            },
+            {
+              "id": 430,
+              "term_id": 6711
+            }
+          ],
+          "identifications": [
+            {
+              "id": 96,
+              "term_id": 528,
+              "plant_id": 525,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 655,
+              "term_id": 6711,
+              "plant_id": 3996,
+              "status": "controversa",
+              "source_id": 775
+            },
+            {
+              "id": 656,
+              "term_id": 6711,
+              "plant_id": 4000,
+              "status": "controversa",
+              "source_id": 775
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 260,
+              "source_id": 135,
+              "locator": ""
+            },
+            {
+              "relation_id": 261,
+              "source_id": 136,
+              "locator": ""
+            },
+            {
+              "relation_id": 270,
+              "source_id": 217,
+              "locator": "https://biblia.com/bible/it-diodati1649/isaiah/55/13"
+            },
+            {
+              "relation_id": 280,
+              "source_id": 135,
+              "locator": ""
+            },
+            {
+              "relation_id": 281,
+              "source_id": 136,
+              "locator": ""
+            },
+            {
+              "relation_id": 290,
+              "source_id": 217,
+              "locator": ""
+            },
+            {
+              "relation_id": 4521,
+              "source_id": 775,
+              "locator": "p.44"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-05-S02-R1",
+      "assertion_id": "T11-05-S02",
+      "label": "Cipresso",
+      "taxon_source": "Cupressus sempervirens L.",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–13",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Similitudine sapienziale, lemma greco distinto.",
+      "plant_candidates": [
+        1551
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 7755,
+          "status": "publish",
+          "title": "Siracide 24:13 — Il cedro del Libano e il cipresso dell’Ermon",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 447,
+              "term_id": 7781
+            }
+          ],
+          "identifications": [
+            {
+              "id": 674,
+              "term_id": null,
+              "plant_id": 266,
+              "status": "probabile",
+              "source_id": 7753
+            },
+            {
+              "id": 675,
+              "term_id": 7781,
+              "plant_id": 1551,
+              "status": "controversa",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 5780,
+              "source_id": 775,
+              "locator": "Tabella11; Sapienza,Siracide24:1–13"
+            },
+            {
+              "relation_id": 5781,
+              "source_id": 7753,
+              "locator": "An analysis, esempio2:Sirach24:13"
+            },
+            {
+              "relation_id": 5815,
+              "source_id": 135,
+              "locator": "Moldenke1952, Siracide24:13 e50:10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-06-S01-R1",
+      "assertion_id": "T11-06-S01",
+      "label": "Fico",
+      "taxon_source": "Ficus carica L.",
+      "symbolism_source": "prosperità terrena",
+      "ref": "1Mac 14:12",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "L",
+      "note": "1Mac 14:12 richiamato nella monografia #152 con prosperità, non scheda autonoma.",
+      "plant_candidates": [
+        152
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-06-S02-R1",
+      "assertion_id": "T11-06-S02",
+      "label": "Fico",
+      "taxon_source": "Ficus carica L.",
+      "symbolism_source": "gloria",
+      "ref": "Gdc 9:10–11",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Favola politica e dolcezza; gloria richiede verifica.",
+      "plant_candidates": [
+        152
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 191,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 191,
+          "status": "publish",
+          "title": "Giudici 9:8–13 — Olivo, fico e vite nella favola degli alberi",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 5,
+              "term_id": 140
+            },
+            {
+              "id": 6,
+              "term_id": 155
+            },
+            {
+              "id": 7,
+              "term_id": 190
+            }
+          ],
+          "identifications": [
+            {
+              "id": 6,
+              "term_id": 140,
+              "plant_id": 129,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 7,
+              "term_id": 155,
+              "plant_id": 152,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 8,
+              "term_id": 190,
+              "plant_id": 143,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 28,
+              "source_id": 177,
+              "locator": "Giudici 9:8–13, testo Diodati 1821 e trascrizione del capitolo 9"
+            },
+            {
+              "relation_id": 35,
+              "source_id": 135,
+              "locator": "Moldenke (1952), voci 150 Olea p.157; 104 Ficus p.103; 226 Vitis p.240"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-06-S02-R2",
+      "assertion_id": "T11-06-S02",
+      "label": "Fico",
+      "taxon_source": "Ficus carica L.",
+      "symbolism_source": "gloria",
+      "ref": "Is 28:4",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "L",
+      "note": "Is 28:4 citato in #152 come fico precoce, non scheda autonoma.",
+      "plant_candidates": [
+        152
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-07-S01-R1",
+      "assertion_id": "T11-07-S01",
+      "label": "Gàlbano",
+      "taxon_source": "Ferula galbaniflua Boiss. et Buhse",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–15",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Aromi della Sapienza; galbano trattato in #1756 e lemma #1758, prodotto non specie.",
+      "plant_candidates": [
+        1756
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 1144,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 2051,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 1144,
+          "status": "publish",
+          "title": "Siracide 24:15 — Cannella, aspálathos e profumi della Sapienza",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 155,
+              "term_id": 1146
+            },
+            {
+              "id": 215,
+              "term_id": 1758
+            },
+            {
+              "id": 364,
+              "term_id": 4595
+            }
+          ],
+          "identifications": [
+            {
+              "id": 182,
+              "term_id": 1146,
+              "plant_id": 1133,
+              "status": "controversa",
+              "source_id": 1140
+            },
+            {
+              "id": 249,
+              "term_id": 1758,
+              "plant_id": 1756,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 493,
+              "term_id": 4595,
+              "plant_id": 4568,
+              "status": "controversa",
+              "source_id": 4573
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 658,
+              "source_id": 1140,
+              "locator": "Sirach CEI Greek Vulgate"
+            },
+            {
+              "relation_id": 667,
+              "source_id": 135,
+              "locator": "Moldenke voce cannella"
+            },
+            {
+              "relation_id": 3615,
+              "source_id": 4573,
+              "locator": "Moldenke 1952, p.30; Siracide 24:15"
+            },
+            {
+              "relation_id": 3616,
+              "source_id": 4572,
+              "locator": "Kew POWO, taxon 884590-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-08-S01-R1",
+      "assertion_id": "T11-08-S01",
+      "label": "Giglio",
+      "taxon_source": "Lilium candidum L.",
+      "symbolism_source": "innocenza e purezza",
+      "ref": "Dn 13:2–3",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "R",
+      "note": "Dn 13:2–3: antroponimo, non attestazione del taxon; #605 riguarda vv54–59.",
+      "plant_candidates": [
+        1966
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-08-S01-R2",
+      "assertion_id": "T11-08-S01",
+      "label": "Giglio",
+      "taxon_source": "Lilium candidum L.",
+      "symbolism_source": "innocenza e purezza",
+      "ref": "Ct 6:2",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Giardino amoroso, identificazione controversa; purezza/innocenza da valutare.",
+      "plant_candidates": [
+        1966
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 1858,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 1858,
+          "status": "publish",
+          "title": "Cantico 6:2–3 — Il giardino e la raccolta dei gigli",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 227,
+              "term_id": 1859
+            }
+          ],
+          "identifications": [
+            {
+              "id": 260,
+              "term_id": null,
+              "plant_id": 1855,
+              "status": "controversa",
+              "source_id": 136
+            },
+            {
+              "id": 645,
+              "term_id": 1859,
+              "plant_id": 1966,
+              "status": "controversa",
+              "source_id": 5154
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 1027,
+              "source_id": 135,
+              "locator": "Cantico 6:2–4 fiore del giardino"
+            },
+            {
+              "relation_id": 4902,
+              "source_id": 775,
+              "locator": "Giglio bianco, p.77"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-09-S01-R1",
+      "assertion_id": "T11-09-S01",
+      "label": "Incenso",
+      "taxon_source": "Boswellia sacra Flueck",
+      "symbolism_source": "divinità",
+      "ref": "Mt 2:11",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Dono e prodotto presenti, interpretazione divinità non documentata nel corpo letto.",
+      "plant_candidates": [
+        760
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 773,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 773,
+          "status": "publish",
+          "title": "Matteo 2:11 — I Magi offrono oro, incenso e mirra",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 124,
+              "term_id": 766
+            },
+            {
+              "id": 173,
+              "term_id": 1333
+            }
+          ],
+          "identifications": [
+            {
+              "id": 134,
+              "term_id": 766,
+              "plant_id": 760,
+              "status": "controversa",
+              "source_id": 136
+            },
+            {
+              "id": 210,
+              "term_id": 1333,
+              "plant_id": 1326,
+              "status": "controversa",
+              "source_id": 136
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 440,
+              "source_id": 136,
+              "locator": "Riferimento bibliografico specifico verificato"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-09-S02-R1",
+      "assertion_id": "T11-09-S02",
+      "label": "Incenso",
+      "taxon_source": "Boswellia sacra Flueck",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–15",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Aromi sapienziali; verificare incenso nel greco e nel contesto, senza taxon esclusivo.",
+      "plant_candidates": [
+        760
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 1144,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 2051,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 1144,
+          "status": "publish",
+          "title": "Siracide 24:15 — Cannella, aspálathos e profumi della Sapienza",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 155,
+              "term_id": 1146
+            },
+            {
+              "id": 215,
+              "term_id": 1758
+            },
+            {
+              "id": 364,
+              "term_id": 4595
+            }
+          ],
+          "identifications": [
+            {
+              "id": 182,
+              "term_id": 1146,
+              "plant_id": 1133,
+              "status": "controversa",
+              "source_id": 1140
+            },
+            {
+              "id": 249,
+              "term_id": 1758,
+              "plant_id": 1756,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 493,
+              "term_id": 4595,
+              "plant_id": 4568,
+              "status": "controversa",
+              "source_id": 4573
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 658,
+              "source_id": 1140,
+              "locator": "Sirach CEI Greek Vulgate"
+            },
+            {
+              "relation_id": 667,
+              "source_id": 135,
+              "locator": "Moldenke voce cannella"
+            },
+            {
+              "relation_id": 3615,
+              "source_id": 4573,
+              "locator": "Moldenke 1952, p.30; Siracide 24:15"
+            },
+            {
+              "relation_id": 3616,
+              "source_id": 4572,
+              "locator": "Kew POWO, taxon 884590-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-10-S01-R1",
+      "assertion_id": "T11-10-S01",
+      "label": "Issòpo",
+      "taxon_source": "Majorana syriaca (L.) Rafin.",
+      "symbolism_source": "umiltà",
+      "ref": "1Re 5:13",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Numerazione alternativa; piccolo vegetale vs grande cedro, umiltà interpretativa.",
+      "plant_candidates": [
+        2140
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": [
+        {
+          "id": 271,
+          "status": "publish",
+          "title": "1 Re 4:33 — Dal cedro del Libano all&#8217;isopo del muro",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 34,
+              "term_id": 269
+            }
+          ],
+          "identifications": [
+            {
+              "id": 38,
+              "term_id": 269,
+              "plant_id": 266,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 85,
+              "source_id": 135,
+              "locator": "Moldenke, Plants of the Bible, voce 55 pp.66–70"
+            },
+            {
+              "relation_id": 86,
+              "source_id": 217,
+              "locator": "Bibbia Diodati storica 1649, versetto nel titolo"
+            },
+            {
+              "relation_id": 5776,
+              "source_id": 775,
+              "locator": "p.118 e tabella11 p.188; CEI2008 1Re5:13"
+            }
+          ]
+        },
+        {
+          "id": 2146,
+          "status": "publish",
+          "title": "1 Re 4:33 — L&#8217;ezov che cresce sul muro",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 372,
+              "term_id": 2142
+            }
+          ],
+          "identifications": [
+            {
+              "id": 281,
+              "term_id": 2142,
+              "plant_id": 2140,
+              "status": "controversa",
+              "source_id": 1554
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 4231,
+              "source_id": 5035,
+              "locator": "Tristram, Hyssop; 1 Re 4:33"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-11-S01-R1",
+      "assertion_id": "T11-11-S01",
+      "label": "Mirra",
+      "taxon_source": "Commiphora myrrha (Nees) Engl.",
+      "symbolism_source": "morte",
+      "ref": "Mt 2:11",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Dono menzionato; morte come ricezione da verificare; lemma #1333 distingue sepoltura.",
+      "plant_candidates": [
+        1326
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 773,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 773,
+          "status": "publish",
+          "title": "Matteo 2:11 — I Magi offrono oro, incenso e mirra",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 124,
+              "term_id": 766
+            },
+            {
+              "id": 173,
+              "term_id": 1333
+            }
+          ],
+          "identifications": [
+            {
+              "id": 134,
+              "term_id": 766,
+              "plant_id": 760,
+              "status": "controversa",
+              "source_id": 136
+            },
+            {
+              "id": 210,
+              "term_id": 1333,
+              "plant_id": 1326,
+              "status": "controversa",
+              "source_id": 136
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 440,
+              "source_id": 136,
+              "locator": "Riferimento bibliografico specifico verificato"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-11-S02-R1",
+      "assertion_id": "T11-11-S02",
+      "label": "Mirra",
+      "taxon_source": "Commiphora myrrha (Nees) Engl.",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–15",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Mirra fra le fragranze della Sapienza; non identificazione esclusiva.",
+      "plant_candidates": [
+        1326
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 1144,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 2051,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 1144,
+          "status": "publish",
+          "title": "Siracide 24:15 — Cannella, aspálathos e profumi della Sapienza",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 155,
+              "term_id": 1146
+            },
+            {
+              "id": 215,
+              "term_id": 1758
+            },
+            {
+              "id": 364,
+              "term_id": 4595
+            }
+          ],
+          "identifications": [
+            {
+              "id": 182,
+              "term_id": 1146,
+              "plant_id": 1133,
+              "status": "controversa",
+              "source_id": 1140
+            },
+            {
+              "id": 249,
+              "term_id": 1758,
+              "plant_id": 1756,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 493,
+              "term_id": 4595,
+              "plant_id": 4568,
+              "status": "controversa",
+              "source_id": 4573
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 658,
+              "source_id": 1140,
+              "locator": "Sirach CEI Greek Vulgate"
+            },
+            {
+              "relation_id": 667,
+              "source_id": 135,
+              "locator": "Moldenke voce cannella"
+            },
+            {
+              "relation_id": 3615,
+              "source_id": 4573,
+              "locator": "Moldenke 1952, p.30; Siracide 24:15"
+            },
+            {
+              "relation_id": 3616,
+              "source_id": 4572,
+              "locator": "Kew POWO, taxon 884590-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-12-S01-R1",
+      "assertion_id": "T11-12-S01",
+      "label": "Mirto",
+      "taxon_source": "Myrtus communis L.",
+      "symbolism_source": "generosità di Dio",
+      "ref": "Is 41:19",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Generosità divina esplicita, #775 tab11 p188.",
+      "plant_candidates": [
+        525
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 531,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 531,
+          "status": "publish",
+          "title": "Isaia 41:19 — Il mirto nel deserto e la promessa di rinascita",
+          "symbolism": "Restaurazione, ritorno della vita e generosità divina.",
+          "passage_terms": [
+            {
+              "id": 83,
+              "term_id": 528
+            },
+            {
+              "id": 134,
+              "term_id": 854
+            },
+            {
+              "id": 201,
+              "term_id": 1556
+            },
+            {
+              "id": 212,
+              "term_id": 1726
+            },
+            {
+              "id": 346,
+              "term_id": 4097
+            },
+            {
+              "id": 359,
+              "term_id": 4373
+            }
+          ],
+          "identifications": [
+            {
+              "id": 95,
+              "term_id": 528,
+              "plant_id": 525,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 144,
+              "term_id": 854,
+              "plant_id": 849,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 145,
+              "term_id": 854,
+              "plant_id": 850,
+              "status": "controversa",
+              "source_id": 136
+            },
+            {
+              "id": 234,
+              "term_id": 1556,
+              "plant_id": 1551,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 246,
+              "term_id": null,
+              "plant_id": 1723,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 301,
+              "term_id": 1726,
+              "plant_id": 2260,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 305,
+              "term_id": 1726,
+              "plant_id": 2271,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 459,
+              "term_id": 4097,
+              "plant_id": 4094,
+              "status": "controversa",
+              "source_id": 4100
+            },
+            {
+              "id": 484,
+              "term_id": 4373,
+              "plant_id": 4381,
+              "status": "controversa",
+              "source_id": 4388
+            },
+            {
+              "id": 487,
+              "term_id": 4373,
+              "plant_id": 4409,
+              "status": "controversa",
+              "source_id": 4384
+            },
+            {
+              "id": 679,
+              "term_id": 4097,
+              "plant_id": 3984,
+              "status": "controversa",
+              "source_id": 4104
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 258,
+              "source_id": 135,
+              "locator": "Moldenke 1952, p.144, Isaia 41:19"
+            },
+            {
+              "relation_id": 259,
+              "source_id": 136,
+              "locator": "Duke 2008, p.279, Isaia 41:19"
+            },
+            {
+              "relation_id": 269,
+              "source_id": 217,
+              "locator": "https://biblia.com/bible/it-diodati1649/isaiah/41/19"
+            },
+            {
+              "relation_id": 480,
+              "source_id": 136,
+              "locator": "Voce e pagine verificate su PDF originale o fonte tassonomica"
+            },
+            {
+              "relation_id": 1307,
+              "source_id": 1554,
+              "locator": ""
+            },
+            {
+              "relation_id": 3181,
+              "source_id": 4100,
+              "locator": "Zohary 1982 p112"
+            },
+            {
+              "relation_id": 3182,
+              "source_id": 4101,
+              "locator": "Tristram1867 p386"
+            },
+            {
+              "relation_id": 3183,
+              "source_id": 4102,
+              "locator": "Moldenke1952 pp174–175"
+            },
+            {
+              "relation_id": 3184,
+              "source_id": 4104,
+              "locator": "BDB H8410"
+            },
+            {
+              "relation_id": 3513,
+              "source_id": 4384,
+              "locator": "Moldenke 1952, pp. 24–25"
+            },
+            {
+              "relation_id": 3514,
+              "source_id": 4388,
+              "locator": "Duke 2008, p. 6"
+            },
+            {
+              "relation_id": 3515,
+              "source_id": 4386,
+              "locator": "Balfour 1857, p. 31"
+            },
+            {
+              "relation_id": 3524,
+              "source_id": 4387,
+              "locator": "Zohary1982 p116"
+            },
+            {
+              "relation_id": 4520,
+              "source_id": 775,
+              "locator": "tab.11 p.188"
+            },
+            {
+              "relation_id": 5813,
+              "source_id": 1554,
+              "locator": "Zohary1982, berosh e conifere bibliche"
+            },
+            {
+              "relation_id": 5814,
+              "source_id": 4337,
+              "locator": "BDBH1265, Isaia41:19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-12-S02-R1",
+      "assertion_id": "T11-12-S02",
+      "label": "Mirto",
+      "taxon_source": "Myrtus communis L.",
+      "symbolism_source": "esultanza",
+      "ref": "Is 55:12–13",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Sostituzione e rinnovamento; v12 non coperto.",
+      "plant_candidates": [
+        525
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 532,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 532,
+          "status": "publish",
+          "title": "Isaia 55:13 — Il mirto sostituisce l&#8217;ortica: significato e botanica",
+          "symbolism": "Sostituzione del negativo con il positivo, rinnovamento e segno durevole.",
+          "passage_terms": [
+            {
+              "id": 84,
+              "term_id": 528
+            },
+            {
+              "id": 430,
+              "term_id": 6711
+            }
+          ],
+          "identifications": [
+            {
+              "id": 96,
+              "term_id": 528,
+              "plant_id": 525,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 655,
+              "term_id": 6711,
+              "plant_id": 3996,
+              "status": "controversa",
+              "source_id": 775
+            },
+            {
+              "id": 656,
+              "term_id": 6711,
+              "plant_id": 4000,
+              "status": "controversa",
+              "source_id": 775
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 260,
+              "source_id": 135,
+              "locator": ""
+            },
+            {
+              "relation_id": 261,
+              "source_id": 136,
+              "locator": ""
+            },
+            {
+              "relation_id": 270,
+              "source_id": 217,
+              "locator": "https://biblia.com/bible/it-diodati1649/isaiah/55/13"
+            },
+            {
+              "relation_id": 280,
+              "source_id": 135,
+              "locator": ""
+            },
+            {
+              "relation_id": 281,
+              "source_id": 136,
+              "locator": ""
+            },
+            {
+              "relation_id": 290,
+              "source_id": 217,
+              "locator": ""
+            },
+            {
+              "relation_id": 4521,
+              "source_id": 775,
+              "locator": "p.44"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-12-S03-R1",
+      "assertion_id": "T11-12-S03",
+      "label": "Mirto",
+      "taxon_source": "Myrtus communis L.",
+      "symbolism_source": "potenza di Dio",
+      "ref": "Is 41:19",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Intervento divino presente; potenza e generosità non necessariamente due asserzioni indipendenti.",
+      "plant_candidates": [
+        525
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 531,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 531,
+          "status": "publish",
+          "title": "Isaia 41:19 — Il mirto nel deserto e la promessa di rinascita",
+          "symbolism": "Restaurazione, ritorno della vita e generosità divina.",
+          "passage_terms": [
+            {
+              "id": 83,
+              "term_id": 528
+            },
+            {
+              "id": 134,
+              "term_id": 854
+            },
+            {
+              "id": 201,
+              "term_id": 1556
+            },
+            {
+              "id": 212,
+              "term_id": 1726
+            },
+            {
+              "id": 346,
+              "term_id": 4097
+            },
+            {
+              "id": 359,
+              "term_id": 4373
+            }
+          ],
+          "identifications": [
+            {
+              "id": 95,
+              "term_id": 528,
+              "plant_id": 525,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 144,
+              "term_id": 854,
+              "plant_id": 849,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 145,
+              "term_id": 854,
+              "plant_id": 850,
+              "status": "controversa",
+              "source_id": 136
+            },
+            {
+              "id": 234,
+              "term_id": 1556,
+              "plant_id": 1551,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 246,
+              "term_id": null,
+              "plant_id": 1723,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 301,
+              "term_id": 1726,
+              "plant_id": 2260,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 305,
+              "term_id": 1726,
+              "plant_id": 2271,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 459,
+              "term_id": 4097,
+              "plant_id": 4094,
+              "status": "controversa",
+              "source_id": 4100
+            },
+            {
+              "id": 484,
+              "term_id": 4373,
+              "plant_id": 4381,
+              "status": "controversa",
+              "source_id": 4388
+            },
+            {
+              "id": 487,
+              "term_id": 4373,
+              "plant_id": 4409,
+              "status": "controversa",
+              "source_id": 4384
+            },
+            {
+              "id": 679,
+              "term_id": 4097,
+              "plant_id": 3984,
+              "status": "controversa",
+              "source_id": 4104
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 258,
+              "source_id": 135,
+              "locator": "Moldenke 1952, p.144, Isaia 41:19"
+            },
+            {
+              "relation_id": 259,
+              "source_id": 136,
+              "locator": "Duke 2008, p.279, Isaia 41:19"
+            },
+            {
+              "relation_id": 269,
+              "source_id": 217,
+              "locator": "https://biblia.com/bible/it-diodati1649/isaiah/41/19"
+            },
+            {
+              "relation_id": 480,
+              "source_id": 136,
+              "locator": "Voce e pagine verificate su PDF originale o fonte tassonomica"
+            },
+            {
+              "relation_id": 1307,
+              "source_id": 1554,
+              "locator": ""
+            },
+            {
+              "relation_id": 3181,
+              "source_id": 4100,
+              "locator": "Zohary 1982 p112"
+            },
+            {
+              "relation_id": 3182,
+              "source_id": 4101,
+              "locator": "Tristram1867 p386"
+            },
+            {
+              "relation_id": 3183,
+              "source_id": 4102,
+              "locator": "Moldenke1952 pp174–175"
+            },
+            {
+              "relation_id": 3184,
+              "source_id": 4104,
+              "locator": "BDB H8410"
+            },
+            {
+              "relation_id": 3513,
+              "source_id": 4384,
+              "locator": "Moldenke 1952, pp. 24–25"
+            },
+            {
+              "relation_id": 3514,
+              "source_id": 4388,
+              "locator": "Duke 2008, p. 6"
+            },
+            {
+              "relation_id": 3515,
+              "source_id": 4386,
+              "locator": "Balfour 1857, p. 31"
+            },
+            {
+              "relation_id": 3524,
+              "source_id": 4387,
+              "locator": "Zohary1982 p116"
+            },
+            {
+              "relation_id": 4520,
+              "source_id": 775,
+              "locator": "tab.11 p.188"
+            },
+            {
+              "relation_id": 5813,
+              "source_id": 1554,
+              "locator": "Zohary1982, berosh e conifere bibliche"
+            },
+            {
+              "relation_id": 5814,
+              "source_id": 4337,
+              "locator": "BDBH1265, Isaia41:19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-13-S01-R1",
+      "assertion_id": "T11-13-S01",
+      "label": "Narciso",
+      "taxon_source": "Narcissus tazetta L. subsp. tazetta",
+      "symbolism_source": "esultanza",
+      "ref": "Is 35:1–2",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Fioritura e gioia del deserto, narciso solo candidato; v2 non coperto.",
+      "plant_candidates": [
+        2016
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 2192,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 2192,
+          "status": "publish",
+          "title": "Isaia 35:1 — Ḥăḇaṣṣeleṯ, fioritura del deserto e interpretazioni botaniche",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 249,
+              "term_id": 2193
+            }
+          ],
+          "identifications": [
+            {
+              "id": 288,
+              "term_id": null,
+              "plant_id": 2187,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 519,
+              "term_id": 2193,
+              "plant_id": 2016,
+              "status": "controversa",
+              "source_id": 5083
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 1228,
+              "source_id": 136,
+              "locator": ""
+            },
+            {
+              "relation_id": 1229,
+              "source_id": 1554,
+              "locator": ""
+            },
+            {
+              "relation_id": 4954,
+              "source_id": 775,
+              "locator": "p.79, tabella simbolica p.188"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S01-R1",
+      "assertion_id": "T11-14-S01",
+      "label": "Olivo",
+      "taxon_source": "Olea europaea L.",
+      "symbolism_source": "bellezza e grazia",
+      "ref": "Os 14:7",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Bellezza dell'olivo nel paragone.",
+      "plant_candidates": [
+        129
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 5990,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 5990,
+          "status": "publish",
+          "title": "Osea 14:6–7 — La bellezza dell&#8217;olivo",
+          "symbolism": "",
+          "passage_terms": [],
+          "identifications": [
+            {
+              "id": 578,
+              "term_id": null,
+              "plant_id": 129,
+              "status": "probabile",
+              "source_id": 5950
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 4475,
+              "source_id": 5950,
+              "locator": "pp. 373–374"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S01-R2",
+      "assertion_id": "T11-14-S01",
+      "label": "Olivo",
+      "taxon_source": "Olea europaea L.",
+      "symbolism_source": "bellezza e grazia",
+      "ref": "Is 41:19",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Olivo nell'elenco; bellezza/grazia non spiegata autonomamente.",
+      "plant_candidates": [
+        129
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 531,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 531,
+          "status": "publish",
+          "title": "Isaia 41:19 — Il mirto nel deserto e la promessa di rinascita",
+          "symbolism": "Restaurazione, ritorno della vita e generosità divina.",
+          "passage_terms": [
+            {
+              "id": 83,
+              "term_id": 528
+            },
+            {
+              "id": 134,
+              "term_id": 854
+            },
+            {
+              "id": 201,
+              "term_id": 1556
+            },
+            {
+              "id": 212,
+              "term_id": 1726
+            },
+            {
+              "id": 346,
+              "term_id": 4097
+            },
+            {
+              "id": 359,
+              "term_id": 4373
+            }
+          ],
+          "identifications": [
+            {
+              "id": 95,
+              "term_id": 528,
+              "plant_id": 525,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 144,
+              "term_id": 854,
+              "plant_id": 849,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 145,
+              "term_id": 854,
+              "plant_id": 850,
+              "status": "controversa",
+              "source_id": 136
+            },
+            {
+              "id": 234,
+              "term_id": 1556,
+              "plant_id": 1551,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 246,
+              "term_id": null,
+              "plant_id": 1723,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 301,
+              "term_id": 1726,
+              "plant_id": 2260,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 305,
+              "term_id": 1726,
+              "plant_id": 2271,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 459,
+              "term_id": 4097,
+              "plant_id": 4094,
+              "status": "controversa",
+              "source_id": 4100
+            },
+            {
+              "id": 484,
+              "term_id": 4373,
+              "plant_id": 4381,
+              "status": "controversa",
+              "source_id": 4388
+            },
+            {
+              "id": 487,
+              "term_id": 4373,
+              "plant_id": 4409,
+              "status": "controversa",
+              "source_id": 4384
+            },
+            {
+              "id": 679,
+              "term_id": 4097,
+              "plant_id": 3984,
+              "status": "controversa",
+              "source_id": 4104
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 258,
+              "source_id": 135,
+              "locator": "Moldenke 1952, p.144, Isaia 41:19"
+            },
+            {
+              "relation_id": 259,
+              "source_id": 136,
+              "locator": "Duke 2008, p.279, Isaia 41:19"
+            },
+            {
+              "relation_id": 269,
+              "source_id": 217,
+              "locator": "https://biblia.com/bible/it-diodati1649/isaiah/41/19"
+            },
+            {
+              "relation_id": 480,
+              "source_id": 136,
+              "locator": "Voce e pagine verificate su PDF originale o fonte tassonomica"
+            },
+            {
+              "relation_id": 1307,
+              "source_id": 1554,
+              "locator": ""
+            },
+            {
+              "relation_id": 3181,
+              "source_id": 4100,
+              "locator": "Zohary 1982 p112"
+            },
+            {
+              "relation_id": 3182,
+              "source_id": 4101,
+              "locator": "Tristram1867 p386"
+            },
+            {
+              "relation_id": 3183,
+              "source_id": 4102,
+              "locator": "Moldenke1952 pp174–175"
+            },
+            {
+              "relation_id": 3184,
+              "source_id": 4104,
+              "locator": "BDB H8410"
+            },
+            {
+              "relation_id": 3513,
+              "source_id": 4384,
+              "locator": "Moldenke 1952, pp. 24–25"
+            },
+            {
+              "relation_id": 3514,
+              "source_id": 4388,
+              "locator": "Duke 2008, p. 6"
+            },
+            {
+              "relation_id": 3515,
+              "source_id": 4386,
+              "locator": "Balfour 1857, p. 31"
+            },
+            {
+              "relation_id": 3524,
+              "source_id": 4387,
+              "locator": "Zohary1982 p116"
+            },
+            {
+              "relation_id": 4520,
+              "source_id": 775,
+              "locator": "tab.11 p.188"
+            },
+            {
+              "relation_id": 5813,
+              "source_id": 1554,
+              "locator": "Zohary1982, berosh e conifere bibliche"
+            },
+            {
+              "relation_id": 5814,
+              "source_id": 4337,
+              "locator": "BDBH1265, Isaia41:19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S02-R1",
+      "assertion_id": "T11-14-S02",
+      "label": "Olivo",
+      "taxon_source": "Olea europaea L.",
+      "symbolism_source": "fedeltà di Dio",
+      "ref": "Sir 24:19",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "R",
+      "note": "Sir 24:19 non trovato; verificare riferimento e attribuzione all'olivo.",
+      "plant_candidates": [
+        129
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-14-S02-R2",
+      "assertion_id": "T11-14-S02",
+      "label": "Olivo",
+      "taxon_source": "Olea europaea L.",
+      "symbolism_source": "fedeltà di Dio",
+      "ref": "Sal 52:10",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "52:8/52:10: fiducia nella benevolenza divina.",
+      "plant_candidates": [
+        129
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": [
+        {
+          "id": 5992,
+          "status": "publish",
+          "title": "Salmo 52:8 — L&#8217;olivo verde nella casa di Dio",
+          "symbolism": "",
+          "passage_terms": [],
+          "identifications": [
+            {
+              "id": 579,
+              "term_id": null,
+              "plant_id": 129,
+              "status": "probabile",
+              "source_id": 5950
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 4476,
+              "source_id": 5950,
+              "locator": "p. 373"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S03-R1",
+      "assertion_id": "T11-14-S03",
+      "label": "Olivo",
+      "taxon_source": "Olea europaea L.",
+      "symbolism_source": "gloria",
+      "ref": "Gdc 9:8–9",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Olio, onore e rifiuto del potere; gloria da precisare.",
+      "plant_candidates": [
+        129
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 191,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 191,
+          "status": "publish",
+          "title": "Giudici 9:8–13 — Olivo, fico e vite nella favola degli alberi",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 5,
+              "term_id": 140
+            },
+            {
+              "id": 6,
+              "term_id": 155
+            },
+            {
+              "id": 7,
+              "term_id": 190
+            }
+          ],
+          "identifications": [
+            {
+              "id": 6,
+              "term_id": 140,
+              "plant_id": 129,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 7,
+              "term_id": 155,
+              "plant_id": 152,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 8,
+              "term_id": 190,
+              "plant_id": 143,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 28,
+              "source_id": 177,
+              "locator": "Giudici 9:8–13, testo Diodati 1821 e trascrizione del capitolo 9"
+            },
+            {
+              "relation_id": 35,
+              "source_id": 135,
+              "locator": "Moldenke (1952), voci 150 Olea p.157; 104 Ficus p.103; 226 Vitis p.240"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S04-R1",
+      "assertion_id": "T11-14-S04",
+      "label": "Olivo",
+      "taxon_source": "Olea europaea L.",
+      "symbolism_source": "maestà",
+      "ref": "Ger 11:16",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Bellezza e prosperità, giudizio; maestà da contestualizzare.",
+      "plant_candidates": [
+        129
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 5994,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 5994,
+          "status": "publish",
+          "title": "Geremia 11:16 — L&#8217;olivo verde e il giudizio",
+          "symbolism": "",
+          "passage_terms": [],
+          "identifications": [
+            {
+              "id": 580,
+              "term_id": null,
+              "plant_id": 129,
+              "status": "probabile",
+              "source_id": 5950
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 4477,
+              "source_id": 5950,
+              "locator": "p. 373"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S05-R1",
+      "assertion_id": "T11-14-S05",
+      "label": "Olivo",
+      "taxon_source": "Olea europaea L.",
+      "symbolism_source": "pace e riconciliazione",
+      "ref": "Gen 8:11",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Pace e riconciliazione già documentate come ricezione posteriore.",
+      "plant_candidates": [
+        129
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 139,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 139,
+          "status": "publish",
+          "title": "Genesi 8:11 — La colomba e la foglia d&#8217;olivo: testo e significato",
+          "symbolism": "Nella ricezione culturale successiva, il ramo d'olivo è diventato un simbolo di pace e riconciliazione; distinguere la simbologia posteriore dal contenuto letterale del versetto.",
+          "passage_terms": [
+            {
+              "id": 1,
+              "term_id": 140
+            }
+          ],
+          "identifications": [
+            {
+              "id": 1,
+              "term_id": 140,
+              "plant_id": 129,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 3,
+              "source_id": 135,
+              "locator": ""
+            },
+            {
+              "relation_id": 21,
+              "source_id": 177,
+              "locator": "Diodati, revisione 1821 — Genesi 8:11"
+            },
+            {
+              "relation_id": 4375,
+              "source_id": 775,
+              "locator": "Voce Olivo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S06-R1",
+      "assertion_id": "T11-14-S06",
+      "label": "Olivo",
+      "taxon_source": "Olea europaea L.",
+      "symbolism_source": "potenza di Dio",
+      "ref": "Is 41:19",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "Olivo nell'elenco di restaurazione; scheda centrata sul mirto.",
+      "plant_candidates": [
+        129
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 531,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 531,
+          "status": "publish",
+          "title": "Isaia 41:19 — Il mirto nel deserto e la promessa di rinascita",
+          "symbolism": "Restaurazione, ritorno della vita e generosità divina.",
+          "passage_terms": [
+            {
+              "id": 83,
+              "term_id": 528
+            },
+            {
+              "id": 134,
+              "term_id": 854
+            },
+            {
+              "id": 201,
+              "term_id": 1556
+            },
+            {
+              "id": 212,
+              "term_id": 1726
+            },
+            {
+              "id": 346,
+              "term_id": 4097
+            },
+            {
+              "id": 359,
+              "term_id": 4373
+            }
+          ],
+          "identifications": [
+            {
+              "id": 95,
+              "term_id": 528,
+              "plant_id": 525,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 144,
+              "term_id": 854,
+              "plant_id": 849,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 145,
+              "term_id": 854,
+              "plant_id": 850,
+              "status": "controversa",
+              "source_id": 136
+            },
+            {
+              "id": 234,
+              "term_id": 1556,
+              "plant_id": 1551,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 246,
+              "term_id": null,
+              "plant_id": 1723,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 301,
+              "term_id": 1726,
+              "plant_id": 2260,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 305,
+              "term_id": 1726,
+              "plant_id": 2271,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 459,
+              "term_id": 4097,
+              "plant_id": 4094,
+              "status": "controversa",
+              "source_id": 4100
+            },
+            {
+              "id": 484,
+              "term_id": 4373,
+              "plant_id": 4381,
+              "status": "controversa",
+              "source_id": 4388
+            },
+            {
+              "id": 487,
+              "term_id": 4373,
+              "plant_id": 4409,
+              "status": "controversa",
+              "source_id": 4384
+            },
+            {
+              "id": 679,
+              "term_id": 4097,
+              "plant_id": 3984,
+              "status": "controversa",
+              "source_id": 4104
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 258,
+              "source_id": 135,
+              "locator": "Moldenke 1952, p.144, Isaia 41:19"
+            },
+            {
+              "relation_id": 259,
+              "source_id": 136,
+              "locator": "Duke 2008, p.279, Isaia 41:19"
+            },
+            {
+              "relation_id": 269,
+              "source_id": 217,
+              "locator": "https://biblia.com/bible/it-diodati1649/isaiah/41/19"
+            },
+            {
+              "relation_id": 480,
+              "source_id": 136,
+              "locator": "Voce e pagine verificate su PDF originale o fonte tassonomica"
+            },
+            {
+              "relation_id": 1307,
+              "source_id": 1554,
+              "locator": ""
+            },
+            {
+              "relation_id": 3181,
+              "source_id": 4100,
+              "locator": "Zohary 1982 p112"
+            },
+            {
+              "relation_id": 3182,
+              "source_id": 4101,
+              "locator": "Tristram1867 p386"
+            },
+            {
+              "relation_id": 3183,
+              "source_id": 4102,
+              "locator": "Moldenke1952 pp174–175"
+            },
+            {
+              "relation_id": 3184,
+              "source_id": 4104,
+              "locator": "BDB H8410"
+            },
+            {
+              "relation_id": 3513,
+              "source_id": 4384,
+              "locator": "Moldenke 1952, pp. 24–25"
+            },
+            {
+              "relation_id": 3514,
+              "source_id": 4388,
+              "locator": "Duke 2008, p. 6"
+            },
+            {
+              "relation_id": 3515,
+              "source_id": 4386,
+              "locator": "Balfour 1857, p. 31"
+            },
+            {
+              "relation_id": 3524,
+              "source_id": 4387,
+              "locator": "Zohary1982 p116"
+            },
+            {
+              "relation_id": 4520,
+              "source_id": 775,
+              "locator": "tab.11 p.188"
+            },
+            {
+              "relation_id": 5813,
+              "source_id": 1554,
+              "locator": "Zohary1982, berosh e conifere bibliche"
+            },
+            {
+              "relation_id": 5814,
+              "source_id": 4337,
+              "locator": "BDBH1265, Isaia41:19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S07-R1",
+      "assertion_id": "T11-14-S07",
+      "label": "Olivo",
+      "taxon_source": "Olea europaea L.",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–14",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "P",
+      "note": "V14 menziona olivo nella poesia sapienziale; sviluppo specifico non autonomo.",
+      "plant_candidates": [
+        129
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 2051,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 2051,
+          "status": "publish",
+          "title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 229,
+              "term_id": 2054
+            },
+            {
+              "id": 267,
+              "term_id": 2359
+            }
+          ],
+          "identifications": [
+            {
+              "id": 261,
+              "term_id": 2054,
+              "plant_id": 2038,
+              "status": "controversa",
+              "source_id": 2044
+            },
+            {
+              "id": 317,
+              "term_id": 2359,
+              "plant_id": 2336,
+              "status": "probabile",
+              "source_id": 2342
+            },
+            {
+              "id": 354,
+              "term_id": 2054,
+              "plant_id": 2677,
+              "status": "controversa",
+              "source_id": 2044
+            },
+            {
+              "id": 543,
+              "term_id": null,
+              "plant_id": 308,
+              "status": "probabile",
+              "source_id": 5801
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 1124,
+              "source_id": 135,
+              "locator": "Moldenke 1952, pp. 151–152"
+            },
+            {
+              "relation_id": 1125,
+              "source_id": 2044,
+              "locator": "Lamonaca, Biblica 107/1 (2026), pp. 60–73"
+            },
+            {
+              "relation_id": 1400,
+              "source_id": 2342,
+              "locator": "Settanta Siracide 24:14 πλάτανος"
+            },
+            {
+              "relation_id": 1401,
+              "source_id": 1554,
+              "locator": "Zohary p129 Ecclesiasticus24:14"
+            },
+            {
+              "relation_id": 4393,
+              "source_id": 5801,
+              "locator": "380"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-15-S01-R1",
+      "assertion_id": "T11-15-S01",
+      "label": "Orzo",
+      "taxon_source": "Hordeum vulgare L.",
+      "symbolism_source": "povertà",
+      "ref": "2Re 7:1",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "R",
+      "note": "Fonte #775 già citata; verificare povertà vs annuncio di riduzione prezzi dopo carestia.",
+      "plant_candidates": [
+        1834
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 6022,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 6022,
+          "status": "publish",
+          "title": "2 Re 7:1 — I prezzi dell&#8217;orzo dopo l&#8217;assedio",
+          "symbolism": "",
+          "passage_terms": [],
+          "identifications": [
+            {
+              "id": 587,
+              "term_id": null,
+              "plant_id": 1834,
+              "status": "probabile",
+              "source_id": 775
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 4488,
+              "source_id": 775,
+              "locator": "tab. 11, p. 188"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-16-S01-R1",
+      "assertion_id": "T11-16-S01",
+      "label": "Palma da dattero",
+      "taxon_source": "Phoenix dactylifera L.",
+      "symbolism_source": "bellezza ed eleganza",
+      "ref": "Ct 7:8",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Statura e grazia nel poema amoroso; #2432 tratta altro referente.",
+      "plant_candidates": [
+        308
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 320,
+          "match": "covers_interval"
+        },
+        {
+          "id": 2432,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 320,
+          "status": "publish",
+          "title": "Cantico 7:7–8 — La palma nella poesia amorosa",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 49,
+              "term_id": 310
+            }
+          ],
+          "identifications": [
+            {
+              "id": 54,
+              "term_id": 310,
+              "plant_id": 308,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 128,
+              "source_id": 135,
+              "locator": "Moldenke, Plants of the Bible, voce 157"
+            },
+            {
+              "relation_id": 129,
+              "source_id": 217,
+              "locator": "Diodati 1649, Cantico 7:7–8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-16-S02-R1",
+      "assertion_id": "T11-16-S02",
+      "label": "Palma da dattero",
+      "taxon_source": "Phoenix dactylifera L.",
+      "symbolism_source": "esultanza",
+      "ref": "Gv 12:12–13",
+      "printed_page": 188,
+      "pdf_page": 190,
+      "status": "C",
+      "note": "Gioia/acclamazione esplicite; v13 è nucleo vegetale.",
+      "plant_candidates": [
+        308
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 321,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 321,
+          "status": "publish",
+          "title": "Giovanni 12:13 — I rami di palma all’ingresso a Gerusalemme",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 50,
+              "term_id": 311
+            }
+          ],
+          "identifications": [
+            {
+              "id": 55,
+              "term_id": 311,
+              "plant_id": 308,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 130,
+              "source_id": 135,
+              "locator": "Moldenke, Plants of the Bible, voce 157"
+            },
+            {
+              "relation_id": 131,
+              "source_id": 217,
+              "locator": "Diodati 1649, Giovanni 12:13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-16-S03-R1",
+      "assertion_id": "T11-16-S03",
+      "label": "Palma da dattero",
+      "taxon_source": "Phoenix dactylifera L.",
+      "symbolism_source": "longevità",
+      "ref": "Gb 29:19",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "R",
+      "note": "Gb 29:19 non trovato; verificare resa della palma e numerazione/versione.",
+      "plant_candidates": [
+        308
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-16-S04-R1",
+      "assertion_id": "T11-16-S04",
+      "label": "Palma da dattero",
+      "taxon_source": "Phoenix dactylifera L.",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–14",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "C",
+      "note": "Palma di Engaddi nel v14, simbologia sapienziale citata da #775 nel corpo.",
+      "plant_candidates": [
+        308
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 2051,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 2051,
+          "status": "publish",
+          "title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 229,
+              "term_id": 2054
+            },
+            {
+              "id": 267,
+              "term_id": 2359
+            }
+          ],
+          "identifications": [
+            {
+              "id": 261,
+              "term_id": 2054,
+              "plant_id": 2038,
+              "status": "controversa",
+              "source_id": 2044
+            },
+            {
+              "id": 317,
+              "term_id": 2359,
+              "plant_id": 2336,
+              "status": "probabile",
+              "source_id": 2342
+            },
+            {
+              "id": 354,
+              "term_id": 2054,
+              "plant_id": 2677,
+              "status": "controversa",
+              "source_id": 2044
+            },
+            {
+              "id": 543,
+              "term_id": null,
+              "plant_id": 308,
+              "status": "probabile",
+              "source_id": 5801
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 1124,
+              "source_id": 135,
+              "locator": "Moldenke 1952, pp. 151–152"
+            },
+            {
+              "relation_id": 1125,
+              "source_id": 2044,
+              "locator": "Lamonaca, Biblica 107/1 (2026), pp. 60–73"
+            },
+            {
+              "relation_id": 1400,
+              "source_id": 2342,
+              "locator": "Settanta Siracide 24:14 πλάτανος"
+            },
+            {
+              "relation_id": 1401,
+              "source_id": 1554,
+              "locator": "Zohary p129 Ecclesiasticus24:14"
+            },
+            {
+              "relation_id": 4393,
+              "source_id": 5801,
+              "locator": "380"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-16-S05-R1",
+      "assertion_id": "T11-16-S05",
+      "label": "Palma da dattero",
+      "taxon_source": "Phoenix dactylifera L.",
+      "symbolism_source": "figura del giusto",
+      "ref": "Sal 92:13",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "C",
+      "note": "Palma e cedro nella figura del giusto, numerazione alternativa.",
+      "plant_candidates": [
+        308
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": [
+        {
+          "id": 274,
+          "status": "publish",
+          "title": "Salmo 92:12 — Il giusto cresce come il cedro del Libano",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 37,
+              "term_id": 269
+            },
+            {
+              "id": 52,
+              "term_id": 310
+            }
+          ],
+          "identifications": [
+            {
+              "id": 41,
+              "term_id": 269,
+              "plant_id": 266,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 57,
+              "term_id": 310,
+              "plant_id": 308,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 91,
+              "source_id": 135,
+              "locator": "Moldenke, Plants of the Bible, voce 55 pp.66–70"
+            },
+            {
+              "relation_id": 92,
+              "source_id": 217,
+              "locator": "Bibbia Diodati storica 1649, versetto nel titolo"
+            },
+            {
+              "relation_id": 5778,
+              "source_id": 775,
+              "locator": "Tabella11, Cedrus: Uomo giusto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-17-S01-R1",
+      "assertion_id": "T11-17-S01",
+      "label": "Porro",
+      "taxon_source": "Allium porrum L.",
+      "symbolism_source": "memoria di condizioni di vita favorevoli",
+      "ref": "Nm 11:5",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "C",
+      "note": "Memoria alimentare; porro non specie certa.",
+      "plant_candidates": [
+        4632
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 626,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 626,
+          "status": "publish",
+          "title": "Numeri 11:5–6 — Cipolle, aglio e porri nella memoria dell&#8217;Egitto",
+          "symbolism": "Memoria dei cibi egiziani e desiderio nel deserto.",
+          "passage_terms": [
+            {
+              "id": 106,
+              "term_id": 630
+            },
+            {
+              "id": 107,
+              "term_id": 631
+            },
+            {
+              "id": 161,
+              "term_id": 1260
+            },
+            {
+              "id": 190,
+              "term_id": 1460
+            },
+            {
+              "id": 365,
+              "term_id": 4645
+            }
+          ],
+          "identifications": [
+            {
+              "id": 113,
+              "term_id": 630,
+              "plant_id": 627,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 114,
+              "term_id": 631,
+              "plant_id": 628,
+              "status": "probabile",
+              "source_id": 135
+            },
+            {
+              "id": 191,
+              "term_id": 1260,
+              "plant_id": 1257,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 220,
+              "term_id": 1460,
+              "plant_id": 1456,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 222,
+              "term_id": 1260,
+              "plant_id": 1469,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 223,
+              "term_id": 1460,
+              "plant_id": 1477,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 494,
+              "term_id": 4645,
+              "plant_id": 4632,
+              "status": "controversa",
+              "source_id": 4028
+            },
+            {
+              "id": 495,
+              "term_id": 4645,
+              "plant_id": 3949,
+              "status": "controversa",
+              "source_id": 4028
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 344,
+              "source_id": 135,
+              "locator": "Moldenke pp32-34, Numbers 11:5"
+            },
+            {
+              "relation_id": 345,
+              "source_id": 136,
+              "locator": "Duke Onion p16, Leek p21, Garlic p23"
+            },
+            {
+              "relation_id": 346,
+              "source_id": 217,
+              "locator": "Diodati 1649 Numeri 11:5"
+            },
+            {
+              "relation_id": 353,
+              "source_id": 635,
+              "locator": "BDB H1211/H7762"
+            },
+            {
+              "relation_id": 742,
+              "source_id": 1262,
+              "locator": "Numeri 11:5, testo ebraico H20 e LXX"
+            },
+            {
+              "relation_id": 878,
+              "source_id": 1473,
+              "locator": "Numeri11:5 H20 ʾăvaṭṭiḥîm e H7180 qiššuʾîm"
+            },
+            {
+              "relation_id": 885,
+              "source_id": 1481,
+              "locator": "BDB H7180, Numeri 11:5; Janick et al 2007"
+            },
+            {
+              "relation_id": 3660,
+              "source_id": 4611,
+              "locator": "Moldenke 1952 p32"
+            },
+            {
+              "relation_id": 3682,
+              "source_id": 4028,
+              "locator": "Moldenke1952 p34"
+            },
+            {
+              "relation_id": 3683,
+              "source_id": 4638,
+              "locator": "BDB H2682"
+            },
+            {
+              "relation_id": 3684,
+              "source_id": 4639,
+              "locator": "UBS Flora Leek 3.2.3"
+            },
+            {
+              "relation_id": 4547,
+              "source_id": 775,
+              "locator": "p.49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-18-S01-R1",
+      "assertion_id": "T11-18-S01",
+      "label": "Platano",
+      "taxon_source": "Platanus orientalis L.",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–14",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "C",
+      "note": "V14 e immagine sapienziale, #2336 la sviluppa.",
+      "plant_candidates": [
+        2336
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 2051,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 2051,
+          "status": "publish",
+          "title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 229,
+              "term_id": 2054
+            },
+            {
+              "id": 267,
+              "term_id": 2359
+            }
+          ],
+          "identifications": [
+            {
+              "id": 261,
+              "term_id": 2054,
+              "plant_id": 2038,
+              "status": "controversa",
+              "source_id": 2044
+            },
+            {
+              "id": 317,
+              "term_id": 2359,
+              "plant_id": 2336,
+              "status": "probabile",
+              "source_id": 2342
+            },
+            {
+              "id": 354,
+              "term_id": 2054,
+              "plant_id": 2677,
+              "status": "controversa",
+              "source_id": 2044
+            },
+            {
+              "id": 543,
+              "term_id": null,
+              "plant_id": 308,
+              "status": "probabile",
+              "source_id": 5801
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 1124,
+              "source_id": 135,
+              "locator": "Moldenke 1952, pp. 151–152"
+            },
+            {
+              "relation_id": 1125,
+              "source_id": 2044,
+              "locator": "Lamonaca, Biblica 107/1 (2026), pp. 60–73"
+            },
+            {
+              "relation_id": 1400,
+              "source_id": 2342,
+              "locator": "Settanta Siracide 24:14 πλάτανος"
+            },
+            {
+              "relation_id": 1401,
+              "source_id": 1554,
+              "locator": "Zohary p129 Ecclesiasticus24:14"
+            },
+            {
+              "relation_id": 4393,
+              "source_id": 5801,
+              "locator": "380"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-19-S01-R1",
+      "assertion_id": "T11-19-S01",
+      "label": "Quercia",
+      "taxon_source": "Quercus ithaburensis Decne",
+      "symbolism_source": "immortalità",
+      "ref": "Is 6:13",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "R",
+      "note": "Ceppo e sopravvivenza del resto, non immortalità letterale; taxon specifico non dimostrato.",
+      "plant_candidates": [
+        2455,
+        2540
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 568,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 568,
+          "status": "publish",
+          "title": "Isaia 6:13 — Il terebinto, la quercia e il ceppo",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 93,
+              "term_id": 563
+            },
+            {
+              "id": 260,
+              "term_id": 561
+            }
+          ],
+          "identifications": [
+            {
+              "id": 99,
+              "term_id": 561,
+              "plant_id": 557,
+              "status": "probabile",
+              "source_id": 559
+            },
+            {
+              "id": 310,
+              "term_id": 561,
+              "plant_id": 2291,
+              "status": "controversa",
+              "source_id": 2043
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 305,
+              "source_id": 559,
+              "locator": "BDB H424/H437; Isaia 6:13"
+            },
+            {
+              "relation_id": 314,
+              "source_id": 217,
+              "locator": "https://biblia.com/bible/it-diodati1649/isaiah/6"
+            },
+            {
+              "relation_id": 6036,
+              "source_id": 775,
+              "locator": "p.135; Isa6:13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-20-S01-R1",
+      "assertion_id": "T11-20-S01",
+      "label": "Rosa",
+      "taxon_source": "Rosa sp. pl.",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–14",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "C",
+      "note": "Rose nella poesia della Sapienza, rosa/oleandro controversi.",
+      "plant_candidates": [
+        2664,
+        2677
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 2051,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 2051,
+          "status": "publish",
+          "title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 229,
+              "term_id": 2054
+            },
+            {
+              "id": 267,
+              "term_id": 2359
+            }
+          ],
+          "identifications": [
+            {
+              "id": 261,
+              "term_id": 2054,
+              "plant_id": 2038,
+              "status": "controversa",
+              "source_id": 2044
+            },
+            {
+              "id": 317,
+              "term_id": 2359,
+              "plant_id": 2336,
+              "status": "probabile",
+              "source_id": 2342
+            },
+            {
+              "id": 354,
+              "term_id": 2054,
+              "plant_id": 2677,
+              "status": "controversa",
+              "source_id": 2044
+            },
+            {
+              "id": 543,
+              "term_id": null,
+              "plant_id": 308,
+              "status": "probabile",
+              "source_id": 5801
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 1124,
+              "source_id": 135,
+              "locator": "Moldenke 1952, pp. 151–152"
+            },
+            {
+              "relation_id": 1125,
+              "source_id": 2044,
+              "locator": "Lamonaca, Biblica 107/1 (2026), pp. 60–73"
+            },
+            {
+              "relation_id": 1400,
+              "source_id": 2342,
+              "locator": "Settanta Siracide 24:14 πλάτανος"
+            },
+            {
+              "relation_id": 1401,
+              "source_id": 1554,
+              "locator": "Zohary p129 Ecclesiasticus24:14"
+            },
+            {
+              "relation_id": 4393,
+              "source_id": 5801,
+              "locator": "380"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-21-S01-R1",
+      "assertion_id": "T11-21-S01",
+      "label": "Terebinto",
+      "taxon_source": "Pistacia atlantica L.",
+      "symbolism_source": "immortalità",
+      "ref": "Is 6:13",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "R",
+      "note": "Ceppo superstite, non immortalità; #2291 mantiene la controversia.",
+      "plant_candidates": [
+        2291,
+        557
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 568,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 568,
+          "status": "publish",
+          "title": "Isaia 6:13 — Il terebinto, la quercia e il ceppo",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 93,
+              "term_id": 563
+            },
+            {
+              "id": 260,
+              "term_id": 561
+            }
+          ],
+          "identifications": [
+            {
+              "id": 99,
+              "term_id": 561,
+              "plant_id": 557,
+              "status": "probabile",
+              "source_id": 559
+            },
+            {
+              "id": 310,
+              "term_id": 561,
+              "plant_id": 2291,
+              "status": "controversa",
+              "source_id": 2043
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 305,
+              "source_id": 559,
+              "locator": "BDB H424/H437; Isaia 6:13"
+            },
+            {
+              "relation_id": 314,
+              "source_id": 217,
+              "locator": "https://biblia.com/bible/it-diodati1649/isaiah/6"
+            },
+            {
+              "relation_id": 6036,
+              "source_id": 775,
+              "locator": "p.135; Isa6:13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-21-S02-R1",
+      "assertion_id": "T11-21-S02",
+      "label": "Terebinto",
+      "taxon_source": "Pistacia atlantica L.",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–16",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "C",
+      "note": "V16, Sapienza e rami estesi; P. atlantica non determinata.",
+      "plant_candidates": [
+        2291,
+        557
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 571,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 1144,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 2051,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 571,
+          "status": "publish",
+          "title": "Siracide 24:16 — La Sapienza come un terebinto",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 97,
+              "term_id": 561
+            }
+          ],
+          "identifications": [
+            {
+              "id": 107,
+              "term_id": 561,
+              "plant_id": 557,
+              "status": "probabile",
+              "source_id": 560
+            },
+            {
+              "id": 313,
+              "term_id": null,
+              "plant_id": 2291,
+              "status": "controversa",
+              "source_id": 136
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 301,
+              "source_id": 560,
+              "locator": "CEI 2008 Siracide 24:16"
+            },
+            {
+              "relation_id": 1350,
+              "source_id": 135,
+              "locator": "Moldenke 1952 voce 162; Ecclesiasticus 24:16 (testo inglese)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-22-S01-R1",
+      "assertion_id": "T11-22-S01",
+      "label": "Vite",
+      "taxon_source": "Vitis vinifera L.",
+      "symbolism_source": "prosperità terrena",
+      "ref": "1Mac 14:12",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "L",
+      "note": "1Mac 14:12 richiamato nelle monografie #143/#152, nessun passo autonomo.",
+      "plant_candidates": [
+        143
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-22-S02-R1",
+      "assertion_id": "T11-22-S02",
+      "label": "Vite",
+      "taxon_source": "Vitis vinifera L.",
+      "symbolism_source": "gloria",
+      "ref": "Gdc 9:12–13",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "P",
+      "note": "Mosto e rifiuto del regno, gloria da verificare.",
+      "plant_candidates": [
+        143
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 191,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 191,
+          "status": "publish",
+          "title": "Giudici 9:8–13 — Olivo, fico e vite nella favola degli alberi",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 5,
+              "term_id": 140
+            },
+            {
+              "id": 6,
+              "term_id": 155
+            },
+            {
+              "id": 7,
+              "term_id": 190
+            }
+          ],
+          "identifications": [
+            {
+              "id": 6,
+              "term_id": 140,
+              "plant_id": 129,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 7,
+              "term_id": 155,
+              "plant_id": 152,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 8,
+              "term_id": 190,
+              "plant_id": 143,
+              "status": "consolidata",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 28,
+              "source_id": 177,
+              "locator": "Giudici 9:8–13, testo Diodati 1821 e trascrizione del capitolo 9"
+            },
+            {
+              "relation_id": 35,
+              "source_id": 135,
+              "locator": "Moldenke (1952), voci 150 Olea p.157; 104 Ficus p.103; 226 Vitis p.240"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-22-S03-R1",
+      "assertion_id": "T11-22-S03",
+      "label": "Vite",
+      "taxon_source": "Vitis vinifera L.",
+      "symbolism_source": "figura del popolo ebraico",
+      "ref": "Os 10:1",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "L",
+      "note": "Os 10:1 richiamato in #143, non scheda autonoma; #930/#1360 altri versetti.",
+      "plant_candidates": [
+        143
+      ],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-22-S04-R1",
+      "assertion_id": "T11-22-S04",
+      "label": "Vite",
+      "taxon_source": "Vitis vinifera L.",
+      "symbolism_source": "sapienza",
+      "ref": "Sir 24:1–17",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "L",
+      "note": "Sir 24:17 richiamato in #143; vv13–16 già presenti, ma non il v17 della vite.",
+      "plant_candidates": [
+        143
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 571,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 1144,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 2051,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 7755,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-23-S01-R1",
+      "assertion_id": "T11-23-S01",
+      "label": "Zafferano",
+      "taxon_source": "Crocus sativus L.",
+      "symbolism_source": "matrimonio e fecondità",
+      "ref": "Ct 4:13–14",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "P",
+      "note": "Giardino amoroso e karkôm già trattati, nozze/fecondità da documentare.",
+      "plant_candidates": [
+        1432
+      ],
+      "coordinate_candidates": [
+        {
+          "id": 244,
+          "match": "overlaps_only"
+        },
+        {
+          "id": 717,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 244,
+          "status": "publish",
+          "title": "Cantico 4:13 — Il giardino di melagrani e le piante aromatiche",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 32,
+              "term_id": 214
+            },
+            {
+              "id": 439,
+              "term_id": 7227
+            },
+            {
+              "id": 451,
+              "term_id": 7810
+            }
+          ],
+          "identifications": [
+            {
+              "id": 36,
+              "term_id": 214,
+              "plant_id": 212,
+              "status": "consolidata",
+              "source_id": 135
+            },
+            {
+              "id": 520,
+              "term_id": 7810,
+              "plant_id": 1955,
+              "status": "probabile",
+              "source_id": 5165
+            },
+            {
+              "id": 522,
+              "term_id": 7227,
+              "plant_id": 2022,
+              "status": "controversa",
+              "source_id": 5093
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 69,
+              "source_id": 135,
+              "locator": ""
+            },
+            {
+              "relation_id": 73,
+              "source_id": 217,
+              "locator": "Diodati 1649, passo specificato nel titolo della scheda"
+            },
+            {
+              "relation_id": 5850,
+              "source_id": 7804,
+              "locator": "BDBH3724III; Cantico1:14 e4:13"
+            },
+            {
+              "relation_id": 5851,
+              "source_id": 135,
+              "locator": "Moldenke1952,voce122Lawsonia inermis"
+            },
+            {
+              "relation_id": 5852,
+              "source_id": 5165,
+              "locator": "Zohary1982,Henna"
+            }
+          ]
+        },
+        {
+          "id": 717,
+          "status": "publish",
+          "title": "Cantico 4:14 — Aloe, cannella, zafferano e aromi del giardino",
+          "symbolism": "Lettura contestuale non coincidente con una identificazione scientifica certa.",
+          "passage_terms": [
+            {
+              "id": 116,
+              "term_id": 709
+            },
+            {
+              "id": 125,
+              "term_id": 765
+            },
+            {
+              "id": 138,
+              "term_id": 910
+            },
+            {
+              "id": 153,
+              "term_id": 1145
+            },
+            {
+              "id": 171,
+              "term_id": 1332
+            },
+            {
+              "id": 207,
+              "term_id": 1586
+            },
+            {
+              "id": 440,
+              "term_id": 7227
+            }
+          ],
+          "identifications": [
+            {
+              "id": 123,
+              "term_id": 709,
+              "plant_id": 700,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 135,
+              "term_id": 765,
+              "plant_id": 760,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 152,
+              "term_id": 910,
+              "plant_id": 905,
+              "status": "controversa",
+              "source_id": 136
+            },
+            {
+              "id": 180,
+              "term_id": 1145,
+              "plant_id": 1133,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 208,
+              "term_id": 1332,
+              "plant_id": 1326,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 219,
+              "term_id": 910,
+              "plant_id": 1432,
+              "status": "probabile",
+              "source_id": 135
+            },
+            {
+              "id": 236,
+              "term_id": 910,
+              "plant_id": 1575,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 241,
+              "term_id": 1586,
+              "plant_id": 1583,
+              "status": "controversa",
+              "source_id": 1554
+            },
+            {
+              "id": 410,
+              "term_id": 709,
+              "plant_id": 3212,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 664,
+              "term_id": 7227,
+              "plant_id": 2022,
+              "status": "controversa",
+              "source_id": 5093
+            },
+            {
+              "id": 703,
+              "term_id": 1586,
+              "plant_id": 9544,
+              "status": "controversa",
+              "source_id": 2069
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 407,
+              "source_id": 135,
+              "locator": "Fonte bibliografica indicata"
+            },
+            {
+              "relation_id": 441,
+              "source_id": 135,
+              "locator": "Riferimento bibliografico specifico verificato"
+            },
+            {
+              "relation_id": 508,
+              "source_id": 136,
+              "locator": "Duke 2008, Safflower Notes"
+            },
+            {
+              "relation_id": 509,
+              "source_id": 135,
+              "locator": "Moldenke 1952, voce 85, p.87; Cantico 4:14"
+            },
+            {
+              "relation_id": 654,
+              "source_id": 135,
+              "locator": "Moldenke Cantico 4:14"
+            },
+            {
+              "relation_id": 655,
+              "source_id": 1137,
+              "locator": "BDB H7076 Cantico"
+            },
+            {
+              "relation_id": 860,
+              "source_id": 1436,
+              "locator": "BDB H3750, LXX Song4:14 krokos"
+            },
+            {
+              "relation_id": 5898,
+              "source_id": 2069,
+              "locator": "Dafni e Böck 2019, p. 6, tabella 2, Boswellia sp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-N01-R1",
+      "assertion_id": "T11-N01",
+      "label": "Albero della conoscenza",
+      "taxon_source": null,
+      "symbolism_source": "conoscenza",
+      "ref": "Gen 3:1–7",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "P",
+      "note": "V7 foglie di fico, non identifica l'albero della conoscenza; vv1–6 non coperti autonomamente.",
+      "plant_candidates": [],
+      "coordinate_candidates": [
+        {
+          "id": 153,
+          "match": "overlaps_only"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 153,
+          "status": "publish",
+          "title": "Genesi 3:7 — Le foglie di fico nell&#8217;Eden: versetto e pianta",
+          "symbolism": "Nudità e coscienza, vulnerabilità, tentativo di copertura.",
+          "passage_terms": [
+            {
+              "id": 3,
+              "term_id": 155
+            }
+          ],
+          "identifications": [
+            {
+              "id": 3,
+              "term_id": 155,
+              "plant_id": 152,
+              "status": "probabile",
+              "source_id": 135
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 15,
+              "source_id": 135,
+              "locator": ""
+            },
+            {
+              "relation_id": 23,
+              "source_id": 177,
+              "locator": "Diodati, revisione 1821 — Genesi 3:7"
+            },
+            {
+              "relation_id": 4803,
+              "source_id": 135,
+              "locator": "Note supplementari, p. 281"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11-N02-R1",
+      "assertion_id": "T11-N02",
+      "label": "Alberi e pali sacri",
+      "taxon_source": null,
+      "symbolism_source": "culti di divinità non israelitiche",
+      "ref": "Dt 12:2–3",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "L",
+      "note": "Dt 12:2–3 non trovato.",
+      "plant_candidates": [],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-N02-R2",
+      "assertion_id": "T11-N02",
+      "label": "Alberi e pali sacri",
+      "taxon_source": null,
+      "symbolism_source": "culti di divinità non israelitiche",
+      "ref": "Es 34:13",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "L",
+      "note": "Es 34:13 non trovato.",
+      "plant_candidates": [],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-N03-R1",
+      "assertion_id": "T11-N03",
+      "label": "Albero della vita",
+      "taxon_source": null,
+      "symbolism_source": "vita",
+      "ref": "Gen 2:9",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "L",
+      "note": "Gen 2:9 non trovato.",
+      "plant_candidates": [],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-N03-R2",
+      "assertion_id": "T11-N03",
+      "label": "Albero della vita",
+      "taxon_source": null,
+      "symbolism_source": "vita",
+      "ref": "Gen 3:24",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "L",
+      "note": "Gen 3:24 non trovato.",
+      "plant_candidates": [],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-N03-R3",
+      "assertion_id": "T11-N03",
+      "label": "Albero della vita",
+      "taxon_source": null,
+      "symbolism_source": "vita",
+      "ref": "Pr 11:30",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "L",
+      "note": "Pr 11:30 non trovato.",
+      "plant_candidates": [],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-N03-R4",
+      "assertion_id": "T11-N03",
+      "label": "Albero della vita",
+      "taxon_source": null,
+      "symbolism_source": "vita",
+      "ref": "Ap 22:2",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "L",
+      "note": "Ap 22:2 non trovato.",
+      "plant_candidates": [],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-N04-R1",
+      "assertion_id": "T11-N04",
+      "label": "Albero presso corsi d'acqua",
+      "taxon_source": null,
+      "symbolism_source": "figura del giusto",
+      "ref": "Sal 1:3",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "L",
+      "note": "Sal 1:3 non trovato.",
+      "plant_candidates": [],
+      "coordinate_candidates": [],
+      "selected_quote_records": []
+    },
+    {
+      "id": "T11-N05-R1",
+      "assertion_id": "T11-N05",
+      "label": "Vegetazione spinosa",
+      "taxon_source": null,
+      "symbolism_source": "peccato",
+      "ref": "Gen 3:18",
+      "printed_page": 189,
+      "pdf_page": 191,
+      "status": "P",
+      "note": "Fatica conseguente alla caduta, vegetazione generica; peccato come simbolo non automaticamente identico.",
+      "plant_candidates": [],
+      "coordinate_candidates": [
+        {
+          "id": 929,
+          "match": "covers_interval"
+        }
+      ],
+      "selected_quote_records": [
+        {
+          "id": 929,
+          "status": "publish",
+          "title": "Genesi 3:18 — Spine e cardi: quale pianta?",
+          "symbolism": "",
+          "passage_terms": [
+            {
+              "id": 141,
+              "term_id": 927
+            }
+          ],
+          "identifications": [
+            {
+              "id": 153,
+              "term_id": 927,
+              "plant_id": 922,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 157,
+              "term_id": 927,
+              "plant_id": 942,
+              "status": "controversa",
+              "source_id": 136
+            },
+            {
+              "id": 161,
+              "term_id": 927,
+              "plant_id": 957,
+              "status": "controversa",
+              "source_id": 135
+            },
+            {
+              "id": 432,
+              "term_id": 927,
+              "plant_id": 3482,
+              "status": "controversa",
+              "source_id": 3456
+            }
+          ],
+          "sources": [
+            {
+              "relation_id": 520,
+              "source_id": 135,
+              "locator": "Moldenke Genesi 3:18, voci dei cardi"
+            },
+            {
+              "relation_id": 528,
+              "source_id": 136,
+              "locator": "Duke Spanish Thistle Genesi 3:18"
+            },
+            {
+              "relation_id": 535,
+              "source_id": 135,
+              "locator": "Moldenke 1952 Genesi 3:18, centauree 56–59"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": 626,
+      "title": "Numeri 11:5–6 — Cipolle, aglio e porri nella memoria dell&#8217;Egitto",
+      "status": "publish",
+      "modified": "2026-11-25 13:14:34",
+      "meta_symbolism": "Memoria dei cibi egiziani e desiderio nel deserto."
+    },
+    {
+      "id": 1361,
+      "title": "Amos 6:12 — Giustizia mutata in veleno e amarezza",
+      "status": "publish",
+      "modified": "2026-11-19 10:28:41",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 293,
+      "title": "2 Re 14:9 — Lo spino sfida il cedro del Libano",
+      "status": "publish",
+      "modified": "2026-11-27 18:03:23",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 270,
+      "title": "Giudici 9:15 — Il rovo e i cedri del Libano",
+      "status": "publish",
+      "modified": "2026-11-17 10:54:09",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 2720,
+      "title": "Giudici 9:14–15 — Il rovo che diventa re nella favola di Iotam",
+      "status": "publish",
+      "modified": "2026-11-23 15:27:35",
+      "meta_symbolism": "Ambizione, minaccia e potere sterile"
+    },
+    {
+      "id": 2353,
+      "title": "Ezechiele 31:8 — Gli ʿarmôn: platani o castagni nel giardino di Dio?",
+      "status": "publish",
+      "modified": "2026-11-21 14:08:02",
+      "meta_symbolism": "Grandezza, splendore ed elevazione messi in contrasto con una figura regale o imperiale; paragone letterario, non inventario forestale geolocalizzato."
+    },
+    {
+      "id": 296,
+      "title": "Salmo 29:5 — La voce del Signore spezza i cedri",
+      "status": "publish",
+      "modified": "2026-11-17 10:54:27",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 531,
+      "title": "Isaia 41:19 — Il mirto nel deserto e la promessa di rinascita",
+      "status": "publish",
+      "modified": "2026-11-27 09:26:01",
+      "meta_symbolism": "Restaurazione, ritorno della vita e generosità divina."
+    },
+    {
+      "id": 7755,
+      "title": "Siracide 24:13 — Il cedro del Libano e il cipresso dell’Ermon",
+      "status": "publish",
+      "modified": "2026-11-27 03:03:57",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 532,
+      "title": "Isaia 55:13 — Il mirto sostituisce l&#8217;ortica: significato e botanica",
+      "status": "publish",
+      "modified": "2026-11-25 21:39:02",
+      "meta_symbolism": "Sostituzione del negativo con il positivo, rinnovamento e segno durevole."
+    },
+    {
+      "id": 191,
+      "title": "Giudici 9:8–13 — Olivo, fico e vite nella favola degli alberi",
+      "status": "publish",
+      "modified": "2026-11-16 21:46:45",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 1144,
+      "title": "Siracide 24:15 — Cannella, aspálathos e profumi della Sapienza",
+      "status": "publish",
+      "modified": "2026-11-23 20:55:32",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 2051,
+      "title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+      "status": "publish",
+      "modified": "2026-11-25 09:08:55",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 1858,
+      "title": "Cantico 6:2–3 — Il giardino e la raccolta dei gigli",
+      "status": "publish",
+      "modified": "2026-11-25 23:05:01",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 773,
+      "title": "Matteo 2:11 — I Magi offrono oro, incenso e mirra",
+      "status": "publish",
+      "modified": "2026-11-18 09:34:58",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 2192,
+      "title": "Isaia 35:1 — Ḥăḇaṣṣeleṯ, fioritura del deserto e interpretazioni botaniche",
+      "status": "publish",
+      "modified": "2026-11-25 22:19:01",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 5990,
+      "title": "Osea 14:6–7 — La bellezza dell&#8217;olivo",
+      "status": "publish",
+      "modified": "2026-11-25 10:53:36",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 5994,
+      "title": "Geremia 11:16 — L&#8217;olivo verde e il giudizio",
+      "status": "publish",
+      "modified": "2026-11-25 10:54:07",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 139,
+      "title": "Genesi 8:11 — La colomba e la foglia d&#8217;olivo: testo e significato",
+      "status": "publish",
+      "modified": "2026-11-25 10:34:01",
+      "meta_symbolism": "Nella ricezione culturale successiva, il ramo d'olivo è diventato un simbolo di pace e riconciliazione; distinguere la simbologia posteriore dal contenuto letterale del versetto."
+    },
+    {
+      "id": 6022,
+      "title": "2 Re 7:1 — I prezzi dell&#8217;orzo dopo l&#8217;assedio",
+      "status": "publish",
+      "modified": "2026-11-25 11:09:37",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 320,
+      "title": "Cantico 7:7–8 — La palma nella poesia amorosa",
+      "status": "publish",
+      "modified": "2026-11-25 09:08:31",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 2432,
+      "title": "Cantico 7:8 — Il profumo del tappûaḥ",
+      "status": "publish",
+      "modified": "2026-11-25 18:02:11",
+      "meta_symbolism": "Ombra, frutto, dolcezza e profumo come immagini poetiche o ornamentali; non identificazione botanica certa."
+    },
+    {
+      "id": 321,
+      "title": "Giovanni 12:13 — I rami di palma all’ingresso a Gerusalemme",
+      "status": "publish",
+      "modified": "2026-11-25 09:08:43",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 568,
+      "title": "Isaia 6:13 — Il terebinto, la quercia e il ceppo",
+      "status": "publish",
+      "modified": "2026-11-17 17:27:04",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 571,
+      "title": "Siracide 24:16 — La Sapienza come un terebinto",
+      "status": "publish",
+      "modified": "2026-11-17 17:38:28",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 244,
+      "title": "Cantico 4:13 — Il giardino di melagrani e le piante aromatiche",
+      "status": "publish",
+      "modified": "2026-11-27 03:48:13",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 717,
+      "title": "Cantico 4:14 — Aloe, cannella, zafferano e aromi del giardino",
+      "status": "publish",
+      "modified": "2026-11-27 07:06:07",
+      "meta_symbolism": "Lettura contestuale non coincidente con una identificazione scientifica certa."
+    },
+    {
+      "id": 153,
+      "title": "Genesi 3:7 — Le foglie di fico nell&#8217;Eden: versetto e pianta",
+      "status": "publish",
+      "modified": "2026-11-25 19:06:40",
+      "meta_symbolism": "Nudità e coscienza, vulnerabilità, tentativo di copertura."
+    },
+    {
+      "id": 929,
+      "title": "Genesi 3:18 — Spine e cardi: quale pianta?",
+      "status": "publish",
+      "modified": "2026-11-27 18:02:47",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 274,
+      "title": "Salmo 92:12 — Il giusto cresce come il cedro del Libano",
+      "status": "publish",
+      "modified": "2026-11-27 03:00:31",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 5992,
+      "title": "Salmo 52:8 — L&#8217;olivo verde nella casa di Dio",
+      "status": "publish",
+      "modified": "2026-11-25 10:53:43",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 605,
+      "title": "Daniele 13:54–59 — Il lentisco e il leccio nella storia di Susanna",
+      "status": "publish",
+      "modified": "2026-11-27 07:52:31",
+      "meta_symbolism": "Doppio gioco di parole e testimonianza contraddittoria."
+    },
+    {
+      "id": 271,
+      "title": "1 Re 4:33 — Dal cedro del Libano all&#8217;isopo del muro",
+      "status": "publish",
+      "modified": "2026-11-17 10:54:11",
+      "meta_symbolism": ""
+    },
+    {
+      "id": 2146,
+      "title": "1 Re 4:33 — L&#8217;ezov che cresce sul muro",
+      "status": "publish",
+      "modified": "2026-11-21 07:50:29",
+      "meta_symbolism": ""
+    }
+  ],
+  "reserves": [
+    "All A1–A5 reserves and A6-P01 reserves retained. No facsimile review, no independent biblical text or exegesis in P02.",
+    "Coordinate comparison uses observed aliases, direct intervals, title scan and three confirmed alternate-numbering coordinates; missing means no appropriate independent sheet located, not absence from whole site. Coverage of wide ranges and semantic relevance distinguished; no creation quota.",
+    "26 monographs were read and excerpts retained; no all-site full-text search; all baseline linked lemma/plant IDs resolved, eight specific lemma bodies reread; source relations checked but individual editions/primary sources not reread in P02.",
+    "pdb_symbolism readable but not listed in atlas-schema quote fields; exact field text not located in local main of #139, where body discussion appears. No conclusion about write support or universal renderer behavior; no HTTP/head/CSS audit. Prefer scientific proposals for visible body, pending P03/P04.",
+    "No WP modifications, WPVibe calls or images; A1–A5 closed, A7–A8 not started, BIB-R05 retained."
+  ]
+}
