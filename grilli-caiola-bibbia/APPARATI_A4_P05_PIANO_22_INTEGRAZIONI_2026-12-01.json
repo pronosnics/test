@@ -1,7 +1,7 @@
 {
   "phase": "A4-P05",
   "date": "2026-12-01",
-  "status": "in_progress",
+  "status": "administratively_closed_with_reserves",
   "source_matrix": {
     "file": "APPARATI_A4_P03_VERBALE_CHIUSURA_2026-12-01.json",
     "blob": "3547f34deb030479adb2d296942fda1a90353df9"
@@ -27,7 +27,28 @@
           ],
           "related": [],
           "reason": "POWO direct page, native Palestine. p101 reports classical medicinal comparisons in Pliny NH XX.133, not explicit identification of gospel mint. #2006 already distinguishes species and risks, but priority targeted safety integration: NIH LiverTox pennyroyal oil documents severe hepatotoxicity and fatalities; EMA adopted statement 2016 concerns pulegone/menthofuran. Do not reproduce ancient remedies as instructions; no extrapolation to all preparations. No autonomous monograph on passage alone. Original Pliny passage not independently reread in this lot.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              9882,
+              9883,
+              9884
+            ],
+            "relations": [
+              7161,
+              7162,
+              7163,
+              7164,
+              7165
+            ],
+            "reuse": [
+              775,
+              7197,
+              6730
+            ],
+            "journal": "APPARATI_A4_P05_L01_MENTHA_PULEGIUM_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L01_MENTHA_PULEGIUM_CHIUSURA_2026-12-01.json"
+          }
         },
         {
           "row": 68,
@@ -38,7 +59,19 @@
           "existing": [],
           "related": [],
           "reason": "POWO direct page, native Sinai and Palestine; basionym Conyza rupestris L. Grilli Caiola p84 summarizes regional arthritis-related use. Friedman, Yaniv, Dafni, Palewitch 1986 J Ethnopharmacol 16:275–287 DOI 10.1016/0378-8741(86)90094-2, PMID 3747566, publisher and PubMed indexed abstract describes deliberate burns as historical folk practice; not evidence of efficacy, not recommended. Priority safety qualification in regional ethnobotanical apparatus, no procedural description or autonomous biblical monograph from this source.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_wordpress",
+          "execution": {
+            "sources": [
+              9890,
+              9892
+            ],
+            "relations": [],
+            "reuse": [
+              775
+            ],
+            "journal": "APPARATI_A4_P05_L01_PHAGNALON_RUPESTRE_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L01_PHAGNALON_RUPESTRE_CHIUSURA_2026-12-01.json"
+          }
         },
         {
           "row": 98,
@@ -49,7 +82,24 @@
           "existing": [],
           "related": [],
           "reason": "Native text table p182 indeed lists 50,84, but p50 (chickpea) contains no Teucrium; p84 twice names ethnomedicinal regional use. Record discrepancy, not alter source. POWO accepted name indexed; Ali-Shtayeh 2000 abstract corroborates popularity. Savvidou et al. 2007 Eur J Gastroenterol Hepatol 19:507–511, PMID 17489062, DOI 10.1097/01.meg.0000252634.26538.eb, abstract directly read: two hepatitis cases after consumption of herbal preparations, recovery on cessation; 2015 PMID 25971830 peripartum cases, 2012 PMID 22295888 pediatric, 2024 PMID 38694375 case with hepatic/renal injury and other findings, causality limitations. LiverTox indexed result, direct blocked CAPTCHA. Priority safety note in regional ethnobotanical apparatus; do not recommend oral use; not a direct biblical identification. No independent taxonomic verification of case materials this stage.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_wordpress",
+          "execution": {
+            "sources": [
+              9895,
+              9897,
+              9899,
+              9901,
+              9903,
+              9905
+            ],
+            "relations": [],
+            "reuse": [
+              775,
+              9892
+            ],
+            "journal": "APPARATI_A4_P05_L01_TEUCRIUM_POLIUM_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L01_TEUCRIUM_POLIUM_CHIUSURA_2026-12-01.json"
+          }
         },
         {
           "row": 51,
@@ -60,7 +110,19 @@
           "existing": [],
           "related": [],
           "reason": "POWO page opened, accepted author string includes Loefl. p84 cites regional ethnomedicinal use for respiratory complaints, not biblical identification. Ali-Shtayeh, Yaniv, Mahajna 2000, J Ethnopharmacol 73:221–232, PMID 11025160; abstract and indexed table 2 excerpt confirm popularity and respiratory use, not clinical efficacy. Record in regional ethnobotanical apparatus, not autonomous biblical plant from this page alone.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_wordpress",
+          "execution": {
+            "sources": [
+              9908
+            ],
+            "relations": [],
+            "reuse": [
+              775,
+              9899
+            ],
+            "journal": "APPARATI_A4_P05_L01_MATRICARIA_AUREA_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L01_MATRICARIA_AUREA_CHIUSURA_2026-12-01.json"
+          }
         },
         {
           "row": 66,
@@ -71,7 +133,21 @@
           "existing": [],
           "related": [],
           "reason": "POWO direct record. p84 cites regional traditional uses for inflammation and urinary stones, not biblical identification. Ali-Shtayeh, Yaniv, Mahajna 2000 J Ethnopharmacol 73:221–232 abstract indexed confirms popularity; indexed table 3 also reports prostate-disorder use. No evidence of clinical efficacy from ethnobotanical survey. Include regional ethnobotanical apparatus, not autonomous biblical plant from this page alone.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_wordpress",
+          "execution": {
+            "sources": [
+              9911,
+              9913,
+              9915
+            ],
+            "relations": [],
+            "reuse": [
+              775,
+              9899
+            ],
+            "journal": "APPARATI_A4_P05_L01_PARONYCHIA_ARGENTEA_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L01_PARONYCHIA_ARGENTEA_CHIUSURA_2026-12-01.json"
+          }
         },
         {
           "row": 67,
@@ -84,7 +160,22 @@
             1358
           ],
           "reason": "POWO direct exact historical name, first published Gen. Pl. Umbell.:177 (1814), synonym of P. crispum subsp. crispum. Separate Hoffm. ex Gaudin entry is superfluous name. p84 reports traditional urinary/prostate use per Ali-Shtayeh 2000, abstract and table 3 indexed support traditional popularity and prostate-use reporting, not efficacy. Regional ethnobotanical apparatus; distinguish edible parsley from toxic Conium, without advice to identify by tasting. No individual biblical identification.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_wordpress",
+          "execution": {
+            "sources": [
+              9918,
+              9920,
+              9922,
+              9924
+            ],
+            "relations": [],
+            "reuse": [
+              775,
+              9899
+            ],
+            "journal": "APPARATI_A4_P05_L01_PETROSELINUM_CRISPUM_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L01_PETROSELINUM_CRISPUM_CHIUSURA_2026-12-01.json"
+          }
         },
         {
           "row": 86,
@@ -95,7 +186,21 @@
           "existing": [],
           "related": [],
           "reason": "p84 regional folk medicinal uses, not biblical identification; WP fruticosa broad results no dedicated species. Ali-Shtayeh, Yaniv, Mahajna 2000, J Ethnopharmacol 73:221–232 abstract confirms popularity, not efficacy. Include regional ethnobotanical apparatus.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_wordpress",
+          "execution": {
+            "sources": [
+              9927,
+              9929,
+              9931
+            ],
+            "relations": [],
+            "reuse": [
+              775,
+              9899
+            ],
+            "journal": "APPARATI_A4_P05_L01_SALVIA_FRUTICOSA_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L01_SALVIA_FRUTICOSA_CHIUSURA_2026-12-01.json"
+          }
         }
       ],
       "execution_status": "administratively_closed_with_reserves",
@@ -121,7 +226,26 @@
             1084
           ],
           "reason": "The passage specifically reports food use in Maremma, not the Levant or an individual biblical species. Accepted name directly checked. Existing atlas mentions species only in comparative toxicology. Propose historically framed comparison in existing bitter-herbs treatment, not new plant from this passage alone; no food or medicinal recommendation.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              9934,
+              9936,
+              9938
+            ],
+            "relations": [
+              7166,
+              7167,
+              7168,
+              7169
+            ],
+            "reuse": [
+              775,
+              8839
+            ],
+            "journal": "APPARATI_A4_P05_L02_CENTAUREA_SOLSTITIALIS_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L02_CENTAUREA_SOLSTITIALIS_CHIUSURA_2026-12-01.json"
+          }
         },
         {
           "row": 34,
@@ -138,7 +262,24 @@
             1084
           ],
           "reason": "Source p72 explicitly lists genera of thistles in Passover context, no species. Kew accepted genus. Existing #3482/#2080 name Echinops viscosus in independent Zohary p158 barqannim context, not evidence that Grilli Caiola meant same species. Preserve genus-level reference and propose targeted note in bitter herb treatment. No automatic species assignment or new genus post; separate species proposal only if independent source merits it, outside this row decision.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              9941,
+              9943
+            ],
+            "relations": [
+              7170,
+              7171,
+              7172
+            ],
+            "reuse": [
+              775,
+              1554
+            ],
+            "journal": "APPARATI_A4_P05_L02_ECHINOPS_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L02_ECHINOPS_CHIUSURA_2026-12-01.json"
+          }
         },
         {
           "row": 38,
@@ -155,7 +296,23 @@
             1084
           ],
           "reason": "Kew indexed accepted Apiaceae. Source p72 lists fennel as optional addition to bitter herbs, cites Delaveau 1982, no individual biblical identification. Existing anethum/cumin records distinguish fennel botanically but do not cover this context; propose targeted contextual note alongside Echinops, without autonomous monograph from this source alone. Delaveau original not retrieved.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              9946,
+              9948
+            ],
+            "relations": [
+              7173,
+              7174
+            ],
+            "reuse": [
+              775,
+              1063
+            ],
+            "journal": "APPARATI_A4_P05_L02_FOENICULUM_VULGARE_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L02_FOENICULUM_VULGARE_CHIUSURA_2026-12-01.json"
+          }
         },
         {
           "row": 75,
@@ -169,7 +326,26 @@
             1084
           ],
           "reason": "POWO direct accepted perennial Mediterranean species, basionym Scorzonera picroides L. Grilli Caiola p72 reports comparative food use in central/southern Italy, not a direct ritual or biblical identification. Add comparative paragraph to future R. tingitana monograph or existing bitter herbs apparatus; not new autonomous plant from passage alone.",
-          "execution_status": "applied_verified_local"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              9951,
+              9953,
+              9955
+            ],
+            "relations": [
+              7175,
+              7176,
+              7177,
+              7178
+            ],
+            "reuse": [
+              775,
+              9768
+            ],
+            "journal": "APPARATI_A4_P05_L02_REICHARDIA_PICROIDES_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L02_REICHARDIA_PICROIDES_CHIUSURA_2026-12-01.json"
+          }
         }
       ],
       "execution_status": "administratively_closed_with_reserves",
@@ -203,7 +379,14 @@
               7180,
               7181
             ],
-            "destination": 2140
+            "destination": 2140,
+            "reuse": [
+              775,
+              7151,
+              7154
+            ],
+            "journal": "APPARATI_A4_P05_L03_CORIDOTHYMUS_CAPITATUS_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L03_CORIDOTHYMUS_CAPITATUS_CHIUSURA_2026-12-01.json"
           }
         },
         {
@@ -228,7 +411,15 @@
               7183,
               7184
             ],
-            "destination": 2140
+            "destination": 2140,
+            "reuse": [
+              775,
+              7151,
+              7154,
+              9959
+            ],
+            "journal": "APPARATI_A4_P05_L03_SATUREJA_THYMBRA_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L03_SATUREJA_THYMBRA_CHIUSURA_2026-12-01.json"
           }
         },
         {
@@ -251,7 +442,16 @@
               7185,
               7186
             ],
-            "destination": 2140
+            "destination": 2140,
+            "reuse": [
+              775,
+              7151,
+              7154,
+              9959,
+              9967
+            ],
+            "journal": "APPARATI_A4_P05_L03_THYMBRA_SPICATA_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L03_THYMBRA_SPICATA_CHIUSURA_2026-12-01.json"
           }
         }
       ],
@@ -289,7 +489,9 @@
               6062
             ],
             "destination": 557,
-            "checkpoint": "d6afe3ffd229e368c797c8ef63aafdd81487b5b9"
+            "checkpoint": "d6afe3ffd229e368c797c8ef63aafdd81487b5b9",
+            "journal": "APPARATI_A4_P05_L04_ARBUTUS_ANDRACHNE_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L04_ARBUTUS_ANDRACHNE_CHIUSURA_2026-12-01.json"
           }
         },
         {
@@ -321,7 +523,9 @@
             ],
             "destination": 557,
             "internal_crosslink": 9600,
-            "checkpoint": "2c1c673bee3e291806841cd6eedc81ea8ef1411d"
+            "checkpoint": "2c1c673bee3e291806841cd6eedc81ea8ef1411d",
+            "journal": "APPARATI_A4_P05_L04_CRATAEGUS_AZAROLUS_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L04_CRATAEGUS_AZAROLUS_CHIUSURA_2026-12-01.json"
           }
         },
         {
@@ -351,7 +555,9 @@
               6745
             ],
             "destination": 1990,
-            "checkpoint": "d9d6c9f23bb4abebc002f04737d2d1bf881b769f"
+            "checkpoint": "d9d6c9f23bb4abebc002f04737d2d1bf881b769f",
+            "journal": "APPARATI_A4_P05_L04_LYCIUM_SHAWII_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L04_LYCIUM_SHAWII_CHIUSURA_2026-12-01.json"
           }
         }
       ],
@@ -393,7 +599,9 @@
               2042
             ],
             "destination": 1955,
-            "checkpoint": "606bc54ce95642b4518457450c1e54d61311f3cf"
+            "checkpoint": "606bc54ce95642b4518457450c1e54d61311f3cf",
+            "journal": "APPARATI_A4_P05_L05_CINNAMOMUM_CAMPHORA_JOURNAL_2026-12-01.json",
+            "closure": "APPARATI_A4_P05_L05_CINNAMOMUM_CAMPHORA_CHIUSURA_2026-12-02.json"
           }
         },
         {
@@ -429,7 +637,9 @@
               8392
             ],
             "destination": 3329,
-            "checkpoint": "447252ac31be4dfcfdcac4c44853a15d122a0db1"
+            "checkpoint": "447252ac31be4dfcfdcac4c44853a15d122a0db1",
+            "journal": "APPARATI_A4_P05_L05_JUNCUS_ACUTUS_JOURNAL_2026-12-02.json",
+            "closure": "APPARATI_A4_P05_L05_JUNCUS_ACUTUS_CHIUSURA_2026-12-02.json"
           }
         },
         {
@@ -462,7 +672,9 @@
             ],
             "completed_source": 2137,
             "destination": 2134,
-            "checkpoint": "c80502037f92747f5cc224723cd39fbc429bd977"
+            "checkpoint": "c80502037f92747f5cc224723cd39fbc429bd977",
+            "journal": "APPARATI_A4_P05_L05_NELUMBO_NUCIFERA_JOURNAL_2026-12-02.json",
+            "closure": "APPARATI_A4_P05_L05_NELUMBO_NUCIFERA_CHIUSURA_2026-12-02.json"
           }
         },
         {
@@ -496,7 +708,9 @@
               8369
             ],
             "destination": 2336,
-            "checkpoint": "817333fc9bebc5e05e995611f26613e7ab1d25e6"
+            "checkpoint": "817333fc9bebc5e05e995611f26613e7ab1d25e6",
+            "journal": "APPARATI_A4_P05_L05_PLATANUS_OCCIDENTALIS_JOURNAL_2026-12-02.json",
+            "closure": "APPARATI_A4_P05_L05_PLATANUS_OCCIDENTALIS_CHIUSURA_2026-12-02.json"
           }
         },
         {
@@ -510,31 +724,52 @@
             2689
           ],
           "reason": "POWO direct accepted species native eastern Mediterranean including Palestine and Sinai, three accepted subspecies. Source p105 associates roots with dye production alongside R. tinctorum/R. peregrina. #2689 treats R. peregrina but not R. tenuifolia. Add historical comparative dye note, clearly attributed to source; species-specific analytical confirmation of alizarin/ruberythric acid not obtained this lot, no inference from genus or evidence on R. tinctorum. No autonomous biblical plant from passage alone.",
-          "execution_status": "pending"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              10012,
+              10014
+            ],
+            "relations": [
+              7208,
+              7209,
+              7210
+            ],
+            "reuse": [
+              775,
+              2685
+            ],
+            "journal": "APPARATI_A4_P05_L05_RUBIA_TENUIFOLIA_JOURNAL_2026-12-02.json",
+            "closure": "APPARATI_A4_P05_L05_RUBIA_TENUIFOLIA_CHIUSURA_2026-12-02.json",
+            "destination": 2689,
+            "completed_source": 2685
+          },
+          "execution_verification": "Specific experimental evidence for alizarin in dyed wool verified (Sukenik 2017), modern root Raman comparison (Davin 2023); ruberythric acid and ancient species identification unresolved."
         }
       ],
-      "execution_status": "in_progress"
+      "execution_status": "administratively_closed_with_reserves",
+      "closure": "APPARATI_A4_P05_L05_VERBALE_CHIUSURA_2026-12-02.json"
     }
   ],
   "counts": {
     "rows": 22,
     "unique": 22,
     "lots": 5,
-    "applied": 21,
-    "pending": 1,
-    "closed_lots": 4,
-    "new_sources": 54,
-    "structured_relations": 47
+    "applied": 22,
+    "pending": 0,
+    "closed_lots": 5,
+    "new_sources": 56,
+    "structured_relations": 50,
+    "inline_bibliographic_links": 30,
+    "internal_crosslinks": 3,
+    "distinct_updated_records": 12,
+    "completed_existing_sources": 2
   },
   "protocol": "For each group read current WP target, confirm existing content and sources/localizers, decide minimal changes and sources/relations, present explicit approval prior to mutation; backup/snapshot, dedup and reread, journal and roadmap. Where apparatus destination not yet identified propose it first; no automatic autonomous monographs, no new images, no A3 reopening, no A5–A8. Retain all reserves, including Centaurea spinosa Griseb., Cistus ladaniferus Stokes, Laurus malabrathum L.; handle separately only if approved. If already covered, document no-op rather than duplicate.",
   "last_reconciled": {
-    "date": "2026-12-01",
-    "lot": "P05-L04",
-    "verbale_commit": "89ea5053a932ba6d954c6c5b2835e92a5371e3c6"
+    "date": "2026-12-02",
+    "lot": "P05",
+    "verbale": "APPARATI_A4_P05_VERBALE_CHIUSURA_2026-12-02.json"
   },
-  "next": {
-    "lot": "P05-L05",
-    "row": 79,
-    "taxon": "Rubia tenuifolia d’Urv."
-  }
+  "next": null
 }
