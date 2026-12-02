@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G07",
   "date": "2026-12-02",
-  "status": "applied_verified_local_report_pending_approval",
+  "status": "approved_applied_verified",
   "user_instruction": "Ok procedi: completamento della verifica e della proposta definitiva; nessuna pubblicazione G07.",
   "proposal": {
     "path": "APPARATI_A7_P04_L02_G07_PROPOSTA_2026-12-02.json",
@@ -78,7 +78,7 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Complete G08 residual preflight and final proposal; no WordPress writes until approved.",
+  "next": "G08 definitive proposal saved; wait for explicit approval before any WordPress write.",
   "formal_approval": "User approved G06 report and G07 final proposal",
   "application": {
     "commit": "6c46b91a5ea6f11d5bf5c76b498ad06bdef5a33e",
@@ -111,8 +111,9 @@
   },
   "next_proposal": {
     "path": "APPARATI_A7_P04_L02_G08_PROPOSTA_2026-12-02.json",
-    "commit": "c252181e0f49fa8689a97ac75220f3e5264188a4",
-    "blob": "9b4e05bd2a341ac7b029b4395d0540cc37fb62b0",
+    "commit": "3fb8bf1c118d43cac7ee641ca6b042453a7c9199",
+    "blob": "f7343f469402b5acff3ea68d63b6841d95cebdbf",
     "verified": true
-  }
+  },
+  "formal_report_approval": "User approved G07 final application report on 2026-12-02."
 }
