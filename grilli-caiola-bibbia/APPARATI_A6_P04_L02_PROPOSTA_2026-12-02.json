@@ -6,7 +6,7 @@
     "quote_candidates": 17,
     "associations": 18,
     "source_candidates": 24,
-    "bibliographic_links": 44,
+    "bibliographic_links": 45,
     "term_links": 9,
     "identifications": 10,
     "generic_no_taxon": 8,
@@ -27,7 +27,8 @@
     "generic_no_taxon": true,
     "unique_source_keys": true,
     "unique_source_urls": true,
-    "all_source_urls_valid": true
+    "all_source_urls_valid": true,
+    "all_candidate_exact_queries_clear": true
   },
   "entries": [
     {
@@ -531,7 +532,11 @@
         },
         {
           "source": 10178,
-          "locator": "Genesi 2:9,17; 3:1–7"
+          "locator": "Genesi 3:1–6 (contesto v7); URL contiene tutto il capitolo"
+        },
+        {
+          "source": "CEI_Gen_2",
+          "locator": "Genesi 2:9,17, contesto dell'albero della conoscenza"
         }
       ],
       "term_links": [],
@@ -1091,7 +1096,7 @@
   "decisions": [
     "18 A6-P03 associations grouped into 17 passages. Narrow Ez31:3–7 and Gen3:1–6 to avoid existing #2353 and #153 respectively; treat wider pericopes as context and preserve original source coordinates in matrix.",
     "1Mac14:12 single sheet for vine and fig. Greek συκῆ distinct from #10040 σῦκον; no new lexical record, defer to A7. Is28:4 H1061 not #155 or #6422; no new lexical record. H842 and generic tree expressions deferred to A7 without taxon or automatic lemma links.",
-    "Reuse #10178 and #10179 chapter-wide URLs with precise relation locators; existing record titles narrower, no title/body change authorized. For Sir24:17 cite CEI direct in body rather than creating duplicate Sir24 CEI URL. Source #775 reused for each table claim. No new source duplicates by prior URL scan of 14 CEI; exact check of all candidates to be completed before approval/application.",
+    "Reuse #10178 and #10179 chapter-wide URLs with precise relation locators; existing record titles narrower, no title/body change authorized. For Sir24:17 cite CEI direct in body rather than creating duplicate Sir24 CEI URL. Source #775 reused for each table claim. No new source duplicates by prior URL scan of 14 CEI; complete exact URL/title checks recorded in this proposal; repeat before application.",
     "Identification candidates are proposed only; two null lemma candidates use source #775 and CEI context; no forced term_id or certainty. Generic eight entries have no plant identification; no new terms or taxa. Cross-reference IDs informational, no reciprocal WP changes proposed. No WordPress writes for L02.",
     "Corrected intermediate candidate-source map index before approval, no WP changes; final source keys, URLs and links reconciled."
   ],
@@ -1099,5 +1104,21 @@
     "All prior reservations retained. Direct CEI chapters and targeted verses read this turn; Greek Sir24:17 and 1Mac14:12 direct; Hebrew interlinear digital witnesses targeted, not critical edition/facsimile. Academic reception and historical Asherah literature not fully read; no unsupported historical claim.",
     "Check complete exact title/URL dedup and source meta, live duplicate/backup immediately before application; some source existing record title narrower, user may decide to broaden later. P04-L01 closed operationally subject to approval of verbale, A7 and A8 not started."
   ],
-  "next": "Explicit approval of proposal; then confirm sources, backup, duplicates, publish only approved records and relations, reread and audit renderer."
+  "next": "Explicit approval of proposal; then confirm sources, backup, duplicates, publish only approved records and relations, reread and audit renderer.",
+  "exact_source_dedup": [
+    {
+      "field": "url",
+      "scanned": 2534,
+      "pages": 6,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "field": "title",
+      "scanned": 2534,
+      "pages": 6,
+      "complete": true,
+      "matches": []
+    }
+  ]
 }
