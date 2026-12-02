@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G11",
   "date": "2026-12-02",
-  "status": "scientific_proposal_pending_approval_and_residual_title_check",
+  "status": "applied_verified_local_report_pending_approval",
   "proposal": {
     "path": "APPARATI_A7_P04_L02_G11_PROPOSTA_2026-12-02.json",
     "commit": "dbe8c164623b99e8a33aa576518e5057bdc6aa34",
@@ -53,7 +53,8 @@
     "All previous reserves retained.",
     "BDB digitized text and interlinear read; original facsimiles not collated.",
     "Do not conflate grain, standing crops and commodity with specific Triticum taxa. No new associations or identifications.",
-    "No WordPress writes G11 before approval. G10 report formal approval pending."
+    "No WordPress writes G11 before approval. G10 report formal approval pending.",
+    "No original facsimile collation. Exact duplicate search is not exhaustive semantic identity. Local renderer not HTTP/browser/head/CSS/JS. Backup metadata only, no physical verification or restore. Live draft audit validated for term and source types, not global role/cache/side-effect instrumentation. Three absent quote coordinates reserved for separate approval."
   ],
   "constraints": {
     "wordpress_writes": 0,
@@ -63,5 +64,87 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Await explicit approval before any WordPress writes; verify exact source titles, quote coordinates, backup/schema/snapshots/duplicates and render drafts."
+  "next": "Approve final G11 report and G12 proposal; complete residual bibliographic and quote alias checks and repeat preflight before G12 writes.",
+  "approval": "User explicitly approved G11 proposal and authorized draft audit and publication.",
+  "final_application": {
+    "path": "APPARATI_A7_P04_L02_G11_VERBALE_CONCLUSIVO_2026-12-02.json",
+    "commit": "68db86a4e8e4992493ef6b58186b6cf16b861f91",
+    "blob": "372e5e40147ccd6897ebcf361726239d1f445f7e",
+    "verified": true,
+    "counts": {
+      "terms_published": 3,
+      "sources_published": 6,
+      "links_applied": 9,
+      "quotes": 0,
+      "identifications": 0,
+      "passage_terms": 0,
+      "images": 0,
+      "wpvibe": 0
+    },
+    "records": [
+      {
+        "id": 10476,
+        "key": "bar_bdb",
+        "modified_gmt": "2026-12-02 18:56:13"
+      },
+      {
+        "id": 10477,
+        "key": "bar_text",
+        "modified_gmt": "2026-12-02 18:56:17"
+      },
+      {
+        "id": 10478,
+        "key": "qamah_bdb",
+        "modified_gmt": "2026-12-02 18:56:22"
+      },
+      {
+        "id": 10479,
+        "key": "qamah_text",
+        "modified_gmt": "2026-12-02 18:56:25"
+      },
+      {
+        "id": 10480,
+        "key": "sheber_bdb",
+        "modified_gmt": "2026-12-02 18:56:30"
+      },
+      {
+        "id": 10481,
+        "key": "sheber_text",
+        "modified_gmt": "2026-12-02 18:56:34"
+      },
+      {
+        "id": 10482,
+        "key": "bar",
+        "modified_gmt": "2026-12-02 18:56:37"
+      },
+      {
+        "id": 10483,
+        "key": "qamah",
+        "modified_gmt": "2026-12-02 18:56:41"
+      },
+      {
+        "id": 10484,
+        "key": "sheber",
+        "modified_gmt": "2026-12-02 18:56:44"
+      }
+    ],
+    "relation_ids": [
+      7505,
+      7506,
+      7507,
+      7508,
+      7509,
+      7510,
+      7511,
+      7512,
+      7513
+    ],
+    "audit": "9/9 draft repeated fingerprints; 9/9 local final main audit, H1 unique, no warnings or notes; no HTTP/browser certification"
+  },
+  "next_proposal": {
+    "path": "APPARATI_A7_P04_L02_G12_PROPOSTA_2026-12-02.json",
+    "commit": "8447c6738aafc78046941081a90ebe89a5d53c18",
+    "blob": "03e12f4c71153f933afceabae678063e832bf864",
+    "verified": true
+  }
 }
