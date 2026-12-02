@@ -1,0 +1,7868 @@
+{
+  "phase": "A5-P03",
+  "date": "2026-12-02",
+  "status": "structured_reconciliation_complete_targeted_CEI_checks_corpus_and_semantic_reserves_open",
+  "approval": "A5-P02 approved with reserves",
+  "checkpoints": [
+    {
+      "file": "APPARATI_A5_P01_REGISTRO_JOURNAL_2026-12-02.json",
+      "blob": "b71bb1f5defb00ffbdc204fab7a352d7aac5d4aa"
+    },
+    {
+      "file": "APPARATI_A5_P02_INVENTARIO_CPT_2026-12-02.json",
+      "blob": "411a01347270714015c76b130407f84f1a4ba1db"
+    },
+    {
+      "file": "APPARATI_A5_P02_INVENTARIO_RELAZIONI_2026-12-02.json",
+      "blob": "069daf670ed0422342503dd83b9d102cd137e74f"
+    },
+    {
+      "file": "APPARATI_A5_P02_JOURNAL_RICONCILIAZIONE_2026-12-02.json",
+      "blob": "aa78e1fb9324c51d02cd7dcb2028064876ea359f"
+    },
+    {
+      "file": "APPARATI_A2_CONCORDANZA_NOMINALE_2026-11-28.md",
+      "blob": "d2df3bc232749305b5852bc0be0a2df67723cae4"
+    }
+  ],
+  "method": "reuse A2 nominal candidates refined selectively from titles/glosses; explicit joins of term IDs to passage_terms and identifications; union of quote IDs, not occurrences or exact semantic coverage; independent word counts only for selected CEI passages; null for corpus counts not established",
+  "denomination_matrix": [
+    {
+      "t7": "T7-L1",
+      "t8": "T8-36",
+      "label7": "Grano",
+      "label8": "Grano ( grano duro)",
+      "match": "candidate_alias_not_taxonomic_equivalence",
+      "delta": 69,
+      "minimum_books8": 5,
+      "books7": 34,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          5750,
+          6178,
+          1839
+        ],
+        "passage_term_ids": [
+          222,
+          223,
+          224,
+          225,
+          383,
+          384,
+          385,
+          386
+        ],
+        "identification_ids": [
+          538,
+          539,
+          589,
+          590,
+          591,
+          594,
+          595,
+          596
+        ],
+        "quote_ids": [
+          218,
+          1488,
+          1836,
+          1837,
+          1838,
+          2214
+        ],
+        "canonical_quote_ids": [
+          218,
+          1488,
+          1836,
+          1837,
+          1838,
+          2214
+        ],
+        "canonical_books": [
+          "DEU",
+          "EXO",
+          "EZK",
+          "ISA",
+          "JHN",
+          "RUT"
+        ],
+        "taxon_candidate_ids": [
+          3953,
+          5747,
+          6177,
+          6254
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 8
+        }
+      },
+      "declared_citations7": 175,
+      "declared_citations8": 106,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L2",
+      "t8": "T8-37",
+      "label7": "Incenso",
+      "label8": "Incenso",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 5,
+      "books7": 29,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          765,
+          766
+        ],
+        "passage_term_ids": [
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125
+        ],
+        "identification_ids": [
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135
+        ],
+        "quote_ids": [
+          717,
+          768,
+          769,
+          770,
+          771,
+          772,
+          773
+        ],
+        "canonical_quote_ids": [
+          717,
+          768,
+          769,
+          770,
+          771,
+          772,
+          773
+        ],
+        "canonical_books": [
+          "EXO",
+          "ISA",
+          "LEV",
+          "MAT",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          760
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 7
+        }
+      },
+      "declared_citations7": 159,
+      "declared_citations8": 159,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L3",
+      "t8": "T8-16",
+      "label7": "Cedro del Libano",
+      "label8": "Cedro (Cedrus)",
+      "match": "candidate_alias_not_taxonomic_equivalence",
+      "delta": 0,
+      "minimum_books8": 4,
+      "books7": 20,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          269
+        ],
+        "passage_term_ids": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "identification_ids": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ],
+        "quote_ids": [
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298
+        ],
+        "canonical_quote_ids": [
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298
+        ],
+        "canonical_books": [
+          "1KI",
+          "2KI",
+          "2SA",
+          "EZK",
+          "ISA",
+          "JDG",
+          "PSA",
+          "SNG",
+          "ZEC"
+        ],
+        "taxon_candidate_ids": [
+          266
+        ],
+        "statuses": {
+          "consolidata": 12,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 70,
+      "declared_citations8": 70,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L4",
+      "t8": "T8-43",
+      "label7": "Lino",
+      "label8": "Lino",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 5,
+      "books7": 18,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          8724,
+          8726,
+          8712,
+          8714,
+          8716
+        ],
+        "passage_term_ids": [
+          462,
+          463,
+          467,
+          468,
+          471
+        ],
+        "identification_ids": [
+          515,
+          696,
+          697
+        ],
+        "quote_ids": [
+          673,
+          1838,
+          8730,
+          8732,
+          8740
+        ],
+        "canonical_quote_ids": [
+          673,
+          1838,
+          8730,
+          8732,
+          8740
+        ],
+        "canonical_books": [
+          "EXO",
+          "JHN",
+          "JOS",
+          "LUK",
+          "MRK"
+        ],
+        "taxon_candidate_ids": [
+          1976
+        ],
+        "statuses": {
+          "consolidata": 2,
+          "probabile": 1,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 68,
+      "declared_citations8": 68,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L5",
+      "t8": "T8-29",
+      "label7": "Fico",
+      "label8": "Fico",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 5,
+      "books7": 25,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          155,
+          6422
+        ],
+        "passage_term_ids": [
+          3,
+          4,
+          6,
+          10,
+          11,
+          13,
+          17,
+          25,
+          30,
+          394,
+          404
+        ],
+        "identification_ids": [
+          3,
+          4,
+          7,
+          13,
+          15,
+          20,
+          26,
+          29,
+          35,
+          617,
+          627
+        ],
+        "quote_ids": [
+          153,
+          154,
+          191,
+          195,
+          196,
+          197,
+          218,
+          222,
+          223,
+          243,
+          5849,
+          6379
+        ],
+        "canonical_quote_ids": [
+          153,
+          154,
+          191,
+          195,
+          196,
+          197,
+          218,
+          222,
+          223,
+          243,
+          5849,
+          6379
+        ],
+        "canonical_books": [
+          "DEU",
+          "GEN",
+          "HAB",
+          "HAG",
+          "ISA",
+          "JDG",
+          "JOL",
+          "LUK",
+          "MIC",
+          "NUM",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          152
+        ],
+        "statuses": {
+          "consolidata": 10,
+          "probabile": 1,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 64,
+      "declared_citations8": 64,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L6",
+      "t8": "T8-77",
+      "label7": "Olivo",
+      "label8": "Ulivo",
+      "match": "candidate_alias_not_taxonomic_equivalence",
+      "delta": 0,
+      "minimum_books8": 5,
+      "books7": 22,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          140
+        ],
+        "passage_term_ids": [
+          1,
+          5,
+          8,
+          9,
+          16,
+          24,
+          54,
+          389,
+          390,
+          391,
+          392,
+          420,
+          422
+        ],
+        "identification_ids": [
+          1,
+          6,
+          9,
+          10,
+          18,
+          30,
+          59,
+          612,
+          613,
+          614,
+          615,
+          634,
+          636
+        ],
+        "quote_ids": [
+          139,
+          191,
+          192,
+          193,
+          218,
+          223,
+          319,
+          378,
+          5966,
+          6373,
+          6375,
+          6377,
+          6379
+        ],
+        "canonical_quote_ids": [
+          139,
+          191,
+          192,
+          193,
+          218,
+          223,
+          319,
+          378,
+          5966,
+          6373,
+          6375,
+          6377,
+          6379
+        ],
+        "canonical_books": [
+          "1CH",
+          "DEU",
+          "EXO",
+          "GEN",
+          "HAB",
+          "HAG",
+          "JDG",
+          "JOB",
+          "NEH"
+        ],
+        "taxon_candidate_ids": [
+          129
+        ],
+        "statuses": {
+          "consolidata": 13,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 56,
+      "declared_citations8": 56,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L7",
+      "t8": "T8-78",
+      "label7": "Vite",
+      "label8": "Vite",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 5,
+      "books7": 24,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          145,
+          190,
+          4160
+        ],
+        "passage_term_ids": [
+          2,
+          7,
+          12,
+          18,
+          26,
+          31,
+          351,
+          393,
+          414,
+          415,
+          419,
+          421,
+          423
+        ],
+        "identification_ids": [
+          2,
+          8,
+          14,
+          19,
+          25,
+          28,
+          34,
+          464,
+          616,
+          628,
+          629,
+          633,
+          635,
+          637
+        ],
+        "quote_ids": [
+          144,
+          191,
+          197,
+          218,
+          222,
+          223,
+          243,
+          381,
+          4162,
+          5454,
+          5849,
+          5925,
+          5966,
+          6379
+        ],
+        "canonical_quote_ids": [
+          144,
+          191,
+          197,
+          218,
+          222,
+          223,
+          243,
+          381,
+          4162,
+          5454,
+          5849,
+          5925,
+          5966,
+          6379
+        ],
+        "canonical_books": [
+          "DEU",
+          "HAB",
+          "HAG",
+          "JDG",
+          "JER",
+          "JHN",
+          "JOB",
+          "JOL",
+          "MIC",
+          "NUM",
+          "PSA",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          143,
+          4144
+        ],
+        "statuses": {
+          "consolidata": 13,
+          "probabile": 0,
+          "controversa": 1
+        }
+      },
+      "declared_citations7": 48,
+      "declared_citations8": 48,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L8",
+      "t8": "T8-30",
+      "label7": "Frumento",
+      "label8": "Frumento (grano tenero)",
+      "match": "candidate_alias_not_taxonomic_equivalence",
+      "delta": 0,
+      "minimum_books8": 5,
+      "books7": 18,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          5750
+        ],
+        "passage_term_ids": [
+          383
+        ],
+        "identification_ids": [
+          538,
+          539
+        ],
+        "quote_ids": [
+          218
+        ],
+        "canonical_quote_ids": [
+          218
+        ],
+        "canonical_books": [
+          "DEU"
+        ],
+        "taxon_candidate_ids": [
+          3953,
+          5747
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 42,
+      "declared_citations8": 42,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L9",
+      "t8": "T8-60",
+      "label7": "Palma",
+      "label8": "Palma da datteri",
+      "match": "candidate_alias_not_taxonomic_equivalence",
+      "delta": 0,
+      "minimum_books8": 5,
+      "books7": 16,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          310,
+          311,
+          350
+        ],
+        "passage_term_ids": [
+          45,
+          46,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          55,
+          56,
+          57
+        ],
+        "identification_ids": [
+          49,
+          50,
+          51,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          62,
+          63
+        ],
+        "quote_ids": [
+          null,
+          222,
+          274,
+          315,
+          316,
+          317,
+          319,
+          320,
+          321,
+          322,
+          353
+        ],
+        "canonical_quote_ids": [
+          222,
+          274,
+          315,
+          316,
+          317,
+          319,
+          320,
+          321,
+          322,
+          353
+        ],
+        "canonical_books": [
+          "EXO",
+          "JDG",
+          "JER",
+          "JHN",
+          "JOL",
+          "LEV",
+          "NEH",
+          "PSA",
+          "REV",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          308
+        ],
+        "statuses": {
+          "consolidata": 8,
+          "probabile": 2,
+          "controversa": 1
+        }
+      },
+      "declared_citations7": 39,
+      "declared_citations8": 39,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L10",
+      "t8": "T8-59",
+      "label7": "Orzo",
+      "label8": "Orzo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 5,
+      "books7": 18,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1839
+        ],
+        "passage_term_ids": [
+          222,
+          223,
+          224,
+          225
+        ],
+        "identification_ids": [],
+        "quote_ids": [
+          218,
+          1836,
+          1837,
+          1838
+        ],
+        "canonical_quote_ids": [
+          218,
+          1836,
+          1837,
+          1838
+        ],
+        "canonical_books": [
+          "DEU",
+          "EXO",
+          "JHN",
+          "RUT"
+        ],
+        "taxon_candidate_ids": [],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 38,
+      "declared_citations8": 38,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L11",
+      "t8": "T8-10",
+      "label7": "Canna",
+      "label8": "Canna",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 4,
+      "books7": 11,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          1586,
+          2250,
+          4318
+        ],
+        "passage_term_ids": [
+          203,
+          204,
+          205,
+          207,
+          254,
+          255,
+          256,
+          257,
+          345
+        ],
+        "identification_ids": [
+          237,
+          238,
+          239,
+          240,
+          241,
+          296,
+          297,
+          298,
+          299,
+          379,
+          458,
+          475,
+          505,
+          688,
+          689,
+          699,
+          700,
+          701,
+          702,
+          703,
+          709,
+          710
+        ],
+        "quote_ids": [
+          717,
+          1113,
+          1142,
+          1587,
+          1588,
+          2165,
+          2247,
+          2248,
+          2249,
+          4319
+        ],
+        "canonical_quote_ids": [
+          717,
+          1113,
+          1142,
+          1587,
+          1588,
+          2165,
+          2247,
+          2248,
+          2249,
+          4319
+        ],
+        "canonical_books": [
+          "1KI",
+          "3JN",
+          "EXO",
+          "EZK",
+          "ISA",
+          "JER",
+          "JON",
+          "MAT",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          1583,
+          2243,
+          2876,
+          4076,
+          4296,
+          4880,
+          8330,
+          9544,
+          9622
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 22
+        }
+      },
+      "declared_citations7": 37,
+      "declared_citations8": 37,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L12",
+      "t8": "T8-49",
+      "label7": "Melograno",
+      "label8": "Melograno",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 4,
+      "books7": 13,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          214
+        ],
+        "passage_term_ids": [
+          14,
+          15,
+          19,
+          20,
+          21,
+          22,
+          23,
+          27,
+          28,
+          29,
+          32,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413
+        ],
+        "identification_ids": [
+          16,
+          17,
+          21,
+          22,
+          23,
+          24,
+          27,
+          31,
+          32,
+          33,
+          36
+        ],
+        "quote_ids": [
+          195,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          241,
+          242,
+          243,
+          244,
+          5454,
+          5902,
+          5904,
+          5906,
+          5917,
+          5919,
+          5921,
+          5923,
+          5925
+        ],
+        "canonical_quote_ids": [
+          195,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          241,
+          242,
+          243,
+          244,
+          5454,
+          5902,
+          5904,
+          5906,
+          5917,
+          5919,
+          5921,
+          5923,
+          5925
+        ],
+        "canonical_books": [
+          "1KI",
+          "1SA",
+          "2CH",
+          "2KI",
+          "DEU",
+          "EXO",
+          "HAG",
+          "JER",
+          "JOL",
+          "NUM",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          212
+        ],
+        "statuses": {
+          "consolidata": 10,
+          "probabile": 1,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 31,
+      "declared_citations8": 31,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L13",
+      "t8": null,
+      "label7": "Rovo",
+      "label8": null,
+      "match": "no_match",
+      "delta": null,
+      "minimum_books8": null,
+      "books7": 8,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2710,
+          2711,
+          2712,
+          2713,
+          2759,
+          3545,
+          2170
+        ],
+        "passage_term_ids": [
+          248,
+          298,
+          299,
+          301,
+          302,
+          303,
+          305,
+          306,
+          330,
+          332,
+          333,
+          464
+        ],
+        "identification_ids": [
+          362,
+          363,
+          365,
+          366,
+          367,
+          368,
+          369,
+          372,
+          373,
+          430,
+          431,
+          439,
+          440,
+          468,
+          471,
+          472,
+          479,
+          480,
+          518,
+          706
+        ],
+        "quote_ids": [
+          2168,
+          2715,
+          2716,
+          2718,
+          2719,
+          2720,
+          2757,
+          2758,
+          3450,
+          3546,
+          3547,
+          8734
+        ],
+        "canonical_quote_ids": [
+          2168,
+          2715,
+          2716,
+          2718,
+          2719,
+          2720,
+          2757,
+          2758,
+          3450,
+          3546,
+          3547,
+          8734
+        ],
+        "canonical_books": [
+          "DEU",
+          "EXO",
+          "EZK",
+          "GEN",
+          "ISA",
+          "JDG",
+          "LUK",
+          "MIC",
+          "PRO"
+        ],
+        "taxon_candidate_ids": [
+          1990,
+          2708,
+          2732,
+          2760,
+          3447,
+          3535,
+          4218,
+          4243,
+          4269,
+          4353,
+          9600
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 20
+        }
+      },
+      "declared_citations7": 28,
+      "declared_citations8": null,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L14",
+      "t8": "T8-66",
+      "label7": "Querce",
+      "label8": "Quercia",
+      "match": "candidate_alias_not_taxonomic_equivalence",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 9,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          563,
+          562,
+          8138
+        ],
+        "passage_term_ids": [
+          89,
+          93,
+          285,
+          286,
+          287,
+          453,
+          454,
+          456
+        ],
+        "identification_ids": [
+          105,
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          342,
+          681,
+          682,
+          683,
+          687
+        ],
+        "quote_ids": [
+          297,
+          565,
+          568,
+          569,
+          2457,
+          8056,
+          8069,
+          8142
+        ],
+        "canonical_quote_ids": [
+          297,
+          565,
+          568,
+          569,
+          2457,
+          8056,
+          8069,
+          8142
+        ],
+        "canonical_books": [
+          "GEN",
+          "HOS",
+          "ISA",
+          "JOS",
+          "ZEC"
+        ],
+        "taxon_candidate_ids": [
+          557,
+          2291,
+          2455,
+          2464,
+          2540
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 12
+        }
+      },
+      "declared_citations7": 28,
+      "declared_citations8": 28,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L15",
+      "t8": "T8-2",
+      "label7": "Acacia",
+      "label8": "Acacie",
+      "match": "candidate_alias_not_taxonomic_equivalence",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 3,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          4373
+        ],
+        "passage_term_ids": [
+          357,
+          358,
+          359
+        ],
+        "identification_ids": [
+          481,
+          482,
+          483,
+          484,
+          485,
+          486,
+          487
+        ],
+        "quote_ids": [
+          531,
+          4374,
+          4403
+        ],
+        "canonical_quote_ids": [
+          531,
+          4374,
+          4403
+        ],
+        "canonical_books": [
+          "EXO",
+          "ISA"
+        ],
+        "taxon_candidate_ids": [
+          4353,
+          4381,
+          4409
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 7
+        }
+      },
+      "declared_citations7": 25,
+      "declared_citations8": 25,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L16",
+      "t8": "T8-20",
+      "label7": "Cipresso",
+      "label8": "Cipresso",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 4,
+      "books7": 4,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          1556,
+          7781
+        ],
+        "passage_term_ids": [
+          195,
+          196,
+          199,
+          200,
+          201,
+          202,
+          447,
+          448,
+          449
+        ],
+        "identification_ids": [
+          228,
+          229,
+          232,
+          233,
+          234,
+          235,
+          306,
+          477,
+          478,
+          675,
+          676,
+          677
+        ],
+        "quote_ids": [
+          294,
+          297,
+          531,
+          1559,
+          1560,
+          1563,
+          7755,
+          7775,
+          7777
+        ],
+        "canonical_quote_ids": [
+          294,
+          297,
+          531,
+          1559,
+          1560,
+          1563,
+          7755,
+          7775,
+          7777
+        ],
+        "canonical_books": [
+          "1KI",
+          "EZK",
+          "ISA",
+          "PSA",
+          "SIR",
+          "SNG",
+          "ZEC"
+        ],
+        "taxon_candidate_ids": [
+          1551,
+          2271,
+          4328
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 1,
+          "controversa": 11
+        }
+      },
+      "declared_citations7": 23,
+      "declared_citations8": 23,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L17",
+      "t8": "T8-9",
+      "label7": "Balsamo",
+      "label8": "Balsamo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 6,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          603,
+          7698
+        ],
+        "passage_term_ids": [
+          102,
+          103,
+          104,
+          105,
+          117,
+          118,
+          446
+        ],
+        "identification_ids": [
+          109,
+          110,
+          111,
+          112,
+          125,
+          126,
+          127,
+          128,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          509,
+          510,
+          511,
+          512,
+          666,
+          667,
+          668,
+          669,
+          670,
+          671,
+          673
+        ],
+        "quote_ids": [
+          474,
+          606,
+          607,
+          608,
+          751,
+          752,
+          7700
+        ],
+        "canonical_quote_ids": [
+          474,
+          606,
+          607,
+          608,
+          751,
+          752,
+          7700
+        ],
+        "canonical_books": [
+          "EZK",
+          "GEN",
+          "JER",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          597,
+          747,
+          1307,
+          5690
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 25
+        }
+      },
+      "declared_citations7": 22,
+      "declared_citations8": 22,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L18",
+      "t8": "T8-33",
+      "label7": "Giglio",
+      "label8": "Giglio",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 4,
+      "books7": 8,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          708,
+          1859
+        ],
+        "passage_term_ids": [
+          111,
+          112,
+          226,
+          227,
+          237,
+          238,
+          378,
+          379
+        ],
+        "identification_ids": [
+          118,
+          119,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          343,
+          497,
+          498,
+          521,
+          532,
+          535,
+          645,
+          646,
+          647,
+          648,
+          654,
+          714,
+          715
+        ],
+        "quote_ids": [
+          712,
+          713,
+          1330,
+          1857,
+          1858,
+          2123,
+          2124,
+          5496
+        ],
+        "canonical_quote_ids": [
+          712,
+          713,
+          1330,
+          1857,
+          1858,
+          2123,
+          2124,
+          5496
+        ],
+        "canonical_books": [
+          "1KI",
+          "2CH",
+          "HOS",
+          "LUK",
+          "MAT",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          699,
+          1897,
+          1966,
+          1971,
+          2114,
+          2129,
+          2134,
+          2585,
+          4774,
+          9678
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 21
+        }
+      },
+      "declared_citations7": 16,
+      "declared_citations8": 16,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L19",
+      "t8": "T8-53",
+      "label7": "Mirra",
+      "label8": "Mirra",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 4,
+      "books7": 8,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1332,
+          1333
+        ],
+        "passage_term_ids": [
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174
+        ],
+        "identification_ids": [
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211
+        ],
+        "quote_ids": [
+          673,
+          715,
+          716,
+          717,
+          771,
+          773,
+          1142,
+          1328,
+          1329,
+          1330
+        ],
+        "canonical_quote_ids": [
+          673,
+          715,
+          716,
+          717,
+          771,
+          773,
+          1142,
+          1328,
+          1329,
+          1330
+        ],
+        "canonical_books": [
+          "EST",
+          "EXO",
+          "JHN",
+          "MAT",
+          "PRO",
+          "PSA",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          1326
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 10
+        }
+      },
+      "declared_citations7": 16,
+      "declared_citations8": 16,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L20",
+      "t8": "T8-46",
+      "label7": "Mandorlo",
+      "label8": "Mandorlo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 5,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          470,
+          471
+        ],
+        "passage_term_ids": [
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "identification_ids": [],
+        "quote_ids": [
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479
+        ],
+        "canonical_quote_ids": [
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479
+        ],
+        "canonical_books": [
+          "ECC",
+          "EXO",
+          "GEN",
+          "JER",
+          "NUM"
+        ],
+        "taxon_candidate_ids": [],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 11,
+      "declared_citations8": 11,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L21",
+      "t8": "T8-35",
+      "label7": "Giunco",
+      "label8": "Giunco",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 5,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          435,
+          835,
+          496
+        ],
+        "passage_term_ids": [
+          73,
+          81,
+          131,
+          132,
+          133,
+          327,
+          328
+        ],
+        "identification_ids": [
+          83,
+          91,
+          141,
+          142,
+          143,
+          418,
+          419,
+          420,
+          421,
+          422,
+          423,
+          424,
+          425,
+          426
+        ],
+        "quote_ids": [
+          437,
+          441,
+          498,
+          837,
+          838,
+          3331,
+          3332
+        ],
+        "canonical_quote_ids": [
+          437,
+          441,
+          498,
+          837,
+          838,
+          3331,
+          3332
+        ],
+        "canonical_books": [
+          "GEN",
+          "ISA",
+          "JOB"
+        ],
+        "taxon_candidate_ids": [
+          427,
+          831,
+          3329,
+          3352,
+          3375
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 14
+        }
+      },
+      "declared_citations7": 14,
+      "declared_citations8": 14,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L22",
+      "t8": null,
+      "label7": "Cardi",
+      "label8": null,
+      "match": "no_match",
+      "delta": null,
+      "minimum_books8": null,
+      "books7": 8,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          927,
+          2093,
+          8479,
+          4182
+        ],
+        "passage_term_ids": [
+          140,
+          141,
+          233,
+          234,
+          329,
+          331,
+          352,
+          353,
+          459,
+          460
+        ],
+        "identification_ids": [
+          153,
+          154,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          266,
+          267,
+          270,
+          271,
+          427,
+          428,
+          429,
+          432,
+          433,
+          436,
+          437,
+          465,
+          466,
+          533,
+          534,
+          652,
+          653
+        ],
+        "quote_ids": [
+          293,
+          929,
+          930,
+          931,
+          1857,
+          2089,
+          2090,
+          3484,
+          4183
+        ],
+        "canonical_quote_ids": [
+          293,
+          929,
+          930,
+          931,
+          1857,
+          2089,
+          2090,
+          3484,
+          4183
+        ],
+        "canonical_books": [
+          "2CH",
+          "2KI",
+          "GEN",
+          "HEB",
+          "HOS",
+          "ISA",
+          "JOB",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          922,
+          942,
+          957,
+          2080,
+          2104,
+          3408,
+          3482,
+          3996,
+          4000,
+          4178
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 25
+        }
+      },
+      "declared_citations7": 13,
+      "declared_citations8": null,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L23",
+      "t8": "T8-38",
+      "label7": "Issòpo",
+      "label8": "Issòpo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 4,
+      "books7": 5,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2142,
+          2148
+        ],
+        "passage_term_ids": [
+          243,
+          369,
+          370,
+          371,
+          372,
+          432,
+          433
+        ],
+        "identification_ids": [
+          278,
+          279,
+          280,
+          281,
+          282,
+          442,
+          658,
+          659
+        ],
+        "quote_ids": [
+          2143,
+          2144,
+          2145,
+          2146,
+          2149,
+          7161,
+          7163
+        ],
+        "canonical_quote_ids": [
+          2143,
+          2144,
+          2145,
+          2146,
+          2149,
+          7161,
+          7163
+        ],
+        "canonical_books": [
+          "1KI",
+          "EXO",
+          "HEB",
+          "JHN",
+          "LEV",
+          "NUM",
+          "PSA"
+        ],
+        "taxon_candidate_ids": [
+          2140,
+          3561
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 5,
+          "controversa": 3
+        }
+      },
+      "declared_citations7": 11,
+      "declared_citations8": 11,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L24",
+      "t8": "T8-76",
+      "label7": "Terebinto",
+      "label8": "Terebinto",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 4,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          561,
+          562
+        ],
+        "passage_term_ids": [
+          89,
+          91,
+          97,
+          99,
+          100,
+          258,
+          259,
+          260,
+          261,
+          262,
+          453,
+          454,
+          455,
+          457
+        ],
+        "identification_ids": [
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          308,
+          309,
+          310,
+          311,
+          312,
+          340,
+          681,
+          682,
+          683,
+          684,
+          685,
+          686
+        ],
+        "quote_ids": [
+          565,
+          566,
+          567,
+          568,
+          569,
+          570,
+          571,
+          572,
+          573,
+          574,
+          3789,
+          8056,
+          8069,
+          8140
+        ],
+        "canonical_quote_ids": [
+          565,
+          566,
+          567,
+          568,
+          569,
+          570,
+          571,
+          572,
+          573,
+          574,
+          3789,
+          8056,
+          8069,
+          8140
+        ],
+        "canonical_books": [
+          "1CH",
+          "1KI",
+          "1SA",
+          "2SA",
+          "EZK",
+          "GEN",
+          "HOS",
+          "ISA",
+          "JDG",
+          "SIR"
+        ],
+        "taxon_candidate_ids": [
+          557,
+          2291,
+          2464,
+          2540
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 6,
+          "controversa": 16
+        }
+      },
+      "declared_citations7": 10,
+      "declared_citations8": 10,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L25",
+      "t8": "T8-8",
+      "label7": "Assenzio",
+      "label8": "Assenzio",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 4,
+      "books7": 6,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1365
+        ],
+        "passage_term_ids": [
+          178,
+          180,
+          182,
+          442,
+          443
+        ],
+        "identification_ids": [
+          499,
+          500,
+          501,
+          502,
+          503,
+          504
+        ],
+        "quote_ids": [
+          1361,
+          1362,
+          1363,
+          4830,
+          4831
+        ],
+        "canonical_quote_ids": [
+          1361,
+          1362,
+          1363,
+          4830,
+          4831
+        ],
+        "canonical_books": [
+          "AMO",
+          "DEU",
+          "JER",
+          "LAM"
+        ],
+        "taxon_candidate_ids": [
+          4836,
+          4856
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 6
+        }
+      },
+      "declared_citations7": 10,
+      "declared_citations8": 10,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L26",
+      "t8": "T8-72",
+      "label7": "Sicomòro",
+      "label8": "Sicomòro",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 4,
+      "books7": 5,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          374,
+          375,
+          376
+        ],
+        "passage_term_ids": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66
+        ],
+        "identification_ids": [],
+        "quote_ids": [
+          377,
+          378,
+          379,
+          380,
+          381,
+          382,
+          383,
+          384
+        ],
+        "canonical_quote_ids": [
+          377,
+          378,
+          379,
+          380,
+          381,
+          382,
+          383,
+          384
+        ],
+        "canonical_books": [
+          "1CH",
+          "1KI",
+          "2CH",
+          "AMO",
+          "ISA",
+          "LUK",
+          "PSA"
+        ],
+        "taxon_candidate_ids": [],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 8,
+      "declared_citations8": 8,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L27",
+      "t8": "T8-80",
+      "label7": "Zizzania",
+      "label8": "Zizzania",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          979
+        ],
+        "passage_term_ids": [
+          142
+        ],
+        "identification_ids": [
+          165,
+          513
+        ],
+        "quote_ids": [
+          978
+        ],
+        "canonical_quote_ids": [
+          978
+        ],
+        "canonical_books": [
+          "MAT"
+        ],
+        "taxon_candidate_ids": [
+          973,
+          1981
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 8,
+      "declared_citations8": 8,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L28",
+      "t8": "T8-5",
+      "label7": "Aloe",
+      "label8": "Aloe",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 6,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          709,
+          683
+        ],
+        "passage_term_ids": [
+          108,
+          113,
+          114,
+          115,
+          116
+        ],
+        "identification_ids": [
+          115,
+          120,
+          121,
+          122,
+          123,
+          124,
+          408,
+          409,
+          410,
+          694
+        ],
+        "quote_ids": [
+          673,
+          714,
+          715,
+          716,
+          717
+        ],
+        "canonical_quote_ids": [
+          673,
+          714,
+          715,
+          716,
+          717
+        ],
+        "canonical_books": [
+          "JHN",
+          "NUM",
+          "PRO",
+          "PSA",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          666,
+          700,
+          737,
+          3212
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 10
+        }
+      },
+      "declared_citations7": 6,
+      "declared_citations8": 6,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L29",
+      "t8": "T8-47",
+      "label7": "Mandràgora",
+      "label8": "Mandràgora",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 5,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          5710
+        ],
+        "passage_term_ids": [
+          381,
+          382
+        ],
+        "identification_ids": [
+          536,
+          537,
+          649,
+          650
+        ],
+        "quote_ids": [
+          5711,
+          5712
+        ],
+        "canonical_quote_ids": [
+          5711,
+          5712
+        ],
+        "canonical_books": [
+          "GEN",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          5696,
+          6599
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 4
+        }
+      },
+      "declared_citations7": 6,
+      "declared_citations8": 6,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L30",
+      "t8": "T8-52",
+      "label7": "Mirto",
+      "label8": "Mirto",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          528,
+          529
+        ],
+        "passage_term_ids": [
+          83,
+          84,
+          85,
+          86,
+          87,
+          88
+        ],
+        "identification_ids": [
+          93,
+          94,
+          95,
+          96,
+          97
+        ],
+        "quote_ids": [
+          316,
+          319,
+          531,
+          532,
+          533,
+          534
+        ],
+        "canonical_quote_ids": [
+          316,
+          319,
+          531,
+          532,
+          533,
+          534
+        ],
+        "canonical_books": [
+          "EST",
+          "ISA",
+          "LEV",
+          "NEH",
+          "ZEC"
+        ],
+        "taxon_candidate_ids": [
+          525
+        ],
+        "statuses": {
+          "consolidata": 4,
+          "probabile": 1,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 6,
+      "declared_citations8": 6,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L31",
+      "t8": "T8-69",
+      "label7": "Salice",
+      "label8": "Salice",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 2,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2408,
+          2409
+        ],
+        "passage_term_ids": [
+          271,
+          272,
+          273,
+          319,
+          320,
+          321
+        ],
+        "identification_ids": [
+          320,
+          321,
+          384,
+          385,
+          386,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392,
+          393,
+          394
+        ],
+        "quote_ids": [
+          316,
+          2411,
+          2412,
+          2978,
+          2979,
+          2980
+        ],
+        "canonical_quote_ids": [
+          316,
+          2411,
+          2412,
+          2978,
+          2979,
+          2980
+        ],
+        "canonical_books": [
+          "EZK",
+          "ISA",
+          "JOB",
+          "LEV",
+          "PSA"
+        ],
+        "taxon_candidate_ids": [
+          2402,
+          2976,
+          3016,
+          3028,
+          3050,
+          3073
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 13
+        }
+      },
+      "declared_citations7": 6,
+      "declared_citations8": 6,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L32",
+      "t8": "T8-70",
+      "label7": "Sandalo",
+      "label8": "Sandalo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2448,
+          2449
+        ],
+        "passage_term_ids": [
+          282,
+          283,
+          284
+        ],
+        "identification_ids": [
+          330,
+          331,
+          332,
+          405,
+          406,
+          407
+        ],
+        "quote_ids": [
+          2451,
+          2452,
+          2453
+        ],
+        "canonical_quote_ids": [
+          2451,
+          2452,
+          2453
+        ],
+        "canonical_books": [
+          "1KI",
+          "2CH"
+        ],
+        "taxon_candidate_ids": [
+          2441,
+          3212
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 6
+        }
+      },
+      "declared_citations7": 6,
+      "declared_citations8": 6,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L33",
+      "t8": "T8-17",
+      "label7": "Cetriolo",
+      "label8": "Cetriolo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 3,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1460,
+          1461
+        ],
+        "passage_term_ids": [
+          190,
+          191
+        ],
+        "identification_ids": [
+          220,
+          221,
+          223,
+          224
+        ],
+        "quote_ids": [
+          626,
+          1459
+        ],
+        "canonical_quote_ids": [
+          626,
+          1459
+        ],
+        "canonical_books": [
+          "ISA",
+          "NUM"
+        ],
+        "taxon_candidate_ids": [
+          1456,
+          1477
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 4
+        }
+      },
+      "declared_citations7": 5,
+      "declared_citations8": 5,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L34",
+      "t8": "T8-18",
+      "label7": "Cinnamòmo",
+      "label8": "Cinnamòmo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 3,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1145,
+          1146
+        ],
+        "passage_term_ids": [
+          151,
+          152,
+          153,
+          154,
+          155
+        ],
+        "identification_ids": [
+          178,
+          179,
+          180,
+          181,
+          182
+        ],
+        "quote_ids": [
+          716,
+          717,
+          1142,
+          1143,
+          1144
+        ],
+        "canonical_quote_ids": [
+          716,
+          717,
+          1142,
+          1143,
+          1144
+        ],
+        "canonical_books": [
+          "EXO",
+          "PRO",
+          "REV",
+          "SIR",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          1133
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 5
+        }
+      },
+      "declared_citations7": 5,
+      "declared_citations8": 5,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L35",
+      "t8": "T8-48",
+      "label7": "Melo",
+      "label8": "Melo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 5,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2428
+        ],
+        "passage_term_ids": [
+          276,
+          277,
+          278,
+          279,
+          280,
+          281
+        ],
+        "identification_ids": [
+          324,
+          325,
+          326,
+          327,
+          328,
+          329,
+          517,
+          601,
+          602,
+          603,
+          604,
+          605,
+          606,
+          607,
+          608,
+          609,
+          610,
+          611
+        ],
+        "quote_ids": [
+          222,
+          2430,
+          2431,
+          2432,
+          2433,
+          2434
+        ],
+        "canonical_quote_ids": [
+          222,
+          2430,
+          2431,
+          2432,
+          2433,
+          2434
+        ],
+        "canonical_books": [
+          "JOL",
+          "PRO",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          1995,
+          2420,
+          6332
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 18
+        }
+      },
+      "declared_citations7": 5,
+      "declared_citations8": 5,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L36",
+      "t8": "T8-55",
+      "label7": "Nardo",
+      "label8": "Nardo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 4,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          7227,
+          7229
+        ],
+        "passage_term_ids": [
+          436,
+          437,
+          438,
+          439,
+          440
+        ],
+        "identification_ids": [
+          522,
+          661,
+          662,
+          663,
+          664
+        ],
+        "quote_ids": [
+          244,
+          717,
+          7231,
+          7233,
+          7235
+        ],
+        "canonical_quote_ids": [
+          244,
+          717,
+          7231,
+          7233,
+          7235
+        ],
+        "canonical_books": [
+          "JHN",
+          "MRK",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          2022
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 5
+        }
+      },
+      "declared_citations7": 5,
+      "declared_citations8": 5,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L37",
+      "t8": "T8-63",
+      "label7": "Pistacchio",
+      "label8": "Pistacchio",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2324
+        ],
+        "passage_term_ids": [
+          263
+        ],
+        "identification_ids": [
+          314
+        ],
+        "quote_ids": [
+          474
+        ],
+        "canonical_quote_ids": [
+          474
+        ],
+        "canonical_books": [
+          "GEN"
+        ],
+        "taxon_candidate_ids": [
+          2312
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 1
+        }
+      },
+      "declared_citations7": 5,
+      "declared_citations8": 5,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L38",
+      "t8": "T8-71",
+      "label7": "Senape",
+      "label8": "Senape",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 2,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          811
+        ],
+        "passage_term_ids": [
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "identification_ids": [
+          136,
+          137,
+          138,
+          139,
+          140,
+          399,
+          400,
+          401,
+          444
+        ],
+        "quote_ids": [
+          813,
+          814,
+          815,
+          816,
+          817
+        ],
+        "canonical_quote_ids": [
+          813,
+          814,
+          815,
+          816,
+          817
+        ],
+        "canonical_books": [
+          "LUK",
+          "MAT",
+          "MRK"
+        ],
+        "taxon_candidate_ids": [
+          807,
+          3152,
+          3597
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 9
+        }
+      },
+      "declared_citations7": 5,
+      "declared_citations8": 5,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L39",
+      "t8": "T8-7",
+      "label7": "Aneto",
+      "label8": "Aneto",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 3,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          4725
+        ],
+        "passage_term_ids": [
+          366
+        ],
+        "identification_ids": [
+          496
+        ],
+        "quote_ids": [
+          1490
+        ],
+        "canonical_quote_ids": [
+          1490
+        ],
+        "canonical_books": [
+          "MAT"
+        ],
+        "taxon_candidate_ids": [
+          4727
+        ],
+        "statuses": {
+          "consolidata": 1,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 4,
+      "declared_citations8": 4,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L40",
+      "t8": "T8-12",
+      "label7": "Cannella",
+      "label8": "Cannella",
+      "match": "literal_normalized",
+      "delta": 1,
+      "minimum_books8": 2,
+      "books7": 2,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1145,
+          1146
+        ],
+        "passage_term_ids": [
+          151,
+          152,
+          153,
+          154,
+          155
+        ],
+        "identification_ids": [
+          178,
+          179,
+          180,
+          181,
+          182
+        ],
+        "quote_ids": [
+          716,
+          717,
+          1142,
+          1143,
+          1144
+        ],
+        "canonical_quote_ids": [
+          716,
+          717,
+          1142,
+          1143,
+          1144
+        ],
+        "canonical_books": [
+          "EXO",
+          "PRO",
+          "REV",
+          "SIR",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          1133
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 5
+        }
+      },
+      "declared_citations7": 4,
+      "declared_citations8": 3,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L41",
+      "t8": "T8-15",
+      "label7": "Cassia",
+      "label8": "Cassia",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 3,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          1114,
+          1115
+        ],
+        "passage_term_ids": [
+          148,
+          149,
+          150
+        ],
+        "identification_ids": [
+          176,
+          177,
+          417
+        ],
+        "quote_ids": [
+          715,
+          1112,
+          1113
+        ],
+        "canonical_quote_ids": [
+          715,
+          1112,
+          1113
+        ],
+        "canonical_books": [
+          "EXO",
+          "EZK",
+          "PSA"
+        ],
+        "taxon_candidate_ids": [
+          1104,
+          3293
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 3
+        }
+      },
+      "declared_citations7": 4,
+      "declared_citations8": 4,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-L42",
+      "t8": "T8-25",
+      "label7": "Cumino",
+      "label8": "Cumino",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1491,
+          1492
+        ],
+        "passage_term_ids": [
+          192,
+          193,
+          194
+        ],
+        "identification_ids": [
+          225,
+          226,
+          227
+        ],
+        "quote_ids": [
+          1488,
+          1489,
+          1490
+        ],
+        "canonical_quote_ids": [
+          1488,
+          1489,
+          1490
+        ],
+        "canonical_books": [
+          "ISA",
+          "MAT"
+        ],
+        "taxon_candidate_ids": [
+          1485
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 3,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 4,
+      "declared_citations8": 4,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R1",
+      "t8": "T8-34",
+      "label7": "Ginestra",
+      "label8": "Ginestra",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          1603
+        ],
+        "passage_term_ids": [
+          209,
+          289,
+          290
+        ],
+        "identification_ids": [
+          242,
+          344,
+          345,
+          346
+        ],
+        "quote_ids": [
+          1601,
+          2604,
+          2606
+        ],
+        "canonical_quote_ids": [
+          1601,
+          2604,
+          2606
+        ],
+        "canonical_books": [
+          "1KI",
+          "JOB",
+          "PSA"
+        ],
+        "taxon_candidate_ids": [
+          1598,
+          2610
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 2,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 4,
+      "declared_citations8": 4,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R2",
+      "t8": "T8-41",
+      "label7": "Lenticchia",
+      "label8": "Lenticchia",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 3,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          5455
+        ],
+        "passage_term_ids": [
+          373,
+          387
+        ],
+        "identification_ids": [
+          523,
+          597,
+          598,
+          599
+        ],
+        "quote_ids": [
+          2214,
+          4121,
+          5453,
+          6276
+        ],
+        "canonical_quote_ids": [
+          2214,
+          4121,
+          5453,
+          6276
+        ],
+        "canonical_books": [
+          "2SA",
+          "EZK",
+          "GEN"
+        ],
+        "taxon_candidate_ids": [
+          1961
+        ],
+        "statuses": {
+          "consolidata": 4,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 4,
+      "declared_citations8": 4,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R3",
+      "t8": null,
+      "label7": "Ricino",
+      "label8": null,
+      "match": "no_match",
+      "delta": null,
+      "minimum_books8": null,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2641
+        ],
+        "passage_term_ids": [
+          292
+        ],
+        "identification_ids": [
+          348,
+          349
+        ],
+        "quote_ids": [
+          2642
+        ],
+        "canonical_quote_ids": [
+          2642
+        ],
+        "canonical_books": [
+          "JON"
+        ],
+        "taxon_candidate_ids": [
+          1944,
+          2639
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 1,
+          "controversa": 1
+        }
+      },
+      "declared_citations7": 4,
+      "declared_citations8": null,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R4",
+      "t8": "T8-67",
+      "label7": "Rosa",
+      "label8": "Rosa",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2054,
+          2193
+        ],
+        "passage_term_ids": [
+          229,
+          230,
+          249,
+          250,
+          297
+        ],
+        "identification_ids": [
+          261,
+          262,
+          354,
+          355,
+          360,
+          361,
+          514,
+          519,
+          651
+        ],
+        "quote_ids": [
+          1857,
+          2051,
+          2052,
+          2192,
+          2699
+        ],
+        "canonical_quote_ids": [
+          1857,
+          2051,
+          2052,
+          2192,
+          2699
+        ],
+        "canonical_books": [
+          "ISA",
+          "SIR",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          2016,
+          2038,
+          2664,
+          2677,
+          3962
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 9
+        }
+      },
+      "declared_citations7": 4,
+      "declared_citations8": 4,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R5",
+      "t8": "T8-75",
+      "label7": "Tamerice",
+      "label8": "Tamerice",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          3785
+        ],
+        "passage_term_ids": [
+          339,
+          340,
+          341
+        ],
+        "identification_ids": [
+          449,
+          450,
+          451,
+          452,
+          453,
+          454
+        ],
+        "quote_ids": [
+          3786,
+          3787,
+          3788
+        ],
+        "canonical_quote_ids": [
+          3786,
+          3787,
+          3788
+        ],
+        "canonical_books": [
+          "1SA",
+          "GEN"
+        ],
+        "taxon_candidate_ids": [
+          3749,
+          3856
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 6
+        }
+      },
+      "declared_citations7": 4,
+      "declared_citations8": 4,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R6",
+      "t8": "T8-1",
+      "label7": "Abeti",
+      "label8": "Abeti",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 3,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          1556,
+          1558
+        ],
+        "passage_term_ids": [
+          195,
+          196,
+          198,
+          199,
+          200,
+          201,
+          202,
+          449
+        ],
+        "identification_ids": [
+          228,
+          229,
+          231,
+          232,
+          233,
+          234,
+          235,
+          306,
+          307,
+          477,
+          478,
+          677
+        ],
+        "quote_ids": [
+          294,
+          297,
+          531,
+          1559,
+          1560,
+          1562,
+          1563,
+          7777
+        ],
+        "canonical_quote_ids": [
+          294,
+          297,
+          531,
+          1559,
+          1560,
+          1562,
+          1563,
+          7777
+        ],
+        "canonical_books": [
+          "1KI",
+          "EZK",
+          "ISA",
+          "PSA",
+          "SNG",
+          "ZEC"
+        ],
+        "taxon_candidate_ids": [
+          1551,
+          2271,
+          2272,
+          4328
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 12
+        }
+      },
+      "declared_citations7": 3,
+      "declared_citations8": 3,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R7",
+      "t8": "T8-58",
+      "label7": "Ortiche",
+      "label8": "Ortiche",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          3611,
+          4182,
+          6711
+        ],
+        "passage_term_ids": [
+          334,
+          352,
+          353,
+          360,
+          361,
+          430
+        ],
+        "identification_ids": [
+          443,
+          465,
+          466,
+          488,
+          489,
+          533,
+          534,
+          652,
+          653,
+          655,
+          656
+        ],
+        "quote_ids": [
+          532,
+          2090,
+          3612,
+          4183,
+          4434,
+          4435
+        ],
+        "canonical_quote_ids": [
+          532,
+          2090,
+          3612,
+          4183,
+          4434,
+          4435
+        ],
+        "canonical_books": [
+          "HOS",
+          "ISA",
+          "JOB",
+          "PRO",
+          "ZEP"
+        ],
+        "taxon_candidate_ids": [
+          3597,
+          3996,
+          4000,
+          4178,
+          4436
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 11
+        }
+      },
+      "declared_citations7": 3,
+      "declared_citations8": 3,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R8",
+      "t8": "T8-61",
+      "label7": "Papiro",
+      "label8": "Papiro",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 2,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          433,
+          434,
+          497,
+          4318
+        ],
+        "passage_term_ids": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          82
+        ],
+        "identification_ids": [
+          78,
+          79,
+          80,
+          82,
+          92,
+          475
+        ],
+        "quote_ids": [
+          436,
+          437,
+          438,
+          439,
+          440,
+          499,
+          4319
+        ],
+        "canonical_quote_ids": [
+          436,
+          437,
+          438,
+          439,
+          440,
+          499,
+          4319
+        ],
+        "canonical_books": [
+          "2JN",
+          "EXO",
+          "ISA",
+          "JOB",
+          "JON"
+        ],
+        "taxon_candidate_ids": [
+          427,
+          4296
+        ],
+        "statuses": {
+          "consolidata": 3,
+          "probabile": 2,
+          "controversa": 1
+        }
+      },
+      "declared_citations7": 3,
+      "declared_citations8": 3,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R9",
+      "t8": "T8-64",
+      "label7": "Platano",
+      "label8": "Platano",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 3,
+      "books7": 2,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2351,
+          2359
+        ],
+        "passage_term_ids": [
+          264,
+          265,
+          266,
+          267
+        ],
+        "identification_ids": [
+          315,
+          316,
+          317
+        ],
+        "quote_ids": [
+          473,
+          2051,
+          2353
+        ],
+        "canonical_quote_ids": [
+          473,
+          2051,
+          2353
+        ],
+        "canonical_books": [
+          "EZK",
+          "GEN",
+          "SIR"
+        ],
+        "taxon_candidate_ids": [
+          2336
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 3,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 3,
+      "declared_citations8": 3,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R10",
+      "t8": "T8-73",
+      "label7": "Spelta",
+      "label8": "Spelta",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          6178
+        ],
+        "passage_term_ids": [
+          384,
+          385,
+          386
+        ],
+        "identification_ids": [
+          589,
+          590,
+          591,
+          594,
+          595,
+          596
+        ],
+        "quote_ids": [
+          1488,
+          1838,
+          2214
+        ],
+        "canonical_quote_ids": [
+          1488,
+          1838,
+          2214
+        ],
+        "canonical_books": [
+          "EXO",
+          "EZK",
+          "ISA"
+        ],
+        "taxon_candidate_ids": [
+          6177,
+          6254
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 6
+        }
+      },
+      "declared_citations7": 3,
+      "declared_citations8": 3,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R11",
+      "t8": "T8-11",
+      "label7": "Canna Aromatica",
+      "label8": "Canna aromatica",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 2,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          1586
+        ],
+        "passage_term_ids": [
+          203,
+          204,
+          205,
+          207,
+          254,
+          345
+        ],
+        "identification_ids": [
+          237,
+          238,
+          239,
+          240,
+          241,
+          296,
+          379,
+          458,
+          699,
+          700,
+          701,
+          702,
+          703,
+          709,
+          710
+        ],
+        "quote_ids": [
+          717,
+          1113,
+          1142,
+          1587,
+          1588,
+          2247
+        ],
+        "canonical_quote_ids": [
+          717,
+          1113,
+          1142,
+          1587,
+          1588,
+          2247
+        ],
+        "canonical_books": [
+          "1KI",
+          "EXO",
+          "EZK",
+          "ISA",
+          "JER",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          1583,
+          2243,
+          2876,
+          4076,
+          9544,
+          9622
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 15
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R12",
+      "t8": "T8-21",
+      "label7": "Cipro",
+      "label8": "Cipro",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          7810
+        ],
+        "passage_term_ids": [
+          450,
+          451
+        ],
+        "identification_ids": [
+          520,
+          678
+        ],
+        "quote_ids": [
+          244,
+          7812
+        ],
+        "canonical_quote_ids": [
+          244,
+          7812
+        ],
+        "canonical_books": [
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          1955
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 2,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R13",
+      "t8": "T8-23",
+      "label7": "Coloquìntide",
+      "label8": "Coloquìntide e zucche agresti",
+      "match": "candidate_alias_not_taxonomic_equivalence",
+      "delta": 1,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          1239,
+          1240
+        ],
+        "passage_term_ids": [
+          158,
+          159,
+          160
+        ],
+        "identification_ids": [
+          187,
+          188,
+          189
+        ],
+        "quote_ids": [
+          1236,
+          1237,
+          1238
+        ],
+        "canonical_quote_ids": [
+          1236,
+          1237,
+          1238
+        ],
+        "canonical_books": [
+          "1KI",
+          "2KI"
+        ],
+        "taxon_candidate_ids": [
+          1227
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 3
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R14",
+      "t8": "T8-24",
+      "label7": "Coriandolo",
+      "label8": "Coriandolo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1386,
+          1387
+        ],
+        "passage_term_ids": [
+          184,
+          185,
+          186,
+          187
+        ],
+        "identification_ids": [
+          215,
+          216
+        ],
+        "quote_ids": [
+          1290,
+          1385
+        ],
+        "canonical_quote_ids": [
+          1290,
+          1385
+        ],
+        "canonical_books": [
+          "EXO",
+          "NUM"
+        ],
+        "taxon_candidate_ids": [
+          1383
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 2,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R15",
+      "t8": "T8-31",
+      "label7": "Gàlbano",
+      "label8": "Gàlbano",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1758
+        ],
+        "passage_term_ids": [
+          214,
+          215
+        ],
+        "identification_ids": [
+          248,
+          249
+        ],
+        "quote_ids": [
+          768,
+          1144
+        ],
+        "canonical_quote_ids": [
+          768,
+          1144
+        ],
+        "canonical_books": [
+          "EXO",
+          "SIR"
+        ],
+        "taxon_candidate_ids": [
+          1756
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R16",
+      "t8": "T8-32",
+      "label7": "Gelso nero",
+      "label8": "Gelso",
+      "match": "candidate_alias_not_taxonomic_equivalence",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 2,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          5467,
+          6308
+        ],
+        "passage_term_ids": [
+          375,
+          388
+        ],
+        "identification_ids": [
+          525,
+          600
+        ],
+        "quote_ids": [
+          817,
+          6306
+        ],
+        "canonical_quote_ids": [
+          817,
+          6306
+        ],
+        "canonical_books": [
+          "1MA",
+          "LUK"
+        ],
+        "taxon_candidate_ids": [
+          2011
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 1,
+          "controversa": 1
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R17",
+      "t8": "T8-39",
+      "label7": "Làdano",
+      "label8": "Làdano",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          1176
+        ],
+        "passage_term_ids": [
+          156,
+          157
+        ],
+        "identification_ids": [
+          183,
+          184,
+          185,
+          186
+        ],
+        "quote_ids": [
+          474,
+          606
+        ],
+        "canonical_quote_ids": [
+          474,
+          606
+        ],
+        "canonical_books": [
+          "GEN"
+        ],
+        "taxon_candidate_ids": [
+          1167,
+          1198
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 4
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R18",
+      "t8": "T8-44",
+      "label7": "Loto",
+      "label8": "Loto",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          4259
+        ],
+        "passage_term_ids": [
+          355,
+          356
+        ],
+        "identification_ids": [
+          469,
+          470
+        ],
+        "quote_ids": [
+          2979,
+          4260
+        ],
+        "canonical_quote_ids": [
+          2979,
+          4260
+        ],
+        "canonical_books": [
+          "JOB"
+        ],
+        "taxon_candidate_ids": [
+          4243
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R19",
+      "t8": "T8-51",
+      "label7": "Miglio",
+      "label8": "Miglio",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          2216,
+          2218
+        ],
+        "passage_term_ids": [
+          251,
+          252
+        ],
+        "identification_ids": [
+          292,
+          441
+        ],
+        "quote_ids": [
+          2214
+        ],
+        "canonical_quote_ids": [
+          2214
+        ],
+        "canonical_books": [
+          "EZK"
+        ],
+        "taxon_candidate_ids": [
+          2206,
+          3561
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R20",
+      "t8": "T8-54",
+      "label7": "Narciso",
+      "label8": "Narciso",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2193,
+          1859
+        ],
+        "passage_term_ids": [
+          226,
+          227,
+          237,
+          238,
+          249,
+          250,
+          378,
+          379
+        ],
+        "identification_ids": [
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          514,
+          519,
+          521,
+          532,
+          535,
+          645,
+          646,
+          651
+        ],
+        "quote_ids": [
+          1330,
+          1857,
+          1858,
+          2123,
+          2124,
+          2192,
+          5496
+        ],
+        "canonical_quote_ids": [
+          1330,
+          1857,
+          1858,
+          2123,
+          2124,
+          2192,
+          5496
+        ],
+        "canonical_books": [
+          "1KI",
+          "2CH",
+          "HOS",
+          "ISA",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          1897,
+          1966,
+          1971,
+          2016,
+          2114,
+          2129,
+          2134,
+          3962
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 14
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R21",
+      "t8": "T8-57",
+      "label7": "Olmi",
+      "label8": "Olmo",
+      "match": "candidate_alias_not_taxonomic_equivalence",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          4097
+        ],
+        "passage_term_ids": [
+          346,
+          347
+        ],
+        "identification_ids": [
+          459,
+          460,
+          679,
+          680
+        ],
+        "quote_ids": [
+          531,
+          1563
+        ],
+        "canonical_quote_ids": [
+          531,
+          1563
+        ],
+        "canonical_books": [
+          "ISA"
+        ],
+        "taxon_candidate_ids": [
+          3984,
+          4094
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 4
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R22",
+      "t8": "T8-62",
+      "label7": "Pioppo",
+      "label8": "Pioppo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2395,
+          2408,
+          2409,
+          2410
+        ],
+        "passage_term_ids": [
+          269,
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          319,
+          320,
+          321
+        ],
+        "identification_ids": [
+          318,
+          319,
+          320,
+          321,
+          322,
+          323,
+          384,
+          385,
+          386,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392,
+          393,
+          394,
+          446,
+          448
+        ],
+        "quote_ids": [
+          316,
+          473,
+          569,
+          2411,
+          2412,
+          2413,
+          2414,
+          2978,
+          2979,
+          2980
+        ],
+        "canonical_quote_ids": [
+          316,
+          473,
+          569,
+          2411,
+          2412,
+          2413,
+          2414,
+          2978,
+          2979,
+          2980
+        ],
+        "canonical_books": [
+          "1CH",
+          "2SA",
+          "EZK",
+          "GEN",
+          "HOS",
+          "ISA",
+          "JOB",
+          "LEV",
+          "PSA"
+        ],
+        "taxon_candidate_ids": [
+          2391,
+          2402,
+          2976,
+          3016,
+          3028,
+          3050,
+          3073,
+          3670
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 19
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R23",
+      "t8": "T8-74",
+      "label7": "Stòrace",
+      "label8": "Stòrace",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 2,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2395,
+          7295
+        ],
+        "passage_term_ids": [
+          269,
+          270,
+          441
+        ],
+        "identification_ids": [
+          318,
+          319,
+          446,
+          448,
+          665
+        ],
+        "quote_ids": [
+          473,
+          569,
+          768
+        ],
+        "canonical_quote_ids": [
+          473,
+          569,
+          768
+        ],
+        "canonical_books": [
+          "EXO",
+          "GEN",
+          "HOS"
+        ],
+        "taxon_candidate_ids": [
+          2391,
+          3670,
+          5690
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 5
+        }
+      },
+      "declared_citations7": 2,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R24",
+      "t8": "T8-4",
+      "label7": "Alloro",
+      "label8": "Alloro",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          5476,
+          7687
+        ],
+        "passage_term_ids": [
+          377,
+          445
+        ],
+        "identification_ids": [
+          531,
+          672
+        ],
+        "quote_ids": [
+          1562,
+          7689
+        ],
+        "canonical_quote_ids": [
+          1562,
+          7689
+        ],
+        "canonical_books": [
+          "ISA",
+          "PSA"
+        ],
+        "taxon_candidate_ids": [
+          1949
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R25",
+      "t8": "T8-6",
+      "label7": "Amòmo",
+      "label8": "Amòmo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          6990
+        ],
+        "passage_term_ids": [
+          431
+        ],
+        "identification_ids": [
+          657
+        ],
+        "quote_ids": [
+          1143
+        ],
+        "canonical_quote_ids": [
+          1143
+        ],
+        "canonical_books": [
+          "REV"
+        ],
+        "taxon_candidate_ids": [
+          6979
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 1,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R26",
+      "t8": "T8-13",
+      "label7": "Cappero",
+      "label8": "Cappero",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          894
+        ],
+        "passage_term_ids": [
+          137
+        ],
+        "identification_ids": [
+          151
+        ],
+        "quote_ids": [
+          478
+        ],
+        "canonical_quote_ids": [
+          478
+        ],
+        "canonical_books": [
+          "ECC"
+        ],
+        "taxon_candidate_ids": [
+          889
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 1,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R27",
+      "t8": "T8-14",
+      "label7": "Carrubo",
+      "label8": "Carrubo",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 2,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1002
+        ],
+        "passage_term_ids": [
+          143
+        ],
+        "identification_ids": [
+          168
+        ],
+        "quote_ids": [
+          999
+        ],
+        "canonical_quote_ids": [
+          999
+        ],
+        "canonical_books": [
+          "LUK"
+        ],
+        "taxon_candidate_ids": [
+          992
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 1,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R28",
+      "t8": "T8-19",
+      "label7": "Cipolla",
+      "label8": "Cipolla",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          630
+        ],
+        "passage_term_ids": [
+          106
+        ],
+        "identification_ids": [
+          113
+        ],
+        "quote_ids": [
+          626
+        ],
+        "canonical_quote_ids": [
+          626
+        ],
+        "canonical_books": [
+          "NUM"
+        ],
+        "taxon_candidate_ids": [
+          627
+        ],
+        "statuses": {
+          "consolidata": 1,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R29",
+      "t8": "T8-22",
+      "label7": "Cocomero",
+      "label8": "Cocomero",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          1260
+        ],
+        "passage_term_ids": [
+          161
+        ],
+        "identification_ids": [
+          191,
+          222
+        ],
+        "quote_ids": [
+          626
+        ],
+        "canonical_quote_ids": [
+          626
+        ],
+        "canonical_books": [
+          "NUM"
+        ],
+        "taxon_candidate_ids": [
+          1257,
+          1469
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R30",
+      "t8": null,
+      "label7": "Cotone",
+      "label8": null,
+      "match": "no_match",
+      "delta": null,
+      "minimum_books8": null,
+      "books7": 1,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": null,
+      "wp": {
+        "term_ids": [
+          1794
+        ],
+        "passage_term_ids": [
+          218
+        ],
+        "identification_ids": [],
+        "quote_ids": [
+          1793
+        ],
+        "canonical_quote_ids": [
+          1793
+        ],
+        "canonical_books": [
+          "EST"
+        ],
+        "taxon_candidate_ids": [],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": null,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R31",
+      "t8": "T8-26",
+      "label7": "Ebano",
+      "label8": "Ebano",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1707
+        ],
+        "passage_term_ids": [
+          210
+        ],
+        "identification_ids": [
+          243,
+          244,
+          711
+        ],
+        "quote_ids": [
+          1706
+        ],
+        "canonical_quote_ids": [
+          1706
+        ],
+        "canonical_books": [
+          "EZK"
+        ],
+        "taxon_candidate_ids": [
+          1704,
+          1716,
+          9644
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 3
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R32",
+      "t8": "T8-27",
+      "label7": "Edera",
+      "label8": "Edera",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          1822
+        ],
+        "passage_term_ids": [
+          221
+        ],
+        "identification_ids": [
+          254
+        ],
+        "quote_ids": [
+          1821
+        ],
+        "canonical_quote_ids": [
+          1821
+        ],
+        "canonical_books": [
+          "2MA"
+        ],
+        "taxon_candidate_ids": [
+          1819
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 1
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R33",
+      "t8": "T8-40",
+      "label7": "Leccio",
+      "label8": "Leccio",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          2527
+        ],
+        "passage_term_ids": [
+          288
+        ],
+        "identification_ids": [
+          341
+        ],
+        "quote_ids": [
+          605
+        ],
+        "canonical_quote_ids": [
+          605
+        ],
+        "canonical_books": [
+          "DAN"
+        ],
+        "taxon_candidate_ids": [
+          2525
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 1
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R34",
+      "t8": "T8-42",
+      "label7": "Lentisco",
+      "label8": "Lentisco",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          602
+        ],
+        "passage_term_ids": [
+          101
+        ],
+        "identification_ids": [
+          108
+        ],
+        "quote_ids": [
+          605
+        ],
+        "canonical_quote_ids": [
+          605
+        ],
+        "canonical_books": [
+          "DAN"
+        ],
+        "taxon_candidate_ids": [
+          597
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 1,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R35",
+      "t8": null,
+      "label7": "Maggiorana",
+      "label8": null,
+      "match": "no_match",
+      "delta": null,
+      "minimum_books8": null,
+      "books7": 1,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": null,
+      "wp": {
+        "term_ids": [
+          2142,
+          2148
+        ],
+        "passage_term_ids": [
+          243,
+          369,
+          370,
+          371,
+          372,
+          432,
+          433
+        ],
+        "identification_ids": [
+          278,
+          279,
+          280,
+          281,
+          282,
+          442,
+          658,
+          659
+        ],
+        "quote_ids": [
+          2143,
+          2144,
+          2145,
+          2146,
+          2149,
+          7161,
+          7163
+        ],
+        "canonical_quote_ids": [
+          2143,
+          2144,
+          2145,
+          2146,
+          2149,
+          7161,
+          7163
+        ],
+        "canonical_books": [
+          "1KI",
+          "EXO",
+          "HEB",
+          "JHN",
+          "LEV",
+          "NUM",
+          "PSA"
+        ],
+        "taxon_candidate_ids": [
+          2140,
+          3561
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 5,
+          "controversa": 3
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": null,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R36",
+      "t8": "T8-45",
+      "label7": "Malva",
+      "label8": "Malva",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          4547
+        ],
+        "passage_term_ids": [
+          363
+        ],
+        "identification_ids": [
+          491,
+          492
+        ],
+        "quote_ids": [
+          4548
+        ],
+        "canonical_quote_ids": [
+          4548
+        ],
+        "canonical_books": [
+          "JOB"
+        ],
+        "taxon_candidate_ids": [
+          2000,
+          4537
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R37",
+      "t8": "T8-50",
+      "label7": "Menta",
+      "label8": "Menta",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          7202
+        ],
+        "passage_term_ids": [
+          434,
+          435
+        ],
+        "identification_ids": [
+          516,
+          660
+        ],
+        "quote_ids": [
+          1490,
+          2769
+        ],
+        "canonical_quote_ids": [
+          1490,
+          2769
+        ],
+        "canonical_books": [
+          "LUK",
+          "MAT"
+        ],
+        "taxon_candidate_ids": [
+          2006
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R38",
+      "t8": "T8-56",
+      "label7": "Noce",
+      "label8": "Noce",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          5456
+        ],
+        "passage_term_ids": [
+          374
+        ],
+        "identification_ids": [
+          524
+        ],
+        "quote_ids": [
+          5454
+        ],
+        "canonical_quote_ids": [
+          5454
+        ],
+        "canonical_books": [
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          1901
+        ],
+        "statuses": {
+          "consolidata": 1,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R39",
+      "t8": "T8-65",
+      "label7": "Porro",
+      "label8": "Porro",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "refined_contextual_candidate",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          4645
+        ],
+        "passage_term_ids": [
+          365
+        ],
+        "identification_ids": [
+          494,
+          495
+        ],
+        "quote_ids": [
+          626
+        ],
+        "canonical_quote_ids": [
+          626
+        ],
+        "canonical_books": [
+          "NUM"
+        ],
+        "taxon_candidate_ids": [
+          3949,
+          4632
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R40",
+      "t8": "T8-68",
+      "label7": "Ruta",
+      "label8": "Ruta",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          2770
+        ],
+        "passage_term_ids": [
+          307
+        ],
+        "identification_ids": [
+          374,
+          375
+        ],
+        "quote_ids": [
+          2769
+        ],
+        "canonical_quote_ids": [
+          2769
+        ],
+        "canonical_books": [
+          "LUK"
+        ],
+        "taxon_candidate_ids": [
+          2766,
+          2797
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": "T7-R41",
+      "t8": "T8-79",
+      "label7": "Zafferano",
+      "label8": "Zafferano",
+      "match": "literal_normalized",
+      "delta": 0,
+      "minimum_books8": 1,
+      "books7": 1,
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "C",
+      "wp": {
+        "term_ids": [
+          910
+        ],
+        "passage_term_ids": [
+          138
+        ],
+        "identification_ids": [
+          152,
+          219,
+          236
+        ],
+        "quote_ids": [
+          717
+        ],
+        "canonical_quote_ids": [
+          717
+        ],
+        "canonical_books": [
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          905,
+          1432,
+          1575
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 1,
+          "controversa": 2
+        }
+      },
+      "declared_citations7": 1,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": null,
+      "t8": "T8-3",
+      "label7": null,
+      "label8": "Aglio",
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          631
+        ],
+        "passage_term_ids": [
+          107
+        ],
+        "identification_ids": [
+          114
+        ],
+        "quote_ids": [
+          626
+        ],
+        "canonical_quote_ids": [
+          626
+        ],
+        "canonical_books": [
+          "NUM"
+        ],
+        "taxon_candidate_ids": [
+          628
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 1,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": null,
+      "declared_citations8": 1,
+      "CEI_corpus_occurrences": null
+    },
+    {
+      "t7": null,
+      "t8": "T8-28",
+      "label7": null,
+      "label8": "Fava",
+      "alignment_method": "A2_candidate_reused",
+      "A2_class": "D",
+      "wp": {
+        "term_ids": [
+          4120
+        ],
+        "passage_term_ids": [
+          348,
+          349
+        ],
+        "identification_ids": [
+          461,
+          462
+        ],
+        "quote_ids": [
+          2214,
+          4121
+        ],
+        "canonical_quote_ids": [
+          2214,
+          4121
+        ],
+        "canonical_books": [
+          "2SA",
+          "EZK"
+        ],
+        "taxon_candidate_ids": [
+          4117
+        ],
+        "statuses": {
+          "consolidata": 2,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "declared_citations7": null,
+      "declared_citations8": 2,
+      "CEI_corpus_occurrences": null
+    }
+  ],
+  "books": [
+    {
+      "id": "T9-1",
+      "group": "Pentateuco",
+      "name": "Genesi",
+      "chapters": 50,
+      "plants": 22,
+      "citations": 56,
+      "printed": 186,
+      "pdf": 188,
+      "code": "GEN",
+      "wp_records": 28,
+      "wp_numeric_coordinates": 47,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-2",
+      "group": "Pentateuco",
+      "name": "Esodo",
+      "chapters": 40,
+      "plants": 25,
+      "citations": 87,
+      "printed": 186,
+      "pdf": 188,
+      "code": "EXO",
+      "wp_records": 21,
+      "wp_numeric_coordinates": 54,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-3",
+      "group": "Pentateuco",
+      "name": "Levitico",
+      "chapters": 27,
+      "plants": 9,
+      "citations": 61,
+      "printed": 186,
+      "pdf": 188,
+      "code": "LEV",
+      "wp_records": 7,
+      "wp_numeric_coordinates": 56,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-4",
+      "group": "Pentateuco",
+      "name": "Numeri",
+      "chapters": 36,
+      "plants": 18,
+      "citations": 37,
+      "printed": 186,
+      "pdf": 188,
+      "code": "NUM",
+      "wp_records": 14,
+      "wp_numeric_coordinates": 31,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-5",
+      "group": "Pentateuco",
+      "name": "Deuteronomio",
+      "chapters": 34,
+      "plants": 16,
+      "citations": 28,
+      "printed": 186,
+      "pdf": 188,
+      "code": "DEU",
+      "wp_records": 7,
+      "wp_numeric_coordinates": 7,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-6",
+      "group": "Storici",
+      "name": "Giosuè",
+      "chapters": 24,
+      "plants": 4,
+      "citations": 4,
+      "printed": 186,
+      "pdf": 188,
+      "code": "JOS",
+      "wp_records": 3,
+      "wp_numeric_coordinates": 3,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-7",
+      "group": "Storici",
+      "name": "Giudici",
+      "chapters": 21,
+      "plants": 12,
+      "citations": 25,
+      "printed": 186,
+      "pdf": 188,
+      "code": "JDG",
+      "wp_records": 11,
+      "wp_numeric_coordinates": 14,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-8",
+      "group": "Storici",
+      "name": "Ruth",
+      "chapters": 4,
+      "plants": 3,
+      "citations": 9,
+      "printed": 186,
+      "pdf": 188,
+      "code": "RUT",
+      "wp_records": 2,
+      "wp_numeric_coordinates": 2,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-9",
+      "group": "Storici",
+      "name": "1 Samuele",
+      "chapters": 31,
+      "plants": 9,
+      "citations": 16,
+      "printed": 186,
+      "pdf": 188,
+      "code": "1SA",
+      "wp_records": 7,
+      "wp_numeric_coordinates": 25,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-10",
+      "group": "Storici",
+      "name": "2 Samuele",
+      "chapters": 24,
+      "plants": 8,
+      "citations": 17,
+      "printed": 186,
+      "pdf": 188,
+      "code": "2SA",
+      "wp_records": 6,
+      "wp_numeric_coordinates": 8,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-11",
+      "group": "Storici",
+      "name": "1 Re",
+      "chapters": 22,
+      "plants": 19,
+      "citations": 63,
+      "printed": 186,
+      "pdf": 188,
+      "code": "1KI",
+      "wp_records": 18,
+      "wp_numeric_coordinates": 39,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-12",
+      "group": "Storici",
+      "name": "2 Re",
+      "chapters": 25,
+      "plants": 12,
+      "citations": 32,
+      "printed": 186,
+      "pdf": 188,
+      "code": "2KI",
+      "wp_records": 7,
+      "wp_numeric_coordinates": 10,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-13",
+      "group": "Storici",
+      "name": "1 Cronache",
+      "chapters": 29,
+      "plants": 10,
+      "citations": 19,
+      "printed": 186,
+      "pdf": 188,
+      "code": "1CH",
+      "wp_records": 7,
+      "wp_numeric_coordinates": 8,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-14",
+      "group": "Storici",
+      "name": "2 Cronache",
+      "chapters": 36,
+      "plants": 11,
+      "citations": 51,
+      "printed": 186,
+      "pdf": 188,
+      "code": "2CH",
+      "wp_records": 9,
+      "wp_numeric_coordinates": 10,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-15",
+      "group": "Storici",
+      "name": "Esdra",
+      "chapters": 10,
+      "plants": 2,
+      "citations": 3,
+      "printed": 186,
+      "pdf": 188,
+      "code": "EZR",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "volume_positive_no_WP_record",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-16",
+      "group": "Storici",
+      "name": "Neemia",
+      "chapters": 13,
+      "plants": 9,
+      "citations": 19,
+      "printed": 186,
+      "pdf": 188,
+      "code": "NEH",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-17",
+      "group": "Storici",
+      "name": "Tobia",
+      "chapters": 14,
+      "plants": 3,
+      "citations": 3,
+      "printed": 186,
+      "pdf": 188,
+      "code": "TOB",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "volume_positive_no_WP_record",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-18",
+      "group": "Storici",
+      "name": "Giuditta",
+      "chapters": 16,
+      "plants": 7,
+      "citations": 8,
+      "printed": 186,
+      "pdf": 188,
+      "code": "JDT",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "volume_positive_no_WP_record",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-19",
+      "group": "Storici",
+      "name": "Ester",
+      "chapters": 10,
+      "plants": 2,
+      "citations": 4,
+      "printed": 186,
+      "pdf": 188,
+      "code": "EST",
+      "wp_records": 3,
+      "wp_numeric_coordinates": 4,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-20",
+      "group": "Storici",
+      "name": "1 Maccabei",
+      "chapters": 16,
+      "plants": 6,
+      "citations": 9,
+      "printed": 186,
+      "pdf": 188,
+      "code": "1MA",
+      "wp_records": 2,
+      "wp_numeric_coordinates": 2,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-21",
+      "group": "Storici",
+      "name": "2 Maccabei",
+      "chapters": 15,
+      "plants": 5,
+      "citations": 6,
+      "printed": 186,
+      "pdf": 188,
+      "code": "2MA",
+      "wp_records": 2,
+      "wp_numeric_coordinates": 2,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-22",
+      "group": "Sapienziali",
+      "name": "Giobbe",
+      "chapters": 42,
+      "plants": 17,
+      "citations": 23,
+      "printed": 186,
+      "pdf": 188,
+      "code": "JOB",
+      "wp_records": 10,
+      "wp_numeric_coordinates": 10,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-23",
+      "group": "Sapienziali",
+      "name": "Salmi",
+      "chapters": 150,
+      "plants": 20,
+      "citations": 32,
+      "printed": 186,
+      "pdf": 188,
+      "code": "PSA",
+      "wp_records": 13,
+      "wp_numeric_coordinates": 16,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-24",
+      "group": "Sapienziali",
+      "name": "Proverbi",
+      "chapters": 31,
+      "plants": 9,
+      "citations": 11,
+      "printed": 186,
+      "pdf": 188,
+      "code": "PRO",
+      "wp_records": 5,
+      "wp_numeric_coordinates": 5,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-25",
+      "group": "Sapienziali",
+      "name": "Qòelet",
+      "chapters": 12,
+      "plants": 3,
+      "citations": 3,
+      "printed": 186,
+      "pdf": 188,
+      "code": "ECC",
+      "wp_records": 3,
+      "wp_numeric_coordinates": 3,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-26",
+      "group": "Sapienziali",
+      "name": "Cantico dei Cantici",
+      "chapters": 8,
+      "plants": 22,
+      "citations": 60,
+      "printed": 186,
+      "pdf": 188,
+      "code": "SNG",
+      "wp_records": 25,
+      "wp_numeric_coordinates": 35,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-27",
+      "group": "Sapienziali",
+      "name": "Sapienza",
+      "chapters": 19,
+      "plants": 2,
+      "citations": 2,
+      "printed": 186,
+      "pdf": 188,
+      "code": "WIS",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-28",
+      "group": "Sapienziali",
+      "name": "Siracide",
+      "chapters": 51,
+      "plants": 20,
+      "citations": 33,
+      "printed": 186,
+      "pdf": 188,
+      "code": "SIR",
+      "wp_records": 7,
+      "wp_numeric_coordinates": 7,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-29",
+      "group": "Profetici",
+      "name": "Isaia",
+      "chapters": 66,
+      "plants": 34,
+      "citations": 97,
+      "printed": 186,
+      "pdf": 188,
+      "code": "ISA",
+      "wp_records": 32,
+      "wp_numeric_coordinates": 40,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-30",
+      "group": "Profetici",
+      "name": "Geremia",
+      "chapters": 52,
+      "plants": 15,
+      "citations": 58,
+      "printed": 186,
+      "pdf": 188,
+      "code": "JER",
+      "wp_records": 12,
+      "wp_numeric_coordinates": 14,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-31",
+      "group": "Profetici",
+      "name": "Lamentazioni",
+      "chapters": 5,
+      "plants": 3,
+      "citations": 4,
+      "printed": 186,
+      "pdf": 188,
+      "code": "LAM",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-32",
+      "group": "Profetici",
+      "name": "Baruc",
+      "chapters": 6,
+      "plants": 2,
+      "citations": 2,
+      "printed": 186,
+      "pdf": 188,
+      "code": "BAR",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-33",
+      "group": "Profetici",
+      "name": "Ezechiele",
+      "chapters": 48,
+      "plants": 23,
+      "citations": 82,
+      "printed": 186,
+      "pdf": 188,
+      "code": "EZK",
+      "wp_records": 14,
+      "wp_numeric_coordinates": 23,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-34",
+      "group": "Profetici",
+      "name": "Daniele",
+      "chapters": 14,
+      "plants": 4,
+      "citations": 7,
+      "printed": 186,
+      "pdf": 188,
+      "code": "DAN",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 6,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-35",
+      "group": "Profetici",
+      "name": "Osea",
+      "chapters": 14,
+      "plants": 16,
+      "citations": 28,
+      "printed": 186,
+      "pdf": 188,
+      "code": "HOS",
+      "wp_records": 7,
+      "wp_numeric_coordinates": 8,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-36",
+      "group": "Profetici",
+      "name": "Gioele",
+      "chapters": 4,
+      "plants": 7,
+      "citations": 14,
+      "printed": 186,
+      "pdf": 188,
+      "code": "JOL",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-37",
+      "group": "Profetici",
+      "name": "Amos",
+      "chapters": 9,
+      "plants": 8,
+      "citations": 11,
+      "printed": 186,
+      "pdf": 188,
+      "code": "AMO",
+      "wp_records": 4,
+      "wp_numeric_coordinates": 4,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-38",
+      "group": "Profetici",
+      "name": "Abdia",
+      "chapters": 1,
+      "plants": 1,
+      "citations": 1,
+      "printed": 186,
+      "pdf": 188,
+      "code": "OBA",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "volume_positive_no_WP_record",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-39",
+      "group": "Profetici",
+      "name": "Giona",
+      "chapters": 4,
+      "plants": 1,
+      "citations": 4,
+      "printed": 186,
+      "pdf": 188,
+      "code": "JON",
+      "wp_records": 2,
+      "wp_numeric_coordinates": 6,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-40",
+      "group": "Profetici",
+      "name": "Michea",
+      "chapters": 7,
+      "plants": 3,
+      "citations": 4,
+      "printed": 186,
+      "pdf": 188,
+      "code": "MIC",
+      "wp_records": 3,
+      "wp_numeric_coordinates": 3,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-41",
+      "group": "Profetici",
+      "name": "Nahum",
+      "chapters": 3,
+      "plants": 2,
+      "citations": 2,
+      "printed": 186,
+      "pdf": 188,
+      "code": "NAM",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-42",
+      "group": "Profetici",
+      "name": "Abacuc",
+      "chapters": 3,
+      "plants": 3,
+      "citations": 3,
+      "printed": 186,
+      "pdf": 188,
+      "code": "HAB",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-43",
+      "group": "Profetici",
+      "name": "Sofonia",
+      "chapters": 3,
+      "plants": 2,
+      "citations": 2,
+      "printed": 186,
+      "pdf": 188,
+      "code": "ZEP",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-44",
+      "group": "Profetici",
+      "name": "Aggeo",
+      "chapters": 2,
+      "plants": 5,
+      "citations": 7,
+      "printed": 186,
+      "pdf": 188,
+      "code": "HAG",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-45",
+      "group": "Profetici",
+      "name": "Zaccaria",
+      "chapters": 14,
+      "plants": 9,
+      "citations": 13,
+      "printed": 186,
+      "pdf": 188,
+      "code": "ZEC",
+      "wp_records": 3,
+      "wp_numeric_coordinates": 18,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T9-46",
+      "group": "Profetici",
+      "name": "Malachia",
+      "chapters": 3,
+      "plants": 2,
+      "citations": 2,
+      "printed": 186,
+      "pdf": 188,
+      "code": "MAL",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-1",
+      "group": "Vangeli",
+      "name": "Matteo",
+      "chapters": 28,
+      "plants": 13,
+      "citations": 34,
+      "printed": 187,
+      "pdf": 189,
+      "code": "MAT",
+      "wp_records": 13,
+      "wp_numeric_coordinates": 28,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-2",
+      "group": "Vangeli",
+      "name": "Marco",
+      "chapters": 16,
+      "plants": 8,
+      "citations": 14,
+      "printed": 187,
+      "pdf": 189,
+      "code": "MRK",
+      "wp_records": 7,
+      "wp_numeric_coordinates": 9,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-3",
+      "group": "Vangeli",
+      "name": "Luca",
+      "chapters": 24,
+      "plants": 16,
+      "citations": 28,
+      "printed": 187,
+      "pdf": 189,
+      "code": "LUK",
+      "wp_records": 12,
+      "wp_numeric_coordinates": 19,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-4",
+      "group": "Vangeli",
+      "name": "Giovanni",
+      "chapters": 21,
+      "plants": 11,
+      "citations": 16,
+      "printed": 187,
+      "pdf": 189,
+      "code": "JHN",
+      "wp_records": 8,
+      "wp_numeric_coordinates": 16,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-5",
+      "group": "Atti",
+      "name": "Atti degli Apostoli",
+      "chapters": 28,
+      "plants": 1,
+      "citations": 1,
+      "printed": 187,
+      "pdf": 189,
+      "code": "ACT",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "volume_positive_no_WP_record",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-6",
+      "group": "Lettere",
+      "name": "Romani",
+      "chapters": 16,
+      "plants": 1,
+      "citations": 5,
+      "printed": 187,
+      "pdf": 189,
+      "code": "ROM",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 8,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-7",
+      "group": "Lettere",
+      "name": "1 Corinzi",
+      "chapters": 16,
+      "plants": 1,
+      "citations": 1,
+      "printed": 187,
+      "pdf": 189,
+      "code": "1CO",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 3,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-8",
+      "group": "Lettere",
+      "name": "2 Corinzi",
+      "chapters": 13,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "2CO",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-9",
+      "group": "Lettere",
+      "name": "Galati",
+      "chapters": 6,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "GAL",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-10",
+      "group": "Lettere",
+      "name": "Efesini",
+      "chapters": 6,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "EPH",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-11",
+      "group": "Lettere",
+      "name": "Filippesi",
+      "chapters": 4,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "PHP",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-12",
+      "group": "Lettere",
+      "name": "Colossesi",
+      "chapters": 4,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "COL",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-13",
+      "group": "Lettere",
+      "name": "1 Tessalonicesi",
+      "chapters": 5,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "1TH",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-14",
+      "group": "Lettere",
+      "name": "2 Tessalonicesi",
+      "chapters": 3,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "2TH",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-15",
+      "group": "Lettere",
+      "name": "1 Timoteo",
+      "chapters": 6,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "1TI",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "volume_zero_WP_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-16",
+      "group": "Lettere",
+      "name": "2 Timoteo",
+      "chapters": 4,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "2TI",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-17",
+      "group": "Lettere",
+      "name": "Tito",
+      "chapters": 3,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "TIT",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-18",
+      "group": "Lettere",
+      "name": "Filemone",
+      "chapters": 1,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "PHM",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-19",
+      "group": "Lettere",
+      "name": "Ebrei",
+      "chapters": 13,
+      "plants": 3,
+      "citations": 3,
+      "printed": 187,
+      "pdf": 189,
+      "code": "HEB",
+      "wp_records": 2,
+      "wp_numeric_coordinates": 2,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-20",
+      "group": "Lettere",
+      "name": "Giacomo",
+      "chapters": 5,
+      "plants": 3,
+      "citations": 4,
+      "printed": 187,
+      "pdf": 189,
+      "code": "JAS",
+      "wp_records": 2,
+      "wp_numeric_coordinates": 4,
+      "category": "both_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-21",
+      "group": "Lettere",
+      "name": "1 Pietro",
+      "chapters": 5,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "1PE",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-22",
+      "group": "Lettere",
+      "name": "2 Pietro",
+      "chapters": 3,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "2PE",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-23",
+      "group": "Lettere",
+      "name": "1 Giovanni",
+      "chapters": 5,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "1JN",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-24",
+      "group": "Lettere",
+      "name": "2 Giovanni",
+      "chapters": 1,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "2JN",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "volume_zero_WP_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-25",
+      "group": "Lettere",
+      "name": "3 Giovanni",
+      "chapters": 1,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "3JN",
+      "wp_records": 1,
+      "wp_numeric_coordinates": 1,
+      "category": "volume_zero_WP_present",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-26",
+      "group": "Lettere",
+      "name": "Giuda",
+      "chapters": 1,
+      "plants": 0,
+      "citations": 0,
+      "printed": 187,
+      "pdf": 189,
+      "code": "JUD",
+      "wp_records": 0,
+      "wp_numeric_coordinates": 0,
+      "category": "both_zero",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T10-27",
+      "group": "Apocalisse",
+      "name": "Apocalisse",
+      "chapters": 22,
+      "plants": 13,
+      "citations": 22,
+      "printed": 187,
+      "pdf": 189,
+      "code": "REV",
+      "wp_records": 6,
+      "wp_numeric_coordinates": 6,
+      "category": "both_present",
+      "CEI_occurrences": null
+    }
+  ],
+  "products": [
+    {
+      "id": "T7a-cereali-1",
+      "name": "Farina",
+      "citations": 28,
+      "books": 14,
+      "printed": 183,
+      "pdf": 185,
+      "group": "cereali",
+      "wp": {
+        "term_ids": [],
+        "passage_term_ids": [],
+        "identification_ids": [],
+        "quote_ids": [],
+        "canonical_quote_ids": [],
+        "canonical_books": [],
+        "taxon_candidate_ids": [],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Farina",
+        "term_candidates": [],
+        "quote_title_candidates": [
+          5881,
+          6020
+        ],
+        "plant_title_candidates": []
+      },
+      "semantic_note": "No direct lemma in prior title/gloss screen; not absence in passages.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-cereali-2",
+      "name": "Focacce",
+      "citations": 5,
+      "books": 2,
+      "printed": 183,
+      "pdf": 185,
+      "group": "cereali",
+      "wp": {
+        "term_ids": [
+          6420,
+          6445
+        ],
+        "passage_term_ids": [
+          401,
+          402,
+          403,
+          416
+        ],
+        "identification_ids": [
+          624,
+          625,
+          626,
+          630
+        ],
+        "quote_ids": [
+          154,
+          2431,
+          5847,
+          5851
+        ],
+        "canonical_quote_ids": [
+          154,
+          2431,
+          5847,
+          5851
+        ],
+        "canonical_books": [
+          "1SA",
+          "2KI",
+          "ISA",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          143,
+          152
+        ],
+        "statuses": {
+          "consolidata": 3,
+          "probabile": 1,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Focacce",
+        "term_candidates": [
+          6420,
+          6445
+        ],
+        "quote_title_candidates": [
+          6014
+        ],
+        "plant_title_candidates": []
+      },
+      "semantic_note": "Fig/raisin cakes distinct from flour cakes; no blanket equivalence.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-cereali-3",
+      "name": "Frumento",
+      "citations": 42,
+      "books": 18,
+      "printed": 183,
+      "pdf": 185,
+      "group": "cereali",
+      "wp": {
+        "term_ids": [
+          5750
+        ],
+        "passage_term_ids": [
+          383
+        ],
+        "identification_ids": [
+          538,
+          539
+        ],
+        "quote_ids": [
+          218
+        ],
+        "canonical_quote_ids": [
+          218
+        ],
+        "canonical_books": [
+          "DEU"
+        ],
+        "taxon_candidate_ids": [
+          3953,
+          5747
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 2
+        }
+      },
+      "screen": {
+        "name": "Frumento",
+        "term_candidates": [
+          5750
+        ],
+        "quote_title_candidates": [
+          5877,
+          5879,
+          6018
+        ],
+        "plant_title_candidates": [
+          3953
+        ]
+      },
+      "semantic_note": "H2406 grain/wheat, species or ploidy not established by word.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-cereali-4",
+      "name": "Grano",
+      "citations": 175,
+      "books": 34,
+      "printed": 183,
+      "pdf": 185,
+      "group": "cereali",
+      "wp": {
+        "term_ids": [
+          5750,
+          6178
+        ],
+        "passage_term_ids": [
+          383,
+          384,
+          385,
+          386
+        ],
+        "identification_ids": [
+          538,
+          539,
+          589,
+          590,
+          591,
+          594,
+          595,
+          596
+        ],
+        "quote_ids": [
+          218,
+          1488,
+          1838,
+          2214
+        ],
+        "canonical_quote_ids": [
+          218,
+          1488,
+          1838,
+          2214
+        ],
+        "canonical_books": [
+          "DEU",
+          "EXO",
+          "EZK",
+          "ISA"
+        ],
+        "taxon_candidate_ids": [
+          3953,
+          5747,
+          6177,
+          6254
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 8
+        }
+      },
+      "screen": {
+        "name": "Grano",
+        "term_candidates": [
+          979
+        ],
+        "quote_title_candidates": [
+          978,
+          2089,
+          5751
+        ],
+        "plant_title_candidates": [
+          3953,
+          5747
+        ]
+      },
+      "semantic_note": "Generic grain; candidate wheat/farro terms, not interchangeable with durum.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-cereali-5",
+      "name": "Pane",
+      "citations": 317,
+      "books": 38,
+      "printed": 183,
+      "pdf": 185,
+      "group": "cereali",
+      "wp": {
+        "term_ids": [],
+        "passage_term_ids": [],
+        "identification_ids": [],
+        "quote_ids": [],
+        "canonical_quote_ids": [],
+        "canonical_books": [],
+        "taxon_candidate_ids": [],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Pane",
+        "term_candidates": [
+          2826,
+          2827
+        ],
+        "quote_title_candidates": [
+          770,
+          1001,
+          1837,
+          2214,
+          2831,
+          5470,
+          5881,
+          6016
+        ],
+        "plant_title_candidates": [
+          1834,
+          2814
+        ]
+      },
+      "semantic_note": "Ferment/fermented food #2826/#2827 not equivalent to bread lemma; text attested.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-vite-1",
+      "name": "Vigna",
+      "citations": 121,
+      "books": 27,
+      "printed": 183,
+      "pdf": 185,
+      "group": "vite",
+      "wp": {
+        "term_ids": [
+          6393
+        ],
+        "passage_term_ids": [
+          395,
+          396,
+          417,
+          418
+        ],
+        "identification_ids": [
+          618,
+          619,
+          631,
+          632
+        ],
+        "quote_ids": [
+          194,
+          5925,
+          6373,
+          6375
+        ],
+        "canonical_quote_ids": [
+          194,
+          5925,
+          6373,
+          6375
+        ],
+        "canonical_books": [
+          "DEU",
+          "EXO",
+          "GEN",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          143
+        ],
+        "statuses": {
+          "consolidata": 4,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Vigna",
+        "term_candidates": [
+          190,
+          6393,
+          6455
+        ],
+        "quote_title_candidates": [
+          194,
+          4161,
+          5925,
+          6373,
+          6375,
+          7812
+        ],
+        "plant_title_candidates": []
+      },
+      "semantic_note": "Cultivation/land, distinct from vine plant.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-vite-2",
+      "name": "Vite",
+      "citations": 48,
+      "books": 24,
+      "printed": 183,
+      "pdf": 185,
+      "group": "vite",
+      "wp": {
+        "term_ids": [
+          145,
+          190,
+          4160
+        ],
+        "passage_term_ids": [
+          2,
+          7,
+          12,
+          18,
+          26,
+          31,
+          351,
+          393,
+          414,
+          415,
+          419,
+          421,
+          423
+        ],
+        "identification_ids": [
+          2,
+          8,
+          14,
+          19,
+          25,
+          28,
+          34,
+          464,
+          616,
+          628,
+          629,
+          633,
+          635,
+          637
+        ],
+        "quote_ids": [
+          144,
+          191,
+          197,
+          218,
+          222,
+          223,
+          243,
+          381,
+          4162,
+          5454,
+          5849,
+          5925,
+          5966,
+          6379
+        ],
+        "canonical_quote_ids": [
+          144,
+          191,
+          197,
+          218,
+          222,
+          223,
+          243,
+          381,
+          4162,
+          5454,
+          5849,
+          5925,
+          5966,
+          6379
+        ],
+        "canonical_books": [
+          "DEU",
+          "HAB",
+          "HAG",
+          "JDG",
+          "JER",
+          "JHN",
+          "JOB",
+          "JOL",
+          "MIC",
+          "NUM",
+          "PSA",
+          "SNG"
+        ],
+        "taxon_candidate_ids": [
+          143,
+          4144
+        ],
+        "statuses": {
+          "consolidata": 13,
+          "probabile": 0,
+          "controversa": 1
+        }
+      },
+      "screen": {
+        "name": "Vite",
+        "term_candidates": [
+          145,
+          190,
+          4160,
+          6455
+        ],
+        "quote_title_candidates": [
+          144,
+          191,
+          197,
+          223,
+          243,
+          879,
+          4162,
+          4163,
+          5809,
+          5811,
+          6379
+        ],
+        "plant_title_candidates": [
+          143,
+          3523,
+          4144
+        ]
+      },
+      "semantic_note": "Plant; metaphor included only if explicit criterion.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-vite-3",
+      "name": "Uva",
+      "citations": 40,
+      "books": 20,
+      "printed": 183,
+      "pdf": 185,
+      "group": "vite",
+      "wp": {
+        "term_ids": [
+          6395,
+          6397
+        ],
+        "passage_term_ids": [
+          397,
+          398,
+          399,
+          400
+        ],
+        "identification_ids": [
+          620,
+          621,
+          622,
+          623
+        ],
+        "quote_ids": [
+          195,
+          5809,
+          5811,
+          6306
+        ],
+        "canonical_quote_ids": [
+          195,
+          5809,
+          5811,
+          6306
+        ],
+        "canonical_books": [
+          "1MA",
+          "GEN",
+          "NUM"
+        ],
+        "taxon_candidate_ids": [
+          143
+        ],
+        "statuses": {
+          "consolidata": 4,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Uva",
+        "term_candidates": [
+          190,
+          6395,
+          6397,
+          6445,
+          6455
+        ],
+        "quote_title_candidates": [
+          195,
+          2715,
+          4161,
+          6306
+        ],
+        "plant_title_candidates": []
+      },
+      "semantic_note": "Fruit; distinguish juice/dried product.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-vite-4",
+      "name": "Tralcio",
+      "citations": 6,
+      "books": 1,
+      "printed": 183,
+      "pdf": 185,
+      "group": "vite",
+      "wp": {
+        "term_ids": [],
+        "passage_term_ids": [],
+        "identification_ids": [],
+        "quote_ids": [],
+        "canonical_quote_ids": [],
+        "canonical_books": [],
+        "taxon_candidate_ids": [],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Tralcio",
+        "term_candidates": [],
+        "quote_title_candidates": [],
+        "plant_title_candidates": [
+          143
+        ]
+      },
+      "semantic_note": "Plant part, not transformed product; Genesis and John attest.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-vite-5",
+      "name": "Mosto",
+      "citations": 6,
+      "books": 2,
+      "printed": 183,
+      "pdf": 185,
+      "group": "vite",
+      "wp": {
+        "term_ids": [],
+        "passage_term_ids": [],
+        "identification_ids": [],
+        "quote_ids": [],
+        "canonical_quote_ids": [],
+        "canonical_books": [],
+        "taxon_candidate_ids": [],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Mosto",
+        "term_candidates": [],
+        "quote_title_candidates": [
+          221
+        ],
+        "plant_title_candidates": []
+      },
+      "semantic_note": "Juice/new wine, not automatically wine; no direct lemma identified by screen.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-vite-6",
+      "name": "Vino",
+      "citations": 223,
+      "books": 26,
+      "printed": 183,
+      "pdf": 185,
+      "group": "vite",
+      "wp": {
+        "term_ids": [
+          6455
+        ],
+        "passage_term_ids": [
+          427,
+          428
+        ],
+        "identification_ids": [
+          641,
+          642
+        ],
+        "quote_ids": [
+          5813,
+          5958
+        ],
+        "canonical_quote_ids": [
+          5813,
+          5958
+        ],
+        "canonical_books": [
+          "1TI",
+          "LUK"
+        ],
+        "taxon_candidate_ids": [
+          143
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 2,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Vino",
+        "term_candidates": [
+          1350,
+          5471,
+          6455
+        ],
+        "quote_title_candidates": [
+          221,
+          1331,
+          2236,
+          5813,
+          5958
+        ],
+        "plant_title_candidates": [
+          2814
+        ]
+      },
+      "semantic_note": "Beverage, not vine; aromatized wine and vinegar are separate contexts.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-vite-7",
+      "name": "Bevande inebrianti",
+      "citations": 16,
+      "books": 2,
+      "printed": 183,
+      "pdf": 185,
+      "group": "vite",
+      "wp": {
+        "term_ids": [],
+        "passage_term_ids": [],
+        "identification_ids": [],
+        "quote_ids": [],
+        "canonical_quote_ids": [],
+        "canonical_books": [],
+        "taxon_candidate_ids": [],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Bevande inebrianti",
+        "term_candidates": [],
+        "quote_title_candidates": [],
+        "plant_title_candidates": []
+      },
+      "semantic_note": "Generic fermented beverage not necessarily grape-derived; direct lemma not found in prior screen.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-olivo-1",
+      "name": "Olio",
+      "citations": 183,
+      "books": 28,
+      "printed": 183,
+      "pdf": 185,
+      "group": "olivo",
+      "wp": {
+        "term_ids": [
+          6453
+        ],
+        "passage_term_ids": [
+          424,
+          425,
+          426
+        ],
+        "identification_ids": [
+          638,
+          639,
+          640
+        ],
+        "quote_ids": [
+          5958,
+          5960,
+          5962
+        ],
+        "canonical_quote_ids": [
+          5958,
+          5960,
+          5962
+        ],
+        "canonical_books": [
+          "JAS",
+          "LUK",
+          "MRK"
+        ],
+        "taxon_candidate_ids": [
+          129
+        ],
+        "statuses": {
+          "consolidata": 0,
+          "probabile": 3,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Olio",
+        "term_candidates": [
+          1726,
+          6453
+        ],
+        "quote_title_candidates": [
+          193,
+          1112,
+          1142,
+          1328,
+          5958,
+          5962,
+          5996
+        ],
+        "plant_title_candidates": [
+          129,
+          1723
+        ]
+      },
+      "semantic_note": "Product; olive origin must be contextual; #1726 tree of oil not equivalent.",
+      "CEI_occurrences": null
+    },
+    {
+      "id": "T7a-olivo-2",
+      "name": "Ulivo",
+      "citations": 56,
+      "books": 22,
+      "printed": 183,
+      "pdf": 185,
+      "group": "olivo",
+      "wp": {
+        "term_ids": [
+          140
+        ],
+        "passage_term_ids": [
+          1,
+          5,
+          8,
+          9,
+          16,
+          24,
+          54,
+          389,
+          390,
+          391,
+          392,
+          420,
+          422
+        ],
+        "identification_ids": [
+          1,
+          6,
+          9,
+          10,
+          18,
+          30,
+          59,
+          612,
+          613,
+          614,
+          615,
+          634,
+          636
+        ],
+        "quote_ids": [
+          139,
+          191,
+          192,
+          193,
+          218,
+          223,
+          319,
+          378,
+          5966,
+          6373,
+          6375,
+          6377,
+          6379
+        ],
+        "canonical_quote_ids": [
+          139,
+          191,
+          192,
+          193,
+          218,
+          223,
+          319,
+          378,
+          5966,
+          6373,
+          6375,
+          6377,
+          6379
+        ],
+        "canonical_books": [
+          "1CH",
+          "DEU",
+          "EXO",
+          "GEN",
+          "HAB",
+          "HAG",
+          "JDG",
+          "JOB",
+          "NEH"
+        ],
+        "taxon_candidate_ids": [
+          129
+        ],
+        "statuses": {
+          "consolidata": 13,
+          "probabile": 0,
+          "controversa": 0
+        }
+      },
+      "screen": {
+        "name": "Ulivo",
+        "term_candidates": [
+          140
+        ],
+        "quote_title_candidates": [
+          139,
+          191,
+          192,
+          223,
+          378,
+          5952,
+          5954,
+          5956,
+          5966,
+          5968,
+          5990,
+          5992,
+          5994,
+          6379,
+          7775
+        ],
+        "plant_title_candidates": [
+          129
+        ]
+      },
+      "semantic_note": "Plant/fruit ambiguity; not oil.",
+      "CEI_occurrences": null
+    }
+  ],
+  "evidence": [
+    {
+      "book": "GEN",
+      "chapter": 30,
+      "verse": 37,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gen/30/",
+      "meaning": "platano; pioppo; mandorlo",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        473
+      ]
+    },
+    {
+      "book": "EZK",
+      "chapter": 31,
+      "verse": 8,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ez/31/",
+      "meaning": "platani; cedri; cipressi",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        2353
+      ]
+    },
+    {
+      "book": "SIR",
+      "chapter": 24,
+      "verse": 14,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Sir/24/",
+      "meaning": "platano; palma; rose; ulivo",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        2051
+      ]
+    },
+    {
+      "book": "NUM",
+      "chapter": 24,
+      "verse": 6,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Nm/24/",
+      "meaning": "aloe aromatic wood (CEI note separately)",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        714
+      ]
+    },
+    {
+      "book": "PSA",
+      "chapter": 45,
+      "verse": 9,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Sal/45/",
+      "meaning": "aloe; mirra; cassia",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        715
+      ]
+    },
+    {
+      "book": "PRO",
+      "chapter": 7,
+      "verse": 17,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Pr/7/",
+      "meaning": "aloe; cinnamomo; mirra",
+      "access": "indexed verse and note, direct opening failed",
+      "wp_coordinate_candidates": [
+        716
+      ]
+    },
+    {
+      "book": "SNG",
+      "chapter": 4,
+      "verse": 14,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ct/4/",
+      "meaning": "aloe; cannella and cinnamomo are distinct textual labels; nardo; zafferano; incenso; mirra",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        717
+      ]
+    },
+    {
+      "book": "JHN",
+      "chapter": 19,
+      "verse": 39,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Gv/19/",
+      "meaning": "mirra and aloe, aromatic preparation",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        673
+      ]
+    },
+    {
+      "book": "DEU",
+      "chapter": 8,
+      "verse": 8,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Dt/8/",
+      "meaning": "frumento; orzo; vite; fico; melograno; ulivo; olio",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": [
+        218
+      ]
+    },
+    {
+      "book": "LEV",
+      "chapter": 24,
+      "verse": 5,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Lv/24/",
+      "meaning": "farina; focacce twice (plural and singular), 12 objects not 12 occurrences",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": [
+        5881
+      ]
+    },
+    {
+      "book": "GEN",
+      "chapter": 40,
+      "verse": 10,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gen/40/",
+      "meaning": "tralci; acini",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": [
+        5809
+      ]
+    },
+    {
+      "book": "JHN",
+      "chapter": 15,
+      "verse": 2,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Gv/15/",
+      "meaning": "tralcio twice",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        144
+      ]
+    },
+    {
+      "book": "JHN",
+      "chapter": 15,
+      "verse": 4,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Gv/15/",
+      "meaning": "tralcio once",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        144
+      ]
+    },
+    {
+      "book": "JHN",
+      "chapter": 15,
+      "verse": 5,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Gv/15/",
+      "meaning": "tralci once; vite",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        144
+      ]
+    },
+    {
+      "book": "JHN",
+      "chapter": 15,
+      "verse": 6,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Gv/15/",
+      "meaning": "tralcio once",
+      "access": "direct verse",
+      "wp_coordinate_candidates": [
+        144
+      ]
+    },
+    {
+      "book": "DEU",
+      "chapter": 7,
+      "verse": 13,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Dt/7/",
+      "meaning": "frumento; mosto; olio",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": []
+    },
+    {
+      "book": "NUM",
+      "chapter": 6,
+      "verse": 3,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Nm/6/",
+      "meaning": "wine, intoxicating drinks, vinegar and grapes distinct; singular/plural variants",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": []
+    },
+    {
+      "book": "DEU",
+      "chapter": 14,
+      "verse": 26,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Dt/14/",
+      "meaning": "vino; bevande inebrianti",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": []
+    },
+    {
+      "book": "LUK",
+      "chapter": 1,
+      "verse": 15,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Lc/1/",
+      "meaning": "vino; bevande inebrianti",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": []
+    },
+    {
+      "book": "LUK",
+      "chapter": 10,
+      "verse": 34,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Lc/10/",
+      "meaning": "olio; vino, not species",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": [
+        5958
+      ]
+    },
+    {
+      "book": "GEN",
+      "chapter": 49,
+      "verse": 11,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gen/49/",
+      "meaning": "vite; vino",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": [
+        5811
+      ]
+    },
+    {
+      "book": "2KI",
+      "chapter": 4,
+      "verse": 39,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/2Re/4/",
+      "meaning": "zucche agresti; interpretation as colocynth not certain",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": [
+        1236
+      ]
+    },
+    {
+      "book": "LUK",
+      "chapter": 15,
+      "verse": 16,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Lc/15/",
+      "meaning": "carrube; fruit not tree",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": [
+        999
+      ]
+    },
+    {
+      "book": "EZR",
+      "chapter": 6,
+      "verse": 9,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Esd/6/",
+      "meaning": "grano; vino; olio; not direct species",
+      "access": "direct verse",
+      "wp_coordinate_candidates": []
+    },
+    {
+      "book": "TOB",
+      "chapter": 1,
+      "verse": 7,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Tb/1/",
+      "meaning": "grano; vino; olio; melagrane; fichi",
+      "access": "direct verse",
+      "wp_coordinate_candidates": []
+    },
+    {
+      "book": "JDT",
+      "chapter": 8,
+      "verse": 2,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gdt/8/",
+      "meaning": "orzo harvest",
+      "access": "direct verse",
+      "wp_coordinate_candidates": []
+    },
+    {
+      "book": "OBA",
+      "chapter": 1,
+      "verse": 5,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Abd/1/",
+      "meaning": "vendemmiatori; grappolo; contextual viticulture",
+      "access": "direct verse",
+      "wp_coordinate_candidates": []
+    },
+    {
+      "book": "ACT",
+      "chapter": 27,
+      "verse": 38,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/At/27/",
+      "meaning": "frumento as cargo",
+      "access": "direct verse",
+      "wp_coordinate_candidates": []
+    },
+    {
+      "book": "ISA",
+      "chapter": 11,
+      "verse": 1,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Is/11/",
+      "meaning": "germoglio and trunk; metaphor no taxon",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": []
+    },
+    {
+      "book": "REV",
+      "chapter": 18,
+      "verse": 13,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Ap/18/",
+      "meaning": "cinnamomo; amomo; wine; oil; flour; wheat; vite umane is human lives not grapevines",
+      "access": "indexed verse",
+      "wp_coordinate_candidates": [
+        1143
+      ]
+    }
+  ],
+  "findings": {
+    "platano": "3 verified books and 3 passages already in WP, T7 2 books underestimates",
+    "aloe": "five known CEI passages (one indexed only), 5 WP records, 6/9 unresolved; no whole-corpus count",
+    "tralcio": "Gen 40:10 + Jn 15:2,4,5,6 yield at least 6 tokens across 5 verses and 2 books; T7a one book inconsistent if both senses included; no new quote required for these",
+    "inebrianti": "Num 6:3, Dt 14:26, Lk 1:15 attest at least 3 books, T7a two books inconsistent if same scope; not necessarily grape-based",
+    "cannella": "Ct4:14 distinguishes cannella and cinnamomo; Pr7:17 and Rev18:13 cinnamomo; no automatic pooling 4/3",
+    "grano": "175 vs106; no CEI taxonomic division soft/durum from Italian wording",
+    "coloquintide": "2Ki4:39 zucche agresti lexical, taxon interpretation; 2/1 not solved",
+    "carrubo": "Lk15:16 verified one reference, 1 citation/2 books not reproducible",
+    "book_gaps": "Five books with positive volume count and no WP records confirmed by CEI references, not exhaustive; Isaiah 11:1 scheduled already; no WP writes",
+    "products": "14 rows classified, candidate relations and representative passages; no complete semantic count within all WP narratives or whole CEI corpus",
+    "A2": "21/22/23 common names still not resolved"
+  },
+  "limits": [
+    "No complete machine-readable CEI 2008 corpus retrieved; official search URLs inaccessible, chapter-level checks only; library title search did not return corpus.",
+    "No full new WordPress content read; existing saved metadati and relation endpoints used; all semantic alignments candidate except individually checked references. No new full counts or ratio of coverage against heterogeneous citation counts.",
+    "Facsimile reserve remains. All previous reserves remain, no reset, no WordPress modification, A3/A4 closed A6–A8 not started."
+  ],
+  "next": "Review evidence-based P04 proposals only; keep corpus-wide statistics open unless suitable CEI corpus available; no automatic creation."
+}
