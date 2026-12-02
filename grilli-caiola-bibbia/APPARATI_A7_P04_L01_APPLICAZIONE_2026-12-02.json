@@ -1,0 +1,167 @@
+{
+  "phase": "A7-P04-L01",
+  "date": "2026-12-02",
+  "status": "applied_pending_final_journal",
+  "approval": "User explicitly approved A7-P03 and L01 six editorial appends plus four reused source links; no other writes.",
+  "backup": {
+    "status": "recent_success_database_reported",
+    "started_site": "2026-12-02T09:56:19+01:00",
+    "age_seconds": 14740,
+    "manifest_consistent": true,
+    "all_standard_components_reported": true,
+    "physical_files_verified": false,
+    "restore_tested": false
+  },
+  "proposal_blob": "2d361b2d07efb24ebd7df5722660755afecd9ddf",
+  "checkpoint_blobs": {
+    "APPARATI_A7_P04_L01_PREFLIGHT_RECORDS_2026-12-02.json": "4fc3c54c84e2a2ac653c526e602517d37337c92e",
+    "APPARATI_A7_P04_L01_PREFLIGHT_FONTI_2026-12-02.json": "ab245f10c573996ddd700d1971ad8f5eee6f2b64",
+    "APPARATI_A7_P04_L01_PREFLIGHT_FONTI_DESTINAZIONE_2026-12-02.json": "c78c162f270cab3bb5b22135e33306e1b62f1ba4",
+    "APPARATI_A7_P04_L01_APPLICAZIONE_434_2026-12-02.json": "1ff69aaaee9f56f80654c2d814c598713023c377",
+    "APPARATI_A7_P04_L01_APPLICAZIONE_GRUPPO2_2026-12-02.json": "9d071dbd56ff4333b5e0e3c7cd8d2c80272269b7",
+    "APPARATI_A7_P04_L01_APPLICAZIONE_GRUPPO3_2026-12-02.json": "1c73f16e4d23a3b4edb25a554bdf8e09bae97025",
+    "APPARATI_A7_P04_L01_NUOVE_RELAZIONI_2026-12-02.json": "b35367736fc1148805e0b4becb355292b7173a60",
+    "APPARATI_A7_P04_L01_VERIFICA_RENDERER_FONTI_2026-12-02.json": "95c090fbd4b52380a560494a2f15ea1477443be6"
+  },
+  "checks": {
+    "preflight_records": true,
+    "preflight_relations": true,
+    "dedup": true,
+    "sources": true,
+    "body": true,
+    "source_delta": true,
+    "renderer": true
+  },
+  "updated_records": [
+    {
+      "id": 434,
+      "modified_gmt": "2026-12-02 13:03:42",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    },
+    {
+      "id": 4318,
+      "modified_gmt": "2026-12-02 13:04:01",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    },
+    {
+      "id": 672,
+      "modified_gmt": "2026-12-02 13:04:05",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    },
+    {
+      "id": 1809,
+      "modified_gmt": "2026-12-02 13:04:09",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    },
+    {
+      "id": 2094,
+      "modified_gmt": "2026-12-02 13:04:27",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    },
+    {
+      "id": 2713,
+      "modified_gmt": "2026-12-02 13:04:32",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    }
+  ],
+  "new_relations": [
+    {
+      "id": 7408,
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 434,
+      "source_id": 4305,
+      "locator": "NET Bible, Giona 2:5 (numerazione da verificare)",
+      "claim_summary": "Variante interpretativa della vocalizzazione, non identificazione tassonomica"
+    },
+    {
+      "id": 7409,
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 434,
+      "source_id": 4069,
+      "locator": "Tristram 1867, pp.435–436",
+      "claim_summary": "Interpretazioni storiche della vegetazione acquatica e marina"
+    },
+    {
+      "id": 7410,
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 434,
+      "source_id": 4300,
+      "locator": "Moldenke 1952, p.249",
+      "claim_summary": "Interpretazione storica, non prova di specie"
+    },
+    {
+      "id": 7411,
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 672,
+      "source_id": 1554,
+      "locator": "Zohary 1982, p.163, Galgal",
+      "claim_summary": "Galgal non propriamente nome botanico; gundelia esempio candidato"
+    }
+  ],
+  "counts": {
+    "body_appends": 6,
+    "new_source_citations": 4,
+    "preexisting_source_citations": 17,
+    "new_sources": 0,
+    "new_terms": 0,
+    "new_identifications": 0,
+    "local_renderer": 6
+  },
+  "reserves": [
+    "Three existing sources #4305,#4069,#4300 have incomplete structured bibliographic metadata; #1554 also lacks publisher/edition. No metadata modifications authorized or made. Reused documented localizers, not independently recollated old works in L01.",
+    "Backup metadata only; renderer local main, no public HTTP, CSS, JS, head or remote links.",
+    "All previous A1–A6, BIB-R05, A7-P01–P03 reservations retained. No deletion, WPVibe, new images, redirect or relation migration. A8 not started."
+  ]
+}
