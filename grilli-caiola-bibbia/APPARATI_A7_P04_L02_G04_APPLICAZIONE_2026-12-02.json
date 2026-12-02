@@ -1,0 +1,247 @@
+{
+  "phase": "A7-P04-L02-G04",
+  "date": "2026-12-02",
+  "status": "applied_verified_pending_report_approval",
+  "approval": "User explicitly approved G04 three new lemmas, six sources, reused source #775 and nine bibliographic links.",
+  "proposal_blob": "bc1ddd1357480ce96eece490de423fff2e946061",
+  "backup": {
+    "success": true,
+    "data": {
+      "status": "recent_success_database_reported",
+      "updraft_runtime_detected": true,
+      "backup_started_utc": "2026-12-02T08:56:19+00:00",
+      "backup_started_site": "2026-12-02T09:56:19+01:00",
+      "age_seconds": 18372,
+      "max_age_hours": 24,
+      "last_success_flag": true,
+      "history_record_present": true,
+      "job_identity_matches": true,
+      "manifest_consistent": true,
+      "history_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "last_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "all_standard_components_reported": true,
+      "recorded_messages_count": 0,
+      "physical_files_verified": false,
+      "restore_tested": false,
+      "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+    }
+  },
+  "checkpoint_blobs": {
+    "APPARATI_A7_P04_L02_G04_PREFLIGHT_2026-12-02.json": "ee45c356c6acd562754eac3eec48dbde86ec8b17",
+    "APPARATI_A7_P04_L02_G04_VERIFICA_MIRATA_2026-12-02.json": "5c0f4f7a1afb55e907d48a3ad43967099a922f1f",
+    "APPARATI_A7_P04_L02_G04_VERIFICA_BOZZE_2026-12-02.json": "e95425e0e2a52c8800cedc8051ea38f4dd3d316e",
+    "APPARATI_A7_P04_L02_G04_PUBBLICAZIONE_2026-12-02.json": "1d69782f8f6401d809dbbad538bae113738ab354",
+    "APPARATI_A7_P04_L02_G04_RILETTURA_2026-12-02.json": "b4b7c263d9aaae2bbd815f4ec12460fc9dd8f0ec",
+    "APPARATI_A7_P04_L02_G04_RELAZIONI_2026-12-02.json": "e18e8aba70d01ba56d13aed6b8014735837a00f6",
+    "APPARATI_A7_P04_L02_G04_VERIFICA_RELAZIONI_RENDERER_2026-12-02.json": "1338019ad526c0aa1c8667ebbab61762ad8160fe"
+  },
+  "checks": {
+    "preflight": true,
+    "bozze": true,
+    "publication": true,
+    "readback": true,
+    "links": true,
+    "renderer": true
+  },
+  "records": [
+    {
+      "key": "settanta-swete-giobbe-30-4-alimon",
+      "id": 10353,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-giobbe-30-4-alimon/",
+      "modified_gmt": "2026-12-02 14:05:15"
+    },
+    {
+      "key": "lsj-halimos-halimon",
+      "id": 10354,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-halimos-halimon/",
+      "modified_gmt": "2026-12-02 14:05:17"
+    },
+    {
+      "key": "settanta-swete-giobbe-8-11-papiro",
+      "id": 10355,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-giobbe-8-11-papiro/",
+      "modified_gmt": "2026-12-02 14:05:19"
+    },
+    {
+      "key": "lsj-papyros",
+      "id": 10356,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-papyros/",
+      "modified_gmt": "2026-12-02 14:05:21"
+    },
+    {
+      "key": "settanta-swete-isaia-44-4-salice",
+      "id": 10357,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-isaia-44-4-salice/",
+      "modified_gmt": "2026-12-02 14:05:23"
+    },
+    {
+      "key": "lsj-itea",
+      "id": 10358,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-itea/",
+      "modified_gmt": "2026-12-02 14:05:25"
+    },
+    {
+      "key": "halimon",
+      "id": 10359,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/halimon/",
+      "modified_gmt": "2026-12-02 14:05:26"
+    },
+    {
+      "key": "papyros",
+      "id": 10360,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/papyros/",
+      "modified_gmt": "2026-12-02 14:05:29"
+    },
+    {
+      "key": "itea",
+      "id": 10361,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/itea/",
+      "modified_gmt": "2026-12-02 14:05:31"
+    }
+  ],
+  "relations": [
+    {
+      "id": "7439",
+      "source_id": "10353",
+      "object_type": "pdb_term",
+      "object_id": "10359",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Gb 30:4, ἅλιμα",
+      "claim_summary": "Attestazione testuale della forma",
+      "checked_at": "2026-12-02 15:06:06"
+    },
+    {
+      "id": "7440",
+      "source_id": "10354",
+      "object_type": "pdb_term",
+      "object_id": "10359",
+      "page_start": "",
+      "page_end": "",
+      "locator": "LSJ, s.v. ἅλιμος, II, sostantivo ἅλιμον",
+      "claim_summary": "Significato lessicografico e varianti; non prova tassonomica",
+      "checked_at": "2026-12-02 15:06:09"
+    },
+    {
+      "id": "7441",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10359",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.190, Atriplex halimus",
+      "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+      "checked_at": "2026-12-02 15:06:11"
+    },
+    {
+      "id": "7442",
+      "source_id": "10355",
+      "object_type": "pdb_term",
+      "object_id": "10360",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Gb 8:11, πάπυρος",
+      "claim_summary": "Attestazione testuale della forma",
+      "checked_at": "2026-12-02 15:06:12"
+    },
+    {
+      "id": "7443",
+      "source_id": "10356",
+      "object_type": "pdb_term",
+      "object_id": "10360",
+      "page_start": "",
+      "page_end": "",
+      "locator": "LSJ, s.v. πάπυρος",
+      "claim_summary": "Significato lessicografico e varianti; non prova tassonomica",
+      "checked_at": "2026-12-02 15:06:15"
+    },
+    {
+      "id": "7444",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10360",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.191, Cyperus papyrus",
+      "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+      "checked_at": "2026-12-02 15:06:16"
+    },
+    {
+      "id": "7445",
+      "source_id": "10357",
+      "object_type": "pdb_term",
+      "object_id": "10361",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Is 44:4, ἰτέα",
+      "claim_summary": "Attestazione testuale della forma",
+      "checked_at": "2026-12-02 15:06:19"
+    },
+    {
+      "id": "7446",
+      "source_id": "10358",
+      "object_type": "pdb_term",
+      "object_id": "10361",
+      "page_start": "",
+      "page_end": "",
+      "locator": "LSJ, s.v. ἰτέα",
+      "claim_summary": "Significato lessicografico e varianti; non prova tassonomica",
+      "checked_at": "2026-12-02 15:06:20"
+    },
+    {
+      "id": "7447",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10361",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.192, Salix alba",
+      "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+      "checked_at": "2026-12-02 15:06:22"
+    }
+  ],
+  "counts": {
+    "new_terms": 3,
+    "new_sources": 6,
+    "reused_sources": 1,
+    "bibliographic_links": 9,
+    "renderer": 9,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0
+  },
+  "evidence": [
+    "https://biblehub.com/sepd/job/30.htm",
+    "https://biblija.net/grsko-angleski-slovar/halimos",
+    "https://biblehub.com/sepd/job/8.htm",
+    "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n77758/",
+    "https://biblehub.com/sepd/isaiah/44.htm",
+    "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n51387/"
+  ],
+  "reserves": [
+    "All prior A1–A6, BIB-R05, A7 and L01/G01–G03 reservations retained. Backup metadata only, not physical file verification or restore. Renderer local only, no anonymous HTTP or head/CSS/JS/remote links.",
+    "Exact URL/title and term search plus targeted related-source review #4925/#431/#430/#2955: no duplicate identified. Not exhaustive semantic equivalence. One title #10359 returned typographic apostrophe HTML encoding, normalized only for comparison; bodies and metadata exact.",
+    "No new passage associations or identification/quote changes; H1061 and #748/#749 remain pending."
+  ],
+  "constraints": {
+    "wpvibe_calls": 0,
+    "images": 0,
+    "deletions": 0,
+    "A1_A6": "closed",
+    "A8": "not_started"
+  }
+}
