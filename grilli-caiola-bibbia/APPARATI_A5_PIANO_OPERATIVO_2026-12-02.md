@@ -1,0 +1,24 @@
+# A5 — Piano operativo definitivo proposto, 02/12/2026
+Stato: predisposto, NON AVVIATO. Condizione: approvazione esplicita della chiusura generale A4-P06. Fonte WP #775, Grilli Caiola, Guarrera e Travaglini (2013), Tabelle 7, 7a, 8, 9, 10, pp.183–187 (PDF185–189). Cinque passaggi finiti; nessun sottolotto automatico.
+
+## Baseline documentaria
+- [A4-P06](APPARATI_A4_P06_VERBALE_CHIUSURA_GENERALE_2026-12-02.json), [A1–A2](APPARATI_A1_A2_2026-11-28.md), [concordanza A2](APPARATI_A2_CONCORDANZA_NOMINALE_2026-11-28.md).
+- Tab2: 77 AT, 29 NT; 23 comuni/83 distinti dichiarati, 21/85 riprodotti in A2, 22/84 dopo assimilazione provvisoria Giglio/Giglio bianco. 56/8 esclusivi letterali, 55/7 con assimilazione, 54/6 dichiarati. Non identificare Spinaporci con Spini senza prova. Facsimile/corsivi ancora non verificati.
+- Tab3: 27 denominazioni collettive in 7 gruppi, non 27 categorie; inventario storico WP 189 lemmi, non taxa distinti, da aggiornare solo in P02.
+- Aloe 9 vs 6; distinguere legno aromatico e succulente; Platano 3 citazioni in 3 libri vs 2 dichiarati in tab7 (segnalazione da ricontrollare); 47 AT/26 NT dichiarati vs canone CEI 46/27, verificare perimetro statistico, non sostituire automaticamente.
+- Antroponimi, toponimi, refusi, omonimie, sinonimie e denominazioni collettive; mantenere distinte le interpretazioni botaniche. Riserve A1/A2 non cancellate; H1534 e H5488 duplicati lessicali, G4808/G4810/G1636 candidati A7; nessuna correzione in A5 senza necessità dimostrata.
+
+## P01 — Ricognizione delle tabelle originali
+Lettura testo nativo, tentativo facsimile se accessibile (non dichiararlo letto se fallisce); identificare intestazioni, note, corsivi, struttura e unità statistiche per tabella. Matrice strutturata di tutte le righe con identificativo stabile tabella/riga, pagina stampa/PDF, denominazione letterale, categoria, AT/NT, libro, valore dichiarato, unità e note, metodo di accesso; null se non leggibile. Ricalcoli aritmetici interni; nessuna correzione del testo degli autori. Verificare discrepanze baseline e registrarvi il livello probatorio. Se il facsimile resta indisponibile, mantenere riserva senza bloccare indiscriminatamente il testo verificabile. Output: registro, elenco discrepanze, criterio di conteggio esplicito.
+
+## P02 — Inventario WordPress in sola lettura
+Snapshot datato, censimento paginato completo dei record pubblicati e separato di bozze/stati diversi: passi (libro, capitolo, versetto/intervallo, traduzione), lemmi (lingua, forma, Strong se presente), taxa, identificazioni con stato e fonte, relazioni passo-lemma, prodotti e categorie (struttura effettiva da accertare). Non inventare CPT o campi; deduplicare per ID tecnico, non per presunta equivalenza semantica. Conservare associazioni multiple e distinguere record da versetti e occorrenze. Output: inventario e dizionario campi con copertura, non conteggi dell'intera Bibbia.
+
+## P03 — Riconciliazione statistica
+Unità separate: denominazione letterale normalizzata, lemma, occorrenza testuale (anche ripetuta nello stesso versetto), versetto canonico univoco, record WP, libro/testamento, prodotto/derivato, taxon e identificazione per grado. Versione CEI 2008 (CEI-UELCI nel volume), varianti di numerazione salmi e altri libri documentate; riscontro testo masoretico/LXX/altre traduzioni solo dove necessario, senza aggregare corpora. Intervalli versetti espansi solo con riscontro testuale; conteggio dei libri come insieme distinto; nessun conteggio di occorrenze dedotto dai record WP. Separare intero corpus CEI da insieme coperto nell'Atlante; se manca corpus completo indicare non calcolabile, non estrapolare. Tabelle originali vs riproduzione letterale vs criterio normalizzato esplicito vs copertura WP, delta assoluto e denominatore. Riconciliare aloe, platano, AT/NT, nomi propri, categorie, derivati, sinonimie. Output: matrice confronto con motivi di scostamento (errore aritmetico, perimetro, traduzione, raggruppamento, copertura, dubbio).
+
+## P04 — Sole correzioni necessarie
+Proposte motivate per record/relazione, evidenza, duplicati e impatto. Approvazione preventiva; backup storico verificato, snapshot prima della modifica; applicare solo autorizzato, rilettura di contenuti, metadati e relazioni, journal e roadmap. Non cancellare o consolidare automaticamente; no nuove immagini, no reset WPVibe non autorizzato. Eventuali lacune filologiche sistemiche rinviate ad A7 e indice generale ad A8. Nessuna modifica se non necessaria.
+
+## P05 — Chiusura unica
+Riconciliare matrici, unità, ID, contatori, differenze e riserve, verificare esiti di eventuali modifiche; verbale unico e approvazione. Criterio di arresto: tutte le righe classificate, differenze motivate oppure esplicitamente in riserva, interventi autorizzati verificati, nessuna lacuna sostanziale non classificata. Nessun audit ricorsivo. A6–A8 non avviate; A3 chiusa; conservare BIB-R05 e Isaia 11:1 senza anticiparli.
