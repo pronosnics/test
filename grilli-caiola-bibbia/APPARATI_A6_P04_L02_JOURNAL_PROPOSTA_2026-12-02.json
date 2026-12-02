@@ -1,0 +1,92 @@
+{
+  "phase": "A6-P04-L02",
+  "date": "2026-12-02",
+  "status": "proposal_pending_approval",
+  "approval": "L01 explicitly approved and applied; only L02 proposal authorized.",
+  "prior_application": {
+    "file": "APPARATI_A6_P04_L01_APPLICAZIONE_2026-12-02.json",
+    "commit": "f439b7b8edb27f0be61a2e103b1c68a656313095",
+    "blob": "ecafeeb1ea70daf3c89de7b0f1749adec532fc2d"
+  },
+  "proposal": {
+    "file": "APPARATI_A6_P04_L02_PROPOSTA_2026-12-02.json",
+    "commit": "902b96b6c82de4c9ea87cafebca81af073ce0840",
+    "blob": "eeb7caa1a65b3832fa16623397ee37527a34f8e5"
+  },
+  "checkpoints": [
+    {
+      "file": "APPARATI_A6_P04_L02_COORDINATE_2026-12-02.json",
+      "blob": "f8aaec9ee503949ec00f3b40a31f29e31ba1ab83"
+    },
+    {
+      "file": "APPARATI_A6_P04_L02_LEMMI_2026-12-02.json",
+      "blob": "b712098f731ce65560347c3c5429f7c3c85ef7ab"
+    },
+    {
+      "file": "APPARATI_A6_P04_L02_DEDUP_FONTI_2026-12-02.json",
+      "blob": "dbf1446bf1d8217f64843d9bb2497f19e98fc1f7"
+    }
+  ],
+  "counts": {
+    "quote_candidates": 17,
+    "associations": 18,
+    "source_candidates": 24,
+    "bibliographic_links": 45,
+    "term_links": 9,
+    "identifications": 10,
+    "generic_no_taxon": 8,
+    "existing_lemma_ids": [
+      1365,
+      269,
+      563,
+      145,
+      190
+    ],
+    "distinct_existing_plant_ids": [
+      4836,
+      266,
+      143,
+      152
+    ]
+  },
+  "checks": {
+    "all_18_ids": true,
+    "unique_ids": true,
+    "all_coordinates_clear": true,
+    "unique_slugs": true,
+    "source_keys_resolved": true,
+    "generic_no_taxon": true,
+    "unique_source_keys": true,
+    "unique_source_urls": true,
+    "all_source_urls_valid": true,
+    "all_candidate_exact_queries_clear": true,
+    "live_quote_title_slug_clear": true,
+    "existing_term_plant_records_valid": true
+  },
+  "source_verification": {
+    "CEI": "14 new chapter URLs opened and verse text located; Gen3 and Sir24 already opened in L01 and pertinent loci directly read. No full CEI corpus verification.",
+    "LXX": "Greek institutional digital text 1Mac14:12 and Sir24:17 directly read; no critical-edition identification.",
+    "hebrew": "9 targeted Bible Hub interlinear presentations directly opened; exact forms H3939,H730/H437,H1061,H1612,H842 read; no manuscript or critical apparatus. Os10:1 initial www variant failed, non-www succeeded.",
+    "dedup": "24 candidate titles + 24 URLs, 2 complete scans, 2534 all-status source records each, zero exact matches. 373 live quotes compared for coordinate overlap and title/slug; 17 proposed coordinate intervals no match, title/slug none. Nine distinct existing term/plant records read by ID and published; 210 term inventory. No exhaustive semantic equivalence."
+  },
+  "decisions": [
+    "18 A6-P03 associations grouped into 17 passages. Narrow Ez31:3–7 and Gen3:1–6 to avoid existing #2353 and #153 respectively; treat wider pericopes as context and preserve original source coordinates in matrix.",
+    "1Mac14:12 single sheet for vine and fig. Greek συκῆ distinct from #10040 σῦκον; no new lexical record, defer to A7. Is28:4 H1061 not #155 or #6422; no new lexical record. H842 and generic tree expressions deferred to A7 without taxon or automatic lemma links.",
+    "Reuse #10178 and #10179 chapter-wide URLs with precise relation locators; existing record titles narrower, no title/body change authorized. For Sir24:17 cite CEI direct in body rather than creating duplicate Sir24 CEI URL. Source #775 reused for each table claim. No new source duplicates by prior URL scan of 14 CEI; complete exact URL/title checks recorded in this proposal; repeat before application.",
+    "Identification candidates are proposed only; two null lemma candidates use source #775 and CEI context; no forced term_id or certainty. Generic eight entries have no plant identification; no new terms or taxa. Cross-reference IDs informational, no reciprocal WP changes proposed. No WordPress writes for L02.",
+    "Corrected intermediate candidate-source map index before approval, no WP changes; final source keys, URLs and links reconciled."
+  ],
+  "reserves": [
+    "All prior reservations retained. Direct CEI chapters and targeted verses read this turn; Greek Sir24:17 and 1Mac14:12 direct; Hebrew interlinear digital witnesses targeted, not critical edition/facsimile. Academic reception and historical Asherah literature not fully read; no unsupported historical claim.",
+    "Check complete exact title/URL dedup and source meta, live duplicate/backup immediately before application; some source existing record title narrower, user may decide to broaden later. P04-L01 closed operationally subject to approval of verbale, A7 and A8 not started."
+  ],
+  "operations": {
+    "wp_writes_L02": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "a1_a5": "closed",
+    "a7_a8": "not_started",
+    "bib_r05": "retained"
+  },
+  "next": "Explicit approval of proposal; then confirm sources, backup, duplicates, publish only approved records and relations, reread and audit renderer."
+}
