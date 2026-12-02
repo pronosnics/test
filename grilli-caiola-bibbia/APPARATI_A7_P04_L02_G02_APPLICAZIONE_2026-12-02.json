@@ -1,0 +1,239 @@
+{
+  "phase": "A7-P04-L02-G02",
+  "date": "2026-12-02",
+  "status": "applied_verified_pending_report_approval",
+  "approval": "User explicitly approved G02 three new lemmas, five sources, reused source #775 and nine bibliographic links.",
+  "proposal_blob": "3b11ef69d8b98b054bdcc24f82c706c620a4e9af",
+  "backup": {
+    "success": true,
+    "data": {
+      "status": "recent_success_database_reported",
+      "updraft_runtime_detected": true,
+      "backup_started_utc": "2026-12-02T08:56:19+00:00",
+      "backup_started_site": "2026-12-02T09:56:19+01:00",
+      "age_seconds": 16451,
+      "max_age_hours": 24,
+      "last_success_flag": true,
+      "history_record_present": true,
+      "job_identity_matches": true,
+      "manifest_consistent": true,
+      "history_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "last_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "all_standard_components_reported": true,
+      "recorded_messages_count": 0,
+      "physical_files_verified": false,
+      "restore_tested": false,
+      "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+    }
+  },
+  "checkpoint_blobs": {
+    "APPARATI_A7_P04_L02_G02_PREFLIGHT_2026-12-02.json": "b770217bf2bf951ca37f836a5d61553d85f54c94",
+    "APPARATI_A7_P04_L02_G02_EQUIVALENZE_MIRATE_2026-12-02.json": "6906aec7ac955470e47ce7730ee564b905ab07bb",
+    "APPARATI_A7_P04_L02_G02_VERIFICA_BOZZE_2026-12-02.json": "3befb640bc474f1276596afe29ad9a5f70bf67f9",
+    "APPARATI_A7_P04_L02_G02_PUBBLICAZIONE_2026-12-02.json": "60940853a66c5e45f6c997c4c785241c2ae116a6",
+    "APPARATI_A7_P04_L02_G02_RILETTURA_2026-12-02.json": "f1cb11df89f107566a535300cb7aeb38e5f1bf69",
+    "APPARATI_A7_P04_L02_G02_RELAZIONI_2026-12-02.json": "439539dfa054e12e2b0815a728221afd76d5a68e",
+    "APPARATI_A7_P04_L02_G02_VERIFICA_RELAZIONI_RENDERER_2026-12-02.json": "f94faed6d131eb50c24a3977cc59ae44bd242ae3"
+  },
+  "checks": {
+    "preflight": true,
+    "bozze": true,
+    "publication": true,
+    "readback": true,
+    "links": true,
+    "renderer": true
+  },
+  "records": [
+    {
+      "key": "settanta-numeri-11-5-ortaggi",
+      "id": 10319,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-numeri-11-5-ortaggi/",
+      "modified_gmt": "2026-12-02 13:33:38"
+    },
+    {
+      "key": "lsj-krommyon",
+      "id": 10320,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-krommyon/",
+      "modified_gmt": "2026-12-02 13:33:40"
+    },
+    {
+      "key": "lsj-skordon",
+      "id": 10321,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-skordon/",
+      "modified_gmt": "2026-12-02 13:33:42"
+    },
+    {
+      "key": "thayer-g894-apsinthos",
+      "id": 10322,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/thayer-g894-apsinthos/",
+      "modified_gmt": "2026-12-02 13:33:44"
+    },
+    {
+      "key": "greco-apocalisse-8-11-apsinthos",
+      "id": 10323,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/greco-apocalisse-8-11-apsinthos/",
+      "modified_gmt": "2026-12-02 13:33:46"
+    },
+    {
+      "key": "krommyon",
+      "id": 10324,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/krommyon/",
+      "modified_gmt": "2026-12-02 13:33:47"
+    },
+    {
+      "key": "skordon",
+      "id": 10325,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/skordon/",
+      "modified_gmt": "2026-12-02 13:33:49"
+    },
+    {
+      "key": "apsinthos-g894",
+      "id": 10326,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/apsinthos-g894/",
+      "modified_gmt": "2026-12-02 13:33:50"
+    }
+  ],
+  "relations": [
+    {
+      "id": "7421",
+      "source_id": "10319",
+      "object_type": "pdb_term",
+      "object_id": "10324",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Nm 11:5, κρόμμυα",
+      "claim_summary": "Attestazione testuale della forma",
+      "checked_at": "2026-12-02 14:34:24"
+    },
+    {
+      "id": "7422",
+      "source_id": "10320",
+      "object_type": "pdb_term",
+      "object_id": "10324",
+      "page_start": "",
+      "page_end": "",
+      "locator": "LSJ, s.v. κρόμμυον",
+      "claim_summary": "Significato lessicografico e varianti; non prova tassonomica",
+      "checked_at": "2026-12-02 14:34:26"
+    },
+    {
+      "id": "7423",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10324",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.190, Allium cepa",
+      "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+      "checked_at": "2026-12-02 14:34:29"
+    },
+    {
+      "id": "7424",
+      "source_id": "10319",
+      "object_type": "pdb_term",
+      "object_id": "10325",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Nm 11:5, σκόρδα",
+      "claim_summary": "Attestazione testuale della forma",
+      "checked_at": "2026-12-02 14:34:30"
+    },
+    {
+      "id": "7425",
+      "source_id": "10321",
+      "object_type": "pdb_term",
+      "object_id": "10325",
+      "page_start": "",
+      "page_end": "",
+      "locator": "LSJ, s.v. σκόρδον; rinvio σκόροδον",
+      "claim_summary": "Significato lessicografico e varianti; non prova tassonomica",
+      "checked_at": "2026-12-02 14:34:32"
+    },
+    {
+      "id": "7426",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10325",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.190, Allium sativum",
+      "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+      "checked_at": "2026-12-02 14:34:34"
+    },
+    {
+      "id": "7427",
+      "source_id": "10322",
+      "object_type": "pdb_term",
+      "object_id": "10326",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Thayer, G894, ἄψινθος",
+      "claim_summary": "Significato lessicografico e varianti; non prova tassonomica",
+      "checked_at": "2026-12-02 14:34:38"
+    },
+    {
+      "id": "7428",
+      "source_id": "10323",
+      "object_type": "pdb_term",
+      "object_id": "10326",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Ap 8:11, Nestle 1904 / Scrivener 1894",
+      "claim_summary": "Attestazione testuale della forma",
+      "checked_at": "2026-12-02 14:34:40"
+    },
+    {
+      "id": "7429",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10326",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.190, Artemisia herba-alba",
+      "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+      "checked_at": "2026-12-02 14:34:42"
+    }
+  ],
+  "counts": {
+    "new_terms": 3,
+    "new_sources": 5,
+    "reused_sources": 1,
+    "bibliographic_links": 9,
+    "renderer": 8,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0
+  },
+  "evidence": [
+    "https://www.septuagint.bible/-/arithmoi-kephalaio--3",
+    "https://classics.andrewgadsden.com/liddellandscott/entry/n60113",
+    "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n95134/",
+    "https://biblehub.com/thayers/894.htm",
+    "https://www.openbible.com/text/revelation/8-11.htm"
+  ],
+  "reserves": [
+    "All prior A1–A6, BIB-R05, A7 and L01/G01 reservations retained. Backup metadata only, not physical file verification or restore. Renderer local only, no anonymous HTTP or head/CSS/JS/remote links.",
+    "Exact URL/title and term search plus targeted related-source review #1262/#4810: no duplicate identified. Not exhaustive semantic equivalence. First attempt at source inventory limit 500 rejected without writes; targeted search substituted. No new passage associations or identification/quote changes; H1061 and #748/#749 remain pending."
+  ],
+  "constraints": {
+    "wpvibe_calls": 0,
+    "images": 0,
+    "deletions": 0,
+    "A1_A6": "closed",
+    "A8": "not_started"
+  }
+}
