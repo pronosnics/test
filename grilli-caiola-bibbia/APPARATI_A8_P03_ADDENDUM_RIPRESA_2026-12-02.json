@@ -1,0 +1,150 @@
+{
+  "phase": "A8-P03",
+  "date": "2026-12-02",
+  "status": "supplement_to_existing_completed_documentary_concordance_pending_approval",
+  "authoritative_report": {
+    "file": "APPARATI_A8_P03_VERBALE_2026-12-02.json",
+    "commit": "556383fa14cb6fef4522a91f13d2b392bb67d37c",
+    "blob": "3dc8b16317199fa8ea24c4c4643eeefca9d06c27"
+  },
+  "authoritative_counts": {
+    "index": 398,
+    "bibliography": 170,
+    "index_review": {
+      "partial_overlap": 48,
+      "exact_coordinate": 134,
+      "preface_context_standalone_absent": 11,
+      "invalid_verse_context_verified": 1,
+      "context_present_partial_range": 1,
+      "no_direct_coordinate_match": 141,
+      "covered_by_interval_or_union": 49,
+      "known_A1_refuso_existing": 1,
+      "known_contextual_refuso_candidate": 1,
+      "known_A1_refuso_existing_or_contextual": 1,
+      "refuso_candidate_source_context_verified": 1,
+      "generic_reference": 3,
+      "context_present_no_standalone": 3,
+      "refuso_corrected_in_existing_context": 1,
+      "canonical_numbering_equivalence": 1,
+      "invalid_range_context_verified": 1
+    },
+    "bibliography_review": {
+      "no_candidate_by_heuristic": 106,
+      "matching_work_metadata": 26,
+      "weak_candidate": 7,
+      "edition_fragment_existing": 1,
+      "work_present_edition_reserve": 7,
+      "compound_modified_version_existing": 2,
+      "metadata_existing_indirect_content_reserve": 1,
+      "internal_cross_reference": 1,
+      "work_present_multiple_scoped_records": 2,
+      "same_title_different_work_rejected": 1,
+      "indirect_citation_in_775": 2,
+      "edition_not_matched": 1,
+      "historical_domain_not_found": 10,
+      "modern_related_resource_not_historical_url": 1,
+      "historical_domain_candidate": 2
+    },
+    "relation_matrix": {
+      "quote_rows": 398,
+      "bibliography_rows": 170,
+      "index_rows_with_any_matched_quote": 232,
+      "index_rows_with_775_relation": 105,
+      "index_rows_with_other_sources": 215,
+      "unresolved_index_page_scope": {
+        "intro_context": 44,
+        "monographic_chapters": 115,
+        "concluding_notes": 20,
+        "preface": 13
+      },
+      "bibliography_rows_with_candidates_used": 47,
+      "index_rows_with_verified_contextual_plant_links": 5
+    },
+    "source775": {
+      "relations": 463,
+      "p02_tuple_delta": 0,
+      "p02_count": 463,
+      "missing_locator": 0,
+      "missing_claim": 0,
+      "with_machine_page": 463,
+      "quote_relations_with_index_coordinate": 93,
+      "quote_relations_with_page_intersection": 63,
+      "exact_locator_claim_duplicates": 0,
+      "flags": {
+        "no_index_page_intersection_not_error": 30,
+        "qualified_historical_or_contextual": 77,
+        "indirect_or_unverified_wording": 5
+      }
+    }
+  },
+  "supplemental_files": [
+    {
+      "file": "APPARATI_A8_P03_REL_775_DETTAGLIO_2026-12-02.json",
+      "commit": "afc818f6cb881f864bfb98cdc7eb5dc8a995a582",
+      "blob": "3f09600fe2f416e327926bb24b4b80eb792f22a2"
+    },
+    {
+      "file": "APPARATI_A8_P03_AUDIT_775_2026-12-02.json",
+      "commit": "10ae086376a9f12bcfc0d10e328e672a7a9e2820",
+      "blob": "7724785b38fcf67024066eca547e8985dc1c39f4"
+    },
+    {
+      "file": "APPARATI_A8_P03_BIBLIOGRAFIA_SECONDO_PASSAGGIO_2026-12-02.json",
+      "commit": "31e4f376aeec5f4d0c499949b914d9bc81cff73f",
+      "blob": "83bb8b6c681aa3a0a4b395fcbab1f392e628c8f8"
+    },
+    {
+      "file": "APPARATI_A8_P03_CONTESTO_B01_2026-12-02.json",
+      "commit": "a3db6efd8de832381f34a6ee3d9218a208cbf554",
+      "blob": "818f2979d75aaa8f2d9538edb1d95c1f568fb799"
+    },
+    {
+      "file": "APPARATI_A8_P03_CONTESTO_B02_2026-12-02.json",
+      "blob": "3fbdb735ab9d51e49bb9f177b265cb0bc5ef4be4"
+    },
+    {
+      "file": "APPARATI_A8_P03_CONTESTO_B03_2026-12-02.json",
+      "commit": "fcd7e2ab075007cc9e98f879a5e652ca8f8bfc80",
+      "blob": "f8b2a1adfb771b53303adbf791fb1833704eacc4"
+    },
+    {
+      "file": "APPARATI_A8_P03_CONTESTO_B04_2026-12-02.json",
+      "commit": "038929bcf70055241f93bfa85b248a1f39155526",
+      "blob": "da3a0fd66929a8e90550ff9f97292aed7229b72a"
+    },
+    {
+      "file": "APPARATI_A8_P03_MATRICE_CONCORDANZA_2026-12-02.json",
+      "commit": "9e5f7f7dbdebd4cfb8df4a386f87d527daa1884e",
+      "blob": "0e69cb646994bd0cd774c1422b13a7221e8b326b"
+    }
+  ],
+  "new_checks": {
+    "index_ids": 398,
+    "bib_ids": 170,
+    "source775_repeated_targeted_export": 463,
+    "exact_tuple_equality_P02": true,
+    "context_pairs": 227,
+    "pages_requested": 77,
+    "pages_available": 76,
+    "missing_printed_page": 30,
+    "reference_strings_found": 193,
+    "reference_strings_not_found": 33,
+    "page_unavailable": 1,
+    "context_notes": 41
+  },
+  "reconciliation": [
+    "Earlier resumed execution's finalized journal and report already exist; do not overwrite or replace revised classifications with earlier heuristic counts from supplementary matrix. 141 unmatched index rows and 106 unmatched bibliographic works remain authoritative, not 162/113.",
+    "I323 contextual presence #4774/#4752 and I310 established CEI/Diodati equivalence #195 remain authoritative; supplemental notes are not new gaps. The supplementary second pass used weaker heuristic than prior revised bibliography and does not supersede it.",
+    "New targeted clarification I006: printed p8 refers to golden measuring reed, CEI Ap21:15 not Ap2:15. Keep original index transcription, add corrected coordinate candidate for P04; not automatic standalone record. Ap8:16 invalid, Ap15:6 only thematic candidate, earlier textual reserve unchanged.",
+    "76 of 77 targeted pages supplied native text; numeric strings alone do not certify context, column interleaving possible. All previous reservations retained; no full 463-claim recollation."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "P03": "completed_documentary_with_reserves_pending_approval",
+    "P04": "not_started",
+    "B": "not_started"
+  }
+}
