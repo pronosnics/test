@@ -1,0 +1,170 @@
+{
+  "phase": "A7-P04-L03",
+  "date": "2026-12-02",
+  "status": "applied_verified_pending_formal_report_approval",
+  "proposal_commit": "0d811ede406c7a109c6c967c0c8a6dfb6c7fb939",
+  "parent_report_commit": "5d36291312ff262e115c49b79ecdcda40d6d7f18",
+  "counts": {
+    "new_passage_terms": 3,
+    "identification_updates": 2,
+    "content_updates": 2,
+    "source_citation_locator_updates": 1,
+    "new_sources": 0,
+    "new_terms": 0,
+    "new_identifications": 0
+  },
+  "reserves": [
+    "All prior reserves including H5669 H6016; 28 unresolved and 4 contextual forms preserved; no absence-from-corpus inference.",
+    "H1061/H1063: #10260, #10225 and relation #7379 still contain outdated H1061; targeted correction proposed L03, not executed. #7419 already H1063; unchanged.",
+    "No physical backup/restore or public HTTP/browser verified. Audit and publishing separate; no atomicity guarantee. No A6 reopened.",
+    "All prior reserves maintained; public HTTP/browser and physical backup/restore not verified. Baseline relation comparison covers exported structured fields; no global source-citations inventory or A8 audit."
+  ],
+  "wordpress_writes": "2 existing published content updates, 3 passage-term links, 3 reconciliations applied via admin approval; no new writes in final verification",
+  "admin_gate": "atlas-reconcile-preview; approval exclusively in WordPress admin panel; verify before applying",
+  "next": "Approve final L03 report; prepare A7 final consolidation according to roadmap, without starting A8 or B.",
+  "constraints": {
+    "A1_A6": "closed",
+    "A7": "open",
+    "A8": "not_started",
+    "B": "not_started",
+    "wpvibe_calls": 0,
+    "images": 0,
+    "L03_wordpress_writes": "2 existing published content updates, 3 passage-term links, 3 reconciliations applied via admin approval; no new writes in final verification"
+  },
+  "approval": {
+    "date": "2026-12-02",
+    "G14_report": "approved",
+    "L02_report": "approved",
+    "L03_proposal": "approved including supplementary corrections",
+    "L02_approval_commit": "c2cb24bb0df6917552a0436bf227bbf06398db6d"
+  },
+  "residual_checks": {
+    "backup": "UpdraftPlus 02/12 09:56:19 CET metadata only; five standard components",
+    "schema": true,
+    "comparison_snapshots": 10,
+    "exact_original_html_meta": 2,
+    "direct_resources_reopened": 4,
+    "duplicate_candidate_passage_terms": 0,
+    "pending_plan_before": null
+  },
+  "execution": {
+    "content_updates": [
+      {
+        "id": 10260,
+        "modified_gmt": "2026-12-02 19:50:58",
+        "exact_reread": true
+      },
+      {
+        "id": 10225,
+        "modified_gmt": "2026-12-02 19:50:59",
+        "exact_reread": true
+      }
+    ],
+    "passage_terms": [
+      {
+        "id": 513,
+        "quote_id": 10259,
+        "term_id": 10308
+      },
+      {
+        "id": 514,
+        "quote_id": 5952,
+        "term_id": 10309
+      },
+      {
+        "id": 515,
+        "quote_id": 10260,
+        "term_id": 10310
+      }
+    ],
+    "relations_reread": 3,
+    "duplicates": 0,
+    "local_renderer_ids": [
+      10225,
+      10259,
+      5952,
+      10260,
+      10308,
+      10309,
+      10310
+    ],
+    "local_renderer_ok": 7,
+    "warnings": 0,
+    "public_http_verified": false,
+    "unchanged_ids": [
+      747,
+      568,
+      7419
+    ],
+    "reconciliation_pending": {
+      "plan_id": "b0c30959-5946-4d59-913d-0261ae4acada",
+      "approval_url": "https://piantedellabibbia.altervista.org/wp-admin/admin.php?page=pdba-reconcile",
+      "status": "applied",
+      "applied": true,
+      "operations": [
+        {
+          "id": 748,
+          "term_id": 10308,
+          "fingerprint": "587af5afd3af25aacfcd7349820e406c812db95a6b7c75ee1a5080814b495e5d"
+        },
+        {
+          "id": 749,
+          "term_id": 10310,
+          "fingerprint": "93b931335c95df07c43d8e13ba58abce0a65893d3406c902a6610244bb36926d"
+        },
+        {
+          "id": 7379,
+          "locator": "Isaia 28:4; bikkūrāh H1063 nell’interlineare consultato, non təʾēnāh",
+          "fingerprint": "eb6c8fd416302c4d799620d5c6cfe409c0bb41720b66a05f27f14d2f93dc420b"
+        }
+      ],
+      "no_merge": true,
+      "passage_term_snapshots": [
+        513,
+        515
+      ],
+      "approved_at_gmt": "2026-12-02 19:54:38",
+      "completed_at_gmt": "2026-12-02 19:54:38",
+      "pending_plan_after": null
+    },
+    "reconciliation_final": {
+      "operations_verified": 3,
+      "protected_fields_preserved": true,
+      "only_audit_timestamps_changed_additionally": true,
+      "relation_748_term_id": 10308,
+      "relation_749_term_id": 10310,
+      "relation_7379_locator": "Isaia 28:4; bikkūrāh H1063 nell’interlineare consultato, non təʾēnāh",
+      "unchanged_ids": [
+        747,
+        568,
+        7419
+      ],
+      "exact_text_rereads": 2,
+      "passage_terms_reread": 3,
+      "duplicate_candidates": 0,
+      "local_renderer_ok": 7,
+      "local_renderer_warnings": 0,
+      "public_http_verified": false,
+      "baseline_reconciliation_commit": "9d43d50ec60df1066c0f7839593cfe43d38f0a77",
+      "passage_terms_before": 497,
+      "passage_terms_after": 500,
+      "identifications_before": 750,
+      "identifications_after": 750,
+      "only_approved_structural_diffs": true
+    }
+  },
+  "document_type": "verbale_conclusivo",
+  "journal_commit": "b9d90db422cc14fedc91c9d150d9540decafd551",
+  "summary": {
+    "approved_operations": 8,
+    "applied_verified": 8,
+    "remaining": 0,
+    "new_terms": 0,
+    "new_sources": 0,
+    "new_identifications": 0,
+    "content_updates": 2,
+    "new_passage_terms": 3,
+    "identification_updates": 2,
+    "source_citation_locator_updates": 1
+  }
+}
