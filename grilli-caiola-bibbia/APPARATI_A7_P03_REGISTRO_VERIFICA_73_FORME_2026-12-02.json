@@ -892,18 +892,27 @@
     }
   ],
   "extra_priority_H1061": {
-    "form": "בִּכּוּר / בִּכּוּרָה",
-    "code": "H1061",
-    "locator": "Is 28:4 כְּבִכּוּרָהּ; Nah 3:12",
-    "sources": [
-      "https://biblehub.com/hebrew/1061.htm",
-      "https://biblehub.com/interlinear/isaiah/28-4.htm",
-      "https://biblehub.com/sepd/isaiah/28.htm"
-    ],
-    "assessment": "Firstfruits/early fruit, not synonym of Ficus; LXX πρόδρομος σύκου makes fig explicit. Distinguish H1063 and #155/#6422. Proposed separate lexical entry and relation #749 review."
+    "status": "distinguish_H1061_H1063",
+    "H1061": {
+      "form": "בִּכּוּר / בִּכּוּרִים",
+      "meaning": "primizie, primi frutti; Na 3:12 plural in context of fig trees",
+      "url": "https://biblehub.com/hebrew/1061.htm"
+    },
+    "H1063": {
+      "form": "בִּכּוּרָה",
+      "meaning": "fico primaticcio",
+      "locator": "Is 28:4 כְּבִכּוּרָהּ; Os 9:10; Mi 7:1",
+      "sources": [
+        "https://biblehub.com/hebrew/1063.htm",
+        "https://biblehub.com/interlinear/isaiah/28-4.htm",
+        "https://biblehub.com/sepd/isaiah/28.htm"
+      ]
+    },
+    "assessment": "Direct interlinear Is 28:4 explicitly codes H1063, not H1061; BDB under H1063 includes Is 28:4 suffix, Hosea and Micah. H1061 concordance also includes Is 28:4, a discrepancy of indexing. LXX πρόδρομος σύκου makes fig explicit. Separate candidates, propose correcting #10260 code and link #749 to H1063, not H1061. No WP writes or retrospective Table 11 audit."
   },
   "reserves": [
     "Unresolved forms are not asserted absent in Bible; for several Greek index URLs access failed, no exhaustive corpus query. Some spellings require source facsimile at adequate resolution and original citations. Existing lexical metadata only as baseline, no new taxonomic claim.",
-    "All A1–A6, BIB-R05, and A7-P01/P02 reserves remain. No images, WPVibe or WordPress changes. A8 not started."
+    "All A1–A6, BIB-R05, and A7-P01/P02 reserves remain. No images, WPVibe or WordPress changes. A8 not started.",
+    "H1061/H1063 indexing differs in concordance; direct interlinear and BDB feminine entry favor H1063 for Is28:4; no automatic equivalence."
   ]
 }
