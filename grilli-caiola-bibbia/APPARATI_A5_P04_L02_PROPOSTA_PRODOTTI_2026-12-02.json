@@ -1,0 +1,596 @@
+{
+  "phase": "A5-P04-L02",
+  "date": "2026-12-02",
+  "status": "proposal_only_pending_approval",
+  "approval": "L01 closure and native extension approved explicitly; proposal only for L02",
+  "previous_checkpoint": "aa253814f22d0d733c2d3fb9198afbc568e32c68",
+  "live_checks": {
+    "backup": {
+      "start_site": "2026-12-02T09:56:19+01:00",
+      "age_seconds": 1189,
+      "success_flag": true,
+      "manifest_consistent": true,
+      "db_plugins_themes_uploads_others": true,
+      "messages": 0,
+      "physical_files_verified": false,
+      "restore_tested": false
+    },
+    "quotes": {
+      "count": 368,
+      "unique": 368,
+      "published": 368,
+      "all_status": true,
+      "duplicate_meta": 0,
+      "coordinate_matches": 0,
+      "target_coordinates": [
+        "Deuteronomio 7:13",
+        "Numeri 6:3",
+        "Deuteronomio 14:26",
+        "Luca 1:15"
+      ]
+    },
+    "terms": {
+      "count": 198,
+      "complete": true,
+      "new_candidate_lemma_matches": 0,
+      "normalized_script_check": "diacritics stripped; no exact script match; comparison mentions in #5750/#140 not lemmas"
+    },
+    "source_scan": {
+      "scanned": 2497,
+      "pages": 5,
+      "queries": 34,
+      "exact_matches": 0,
+      "all_status": true
+    },
+    "verified_existing": [
+      5471,
+      6395,
+      6455,
+      5750,
+      140,
+      129,
+      143,
+      775,
+      135,
+      136,
+      4468
+    ],
+    "existing_relations": {
+      "5471": [
+        4468
+      ],
+      "6395": [
+        775
+      ],
+      "6455": [
+        136,
+        10025
+      ]
+    }
+  },
+  "passages": [
+    {
+      "key": "DT7",
+      "book": "DEU",
+      "chapter": 7,
+      "start": 13,
+      "end": 13,
+      "testament": "AT",
+      "reference": "Deuteronomio 7:13",
+      "title": "Deuteronomio 7:13 — Cereali, mosto e olio nella benedizione della terra",
+      "paraphrase": "La promessa di prosperità comprende la fecondità delle famiglie, dei campi e degli animali; fra i prodotti agricoli sono ricordati cereali, mosto e olio.",
+      "comment": "Dāgān è granella in senso ampio, non ḥiṭṭāh né un taxon moderno. Tîrôš può designare mosto o vino nuovo senza determinare fermentazione. Yiṣhār è olio fresco nel contesto agricolo, verosimilmente di oliva. La triade è formula di abbondanza, non elenco completo delle sette specie né indicazione nutrizionale.",
+      "terms": [
+        "DAGAN",
+        "TIROSH",
+        "YITSHAR"
+      ],
+      "token_counts": {
+        "DAGAN": 1,
+        "TIROSH": 1,
+        "YITSHAR": 1
+      },
+      "comparison_terms": [
+        5750,
+        140,
+        10018,
+        10038,
+        6453
+      ],
+      "identifications": [
+        [
+          "TIROSH",
+          143,
+          "probabile",
+          "Prodotto della vite coltivata, nessuna cultivar determinabile.",
+          "TXT-DT7"
+        ],
+        [
+          "YITSHAR",
+          129,
+          "probabile",
+          "Olio fresco in contesto agricolo levantino, origine olivicola plausibile.",
+          "TXT-DT7"
+        ]
+      ],
+      "sources": [
+        "CEI-DT7",
+        "TXT-DT7",
+        "LEX-DAGAN",
+        "LEX-TIROSH",
+        "LEX-YITSHAR"
+      ],
+      "existing_sources": [
+        775,
+        135,
+        136
+      ]
+    },
+    {
+      "key": "NM6",
+      "book": "NUM",
+      "chapter": 6,
+      "start": 3,
+      "end": 3,
+      "testament": "AT",
+      "reference": "Numeri 6:3",
+      "title": "Numeri 6:3 — Vino, aceto, succo d'uva e nazireato",
+      "paraphrase": "Chi assume il voto di nazireato si astiene da vino e altre bevande inebrianti, dai rispettivi aceti, dal liquido ricavato dall'uva e dall'uva sia fresca sia essiccata.",
+      "comment": "Nel testo ebraico ricorrono due volte ciascuno yayin, šēkār, ḥōmeṣ ed ʿēnāb; mišrat una volta. Fresco e secco sono aggettivi riferiti all'uva, non nuovi fitonimi; 6:4 amplia il contesto ma non il range. L'aceto ha due possibili substrati, non solo vino; šēkār non specifica origine botanica. La CEI 'liquori tratti dall'uva' non prova distillazione. Settanta parallela distingue οἶνος, σικερα e ὄξος; confronto filologico, non associazione primaria greca di questo record ebraico.",
+      "terms": [
+        "YAYIN",
+        "SHEKAR",
+        5471,
+        "MISHRAH",
+        6395
+      ],
+      "token_counts": {
+        "5471": 2,
+        "6395": 2,
+        "YAYIN": 2,
+        "SHEKAR": 2,
+        "MISHRAH": 1
+      },
+      "comparison_terms": [
+        6455,
+        "SIKERA",
+        6397,
+        145,
+        190,
+        6445
+      ],
+      "identifications": [
+        [
+          "YAYIN",
+          143,
+          "probabile",
+          "Vino verosimilmente d'uva; prodotto, non pianta nominata.",
+          "TXT-NM6"
+        ],
+        [
+          "MISHRAH",
+          143,
+          "probabile",
+          "Liquido espressamente riferito all'uva, prodotto della vite coltivata senza diagnosi di cultivar.",
+          "TXT-NM6"
+        ],
+        [
+          6395,
+          143,
+          "consolidata",
+          "Uva fresca e secca in contesto alimentare, frutto della vite coltivata; non cultivar.",
+          "TXT-NM6"
+        ]
+      ],
+      "sources": [
+        "CEI-NM6",
+        "TXT-NM6",
+        "LEX-YAYIN",
+        "LEX-SHEKAR",
+        "LEX-MISHRAH",
+        "LEX-ENAB",
+        "LXX-NM6"
+      ],
+      "existing_sources": [
+        775,
+        135,
+        136,
+        4468
+      ]
+    },
+    {
+      "key": "DT14",
+      "book": "DEU",
+      "chapter": 14,
+      "start": 26,
+      "end": 26,
+      "testament": "AT",
+      "reference": "Deuteronomio 14:26",
+      "title": "Deuteronomio 14:26 — Vino e bevande inebrianti nel banchetto delle decime",
+      "paraphrase": "Se la distanza dal luogo di culto rende difficile portare le decime, il ricavato può servire ad acquistare alimenti e bevande per il pasto rituale condiviso con la famiglia.",
+      "comment": "Yayin e šēkār sono esplicitamente distinti. Il contesto è il banchetto delle decime, non il voto del nazireato. Non dedurre birra d'orzo, vino di datteri o gradazioni: sono possibilità storiche non specificate. Dt14:23 contiene la triade cereali/mosto/olio, citato solo come contesto, non ampliamento di coordinate.",
+      "terms": [
+        "YAYIN",
+        "SHEKAR"
+      ],
+      "token_counts": {
+        "YAYIN": 1,
+        "SHEKAR": 1
+      },
+      "comparison_terms": [
+        6455,
+        "SIKERA"
+      ],
+      "identifications": [
+        [
+          "YAYIN",
+          143,
+          "probabile",
+          "Vino, ordinariamente da vite coltivata; materia prima e cultivar non diagnosticate dal passo.",
+          "TXT-DT14"
+        ]
+      ],
+      "sources": [
+        "CEI-DT14",
+        "TXT-DT14",
+        "LEX-YAYIN",
+        "LEX-SHEKAR"
+      ],
+      "existing_sources": [
+        775,
+        135,
+        136
+      ]
+    },
+    {
+      "key": "LK1",
+      "book": "LUK",
+      "chapter": 1,
+      "start": 15,
+      "end": 15,
+      "testament": "NT",
+      "reference": "Luca 1:15",
+      "title": "Luca 1:15 — L'astensione dal vino e dalle bevande inebrianti di Giovanni Battista",
+      "paraphrase": "L'annuncio a Zaccaria descrive il futuro di Giovanni, consacrato alla sua missione fin dalla nascita, e prevede che non beva vino né altre bevande inebrianti.",
+      "comment": "Οἶνον accusativo di οἶνος e σίκερα indeclinabile. Confronto con il linguaggio di Nm6:3 e la tradizione greca: richiamo tematico, non affermazione esplicita di un voto nazireo completo (non si attestano qui tutte le prescrizioni). Síkera non nomina una pianta; nessuna indicazione terapeutica o consumo raccomandato.",
+      "terms": [
+        6455,
+        "SIKERA"
+      ],
+      "token_counts": {
+        "6455": 1,
+        "SIKERA": 1
+      },
+      "comparison_terms": [
+        "YAYIN",
+        "SHEKAR"
+      ],
+      "identifications": [
+        [
+          6455,
+          143,
+          "probabile",
+          "Vino come prodotto tipicamente viticolo; non identifica cultivar o gradazione.",
+          "TXT-LK1"
+        ]
+      ],
+      "sources": [
+        "CEI-LK1",
+        "TXT-LK1",
+        "LEX-SIKERA",
+        "LXX-NM6"
+      ],
+      "existing_sources": [
+        775,
+        136
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "key": "DAGAN",
+      "language": "hbo",
+      "script": "דָּגָן",
+      "transliteration": "dāgān",
+      "strong": "H1715",
+      "gloss": "Cereali, granella; in Dt7:13 דְּגָנְךָ. CEI frumento, ma non specifico Triticum né equivalente a ḥiṭṭāh #5750. Non confondere con nome divino Dagon.",
+      "source_keys": [
+        "TXT-DT7",
+        "LEX-DAGAN"
+      ]
+    },
+    {
+      "key": "TIROSH",
+      "language": "hbo",
+      "script": "תִּירוֹשׁ",
+      "transliteration": "tîrôš",
+      "strong": "H8492",
+      "gloss": "Mosto, vino nuovo; in Dt7:13 וְתִירֹשְׁךָ. Non determina stadio di fermentazione o tenore alcolico; distinto da yayin e mišrāh.",
+      "source_keys": [
+        "TXT-DT7",
+        "LEX-TIROSH"
+      ]
+    },
+    {
+      "key": "YITSHAR",
+      "language": "hbo",
+      "script": "יִצְהָר",
+      "transliteration": "yiṣhār",
+      "strong": "H3323",
+      "gloss": "Olio fresco, prodotto agricolo; in Dt7:13 וְיִצְהָרֶךָ. Distinguere zayit #140 e šemen H8081; origine olivicola probabile, non categoria commerciale moderna.",
+      "source_keys": [
+        "TXT-DT7",
+        "LEX-YITSHAR"
+      ]
+    },
+    {
+      "key": "YAYIN",
+      "language": "hbo",
+      "script": "יַיִן",
+      "transliteration": "yayin",
+      "strong": "H3196",
+      "gloss": "Vino; Nm6:3 due attestazioni, Dt14:26 una; prodotto generalmente della vite, non taxon; distinto dal mosto, dall'aramaico ḥămar #10036 e dal greco oînos #6455.",
+      "source_keys": [
+        "TXT-NM6",
+        "TXT-DT14",
+        "LEX-YAYIN"
+      ]
+    },
+    {
+      "key": "SHEKAR",
+      "language": "hbo",
+      "script": "שֵׁכָר",
+      "transliteration": "šēkār",
+      "strong": "H7941",
+      "gloss": "Bevanda inebriante; Nm6:3 due attestazioni e Dt14:26 una. Materia prima indeterminata, possibili fermentati da cereali/frutti; non identificare con birra o distillato in modo esclusivo. Confronto greco síkera.",
+      "source_keys": [
+        "TXT-NM6",
+        "TXT-DT14",
+        "LEX-SHEKAR",
+        "LXX-NM6"
+      ]
+    },
+    {
+      "key": "MISHRAH",
+      "language": "hbo",
+      "script": "מִשְׁרָה",
+      "transliteration": "mišrāh",
+      "strong": "H4952",
+      "gloss": "Lemma ricostruito; forma costrutta מִשְׁרַת in Nm6:3, nell'espressione con עֲנָבִים, succo/liquido ottenuto dall'uva. Distinto da tîrôš e yayin; CEI liquori non implica distillazione. Non H4951 dominio.",
+      "source_keys": [
+        "TXT-NM6",
+        "LEX-MISHRAH"
+      ]
+    },
+    {
+      "key": "SIKERA",
+      "language": "grc",
+      "script": "σίκερα",
+      "transliteration": "síkera",
+      "strong": "G4608",
+      "gloss": "Bevanda inebriante, indeclinabile; Lc1:15, confronto Settanta Nm6:3. Prestito semitico, non identificazione di materia prima o grado alcolico; non distillato moderno.",
+      "source_keys": [
+        "TXT-LK1",
+        "LEX-SIKERA",
+        "LXX-NM6"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "key": "CEI-DT7",
+      "authors": "Conferenza Episcopale Italiana",
+      "title": "La Sacra Bibbia, CEI 2008 — Deuteronomio 7:13",
+      "year": 2008,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Dt/7/",
+      "locator": "7:13",
+      "access": "direct",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "CEI-NM6",
+      "authors": "Conferenza Episcopale Italiana",
+      "title": "La Sacra Bibbia, CEI 2008 — Numeri 6:3",
+      "year": 2008,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Nm/6/",
+      "locator": "6:3–4",
+      "access": "indexed official text; direct opening failed; mirror and CEI1974 support, not independent direct CEI2008",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "CEI-DT14",
+      "authors": "Conferenza Episcopale Italiana",
+      "title": "La Sacra Bibbia, CEI 2008 — Deuteronomio 14:26",
+      "year": 2008,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Dt/14/",
+      "locator": "14:26; context 14:22–29",
+      "access": "direct",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "CEI-LK1",
+      "authors": "Conferenza Episcopale Italiana",
+      "title": "La Sacra Bibbia, CEI 2008 — Luca 1:15",
+      "year": 2008,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Lc/1/",
+      "locator": "1:15",
+      "access": "direct",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "TXT-DT7",
+      "authors": "BibleHub — Hebrew text and morphology",
+      "title": "Deuteronomio 7:13 — testo e analisi morfologica ebraici",
+      "year": null,
+      "url": "https://biblehub.com/text/deuteronomy/7-13.htm",
+      "locator": "7:13; WLC parallel https://www.openbible.com/text/deuteronomy/7-13.htm",
+      "access": "direct",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "TXT-NM6",
+      "authors": "BibleHub — Hebrew text and morphology",
+      "title": "Numeri 6:3 — testo e analisi morfologica ebraici",
+      "year": null,
+      "url": "https://biblehub.com/text/numbers/6-3.htm",
+      "locator": "6:3",
+      "access": "direct",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "TXT-DT14",
+      "authors": "BibleHub — Hebrew text and morphology",
+      "title": "Deuteronomio 14:26 — testo e analisi morfologica ebraici",
+      "year": null,
+      "url": "https://biblehub.com/text/deuteronomy/14-26.htm",
+      "locator": "14:26",
+      "access": "direct",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "TXT-LK1",
+      "authors": "BibleHub — parallel Greek editions (Nestle 1904; Westcott–Hort 1881)",
+      "title": "Luca 1:15 — testo greco e analisi morfologica",
+      "year": null,
+      "url": "https://biblehub.com/text/luke/1-15.htm",
+      "locator": "1:15",
+      "access": "direct",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "LEX-DAGAN",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — dāgān H1715, cereali",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/1715.htm",
+      "locator": "s.v. דָּגָן",
+      "access": "direct BDB section",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "LEX-TIROSH",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — tîrôš H8492, mosto e vino nuovo",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/8492.htm",
+      "locator": "s.v. תִּירוֹשׁ",
+      "access": "direct BDB section",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "LEX-YITSHAR",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — yiṣhār H3323, olio fresco",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/3323.htm",
+      "locator": "s.v. יִצְהָר",
+      "access": "direct BDB section",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "LEX-YAYIN",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — yayin H3196, vino",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/3196.htm",
+      "locator": "s.v. יַיִן",
+      "access": "direct BDB section",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "LEX-SHEKAR",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — šēkār H7941, bevanda inebriante",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/7941.htm",
+      "locator": "s.v. שֵׁכָר",
+      "access": "direct BDB section",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "LEX-MISHRAH",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — mišrāh H4952, succo d'uva",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/4952.htm",
+      "locator": "s.v. [מִשְׁרָה]; construct מִשְׁרַת עֲנָבִים",
+      "access": "direct BDB section, misleading autogenerated heading 'dominion' explicitly excluded",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "LEX-SIKERA",
+      "authors": "Joseph H. Thayer",
+      "title": "Thayer — síkera G4608, bevanda inebriante",
+      "year": 1889,
+      "url": "https://biblehub.com/greek/4608.htm",
+      "locator": "s.v. σίκερα",
+      "access": "direct Thayer section",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "LEX-ENAB",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — ʿēnāb H6025, uva",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/6025.htm",
+      "locator": "s.v. עֵנָב; Nm6:3",
+      "access": "direct BDB section",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    },
+    {
+      "key": "LXX-NM6",
+      "authors": "Alfred Rahlfs; Robert Hanhart (eds.)",
+      "title": "Septuaginta — Numeri 6:3, vino e σικερα",
+      "year": 2006,
+      "url": "https://www.die-bibel.de/bibel/LXX/NUM.6",
+      "locator": "6:3; compare https://www.septuagint.bible/-/arithmoi-kephalaio-6",
+      "access": "direct; textual variants in repetition of οἴνου between digital witnesses, not included in Hebrew counts",
+      "status": "candidate; exact URL/title scan zero matches; equivalent edition/variant checks before creation"
+    }
+  ],
+  "reuse": {
+    "terms": [
+      5471,
+      6395,
+      6455
+    ],
+    "sources": [
+      775,
+      135,
+      136,
+      4468
+    ],
+    "taxa": [
+      129,
+      143
+    ],
+    "term_updates": "Targeted append only: #5471 two substrate types, already mentions Nm6:3; #6395 fresh/dry and juice, two tokens; #6455 Lc1:15 with Greek síkera and thematic Nm6:3 comparison. Preserve slugs and prior bodies. Add new source relations to reused lemmas; do not rewrite monographs."
+  },
+  "counts": {
+    "new_quotes": 4,
+    "new_terms": 7,
+    "reused_terms": 3,
+    "passage_term_links": 12,
+    "selected_original_lemma_tokens": 16,
+    "identifications": 7,
+    "identification_statuses": {
+      "consolidata": 1,
+      "probabile": 6,
+      "controversa": 0
+    },
+    "candidate_sources": 17,
+    "reused_sources": 4,
+    "new_plants": 0,
+    "new_medicines": 0,
+    "new_images": 0
+  },
+  "bibliography_plan": "Link quote sources and existing references per list; #775 tables 7a p184/8 p185/9 p186/10 p187 (printed; check exact table before link); aggregate evidence only; #135 Vitis pp240–244 and Olea pp157–159, #136 Grape pp496–501, Olive pp306–309, #4468 H2558; new lemma source_keys. #5471 link TXT-NM6; #6395 TXT-NM6/LEX-ENAB; #6455 TXT-LK1/LEX-SIKERA/LXX-NM6 (comparative, not primary lexical authority for oinos). Exact final citation count after dedup. BDB H2558 also read directly https://biblehub.com/hebrew/2558.htm, reuse #4468 instead of creating duplicate record; assess alternate locator. BDB and Thayer historical editions, not autogenerated topical summaries. No invented bibliographic years.",
+  "counting_note": "16 selected lemma tokens in original languages (3+9+2+2), 12 distinct passage–lemma associations, 10 distinct lemmas (7 new+3 reused), 4 verses, 3 books (all already represented). These are selected original-language counts, not full verse tokens, CEI counts or corpus totals. LXX variant repetitions not included.",
+  "limits": [
+    "CEI Nm6:3 official indexed result verified but direct opening failed, separate from direct official reads Dt7/Dt14/Lk1; mirror indexed and CEI1974 corroborative only. Keep explicit source access level.",
+    "H4952 autogenerated title wrongly gives dominion; use actual BDB juice definition and text. Greek LXX digital witnesses differ in repetition of wine at Nm6:3; no full critical apparatus audit. No precise fermentation stage or raw material of other beverages inferred.",
+    "Exact URL/title dedup does not detect all alternative editions or URLs; before writing verify live search again, source rights and locators, backup and snapshot reused terms. Do not equate translated denomination with taxon or count generic products as vine derivatives.",
+    "No WP mutations, no WPVibe calls/reset. A3/A4 closed A6–A8 not started. Preserve all prior reserves, BIB-R05 and Isa11:1."
+  ],
+  "next": "Explicit approval of proposal then fresh preflight, create drafts, attach verified relations, publish/readback, update journal/matrix/roadmap. Isa11:1 separate remaining candidate; no automatic A6–A8."
+}
