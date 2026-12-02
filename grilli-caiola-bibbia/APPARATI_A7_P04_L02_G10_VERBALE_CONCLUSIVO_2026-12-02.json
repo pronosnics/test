@@ -1,0 +1,436 @@
+{
+  "phase": "A7-P04-L02-G10",
+  "date": "2026-12-02",
+  "status": "applied_verified_local_report_pending_approval",
+  "proposal_blob": "6292b5cb39b2f5e67f376ddcc0dd674dce4bad58",
+  "preflight": {
+    "snapshot_matches": 5,
+    "source_scan": 2610,
+    "term_scan": 237,
+    "exact_source_duplicates": 0,
+    "backup_metadata_only": true,
+    "scientific": "six digital resources reread directly, no original facsimile collation"
+  },
+  "draft_gate": {
+    "extension": "0.1.1",
+    "audit_blob": "a7be2595cec0f5cb33952122fd71b7cdefd28767",
+    "verified": true,
+    "count": 9,
+    "repeat_fingerprint_match": 9
+  },
+  "records": [
+    {
+      "id": 10458,
+      "key": "bad_bdb",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:42:06",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/bad-bdb-lessico-tessile/"
+    },
+    {
+      "id": 10459,
+      "key": "bad_text",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:42:07",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/bad-text-lessico-tessile/"
+    },
+    {
+      "id": 10460,
+      "key": "buts_bdb",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:42:09",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/buts-bdb-lessico-tessile/"
+    },
+    {
+      "id": 10461,
+      "key": "buts_text",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:42:11",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/buts-text-lessico-tessile/"
+    },
+    {
+      "id": 10462,
+      "key": "shesh_bdb",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:42:12",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/shesh-bdb-lessico-tessile/"
+    },
+    {
+      "id": 10463,
+      "key": "shesh_text",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:42:14",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/shesh-text-lessico-tessile/"
+    },
+    {
+      "id": 10464,
+      "key": "bad",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:42:15",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/bad-h906/"
+    },
+    {
+      "id": 10465,
+      "key": "buts",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:42:17",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/buts-h948/"
+    },
+    {
+      "id": 10466,
+      "key": "shesh",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 18:42:19",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/shesh-h8336/"
+    }
+  ],
+  "relations": [
+    {
+      "term": "bad",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7496",
+            "source_id": "10458",
+            "object_type": "pdb_term",
+            "object_id": "10464",
+            "page_start": "",
+            "page_end": "",
+            "locator": "H906",
+            "claim_summary": "Significato lessicografico tessile e distinzione dei sensi",
+            "checked_at": "2026-12-02 19:42:40"
+          },
+          {
+            "id": "7497",
+            "source_id": "10459",
+            "object_type": "pdb_term",
+            "object_id": "10464",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Es 28:42",
+            "claim_summary": "Attestazione della forma ebraica nel contesto tessile",
+            "checked_at": "2026-12-02 19:42:42"
+          },
+          {
+            "id": "7498",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10464",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p. 191, Linum usitatissimum",
+            "claim_summary": "Concordanza storica del lessico tessile; non identificazione botanica automatica",
+            "checked_at": "2026-12-02 19:42:44"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    },
+    {
+      "term": "buts",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7499",
+            "source_id": "10460",
+            "object_type": "pdb_term",
+            "object_id": "10465",
+            "page_start": "",
+            "page_end": "",
+            "locator": "H948",
+            "claim_summary": "Significato lessicografico tessile e distinzione dei sensi",
+            "checked_at": "2026-12-02 19:42:46"
+          },
+          {
+            "id": "7500",
+            "source_id": "10461",
+            "object_type": "pdb_term",
+            "object_id": "10465",
+            "page_start": "",
+            "page_end": "",
+            "locator": "1 Cr 4:21",
+            "claim_summary": "Attestazione della forma ebraica nel contesto tessile",
+            "checked_at": "2026-12-02 19:42:47"
+          },
+          {
+            "id": "7501",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10465",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p. 191, Linum usitatissimum",
+            "claim_summary": "Concordanza storica del lessico tessile; non identificazione botanica automatica",
+            "checked_at": "2026-12-02 19:42:49"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    },
+    {
+      "term": "shesh",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7502",
+            "source_id": "10462",
+            "object_type": "pdb_term",
+            "object_id": "10466",
+            "page_start": "",
+            "page_end": "",
+            "locator": "H8336",
+            "claim_summary": "Significato lessicografico tessile e distinzione dei sensi",
+            "checked_at": "2026-12-02 19:42:51"
+          },
+          {
+            "id": "7503",
+            "source_id": "10463",
+            "object_type": "pdb_term",
+            "object_id": "10466",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Es 25:4",
+            "claim_summary": "Attestazione della forma ebraica nel contesto tessile",
+            "checked_at": "2026-12-02 19:42:52"
+          },
+          {
+            "id": "7504",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10466",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p. 191, Linum usitatissimum",
+            "claim_summary": "Concordanza storica del lessico tessile; non identificazione botanica automatica",
+            "checked_at": "2026-12-02 19:42:54"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    }
+  ],
+  "audit": {
+    "mode": "local",
+    "items": [
+      {
+        "id": 10458,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10459,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10460,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10461,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10462,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10463,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10464,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10465,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10466,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      }
+    ],
+    "count": 9,
+    "public_http_verified": false
+  },
+  "reused_source_775_unchanged": true,
+  "counts": {
+    "terms_published": 3,
+    "sources_published": 6,
+    "links_applied": 9,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0,
+    "images": 0,
+    "wpvibe": 0
+  },
+  "reserves": [
+    "All prior reservations retained.",
+    "G09 fully applied and verified; formal final report approval pending.",
+    "Three textile lemmas do not assert plant identity; BDB digital text and interlinear read, original facsimile not collated.",
+    "No new passage terms, quotes, identifications, images or WPVibe. Missing coordinates to review separately.",
+    "Gen12:6 and thymiama eleventh link separate.",
+    "No original facsimile collation. Exact duplicate search is not exhaustive semantic identity. Local renderer not HTTP/browser/head/CSS/JS. Backup metadata only, no physical verification or restore. Live draft audit validated for term and source types, not global role/cache/side-effect instrumentation."
+  ],
+  "verified": true
+}
