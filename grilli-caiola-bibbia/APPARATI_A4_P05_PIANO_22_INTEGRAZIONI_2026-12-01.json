@@ -478,7 +478,26 @@
             2336
           ],
           "reason": "POWO direct accepted species. Grilli Caiola p147 mentions it as American parent of ornamental Platanus × hybrida, now P. × hispanica, with P. orientalis. Kew hybrid page confirms formula P. occidentalis × P. orientalis. #2336 already distinguishes hybrid and synonym, but does not name American parent in inspected content; #367 already contrasts American sycamore with Ficus sycomorus. Add explicit parentage in #2336, no autonomous biblical plant.",
-          "execution_status": "pending"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              10005,
+              10007,
+              10009
+            ],
+            "relations": [
+              7205,
+              7206,
+              7207
+            ],
+            "reuse": [
+              775,
+              2339,
+              8369
+            ],
+            "destination": 2336,
+            "checkpoint": "817333fc9bebc5e05e995611f26613e7ab1d25e6"
+          }
         },
         {
           "row": 79,
@@ -501,11 +520,11 @@
     "rows": 22,
     "unique": 22,
     "lots": 5,
-    "applied": 20,
-    "pending": 2,
+    "applied": 21,
+    "pending": 1,
     "closed_lots": 4,
-    "new_sources": 51,
-    "structured_relations": 44
+    "new_sources": 54,
+    "structured_relations": 47
   },
   "protocol": "For each group read current WP target, confirm existing content and sources/localizers, decide minimal changes and sources/relations, present explicit approval prior to mutation; backup/snapshot, dedup and reread, journal and roadmap. Where apparatus destination not yet identified propose it first; no automatic autonomous monographs, no new images, no A3 reopening, no A5–A8. Retain all reserves, including Centaurea spinosa Griseb., Cistus ladaniferus Stokes, Laurus malabrathum L.; handle separately only if approved. If already covered, document no-op rather than duplicate.",
   "last_reconciled": {
@@ -515,7 +534,7 @@
   },
   "next": {
     "lot": "P05-L05",
-    "row": 71,
-    "taxon": "Platanus occidentalis L."
+    "row": 79,
+    "taxon": "Rubia tenuifolia d’Urv."
   }
 }
