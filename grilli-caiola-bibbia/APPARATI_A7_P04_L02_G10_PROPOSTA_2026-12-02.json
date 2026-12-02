@@ -1,164 +1,310 @@
 {
   "phase": "A7-P04-L02-G10",
   "date": "2026-12-02",
-  "status": "preliminary_scientific_proposal_no_wordpress_writes_blocked_pending_G09_resolution",
+  "status": "final_scientific_proposal_pending_explicit_approval",
   "register_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
   "terms": [
     {
       "key": "bad",
-      "lemma": "בַּד",
-      "transliteration": "baḏ",
-      "strong": "H906",
-      "row": "T12-041",
-      "page": 191,
-      "attestation": "בָד",
+      "slug": "bad-h906",
+      "title": "Baḏ — בַּד (H906): il lino delle vesti sacerdotali",
+      "kind": "lemma_tessile",
+      "meta": {
+        "pdb_language": "hbo",
+        "pdb_original_script": "בַּד",
+        "pdb_transliteration": "baḏ",
+        "pdb_variants": "bod (Tabella 12); בָד (Es 28:42); בַּדִּים (plurale)",
+        "pdb_gloss": "Lino bianco; tessuto di lino, in particolare per indumenti rituali.",
+        "pdb_lexicon_ref": "BDB, H906; Es 28:42",
+        "pdb_lexical_notes": "Il BDB distingue I. בַּד, בָּד, da omonimi; non confondere con H905. In Esodo 28:42 בָד indica il materiale degli indumenti. Il lessico tessile non determina da solo una specie botanica.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Il lino delle vesti sacerdotali</h2><p>In Esodo 28:42 la forma בָד indica il materiale degli indumenti sacerdotali. Il Brown–Driver–Briggs registra il significato di lino bianco e documenta l'impiego del vocabolo per le vesti rituali e, al plurale, per altri indumenti.</p><h2>Distinzione lessicale e botanica</h2><p>La Tabella 12 di Grilli Caiola, Guarrera e Travaglini riporta la forma bod nella riga del lino coltivato. Si tratta di una denominazione del materiale, da distinguere dagli omonimi ebraici e dalle parole che designano la coltura o gli steli del lino. Il significato tessile non costituisce da solo una determinazione botanica specifica.</p>",
+      "register_row": "T12-041",
       "locator": "Es 28:42",
-      "gloss": "Lino o tessuto di lino bianco",
-      "assessment": "BDB I. בַּד, בָּד distingue il nome del tessuto; Es 28:42 letto nell'interlineare ebraico, indumenti sacerdotali. Distinguere omonimi H905 e altri sensi; non prova specie-specifica."
+      "attestation": "בָד",
+      "compare_terms": [
+        8726,
+        8724,
+        8712
+      ],
+      "compare_plants": [
+        1976
+      ],
+      "candidate_quotes": []
     },
     {
       "key": "buts",
-      "lemma": "בּוּץ",
-      "transliteration": "bûṣ",
-      "strong": "H948",
-      "row": "T12-041",
-      "page": 191,
-      "attestation": "הַבֻּץ",
+      "slug": "buts-h948",
+      "title": "Bûṣ — בּוּץ (H948): bisso e tessuto fine",
+      "kind": "lemma_tessile",
+      "meta": {
+        "pdb_language": "hbo",
+        "pdb_original_script": "בּוּץ",
+        "pdb_transliteration": "bûṣ",
+        "pdb_variants": "bus (Tabella 12); בֻּץ; הַבֻּץ (1 Cr 4:21, con articolo)",
+        "pdb_gloss": "Bisso, tradizionalmente lino fine bianco e tessuto ricavato da esso.",
+        "pdb_lexicon_ref": "BDB, H948; 1 Cr 4:21",
+        "pdb_lexical_notes": "Il BDB registra il bisso, tradizionalmente lino fine egiziano, con etimologia discussa. Il contesto di 1 Cronache 4:21 riguarda la lavorazione tessile; non dimostra l'identità botanica della fibra. Distinguere il greco βύσσος e l'ebraico שֵׁשׁ.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Il bisso e i suoi lavoratori</h2><p>In 1 Cronache 4:21 è attestata la forma con articolo הַבֻּץ, riferita a famiglie legate alla lavorazione del tessuto. Il Brown–Driver–Briggs interpreta il vocabolo come bisso, tradizionalmente un lino egiziano fine e bianco, e il tessuto prodotto con esso. L'etimologia rimane discussa.</p><h2>Il rapporto con il lino coltivato</h2><p>La Tabella 12 colloca bus nella riga del lino. Il termine designa un prodotto tessile e va distinto dalle denominazioni della pianta e dai vocaboli greci affini. Il significato storico del bisso non è una prova autonoma della composizione della fibra o della specie vegetale in ogni passo.</p>",
+      "register_row": "T12-041",
       "locator": "1 Cr 4:21",
-      "gloss": "Bis(s)o, tessuto fine",
-      "assessment": "BDB registra il bisso, tradizionalmente lino fine egiziano, etimologia discussa. Interlineare 1 Cr 4:21: famiglie dei lavoratori del tessuto; non prova indipendente della fibra o specie."
+      "attestation": "הַבֻּץ",
+      "compare_terms": [
+        8726,
+        8724,
+        8712
+      ],
+      "compare_plants": [
+        1976
+      ],
+      "candidate_quotes": []
     },
     {
       "key": "shesh",
-      "lemma": "שֵׁשׁ",
-      "transliteration": "šēš",
-      "strong": "H8336",
-      "row": "T12-041",
-      "page": 191,
-      "attestation": "וְשֵׁשׁ",
+      "slug": "shesh-h8336",
+      "title": "Šēš — שֵׁשׁ (H8336): filato e lino fine del Tabernacolo",
+      "kind": "lemma_tessile",
+      "meta": {
+        "pdb_language": "hbo",
+        "pdb_original_script": "שֵׁשׁ",
+        "pdb_transliteration": "šēš",
+        "pdb_variants": "shes (Tabella 12); וְשֵׁשׁ (Es 25:4, con congiunzione)",
+        "pdb_gloss": "Bisso o lino fine; filato e tessuto secondo il contesto.",
+        "pdb_lexicon_ref": "BDB, H8336; Es 25:4",
+        "pdb_lexical_notes": "Il BDB distingue III. שֵׁשׁ (filato/tessuto) da II. שֵׁשׁ (materiale lapideo) e dagli omografi numerali. In Esodo 25:4 il contesto è tessile. Non dedurre automaticamente Linum usitatissimum.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Il tessuto del Tabernacolo</h2><p>In Esodo 25:4 la forma וְשֵׁשׁ è inserita nell'elenco dei materiali per il santuario. Il Brown–Driver–Briggs distingue l'accezione tessile e documenta l'impiego per il filato, gli arredi, le vesti e altri manufatti.</p><h2>Omonimi e limiti botanici</h2><p>Il significato tessile va tenuto distinto dalle accezioni omografe relative al materiale lapideo e dal numerale. La Tabella 12 riporta shes sotto il lino coltivato: la concordanza è pertinente alla storia del lessico tessile, ma non stabilisce automaticamente una specie botanica per ogni occorrenza.</p>",
+      "register_row": "T12-041",
       "locator": "Es 25:4",
-      "gloss": "Lino fine, filato o tessuto",
-      "assessment": "BDB distingue III. שֵׁשׁ tessuto/filato da II. שֵׁשׁ pietra/marmo e dal numerale. Es 25:4 letto direttamente; non un binomio botanico."
+      "attestation": "וְשֵׁשׁ",
+      "compare_terms": [
+        8726,
+        8724,
+        8712
+      ],
+      "compare_plants": [
+        1976
+      ],
+      "candidate_quotes": []
     }
   ],
   "sources": [
     {
       "key": "bad_bdb",
+      "slug": "bad-bdb-lessico-tessile",
       "title": "Brown–Driver–Briggs — בַּד (H906), senso tessile",
-      "url": "https://biblehub.com/bdb/906.htm",
-      "verification": "voce letta direttamente",
-      "locator": "H906"
+      "meta": {
+        "pdb_authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+        "pdb_title_full": "Brown–Driver–Briggs — בַּד (H906), senso tessile",
+        "pdb_year": 1906,
+        "pdb_source_type": "reference",
+        "pdb_publisher": "Clarendon Press / trascrizione BDB, Bible Hub",
+        "pdb_edition": "A Hebrew and English Lexicon of the Old Testament; trascrizione digitale",
+        "pdb_url": "https://biblehub.com/bdb/906.htm",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>La voce lessicografica distingue il nome del lino bianco e documenta gli impieghi per le vesti sacerdotali, fra cui Esodo 28:42. La definizione riguarda un materiale tessile, non una diagnosi botanica.</p><p><a href=\"https://biblehub.com/bdb/906.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Risorsa digitale letta direttamente il 02/12/2026; significato tessile e/o attestazione verificati; facsimile originale non collazionato."
     },
     {
       "key": "bad_text",
+      "slug": "bad-text-lessico-tessile",
       "title": "Testo ebraico — Es 28:42, בָד",
-      "url": "https://biblehub.com/text/exodus/28-42.htm",
-      "verification": "interlineare morfologico letto direttamente",
-      "locator": "Es 28:42"
+      "meta": {
+        "pdb_authors": "Bible Hub (analisi interlineare digitale)",
+        "pdb_title_full": "Testo ebraico — Es 28:42, בָד",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Bible Hub",
+        "pdb_edition": "Interlineare ebraico digitale; analisi morfologica e numerazione della risorsa",
+        "pdb_url": "https://biblehub.com/text/exodus/28-42.htm",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>L'interlineare ebraico di Esodo 28:42 documenta בָד (H906), riferito al materiale degli indumenti prescritti ai sacerdoti.</p><p><a href=\"https://biblehub.com/text/exodus/28-42.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Risorsa digitale letta direttamente il 02/12/2026; significato tessile e/o attestazione verificati; facsimile originale non collazionato."
     },
     {
       "key": "buts_bdb",
+      "slug": "buts-bdb-lessico-tessile",
       "title": "Brown–Driver–Briggs — בּוּץ (H948), senso tessile",
-      "url": "https://biblehub.com/bdb/948.htm",
-      "verification": "voce letta direttamente",
-      "locator": "H948"
+      "meta": {
+        "pdb_authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+        "pdb_title_full": "Brown–Driver–Briggs — בּוּץ (H948), senso tessile",
+        "pdb_year": 1906,
+        "pdb_source_type": "reference",
+        "pdb_publisher": "Clarendon Press / trascrizione BDB, Bible Hub",
+        "pdb_edition": "A Hebrew and English Lexicon of the Old Testament; trascrizione digitale",
+        "pdb_url": "https://biblehub.com/bdb/948.htm",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>Il BDB descrive il bisso come lino fine bianco egiziano e tessuto ricavato da esso; discute l'etimologia e cita 1 Cronache 4:21 per le famiglie dedite alla sua lavorazione. La descrizione lessicografica non prova la composizione di ogni tessuto.</p><p><a href=\"https://biblehub.com/bdb/948.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Risorsa digitale letta direttamente il 02/12/2026; significato tessile e/o attestazione verificati; facsimile originale non collazionato."
     },
     {
       "key": "buts_text",
+      "slug": "buts-text-lessico-tessile",
       "title": "Testo ebraico — 1 Cr 4:21, הַבֻּץ",
-      "url": "https://biblehub.com/text/1_chronicles/4-21.htm",
-      "verification": "interlineare morfologico letto direttamente",
-      "locator": "1 Cr 4:21"
+      "meta": {
+        "pdb_authors": "Bible Hub (analisi interlineare digitale)",
+        "pdb_title_full": "Testo ebraico — 1 Cr 4:21, הַבֻּץ",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Bible Hub",
+        "pdb_edition": "Interlineare ebraico digitale; analisi morfologica e numerazione della risorsa",
+        "pdb_url": "https://biblehub.com/text/1_chronicles/4-21.htm",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>L'interlineare ebraico di 1 Cronache 4:21 documenta הַבֻּץ (H948), con articolo, nel riferimento alle famiglie di lavoratori del tessuto.</p><p><a href=\"https://biblehub.com/text/1_chronicles/4-21.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Risorsa digitale letta direttamente il 02/12/2026; significato tessile e/o attestazione verificati; facsimile originale non collazionato."
     },
     {
       "key": "shesh_bdb",
+      "slug": "shesh-bdb-lessico-tessile",
       "title": "Brown–Driver–Briggs — שֵׁשׁ (H8336), senso tessile",
-      "url": "https://biblehub.com/bdb/8336.htm",
-      "verification": "voce letta direttamente",
-      "locator": "H8336"
+      "meta": {
+        "pdb_authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+        "pdb_title_full": "Brown–Driver–Briggs — שֵׁשׁ (H8336), senso tessile",
+        "pdb_year": 1906,
+        "pdb_source_type": "reference",
+        "pdb_publisher": "Clarendon Press / trascrizione BDB, Bible Hub",
+        "pdb_edition": "A Hebrew and English Lexicon of the Old Testament; trascrizione digitale",
+        "pdb_url": "https://biblehub.com/bdb/8336.htm",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>Il BDB distingue l'accezione III relativa a bisso, filo e tessuto dall'accezione II relativa al materiale lapideo. Esodo 25:4 appartiene al contesto tessile.</p><p><a href=\"https://biblehub.com/bdb/8336.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Risorsa digitale letta direttamente il 02/12/2026; significato tessile e/o attestazione verificati; facsimile originale non collazionato."
     },
     {
       "key": "shesh_text",
+      "slug": "shesh-text-lessico-tessile",
       "title": "Testo ebraico — Es 25:4, וְשֵׁשׁ",
-      "url": "https://biblehub.com/text/exodus/25-4.htm",
-      "verification": "interlineare morfologico letto direttamente",
-      "locator": "Es 25:4"
+      "meta": {
+        "pdb_authors": "Bible Hub (analisi interlineare digitale)",
+        "pdb_title_full": "Testo ebraico — Es 25:4, וְשֵׁשׁ",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Bible Hub",
+        "pdb_edition": "Interlineare ebraico digitale; analisi morfologica e numerazione della risorsa",
+        "pdb_url": "https://biblehub.com/text/exodus/25-4.htm",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>L'interlineare ebraico di Esodo 25:4 documenta וְשֵׁשׁ (H8336), con congiunzione, nella lista di materiali destinati al santuario.</p><p><a href=\"https://biblehub.com/text/exodus/25-4.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Risorsa digitale letta direttamente il 02/12/2026; significato tessile e/o attestazione verificati; facsimile originale non collazionato."
     }
   ],
   "source_links": [
     {
       "term": "bad",
       "source_key": "bad_bdb",
-      "locator": "H906"
+      "locator": "H906",
+      "claim": "Significato lessicografico tessile e distinzione dei sensi"
     },
     {
       "term": "bad",
       "source_key": "bad_text",
-      "locator": "Es 28:42"
+      "locator": "Es 28:42",
+      "claim": "Attestazione della forma ebraica nel contesto tessile"
     },
     {
       "term": "bad",
       "source_id": 775,
-      "locator": "Tabella 12, p. 191, Linum usitatissimum"
+      "locator": "Tabella 12, p. 191, Linum usitatissimum",
+      "claim": "Concordanza storica del lessico tessile; non identificazione botanica automatica"
     },
     {
       "term": "buts",
       "source_key": "buts_bdb",
-      "locator": "H948"
+      "locator": "H948",
+      "claim": "Significato lessicografico tessile e distinzione dei sensi"
     },
     {
       "term": "buts",
       "source_key": "buts_text",
-      "locator": "1 Cr 4:21"
+      "locator": "1 Cr 4:21",
+      "claim": "Attestazione della forma ebraica nel contesto tessile"
     },
     {
       "term": "buts",
       "source_id": 775,
-      "locator": "Tabella 12, p. 191, Linum usitatissimum"
+      "locator": "Tabella 12, p. 191, Linum usitatissimum",
+      "claim": "Concordanza storica del lessico tessile; non identificazione botanica automatica"
     },
     {
       "term": "shesh",
       "source_key": "shesh_bdb",
-      "locator": "H8336"
+      "locator": "H8336",
+      "claim": "Significato lessicografico tessile e distinzione dei sensi"
     },
     {
       "term": "shesh",
       "source_key": "shesh_text",
-      "locator": "Es 25:4"
+      "locator": "Es 25:4",
+      "claim": "Attestazione della forma ebraica nel contesto tessile"
     },
     {
       "term": "shesh",
       "source_id": 775,
-      "locator": "Tabella 12, p. 191, Linum usitatissimum"
+      "locator": "Tabella 12, p. 191, Linum usitatissimum",
+      "claim": "Concordanza storica del lessico tessile; non identificazione botanica automatica"
     }
   ],
   "counts": {
     "terms": 3,
-    "new_source_candidates": 6,
+    "new_sources": 6,
     "reused_sources": [
       775
     ],
-    "link_candidates": 9
+    "bibliographic_links": 9,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0
   },
   "preflight": {
     "live_terms": 237,
-    "includes_draft_10441": true,
-    "source_records": 2608,
-    "exact_matches_for_bdb_strongs_urls": 0,
+    "live_sources": 2610,
+    "source_queries": 24,
+    "exact_source_matches": 0,
     "normalized_term_matches": 0,
-    "limitation": "Interlinear URLs and all titles not yet checked; targeted BDB/Strong URL scan only. Compare #8726/#8724/#8712 and #1976, snapshot and final payload pending."
+    "source_search_complete": true,
+    "term_inventory_complete": true,
+    "targeted_source_search": "H906/H948/H8336/Esodo 28:42/Cronache 4:21/Esodo 25:4: zero results",
+    "comparison_versions": {
+      "775": "2026-11-28 08:20:48",
+      "1976": "2026-11-29 21:33:27",
+      "8712": "2026-11-28 06:37:24",
+      "8724": "2026-11-28 06:37:37",
+      "8726": "2026-11-28 06:37:39"
+    },
+    "quote_inventory": 390,
+    "quote_coordinate_results": {
+      "Es28:42": [],
+      "1Cr4:21": [],
+      "Es25:4": []
+    },
+    "limitation": "Exact title/URL and normalized lemma checks; not exhaustive semantic duplicate guarantee. Backup/schema and snapshots to be rechecked before approved application. Greek linon comparison to be identified independently; no invented ID."
   },
   "reserves": [
     "All prior reservations retained.",
-    "G09 remains open: draft #10441, two dependent sources and four links held. Do not start G10 writes or close G09 without resolving preview gate.",
-    "Gen 12:6 and thymiama eleventh link separate.",
-    "No forced botanical equivalence, textile terms not taxonomic assertions; distinguish homographs and BDB senses.",
-    "No new passage terms, quotes, identifications, images or WPVibe."
+    "G09 fully applied and verified; formal final report approval pending.",
+    "Three textile lemmas do not assert plant identity; BDB digital text and interlinear read, original facsimile not collated.",
+    "No new passage terms, quotes, identifications, images or WPVibe. Missing coordinates to review separately.",
+    "Gen12:6 and thymiama eleventh link separate."
   ],
   "constraints": {
     "wordpress_writes": 0,
     "A1_A6": "closed",
     "A8": "not_started",
     "B": "not_started"
-  }
+  },
+  "preliminary_blob": "b841b37ce0b2fbb8cfb133ac00479ae049ae4fe2"
 }
