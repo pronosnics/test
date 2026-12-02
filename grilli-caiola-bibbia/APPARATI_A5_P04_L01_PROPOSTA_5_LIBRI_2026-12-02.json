@@ -1,0 +1,627 @@
+{
+  "phase": "A5-P04-L01",
+  "date": "2026-12-02",
+  "status": "proposal_only_pending_approval",
+  "approval": "P03 approved with all reserves; user explicitly requested proposal before any WP modification",
+  "checkpoint_P03": "1e4ff37a0f85add44c739804c23d63090bf8c8bc",
+  "live_checks": {
+    "quote_inventory": {
+      "expected": 363,
+      "read": 363,
+      "unique": 363,
+      "all_publish": true,
+      "new": 0,
+      "missing": 0,
+      "changed_modified_gmt": 0,
+      "pages": 4
+    },
+    "title_search": "Esdra only 3 extracanonical records #4751/#2667/#2053; Tobia/Giuditta/Abdia zero; Atti broad full-text hits 41 not Atti quote titles.",
+    "term_search": "H2591 H2562 H4887 G4621 H1219 H5955 G4810 and exact Greek/Hebrew scripts searches no autonomous record; κριθή/G2915 found #1839 Hebrew lemma with Greek comparison; ῥόα transliteration in #214 Hebrew content; σῦκον in #155 Hebrew content; exact orthography searches not conclusive alone.",
+    "source_search": "No target titles for Esdra 6, Tobia 1, Giuditta 8, Abdia 1, Tobit, σῖτος, κριθή, ῥόα, H2591, H5955, SBLGNT; Atti 27 broad hits not relevant title; existing #775 #135 #136 #1554 #1841 #4032 #2424 #6443 #6805 directly read; exact canonical URL check pending.",
+    "verified_term_ids": [
+      5750,
+      1839,
+      6453,
+      6455,
+      140,
+      145,
+      190,
+      6395,
+      6397,
+      155,
+      214
+    ],
+    "verified_plant_ids": [
+      129,
+      143,
+      152,
+      212,
+      1834,
+      3953,
+      5747
+    ],
+    "taxa_note": "Scientific names/status from direct WP metadata; no renewed full taxonomic audit. #212 POWO direct indexed acceptance checked. #3953/#5747 contextual only, no species-level identification."
+  },
+  "passages": [
+    {
+      "key": "EZD",
+      "book": "EZR",
+      "reference": "Esdra 6:9",
+      "chapter": 6,
+      "start": 9,
+      "end": 9,
+      "testament": "AT",
+      "title": "Esdra 6:9 — Grano, vino e olio per il culto del tempio",
+      "paraphrase": "Nel decreto attribuito a Dario, i sacerdoti di Gerusalemme devono ricevere ogni giorno quanto occorre per il culto, compresi cereali, vino e olio, secondo le loro richieste.",
+      "comment": "Sezione in aramaico biblico (Esd 4:8–6:18); il passo tratta approvvigionamenti e prodotti, non descrizioni botaniche. Distinguere grano generico da frumento duro/tenero, vino da vite e olio da olivo; sale escluso dal censimento botanico. Non dedurre pratiche agricole o varietà determinate.",
+      "terms": [
+        "AR-WHEAT",
+        "AR-WINE",
+        "AR-OIL"
+      ],
+      "comparison_terms": [
+        5750,
+        6455,
+        6453,
+        140
+      ],
+      "context_taxa": [
+        3953,
+        5747
+      ],
+      "identifications": [
+        [
+          "AR-WINE",
+          143,
+          "probabile",
+          "Vino verosimilmente di vite coltivata, il nome non specifica cultivar.",
+          "TXT-EZD"
+        ],
+        [
+          "AR-OIL",
+          129,
+          "probabile",
+          "Olio d'oliva plausibile nel contesto cultuale, origine non esplicitata.",
+          "TXT-EZD"
+        ]
+      ],
+      "sources": [
+        "CEI-EZD",
+        "TXT-EZD",
+        "LEX-EZD"
+      ],
+      "existing_sources": [
+        775,
+        4032
+      ]
+    },
+    {
+      "key": "TOB",
+      "book": "TOB",
+      "reference": "Tobia 1:7",
+      "chapter": 1,
+      "start": 7,
+      "end": 7,
+      "testament": "AT",
+      "title": "Tobia 1:7 — Le decime dei cereali, del vino, dell'olio e dei frutti",
+      "paraphrase": "Tobi ricorda le offerte consegnate ai sacerdoti e ai leviti a Gerusalemme: una parte dei raccolti e dei prodotti agricoli, tra cui cereali, vino, olio, melagrane e fichi.",
+      "comment": "Il dettaglio è attestato nella recensione greca lunga Tob S (GII), mentre GI ha una formulazione generica sui prodotti e le decime senza elenco. La CEI 2008 segue qui il contenuto lungo; non presentare questa lista come concorde in tutti i testimoni o come attestazione semitica originaria. Altri frutti restano non identificati; nessuna specie di frumento determinabile.",
+      "terms": [
+        "GR-SITOS",
+        6455,
+        6453,
+        "GR-RHOA",
+        "GR-SYKON"
+      ],
+      "comparison_terms": [
+        214,
+        155,
+        5750,
+        140,
+        190
+      ],
+      "context_taxa": [
+        3953,
+        5747
+      ],
+      "identifications": [
+        [
+          6455,
+          143,
+          "probabile",
+          "Vino come prodotto, vite probabile nel contesto.",
+          "TXT-TOB"
+        ],
+        [
+          6453,
+          129,
+          "probabile",
+          "Olio come prodotto, olivo probabile nel contesto.",
+          "TXT-TOB"
+        ],
+        [
+          "GR-RHOA",
+          212,
+          "consolidata",
+          "Melagrana, frutto di Punica granatum nel contesto agrario; cultivar non determinata.",
+          "TXT-TOB"
+        ],
+        [
+          "GR-SYKON",
+          152,
+          "consolidata",
+          "Fichi come frutti alimentari, Ficus carica nel contesto; cultivar non determinata.",
+          "TXT-TOB"
+        ]
+      ],
+      "sources": [
+        "CEI-TOB",
+        "TXT-TOB",
+        "LEX-SITOS",
+        "LEX-RHOA",
+        "LEX-SYKON"
+      ],
+      "existing_sources": [
+        775,
+        135,
+        136
+      ]
+    },
+    {
+      "key": "JDT",
+      "book": "JDT",
+      "reference": "Giuditta 8:2",
+      "chapter": 8,
+      "start": 2,
+      "end": 2,
+      "testament": "AT",
+      "title": "Giuditta 8:2 — L'orzo e la stagione della mietitura",
+      "paraphrase": "Il marito di Giuditta, Manasse, muore nel periodo in cui si raccoglie l'orzo. Il versetto successivo lo colloca tra coloro che sorvegliano il lavoro dei mietitori.",
+      "comment": "Il greco θερισμοῦ κριθῶν indica raccolta dell'orzo. Il calendario è un indicatore narrativo, non prova del giorno o della località storica del raccolto; non dedurre file, cultivar o precisa cronologia. 8:3 solo contesto, non ampliamento automatico del range.",
+      "terms": [
+        "GR-KRITHE"
+      ],
+      "comparison_terms": [
+        1839
+      ],
+      "context_taxa": [],
+      "identifications": [
+        [
+          "GR-KRITHE",
+          1834,
+          "consolidata",
+          "Orzo coltivato Hordeum vulgare, senza diagnosi di varietà.",
+          "TXT-JDT"
+        ]
+      ],
+      "sources": [
+        "CEI-JDT",
+        "TXT-JDT",
+        "LEX-KRITHE"
+      ],
+      "existing_sources": [
+        775,
+        1841
+      ]
+    },
+    {
+      "key": "OBA",
+      "book": "OBA",
+      "reference": "Abdia 1:5",
+      "chapter": 1,
+      "start": 5,
+      "end": 5,
+      "testament": "AT",
+      "title": "Abdia 1:5 — Vendemmiatori e grappoli rimasti sulla vite",
+      "paraphrase": "L'oracolo contro Edom paragona la devastazione ai ladri che prendono quanto desiderano e ai vendemmiatori che lasciano qualche grappolo dopo la raccolta.",
+      "comment": "בֹּצְרִים è participio del verbo בָּצַר; עֹלֵלוֹת sono residui/racimoli. La vite non è nominata direttamente con géfen; il contesto viticolo è implicito nella metafora. Il parallelo Ger 49:9 è utile, non nuova scheda in questo lotto; non dedurre cultivar, quantità o specie esplicitamente nominata.",
+      "terms": [
+        "HE-BATSAR",
+        "HE-OLELOT"
+      ],
+      "comparison_terms": [
+        190,
+        6395,
+        6393
+      ],
+      "context_taxa": [],
+      "identifications": [
+        [
+          "HE-OLELOT",
+          143,
+          "probabile",
+          "Residui di grappoli nell'immagine della vendemmia, Vitis vinifera riferimento contestuale, non fitonimo esplicito.",
+          "TXT-OBA"
+        ]
+      ],
+      "sources": [
+        "CEI-OBA",
+        "TXT-OBA",
+        "LEX-BATSAR",
+        "LEX-OLELOT"
+      ],
+      "existing_sources": [
+        775,
+        135
+      ]
+    },
+    {
+      "key": "ACT",
+      "book": "ACT",
+      "reference": "Atti 27:38",
+      "chapter": 27,
+      "start": 38,
+      "end": 38,
+      "testament": "NT",
+      "title": "Atti 27:38 — Il frumento gettato in mare durante il viaggio di Paolo",
+      "paraphrase": "Dopo essersi nutriti, i naviganti riducono il peso della nave gettando in mare la granella che trasportavano.",
+      "comment": "σῖτον, accusativo di σῖτος (G4621), tradotto frumento nella CEI. Nel contesto si tratta di merce cerealicola a bordo, non diagnosi di Triticum aestivum o T. turgidum subsp. durum. At 27:6 indica nave alessandrina; non prova della provenienza precisa del carico, quantità o cultivar. Il pane del v.35 è contesto distinto.",
+      "terms": [
+        "GR-SITOS"
+      ],
+      "comparison_terms": [
+        5750
+      ],
+      "context_taxa": [
+        3953,
+        5747
+      ],
+      "identifications": [],
+      "sources": [
+        "CEI-ACT",
+        "TXT-ACT",
+        "LEX-SITOS"
+      ],
+      "existing_sources": [
+        775,
+        4032
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "key": "AR-WHEAT",
+      "language": "arc",
+      "script": "חִנְטִין",
+      "transliteration": "ḥinṭîn",
+      "strong": "H2591",
+      "gloss": "Frumento aramaico; forma plurale attestata; varianti del lemma da verificare nella scheda, affine a ebraico #5750 ma non identico.",
+      "source_keys": [
+        "TXT-EZD",
+        "LEX-EZD"
+      ],
+      "status": "candidate new lemma, exact language/Strong/original spelling duplicate check before creation"
+    },
+    {
+      "key": "AR-WINE",
+      "language": "arc",
+      "script": "חֲמַר",
+      "transliteration": "ḥămar",
+      "strong": "H2562",
+      "gloss": "Vino aramaico, prodotto fermentato; non nome della vite.",
+      "source_keys": [
+        "TXT-EZD",
+        "LEX-EZD"
+      ],
+      "status": "candidate new lemma, exact language/Strong/original spelling duplicate check before creation"
+    },
+    {
+      "key": "AR-OIL",
+      "language": "arc",
+      "script": "מְשַׁח",
+      "transliteration": "məšaḥ",
+      "strong": "H4887",
+      "gloss": "Olio aramaico; in Esdra 6:9 preceduto da congiunzione; distinto dall'antroponimo Meshach e dal lemma ebraico dell'olio.",
+      "source_keys": [
+        "TXT-EZD",
+        "LEX-EZD"
+      ],
+      "status": "candidate new lemma, exact language/Strong/original spelling duplicate check before creation"
+    },
+    {
+      "key": "GR-SITOS",
+      "language": "grc",
+      "script": "σῖτος",
+      "transliteration": "sîtos",
+      "strong": "G4621",
+      "gloss": "Granella/cereale, spesso frumento; σίτου in Tob S, σῖτον in At; non distingue specie o ploidia.",
+      "source_keys": [
+        "TXT-TOB",
+        "TXT-ACT",
+        "LEX-SITOS"
+      ],
+      "status": "candidate new lemma, exact language/Strong/original spelling duplicate check before creation"
+    },
+    {
+      "key": "GR-RHOA",
+      "language": "grc",
+      "script": "ῥόα",
+      "transliteration": "rhóa",
+      "strong": null,
+      "gloss": "Melagrana; ῥοῶν genitivo plurale di Tob S; senza Strong NT non inventare codice. Confronto #214 ebraico.",
+      "source_keys": [
+        "TXT-TOB",
+        "LEX-RHOA"
+      ],
+      "status": "candidate new lemma, exact language/Strong/original spelling duplicate check before creation"
+    },
+    {
+      "key": "GR-SYKON",
+      "language": "grc",
+      "script": "σῦκον",
+      "transliteration": "sŷkon",
+      "strong": "G4810",
+      "gloss": "Frutto del fico; σύκων in Tob S. Distinguere συκῆ albero e #155 ebraico. Lacuna già candidata A7, solo intervento locale autorizzando P04.",
+      "source_keys": [
+        "TXT-TOB",
+        "LEX-SYKON"
+      ],
+      "status": "candidate new lemma, exact language/Strong/original spelling duplicate check before creation"
+    },
+    {
+      "key": "GR-KRITHE",
+      "language": "grc",
+      "script": "κριθή",
+      "transliteration": "krithḗ",
+      "strong": "G2915",
+      "gloss": "Orzo; genitivo plurale κριθῶν in Gdt; distinto dall'aggettivo G2916 e dal lemma ebraico #1839.",
+      "source_keys": [
+        "TXT-JDT",
+        "LEX-KRITHE"
+      ],
+      "status": "candidate new lemma, exact language/Strong/original spelling duplicate check before creation"
+    },
+    {
+      "key": "HE-BATSAR",
+      "language": "hbo",
+      "script": "בָּצַר",
+      "transliteration": "bāṣar",
+      "strong": "H1219",
+      "gloss": "Vendemmiare nel contesto di Abdia; participio בֹּצְרִים; verbo/agente non fitonimo; altri sensi non botanici.",
+      "source_keys": [
+        "TXT-OBA",
+        "LEX-BATSAR"
+      ],
+      "status": "candidate new lemma, exact language/Strong/original spelling duplicate check before creation"
+    },
+    {
+      "key": "HE-OLELOT",
+      "language": "hbo",
+      "script": "עֹלֵלוֹת",
+      "transliteration": "ʿōlēlôt",
+      "strong": "H5955",
+      "gloss": "Racimoli/residui della raccolta, in Abdia grappoli; plurale, non taxon; contesto può riferirsi anche alle olive.",
+      "source_keys": [
+        "TXT-OBA",
+        "LEX-OLELOT"
+      ],
+      "status": "candidate new lemma, exact language/Strong/original spelling duplicate check before creation"
+    }
+  ],
+  "sources": [
+    {
+      "key": "CEI-EZD",
+      "authors": "Conferenza Episcopale Italiana",
+      "title": "La Sacra Bibbia, CEI 2008 — Esdra 6:9",
+      "year": 2008,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Esd/6/",
+      "locator": "6:9",
+      "access": "direct",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "CEI-TOB",
+      "authors": "Conferenza Episcopale Italiana",
+      "title": "La Sacra Bibbia, CEI 2008 — Tobia 1:7",
+      "year": 2008,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Tb/1/",
+      "locator": "1:7",
+      "access": "direct",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "CEI-JDT",
+      "authors": "Conferenza Episcopale Italiana",
+      "title": "La Sacra Bibbia, CEI 2008 — Giuditta 8:2",
+      "year": 2008,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gdt/8/",
+      "locator": "8:2–3",
+      "access": "direct",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "CEI-OBA",
+      "authors": "Conferenza Episcopale Italiana",
+      "title": "La Sacra Bibbia, CEI 2008 — Abdia 1:5",
+      "year": 2008,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Abd/1/",
+      "locator": "1:5",
+      "access": "direct",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "CEI-ACT",
+      "authors": "Conferenza Episcopale Italiana",
+      "title": "La Sacra Bibbia, CEI 2008 — Atti 27:38",
+      "year": 2008,
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/At/27/",
+      "locator": "27:38",
+      "access": "direct",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "TXT-EZD",
+      "authors": "Westminster Leningrad Codex (trascrizione digitale)",
+      "title": "Esdra 6:9 — testo aramaico e analisi morfologica",
+      "year": null,
+      "url": "https://biblehub.com/text/ezra/6-9.htm",
+      "locator": "6:9; confronto https://openbible.com/text/ezra/6-9.htm",
+      "access": "indexed text; direct lexicon separate",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "TXT-TOB",
+      "authors": "Alfred Rahlfs (edizione digitale comparativa da verificare nei crediti)",
+      "title": "Tobit 1:7 — recensioni greche breve e lunga (Tob S)",
+      "year": null,
+      "url": "https://dhspriory.org/kenny/CDtexts/Scripture/OT17Tobit.htm",
+      "locator": "Tob 1:7 / Tob S 1:7; confronto GI Deutsche Bibelgesellschaft https://www.die-bibel.de/bibel/LXX/TOB.1",
+      "access": "both directly read; exact edition credits and rights pending",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "TXT-JDT",
+      "authors": "Alfred Rahlfs; Robert Hanhart (ed.)",
+      "title": "Septuaginta — Giuditta 8:2–3",
+      "year": 2006,
+      "url": "https://www.die-bibel.de/bibel/LXX/JDT.8",
+      "locator": "8:2–3",
+      "access": "direct; verify edition footer before creation",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "TXT-OBA",
+      "authors": "Westminster Leningrad Codex (trascrizione digitale)",
+      "title": "Abdia 1:5 — testo e analisi morfologica ebraici",
+      "year": null,
+      "url": "https://biblehub.com/text/obadiah/1-5.htm",
+      "locator": "1:5",
+      "access": "direct",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "TXT-ACT",
+      "authors": "Eberhard Nestle (1904) e altre edizioni greche",
+      "title": "Atti 27:38 — testo greco e analisi morfologica",
+      "year": 1904,
+      "url": "https://biblehub.com/text/acts/27-38.htm",
+      "locator": "27:38; confronto SBLGNT indicizzato",
+      "access": "direct",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "LEX-EZD",
+      "authors": "BibleHub (interlineare e lessici storici)",
+      "title": "Esdra 6:9 — lessico aramaico del grano, vino e olio",
+      "year": null,
+      "url": "https://biblehub.com/lexicon/ezra/6-9.htm",
+      "locator": "H2591, H2562, H4887; https://biblehub.com/hebrew/2591.htm ; https://biblehub.com/hebrew/2562.htm ; https://biblehub.com/hebrew/4887.htm",
+      "access": "direct; use lexical entries not erroneous autogenerated page headings; BDB H2591/H4887 inaccessible",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "LEX-SITOS",
+      "authors": "H. G. Liddell; R. Scott; H. S. Jones",
+      "title": "A Greek-English Lexicon — σῖτος",
+      "year": 1940,
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n94426/",
+      "locator": "s.v. σῖτος; direct G4621 https://biblehub.com/greek/4621.htm",
+      "access": "LSJ indexed; G4621 directly read",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "LEX-RHOA",
+      "authors": "H. G. Liddell; R. Scott; H. S. Jones",
+      "title": "A Greek-English Lexicon — ῥόα",
+      "year": 1940,
+      "url": "https://logeion.uchicago.edu/%CF%81%CE%BF%CE%B1",
+      "locator": "s.v. ῥόα; ῥοῶν Tob S",
+      "access": "indexed lexical entry; direct textual form",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "LEX-SYKON",
+      "authors": "Joseph H. Thayer",
+      "title": "A Greek-English Lexicon of the New Testament — σῦκον (G4810)",
+      "year": 1889,
+      "url": "https://biblehub.com/greek/4810.htm",
+      "locator": "s.v. σῦκον; NT index not LXX concordance",
+      "access": "direct",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "LEX-KRITHE",
+      "authors": "Joseph H. Thayer",
+      "title": "A Greek-English Lexicon of the New Testament — κριθή (G2915)",
+      "year": 1889,
+      "url": "https://biblehub.com/greek/2915.htm",
+      "locator": "s.v. κριθή; distinguish G2916 adjective",
+      "access": "direct",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "LEX-BATSAR",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "A Hebrew and English Lexicon of the Old Testament — בָּצַר (H1219)",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/1219.htm",
+      "locator": "s.v. בָּצַר; Qal participle in Abd 1:5",
+      "access": "direct BDB section",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    },
+    {
+      "key": "LEX-OLELOT",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "A Hebrew and English Lexicon of the Old Testament — עוֹלֵלוֹת (H5955)",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/5955.htm",
+      "locator": "s.v. עוֹלֵלוֹת; grape or olive gleanings context dependent",
+      "access": "direct BDB section",
+      "status": "candidate; before creation check exact URL/edition and existing records; no new WP ID"
+    }
+  ],
+  "reuse": {
+    "existing_terms": [
+      6453,
+      6455
+    ],
+    "existing_sources": [
+      775,
+      135,
+      136,
+      1841,
+      4032
+    ],
+    "existing_taxa": [
+      129,
+      143,
+      152,
+      212,
+      1834,
+      3953,
+      5747
+    ],
+    "term_scope_proposal": "Reuse #6453/#6455 Greek lemmas for Tob S; add reference and source, clarify in title/body that coverage includes Septuagint (preserve slug, metadata, prior links); no Greek/Aramaic mislinking to Hebrew comparison records."
+  },
+  "counts": {
+    "new_quotes": 5,
+    "new_terms": 9,
+    "existing_terms": 2,
+    "passage_term_links": 12,
+    "identifications": 8,
+    "identification_statuses": {
+      "consolidata": 3,
+      "probabile": 5,
+      "controversa": 0
+    },
+    "candidate_sources": 17,
+    "existing_sources": 5,
+    "new_plants": 0,
+    "new_medicines": 0,
+    "new_images": 0
+  },
+  "bibliography_plan": "Source records candidate (five CEI chapter locators, five textual witnesses and seven lexical records). Reuse any exact edition/URL already existing; no fabricated DOI, years/credits for digital editions not verified left null or flagged. All quote sources listed, link new lemmas to text/lexica; add Tob S source to reused #6453/#6455; source #775 table 9 p186 / table 10 p187 supports book aggregate only, not verse or taxonomic identification. #135/#136/#1841/#4032 context only using existing verified locators; not claim source directly treats verse unless checked. Source_citation count subject to final dedup.",
+  "validation_gates": [
+    "Explicit approval for these five passages, nine lemma candidates, two reuse scope changes, source plan and eight identifications.",
+    "Fresh backup/history check and snapshot before any WP writes. Verify ability schema permits arc/hbo/grc and book codes EZR/TOB/JDT/OBA/ACT, confirm actual exact source URL and all-status duplicates; no creation if mismatch. No unsupported default values.",
+    "Check publication and exact fields, each link/source/ID via readback; use original Italian paraphrases, not long CEI quotations; preserve source rights and old slugs.",
+    "If schema disallows aramaic, stop and request decision; do not mark as Hebrew. Reconcile all records and journal after approval."
+  ],
+  "limits": [
+    "No WP write or new backup; exact source URL dedup and source credits remain pre-write gates; native title/content search not definitive source metadata scan.",
+    "Tobit Greek long/short directly contrasted in digital comparative witness, exact edition credits and critical apparatus not yet verified; no claim to original Semitic wording.",
+    "CEI all five directly read, original Acts Greek directly read on biblehub, SBLGNT indexed only and direct opening failed; Ezra original indexed/transcription and directly opened lexicon, BDB H2591/H4887 not accessible; use lexicon actual definitions rather than misleading generated headings.",
+    "No exhaustive CEI corpus count; no general A7 revision. A3/A4 closed A6–A8 not started, all reserves including BIB-R05 and Isa11:1 retained."
+  ],
+  "next": "Wait for explicit approval; verify remaining pre-write gates; apply only this lot if approved. No other candidates yet."
+}
