@@ -1,0 +1,2454 @@
+{
+  "phase": "A7-P01",
+  "date": "2026-12-02",
+  "status": "register_complete_pending_approval",
+  "source": {
+    "wp_id": 775,
+    "title": "Le piante nella Bibbia",
+    "authors": "Grilli Caiola, Guarrera, Travaglini",
+    "year": 2013,
+    "table": 12,
+    "printed_pages": [
+      190,
+      191,
+      192,
+      193
+    ],
+    "pdf_pages": [
+      192,
+      193,
+      194,
+      195
+    ],
+    "file_id": "file_0000000072348210a6154e2d5313769a",
+    "version": "1",
+    "access": "native extracted text 4/4 and rendered page facsimiles 4/4 viewed, 512px; grid/row structure checked, glyph-level superscripts not certified"
+  },
+  "method": "Derived working register, not a diplomatic transcription: taxon labels omit authorities, preserve historical nomenclature and compound rows; forms retain source-column placement, approximate extracted spelling, omit reference superscript numbers, split enumerations, deduplicate identical within-cell strings; empty arrays mean blank source cell, not evidence of absence from language. Foreign and modern forms remain in source column, not validated as biblical lemmas. No automatic transliteration/Strong codes, taxa, links or scientific corrections. Some compound entries and punctuation/diacritics may require targeted checking P03. No full reproduction of source prose or page images.",
+  "reference_key": [
+    {
+      "n": 1,
+      "label": "Zohary 1982"
+    },
+    {
+      "n": 2,
+      "label": "Bruzzone 1998 (Latin/Vulgate)"
+    },
+    {
+      "n": 3,
+      "label": "Duke 1999"
+    },
+    {
+      "n": 4,
+      "label": "Maillat et Maillat 1999"
+    },
+    {
+      "n": 5,
+      "label": "Neot Kedumim, English transliteration; sitography [*]"
+    },
+    {
+      "n": 6,
+      "label": "Castiglioni et Mariotti 1996"
+    },
+    {
+      "n": 7,
+      "label": "Montanari 1995"
+    },
+    {
+      "n": 8,
+      "label": "Mattioli 1585"
+    },
+    {
+      "n": 9,
+      "label": "Traini 1999"
+    }
+  ],
+  "reference_mapping_status": "Reference key captured; individual superscript assignments not certified due extracted line wrapping and low-resolution page image. Verify targeted locators in P03, do not treat as primary-language proof.",
+  "legend": {
+    "aram": "Aramaic",
+    "ebr": "Hebrew",
+    "egiz": "Egyptian",
+    "plur": "plural",
+    "gener": "generic not species-specific",
+    "latin": "especially Vulgate"
+  },
+  "counts": {
+    "rows": 81,
+    "pages": {
+      "190": 24,
+      "191": 24,
+      "192": 22,
+      "193": 11
+    },
+    "columns": 4,
+    "notes": 6,
+    "reference_labels": 9,
+    "by_column": {
+      "hebrew_column": {
+        "populated": 80,
+        "blank": 1,
+        "form_entries": 224,
+        "distinct_exact": 218
+      },
+      "greek_column": {
+        "populated": 69,
+        "blank": 12,
+        "form_entries": 87,
+        "distinct_exact": 86
+      },
+      "latin_column": {
+        "populated": 70,
+        "blank": 11,
+        "form_entries": 83,
+        "distinct_exact": 83
+      },
+      "arabic_column": {
+        "populated": 81,
+        "blank": 0,
+        "form_entries": 158,
+        "distinct_exact": 156
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "T12-001",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 1,
+      "taxon_label": "Abies cilicica",
+      "italian_label": "Abete della Cilicia",
+      "forms": {
+        "hebrew_column": [
+          "berosh lebanon",
+          "berosh erez",
+          "beroshim"
+        ],
+        "greek_column": [
+          "xyla asepta"
+        ],
+        "latin_column": [
+          "setim"
+        ],
+        "arabic_column": [
+          "shūh"
+        ]
+      },
+      "editorial_flags": [
+        "plurale",
+        "arabo generico",
+        "associazione da verificare"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-002",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 2,
+      "taxon_label": "Acacia raddiana",
+      "italian_label": "Acacia del deserto",
+      "forms": {
+        "hebrew_column": [
+          "shittah",
+          "shitta",
+          "shittim"
+        ],
+        "greek_column": [
+          "akakìa"
+        ],
+        "latin_column": [
+          "acacia"
+        ],
+        "arabic_column": [
+          "sunt"
+        ]
+      },
+      "editorial_flags": [
+        "greco e latino generici",
+        "plurale"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-003",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 3,
+      "taxon_label": "Allium cepa",
+      "italian_label": "Cipolla",
+      "forms": {
+        "hebrew_column": [
+          "batsal",
+          "batzal",
+          "basal",
+          "betzalim"
+        ],
+        "greek_column": [
+          "krómmuon"
+        ],
+        "latin_column": [
+          "caepa"
+        ],
+        "arabic_column": [
+          "bassal"
+        ]
+      },
+      "editorial_flags": [
+        "basal egiziano moderno",
+        "plurale"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-004",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 4,
+      "taxon_label": "Allium sativum",
+      "italian_label": "Aglio",
+      "forms": {
+        "hebrew_column": [
+          "shum",
+          "shumin",
+          "shummin",
+          "shoum"
+        ],
+        "greek_column": [
+          "skorodon"
+        ],
+        "latin_column": [
+          "allium"
+        ],
+        "arabic_column": [
+          "thoum"
+        ]
+      },
+      "editorial_flags": [
+        "plurali",
+        "shoum ebraico moderno"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-005",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 5,
+      "taxon_label": "Amygdalus communis",
+      "italian_label": "Mandorlo",
+      "forms": {
+        "hebrew_column": [
+          "shaked",
+          "shekedim",
+          "luz"
+        ],
+        "greek_column": [
+          "karyon"
+        ],
+        "latin_column": [
+          "amygdalus",
+          "amygdalum"
+        ],
+        "arabic_column": [
+          "louz",
+          "lauz",
+          "loz",
+          "lûz"
+        ]
+      },
+      "editorial_flags": [
+        "plurale",
+        "luz anche aramaico"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-006",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 6,
+      "taxon_label": "Anethum graveolens",
+      "italian_label": "Aneto",
+      "forms": {
+        "hebrew_column": [
+          "sabtu"
+        ],
+        "greek_column": [
+          "anethon"
+        ],
+        "latin_column": [
+          "anethum"
+        ],
+        "arabic_column": [
+          "sabth",
+          "shibith",
+          "shibit"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-007",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 7,
+      "taxon_label": "Artemisia herba-alba",
+      "italian_label": "Assenzio",
+      "forms": {
+        "hebrew_column": [
+          "la’anah",
+          "laànah",
+          "laanah",
+          "laehnah"
+        ],
+        "greek_column": [
+          "apsinthos"
+        ],
+        "latin_column": [
+          "absinthium"
+        ],
+        "arabic_column": [
+          "shih"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-008",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 8,
+      "taxon_label": "Astracantha gummifera",
+      "italian_label": "Gomma adragante",
+      "forms": {
+        "hebrew_column": [
+          "nekhoth",
+          "besem"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "nakaa",
+          "nakaath",
+          "nakaoth"
+        ]
+      },
+      "editorial_flags": [
+        "prodotto/resina"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-009",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 9,
+      "taxon_label": "Atriplex halimus",
+      "italian_label": "Atrìplice",
+      "forms": {
+        "hebrew_column": [
+          "maluah",
+          "malouah"
+        ],
+        "greek_column": [
+          "àlimon"
+        ],
+        "latin_column": [
+          "halimus"
+        ],
+        "arabic_column": [
+          "mulah"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-010",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 10,
+      "taxon_label": "Boswellia sacra",
+      "italian_label": "Incenso",
+      "forms": {
+        "hebrew_column": [
+          "levonah",
+          "lebonah"
+        ],
+        "greek_column": [
+          "lìbanos"
+        ],
+        "latin_column": [
+          "tus"
+        ],
+        "arabic_column": [
+          "luban"
+        ]
+      },
+      "editorial_flags": [
+        "prodotto/resina"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-011",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 11,
+      "taxon_label": "Brassica nigra",
+      "italian_label": "Senape nera",
+      "forms": {
+        "hebrew_column": [],
+        "greek_column": [
+          "sinapi"
+        ],
+        "latin_column": [
+          "sinapis"
+        ],
+        "arabic_column": [
+          "khardal"
+        ]
+      },
+      "editorial_flags": [
+        "N01"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-012",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 12,
+      "taxon_label": "Capparis spinosa",
+      "italian_label": "Cappero",
+      "forms": {
+        "hebrew_column": [
+          "avionah",
+          "abiyonah",
+          "abijjonah"
+        ],
+        "greek_column": [
+          "kapparis"
+        ],
+        "latin_column": [
+          "capparis"
+        ],
+        "arabic_column": [
+          "lassaf",
+          "el asaf",
+          "kabbar",
+          "lasafa"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-013",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 13,
+      "taxon_label": "Cedrus libani",
+      "italian_label": "Cedro del Libano",
+      "forms": {
+        "hebrew_column": [
+          "erez",
+          "‘erez"
+        ],
+        "greek_column": [
+          "kedros"
+        ],
+        "latin_column": [
+          "cedrus"
+        ],
+        "arabic_column": [
+          "arz"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-014",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 14,
+      "taxon_label": "Centaurea iberica",
+      "italian_label": "Centaurea",
+      "forms": {
+        "hebrew_column": [
+          "dardar"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "dardur"
+        ]
+      },
+      "editorial_flags": [
+        "N02"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-015",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 15,
+      "taxon_label": "Ceratonia siliqua",
+      "italian_label": "Carrubo",
+      "forms": {
+        "hebrew_column": [
+          "haruvim",
+          "kharuv",
+          "keration"
+        ],
+        "greek_column": [
+          "keration"
+        ],
+        "latin_column": [
+          "siliqua"
+        ],
+        "arabic_column": [
+          "kharrub"
+        ]
+      },
+      "editorial_flags": [
+        "keration anche in colonna ebraica: lingua da verificare"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-016",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 16,
+      "taxon_label": "Cicer arietinum",
+      "italian_label": "Cece",
+      "forms": {
+        "hebrew_column": [
+          "hamitz",
+          "himtza"
+        ],
+        "greek_column": [
+          "erébintos"
+        ],
+        "latin_column": [
+          "cicer"
+        ],
+        "arabic_column": [
+          "humus"
+        ]
+      },
+      "editorial_flags": [
+        "himtza aramaico ed ebraico moderno secondo tabella"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-017",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 17,
+      "taxon_label": "Cichorium sp.",
+      "italian_label": "Cicoria",
+      "forms": {
+        "hebrew_column": [
+          "maror"
+        ],
+        "greek_column": [
+          "séris"
+        ],
+        "latin_column": [
+          "cichorium"
+        ],
+        "arabic_column": [
+          "seris"
+        ]
+      },
+      "editorial_flags": [
+        "N03",
+        "genere collettivo"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-018",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 18,
+      "taxon_label": "Cinnamomum aromaticum",
+      "italian_label": "Cassia",
+      "forms": {
+        "hebrew_column": [
+          "ketziah",
+          "kiddah",
+          "qiddah",
+          "qesiah"
+        ],
+        "greek_column": [
+          "kasìa",
+          "trochìa"
+        ],
+        "latin_column": [
+          "cassia",
+          "stacte"
+        ],
+        "arabic_column": [
+          "salīha",
+          "akāsya"
+        ]
+      },
+      "editorial_flags": [
+        "prodotti e identificazioni da distinguere"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-019",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 19,
+      "taxon_label": "Cinnamomum zeylanicum",
+      "italian_label": "Cannella",
+      "forms": {
+        "hebrew_column": [
+          "kinnamon",
+          "keenamom"
+        ],
+        "greek_column": [
+          "kinnamômon"
+        ],
+        "latin_column": [
+          "cinnamomum"
+        ],
+        "arabic_column": [
+          "darsini"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-020",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 20,
+      "taxon_label": "Cistus creticus (incl. Cistus incanus)",
+      "italian_label": "Cisto di Creta",
+      "forms": {
+        "hebrew_column": [
+          "lot",
+          "letem",
+          "lotem",
+          "varod"
+        ],
+        "greek_column": [
+          "làdanon"
+        ],
+        "latin_column": [
+          "ladanum"
+        ],
+        "arabic_column": [
+          "ladhan"
+        ]
+      },
+      "editorial_flags": [
+        "letem aramaico",
+        "nomenclatura storica"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-021",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 21,
+      "taxon_label": "Citrullus colocynthis",
+      "italian_label": "Coloquìntide",
+      "forms": {
+        "hebrew_column": [
+          "pakuoth-sadeh",
+          "pakouot"
+        ],
+        "greek_column": [
+          "kolokuntís"
+        ],
+        "latin_column": [
+          "colocynthis"
+        ],
+        "arabic_column": [
+          "chandel",
+          "handel",
+          "andal",
+          "hanDhal"
+        ]
+      },
+      "editorial_flags": [
+        "latino fra parentesi"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-022",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 22,
+      "taxon_label": "Citrus medica",
+      "italian_label": "Cedro",
+      "forms": {
+        "hebrew_column": [
+          "ethrog",
+          "etrog"
+        ],
+        "greek_column": [
+          "kitróphiton"
+        ],
+        "latin_column": [
+          "citrus"
+        ],
+        "arabic_column": [
+          "utraj"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-023",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 23,
+      "taxon_label": "Commiphora myrrha",
+      "italian_label": "Mirra",
+      "forms": {
+        "hebrew_column": [
+          "mor",
+          "commifora"
+        ],
+        "greek_column": [
+          "smyrna"
+        ],
+        "latin_column": [
+          "myrrha"
+        ],
+        "arabic_column": [
+          "mor",
+          "mur",
+          "murr"
+        ]
+      },
+      "editorial_flags": [
+        "prodotto/resina"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-024",
+      "page_print": 190,
+      "page_pdf": 192,
+      "row_on_page": 24,
+      "taxon_label": "Commiphora gileadensis",
+      "italian_label": "Balsamo",
+      "forms": {
+        "hebrew_column": [
+          "basam",
+          "bosem",
+          "besem",
+          "bâsam",
+          "besamin"
+        ],
+        "greek_column": [
+          "opobalsamum",
+          "thymiama"
+        ],
+        "latin_column": [
+          "thymiama"
+        ],
+        "arabic_column": [
+          "balasam",
+          "balsham",
+          "bashan"
+        ]
+      },
+      "editorial_flags": [
+        "plurale",
+        "prodotto",
+        "thymiama latino fra parentesi"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-025",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 1,
+      "taxon_label": "Crocus sativus",
+      "italian_label": "Zafferano",
+      "forms": {
+        "hebrew_column": [
+          "karkom"
+        ],
+        "greek_column": [
+          "krokos"
+        ],
+        "latin_column": [
+          "crocus"
+        ],
+        "arabic_column": [
+          "saferam",
+          "kurkam"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-026",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 2,
+      "taxon_label": "Cucumis sativus",
+      "italian_label": "Cetriolo",
+      "forms": {
+        "hebrew_column": [
+          "keshuem"
+        ],
+        "greek_column": [],
+        "latin_column": [
+          "cucumis"
+        ],
+        "arabic_column": [
+          "kheyar"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-027",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 3,
+      "taxon_label": "Cuminum cyminum",
+      "italian_label": "Cumino",
+      "forms": {
+        "hebrew_column": [
+          "kamon",
+          "kammon",
+          "kammôn"
+        ],
+        "greek_column": [
+          "kyminon"
+        ],
+        "latin_column": [
+          "cyminum"
+        ],
+        "arabic_column": [
+          "kemmoun",
+          "kemun"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-028",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 4,
+      "taxon_label": "Cupressus sempervirens",
+      "italian_label": "Cipresso",
+      "forms": {
+        "hebrew_column": [
+          "berosh",
+          "beroshim",
+          "brosh",
+          "te’ashshur",
+          "te’ashur"
+        ],
+        "greek_column": [
+          "kyparissos"
+        ],
+        "latin_column": [
+          "cypressus"
+        ],
+        "arabic_column": [
+          "sarū"
+        ]
+      },
+      "editorial_flags": [
+        "plurale",
+        "brosh ebraico moderno",
+        "confronto Abies"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-029",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 5,
+      "taxon_label": "Cyperus papyrus",
+      "italian_label": "Papiro",
+      "forms": {
+        "hebrew_column": [
+          "gomeh",
+          "gome’"
+        ],
+        "greek_column": [
+          "papyros"
+        ],
+        "latin_column": [
+          "papyrus"
+        ],
+        "arabic_column": [
+          "burdi",
+          "berdi",
+          "bardy"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-030",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 6,
+      "taxon_label": "Diospyros ebenum",
+      "italian_label": "Ebano",
+      "forms": {
+        "hebrew_column": [
+          "hovenim",
+          "hobanim",
+          "hbu"
+        ],
+        "greek_column": [
+          "ébenos"
+        ],
+        "latin_column": [
+          "hebĕnus"
+        ],
+        "arabic_column": [
+          "abanus",
+          "abenus",
+          "abnus"
+        ]
+      },
+      "editorial_flags": [
+        "hbu egiziano",
+        "prodotto ligneo"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-031",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 7,
+      "taxon_label": "Ficus carica",
+      "italian_label": "Fico",
+      "forms": {
+        "hebrew_column": [
+          "te’enah",
+          "teena",
+          "teenim",
+          "develah"
+        ],
+        "greek_column": [
+          "syké",
+          "sykon"
+        ],
+        "latin_column": [
+          "ficus"
+        ],
+        "arabic_column": [
+          "tine",
+          "teen"
+        ]
+      },
+      "editorial_flags": [
+        "frutto e plurale secondo tabella: verificare inversione/valori"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-032",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 8,
+      "taxon_label": "Ficus sycomorus",
+      "italian_label": "Sicomòro",
+      "forms": {
+        "hebrew_column": [
+          "shikmim",
+          "shikma",
+          "shikmah",
+          "shiqmah",
+          "shikmoth"
+        ],
+        "greek_column": [
+          "sykomorea",
+          "sykaminos"
+        ],
+        "latin_column": [
+          "sycomorus"
+        ],
+        "arabic_column": [
+          "mumeiz",
+          "iumeiz",
+          "aliumeiz",
+          "giumeizi"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-033",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 9,
+      "taxon_label": "Gossypium herbaceum",
+      "italian_label": "Cotone",
+      "forms": {
+        "hebrew_column": [
+          "karpas",
+          "tzemer-gefen",
+          "karpos"
+        ],
+        "greek_column": [
+          "karpasos"
+        ],
+        "latin_column": [
+          "gossypium"
+        ],
+        "arabic_column": [
+          "quTn"
+        ]
+      },
+      "editorial_flags": [
+        "prodotto tessile",
+        "lingua karpos da verificare"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-034",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 10,
+      "taxon_label": "Gundelia tournefortii",
+      "italian_label": "Gundelia",
+      "forms": {
+        "hebrew_column": [
+          "galgal"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "akub",
+          "k’aub"
+        ]
+      },
+      "editorial_flags": [
+        "galgal fra parentesi"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-035",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 11,
+      "taxon_label": "Hedera helix",
+      "italian_label": "Edera",
+      "forms": {
+        "hebrew_column": [
+          "k’soos"
+        ],
+        "greek_column": [
+          "kissos"
+        ],
+        "latin_column": [
+          "hedĕra"
+        ],
+        "arabic_column": [
+          "cussus",
+          "lablab"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-036",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 12,
+      "taxon_label": "Hordeum distichum",
+      "italian_label": "Orzo",
+      "forms": {
+        "hebrew_column": [
+          "se’ orah",
+          "seorah",
+          "seorim"
+        ],
+        "greek_column": [
+          "krithe",
+          "krithinos"
+        ],
+        "latin_column": [
+          "hordeum"
+        ],
+        "arabic_column": [
+          "shaair"
+        ]
+      },
+      "editorial_flags": [
+        "plurale",
+        "aggettivo greco"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-037",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 13,
+      "taxon_label": "Juglans regia",
+      "italian_label": "Noce",
+      "forms": {
+        "hebrew_column": [
+          "egoz"
+        ],
+        "greek_column": [
+          "karía persiché"
+        ],
+        "latin_column": [
+          "nux"
+        ],
+        "arabic_column": [
+          "goz",
+          "jauz",
+          "joz"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-038",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 14,
+      "taxon_label": "Laurus nobilis",
+      "italian_label": "Alloro",
+      "forms": {
+        "hebrew_column": [
+          "oren",
+          "etz-shemen",
+          "dafna"
+        ],
+        "greek_column": [
+          "dàfne"
+        ],
+        "latin_column": [
+          "laurus"
+        ],
+        "arabic_column": [
+          "ar"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-039",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 15,
+      "taxon_label": "Lawsonia inermis",
+      "italian_label": "Hennè",
+      "forms": {
+        "hebrew_column": [
+          "kopher",
+          "keffer",
+          "kufra",
+          "koffer"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "henna",
+          "alhenna"
+        ]
+      },
+      "editorial_flags": [
+        "kufra aramaico"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-040",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 16,
+      "taxon_label": "Lens culinaris",
+      "italian_label": "Lenticchia",
+      "forms": {
+        "hebrew_column": [
+          "adasha",
+          "adashim"
+        ],
+        "greek_column": [
+          "phakos"
+        ],
+        "latin_column": [
+          "lenticula",
+          "lens"
+        ],
+        "arabic_column": [
+          "adas"
+        ]
+      },
+      "editorial_flags": [
+        "plurale"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-041",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 17,
+      "taxon_label": "Linum usitatissimum",
+      "italian_label": "Lino",
+      "forms": {
+        "hebrew_column": [
+          "pistah",
+          "peshet",
+          "bod",
+          "bus",
+          "shes",
+          "peshte",
+          "pishtah"
+        ],
+        "greek_column": [
+          "linon",
+          "linous",
+          "byssos"
+        ],
+        "latin_column": [
+          "linum",
+          "byssus"
+        ],
+        "arabic_column": [
+          "bontouma",
+          "hab e kattan",
+          "kettan",
+          "sib muma"
+        ]
+      },
+      "editorial_flags": [
+        "fibre e tessuti",
+        "pistah ripetuto nella fonte, mantenuto una volta nel campo forme"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-042",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 18,
+      "taxon_label": "Lolium temulentum",
+      "italian_label": "Loglio",
+      "forms": {
+        "hebrew_column": [
+          "zun",
+          "zoun"
+        ],
+        "greek_column": [
+          "zizànion",
+          "zizania"
+        ],
+        "latin_column": [
+          "zizania"
+        ],
+        "arabic_column": [
+          "ziwan"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-043",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 19,
+      "taxon_label": "Lycium europaeum",
+      "italian_label": "Spina Santa",
+      "forms": {
+        "hebrew_column": [
+          "azekah",
+          "yikshat"
+        ],
+        "greek_column": [
+          "lùkion"
+        ],
+        "latin_column": [
+          "lycium"
+        ],
+        "arabic_column": [
+          "ausseg"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-044",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 20,
+      "taxon_label": "Majorana syriaca",
+      "italian_label": "Issòpo",
+      "forms": {
+        "hebrew_column": [
+          "ezov",
+          "ezob"
+        ],
+        "greek_column": [
+          "hyssopus"
+        ],
+        "latin_column": [
+          "hyssopus"
+        ],
+        "arabic_column": [
+          "za’tar"
+        ]
+      },
+      "editorial_flags": [
+        "N04",
+        "termine collettivo aromatico"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-045",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 21,
+      "taxon_label": "Malus sylvestris",
+      "italian_label": "Melo",
+      "forms": {
+        "hebrew_column": [
+          "tappuah",
+          "tappouah"
+        ],
+        "greek_column": [
+          "melon"
+        ],
+        "latin_column": [
+          "malus"
+        ],
+        "arabic_column": [
+          "tuffah",
+          "tiffah"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-046",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 22,
+      "taxon_label": "Malva sylvestris",
+      "italian_label": "Malva",
+      "forms": {
+        "hebrew_column": [
+          "halamuth",
+          "helemout",
+          "halamith"
+        ],
+        "greek_column": [
+          "maláke"
+        ],
+        "latin_column": [
+          "malva"
+        ],
+        "arabic_column": [
+          "chubeze",
+          "chabazi",
+          "khubbāz",
+          "khubbāza",
+          "khubbayza"
+        ]
+      },
+      "editorial_flags": [
+        "N05",
+        "halamith ebraico moderno"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-047",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 23,
+      "taxon_label": "Mandragora autumnalis",
+      "italian_label": "Mandràgora",
+      "forms": {
+        "hebrew_column": [
+          "dudaim",
+          "duda’im",
+          "doudaim",
+          "duda’em",
+          "dud"
+        ],
+        "greek_column": [
+          "mandragora",
+          "mandragōras"
+        ],
+        "latin_column": [
+          "mandragora"
+        ],
+        "arabic_column": [
+          "iabora",
+          "yabrohach"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-048",
+      "page_print": 191,
+      "page_pdf": 193,
+      "row_on_page": 24,
+      "taxon_label": "Mentha longifolia",
+      "italian_label": "Menta",
+      "forms": {
+        "hebrew_column": [
+          "heduosmon"
+        ],
+        "greek_column": [
+          "edyosmon",
+          "eduosmon"
+        ],
+        "latin_column": [
+          "mentha"
+        ],
+        "arabic_column": [
+          "nahanaha",
+          "na‘na‘"
+        ]
+      },
+      "editorial_flags": [
+        "heduosmon nella colonna ebraica, lingua da verificare"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-049",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 1,
+      "taxon_label": "Morus nigra",
+      "italian_label": "Gelso nero",
+      "forms": {
+        "hebrew_column": [
+          "tut",
+          "mesukan",
+          "messukan",
+          "sycamine"
+        ],
+        "greek_column": [
+          "sycáminos"
+        ],
+        "latin_column": [
+          "morus"
+        ],
+        "arabic_column": [
+          "tut",
+          "thut",
+          "shagara at-tut"
+        ]
+      },
+      "editorial_flags": [
+        "sycamine NT riportato in colonna ebraica",
+        "tut ripetuto"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-050",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 2,
+      "taxon_label": "Myrtus communis",
+      "italian_label": "Mirto",
+      "forms": {
+        "hebrew_column": [
+          "hadas",
+          "hadass"
+        ],
+        "greek_column": [
+          "myrsine",
+          "myrtos"
+        ],
+        "latin_column": [
+          "myrtus"
+        ],
+        "arabic_column": [
+          "mersin",
+          "yas",
+          "as",
+          "rihan",
+          "hadas"
+        ]
+      },
+      "editorial_flags": [
+        "hadas anche aramaico"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-051",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 3,
+      "taxon_label": "Nardostachys jatamansi",
+      "italian_label": "Nardo",
+      "forms": {
+        "hebrew_column": [
+          "nerd",
+          "nered",
+          "naird",
+          "nard",
+          "inard"
+        ],
+        "greek_column": [
+          "nardos",
+          "narkom"
+        ],
+        "latin_column": [
+          "nardus"
+        ],
+        "arabic_column": [
+          "sambululaasffir"
+        ]
+      },
+      "editorial_flags": [
+        "prodotto aromatico",
+        "forme da controllare"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-052",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 4,
+      "taxon_label": "Nerium oleander",
+      "italian_label": "Oleandro",
+      "forms": {
+        "hebrew_column": [
+          "harduf"
+        ],
+        "greek_column": [
+          "phyto-rhodon",
+          "rhododendron"
+        ],
+        "latin_column": [
+          "rhododendron"
+        ],
+        "arabic_column": [
+          "difla"
+        ]
+      },
+      "editorial_flags": [
+        "harduf ebraico moderno",
+        "identificazione da verificare"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-053",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 5,
+      "taxon_label": "Nigella sativa",
+      "italian_label": "Sesamo nero o cumino nero",
+      "forms": {
+        "hebrew_column": [
+          "ketzah",
+          "kazha"
+        ],
+        "greek_column": [
+          "melánthion"
+        ],
+        "latin_column": [
+          "melanthium"
+        ],
+        "arabic_column": [
+          "habbatussada",
+          "habba sooda",
+          "kazha"
+        ]
+      },
+      "editorial_flags": [
+        "kazha aramaico",
+        "nome italiano non equivalenza tassonomica"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-054",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 6,
+      "taxon_label": "Olea europaea",
+      "italian_label": "Olivo",
+      "forms": {
+        "hebrew_column": [
+          "zayit",
+          "zait",
+          "zayeet",
+          "etz-zayit",
+          "izhar",
+          "shemen"
+        ],
+        "greek_column": [
+          "elaion",
+          "elaia",
+          "elaïa"
+        ],
+        "latin_column": [
+          "olea",
+          "olivam",
+          "oleum"
+        ],
+        "arabic_column": [
+          "zaytun",
+          "itm"
+        ]
+      },
+      "editorial_flags": [
+        "albero/frutto/olio",
+        "forme flesse"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-055",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 7,
+      "taxon_label": "Pancratium maritimum",
+      "italian_label": "Giglio di mare",
+      "forms": {
+        "hebrew_column": [
+          "khavatzelet hakhof"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "susan al bahr"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-056",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 8,
+      "taxon_label": "Phoenix dactylifera",
+      "italian_label": "Palma da datteri",
+      "forms": {
+        "hebrew_column": [
+          "tamar"
+        ],
+        "greek_column": [
+          "phoinix"
+        ],
+        "latin_column": [
+          "palma"
+        ],
+        "arabic_column": [
+          "machla",
+          "nachal",
+          "tamar",
+          "nakhla"
+        ]
+      },
+      "editorial_flags": [
+        "tamar arabo indicato come frutti"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-057",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 9,
+      "taxon_label": "Pistacia lentiscus",
+      "italian_label": "Lentisco",
+      "forms": {
+        "hebrew_column": [
+          "tzori",
+          "mastikin",
+          "elat hamastik"
+        ],
+        "greek_column": [
+          "skínos"
+        ],
+        "latin_column": [
+          "lentiscus"
+        ],
+        "arabic_column": [
+          "daru",
+          "mastehc",
+          "mazteche",
+          "mastoche",
+          "shagara al-maSTakā’"
+        ]
+      },
+      "editorial_flags": [
+        "mastice di Chio",
+        "prodotto distinto dalla pianta"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-058",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 10,
+      "taxon_label": "Pistacia vera",
+      "italian_label": "Pistacchio",
+      "forms": {
+        "hebrew_column": [
+          "botnim",
+          "botna",
+          "elat habotnim"
+        ],
+        "greek_column": [
+          "pistákion"
+        ],
+        "latin_column": [
+          "pistacium"
+        ],
+        "arabic_column": [
+          "butm",
+          "fustuq"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-059",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 11,
+      "taxon_label": "Pistacia atlantica;Pistacia palaestina",
+      "italian_label": "Terebinto",
+      "forms": {
+        "hebrew_column": [
+          "elah",
+          "ellah",
+          "allon"
+        ],
+        "greek_column": [
+          "terebinthos"
+        ],
+        "latin_column": [
+          "terebinthus"
+        ],
+        "arabic_column": [
+          "butm"
+        ]
+      },
+      "editorial_flags": [
+        "due taxa in una riga",
+        "allon confronto Quercus"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-060",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 12,
+      "taxon_label": "Platanus orientalis",
+      "italian_label": "Platano",
+      "forms": {
+        "hebrew_column": [
+          "armon",
+          "‘armon",
+          "dolev",
+          "dilba"
+        ],
+        "greek_column": [
+          "platanos",
+          "elate"
+        ],
+        "latin_column": [
+          "platanus"
+        ],
+        "arabic_column": [
+          "dulb"
+        ]
+      },
+      "editorial_flags": [
+        "dilba aramaico"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-061",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 13,
+      "taxon_label": "Pterocarpus santalinus",
+      "italian_label": "Sandalo",
+      "forms": {
+        "hebrew_column": [
+          "algum",
+          "almug"
+        ],
+        "greek_column": [
+          "xylon thyinon"
+        ],
+        "latin_column": [
+          "lignum thyinum"
+        ],
+        "arabic_column": [
+          "sandal"
+        ]
+      },
+      "editorial_flags": [
+        "legno",
+        "identificazione non presupposta"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-062",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 14,
+      "taxon_label": "Punica granatum",
+      "italian_label": "Melograno",
+      "forms": {
+        "hebrew_column": [
+          "rimmon",
+          "rimôn"
+        ],
+        "greek_column": [
+          "rhoa"
+        ],
+        "latin_column": [
+          "malum punicum",
+          "malum granatum"
+        ],
+        "arabic_column": [
+          "romman",
+          "ruman",
+          "rummân"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-063",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 15,
+      "taxon_label": "Quercus calliprinos;Quercus ithaburensis",
+      "italian_label": "Quercia",
+      "forms": {
+        "hebrew_column": [
+          "allon",
+          "alon",
+          "elon",
+          "ellah",
+          "allonim"
+        ],
+        "greek_column": [
+          "balanos",
+          "drys"
+        ],
+        "latin_column": [
+          "quercus"
+        ],
+        "arabic_column": [
+          "chullot",
+          "hullet",
+          "beluth",
+          "balluT"
+        ]
+      },
+      "editorial_flags": [
+        "due taxa",
+        "plurale",
+        "arabo generico",
+        "balanos fra parentesi"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-064",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 16,
+      "taxon_label": "Retama retam",
+      "italian_label": "Ginestra bianca",
+      "forms": {
+        "hebrew_column": [
+          "rothem",
+          "rotem"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "retem"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-065",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 17,
+      "taxon_label": "Ricinus communis",
+      "italian_label": "Ricino",
+      "forms": {
+        "hebrew_column": [
+          "kikayon",
+          "kiki",
+          "qiqaupm"
+        ],
+        "greek_column": [
+          "kolokyntha",
+          "kolucunti"
+        ],
+        "latin_column": [
+          "ricinus",
+          "hedera"
+        ],
+        "arabic_column": [
+          "el keroa",
+          "kherwa’",
+          "khirwa"
+        ]
+      },
+      "editorial_flags": [
+        "kiki egiziano",
+        "divergenza tradizioni"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-066",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 18,
+      "taxon_label": "Rosa canina",
+      "italian_label": "Rosa selvatica",
+      "forms": {
+        "hebrew_column": [
+          "shoshana",
+          "vered"
+        ],
+        "greek_column": [
+          "rhodon"
+        ],
+        "latin_column": [
+          "rosa"
+        ],
+        "arabic_column": [
+          "ward gabaly"
+        ]
+      },
+      "editorial_flags": [
+        "non equivalenza automatica shoshana"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-067",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 19,
+      "taxon_label": "Rubia tinctorum",
+      "italian_label": "Robbia",
+      "forms": {
+        "hebrew_column": [
+          "puah",
+          "pouah",
+          "puvah",
+          "fuah",
+          "puah shel idt",
+          "puat hatzabaim"
+        ],
+        "greek_column": [
+          "erithródanon"
+        ],
+        "latin_column": [
+          "rubia"
+        ],
+        "arabic_column": [
+          "fuwwa",
+          "paue",
+          "fuie",
+          "alsabagin"
+        ]
+      },
+      "editorial_flags": [
+        "forme composte",
+        "trascrizione idt da verificare"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-068",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 20,
+      "taxon_label": "Ruta sp.",
+      "italian_label": "Ruta",
+      "forms": {
+        "hebrew_column": [
+          "peygas"
+        ],
+        "greek_column": [
+          "peganon"
+        ],
+        "latin_column": [
+          "ruta"
+        ],
+        "arabic_column": [
+          "fegan",
+          "aruda",
+          "sadab"
+        ]
+      },
+      "editorial_flags": [
+        "genere",
+        "peygas ebraico moderno"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-069",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 21,
+      "taxon_label": "Salix alba",
+      "italian_label": "Salice",
+      "forms": {
+        "hebrew_column": [
+          "aravim",
+          "arabim",
+          "aravah",
+          "tsaftsafah"
+        ],
+        "greek_column": [
+          "iteai"
+        ],
+        "latin_column": [
+          "salices"
+        ],
+        "arabic_column": [
+          "khilaf"
+        ]
+      },
+      "editorial_flags": [
+        "plurali",
+        "aravah e tsaftsafah ebraico moderno secondo tabella"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-070",
+      "page_print": 192,
+      "page_pdf": 194,
+      "row_on_page": 22,
+      "taxon_label": "Silybum marianum",
+      "italian_label": "Cardo mariano",
+      "forms": {
+        "hebrew_column": [
+          "dardar"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "shouk en-nasara"
+        ]
+      },
+      "editorial_flags": [
+        "confronto Centaurea"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-071",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 1,
+      "taxon_label": "Solanum incanum",
+      "italian_label": "Belladonna grigia",
+      "forms": {
+        "hebrew_column": [
+          "chadeq"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "hadaq",
+          "‘arsam"
+        ]
+      },
+      "editorial_flags": [
+        "N06"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-072",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 2,
+      "taxon_label": "Styrax officinalis",
+      "italian_label": "Stòrace",
+      "forms": {
+        "hebrew_column": [
+          "livneh",
+          "nataph"
+        ],
+        "greek_column": [
+          "stúrax"
+        ],
+        "latin_column": [
+          "styrax",
+          "stŏrax"
+        ],
+        "arabic_column": [
+          "libna",
+          "abhar"
+        ]
+      },
+      "editorial_flags": [
+        "pianta/prodotto da distinguere"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-073",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 3,
+      "taxon_label": "Tamarix aphylla",
+      "italian_label": "Tamerice",
+      "forms": {
+        "hebrew_column": [
+          "eshel"
+        ],
+        "greek_column": [
+          "aroura"
+        ],
+        "latin_column": [
+          "tamariscus"
+        ],
+        "arabic_column": [
+          "atl",
+          "ethl"
+        ]
+      },
+      "editorial_flags": [
+        "aroura da verificare"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-074",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 4,
+      "taxon_label": "Triticum sp.",
+      "italian_label": "Grano duro e tenero + farro",
+      "forms": {
+        "hebrew_column": [
+          "hitta",
+          "khitta",
+          "dagan",
+          "bar",
+          "kamah",
+          "okel",
+          "sheber",
+          "kussemeth",
+          "kussemoth",
+          "kussmim",
+          "avur",
+          "omer",
+          "geresh",
+          "carmel",
+          "cheethah"
+        ],
+        "greek_column": [
+          "sitos"
+        ],
+        "latin_column": [
+          "frumentum",
+          "triticum"
+        ],
+        "arabic_column": [
+          "burr"
+        ]
+      },
+      "editorial_flags": [
+        "gruppo collettivo",
+        "grani e prodotti, unità/misure da verificare"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-075",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 5,
+      "taxon_label": "Triticum spelta",
+      "italian_label": "Spelta",
+      "forms": {
+        "hebrew_column": [
+          "kussemet"
+        ],
+        "greek_column": [
+          "krithe"
+        ],
+        "latin_column": [
+          "far",
+          "viciam"
+        ],
+        "arabic_column": [
+          "hais",
+          "hinTa"
+        ]
+      },
+      "editorial_flags": [
+        "confronto orzo e gruppo Triticum",
+        "forme flesse"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-076",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 6,
+      "taxon_label": "Urtica sp.pl.",
+      "italian_label": "Ortica",
+      "forms": {
+        "hebrew_column": [
+          "seravim",
+          "harul",
+          "qinosh",
+          "charoom",
+          "sirpad"
+        ],
+        "greek_column": [
+          "phryganon"
+        ],
+        "latin_column": [
+          "urtica",
+          "spina"
+        ],
+        "arabic_column": [
+          "horreig"
+        ]
+      },
+      "editorial_flags": [
+        "più specie",
+        "sirpad ebraico moderno"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-077",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 7,
+      "taxon_label": "Vicia faba",
+      "italian_label": "Fava",
+      "forms": {
+        "hebrew_column": [
+          "pol",
+          "poul"
+        ],
+        "greek_column": [
+          "kyamos"
+        ],
+        "latin_column": [
+          "faba"
+        ],
+        "arabic_column": [
+          "foul"
+        ]
+      },
+      "editorial_flags": [],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-078",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 8,
+      "taxon_label": "Vitis vinifera",
+      "italian_label": "Vite",
+      "forms": {
+        "hebrew_column": [
+          "kerem",
+          "gepen",
+          "gephen",
+          "gefen"
+        ],
+        "greek_column": [
+          "ampelos"
+        ],
+        "latin_column": [
+          "vinea",
+          "vitis"
+        ],
+        "arabic_column": [
+          "aenaeb",
+          "anab"
+        ]
+      },
+      "editorial_flags": [
+        "vigna e vite da distinguere"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-079",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 9,
+      "taxon_label": "Ziziphus lotus",
+      "italian_label": "Giuggiolo selvatico",
+      "forms": {
+        "hebrew_column": [
+          "atad"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "dum"
+        ]
+      },
+      "editorial_flags": [
+        "dum frutto",
+        "confronto Z. spina-christi"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-080",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 10,
+      "taxon_label": "Ziziphus spina-christi",
+      "italian_label": "Spina di Cristo",
+      "forms": {
+        "hebrew_column": [
+          "atad"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "dum"
+        ]
+      },
+      "editorial_flags": [
+        "dum frutto",
+        "confronto Z. lotus"
+      ],
+      "status": "unmatched_pending_P02"
+    },
+    {
+      "id": "T12-081",
+      "page_print": 193,
+      "page_pdf": 195,
+      "row_on_page": 11,
+      "taxon_label": "Zygophyllum dumosum",
+      "italian_label": "Cappero del deserto",
+      "forms": {
+        "hebrew_column": [
+          "elim"
+        ],
+        "greek_column": [],
+        "latin_column": [],
+        "arabic_column": [
+          "illam"
+        ]
+      },
+      "editorial_flags": [
+        "nome comune non equivalenza Capparis"
+      ],
+      "status": "unmatched_pending_P02"
+    }
+  ],
+  "notes": [
+    {
+      "id": "T12-N01",
+      "row": "T12-011",
+      "summary": "Gli autori motivano l'assenza del nome ebraico della senape nera con le citazioni neotestamentarie; non è una dimostrazione di assenza storica della parola."
+    },
+    {
+      "id": "T12-N02",
+      "row": "T12-014",
+      "summary": "dardar è esteso ad altre Centaurea; non esclusivo della specie."
+    },
+    {
+      "id": "T12-N03",
+      "row": "T12-017",
+      "summary": "maror è trattato come generico, con riferimento a Cichorium endivia/C. pumilum e C. intybus nella Pasqua ebraica; verificare tassonomia e testo."
+    },
+    {
+      "id": "T12-N04",
+      "row": "T12-044",
+      "summary": "za’tar identifica un insieme di aromatiche, non un taxon univoco; riferimento Fleisher e Fleisher 1988, da controllare."
+    },
+    {
+      "id": "T12-N05",
+      "row": "T12-046",
+      "summary": "Secondo Maillat e Maillat (1999) il termine può riferirsi anche ad altre Malvaceae commestibili."
+    },
+    {
+      "id": "T12-N06",
+      "row": "T12-071",
+      "summary": "Il nome italiano del Solanum è adattato dal nome inglese; non certifica identità con Atropa belladonna."
+    }
+  ],
+  "reserves": [
+    "All A1–A6 and BIB-R05 reserves retained unchanged. Facsimile images viewed for A7 Table 12 only; earlier facsimile reserves not retrospectively removed.",
+    "512px facsimiles insufficient for reliable individual superscript and diacritic collation; text extraction can displace references and line wraps; no independent lexical/critical edition or taxonomic verification yet.",
+    "Counts of form entries refer only to this working split, not distinct biblical lexemes or occurrences; languages are source columns, not validated classifications.",
+    "No live WordPress matching or writes in P01, no WPVibe, no images generated. A8 not started."
+  ],
+  "next": "A7-P02 unique read-only inventory and concordance after approval; use existing candidate queue, no repeated A6 audit."
+}
