@@ -1,0 +1,320 @@
+{
+  "phase": "A7-P04-L02-G09",
+  "date": "2026-12-02",
+  "status": "partially_applied_verified_blocked_on_draft_renderer",
+  "proposal_blob": "d761a477c38e5add98584dc5fa159a2cb54ddcd7",
+  "preflight": {
+    "snapshot_matches": 21,
+    "register_blobs_match": 3,
+    "source_scan": 2605,
+    "term_scan": 234,
+    "exact_duplicates": 0,
+    "backup_metadata_only": true,
+    "scientific_verification": "Swete directly checked; LSJ elate opened, balanos indexed plus independent LSJ text; Bevacqua HTML rechecked, facsimile reserve."
+  },
+  "records": [
+    {
+      "id": 10442,
+      "key": "elate_swete",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 17:00:30",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-elate-ezechiele-31-8/"
+    },
+    {
+      "id": 10443,
+      "key": "elate_lsj",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 17:00:32",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-elate/"
+    },
+    {
+      "id": 10444,
+      "key": "balanos_lsj",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 17:00:33",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-balanos/"
+    },
+    {
+      "id": 10445,
+      "key": "elate",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 17:00:35",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/elate/"
+    },
+    {
+      "id": 10446,
+      "key": "balanos",
+      "status": "publish",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 17:00:37",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/balanos/"
+    },
+    {
+      "id": 10441,
+      "key": "xyla_asepta",
+      "status": "draft",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "0000-00-00 00:00:00",
+      "url": "https://piantedellabibbia.altervista.org/?post_type=pdb_term&p=10441"
+    }
+  ],
+  "relations": [
+    {
+      "term": "elate",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7486",
+            "source_id": "10442",
+            "object_type": "pdb_term",
+            "object_id": "10445",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Ez 31:8",
+            "claim_summary": "Attestazione testuale della denominazione o locuzione greca",
+            "checked_at": "2026-12-02 18:00:56"
+          },
+          {
+            "id": "7487",
+            "source_id": "10443",
+            "object_type": "pdb_term",
+            "object_id": "10445",
+            "page_start": "",
+            "page_end": "",
+            "locator": "s.v. ἐλάτη",
+            "claim_summary": "Significati lessicografici storici e limiti tassonomici",
+            "checked_at": "2026-12-02 18:00:57"
+          },
+          {
+            "id": "7488",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10445",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p.192, Platanus orientalis",
+            "claim_summary": "Concordanza storica comparativa, non determinazione botanica",
+            "checked_at": "2026-12-02 18:00:59"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    },
+    {
+      "term": "balanos",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7489",
+            "source_id": "10427",
+            "object_type": "pdb_term",
+            "object_id": "10446",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Gen 35:8, βάλανον; Βάλανος πένθους",
+            "claim_summary": "Attestazione testuale della denominazione o locuzione greca",
+            "checked_at": "2026-12-02 18:01:01"
+          },
+          {
+            "id": "7490",
+            "source_id": "10444",
+            "object_type": "pdb_term",
+            "object_id": "10446",
+            "page_start": "",
+            "page_end": "",
+            "locator": "s.v. βάλανος",
+            "claim_summary": "Significati lessicografici storici e limiti tassonomici",
+            "checked_at": "2026-12-02 18:01:03"
+          },
+          {
+            "id": "7491",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10446",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p.192, Quercus calliprinos; Quercus ithaburensis",
+            "claim_summary": "Concordanza storica comparativa, non determinazione botanica",
+            "checked_at": "2026-12-02 18:01:05"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    },
+    {
+      "term": "xyla_asepta",
+      "read": {
+        "kind": "source_citations",
+        "total": 0,
+        "items": [],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    }
+  ],
+  "audit": {
+    "mode": "local",
+    "items": [
+      {
+        "id": 10442,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10443,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10444,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10445,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10446,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      }
+    ],
+    "count": 5,
+    "public_http_verified": false
+  },
+  "reused_sources_unchanged": [
+    {
+      "id": 775,
+      "ok": true
+    },
+    {
+      "id": 10425,
+      "ok": true
+    },
+    {
+      "id": 10427,
+      "ok": true
+    }
+  ],
+  "counts": {
+    "terms_published": 2,
+    "sources_published": 3,
+    "links_applied": 6,
+    "locution_draft": 1,
+    "sources_held": 2,
+    "links_held": 4,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0,
+    "images": 0,
+    "wpvibe": 0
+  },
+  "blocker": {
+    "id": 10441,
+    "readback": "exact",
+    "batch_error": "not_public",
+    "single_local_error": "Scheda pubblica non disponibile",
+    "resolution": "User-approved draft preview capability or manual authenticated WordPress preview attestation, no bypass; two dependent sources not created and four dependent links not created."
+  },
+  "reserves": [
+    "All prior reservations retained, including A1–A6, BIB-R05, A7 and G01–G08.",
+    "No forced botanical equivalence, no independent-witness claim for Swete/Rahlfs; no source #5730 metadata edits.",
+    "LSJ βάλανος standalone page unavailable, indexed pertinent sense checked; Bevacqua institutional facsimile restricted; extended text HTML read, no original page-by-page collation.",
+    "Locution classified textually, no dedicated structured field exposed; actual draft validation deferred until approval.",
+    "No physical backup verification/restore, no public renderer check in proposal phase, no exhaustive semantic duplicate guarantee.",
+    "No new passage terms, quotes, identifications, images or WPVibe. Gen12:6 and eleventh link separate."
+  ],
+  "verified_partial": true
+}
