@@ -1,0 +1,425 @@
+{
+  "phase": "A7-P04-L02-G07",
+  "date": "2026-12-02",
+  "status": "applied_verified_local_report_pending_approval",
+  "proposal_blob": "0ff468fee423ce080930aea39ca577dd4247db9a",
+  "preflight": {
+    "snapshot_matches": 9,
+    "register_blobs_match": true,
+    "source_scan": 2593,
+    "term_scan": 228,
+    "exact_duplicates": 0,
+    "backup_metadata_only": true,
+    "scientific_verification": "Three Swete verses directly verified; LSJ identities and relevant senses indexed, δρῦς linked passage directly read; all three standalone pages inaccessible via web at recheck."
+  },
+  "records": [
+    {
+      "id": 10405,
+      "key": "kedros_swete",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 15:43:51",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-kedros-ezechiele-27-5/"
+    },
+    {
+      "id": 10406,
+      "key": "kedros_lsj",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 15:43:56",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-kedros/"
+    },
+    {
+      "id": 10407,
+      "key": "myrsine_swete",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 15:43:58",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-myrsine-isaia-55-13/"
+    },
+    {
+      "id": 10408,
+      "key": "myrsine_lsj",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 15:43:59",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-myrsine/"
+    },
+    {
+      "id": 10409,
+      "key": "drys_swete",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 15:44:00",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-drys-genesi-12-6/"
+    },
+    {
+      "id": 10410,
+      "key": "drys_lsj",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 15:44:01",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-drys/"
+    },
+    {
+      "id": 10411,
+      "key": "kedros",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 15:44:03",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/kedros/"
+    },
+    {
+      "id": 10412,
+      "key": "myrsine",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 15:44:04",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/myrsine/"
+    },
+    {
+      "id": 10413,
+      "key": "drys",
+      "ok": true,
+      "meta_differences": [],
+      "modified_gmt": "2026-12-02 15:44:06",
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/drys/"
+    }
+  ],
+  "relations": [
+    {
+      "term": "kedros",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7467",
+            "source_id": "10405",
+            "object_type": "pdb_term",
+            "object_id": "10411",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Ez 27:5, κέδρος ἐκ Σενεὶρ",
+            "claim_summary": "Attestazione testuale della denominazione greca",
+            "checked_at": "2026-12-02 16:44:55"
+          },
+          {
+            "id": "7468",
+            "source_id": "10406",
+            "object_type": "pdb_term",
+            "object_id": "10411",
+            "page_start": "",
+            "page_end": "",
+            "locator": "LSJ, s.v. κέδρος",
+            "claim_summary": "Significati lessicografici storici e limiti dell’identificazione specifica",
+            "checked_at": "2026-12-02 16:44:57"
+          },
+          {
+            "id": "7469",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10411",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p.190, Cedrus libani",
+            "claim_summary": "Concordanza storica comparativa, non determinazione botanica",
+            "checked_at": "2026-12-02 16:44:59"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    },
+    {
+      "term": "myrsine",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7470",
+            "source_id": "10407",
+            "object_type": "pdb_term",
+            "object_id": "10412",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Is 55:13, μυρσίνη",
+            "claim_summary": "Attestazione testuale della denominazione greca",
+            "checked_at": "2026-12-02 16:45:00"
+          },
+          {
+            "id": "7471",
+            "source_id": "10408",
+            "object_type": "pdb_term",
+            "object_id": "10412",
+            "page_start": "",
+            "page_end": "",
+            "locator": "LSJ, s.v. μυρσίνη",
+            "claim_summary": "Significati lessicografici storici e limiti dell’identificazione specifica",
+            "checked_at": "2026-12-02 16:45:02"
+          },
+          {
+            "id": "7472",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10412",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p.192, Myrtus communis",
+            "claim_summary": "Concordanza storica comparativa, non determinazione botanica",
+            "checked_at": "2026-12-02 16:45:04"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    },
+    {
+      "term": "drys",
+      "read": {
+        "kind": "source_citations",
+        "total": 3,
+        "items": [
+          {
+            "id": "7473",
+            "source_id": "10409",
+            "object_type": "pdb_term",
+            "object_id": "10413",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Gen 12:6, δρῦν τὴν ὑψηλήν",
+            "claim_summary": "Attestazione testuale della denominazione greca",
+            "checked_at": "2026-12-02 16:45:07"
+          },
+          {
+            "id": "7474",
+            "source_id": "10410",
+            "object_type": "pdb_term",
+            "object_id": "10413",
+            "page_start": "",
+            "page_end": "",
+            "locator": "LSJ, s.v. δρῦς",
+            "claim_summary": "Significati lessicografici storici e limiti dell’identificazione specifica",
+            "checked_at": "2026-12-02 16:45:08"
+          },
+          {
+            "id": "7475",
+            "source_id": "775",
+            "object_type": "pdb_term",
+            "object_id": "10413",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Tabella 12, p.192, Quercus calliprinos; Quercus ithaburensis (nomenclatura della tabella)",
+            "claim_summary": "Concordanza storica comparativa, non determinazione botanica",
+            "checked_at": "2026-12-02 16:45:10"
+          }
+        ],
+        "next_after_id": null,
+        "possible_duplicates": [],
+        "duplicate_group_limit": 100,
+        "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+      },
+      "exact": true
+    }
+  ],
+  "audit": {
+    "mode": "local",
+    "items": [
+      {
+        "id": 10405,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10406,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10407,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10408,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10409,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10410,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10411,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10412,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 10413,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      }
+    ],
+    "count": 9,
+    "public_http_verified": false
+  },
+  "reused_source_775_unchanged": true,
+  "counts": {
+    "terms": 3,
+    "sources": 6,
+    "links": 9,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0,
+    "images": 0,
+    "wpvibe": 0
+  },
+  "reserves": [
+    "All prior A1–A6, BIB-R05, A7 and G01–G06 reservations retained.",
+    "No critical apparatus, no physical backup verification or restore, no HTTP renderer check in proposal phase, no exhaustive semantic duplicate guarantee.",
+    "myrtos and βάλανος remain separate candidates, no automatic consolidation.",
+    "G07 direct source-entry access δρῦς remains reserved; relevant sense verified on linked Scaife page.",
+    "Gen 12:6 candidate quote creation requires separate approval; not authorized or created."
+  ],
+  "additional_reserves": [
+    "LSJ standalone pages all unavailable at current recheck; indexed relevant senses support the approved text. No full-entry collation certified.",
+    "Local renderer only; public HTTP, CSS/JS and head not certified.",
+    "Checkpoint call limit recovered through post-publication readback; no repeated writes."
+  ],
+  "verified": true
+}
