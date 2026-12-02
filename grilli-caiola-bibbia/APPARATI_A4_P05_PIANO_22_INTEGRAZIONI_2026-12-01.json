@@ -445,7 +445,25 @@
           ],
           "related": [],
           "reason": "POWO direct accepted Gaertn., not L., Nelumbonaceae, distinct from Nymphaea. p144 excludes Indian lotus claiming absent Egypt and Palestine; Pommerening, Marinova, Hendrickx 2010 Chronique d'Égypte 85:14–40, botanical identification text via Academia HTML, suggests Egyptian introduction probably not before Persian occupation. Distinguish native absence, possible late introduction, and chronological incompatibility with early iconography, not blanket absence in antiquity. Existing three Nymphaea records distinguish taxonomy, add narrowly scoped historical note, not autonomous biblical identification. No original page facsimile checked.",
-          "execution_status": "pending"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              10000,
+              10002
+            ],
+            "relations": [
+              7202,
+              7203,
+              7204
+            ],
+            "reuse": [
+              775,
+              2137
+            ],
+            "completed_source": 2137,
+            "destination": 2134,
+            "checkpoint": "c80502037f92747f5cc224723cd39fbc429bd977"
+          }
         },
         {
           "row": 71,
@@ -483,11 +501,11 @@
     "rows": 22,
     "unique": 22,
     "lots": 5,
-    "applied": 19,
-    "pending": 3,
+    "applied": 20,
+    "pending": 2,
     "closed_lots": 4,
-    "new_sources": 49,
-    "structured_relations": 41
+    "new_sources": 51,
+    "structured_relations": 44
   },
   "protocol": "For each group read current WP target, confirm existing content and sources/localizers, decide minimal changes and sources/relations, present explicit approval prior to mutation; backup/snapshot, dedup and reread, journal and roadmap. Where apparatus destination not yet identified propose it first; no automatic autonomous monographs, no new images, no A3 reopening, no A5–A8. Retain all reserves, including Centaurea spinosa Griseb., Cistus ladaniferus Stokes, Laurus malabrathum L.; handle separately only if approved. If already covered, document no-op rather than duplicate.",
   "last_reconciled": {
@@ -497,7 +515,7 @@
   },
   "next": {
     "lot": "P05-L05",
-    "row": 54,
-    "taxon": "Nelumbo nucifera Gaertn."
+    "row": 71,
+    "taxon": "Platanus occidentalis L."
   }
 }
