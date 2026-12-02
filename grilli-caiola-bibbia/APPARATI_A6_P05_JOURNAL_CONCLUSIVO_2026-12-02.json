@@ -1,12 +1,13 @@
 {
   "phase": "A6-P05",
   "date": "2026-12-02",
-  "status": "reconciled_with_reserves_pending_closure_approval",
-  "approval": "L02 conclusion and L03 proposal explicitly approved; P05 single reconciliation requested. P05 conclusion pending formal approval.",
+  "status": "closed_approved_with_reserves",
+  "approval": "User explicitly approved A6-P05 final report and definitive closure of A6 with all documented reserves on 2026-12-02.",
   "matrix": {
     "file": "APPARATI_A6_P05_MATRICE_CONCLUSIVA_TABELLA11_2026-12-02.json",
-    "commit": "9c3edf7d398edde0c647d10a24769f41521cf65e",
-    "blob": "81fb02a3aaa9ba8c9e820ef4d9cd2c7f832b2bda"
+    "commit": "813fb553dbce025d7f157231c313f5278d94597c",
+    "blob": "2d870991eddd85a6553b35518a5747c9af14386a",
+    "readback": true
   },
   "l03_application": {
     "file": "APPARATI_A6_P04_L03_APPLICAZIONE_2026-12-02.json",
@@ -100,5 +101,28 @@
     "A1_A5": "closed",
     "A7_A8": "not_started"
   },
-  "next": "Formal approval of A6 conclusion with reserves; no further Table 11 audits unless new evidence or discrepancy; A7 and A8 remain not started."
+  "next": "A7 plan prepared, not started; await explicit approval to begin A7-P01. No further Table 11 audit.",
+  "approval_history": "L02 conclusion and L03 proposal explicitly approved; P05 single reconciliation requested. P05 conclusion pending formal approval.",
+  "previous_matrix": {
+    "file": "APPARATI_A6_P05_MATRICE_CONCLUSIVA_TABELLA11_2026-12-02.json",
+    "commit": "9c3edf7d398edde0c647d10a24769f41521cf65e",
+    "blob": "81fb02a3aaa9ba8c9e820ef4d9cd2c7f832b2bda"
+  },
+  "closure": {
+    "date": "2026-12-02",
+    "previous_journal_blob": "926ef875258857e0d3b871e01d5d877bf3e66a6c",
+    "previous_journal_commit": "b9bf984158abb8c1fe423bdab332785f56681e84",
+    "no_new_audit": true,
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A7": {
+      "file": "APPARATI_A7_PIANO_OPERATIVO_2026-12-02.md",
+      "commit": "b37f5749d33780018d03354f43b7c2fb150d2750",
+      "blob": "b779f238713bc6370ed6f0eb47d61a944fd47dc6",
+      "status": "planned_not_started"
+    },
+    "A8": "not_started"
+  }
 }
