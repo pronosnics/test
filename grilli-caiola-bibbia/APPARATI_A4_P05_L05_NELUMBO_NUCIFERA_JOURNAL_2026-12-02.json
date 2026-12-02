@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-02",
+  "phase": "A4-P05-L05",
+  "row": 54,
+  "original_matrix_lot": "L06",
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Nelumbo nucifera Gaertn.",
+  "historical_name": "Nelumbo nucifera L.",
+  "destination": {
+    "id": 2134,
+    "modified_gmt": "2026-11-29 19:41:29",
+    "reason": "Egyptian white water-lily monograph already cites Pommerening and Grilli p144; single targeted addition, #2129/#2114 unchanged."
+  },
+  "taxonomy": {
+    "accepted": "Nelumbo nucifera Gaertn., Fruct. Sem. Pl. 1:73 (1788)",
+    "family": "Nelumbonaceae",
+    "range": "Ukraine to northern Iran; Russian Far East to tropical Asia and northern/northeastern Australia; Egypt/Palestine not listed native",
+    "verification": "POWO taxon 605422-1 directly opened 2026-12-02; protologue not collated."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Nelumbo nucifera Gaertn.",
+      "authors": "Royal Botanic Gardens, Kew",
+      "url": "https://powo.science.kew.org/taxon/605422-1",
+      "verification": "Direct HTML; accepted name, family, range."
+    },
+    {
+      "title": "Literary evidence for taro in the ancient Mediterranean: A chronology of names and uses in a multilingual world",
+      "authors": "Ilaria Maria Grimaldi; Sureshkumar Muthukumaran; Giulia Tozzi; Antonino Nastasi; Nicole Boivin; Peter J. Matthews; Tinde van Andel",
+      "year": 2018,
+      "journal": "PLOS ONE 13(6):e0198333",
+      "doi": "10.1371/journal.pone.0198333",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0198333",
+      "verification": "Publisher original HTML, Dating an early semantic shift from sacred lotus to taro, refs 66–67; archaeological reports cited indirectly, not reexamined. Herodotus II.92 interpreted by authors."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "existing_relation": 6145,
+      "locator": "p.144 (PDF146), fig.93",
+      "verification": "P03 matrix; original facsimile not recollated; no duplicate relation."
+    },
+    {
+      "id": 2137,
+      "existing_relation": 1185,
+      "locator": "p.14, Botanical identification; p.28, note 89",
+      "verification": "Original article text via Academia HTML: internally discrepant chronology (Persian occupation p14 vs New Kingdom and Dynasty XVIII seeds p28 n89); cited de Vartavan and Asensi Amoros 1997 p180 catalog identified, text not verified. Existing source #2137 body has DOI10.1484/J.CDE.1.102018 but metadata blank; no metadata change without approval."
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Il loto sacro asiatico: <em>Nelumbo nucifera</em> e la cronologia egizia</h2><p>Grilli Caiola, Guarrera e Travaglini (2013, p. 144) distinguono il loto indiano dalle ninfee egizie. Kew POWO accetta <em>Nelumbo nucifera</em> Gaertn. (1788), non l'attribuzione L. riportata nella tabella del volume: è una specie rizomatosa acquatica delle Nelumbonaceae, distinta dalle Nymphaeaceae. Il suo areale nativo moderno, secondo Kew, non comprende Egitto o Palestina; tale dato non esclude introduzioni antiche. Pommerening, Marinova e Hendrickx (2010, p. 14) suggeriscono un'introduzione in Egitto non anteriore all'occupazione persiana, ma nello stesso articolo (p. 28, nota 89) richiamano una segnalazione di semi da Deir el-Medina attribuita alla XVIII dinastia, citando de Vartavan e Asensi Amorós (1997, p. 180). La segnalazione originaria e i reperti richiedono verifica; la cronologia dell'introduzione non può quindi essere stabilita in modo assoluto. Grimaldi et al. (2018) distinguono le descrizioni classiche delle ninfee da quelle del loto sacro, richiamano Erodoto (II, 92) e riferiscono reperti attribuiti a <em>Nelumbo</em> a Salamina di Cipro (fine IV secolo a.C.) e a Berenice in Egitto (I–II secolo d.C.). Questi riscontri, riportati dagli autori sulla base di studi precedenti, non identificano il motivo floreale dei capitelli del Tempio né dimostrano che le raffigurazioni egizie protodinastiche rappresentino <em>Nelumbo</em>. Il nome comune «loto» non è una diagnosi botanica.</p>",
+    "counts": {
+      "new_sources": 2,
+      "reuse": 2,
+      "new_structured_relations": 3,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Nelumbo nucifera",
+        "object": 2134,
+        "locator": "Taxon 605422-1; nome accettato e distribuzione"
+      },
+      {
+        "source": "Grimaldi et al. 2018",
+        "object": 2134,
+        "locator": "Dating an early semantic shift from sacred lotus to taro; refs. 66–67"
+      },
+      {
+        "source": 2137,
+        "object": 2134,
+        "locator": "p.14, Botanical identification; p.28, nota 89",
+        "claim_summary": "Contrasting chronological statements, indirect Dynasty XVIII seed report; date of introduction unresolved; distinct from existing generic relation 1185."
+      }
+    ]
+  },
+  "dedup": "Native source searches Nelumbo nucifera, Nelumbo, 605422-1, 0198333 and article title empty; #2137 existing reused; recheck prewrite.",
+  "progress": {
+    "applied": 19,
+    "pending": 3
+  },
+  "reserves": "All preceding maintained; Grilli p144 facsimile, protologue, Pommerening facsimile not visually collated (HTML original text consulted); de Vartavan/Asensi Amoros 1997 p180 and primary archaeological reports not checked, no specimen redetermination. No absolute date of introduction. UpdraftPlus history checked 02/12, physical files/checksum recomputation/restore not tested. No WP writes before approval.",
+  "next": "specific approval, prewrite, apply/readback; then Platanus occidentalis"
+}
