@@ -155,14 +155,14 @@
         ]
       },
       {
-        "key": "H1061",
+        "key": "H1063",
         "language": "hbo",
-        "script": "בִּכּוּר",
-        "transliteration": "bikkūr",
-        "variants": "בִּכּוּרִים; בִּכּוּרָה, forma attestata in Isaia 28:4; verificare delimitazione lessicografica H1063",
-        "title": "Bikkūr — בִּכּוּר (H1061): primizie e frutto precoce",
-        "gloss": "Primizie o frutto maturato precocemente; non nome esclusivo del fico.",
-        "body_html": "<h2>Primizie e maturazione precoce</h2><p>H1061 è usato nei repertori per primizie e frutti precoci. Isaia 28:4 presenta la forma כְּבִכּוּרָהּ nel paragone del frutto maturato prima dell’estate; il greco della Settanta esplicita il fico con πρόδρομος σύκου. In Naum 3:12 il contesto presenta esplicitamente alberi di fico. La voce non equivale al nome della specie Ficus carica né ai lemmi təʾēnāh o pag.</p><h2>Delimitazione filologica</h2><p>Le forme singolari, plurali e femminili richiedono distinzione fra le convenzioni dei lessici. Il riferimento a H1061 segue la codifica del testimone interlineare consultato; non assorbe automaticamente eventuali voci distinte nei repertori.</p>",
+        "script": "בִּכּוּרָה",
+        "transliteration": "bikkūrāh",
+        "variants": "כְּבִכּוּרָהּ (Is 28:4); כְּבִכּוּרָה (Os 9:10)",
+        "title": "Bikkūrāh — בִּכּוּרָה (H1063): il fico primaticcio",
+        "gloss": "Frutto precoce, fico primaticcio; distinto da bikkūr H1061.",
+        "body_html": "<h2>Il fico primaticcio</h2><p>Il sostantivo femminile בִּכּוּרָה designa il frutto precoce, in particolare il fico primaticcio. In Isaia 28:4 compare la forma כְּבִכּוּרָהּ, assegnata a H1063 nell’interlineare consultato e discussa sotto la voce femminile in Brown–Driver–Briggs. La Settanta esplicita il fico con πρόδρομος σύκου. Osea 9:10 e Michea 7:1 offrono ulteriori confronti.</p><h2>Distinzione lessicale</h2><p>Il femminile va distinto da בִּכּוּר (H1061), primizie, e da təʾēnāh e pag. Alcune concordanze includono Isaia 28:4 anche sotto H1061: l’identificazione segue la forma testuale e la distinzione lessicografica, non il solo numero. Ficus carica è il referente tradizionale plausibile, senza certezza di varietà.</p>",
         "candidate_quotes": [
           10260
         ],
@@ -174,7 +174,7 @@
           }
         ],
         "source_urls": [
-          "https://biblehub.com/hebrew/1061.htm",
+          "https://biblehub.com/hebrew/1063.htm",
           "https://biblehub.com/sepd/isaiah/28.htm"
         ],
         "compare_terms": [
@@ -192,7 +192,9 @@
         10225
       ],
       "five_candidate_urls_no_exact_match": true,
-      "semantic_and_title_dedup_pending": true
+      "semantic_and_title_dedup_pending": true,
+      "new_H1063_url_pending_exact_dedup": true,
+      "note": "Initial seven URL scan did not include newly verified H1063 URL; recheck all source candidates before application."
     },
     "additional_candidates": [
       {
@@ -663,7 +665,16 @@
         "form": "erithródanon",
         "decision": "contextual note or exclusion, no autonomous botanical entry"
       }
-    ]
+    ],
+    "H1061_separate_candidate": {
+      "key": "H1061",
+      "script": "בִּכּוּר",
+      "transliteration": "bikkūr",
+      "gloss": "Primizie/primi frutti, non esclusivamente fico.",
+      "source_url": "https://biblehub.com/hebrew/1061.htm",
+      "example": "Na 3:12 בִּכּוּרִים in fig context; verify existing passages and scope before separate approval",
+      "decision": "retain as separate documented candidate; no automatic creation/association to Is28:4"
+    }
   },
   "L03": {
     "purpose": "Passage–lemma associations and targeted identification updates after L02 approved and applied",
@@ -678,7 +689,7 @@
       },
       {
         "quote_id": 10260,
-        "term_key": "H1061"
+        "term_key": "H1063"
       }
     ],
     "candidate_reconciliations": [
@@ -701,16 +712,24 @@
           "status": "probabile"
         },
         "after": {
-          "term_key": "H1061",
+          "term_key": "H1063",
           "status": "probabile"
         },
-        "reason": "Context-specific early fruit; no change of botanical confidence."
+        "reason": "Direct interlinear codes H1063 and BDB feminine entry includes Isa 28:4; retain probable taxon."
       }
     ],
     "do_not_create_new_identification_for_G1636_until_existing_quote_relations_checked": true,
     "require_actual_wp_term_ids_and_live_preview_after_approval": true,
     "admin_panel_reconcile_approval_if_required": true,
-    "do_not_reopen_A6": true
+    "do_not_reopen_A6": true,
+    "targeted_quote_correction": {
+      "id": 10260,
+      "old": "Bikkūrāh (H1061)",
+      "new": "Bikkūrāh (H1063 nell’interlineare consultato; H1061 in alcune concordanze)",
+      "operation": "replace exact approved text after snapshot/version check; no other edits; preserve symbolism and probability",
+      "reason": "Direct Is 28:4 verification in A7, not reopening Table 11 audit",
+      "status": "proposal_only"
+    }
   },
   "constraints": {
     "wp_writes": 0,
@@ -720,5 +739,5 @@
     "A8": "not_started",
     "all_previous_reserves": "retained"
   },
-  "notes": "Priority L01 and three L02 entries are draft proposals. Additional candidate queue is NOT a ready-to-publish proposal; unresolved 28 remain reserves. No new bibliography quota, source candidates exact URL search only. New term IDs not invented. H1061/H1063 delimitation check before application. Scientific sources underlying older content not independently reread here; source relations copied only as candidates."
+  "notes": "Priority L01 and three L02 entries G4808/G1636/H1063 are draft proposals. H1061 is a separate documented candidate not automatically created or associated with Is28:4. Additional candidate queue is NOT ready to publish; unresolved 28 remain reserves. Exact H1063 URL dedup pending. Source relations copied only as candidates, older works not independently reread."
 }
