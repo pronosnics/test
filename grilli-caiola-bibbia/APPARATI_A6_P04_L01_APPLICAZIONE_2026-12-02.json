@@ -1,0 +1,657 @@
+{
+  "phase": "A6-P04-L01",
+  "date": "2026-12-02",
+  "status": "applied_verified_pending_closure_approval",
+  "approved_proposal": {
+    "commit": "e4577cf1eb9bf892a2696bdb2219157f7b8c1ed8",
+    "blob": "38fd2a994c24dcf686726f8a28550c5d786eed56"
+  },
+  "approval": "User explicitly approved 13 integrations, 12 sources and 24 relations; no further WP writes authorized for L02.",
+  "checks": {
+    "backup": true,
+    "snapshot": true,
+    "dedup": true,
+    "all_13_exact": true,
+    "all_12_sources": true,
+    "all_24_links": true,
+    "renderer25": true,
+    "all_checkpoints": true
+  },
+  "counts": {
+    "associations": 22,
+    "quotes_updated": 13,
+    "sources_created_published": 12,
+    "relations_created": 24,
+    "old_bibliographic_relations_preserved": 55,
+    "local_renderer": 25
+  },
+  "source_records": [
+    {
+      "id": 10169,
+      "key": "CEI_1Re_5",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-1-re-59-14/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10170,
+      "key": "CEI_Gdc_9",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-giudici-98-20/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10171,
+      "key": "CEI_Is_41",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-isaia-4117-20/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10172,
+      "key": "CEI_Is_55",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-isaia-5512-13/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10173,
+      "key": "CEI_Ct_6",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-cantico-dei-cantici-62-3/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10174,
+      "key": "CEI_Mt_2",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-matteo-211/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10175,
+      "key": "CEI_Ger_11",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-geremia-1116-17/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10176,
+      "key": "CEI_2Re_7",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-2-re-7116-18/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10177,
+      "key": "CEI_Ct_4",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-cantico-dei-cantici-48-16/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10178,
+      "key": "CEI_Gen_3",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-genesi-317-19/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10179,
+      "key": "LXX_SIR24",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-siracide-2414-15-olivo-e-aromi-della-sapienza/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10180,
+      "key": "IRENEO_III9",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/ireneo-di-lione-adversus-haereses-iii-9-2-i-doni-dei-magi/",
+      "published": true,
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    }
+  ],
+  "quotes": [
+    {
+      "id": 271,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/primo-re-4-33-cedro-isopo/",
+      "modified": "2026-12-02 10:53:12",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 270,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/giudici-9-15-rovo-cedri-libano/",
+      "modified": "2026-12-02 10:53:13",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 531,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/isaia-41-19-mirto/",
+      "modified": "2026-12-02 10:53:15",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 532,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/isaia-55-13-mirto/",
+      "modified": "2026-12-02 10:53:16",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 191,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/giudici-9-8-13-ulivo-fico-vite/",
+      "modified": "2026-12-02 10:53:18",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 1144,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/siracide-24-15-cannella-sapienza/",
+      "modified": "2026-12-02 10:53:19",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 1858,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/cantico-62-3-il-giardino-e-la-raccolta-dei-gigli/",
+      "modified": "2026-12-02 10:53:34",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 773,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/matteo-211-i-magi-offrono-oro-incenso-e-mirra/",
+      "modified": "2026-12-02 10:53:36",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 5994,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/geremia-1116-lolivo-verde-e-il-giudizio/",
+      "modified": "2026-12-02 10:53:37",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 2051,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/siracide-2414-le-piante-di-rosa-a-gerico-rosa-o-oleandro/",
+      "modified": "2026-12-02 10:53:39",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 6022,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/2-re-71-i-prezzi-dellorzo-dopo-lassedio/",
+      "modified": "2026-12-02 10:53:41",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 717,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/cantico-414-aloe-e-spezie-nel-giardino-poetico/",
+      "modified": "2026-12-02 10:53:42",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    },
+    {
+      "id": 929,
+      "url": "https://piantedellabibbia.altervista.org/citazioni/genesi-3-18-spine-cardi-identificazione-botanica/",
+      "modified": "2026-12-02 10:53:44",
+      "published": true,
+      "exact": true,
+      "prefix": true,
+      "append_once": true,
+      "meta_same": true,
+      "title_same": true
+    }
+  ],
+  "relations": [
+    {
+      "id": 271,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7335",
+          "10169",
+          "1Re5:9–14, spec. v13"
+        ],
+        [
+          "7336",
+          "7753",
+          "Esempio 8, 1Re5:13/4:33 LXX"
+        ]
+      ]
+    },
+    {
+      "id": 270,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7337",
+          "10170",
+          "Gdc9:8–20"
+        ],
+        [
+          "7338",
+          "775",
+          "Tab.11 p.188"
+        ]
+      ]
+    },
+    {
+      "id": 531,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7339",
+          "10171",
+          "Is41:17–20"
+        ],
+        [
+          "7340",
+          "7753",
+          "Esempio 4, Is41:19"
+        ]
+      ]
+    },
+    {
+      "id": 532,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7341",
+          "10172",
+          "Is55:12–13"
+        ]
+      ]
+    },
+    {
+      "id": 191,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7342",
+          "10170",
+          "Gdc9:8–20"
+        ],
+        [
+          "7343",
+          "775",
+          "Tab.11 pp.188–189"
+        ]
+      ]
+    },
+    {
+      "id": 1144,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7344",
+          "10179",
+          "Sir24:14–15, testo greco digitale, l.51"
+        ],
+        [
+          "7345",
+          "775",
+          "Tab.11 p.188"
+        ]
+      ]
+    },
+    {
+      "id": 1858,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7346",
+          "10173",
+          "Ct6:2–3"
+        ]
+      ]
+    },
+    {
+      "id": 773,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7347",
+          "10174",
+          "Mt2:11 e nota"
+        ],
+        [
+          "7348",
+          "10180",
+          "III, 9, 2; traduzione inglese, edizione 1885; l.19 e l.29"
+        ],
+        [
+          "7349",
+          "775",
+          "Tab.11 p.188"
+        ]
+      ]
+    },
+    {
+      "id": 5994,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7350",
+          "10175",
+          "Ger11:16–17"
+        ],
+        [
+          "7351",
+          "775",
+          "Tab.11 p.188"
+        ]
+      ]
+    },
+    {
+      "id": 2051,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7352",
+          "10179",
+          "Sir24:14–15, testo greco digitale, l.51"
+        ],
+        [
+          "7353",
+          "775",
+          "Tab.11 p.188"
+        ]
+      ]
+    },
+    {
+      "id": 6022,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7354",
+          "10176",
+          "2Re7:1,16–18"
+        ]
+      ]
+    },
+    {
+      "id": 717,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7355",
+          "10177",
+          "Ct4:8–16, spec. 13–14 e nota"
+        ],
+        [
+          "7356",
+          "775",
+          "Tab.11 p.189"
+        ]
+      ]
+    },
+    {
+      "id": 929,
+      "complete": true,
+      "old_preserved": true,
+      "exact_delta": true,
+      "added": [
+        [
+          "7357",
+          "10178",
+          "Gen3:17–19"
+        ],
+        [
+          "7358",
+          "775",
+          "Tab.11 nota p.189"
+        ]
+      ]
+    }
+  ],
+  "backup": {
+    "status": "recent_success_database_reported",
+    "updraft_runtime_detected": true,
+    "backup_started_utc": "2026-12-02T08:56:19+00:00",
+    "backup_started_site": "2026-12-02T09:56:19+01:00",
+    "age_seconds": 6886,
+    "max_age_hours": 24,
+    "last_success_flag": true,
+    "history_record_present": true,
+    "job_identity_matches": true,
+    "manifest_consistent": true,
+    "history_component_counts": {
+      "db": 1,
+      "plugins": 1,
+      "themes": 1,
+      "uploads": 1,
+      "others": 1,
+      "wpcore": 0
+    },
+    "last_component_counts": {
+      "db": 1,
+      "plugins": 1,
+      "themes": 1,
+      "uploads": 1,
+      "others": 1,
+      "wpcore": 0
+    },
+    "all_standard_components_reported": true,
+    "recorded_messages_count": 0,
+    "physical_files_verified": false,
+    "restore_tested": false,
+    "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+  },
+  "dedup": {
+    "scanned": 2522,
+    "pages": 6,
+    "complete": true,
+    "matches": []
+  },
+  "checkpoints": [
+    {
+      "file": "APPARATI_A6_P04_L01_PREFLIGHT_2026-12-02.json",
+      "blob": "e672c77060b7cc756066367104275e934b8d99e1"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_PREFLIGHT_SNAPSHOT_2026-12-02.json",
+      "blob": "0aedfef4b9ac873e7aba46592222dee3ea162be7"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_PREFLIGHT_RELAZIONI_2026-12-02.json",
+      "blob": "fd90d66a08e9d9e111f1549dee47d719dfd5e42a"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_FONTI_BOZZE_A_2026-12-02.json",
+      "blob": "7d31efa7ef6e6959b0933369290052ea9843ae90"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_FONTI_BOZZE_B_2026-12-02.json",
+      "blob": "2dd232c1fb5cda13ff374aa2c3464e4d9ba51c76"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_FONTI_PUBBLICATE_A_2026-12-02.json",
+      "blob": "fd02332628b32f92c7e04655038dfef3f809c252"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_FONTI_PUBBLICATE_B_2026-12-02.json",
+      "blob": "edd02802620ae1f0fc43cbeeee4f2eb1a66b1726"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_UPDATE_A_2026-12-02.json",
+      "blob": "5e1c783d0ca96e3234d3e308c73d0797adaa2c56"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_UPDATE_B_2026-12-02.json",
+      "blob": "b44eae2bd73222d0c71cea01bc7729fa82aa2338"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_LINK_A_2026-12-02.json",
+      "blob": "d44dc81f45b0b3c58dfaeb441758aa916d23d74c"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_LINK_B_2026-12-02.json",
+      "blob": "78fe67ec0012231d0bf4189f1bd3bf5953a3dd49"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_RILETTURA_SCHEDE_2026-12-02.json",
+      "blob": "e92b706505ce19598df2c06d96deb55d93731620"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_RILETTURA_FONTI_2026-12-02.json",
+      "blob": "08967c7d29a84ceaa507309231cbff2b00ec2ef9"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_RILETTURA_RELAZIONI_2026-12-02.json",
+      "blob": "e5fda9f5531be48ad1e7d60036a6545b3f95b4f9"
+    },
+    {
+      "file": "APPARATI_A6_P04_L01_RENDERER_2026-12-02.json",
+      "blob": "850c93f292f03d2de95cad674d1ad0bba68fe229"
+    }
+  ],
+  "verification_direct_this_turn": {
+    "CEI": "11 chapter pages opened and targeted passages located, incl. 1Re5:13, Gdc9:8–15, Is41:19–20, Is55:13, Ct6:2–3, Mt2:11, Ger11:16–17, 2Re7:1,16–18, Ct4:14, Gen3:17–19, Sir24:14–15",
+    "greek": "septuagint.bible Sir24:14–17 directly read, l51",
+    "irenaeus": "New Advent III.9.2, l19, edition l29",
+    "naude": "HTS 2018 examples 4 and 8 directly located, ll226–235 and 250–252"
+  },
+  "reserves": [
+    "All prior reserves retained, including facsimile and pdb_symbolism renderer/write. No new links to taxa or lemmas; galbanum #1758/#1756 already linked; #531 oil-tree and #532 conifer caution; #2051 olivo no automatic identification. No changes to meta or template.",
+    "Direct CEI chapter verse text checked in this turn, Ger11:16–17 resolved direct; Greek witness institutional digital text, not critical edition; Irenaeus translation, not Greek critical edition. 2023 chapter abstract only. No claims of independent full source collation in prior P03; current targeted rechecks documented.",
+    "Exact source search 2522 all statuses, six pages; separate live source inventory title scan; no semantic exhaustive dedup. Candidate exact titles to recheck before applying; backup not yet checked because no mutation authorized.",
+    "Contextual related IDs are references for editor, not authorized changes; the exact text of proposed paragraphs is stored. CEI chapter source for #2051 cited in prose, no duplicate source record. No WP writes, WPVibe calls or images.",
+    "Backup metadata only, no physical verification/restore. Local renderer main only, no public HTTP, CSS, JS, head SEO or external links verification.",
+    "This turn actually retrieved primary and scholarly pages directly; earlier P03/P04 proposal source-access claims not retrospectively verified solely by earlier GitHub record.",
+    "Historical duplicate relations not deleted; no new taxon or lemma or identification. All prior reservations retained."
+  ],
+  "operations": {
+    "wp_writes": "12 create draft + 12 publish + 13 updates + 24 links; only approved scope",
+    "wpvibe_calls": 0,
+    "images": 0,
+    "a1_a5": "closed",
+    "a7_a8": "not_started",
+    "bib_r05": "retained"
+  }
+}
