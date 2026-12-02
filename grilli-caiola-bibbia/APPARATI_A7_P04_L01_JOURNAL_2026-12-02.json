@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L01",
   "date": "2026-12-02",
-  "status": "applied_verified_pending_report_approval",
+  "status": "approved_complete_with_reserves",
   "P03_approval": {
     "file": "APPARATI_A7_P03_JOURNAL_2026-12-02.json",
     "commit": "a9850fc24eabfbcbe2cabbd38474ff1586a21bd4",
@@ -197,5 +197,10 @@
     "A1_A6": "closed",
     "A8": "not_started"
   },
-  "next": "Approval of L01 report and L02-G01 three new lemmas, five sources and nine bibliographic links before applying."
+  "next": "G01 applied and verified; G02 proposal pending approval.",
+  "formal_approval": {
+    "date": "2026-12-02",
+    "statement": "User explicitly approved L01 final report and G01 proposal.",
+    "previous_blob": "3df1d8d73780aa981bcba1c6c87fb1d67efea4cd"
+  }
 }
