@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G08",
   "date": "2026-12-02",
-  "status": "scientific_proposal_final_pending_approval",
+  "status": "applied_verified_local_report_pending_approval",
   "user_instruction": "Verbale G07 approvato; G08 soltanto verifica e proposta definitiva, nessuna pubblicazione prima dell'approvazione.",
   "proposal": {
     "path": "APPARATI_A7_P04_L02_G08_PROPOSTA_2026-12-02.json",
@@ -88,7 +88,8 @@
     "All previous A1–A6, BIB-R05, A7 and G01–G07 reservations retained.",
     "LSJ κάρυον page not accessible; direct morphological lemma page supports gloss and form. LSJ τέρμινθος autonomous page not accessible, two pertinent indexed excerpts only. LSJ θυμίαμα read directly.",
     "No physical backup verification or restore; no public HTTP renderer test in proposal phase; no exhaustive semantic duplicate guarantee or complete critical apparatus.",
-    "The potential extra θυμίαμα–Gen 43:11 source link is excluded from approved ten-link scope until separately authorized."
+    "The potential extra θυμίαμα–Gen 43:11 source link is excluded from approved ten-link scope until separately authorized.",
+    "All three Scaife direct pages unavailable at current recheck; indexed and corroborating lexical evidence confirmed. Local renderer only. Gen 12:6 and eleventh link excluded."
   ],
   "constraints": {
     "wordpress_writes": 0,
@@ -98,5 +99,42 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Approvazione esplicita proposta G08; ripetere verifiche backup, schema, versioni e duplicati prima di creare bozze. Gen 12:6 separato."
+  "next": "Complete G09 verification and definitive proposal; no WordPress writes until approval.",
+  "formal_approval": "User approved G08 final proposal; explicitly resumed interrupted application.",
+  "application": {
+    "commit": "99127ee23daa218b7a26cfd8cb7641de28042de3",
+    "blob": "e5b38f30ad78532c25e2305ea2ea9f00e5d2d37e",
+    "verified": true,
+    "ids": [
+      10423,
+      10424,
+      10425,
+      10426,
+      10427,
+      10428,
+      10429,
+      10430,
+      10431
+    ],
+    "relations": [
+      7476,
+      7477,
+      7478,
+      7479,
+      7480,
+      7481,
+      7482,
+      7483,
+      7484,
+      7485
+    ],
+    "renderer": "local 9/9; HTTP not verified",
+    "source775_unchanged": true
+  },
+  "next_proposal": {
+    "path": "APPARATI_A7_P04_L02_G09_PROPOSTA_2026-12-02.json",
+    "commit": "be4b495d6a74acb66cba15ba4b34f0a633c679dd",
+    "blob": "1de43bcd1d746e1c9585cd23947d07c3e144dceb",
+    "verified": true
+  }
 }
