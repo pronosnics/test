@@ -1,0 +1,249 @@
+{
+  "phase": "A7-P04-L02-G05",
+  "date": "2026-12-02",
+  "status": "applied_verified_pending_report_approval",
+  "G04_approval": {
+    "file": "APPARATI_A7_P04_L02_G04_JOURNAL_2026-12-02.json",
+    "commit": "e7241f6c7082432e7fba131b007683207816b944",
+    "blob": "e9a35f0b6b4f84d93c886da01c68a712a0ee5e64"
+  },
+  "application": {
+    "file": "APPARATI_A7_P04_L02_G05_APPLICAZIONE_2026-12-02.json",
+    "commit": "71370e8121f6376f5842a260b432fdd0d819f86e",
+    "blob": "6b94d57dae28abe77ac8017e58fd47cc37acd1c9"
+  },
+  "records": [
+    {
+      "key": "greco-matteo-12-20-linon",
+      "id": 10371,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/greco-matteo-12-20-linon/",
+      "modified_gmt": "2026-12-02 14:52:59"
+    },
+    {
+      "key": "thayer-g3043-linon",
+      "id": 10372,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/thayer-g3043-linon/",
+      "modified_gmt": "2026-12-02 14:53:00"
+    },
+    {
+      "key": "settanta-swete-genesi-30-mandragora",
+      "id": 10373,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-genesi-30-mandragora/",
+      "modified_gmt": "2026-12-02 14:53:02"
+    },
+    {
+      "key": "lsj-mandragoras",
+      "id": 10374,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-mandragoras/",
+      "modified_gmt": "2026-12-02 14:53:04"
+    },
+    {
+      "key": "lsj-melanthion",
+      "id": 10375,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-melanthion/",
+      "modified_gmt": "2026-12-02 14:53:06"
+    },
+    {
+      "key": "linon-g3043",
+      "id": 10376,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/linon-g3043/",
+      "modified_gmt": "2026-12-02 14:53:07"
+    },
+    {
+      "key": "mandragoras",
+      "id": 10377,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/mandragoras/",
+      "modified_gmt": "2026-12-02 14:53:10"
+    },
+    {
+      "key": "melanthion",
+      "id": 10378,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/melanthion/",
+      "modified_gmt": "2026-12-02 14:53:12"
+    }
+  ],
+  "relations": [
+    {
+      "id": "7448",
+      "source_id": "10371",
+      "object_type": "pdb_term",
+      "object_id": "10376",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Mt 12:20, λίνον τυφόμενον; Nestle 1904 / Scrivener 1894",
+      "claim_summary": "Attestazione testuale del prodotto vegetale",
+      "checked_at": "2026-12-02 15:53:48"
+    },
+    {
+      "id": "7449",
+      "source_id": "10372",
+      "object_type": "pdb_term",
+      "object_id": "10376",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Thayer, voce G3043 λίνον",
+      "claim_summary": "Sensi lessicografici e riserva sulle varianti",
+      "checked_at": "2026-12-02 15:53:50"
+    },
+    {
+      "id": "7450",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10376",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.191, Linum usitatissimum",
+      "claim_summary": "Denominazione storica comparativa",
+      "checked_at": "2026-12-02 15:53:52"
+    },
+    {
+      "id": "7451",
+      "source_id": "10373",
+      "object_type": "pdb_term",
+      "object_id": "10377",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Gen 30:14–16, forme di μανδραγόρας",
+      "claim_summary": "Attestazione testuale delle forme",
+      "checked_at": "2026-12-02 15:53:54"
+    },
+    {
+      "id": "7452",
+      "source_id": "10374",
+      "object_type": "pdb_term",
+      "object_id": "10377",
+      "page_start": "",
+      "page_end": "",
+      "locator": "LSJ, s.v. μανδραγόρας",
+      "claim_summary": "Significati storici, non determinazione botanica moderna",
+      "checked_at": "2026-12-02 15:53:56"
+    },
+    {
+      "id": "7453",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10377",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.191, Mandragora autumnalis",
+      "claim_summary": "Denominazioni storiche, raggruppate senza duplicare il lemma",
+      "checked_at": "2026-12-02 15:53:58"
+    },
+    {
+      "id": "7454",
+      "source_id": "10307",
+      "object_type": "pdb_term",
+      "object_id": "10378",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Is 28:25,27, μελάνθιον; stesso capitolo della fonte Swete",
+      "claim_summary": "Attestazione testuale nel capitolo già catalogato",
+      "checked_at": "2026-12-02 15:54:00"
+    },
+    {
+      "id": "7455",
+      "source_id": "10375",
+      "object_type": "pdb_term",
+      "object_id": "10378",
+      "page_start": "",
+      "page_end": "",
+      "locator": "LSJ, s.v. μελάνθιον; Is 28:27",
+      "claim_summary": "Significato lessicografico e distinzione dal cumino",
+      "checked_at": "2026-12-02 15:54:02"
+    },
+    {
+      "id": "7456",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10378",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.192, Nigella sativa",
+      "claim_summary": "Denominazione storica comparativa",
+      "checked_at": "2026-12-02 15:54:03"
+    }
+  ],
+  "checks": {
+    "preflight": true,
+    "bozze": true,
+    "publication": true,
+    "readback": true,
+    "links": true,
+    "renderer": true
+  },
+  "counts": {
+    "new_terms": 3,
+    "new_sources": 5,
+    "reused_sources": 2,
+    "bibliographic_links": 9,
+    "renderer": 8,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0
+  },
+  "backup": {
+    "success": true,
+    "data": {
+      "status": "recent_success_database_reported",
+      "updraft_runtime_detected": true,
+      "backup_started_utc": "2026-12-02T08:56:19+00:00",
+      "backup_started_site": "2026-12-02T09:56:19+01:00",
+      "age_seconds": 21171,
+      "max_age_hours": 24,
+      "last_success_flag": true,
+      "history_record_present": true,
+      "job_identity_matches": true,
+      "manifest_consistent": true,
+      "history_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "last_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "all_standard_components_reported": true,
+      "recorded_messages_count": 0,
+      "physical_files_verified": false,
+      "restore_tested": false,
+      "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+    }
+  },
+  "next_proposal": {
+    "file": "APPARATI_A7_P04_L02_G06_PROPOSTA_2026-12-02.json",
+    "commit": "3b217631fd6b4cc3aebb9e15ddc27239ea714249",
+    "blob": "3d5dba0da308a27396bb70954255b2aac3cd4ba1",
+    "counts": {
+      "new_terms": 3,
+      "new_sources": 6,
+      "reused_sources": 2,
+      "bibliographic_links": 10,
+      "passage_terms": 0,
+      "identification_changes": 0,
+      "quote_changes": 0
+    },
+    "status": "proposal_only_pending_approval"
+  },
+  "reserves": [
+    "All prior A1–A6, BIB-R05, A7 and L01/G01–G04 reservations retained. Backup metadata only, not physical file verification or restore. Renderer local only, no anonymous HTTP or head/CSS/JS/remote links.",
+    "Exact URL/title and term search plus targeted related-source review #5724/#5714/#2072: no new duplicate identified. #5724 has incomplete bibliographic fields and attributes a different edition; exact edition equivalence not certified. Reused #10307 chapter URL, title/body focused on verse 4, not changed.",
+    "G3043 summary heading λίνων differs from Thayer and attested λίνον. Ap15:6 textual variants not critically collated; Es9:31 cited through Thayer. LSJ Atropa secondary sense supported by indexed excerpt; full subentry could not be reopened, reserve explicit. No new passage associations or identification/quote changes; H1061 and #748/#749 remain pending.",
+    "G06: exact URL preflight 2587 sources, 225 lemmas, one existing exact source #10353 reused and zero exact new-source or term candidates. Complete title/equivalence checks before writing. Source #10353 title/body focused on Gb30:4 but URL contains entire chapter; link v7 without modifying existing source. Distinguish μῆλον B from animal homograph A; retain kolucunti unresolved. Direct Swete Giona text resolves false negative of initial string search. G5434 independently verified in Acts28:3; generic material, not Urtica. No new passage/identification associations."
+  ],
+  "constraints": {
+    "wpvibe_calls": 0,
+    "images": 0,
+    "deletions": 0,
+    "A1_A6": "closed",
+    "A8": "not_started"
+  },
+  "next": "Approve G05 report and G06 proposal separately; apply only 3 terms, 6 sources, 10 bibliography links after preflight."
+}
