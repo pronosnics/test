@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G12",
   "date": "2026-12-02",
-  "status": "applied_verified_pending_formal_report_approval",
+  "status": "applied_verified_report_approved",
   "proposal": {
     "path": "APPARATI_A7_P04_L02_G12_PROPOSTA_2026-12-02.json",
     "commit": "8447c6738aafc78046941081a90ebe89a5d53c18",
@@ -65,7 +65,7 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "G13 preliminary dossier: carmel H3759, shemen H8081, okel H400 subject to inventory and register; no publication until approval. Myrtos unresolved.",
+  "next": "G13 applied and verified; subsequent reconciliation of remaining Table 12 forms.",
   "approval": {
     "G11_report": "approved",
     "G12_proposal": "approved",
@@ -139,5 +139,10 @@
     "h1_unique": 10,
     "warnings": 0,
     "public_http_verified": false
+  },
+  "formal_approval": {
+    "status": "approved",
+    "date": "2026-12-02",
+    "scope": "Verbale conclusivo G12 integralmente approvato"
   }
 }
