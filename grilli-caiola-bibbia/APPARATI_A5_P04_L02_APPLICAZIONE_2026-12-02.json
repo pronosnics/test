@@ -206,6 +206,83 @@
       "quote_id": 10109,
       "term_id": 10105,
       "id": 498
+    },
+    {
+      "kind": "identifications",
+      "quote_id": 10106,
+      "term_id": 10100,
+      "plant_id": 143,
+      "status": "probabile",
+      "explanation": "Prodotto della vite coltivata, nessuna cultivar determinabile.",
+      "source_id": 10086,
+      "source_locator": "Deuteronomio 7:13",
+      "id": 735
+    },
+    {
+      "kind": "identifications",
+      "quote_id": 10106,
+      "term_id": 10101,
+      "plant_id": 129,
+      "status": "probabile",
+      "explanation": "Olio fresco in contesto agricolo levantino, origine olivicola plausibile.",
+      "source_id": 10086,
+      "source_locator": "Deuteronomio 7:13",
+      "id": 736
+    },
+    {
+      "kind": "identifications",
+      "quote_id": 10107,
+      "term_id": 10102,
+      "plant_id": 143,
+      "status": "probabile",
+      "explanation": "Vino verosimilmente d'uva; prodotto, non pianta nominata.",
+      "source_id": 10087,
+      "source_locator": "Numeri 6:3",
+      "id": 737
+    },
+    {
+      "kind": "identifications",
+      "quote_id": 10107,
+      "term_id": 10104,
+      "plant_id": 143,
+      "status": "probabile",
+      "explanation": "Liquido espressamente riferito all'uva, prodotto della vite coltivata senza diagnosi di cultivar.",
+      "source_id": 10087,
+      "source_locator": "Numeri 6:3",
+      "id": 738
+    },
+    {
+      "kind": "identifications",
+      "quote_id": 10107,
+      "term_id": 6395,
+      "plant_id": 143,
+      "status": "consolidata",
+      "explanation": "Uva fresca e secca in contesto alimentare, frutto della vite coltivata; non cultivar.",
+      "source_id": 10087,
+      "source_locator": "Numeri 6:3",
+      "id": 739
+    },
+    {
+      "kind": "identifications",
+      "quote_id": 10108,
+      "term_id": 10102,
+      "plant_id": 143,
+      "status": "probabile",
+      "explanation": "Vino, ordinariamente da vite coltivata; materia prima e cultivar non diagnosticate dal passo.",
+      "source_id": 10088,
+      "source_locator": "Deuteronomio 14:26",
+      "id": 740
+    },
+    {
+      "kind": "identifications",
+      "quote_id": 10109,
+      "term_id": 6455,
+      "plant_id": 143,
+      "status": "probabile",
+      "explanation": "Vino come prodotto tipicamente viticolo; non identifica cultivar o gradazione.",
+      "source_id": 10089,
+      "source_locator": "Luca 1:15",
+      "id": 741
     }
   ],
   "published": [],
@@ -1295,5 +1372,399 @@
         "truncated_fields": []
       }
     ]
-  }
+  },
+  "bibliography_plan": [
+    {
+      "source_id": 10082,
+      "object_type": "pdb_quote",
+      "object_id": 10106,
+      "locator": "7:13",
+      "claim_summary": "Riferimento alla CEI 2008; parafrasi originale."
+    },
+    {
+      "source_id": 10086,
+      "object_type": "pdb_quote",
+      "object_id": 10106,
+      "locator": "7:13; WLC parallel https://www.openbible.com/text/deuteronomy/7-13.htm",
+      "claim_summary": "Testo originale e morfologia del passo."
+    },
+    {
+      "source_id": 10090,
+      "object_type": "pdb_quote",
+      "object_id": 10106,
+      "locator": "s.v. דָּגָן",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 10091,
+      "object_type": "pdb_quote",
+      "object_id": 10106,
+      "locator": "s.v. תִּירוֹשׁ",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 10092,
+      "object_type": "pdb_quote",
+      "object_id": 10106,
+      "locator": "s.v. יִצְהָר",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 775,
+      "object_type": "pdb_quote",
+      "object_id": 10106,
+      "locator": "Tabella 9, p.186; confronto aggregato per libro",
+      "claim_summary": "Confronto aggregato, non prova del singolo versetto."
+    },
+    {
+      "source_id": 135,
+      "object_type": "pdb_quote",
+      "object_id": 10106,
+      "locator": "Vitis pp.240–244; Olea pp.157–159",
+      "claim_summary": "Contesto storico-botanico o lessicale; non identificazione esclusiva."
+    },
+    {
+      "source_id": 136,
+      "object_type": "pdb_quote",
+      "object_id": 10106,
+      "locator": "Grape pp.496–501; Olive pp.306–309",
+      "claim_summary": "Contesto storico-botanico o lessicale; non identificazione esclusiva."
+    },
+    {
+      "source_id": 10083,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "6:3–4",
+      "claim_summary": "Riscontro indicizzato ufficiale CEI 2008; apertura diretta non riuscita; parafrasi originale."
+    },
+    {
+      "source_id": 10087,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "6:3",
+      "claim_summary": "Testo originale e morfologia del passo."
+    },
+    {
+      "source_id": 10093,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "s.v. יַיִן",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 10094,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "s.v. שֵׁכָר",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 10095,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "s.v. [מִשְׁרָה]; construct מִשְׁרַת עֲנָבִים",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 10097,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "s.v. עֵנָב; Nm6:3",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 10098,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "6:3; compare https://www.septuagint.bible/-/arithmoi-kephalaio-6",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 775,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "Tabella 9, p.186; confronto aggregato per libro",
+      "claim_summary": "Confronto aggregato, non prova del singolo versetto."
+    },
+    {
+      "source_id": 135,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "Vitis pp.240–244; Olea pp.157–159",
+      "claim_summary": "Contesto storico-botanico o lessicale; non identificazione esclusiva."
+    },
+    {
+      "source_id": 136,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "Grape pp.496–501; Olive pp.306–309",
+      "claim_summary": "Contesto storico-botanico o lessicale; non identificazione esclusiva."
+    },
+    {
+      "source_id": 4468,
+      "object_type": "pdb_quote",
+      "object_id": 10107,
+      "locator": "H2558, aceto; confronto lessicale",
+      "claim_summary": "Contesto storico-botanico o lessicale; non identificazione esclusiva."
+    },
+    {
+      "source_id": 10084,
+      "object_type": "pdb_quote",
+      "object_id": 10108,
+      "locator": "14:26; context 14:22–29",
+      "claim_summary": "Riferimento alla CEI 2008; parafrasi originale."
+    },
+    {
+      "source_id": 10088,
+      "object_type": "pdb_quote",
+      "object_id": 10108,
+      "locator": "14:26",
+      "claim_summary": "Testo originale e morfologia del passo."
+    },
+    {
+      "source_id": 10093,
+      "object_type": "pdb_quote",
+      "object_id": 10108,
+      "locator": "s.v. יַיִן",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 10094,
+      "object_type": "pdb_quote",
+      "object_id": 10108,
+      "locator": "s.v. שֵׁכָר",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 775,
+      "object_type": "pdb_quote",
+      "object_id": 10108,
+      "locator": "Tabella 9, p.186; confronto aggregato per libro",
+      "claim_summary": "Confronto aggregato, non prova del singolo versetto."
+    },
+    {
+      "source_id": 135,
+      "object_type": "pdb_quote",
+      "object_id": 10108,
+      "locator": "Vitis pp.240–244; Olea pp.157–159",
+      "claim_summary": "Contesto storico-botanico o lessicale; non identificazione esclusiva."
+    },
+    {
+      "source_id": 136,
+      "object_type": "pdb_quote",
+      "object_id": 10108,
+      "locator": "Grape pp.496–501; Olive pp.306–309",
+      "claim_summary": "Contesto storico-botanico o lessicale; non identificazione esclusiva."
+    },
+    {
+      "source_id": 10085,
+      "object_type": "pdb_quote",
+      "object_id": 10109,
+      "locator": "1:15",
+      "claim_summary": "Riferimento alla CEI 2008; parafrasi originale."
+    },
+    {
+      "source_id": 10089,
+      "object_type": "pdb_quote",
+      "object_id": 10109,
+      "locator": "1:15",
+      "claim_summary": "Testo originale e morfologia del passo."
+    },
+    {
+      "source_id": 10096,
+      "object_type": "pdb_quote",
+      "object_id": 10109,
+      "locator": "s.v. σίκερα",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 10098,
+      "object_type": "pdb_quote",
+      "object_id": 10109,
+      "locator": "6:3; compare https://www.septuagint.bible/-/arithmoi-kephalaio-6",
+      "claim_summary": "Confronto lessicale o testuale."
+    },
+    {
+      "source_id": 775,
+      "object_type": "pdb_quote",
+      "object_id": 10109,
+      "locator": "Tabella 10, p.187; confronto aggregato per libro",
+      "claim_summary": "Confronto aggregato, non prova del singolo versetto."
+    },
+    {
+      "source_id": 136,
+      "object_type": "pdb_quote",
+      "object_id": 10109,
+      "locator": "Grape pp.496–501; Olive pp.306–309",
+      "claim_summary": "Contesto storico-botanico o lessicale; non identificazione esclusiva."
+    },
+    {
+      "source_id": 10086,
+      "object_type": "pdb_term",
+      "object_id": 10099,
+      "locator": "7:13; WLC parallel https://www.openbible.com/text/deuteronomy/7-13.htm",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10090,
+      "object_type": "pdb_term",
+      "object_id": 10099,
+      "locator": "s.v. דָּגָן",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10086,
+      "object_type": "pdb_term",
+      "object_id": 10100,
+      "locator": "7:13; WLC parallel https://www.openbible.com/text/deuteronomy/7-13.htm",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10091,
+      "object_type": "pdb_term",
+      "object_id": 10100,
+      "locator": "s.v. תִּירוֹשׁ",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10086,
+      "object_type": "pdb_term",
+      "object_id": 10101,
+      "locator": "7:13; WLC parallel https://www.openbible.com/text/deuteronomy/7-13.htm",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10092,
+      "object_type": "pdb_term",
+      "object_id": 10101,
+      "locator": "s.v. יִצְהָר",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10087,
+      "object_type": "pdb_term",
+      "object_id": 10102,
+      "locator": "6:3",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10088,
+      "object_type": "pdb_term",
+      "object_id": 10102,
+      "locator": "14:26",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10093,
+      "object_type": "pdb_term",
+      "object_id": 10102,
+      "locator": "s.v. יַיִן",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10087,
+      "object_type": "pdb_term",
+      "object_id": 10103,
+      "locator": "6:3",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10088,
+      "object_type": "pdb_term",
+      "object_id": 10103,
+      "locator": "14:26",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10094,
+      "object_type": "pdb_term",
+      "object_id": 10103,
+      "locator": "s.v. שֵׁכָר",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10098,
+      "object_type": "pdb_term",
+      "object_id": 10103,
+      "locator": "6:3; compare https://www.septuagint.bible/-/arithmoi-kephalaio-6",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10087,
+      "object_type": "pdb_term",
+      "object_id": 10104,
+      "locator": "6:3",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10095,
+      "object_type": "pdb_term",
+      "object_id": 10104,
+      "locator": "s.v. [מִשְׁרָה]; construct מִשְׁרַת עֲנָבִים",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10089,
+      "object_type": "pdb_term",
+      "object_id": 10105,
+      "locator": "1:15",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10096,
+      "object_type": "pdb_term",
+      "object_id": 10105,
+      "locator": "s.v. σίκερα",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10098,
+      "object_type": "pdb_term",
+      "object_id": 10105,
+      "locator": "6:3; compare https://www.septuagint.bible/-/arithmoi-kephalaio-6",
+      "claim_summary": "Attestazione testuale o definizione lessicale; non diagnosi tassonomica."
+    },
+    {
+      "source_id": 10087,
+      "object_type": "pdb_term",
+      "object_id": 5471,
+      "locator": "6:3",
+      "claim_summary": "Integrazione contestuale del lemma; distinguere prodotti e lingue."
+    },
+    {
+      "source_id": 10087,
+      "object_type": "pdb_term",
+      "object_id": 6395,
+      "locator": "6:3",
+      "claim_summary": "Integrazione contestuale del lemma; distinguere prodotti e lingue."
+    },
+    {
+      "source_id": 10097,
+      "object_type": "pdb_term",
+      "object_id": 6395,
+      "locator": "s.v. עֵנָב; Nm6:3",
+      "claim_summary": "Integrazione contestuale del lemma; distinguere prodotti e lingue."
+    },
+    {
+      "source_id": 10089,
+      "object_type": "pdb_term",
+      "object_id": 6455,
+      "locator": "1:15",
+      "claim_summary": "Integrazione contestuale del lemma; distinguere prodotti e lingue."
+    },
+    {
+      "source_id": 10096,
+      "object_type": "pdb_term",
+      "object_id": 6455,
+      "locator": "s.v. σίκερα",
+      "claim_summary": "Integrazione contestuale del lemma; distinguere prodotti e lingue."
+    },
+    {
+      "source_id": 10098,
+      "object_type": "pdb_term",
+      "object_id": 6455,
+      "locator": "6:3; compare https://www.septuagint.bible/-/arithmoi-kephalaio-6",
+      "claim_summary": "Integrazione contestuale del lemma; distinguere prodotti e lingue."
+    }
+  ]
 }
