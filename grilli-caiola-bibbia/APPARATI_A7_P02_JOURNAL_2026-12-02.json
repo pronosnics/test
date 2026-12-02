@@ -1,7 +1,7 @@
 {
   "phase": "A7-P02",
   "date": "2026-12-02",
-  "status": "concordance_complete_with_reserves_pending_approval",
+  "status": "approved_complete_with_reserves",
   "approval": "A7-P01 approved in full. Read-only A7-P02 authorized.",
   "matrix": {
     "file": "APPARATI_A7_P02_MATRICE_CONCORDANZA_TABELLA12_2026-12-02.json",
@@ -280,5 +280,10 @@
     "source_citations_inventory": "not performed; A8 full bibliographic cross-relations audit; targeted P03 only",
     "repeat_A6_audit": false
   },
-  "next": "A7-P03 targeted scientific review before proposals; no WordPress writes."
+  "next": "A7-P03 review and draft P04 proposals; see P03 journal and register.",
+  "formal_approval": {
+    "date": "2026-12-02",
+    "statement": "User explicitly approved A7-P02 report and concordance matrix; authorized A7-P03 read-only review and proposals, no WordPress modifications.",
+    "previous_blob": "69b472b8cc33f014df9d80263ff40b76470b3ad3"
+  }
 }
