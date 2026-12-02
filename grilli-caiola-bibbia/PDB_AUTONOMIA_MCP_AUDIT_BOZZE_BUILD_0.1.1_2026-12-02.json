@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-02",
+  "task": "DRAFT-AUDIT-01",
+  "status": "candidate_built_fixture_verified_not_integration_certified",
+  "approval": "Design and development approved; installation and publication not authorized.",
+  "originals": {
+    "core": {
+      "name": "pdb-atlante-0.2.15-catalogo(1).zip",
+      "bytes": 3812164,
+      "sha256": "1a35a157f9abcb0c1b744b4e3f2c9b1fede4ba8b32604c020e0e50713f3445b5",
+      "verified": true
+    },
+    "autonomy": {
+      "name": "pdb-atlante-autonomia-0.1.0(1).zip",
+      "bytes": 7559,
+      "sha256": "cdcb341841abb41a96c3e6ff157fef0998ae9356a60f0d8a576e5445184e8e67",
+      "verified": true
+    }
+  },
+  "architecture": {
+    "core": "0.2.15 unchanged",
+    "extension": "0.1.1 candidate, same slug pdb-atlante-autonomia; four legacy functions unchanged except header/version and require",
+    "renderer": "actual pdba_render_single_main(), same helper used by original template and local audit; hash pinning four original core/renderer files",
+    "ability": "pdb/atlas-draft-audit",
+    "guard": "authenticated manage_options/edit_post/read_post, draft/pending Atlas CPT only, no password/dynamic blocks or registered shortcodes, no arbitrary URL/code, scoped defensive SQL/HTTP filters, cache-addition suspension, no direct persistent writes, fingerprints and bounded DOM output, no temporary publish",
+    "limits": "WP guards not sandbox PHP; persistent cache, plugin hooks, REST transport and permission behavior in real WP need staging. Fingerprint target raw content, known meta and direct relations only. Local main, no browser/HTTP public, head/footer/CSS/JS."
+  },
+  "candidate": {
+    "file": "pdb-atlante-autonomia-0.1.1-draft-audit.zip",
+    "bytes": 16753,
+    "sha256": "b696f0d501447e31c421b0a6caaed35dbb2fa5cbc58c95180fb72d70a97db3fe",
+    "php_sha256": "d968229b90c950210294443f105fc3e75eb2e37c0da532edae9a8de9fe992c21",
+    "crc": true,
+    "files": 4
+  },
+  "rollback": {
+    "file": "pdb-atlante-autonomia-0.1.0-rollback.zip",
+    "bytes": 7559,
+    "sha256": "cdcb341841abb41a96c3e6ff157fef0998ae9356a60f0d8a576e5445184e8e67",
+    "byte_identical": true
+  },
+  "qa": {
+    "file": "pdb-draft-audit-0.1.1-collaudo.zip",
+    "bytes": 13155,
+    "sha256": "ffdc0f26da285ef950b90ca9adb2e3a84aa82bba290b203142d542e1aad94b60",
+    "php_fixture": "49/49 (stubbed WP and wpdb; original renderer loaded; missing DOM fail closed)",
+    "html_independent": "6/6 original renderer fixture outputs with Python lxml, Greek and Hebrew RTL",
+    "lint": "18/18 PHP files (16 core unchanged + 2 candidate)",
+    "dom": "PHP CLI ext-dom unavailable; full execute success not tested",
+    "staging": "not executed; no authorized staging instance",
+    "live": "not installed/tested"
+  },
+  "next": "Review candidate and approve controlled installation preferably on identical staging; verify ext-dom, permissions, actual renderer preview, absence of writes/network/cache leaks and legacy regression. No G09 remainder before live draft audit gate and separate publication approval. No G10 application before G09 closure.",
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "G09": "open, partial verified",
+    "G10": "preliminary",
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "B": "not_started",
+    "all_prior_reserves": true
+  },
+  "artifact_storage": "ZIPs and QA provided as conversation artifacts; hashes and journal saved on GitHub, not binary ZIPs or source code in repository."
+}
