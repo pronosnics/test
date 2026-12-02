@@ -409,7 +409,28 @@
           ],
           "related": [],
           "reason": "POWO direct accepted L. (1753), native Palestine and Sardinia. Torr. form reported in secondary checklist, exact nomenclatural status not certified from POWO/IPNI. p142 Italian traditional fassonis boat use jointly with Schoenoplectus lacustris; #3329 already documents boats and #1910/#1906 distinguish morphology and Zohary p33 riparian context. Add explicit J. acutus to #3329 only, with author qualification; no autonomous biblical identification from cited page.",
-          "execution_status": "pending"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              9991,
+              9993,
+              9995,
+              9997
+            ],
+            "relations": [
+              7198,
+              7199,
+              7200,
+              7201
+            ],
+            "reuse": [
+              775,
+              8390,
+              8392
+            ],
+            "destination": 3329,
+            "checkpoint": "447252ac31be4dfcfdcac4c44853a15d122a0db1"
+          }
         },
         {
           "row": 54,
@@ -462,11 +483,11 @@
     "rows": 22,
     "unique": 22,
     "lots": 5,
-    "applied": 18,
-    "pending": 4,
+    "applied": 19,
+    "pending": 3,
     "closed_lots": 4,
-    "new_sources": 45,
-    "structured_relations": 37
+    "new_sources": 49,
+    "structured_relations": 41
   },
   "protocol": "For each group read current WP target, confirm existing content and sources/localizers, decide minimal changes and sources/relations, present explicit approval prior to mutation; backup/snapshot, dedup and reread, journal and roadmap. Where apparatus destination not yet identified propose it first; no automatic autonomous monographs, no new images, no A3 reopening, no A5–A8. Retain all reserves, including Centaurea spinosa Griseb., Cistus ladaniferus Stokes, Laurus malabrathum L.; handle separately only if approved. If already covered, document no-op rather than duplicate.",
   "last_reconciled": {
@@ -476,7 +497,7 @@
   },
   "next": {
     "lot": "P05-L05",
-    "row": 42,
-    "taxon": "Juncus acutus L."
+    "row": 54,
+    "taxon": "Nelumbo nucifera Gaertn."
   }
 }
