@@ -1,0 +1,1693 @@
+{
+  "phase": "A4-P06",
+  "date": "2026-12-02",
+  "status": "documentary_reconciliation_complete_closure_proposed_pending_approval",
+  "scope": "One bounded reconciliation of prior certified checkpoints; no new live WP reads or writes, no external recollation, no reset, no fresh backup validation. A3 remains closed; A5–A8 not started.",
+  "source": {
+    "id": 775,
+    "table": 6,
+    "printed_page": 182,
+    "pdf_page": 184,
+    "access": "prior full native text, facsimile not visually inspected"
+  },
+  "checkpoints": [
+    {
+      "file": "APPARATI_A4_P01_CONCORDANZA_INIZIALE_2026-12-01.json",
+      "blob": "f7418d843841f2ee5ffd73ed731569a3c541ea1d"
+    },
+    {
+      "file": "APPARATI_A4_P02_L01_NOMI_STORICI_2026-12-01.json",
+      "blob": "c2a2ba696ff2e94eac5c42a7902d00eca8b45312"
+    },
+    {
+      "file": "APPARATI_A4_P02_L02_RANGHI_CONCETTI_2026-12-01.json",
+      "blob": "3e040ec7c2c504a70eece75a713013e73d401738"
+    },
+    {
+      "file": "APPARATI_A4_P02_L03_NOMINALI_2026-12-01.json",
+      "blob": "dcfdf429a095f9fdc265a51684ae7e5d37a6cb02"
+    },
+    {
+      "file": "APPARATI_A4_P03_VERBALE_CHIUSURA_2026-12-01.json",
+      "blob": "3547f34deb030479adb2d296942fda1a90353df9"
+    },
+    {
+      "file": "APPARATI_A4_P04_VERBALE_CHIUSURA_2026-12-01.json",
+      "blob": "0ff1198359ebbc14d0c247e25761429f0afe8879"
+    },
+    {
+      "file": "APPARATI_A4_P05_PIANO_22_INTEGRAZIONI_2026-12-01.json",
+      "blob": "c58e9f4539ec28f523396f3ee59915b76442dece"
+    },
+    {
+      "file": "APPARATI_A4_P05_VERBALE_CHIUSURA_2026-12-02.json",
+      "blob": "ed53e8e5cd093dc9d581a7916b52c4a8f97c49b3"
+    },
+    {
+      "file": "APPARATI_A4_P05_L05_VERBALE_CHIUSURA_2026-12-02.json",
+      "blob": "85ff9239a69b4e9d4f4c751e5290570d6aa38b82"
+    },
+    {
+      "file": "ROADMAP_APPARATI_E_AUDIT_GENERALE_2026-11-28.md",
+      "blob": "350103d0355e9beb968c76b72a2ac90ff9cd34b5"
+    },
+    {
+      "file": "MATRICE_RISERVE_APPARATI_2026-11-28.md",
+      "blob": "26ba14c34d62cb2ab647594ab6c78fe36c16a814"
+    },
+    {
+      "file": "APPARATI_A1_A2_2026-11-28.md",
+      "blob": "d8bbf281b995c06192104b4aa0b33c30ad910adb"
+    },
+    {
+      "file": "APPARATI_A2_CONCORDANZA_NOMINALE_2026-11-28.md",
+      "blob": "d2df3bc232749305b5852bc0be0a2df67723cae4"
+    }
+  ],
+  "checks": {
+    "rows": 113,
+    "unique_rows": 113,
+    "missing_rows": [],
+    "p02_rows": 56,
+    "p03_rows": 57,
+    "p04_plants": 18,
+    "p05_rows": 22,
+    "unique_new_sources": 199,
+    "unique_new_structured_relations": 320,
+    "relation_ids_contiguous": true,
+    "all_p04_identifications_controversial": true
+  },
+  "counts": {
+    "total_rows": 113,
+    "p02_associations": 56,
+    "p03_candidates": 57,
+    "p04_botanical": 18,
+    "p04_medicinal": 17,
+    "p03_context_sufficient": 14,
+    "p05_integrated": 22,
+    "nomenclature_reserves": 3,
+    "unprocessed_rows": 0,
+    "identified_substantive_gaps": 0,
+    "new_sources": 199,
+    "new_structured_relations": 320,
+    "new_identifications": 28,
+    "inline_bibliographic_links_p05": 30,
+    "internal_crosslinks_p05": 3,
+    "completed_existing_sources_p05": 2,
+    "new_images": 0
+  },
+  "rows": [
+    {
+      "row": 1,
+      "source_name": "Acacia tortilis (Forssk.) Hayne",
+      "source_pages": "112",
+      "initial_classification": "historical_name_candidate",
+      "phase": "P02",
+      "disposition": "existing_synonym",
+      "existing_ids": [
+        4409
+      ]
+    },
+    {
+      "row": 2,
+      "source_name": "Acorus calamus L.",
+      "source_pages": "90",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Acorus calamus L.",
+      "plant_id": 9544,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 3,
+      "source_name": "Aegilops tauschii Coss.",
+      "source_pages": "55, 57, 62",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Aegilops tauschii Coss.",
+      "existing": [
+        3953,
+        6254
+      ],
+      "related": [],
+      "reason": "Distinct species, donor of D genome of hexaploid wheat; already detailed and modern 2024 evidence present in #3953. No new independent biblical identification in cited contexts; no synonym with #4478, no separate record necessary now."
+    },
+    {
+      "row": 4,
+      "source_name": "Allium ampeloprasum L.",
+      "source_pages": "60",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "distinct_taxon_context_covered",
+      "existing_ids": [
+        4632
+      ]
+    },
+    {
+      "row": 5,
+      "source_name": "Allium oschaninii O. Feltsh",
+      "source_pages": "52",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Allium oschaninii O.Fedtsch.",
+      "existing": [
+        627
+      ],
+      "related": [],
+      "reason": "Distinct wild relative, historic attribution O. Feltsh in table is not accepted author form. Mentioned in onion domestication discussion; #627 already contextualizes plastome evidence and cross barriers. Do not equate morphological affinity with direct progenitor or biblical onion."
+    },
+    {
+      "row": 6,
+      "source_name": "Allium vavilovii Popov & Vved",
+      "source_pages": "52",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Allium vavilovii Popov & Vved.",
+      "existing": [
+        627
+      ],
+      "related": [],
+      "reason": "Distinct wild relative, genomic 2026 study supports wild progenitor hypothesis, already cited in #627; no direct biblical identification or need for separate monograph based on this source alone."
+    },
+    {
+      "row": 7,
+      "source_name": "Aloe succotrina Lam.",
+      "source_pages": "10, 155, 158",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        737
+      ]
+    },
+    {
+      "row": 8,
+      "source_name": "Amygdalus ramonensis Danin",
+      "source_pages": "156",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Prunus ramonensis (Danin) Eisenman",
+      "plant_id": 9558,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 9,
+      "source_name": "Arbutus andrachne L.",
+      "source_pages": "135",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Arbutus andrachne L.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L04",
+      "destination": null,
+      "source_ids": [
+        9973
+      ],
+      "relation_ids": [
+        7187,
+        7188
+      ],
+      "checkpoint": "APPARATI_A4_P05_L04_ARBUTUS_ANDRACHNE_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 10,
+      "source_name": "Armoracia rusticana G.Gaertn., B.Mey. & Scherb.",
+      "source_pages": "72",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        4799
+      ]
+    },
+    {
+      "row": 11,
+      "source_name": "Boswellia frereana Birdw",
+      "source_pages": "123",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Boswellia frereana Birdw.",
+      "plant_id": 9574,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 12,
+      "source_name": "Boswellia papyrifera (Delile) Hochst.",
+      "source_pages": "123",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        5662
+      ]
+    },
+    {
+      "row": 13,
+      "source_name": "Boswellia serrata Roxb",
+      "source_pages": "123",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        5669
+      ]
+    },
+    {
+      "row": 14,
+      "source_name": "Calotropis procera R.Br.",
+      "source_pages": "112",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        874
+      ]
+    },
+    {
+      "row": 15,
+      "source_name": "Cassia senna L.",
+      "source_pages": "150",
+      "initial_classification": "historical_name_candidate",
+      "phase": "P02",
+      "disposition": "existing_synonym",
+      "existing_ids": [
+        3447
+      ]
+    },
+    {
+      "row": 16,
+      "source_name": "Centaurea solstitialis L.",
+      "source_pages": "72",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Centaurea solstitialis L.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L02",
+      "destination": null,
+      "source_ids": [
+        9934,
+        9936,
+        9938
+      ],
+      "relation_ids": [
+        7166,
+        7167,
+        7168,
+        7169
+      ],
+      "checkpoint": "APPARATI_A4_P05_L02_CENTAUREA_SOLSTITIALIS_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 17,
+      "source_name": "Centaurea spinosa Griseb.",
+      "source_pages": "72",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "open_nomenclatural_context_reserve",
+      "accepted": null,
+      "existing": [],
+      "related": [
+        942,
+        6551
+      ],
+      "reason": "POWO directly confirms illegitimate later homonym Griseb. is synonym of C. diffusa, not C. spinosa L. Page 72 does not supply author; index does. Context is Israeli Passover edible bitter herb, which is not established by accepted-name mapping. Flora of Israel indexed ethnobotanical account mentions C. iberica, but direct Hareuveni original not recovered; no substitution, no autonomous creation. Verify original citation and regional usage before assigning taxon."
+    },
+    {
+      "row": 18,
+      "source_name": "Cephalaria syriaca (L.)Schrader ex Roemer et Schultes",
+      "source_pages": "63",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        973
+      ]
+    },
+    {
+      "row": 19,
+      "source_name": "Cicer pinnatifidum Jaub. and Spach",
+      "source_pages": "50",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Cicer pinnatifidum Jaub. & Spach",
+      "existing": [
+        1031
+      ],
+      "related": [],
+      "reason": "Accepted distinct wild species, source p50 alternative to cultivated chickpea. Existing #1031 discusses Bochart's historical hypothesis for 2 Kgs 6:25, Celsius objection, Dafni–Böck 2025 preference for Prosopis farcta and Post's diagnostic description. This is sufficient contextual coverage; no duplicate monograph from A4 alone. No independent confirmation of biblical identification."
+    },
+    {
+      "row": 20,
+      "source_name": "Cichorium intybus L.",
+      "source_pages": "72, 76, 192",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        1084
+      ]
+    },
+    {
+      "row": 21,
+      "source_name": "Cichorium pumilum Jacq",
+      "source_pages": "72, 76, 192",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        6551
+      ]
+    },
+    {
+      "row": 22,
+      "source_name": "Cinnamomum camphora (L.) J. Presl",
+      "source_pages": "91",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Camphora officinarum Boerh. ex Fabr.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L05",
+      "destination": 1955,
+      "source_ids": [
+        9986,
+        9988
+      ],
+      "relation_ids": [
+        7195,
+        7196,
+        7197
+      ],
+      "checkpoint": "APPARATI_A4_P05_L05_CINNAMOMUM_CAMPHORA_CHIUSURA_2026-12-02.json"
+    },
+    {
+      "row": 23,
+      "source_name": "Cinnamomum cassia Blume",
+      "source_pages": "84, 92",
+      "initial_classification": "historical_name_candidate",
+      "phase": "P02",
+      "disposition": "contextual_not_synonym",
+      "existing_ids": [
+        1104
+      ]
+    },
+    {
+      "row": 24,
+      "source_name": "Cistus incanus L.",
+      "source_pages": "161",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "historical_concept_not_synonym",
+      "existing_ids": [
+        1167
+      ]
+    },
+    {
+      "row": 25,
+      "source_name": "Cistus ladaniferus Stokes",
+      "source_pages": "161",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "open_nomenclatural_context_reserve",
+      "accepted": null,
+      "existing": [
+        1167,
+        1198
+      ],
+      "related": [],
+      "reason": "IPNI directly states Stokes 1812 illegitimate later homonym non C. ladanifer L.; cannot assert synonym. Body p161 explicitly attributes C. ladaniferus to Linnaeus and discusses western Mediterranean plant: contextual intent very likely C. ladanifer L., accepted POWO, but exact Stokes concept unresolved. Existing #1167/#1198 cover commercial resin and distribution distinction well; no standalone proposed. WFO exact record lacks taxonomic resolution; direct POWO Stokes inaccessible. Preserve source literal and correct only with documented distinction."
+    },
+    {
+      "row": 26,
+      "source_name": "Cistus salviifolius L.",
+      "source_pages": "161",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        1198
+      ]
+    },
+    {
+      "row": 27,
+      "source_name": "Commiphora molmol Engl. ex Tschirch",
+      "source_pages": "84",
+      "initial_classification": "historical_name_candidate",
+      "phase": "P02",
+      "disposition": "existing_synonym",
+      "existing_ids": [
+        1326
+      ]
+    },
+    {
+      "row": 28,
+      "source_name": "Convallaria majalis L.",
+      "source_pages": "77",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Convallaria majalis L.",
+      "existing": [
+        1966
+      ],
+      "related": [],
+      "reason": "p77 presents historical lily-of-valleys alternative. POWO accepted and native range Europe to Caucasus, no native Israel listed. #1966 explicitly distinguishes modern common name from biblical interpretation. Historical comparative alternative already covered, not strong reason for autonomous monograph; no absolute inference from present distribution. Moldenke original not re-read."
+    },
+    {
+      "row": 29,
+      "source_name": "Coridothymus capitatus (L.) Reich. fil.",
+      "source_pages": "99",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Thymbra capitata (L.) Cav.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L03",
+      "destination": null,
+      "source_ids": [
+        9958,
+        9959,
+        9960
+      ],
+      "relation_ids": [
+        7179,
+        7180,
+        7181
+      ],
+      "checkpoint": "APPARATI_A4_P05_L03_CORIDOTHYMUS_CAPITATUS_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 30,
+      "source_name": "Crataegus azarolus L.",
+      "source_pages": "135",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Crataegus azarolus L.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L04",
+      "destination": null,
+      "source_ids": [
+        9976,
+        9978
+      ],
+      "relation_ids": [
+        7189,
+        7190,
+        7191
+      ],
+      "checkpoint": "APPARATI_A4_P05_L04_CRATAEGUS_AZAROLUS_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 31,
+      "source_name": "Crataegus sinaica Boiss.",
+      "source_pages": "150, 156",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Crataegus × sinaica Boiss.",
+      "plant_id": 9600,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 32,
+      "source_name": "Cymbopogon schoenanthus (L.) Spreng.",
+      "source_pages": "90",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Cymbopogon schoenanthus (L.) Spreng.",
+      "plant_id": 9622,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 33,
+      "source_name": "Dalbergia melanoxylon Guill. & Perr.",
+      "source_pages": "121",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Dalbergia melanoxylon Guill. & Perr.",
+      "plant_id": 9644,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 34,
+      "source_name": "Echinops",
+      "source_pages": "72",
+      "initial_classification": "genus_entry",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Echinops L.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L02",
+      "destination": null,
+      "source_ids": [
+        9941,
+        9943
+      ],
+      "relation_ids": [
+        7170,
+        7171,
+        7172
+      ],
+      "checkpoint": "APPARATI_A4_P05_L02_ECHINOPS_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 35,
+      "source_name": "Elettaria",
+      "source_pages": "86",
+      "initial_classification": "genus_entry",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Elettaria Maton",
+      "existing": [
+        6979
+      ],
+      "related": [],
+      "reason": "Source p86 differentiates commercial cardamoms derived from Amomum and Elettaria genera, does not name species. #6979 distinguishes black cardamom from green E. cardamomum. POWO directly accessed lists seven accepted species, consistent with 2024 recircumscription. No conversion of genus mention to species identification or new monograph on this source alone."
+    },
+    {
+      "row": 36,
+      "source_name": "Eruca sativa Mill.",
+      "source_pages": "72",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        1745
+      ]
+    },
+    {
+      "row": 37,
+      "source_name": "Eryngium creticum Lam.",
+      "source_pages": "72",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Eryngium creticum Lam.",
+      "plant_id": 9666,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 38,
+      "source_name": "Foeniculum vulgare Mill.",
+      "source_pages": "72",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Foeniculum vulgare Mill.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L02",
+      "destination": null,
+      "source_ids": [
+        9946,
+        9948
+      ],
+      "relation_ids": [
+        7173,
+        7174
+      ],
+      "checkpoint": "APPARATI_A4_P05_L02_FOENICULUM_VULGARE_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 39,
+      "source_name": "Gladiolus italicus Miller",
+      "source_pages": "72",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Gladiolus italicus Mill.",
+      "plant_id": 9678,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 40,
+      "source_name": "Hyacinthus orientalis L.",
+      "source_pages": "77",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        1855
+      ]
+    },
+    {
+      "row": 41,
+      "source_name": "Iris pseudoacorus L.",
+      "source_pages": "24, 77, 144",
+      "initial_classification": "historical_name_candidate",
+      "phase": "P02",
+      "disposition": "orthographic_variant",
+      "existing_ids": [
+        1897
+      ]
+    },
+    {
+      "row": 42,
+      "source_name": "Juncus acutus Torr.",
+      "source_pages": "142",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Juncus acutus L.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L05",
+      "destination": 3329,
+      "source_ids": [
+        9991,
+        9993,
+        9995,
+        9997
+      ],
+      "relation_ids": [
+        7198,
+        7199,
+        7200,
+        7201
+      ],
+      "checkpoint": "APPARATI_A4_P05_L05_JUNCUS_ACUTUS_CHIUSURA_2026-12-02.json"
+    },
+    {
+      "row": 43,
+      "source_name": "Juncus maritimus Lam.",
+      "source_pages": "138",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        1910
+      ]
+    },
+    {
+      "row": 44,
+      "source_name": "Lactuca serriola L.",
+      "source_pages": "72",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Lactuca serriola L.",
+      "plant_id": 9700,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 45,
+      "source_name": "Lactuca tuberosa Jacq.",
+      "source_pages": "72",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Lactuca tuberosa Jacq.",
+      "plant_id": 9721,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 46,
+      "source_name": "Laurus malabrathum L.",
+      "source_pages": "84",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "open_nomenclatural_context_reserve",
+      "accepted": null,
+      "existing": [],
+      "related": [
+        1104,
+        1133
+      ],
+      "reason": "Source p84 expressly offers alternative quiddach to cassia. Exact spelling and L. attribution not found in searches; do not silently fix. IPNI Laurus malabatrum Burm.f. basionym of Cinnamomum malabatrum (Burm.f.) J.Presl; POWO L. malabathrum Reinw. ex Nees -> C. aromaticum, L. malabathrum Wall. ex Nees -> C. iners. Different names with similar spelling, not proof which intended. Reserve original nomenclature and botanical concept; propose no standalone or synonym link until source recovered. Relevant historical trade terms not equivalent to species."
+    },
+    {
+      "row": 47,
+      "source_name": "Linum bienne Mill.",
+      "source_pages": "48",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Linum bienne Mill.",
+      "existing": [
+        1976
+      ],
+      "related": [],
+      "reason": "POWO direct record; Grilli Caiola calls wild progenitor of cultivated flax, proposes Israel origin uncertain. #1976 already detailed nomenclature, domestication, geographic uncertainty, 2012 and 2020 archaeology/genomics. 2025 genome-wide SNP study and 2026 comparative genomics indexed support progenitor; flag for optional future targeted source update, no new monograph and no claim of single Israeli origin."
+    },
+    {
+      "row": 48,
+      "source_name": "Lycium shawii Roem. & Schult.",
+      "source_pages": "167",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Lycium shawii Roem. & Schult.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L04",
+      "destination": null,
+      "source_ids": [
+        9981,
+        9983
+      ],
+      "relation_ids": [
+        7192,
+        7193,
+        7194
+      ],
+      "checkpoint": "APPARATI_A4_P05_L04_LYCIUM_SHAWII_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 49,
+      "source_name": "Loranthus acaciae Zucc.",
+      "source_pages": "150",
+      "initial_classification": "historical_name_candidate",
+      "phase": "P02",
+      "disposition": "existing_synonym",
+      "existing_ids": [
+        1986
+      ]
+    },
+    {
+      "row": 50,
+      "source_name": "Mandragora officinarum L.",
+      "source_pages": "50, 78",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        5696
+      ]
+    },
+    {
+      "row": 51,
+      "source_name": "Matricaria aurea Sch. Bip.",
+      "source_pages": "84",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Matricaria aurea (Loefl.) Sch.Bip.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L01",
+      "destination": null,
+      "source_ids": [
+        9908
+      ],
+      "relation_ids": [],
+      "checkpoint": "APPARATI_A4_P05_L01_MATRICARIA_AUREA_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 52,
+      "source_name": "Mentha pulegium L.",
+      "source_pages": "101",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Mentha pulegium L.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L01",
+      "destination": null,
+      "source_ids": [
+        9882,
+        9883,
+        9884
+      ],
+      "relation_ids": [
+        7161,
+        7162,
+        7163,
+        7164,
+        7165
+      ],
+      "checkpoint": "APPARATI_A4_P05_L01_MENTHA_PULEGIUM_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 53,
+      "source_name": "Morus alba L.",
+      "source_pages": "67",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Morus alba L.",
+      "existing": [
+        2011
+      ],
+      "related": [],
+      "reason": "POWO opened. Source compares white and black mulberries, sericulture and uncertainty of its biblical-period local existence; #2011 already explicitly addresses origin, fruit colour not sufficient, silk imports not proof of local mulberry cultivation. No autonomous monograph justified here."
+    },
+    {
+      "row": 54,
+      "source_name": "Nelumbo nucifera L.",
+      "source_pages": "144",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Nelumbo nucifera Gaertn.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L05",
+      "destination": 2134,
+      "source_ids": [
+        10000,
+        10002
+      ],
+      "relation_ids": [
+        7202,
+        7203,
+        7204
+      ],
+      "checkpoint": "APPARATI_A4_P05_L05_NELUMBO_NUCIFERA_CHIUSURA_2026-12-02.json"
+    },
+    {
+      "row": 55,
+      "source_name": "Nigella sativa L.",
+      "source_pages": "83, 96, 191",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        2063
+      ]
+    },
+    {
+      "row": 56,
+      "source_name": "Noaea mucronata (Forssk.) Aschers. & Schweinf",
+      "source_pages": "81",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Noaea mucronata (Forssk.) Asch. & Schweinf.",
+      "existing": [
+        2585,
+        699
+      ],
+      "related": [],
+      "reason": "POWO opened, native Sinai and Palestine, homotypic Salsola mucronata Forssk. p81 describes plant community on north-facing slopes in Sinai, not biblical referent. Both relevant Ranunculus and Anemone records already document Danin ecology accurately. No autonomous monograph."
+    },
+    {
+      "row": 57,
+      "source_name": "Nuphar lutea (L.) Sm.",
+      "source_pages": "144",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Nuphar lutea (L.) Sm.",
+      "existing": [
+        2114,
+        2129,
+        2134
+      ],
+      "related": [],
+      "reason": "POWO directly confirms accepted name, native Palestine, basionym Nymphaea lutea L. Grilli Caiola p144 compares local water plants. #2114 explicitly documents p144 and Tristram 1867 p465 presence in upper Jordan marshes and exclusion from scriptural lilies; #2129/#2134 also include comparison. Tristram original not reread in this lot. No independent positive biblical identification from passage; no new monograph."
+    },
+    {
+      "row": 58,
+      "source_name": "Nymphaea alba L.",
+      "source_pages": "144",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        2114
+      ]
+    },
+    {
+      "row": 59,
+      "source_name": "Nymphaea caerulea Auct.",
+      "source_pages": "144",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "contextual_synonym",
+      "existing_ids": [
+        2129
+      ]
+    },
+    {
+      "row": 60,
+      "source_name": "Nymphaea lotus L.",
+      "source_pages": "144",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        2134
+      ]
+    },
+    {
+      "row": 61,
+      "source_name": "Olea europaea L. subsp. oleaster (Hoffmanns. & Link) Negodi",
+      "source_pages": "36",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "synonym_infraspecific",
+      "existing_ids": [
+        129
+      ]
+    },
+    {
+      "row": 62,
+      "source_name": "Origanum syriacum L.",
+      "source_pages": "99",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        2140
+      ]
+    },
+    {
+      "row": 63,
+      "source_name": "Paliurus spina-christi Mill.",
+      "source_pages": "166",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        2159
+      ]
+    },
+    {
+      "row": 64,
+      "source_name": "Pancratium maritimum L.",
+      "source_pages": "24, 191",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        2187
+      ]
+    },
+    {
+      "row": 65,
+      "source_name": "Papaver subpiriforme Fedde",
+      "source_pages": "72",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Papaver umbonatum Boiss.",
+      "plant_id": 9739,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 66,
+      "source_name": "Paronychia argentea Lam.",
+      "source_pages": "84",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Paronychia argentea Lam.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L01",
+      "destination": null,
+      "source_ids": [
+        9911,
+        9913,
+        9915
+      ],
+      "relation_ids": [],
+      "checkpoint": "APPARATI_A4_P05_L01_PARONYCHIA_ARGENTEA_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 67,
+      "source_name": "Petroselinum sativum Hoffm.",
+      "source_pages": "84",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Petroselinum crispum subsp. crispum",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L01",
+      "destination": null,
+      "source_ids": [
+        9918,
+        9920,
+        9922,
+        9924
+      ],
+      "relation_ids": [],
+      "checkpoint": "APPARATI_A4_P05_L01_PETROSELINUM_CRISPUM_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 68,
+      "source_name": "Phagnalon rupestre (L.) D.C.",
+      "source_pages": "84",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Phagnalon rupestre (L.) DC.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L01",
+      "destination": null,
+      "source_ids": [
+        9890,
+        9892
+      ],
+      "relation_ids": [],
+      "checkpoint": "APPARATI_A4_P05_L01_PHAGNALON_RUPESTRE_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 69,
+      "source_name": "Pistacia palaestina Boiss.",
+      "source_pages": "111, 135",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "synonym",
+      "existing_ids": [
+        557
+      ]
+    },
+    {
+      "row": 70,
+      "source_name": "Pistacia terebinthus L.",
+      "source_pages": "128",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        557
+      ]
+    },
+    {
+      "row": 71,
+      "source_name": "Platanus occidentalis L.",
+      "source_pages": "147",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Platanus occidentalis L.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L05",
+      "destination": 2336,
+      "source_ids": [
+        10005,
+        10007,
+        10009
+      ],
+      "relation_ids": [
+        7205,
+        7206,
+        7207
+      ],
+      "checkpoint": "APPARATI_A4_P05_L05_PLATANUS_OCCIDENTALIS_CHIUSURA_2026-12-02.json"
+    },
+    {
+      "row": 72,
+      "source_name": "Populus euphratica Oliv.",
+      "source_pages": "45, 138",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        2402
+      ]
+    },
+    {
+      "row": 73,
+      "source_name": "Quercus aegilops L.",
+      "source_pages": "141",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "synonym_specific_subspecies",
+      "existing_ids": [
+        2455
+      ]
+    },
+    {
+      "row": 74,
+      "source_name": "Quercus boissieri Reut.",
+      "source_pages": "112",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Quercus infectoria subsp. veneris (A.Kern.) Meikle",
+      "plant_id": 9757,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 75,
+      "source_name": "Reichardia picroides (L.) Roth.",
+      "source_pages": "72",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Reichardia picroides (L.) Roth",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L02",
+      "destination": null,
+      "source_ids": [
+        9951,
+        9953,
+        9955
+      ],
+      "relation_ids": [
+        7175,
+        7176,
+        7177,
+        7178
+      ],
+      "checkpoint": "APPARATI_A4_P05_L02_REICHARDIA_PICROIDES_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 76,
+      "source_name": "Reichardia tingitana (L.) Roth.",
+      "source_pages": "72",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Reichardia tingitana (L.) Roth",
+      "plant_id": 9774,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 77,
+      "source_name": "Rhamnus spina-christi L.",
+      "source_pages": "166",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Ziziphus spina-christi (L.) Desf.",
+      "existing": [
+        4269
+      ],
+      "related": [
+        2159
+      ],
+      "reason": "POWO directly confirms synonym and accepted combination; original Rhamnus name Sp. Pl. 195 (1753) basionym. #4269 explicitly contains basionym and homotypic synonyms. Grilli Caiola p166 correctly warns not to conflate Paliurus spina-christi with Ziziphus; no duplicate record. Flag for later provenance mapping to #4269 only if relevant source relationship absent and authorized; no write now."
+    },
+    {
+      "row": 78,
+      "source_name": "Robinia pseudoacacia L.",
+      "source_pages": "114",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Robinia pseudoacacia L.",
+      "existing": [
+        4409
+      ],
+      "related": [],
+      "reason": "POWO direct record; source p114 expressly excludes North American Robinia from biblical acacias. #4409 repeats this exact distinction. No new monograph or new independent biblical identification."
+    },
+    {
+      "row": 79,
+      "source_name": "Rubia tenuifolia d’Urv",
+      "source_pages": "105",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Rubia tenuifolia d'Urv.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L05",
+      "destination": 2689,
+      "source_ids": [
+        10012,
+        10014
+      ],
+      "relation_ids": [
+        7208,
+        7209,
+        7210
+      ],
+      "checkpoint": "APPARATI_A4_P05_L05_RUBIA_TENUIFOLIA_CHIUSURA_2026-12-02.json"
+    },
+    {
+      "row": 80,
+      "source_name": "Rubus fruticosus L.",
+      "source_pages": "150, 154",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "historical_aggregate_context_covered",
+      "existing_ids": [
+        2708,
+        2732
+      ]
+    },
+    {
+      "row": 81,
+      "source_name": "Rubus sanctus Kuntze",
+      "source_pages": "150",
+      "initial_classification": "historical_name_candidate",
+      "phase": "P02",
+      "disposition": "contextual_not_synonym",
+      "existing_ids": [
+        2708
+      ]
+    },
+    {
+      "row": 82,
+      "source_name": "Rumex acetosella L.",
+      "source_pages": "72",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        2743
+      ]
+    },
+    {
+      "row": 83,
+      "source_name": "Salix acmophylla Boiss.",
+      "source_pages": "45, 138",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        2976
+      ]
+    },
+    {
+      "row": 84,
+      "source_name": "Salix babylonica L.",
+      "source_pages": "45",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        3028
+      ]
+    },
+    {
+      "row": 85,
+      "source_name": "Salix viminalis L.",
+      "source_pages": "45",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Salix viminalis L.",
+      "existing": [
+        3016,
+        3050
+      ],
+      "related": [],
+      "reason": "p45 attributes cultivation of willows for wicker and vine ties to Varro RR 1.23.5, specifically associates S. viminalis. #3016 distinguishes wicker willow; #3050 cites it in experimental comparative context. Not a specific biblical identification. Varro original not reread; avoid attributing Linnaean species concept to Varro."
+    },
+    {
+      "row": 86,
+      "source_name": "Salvia fruticosa Mill.",
+      "source_pages": "84",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Salvia fruticosa Mill.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L01",
+      "destination": null,
+      "source_ids": [
+        9927,
+        9929,
+        9931
+      ],
+      "relation_ids": [],
+      "checkpoint": "APPARATI_A4_P05_L01_SALVIA_FRUTICOSA_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 87,
+      "source_name": "Salvia hierosolymitana Boiss.",
+      "source_pages": "164",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Salvia hierosolymitana Boiss.",
+      "plant_id": 9791,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 88,
+      "source_name": "Salvia judaica Boiss.",
+      "source_pages": "156, 164",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        3179
+      ]
+    },
+    {
+      "row": 89,
+      "source_name": "Santalum album L.",
+      "source_pages": "132",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        3212
+      ]
+    },
+    {
+      "row": 90,
+      "source_name": "Satureja thymbra L.",
+      "source_pages": "99",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Satureja thymbra L.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L03",
+      "destination": null,
+      "source_ids": [
+        9965,
+        9967
+      ],
+      "relation_ids": [
+        7182,
+        7183,
+        7184
+      ],
+      "checkpoint": "APPARATI_A4_P05_L03_SATUREJA_THYMBRA_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 91,
+      "source_name": "Scolymus maculatus L.",
+      "source_pages": "150, 151",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        2104
+      ]
+    },
+    {
+      "row": 92,
+      "source_name": "Styrax officinalis L.",
+      "source_pages": "138, 192",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        3670
+      ]
+    },
+    {
+      "row": 93,
+      "source_name": "Tamarix mannifera ( Ehrenb.) Bunge",
+      "source_pages": "134",
+      "initial_classification": "historical_name_candidate",
+      "phase": "P02",
+      "disposition": "existing_synonym_with_alternative",
+      "existing_ids": [
+        3817
+      ]
+    },
+    {
+      "row": 94,
+      "source_name": "Tamarix nilotica (Ehrenb.) Bunge",
+      "source_pages": "134",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Tamarix nilotica (Ehrenb.) Bunge",
+      "plant_id": 9809,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 95,
+      "source_name": "Tamarix palaestina Bertol.",
+      "source_pages": "134",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "distinct_taxon_context_only",
+      "existing_ids": [
+        3856
+      ]
+    },
+    {
+      "row": 96,
+      "source_name": "Tamarix tetragyna Ehrenb",
+      "source_pages": "50, 134",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        3856
+      ]
+    },
+    {
+      "row": 97,
+      "source_name": "Taraxacum officinale Weber",
+      "source_pages": "72",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "section_context",
+      "existing_ids": [
+        3875
+      ]
+    },
+    {
+      "row": 98,
+      "source_name": "Teucrium polium L.",
+      "source_pages": "50, 84",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Teucrium polium L.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L01",
+      "destination": null,
+      "source_ids": [
+        9895,
+        9897,
+        9899,
+        9901,
+        9903,
+        9905
+      ],
+      "relation_ids": [],
+      "checkpoint": "APPARATI_A4_P05_L01_TEUCRIUM_POLIUM_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 99,
+      "source_name": "Thymelaea hirsuta (L.)Endl.",
+      "source_pages": "112",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        3940
+      ]
+    },
+    {
+      "row": 100,
+      "source_name": "Triticum dicoccoides (Körn. ex Asch. & Graebn.) Aarons",
+      "source_pages": "55",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "distinct_infraspecific_context_covered",
+      "existing_ids": [
+        6177,
+        5747
+      ]
+    },
+    {
+      "row": 101,
+      "source_name": "Triticum monococcum L.",
+      "source_pages": "55",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Triticum monococcum L.",
+      "plant_id": 9831,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 102,
+      "source_name": "Triticum turanicum Jakubz.",
+      "source_pages": "55",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "distinct_infraspecific_context_reserve",
+      "existing_ids": [
+        5747,
+        6177
+      ]
+    },
+    {
+      "row": 103,
+      "source_name": "Triticum turgidum L.",
+      "source_pages": "55, 57, 62",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "parent_species_context",
+      "existing_ids": [
+        5747,
+        6177
+      ]
+    },
+    {
+      "row": 104,
+      "source_name": "Tulipa montana Lindl.",
+      "source_pages": "82",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        3957
+      ]
+    },
+    {
+      "row": 105,
+      "source_name": "Tulipa polychroma Stapf.",
+      "source_pages": "81",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P03",
+      "decision": "contextual_coverage_sufficient",
+      "accepted": "Tulipa biflora Pall.",
+      "existing": [
+        3966,
+        2585,
+        699
+      ],
+      "related": [],
+      "reason": "POWO indexed T. biflora synonym list includes T. polychroma; USDA GRIN corroborates; CCDB retains alternative accepted treatment. #3966 already explicitly notes synonymy and Danin's regional observations, #2585/#699 ecological associations. No direct specific biblical identification or duplicate."
+    },
+    {
+      "row": 106,
+      "source_name": "Tulipa sharonensis Dinsm",
+      "source_pages": "82",
+      "initial_classification": "historical_name_candidate",
+      "phase": "P02",
+      "disposition": "existing_synonym",
+      "existing_ids": [
+        3962
+      ]
+    },
+    {
+      "row": 107,
+      "source_name": "Thymbra spicata Pall ex M. Bieb.",
+      "source_pages": "99",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P05",
+      "decision": "contextual_integration_candidate",
+      "accepted": "Thymbra spicata L.",
+      "disposition": "applied_verified_in_prior_closure",
+      "lot": "P05-L03",
+      "destination": null,
+      "source_ids": [
+        9970
+      ],
+      "relation_ids": [
+        7185,
+        7186
+      ],
+      "checkpoint": "APPARATI_A4_P05_L03_THYMBRA_SPICATA_CHIUSURA_2026-12-01.json"
+    },
+    {
+      "row": 108,
+      "source_name": "Typha australis Schumac.",
+      "source_pages": "143",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "distinct_taxon_covered_in_genus",
+      "existing_ids": [
+        3980,
+        3970,
+        8330
+      ]
+    },
+    {
+      "row": 109,
+      "source_name": "Ulmus minor L.",
+      "source_pages": "126",
+      "initial_classification": "rank_or_concept_candidate",
+      "phase": "P02",
+      "disposition": "parent_species_context",
+      "existing_ids": [
+        3984
+      ]
+    },
+    {
+      "row": 110,
+      "source_name": "Urtica urens L.",
+      "source_pages": "71, 80",
+      "initial_classification": "nominal_binomial_match",
+      "phase": "P02",
+      "disposition": "existing published plant; no duplicate",
+      "existing_ids": [
+        4000
+      ]
+    },
+    {
+      "row": 111,
+      "source_name": "Verbascum fruticulosum Post",
+      "source_pages": "156",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Verbascum fruticulosum Post",
+      "plant_id": 9851,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 112,
+      "source_name": "Verbascum sinaiticum Benth.",
+      "source_pages": "156",
+      "initial_classification": "no_direct_nominal_match",
+      "phase": "P04",
+      "decision": "candidate_new_autonomous_monograph",
+      "accepted": "Verbascum sinaiticum Benth.",
+      "plant_id": 9870,
+      "disposition": "published_verified_in_prior_closure"
+    },
+    {
+      "row": 113,
+      "source_name": "Zyziphus lotus (L.) Lam.",
+      "source_pages": "112, 150, 166, 192",
+      "initial_classification": "historical_name_candidate",
+      "phase": "P02",
+      "disposition": "orthographic_variant",
+      "existing_ids": [
+        4243
+      ]
+    }
+  ],
+  "reserves": {
+    "specific": [
+      {
+        "row": 17,
+        "source_name": "Centaurea spinosa Griseb.",
+        "accepted": null,
+        "decision": "open_nomenclatural_context_reserve",
+        "lot": "L02",
+        "existing": [],
+        "related": [
+          942,
+          6551
+        ],
+        "reason": "POWO directly confirms illegitimate later homonym Griseb. is synonym of C. diffusa, not C. spinosa L. Page 72 does not supply author; index does. Context is Israeli Passover edible bitter herb, which is not established by accepted-name mapping. Flora of Israel indexed ethnobotanical account mentions C. iberica, but direct Hareuveni original not recovered; no substitution, no autonomous creation. Verify original citation and regional usage before assigning taxon."
+      },
+      {
+        "row": 25,
+        "source_name": "Cistus ladaniferus Stokes",
+        "accepted": null,
+        "decision": "open_nomenclatural_context_reserve",
+        "lot": "L03",
+        "existing": [
+          1167,
+          1198
+        ],
+        "related": [],
+        "reason": "IPNI directly states Stokes 1812 illegitimate later homonym non C. ladanifer L.; cannot assert synonym. Body p161 explicitly attributes C. ladaniferus to Linnaeus and discusses western Mediterranean plant: contextual intent very likely C. ladanifer L., accepted POWO, but exact Stokes concept unresolved. Existing #1167/#1198 cover commercial resin and distribution distinction well; no standalone proposed. WFO exact record lacks taxonomic resolution; direct POWO Stokes inaccessible. Preserve source literal and correct only with documented distinction."
+      },
+      {
+        "row": 46,
+        "source_name": "Laurus malabrathum L.",
+        "accepted": null,
+        "decision": "open_nomenclatural_context_reserve",
+        "lot": "L05",
+        "existing": [],
+        "related": [
+          1104,
+          1133
+        ],
+        "reason": "Source p84 expressly offers alternative quiddach to cassia. Exact spelling and L. attribution not found in searches; do not silently fix. IPNI Laurus malabatrum Burm.f. basionym of Cinnamomum malabatrum (Burm.f.) J.Presl; POWO L. malabathrum Reinw. ex Nees -> C. aromaticum, L. malabathrum Wall. ex Nees -> C. iners. Different names with similar spelling, not proof which intended. Reserve original nomenclature and botanical concept; propose no standalone or synonym link until source recovered. Relevant historical trade terms not equivalent to species."
+      }
+    ],
+    "scientific": "All preceding remain; historical authorities/protologues, source facsimiles, inaccessible full texts, specimen determinations, Pistacia terebinthus p128, ruberythric acid and archaeological attribution; no automatic equivalence or creation.",
+    "technical": "Five preexisting DOI groups unchanged; plate warning #9600 and prior manual plate queue; backup ed0018288f42 history checked in previous checkpoint 02/12, not physical files, recomputed checksums or restore; authenticated local rendering not anonymous HTTP; no fresh WPVibe reset.",
+    "later": "A5 statistical discrepancies; A6 symbolism; A7 lexicon and identifications; A8 global source/verse reconciliation; BIB-R05 hub and Isaiah 11:1 retained separately."
+  },
+  "limits": "113 entries are not 113 distinct taxa or certified biblical identifications. Prior P04/P05 live evidence reused, no new independent scientific audit. P05 12 distinct updated records as reconciled by prior lot counters; not independently reconstructed from incomplete destination fields. Three specific reserves remain open, no further autonomous monograph recommended from the documented evidence.",
+  "next": "Approval of A4 closure, then A5-P01 only; no further automatic audit."
+}
