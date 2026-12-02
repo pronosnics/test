@@ -16,6 +16,12 @@
       563,
       145,
       190
+    ],
+    "distinct_existing_plant_ids": [
+      4836,
+      266,
+      143,
+      152
     ]
   },
   "checks": {
@@ -28,7 +34,9 @@
     "unique_source_keys": true,
     "unique_source_urls": true,
     "all_source_urls_valid": true,
-    "all_candidate_exact_queries_clear": true
+    "all_candidate_exact_queries_clear": true,
+    "live_quote_title_slug_clear": true,
+    "existing_term_plant_records_valid": true
   },
   "entries": [
     {
@@ -1119,6 +1127,145 @@
       "pages": 6,
       "complete": true,
       "matches": []
+    }
+  ],
+  "exact_quote_dedup": {
+    "inventory_count": 373,
+    "exact": [
+      {
+        "ref": "Proverbi 5:4–5",
+        "matches": []
+      },
+      {
+        "ref": "Amos 2:9",
+        "matches": []
+      },
+      {
+        "ref": "Ezechiele 17:3–4",
+        "matches": []
+      },
+      {
+        "ref": "Ezechiele 31:3–7",
+        "matches": []
+      },
+      {
+        "ref": "Cantico 5:15",
+        "matches": []
+      },
+      {
+        "ref": "1 Maccabei 14:12",
+        "matches": []
+      },
+      {
+        "ref": "Isaia 28:4",
+        "matches": []
+      },
+      {
+        "ref": "Osea 10:1",
+        "matches": []
+      },
+      {
+        "ref": "Siracide 24:17",
+        "matches": []
+      },
+      {
+        "ref": "Genesi 3:1–6",
+        "matches": []
+      },
+      {
+        "ref": "Deuteronomio 12:2–3",
+        "matches": []
+      },
+      {
+        "ref": "Esodo 34:13",
+        "matches": []
+      },
+      {
+        "ref": "Genesi 2:9",
+        "matches": []
+      },
+      {
+        "ref": "Genesi 3:24",
+        "matches": []
+      },
+      {
+        "ref": "Proverbi 11:30",
+        "matches": []
+      },
+      {
+        "ref": "Apocalisse 22:2",
+        "matches": []
+      },
+      {
+        "ref": "Salmo 1:3",
+        "matches": []
+      }
+    ],
+    "scope": "normalized title and exact slug (insofar as inventory exposes post_name); overlap separately checked"
+  },
+  "existing_term_plant_checks": [
+    {
+      "id": 1365,
+      "title": "Laʿănāh — לַעֲנָה (H3939): assenzio e amarezza biblica",
+      "status": "publish",
+      "type": "pdb_term",
+      "success": true
+    },
+    {
+      "id": 4836,
+      "title": "Artemisia herba-alba Asso — Assenzio bianco e laʿănāh biblica: revisione critica",
+      "status": "publish",
+      "type": "pdb_plant",
+      "success": true
+    },
+    {
+      "id": 269,
+      "title": "’Erez — אֶרֶז: il cedro nell&#8217;ebraico biblico",
+      "status": "publish",
+      "type": "pdb_term",
+      "success": true
+    },
+    {
+      "id": 563,
+      "title": "ʾAllôn — אַלּוֹן: la quercia da distinguere dal terebinto",
+      "status": "publish",
+      "type": "pdb_term",
+      "success": true
+    },
+    {
+      "id": 266,
+      "title": "Cedrus libani A.Rich. — Cedro del Libano nella Bibbia",
+      "status": "publish",
+      "type": "pdb_plant",
+      "success": true
+    },
+    {
+      "id": 145,
+      "title": "Ámpelos (ἄμπελος) — Il nome greco della vite",
+      "status": "publish",
+      "type": "pdb_term",
+      "success": true
+    },
+    {
+      "id": 143,
+      "title": "Vite — Vitis vinifera L.: i tralci e la vera vite nella Bibbia",
+      "status": "publish",
+      "type": "pdb_plant",
+      "success": true
+    },
+    {
+      "id": 152,
+      "title": "Ficus carica L. — Fico comune nella Bibbia",
+      "status": "publish",
+      "type": "pdb_plant",
+      "success": true
+    },
+    {
+      "id": 190,
+      "title": "Géfen — גֶּפֶן: la vite nell&#8217;ebraico biblico",
+      "status": "publish",
+      "type": "pdb_term",
+      "success": true
     }
   ]
 }
