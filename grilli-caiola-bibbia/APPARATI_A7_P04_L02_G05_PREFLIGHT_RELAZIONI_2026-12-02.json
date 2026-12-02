@@ -1,0 +1,115 @@
+{
+  "map": {
+    "greco-matteo-12-20-linon": 10371,
+    "thayer-g3043-linon": 10372,
+    "settanta-swete-genesi-30-mandragora": 10373,
+    "lsj-mandragoras": 10374,
+    "lsj-melanthion": 10375,
+    "linon-g3043": 10376,
+    "mandragoras": 10377,
+    "melanthion": 10378
+  },
+  "before": [
+    {
+      "id": 10376,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10377,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10378,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "term": "linon-g3043",
+      "source_key": "greco-matteo-12-20-linon",
+      "locator": "Mt 12:20, λίνον τυφόμενον; Nestle 1904 / Scrivener 1894",
+      "claim": "Attestazione testuale del prodotto vegetale"
+    },
+    {
+      "term": "linon-g3043",
+      "source_key": "thayer-g3043-linon",
+      "locator": "Thayer, voce G3043 λίνον",
+      "claim": "Sensi lessicografici e riserva sulle varianti"
+    },
+    {
+      "term": "linon-g3043",
+      "source_id": 775,
+      "locator": "Tabella 12, p.191, Linum usitatissimum",
+      "claim": "Denominazione storica comparativa"
+    },
+    {
+      "term": "mandragoras",
+      "source_key": "settanta-swete-genesi-30-mandragora",
+      "locator": "Gen 30:14–16, forme di μανδραγόρας",
+      "claim": "Attestazione testuale delle forme"
+    },
+    {
+      "term": "mandragoras",
+      "source_key": "lsj-mandragoras",
+      "locator": "LSJ, s.v. μανδραγόρας",
+      "claim": "Significati storici, non determinazione botanica moderna"
+    },
+    {
+      "term": "mandragoras",
+      "source_id": 775,
+      "locator": "Tabella 12, p.191, Mandragora autumnalis",
+      "claim": "Denominazioni storiche, raggruppate senza duplicare il lemma"
+    },
+    {
+      "term": "melanthion",
+      "source_id": 10307,
+      "locator": "Is 28:25,27, μελάνθιον; stesso capitolo della fonte Swete",
+      "claim": "Attestazione testuale nel capitolo già catalogato"
+    },
+    {
+      "term": "melanthion",
+      "source_key": "lsj-melanthion",
+      "locator": "LSJ, s.v. μελάνθιον; Is 28:27",
+      "claim": "Significato lessicografico e distinzione dal cumino"
+    },
+    {
+      "term": "melanthion",
+      "source_id": 775,
+      "locator": "Tabella 12, p.192, Nigella sativa",
+      "claim": "Denominazione storica comparativa"
+    }
+  ]
+}
