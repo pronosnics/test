@@ -377,7 +377,24 @@
             1104
           ],
           "reason": "p91 only Lauraceae comparison; no specific biblical association. #1955 already distinguishes English camphire (henna) from camphor. POWO accepted combination and homotypic synonym directly verified. Candidate for targeted nomenclature update in #1955 and comparison in cinnamon, no autonomous monograph.",
-          "execution_status": "pending"
+          "execution_status": "applied_verified_local",
+          "execution": {
+            "sources": [
+              9986,
+              9988
+            ],
+            "relations": [
+              7195,
+              7196,
+              7197
+            ],
+            "reuse": [
+              775,
+              2042
+            ],
+            "destination": 1955,
+            "checkpoint": "606bc54ce95642b4518457450c1e54d61311f3cf"
+          }
         },
         {
           "row": 42,
@@ -438,18 +455,18 @@
           "execution_status": "pending"
         }
       ],
-      "execution_status": "pending"
+      "execution_status": "in_progress"
     }
   ],
   "counts": {
     "rows": 22,
     "unique": 22,
     "lots": 5,
-    "applied": 17,
-    "pending": 5,
+    "applied": 18,
+    "pending": 4,
     "closed_lots": 4,
-    "new_sources": 43,
-    "structured_relations": 34
+    "new_sources": 45,
+    "structured_relations": 37
   },
   "protocol": "For each group read current WP target, confirm existing content and sources/localizers, decide minimal changes and sources/relations, present explicit approval prior to mutation; backup/snapshot, dedup and reread, journal and roadmap. Where apparatus destination not yet identified propose it first; no automatic autonomous monographs, no new images, no A3 reopening, no A5–A8. Retain all reserves, including Centaurea spinosa Griseb., Cistus ladaniferus Stokes, Laurus malabrathum L.; handle separately only if approved. If already covered, document no-op rather than duplicate.",
   "last_reconciled": {
@@ -459,7 +476,7 @@
   },
   "next": {
     "lot": "P05-L05",
-    "row": 22,
-    "taxon": "Cinnamomum camphora (L.) J. Presl"
+    "row": 42,
+    "taxon": "Juncus acutus L."
   }
 }
