@@ -1,0 +1,115 @@
+{
+  "map": {
+    "thayer-g4808-syke": 10303,
+    "thayer-g1636-elaia": 10304,
+    "greco-romani-11-17-elaia": 10305,
+    "bdb-h1063-bikkurah": 10306,
+    "settanta-swete-isaia-28-4": 10307,
+    "G4808": 10308,
+    "G1636": 10309,
+    "H1063": 10310
+  },
+  "before": [
+    {
+      "id": 10308,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10309,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10310,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "term": "G4808",
+      "source_key": "thayer-g4808-syke",
+      "locator": "Thayer, voce G4808 συκῆ",
+      "claim": "Albero di fico; distinto da σῦκον"
+    },
+    {
+      "term": "G4808",
+      "source_id": 10229,
+      "locator": "1Mac 14:12, συκῆν",
+      "claim": "Attestazione greca dell'albero nel passo"
+    },
+    {
+      "term": "G4808",
+      "source_id": 775,
+      "locator": "Tabella 12, p.191, Ficus carica",
+      "claim": "Concordanza storica delle denominazioni, non prova tassonomica"
+    },
+    {
+      "term": "G1636",
+      "source_key": "thayer-g1636-elaia",
+      "locator": "Thayer, voce G1636 ἐλαία",
+      "claim": "Distinzione albero/frutto"
+    },
+    {
+      "term": "G1636",
+      "source_key": "greco-romani-11-17-elaia",
+      "locator": "Rm 11:17, ἐλαίας; Nestle 1904 / Scrivener 1894",
+      "claim": "Attestazione genitivo singolare nel passo"
+    },
+    {
+      "term": "G1636",
+      "source_id": 775,
+      "locator": "Tabella 12, p.192, Olea europaea",
+      "claim": "Concordanza storica delle denominazioni"
+    },
+    {
+      "term": "H1063",
+      "source_key": "bdb-h1063-bikkurah",
+      "locator": "BDB, voce בִּכּוּרָה, Is 28:4; Os 9:10; Mi 7:1",
+      "claim": "Femminile del fico precoce, distinto da H1061"
+    },
+    {
+      "term": "H1063",
+      "source_id": 10225,
+      "locator": "Is 28:4, כְּבִכּוּרָהּ, H1063",
+      "claim": "Attestazione testuale e codifica del testimone interlineare"
+    },
+    {
+      "term": "H1063",
+      "source_key": "settanta-swete-isaia-28-4",
+      "locator": "Is 28:4, πρόδρομος σύκου",
+      "claim": "Esplicitazione del fico nella resa greca"
+    }
+  ]
+}
