@@ -1,0 +1,135 @@
+{
+  "phase": "A7-P05",
+  "scope": "complete structural post inventory comparison to P02",
+  "date": "2026-12-02",
+  "comparison": {
+    "pdb_term": {
+      "baseline_blob": "38c14de7fcc810b9994fa21745b00ebef2c5d87f",
+      "before_count": 210,
+      "after_count": 251,
+      "added": [
+        10308,
+        10309,
+        10310,
+        10324,
+        10325,
+        10326,
+        10341,
+        10342,
+        10343,
+        10359,
+        10360,
+        10361,
+        10376,
+        10377,
+        10378,
+        10393,
+        10394,
+        10395,
+        10411,
+        10412,
+        10413,
+        10429,
+        10430,
+        10431,
+        10441,
+        10445,
+        10446,
+        10464,
+        10465,
+        10466,
+        10482,
+        10483,
+        10484,
+        10501,
+        10502,
+        10503,
+        10518,
+        10519,
+        10520,
+        10532,
+        10533
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "id": 434,
+          "fields": [
+            "post_modified_gmt"
+          ],
+          "before_version": "2026-11-17 14:03:15",
+          "after_version": "2026-12-02 13:03:42"
+        },
+        {
+          "id": 672,
+          "fields": [
+            "post_modified_gmt"
+          ],
+          "before_version": "2026-11-27 20:44:57",
+          "after_version": "2026-12-02 13:04:05"
+        },
+        {
+          "id": 1809,
+          "fields": [
+            "post_modified_gmt"
+          ],
+          "before_version": "2026-11-27 20:44:51",
+          "after_version": "2026-12-02 13:04:09"
+        },
+        {
+          "id": 2094,
+          "fields": [
+            "post_modified_gmt"
+          ],
+          "before_version": "2026-11-27 19:35:55",
+          "after_version": "2026-12-02 13:04:27"
+        },
+        {
+          "id": 2713,
+          "fields": [
+            "post_modified_gmt"
+          ],
+          "before_version": "2026-11-27 19:37:18",
+          "after_version": "2026-12-02 13:04:32"
+        },
+        {
+          "id": 4318,
+          "fields": [
+            "post_modified_gmt"
+          ],
+          "before_version": "2026-11-23 16:20:10",
+          "after_version": "2026-12-02 13:04:01"
+        }
+      ],
+      "complete": true
+    },
+    "pdb_quote": {
+      "baseline_blob": "f4315e930d096b7115c51eac7cea038de9e3a8f9",
+      "before_count": 390,
+      "after_count": 390,
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "id": 10260,
+          "fields": [
+            "post_modified_gmt"
+          ],
+          "before_version": "2026-12-02 11:17:32",
+          "after_version": "2026-12-02 19:50:58"
+        }
+      ],
+      "complete": true
+    },
+    "pdb_plant": {
+      "baseline_blob": "d1b8d8a0d0984b3c2d83d5e02d0ada1047ab3a01",
+      "before_count": 261,
+      "after_count": 261,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "complete": true
+    }
+  },
+  "pass": true
+}
