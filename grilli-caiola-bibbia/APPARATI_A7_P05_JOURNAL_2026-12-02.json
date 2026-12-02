@@ -1,7 +1,7 @@
 {
   "phase": "A7-P05",
   "date": "2026-12-02",
-  "status": "completed_verified_pending_formal_approval",
+  "status": "approved_complete_with_reserves",
   "approval": {
     "L03_report": "approved",
     "L03_journal_commit": "2ac7d6ad26cffc94323c4bf0be994f3ffbdf60d7",
@@ -129,9 +129,14 @@
     "wpvibe_calls": 0,
     "images": 0,
     "A1_A6": "closed",
-    "A7": "completed_pending_formal_approval",
+    "A7": "closed_with_reserves",
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Formal approval of P05 and final A7 report. A8 only after separate authorization; no automatic start."
+  "next": "A8 preparation and separate read-only P01; no automatic edits",
+  "formal_approval": {
+    "date": "2026-12-02",
+    "statement": "Procediamo, in risposta al verbale conclusivo A7 e proposta di avviare A8",
+    "report_commit": "d84ea18c8ba5adbef836d0d19c2479b3fc7e1c29"
+  }
 }
