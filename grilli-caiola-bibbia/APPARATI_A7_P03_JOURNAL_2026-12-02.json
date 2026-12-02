@@ -1,7 +1,7 @@
 {
   "phase": "A7-P03",
   "date": "2026-12-02",
-  "status": "screening_complete_with_reserves_proposals_pending_approval",
+  "status": "approved_complete_with_reserves",
   "approval": "P02 approved; P03 read-only review and proposal authorized.",
   "P02_approval": {
     "matrix_commit": "14d6ac958783227f21a09f458c91b7a81d0ef2b2",
@@ -68,5 +68,10 @@
     "A8": "not_started",
     "all_prior_reserves": "retained"
   },
-  "next": "A7-P04-L01 after explicit approval of six editorial appends and four reused-source relations. L02 and L03 separate approvals, unresolved forms not automatically published; no repeated A6 audit."
+  "next": "A7-P04-L01 applied and verified; L02-G01 proposal pending approval.",
+  "formal_approval": {
+    "date": "2026-12-02",
+    "statement": "User explicitly approved A7-P03 report with all reserves and L01 six editorial appends plus four reused source links; no other writes.",
+    "previous_blob": "c1ce088a673c569b091faaff445c300c8bb710d0"
+  }
 }
