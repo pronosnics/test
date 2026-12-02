@@ -2,7 +2,7 @@
   "phase": "A6-P02",
   "date": "2026-12-02",
   "status": "complete_targeted_concordance_pending_approval",
-  "method": "Read-only native plugin. C = documented in atlas (not exegetical approval); P = partial/contextual; L = no appropriate autonomous quote found (not proof of absence from all bodies); R = problematic attribution/reference requiring P03. Status per assertion-reference link, not per verse. Direct candidates may be irrelevant to the plant; selected records distinguished. Multiple references and overlapping ranges retained. 34 quote bodies and meta read, 26 selected monographs read with targeted excerpts; all linked lemma/plant IDs resolved in inventories, 8 focused lemma readings plus native variant links; no full re-audit of all lemma bodies or sources.",
+  "method": "Read-only native plugin. C = documented in atlas (not exegetical approval); P = partial/contextual; L = no appropriate autonomous quote found (not proof of absence from all bodies); R = problematic attribution/reference requiring P03. Status per assertion-reference link, not per verse. Direct candidates may be irrelevant to the plant; selected records distinguished. Multiple references and overlapping ranges retained. 34 quote bodies and meta read, 26 selected monographs read with targeted excerpts; all linked lemma/plant IDs resolved in inventories, 9 focused lemma readings plus native variant links; no full re-audit of all lemma bodies or sources.",
   "counts": {
     "reference_links": 67,
     "assertions": 53,
@@ -31,7 +31,8 @@
       "P": 17,
       "L": 8,
       "R": 4
-    }
+    },
+    "focused_lemma_bodies": 9
   },
   "aliases": {
     "1Re 5:13": [
@@ -5782,7 +5783,7 @@
   "reserves": [
     "All A1–A5 reserves and A6-P01 reserves retained. No facsimile review, no independent biblical text or exegesis in P02.",
     "Coordinate comparison uses observed aliases, direct intervals, title scan and three confirmed alternate-numbering coordinates; missing means no appropriate independent sheet located, not absence from whole site. Coverage of wide ranges and semantic relevance distinguished; no creation quota.",
-    "26 monographs were read and excerpts retained; no all-site full-text search; all baseline linked lemma/plant IDs resolved, eight specific lemma bodies reread; source relations checked but individual editions/primary sources not reread in P02.",
+    "26 monographs were read and excerpts retained; no all-site full-text search; all baseline linked lemma/plant IDs resolved, nine specific lemma bodies reread; source relations checked but individual editions/primary sources not reread in P02.",
     "pdb_symbolism readable but not listed in atlas-schema quote fields; exact field text not located in local main of #139, where body discussion appears. No conclusion about write support or universal renderer behavior; no HTTP/head/CSS audit. Prefer scientific proposals for visible body, pending P03/P04.",
     "No WP modifications, WPVibe calls or images; A1–A5 closed, A7–A8 not started, BIB-R05 retained."
   ]
