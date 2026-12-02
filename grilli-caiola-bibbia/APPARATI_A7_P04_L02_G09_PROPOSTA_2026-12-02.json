@@ -1,179 +1,375 @@
 {
   "phase": "A7-P04-L02-G09",
   "date": "2026-12-02",
-  "status": "preliminary_scientific_proposal_no_wordpress_writes",
+  "status": "final_scientific_proposal_pending_explicit_approval",
   "register_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
   "terms": [
     {
       "key": "elate",
-      "lemma": "ἐλάτη",
-      "transliteration": "elátē",
-      "row": "T12-060",
-      "page": 192,
-      "taxon": "Platanus orientalis (label of historical table)",
-      "attestation": "ἐλάται",
+      "slug": "elate",
+      "title": "Elátē — ἐλάτη: abete e conifere nella Settanta",
+      "kind": "lemma",
+      "meta": {
+        "pdb_language": "grc",
+        "pdb_original_script": "ἐλάτη",
+        "pdb_transliteration": "elátē",
+        "pdb_variants": "elate (Tabella 12); ἐλάται (nominativo plurale, Ez 31:8)",
+        "pdb_gloss": "Abete; nome greco storico di conifere, con ulteriori accezioni in altri contesti.",
+        "pdb_lexicon_ref": "LSJ, s.v. ἐλάτη; LXX Ez 31:8",
+        "pdb_lexical_notes": "Distinguere ἐλάτη da πλάτανος e dalla denominazione ebraica ʿarmôn (H6196). Il lessico storico non stabilisce la specie moderna della conifera biblica.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Gli alberi del giardino in Ezechiele</h2><p>In Ezechiele 31:8 la Settanta secondo Swete usa il plurale ἐλάται nel confronto poetico con altri alberi. Il LSJ documenta il significato arboreo di abete, con ulteriori usi del vocabolo in altri contesti.</p><h2>Il confronto con il platano</h2><p>La Tabella 12 di Grilli Caiola, Guarrera e Travaglini colloca elate nella riga del platano orientale. Questa concordanza non identifica il termine greco con Platanus orientalis: occorre distinguere il testo della Settanta dal vocabolo ebraico ʿarmôn e dal greco πλάτανος. Le denominazioni botaniche storiche del lessico non dimostrano una determinazione specifica di Abies per il passo.</p>",
+      "compare_terms": [
+        2351,
+        2359
+      ],
+      "candidate_quotes": [
+        2353
+      ],
+      "compare_plants": [
+        2336
+      ],
+      "register_row": "T12-060",
       "locator": "Ez 31:8",
-      "gloss": "Abete, conifera; anche usi figurati o derivati",
-      "assessment": "Swete Ez 31:8 attesta ἐλάται nel confronto con cipressi e pini. LSJ letto direttamente, sensi arborei riferiti ad abeti e altri sensi (remo, imbarcazione, spata della palma, alga). Non trasferire l'identificazione dell'ebraico ʿarmôn al greco, né dedurre Abies cephalonica dalla voce lessicografica. Distinguere πλάτανος #2359; fonte Rahlfs #5730 esistente, metadati incompleti."
+      "attestation": "ἐλάται"
     },
     {
       "key": "balanos",
-      "lemma": "βάλανος",
-      "transliteration": "bálanos",
-      "row": "T12-063",
-      "page": 192,
-      "taxon": "Quercus calliprinos; Quercus ithaburensis",
-      "attestation": "βάλανον; Βάλανος πένθους",
+      "slug": "balanos",
+      "title": "Bálanos — βάλανος: ghianda e quercia nella Settanta",
+      "kind": "lemma",
+      "meta": {
+        "pdb_language": "grc",
+        "pdb_original_script": "βάλανος",
+        "pdb_transliteration": "bálanos",
+        "pdb_variants": "balanos (Tabella 12); βάλανον (accusativo, Gen 35:8); Βάλανος πένθους (Gen 35:8)",
+        "pdb_gloss": "Ghianda; per estensione, albero che produce ghiande; altri sensi secondo il contesto.",
+        "pdb_lexicon_ref": "LSJ, s.v. βάλανος (estratto indicizzato); LXX Gen 35:8",
+        "pdb_lexical_notes": "Il LSJ cita Genesi 35:8 per l'accezione arborea. Distinguere δρῦς e le denominazioni ebraiche ʾallôn, ʾēlôn e ʾēlāh; nessuna determinazione specifica di Quercus. L'accesso alla pagina autonoma LSJ non è riuscito.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>La quercia del lutto</h2><p>In Genesi 35:8 la Settanta secondo Swete descrive la sepoltura di Debora sotto una βάλανος, alla quale viene attribuito il nome Βάλανος πένθους. Il LSJ registra il significato di ghianda e quello dell'albero che la produce, citando proprio questo versetto.</p><h2>Significato e limiti botanici</h2><p>Il nome può estendersi a frutti simili e, in altri contesti, assumere significati differenti. La Tabella 12 lo accosta alle querce sotto le denominazioni Quercus calliprinos e Quercus ithaburensis. La concordanza storica non consente di attribuire il racconto a una specie moderna precisa.</p>",
+      "compare_terms": [
+        563,
+        562,
+        561,
+        10413
+      ],
+      "candidate_quotes": [],
+      "compare_plants": [
+        2464,
+        2540,
+        2455
+      ],
+      "register_row": "T12-063",
       "locator": "Gen 35:8",
-      "gloss": "Ghianda; in Gen 35:8 denominazione arborea",
-      "assessment": "Swete Gen 35:8 attesta l'albero sotto cui viene sepolta Debora e la sua denominazione. LSJ indicizzato conferma ghianda e denominazioni composte con altri referenti; nessuna determinazione specifica di Quercus. Distinguere δρῦς #10413, ʾallôn #563 e altri lemmi; pagina autonoma LSJ non accessibile."
+      "attestation": "βάλανον; Βάλανος πένθους"
     },
     {
       "key": "xyla_asepta",
-      "lemma": "ξύλα ἄσηπτα",
-      "transliteration": "xýla ásēpta",
-      "kind": "locuzione",
-      "row": "T12-001",
-      "page": 190,
-      "taxon": "Abies cilicica (label of historical table)",
-      "attestation": "ξύλα ἄσηπτα; ξύλων ἀσήπτων",
+      "slug": "xyla-asepta",
+      "title": "Xýla ásēpta — ξύλα ἄσηπτα: locuzione del legname resistente alla decomposizione",
+      "kind": "locuzione_di_materiale",
+      "meta": {
+        "pdb_language": "grc",
+        "pdb_original_script": "ξύλα ἄσηπτα",
+        "pdb_transliteration": "xýla ásēpta",
+        "pdb_variants": "xyla asepta (Tabella 12); ξύλων ἀσήπτων (genitivo plurale, Es 25:9; 30:1,5)",
+        "pdb_gloss": "Locuzione greca di materiale: legname resistente alla decomposizione; non è il nome di una pianta.",
+        "pdb_lexicon_ref": "LXX Swete Es 25:5,9,12; 30:1,5; Bevacqua 2021, pp. 34, 36–37",
+        "pdb_lexical_notes": "Locuzione nominale costituita da sostantivo e aggettivo al neutro plurale. La resa greca descrive il materiale e non una specie. Confrontare ʿăṣê šiṭṭîm e shiṭṭāh H7848 senza identificazione automatica con Abies cilicica. L'influenza di Teofrasto è un'ipotesi argomentata da Bevacqua, non una prova diretta di dipendenza o identificazione archeobotanica. Numerazione dei versetti secondo Swete digitale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Locuzione greca di materiale</h2><p>In Esodo 25:5,9,12 e 30:1,5, nella numerazione digitale della Settanta secondo Swete, ricorrono le forme ξύλα ἄσηπτα e ξύλων ἀσήπτων in riferimento al legname del Tabernacolo e dei suoi arredi. La locuzione designa legni resistenti alla decomposizione, non un nome botanico specifico.</p><h2>Il confronto con l'ebraico e Teofrasto</h2><p>Il testo ebraico parla del legname di šiṭṭîm, tradizionalmente interpretato come acacia. Bevacqua (2021, pp. 34, 36–37) propone che la scelta greca eviti l'ambiguità di ἄκανθα e riprenda la descrizione teofrastea della durabilità del legno. È una ricostruzione storico-filologica da distinguere dalla determinazione botanica del materiale originale.</p><h2>Limiti della concordanza</h2><p>La Tabella 12 riporta la locuzione nella riga di Abies cilicica. Tale posizione nella fonte storica non autorizza a identificarla con l'abete di Cilicia. Non si può dedurre un taxon moderno certo dalla proprietà del legname.</p>",
+      "compare_terms": [
+        4373,
+        1556
+      ],
+      "candidate_quotes": [],
+      "compare_plants": [
+        4328
+      ],
+      "register_row": "T12-001",
       "locator": "Es 25:5,9,12; Es 30:1,5",
-      "gloss": "Legni resistenti alla decomposizione",
-      "assessment": "Swete attesta la locuzione per materiali del Tabernacolo, non un nome specifico di abete. Confronto con shittim #4373. Bevacqua (2021), abstract istituzionale, interpreta la resa greca del legname d'acacia e propone un influsso di Teofrasto; testo integrale riservato. Proposta come locuzione di materiale, non lemma specifico né associazione botanica."
+      "attestation": "ξύλα ἄσηπτα; ξύλων ἀσήπτων"
     }
   ],
   "sources": [
     {
       "key": "elate_swete",
+      "slug": "settanta-swete-elate-ezechiele-31-8",
       "title": "Settanta (Swete) — Ezechiele 31:8, ἐλάται",
-      "url": "https://biblehub.com/sepd/ezekiel/31.htm",
-      "locator": "Ez 31:8",
-      "verification": "testo letto direttamente; #5730 Rahlfs esistente, distinta edizione ma metadata incompleti; non prova di testimoni indipendenti"
+      "meta": {
+        "pdb_authors": "Henry Barclay Swete (edizione greca); tradizione della Settanta",
+        "pdb_title_full": "Settanta (Swete) — Ezechiele 31:8, ἐλάται",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Bible Hub",
+        "pdb_edition": "Trascrizione digitale della Settanta secondo Swete; numerazione della risorsa",
+        "pdb_url": "https://biblehub.com/sepd/ezekiel/31.htm",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>In Ezechiele 31:8 la Settanta secondo Swete usa ἐλάται nel paragone arboreo. Il riferimento lessicale greco non autorizza a identificare la conifera con il platano associato al vocabolo ebraico ʿarmôn.</p><p><a href=\"https://biblehub.com/sepd/ezekiel/31.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Testo letto direttamente; #5730 Rahlfs distinto per edizione dichiarata, metadati incompleti: non prova di testimoni indipendenti."
     },
     {
       "key": "elate_lsj",
+      "slug": "lsj-elate",
       "title": "Liddell–Scott–Jones — ἐλάτη",
-      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n33436/",
-      "locator": "s.v. ἐλάτη",
-      "verification": "voce autonoma letta direttamente, sensi I–IV"
+      "meta": {
+        "pdb_authors": "Henry George Liddell; Robert Scott; Henry Stuart Jones; Roderick McKenzie",
+        "pdb_title_full": "Liddell–Scott–Jones — ἐλάτη",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Scaife ATLAS / Perseus",
+        "pdb_edition": "LSJ, trascrizione digitale, lsj-n33436",
+        "pdb_url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n33436/",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>Il LSJ registra ἐλάτη con significati arborei riferiti agli abeti e ulteriori accezioni contestuali. Le denominazioni botaniche del dizionario storico non determinano automaticamente la specie in Ezechiele 31:8.</p><p><a href=\"https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n33436/\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Voce autonoma lsj-n33436 letta direttamente, senso arboreo verificato."
     },
     {
       "key": "balanos_lsj",
+      "slug": "lsj-balanos",
       "title": "Liddell–Scott–Jones — βάλανος",
-      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n19236/",
-      "locator": "s.v. βάλανος",
-      "verification": "estratto indicizzato pertinente; pagina autonoma non accessibile"
+      "meta": {
+        "pdb_authors": "Henry George Liddell; Robert Scott; Henry Stuart Jones; Roderick McKenzie",
+        "pdb_title_full": "Liddell–Scott–Jones — βάλανος",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Scaife ATLAS / Perseus",
+        "pdb_edition": "LSJ, trascrizione digitale, lsj-n19236",
+        "pdb_url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n19236/",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>Il LSJ registra il significato di ghianda e l'estensione all'albero che la produce, con rinvio a Genesi 35:8. Il vocabolo comprende anche altri referenti secondo il contesto; non è una denominazione specifica di Quercus. La pagina autonoma non è stata accessibile; è disponibile l'estratto indicizzato pertinente.</p><p><a href=\"https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n19236/\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Estratto indicizzato lsj-n19236 con senso arboreo e riferimento esplicito LXX Ge. 35.8; apertura autonoma non riuscita."
     },
     {
       "key": "xyla_swete",
+      "slug": "settanta-swete-xyla-asepta-esodo-25",
       "title": "Settanta (Swete) — Esodo 25, ξύλα ἄσηπτα",
-      "url": "https://biblehub.com/sepd/exodus/25.htm",
-      "locator": "Es 25:5,9,12",
-      "verification": "testo letto direttamente, numerazione digitale Swete"
+      "meta": {
+        "pdb_authors": "Henry Barclay Swete (edizione greca); tradizione della Settanta",
+        "pdb_title_full": "Settanta (Swete) — Esodo 25, ξύλα ἄσηπτα",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Bible Hub",
+        "pdb_edition": "Trascrizione digitale della Settanta secondo Swete; numerazione della risorsa",
+        "pdb_url": "https://biblehub.com/sepd/exodus/25.htm",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>Esodo 25:5,9,12, nella numerazione digitale Swete, contiene la locuzione ξύλα ἄσηπτα e la forma genitiva ξύλων ἀσήπτων. Il testo descrive il legname destinato al Tabernacolo e ai suoi arredi, non una determinazione botanica moderna.</p><p><a href=\"https://biblehub.com/sepd/exodus/25.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Testo letto direttamente. Distinguere la numerazione Swete da quella ebraica/traduzioni: 25:9 e 25:12 corrispondono rispettivamente a 25:10 e 25:13 nella numerazione ebraica."
     },
     {
       "key": "bevacqua",
+      "slug": "bevacqua-2021-theophrastus-septuagint-wood-tabernacle",
       "title": "Bevacqua (2021) — Theophrastus and the Septuagint: the wood of the Tabernacle between Hebrew and Greek",
-      "author": "Flavio Bevacqua",
-      "year": 2021,
-      "journal": "Semitica et Classica",
-      "volume": 14,
-      "pages": "33–38",
-      "doi": "10.1484/J.SEC.5.129517",
-      "url": "https://www.research.unipd.it/handle/11577/3541406?mode=complete",
-      "locator": "abstract",
-      "verification": "metadati e abstract istituzionali letti direttamente; full text riservato; non certificare lettura integrale"
+      "meta": {
+        "pdb_authors": "Flavio Bevacqua",
+        "pdb_title_full": "Theophrastus and the Septuagint: the wood of the Tabernacle between Hebrew and Greek",
+        "pdb_year": 2021,
+        "pdb_source_type": "article",
+        "pdb_publisher": "Semitica et Classica 14 (2021), pp. 33–38; Brepols",
+        "pdb_edition": "",
+        "pdb_url": "https://www.research.unipd.it/handle/11577/3541406?mode=complete",
+        "pdb_doi": "10.1484/J.SEC.5.129517",
+        "pdb_rights": "Analisi originale e rinvio alla risorsa; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>Bevacqua esamina la resa greca di ʿăṣê šiṭṭîm e propone che la descrizione del legno resistente alla decomposizione derivi dalla conoscenza della Historia plantarum di Teofrasto. L'argomentazione confronta l'ambiguità di ἄκανθα con la descrizione della resistenza del legno in HP 4.2.8. L'ipotesi riguarda la tecnica di traduzione, non identifica una specie moderna del materiale originale. Metadati e abstract istituzionali verificati; argomentazione e conclusioni consultate nella trascrizione testuale disponibile su <a href=\"https://www.academia.edu/73759503/Theophrastus_and_the_Septuagint_the_wood_of_the_Tabernacle_between_Hebrew_and_Greek\">Academia.edu</a>. Il facsimile editoriale del deposito istituzionale resta ad accesso riservato.</p><p><a href=\"https://www.research.unipd.it/handle/11577/3541406?mode=complete\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Università di Padova: autore, anno, rivista, vol. 14, pp. 33–38, DOI verificati; testo esteso HTML Academia consultato, pp. 34, 36–37, inclusa conclusione; non certificata collazione facsimile o di ogni nota. Non si dichiara consultazione indipendente di HP."
     }
   ],
   "source_links": [
     {
       "term": "elate",
       "source_key": "elate_swete",
-      "locator": "Ez 31:8"
+      "locator": "Ez 31:8",
+      "claim": "Attestazione testuale della denominazione o locuzione greca"
     },
     {
       "term": "elate",
       "source_key": "elate_lsj",
-      "locator": "s.v. ἐλάτη"
+      "locator": "s.v. ἐλάτη",
+      "claim": "Significati lessicografici storici e limiti tassonomici"
     },
     {
       "term": "elate",
       "source_id": 775,
-      "locator": "Tabella 12, p.192, Platanus orientalis"
+      "locator": "Tabella 12, p.192, Platanus orientalis",
+      "claim": "Concordanza storica comparativa, non determinazione botanica"
     },
     {
       "term": "balanos",
       "source_id": 10427,
-      "locator": "Gen 35:8, βάλανον; Βάλανος πένθους"
+      "locator": "Gen 35:8, βάλανον; Βάλανος πένθους",
+      "claim": "Attestazione testuale della denominazione o locuzione greca"
     },
     {
       "term": "balanos",
       "source_key": "balanos_lsj",
-      "locator": "s.v. βάλανος"
+      "locator": "s.v. βάλανος",
+      "claim": "Significati lessicografici storici e limiti tassonomici"
     },
     {
       "term": "balanos",
       "source_id": 775,
-      "locator": "Tabella 12, p.192, Quercus calliprinos; Quercus ithaburensis"
+      "locator": "Tabella 12, p.192, Quercus calliprinos; Quercus ithaburensis",
+      "claim": "Concordanza storica comparativa, non determinazione botanica"
     },
     {
       "term": "xyla_asepta",
       "source_key": "xyla_swete",
-      "locator": "Es 25:5,9,12"
+      "locator": "Es 25:5,9,12",
+      "claim": "Attestazione testuale della denominazione o locuzione greca"
     },
     {
       "term": "xyla_asepta",
       "source_id": 10425,
-      "locator": "Es 30:1,5, ξύλων ἀσήπτων"
+      "locator": "Es 30:1,5, ξύλων ἀσήπτων",
+      "claim": "Attestazione testuale della denominazione o locuzione greca"
     },
     {
       "term": "xyla_asepta",
       "source_key": "bevacqua",
-      "locator": "abstract; pp.33–38 bibliographic extent, not full text read"
+      "locator": "pp. 34, 36–37 (testo HTML consultato; facsimile non verificato)",
+      "claim": "Ipotesi di tecnica traduttiva e confronto con Teofrasto, non prova specie-specifica"
     },
     {
       "term": "xyla_asepta",
       "source_id": 775,
-      "locator": "Tabella 12, p.190, Abies cilicica (historical concordance only)"
+      "locator": "Tabella 12, p.190, Abies cilicica (historical concordance only)",
+      "claim": "Concordanza storica comparativa, non determinazione botanica"
     }
   ],
   "counts": {
-    "terms": 2,
-    "locutions": 1,
-    "new_source_candidates": 5,
-    "reused_sources": [
-      775,
-      10425,
-      10427
-    ],
-    "link_candidates": 10
+    "new_terms": 2,
+    "new_locutions": 1,
+    "new_pdb_term_records": 3,
+    "new_sources": 5,
+    "reused_sources": 3,
+    "bibliographic_links": 10,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0
   },
   "preflight": {
     "live_terms": 234,
     "normalized_candidate_matches": 0,
     "source_records": 2605,
-    "exact_url_matches": 0,
-    "targeted_existing_source": 5730,
-    "source_5730_limitation": "Rahlfs title/body, absent metadata, not changed or linked in preliminary scope",
+    "exact_title_doi_url_matches": 0,
+    "source_search_queries": 29,
+    "source_related_review": [
+      5730,
+      2340,
+      4384,
+      4362,
+      775,
+      10425,
+      10427
+    ],
+    "comparison_versions": {
+      "561": "2026-11-27 11:57:31",
+      "562": "2026-11-17 17:26:50",
+      "563": "2026-11-28 07:58:49",
+      "775": "2026-11-28 08:20:48",
+      "1556": "2026-11-27 03:29:37",
+      "2336": "2026-12-02 07:32:40",
+      "2340": "2026-11-24 20:10:06",
+      "2351": "2026-11-21 14:07:34",
+      "2353": "2026-11-21 14:08:02",
+      "2359": "2026-11-21 14:09:34",
+      "2455": "2026-11-27 13:14:55",
+      "2464": "2026-11-27 14:41:37",
+      "2540": "2026-11-27 14:41:05",
+      "4328": "2026-11-27 14:04:54",
+      "4362": "2026-11-23 17:22:57",
+      "4373": "2026-11-27 01:51:51",
+      "4384": "2026-11-23 19:32:52",
+      "5730": "2026-11-25 07:12:27",
+      "10413": "2026-12-02 15:44:06",
+      "10425": "2026-12-02 16:44:30",
+      "10427": "2026-12-02 16:44:33"
+    },
     "reuse_versions": {
       "775": "2026-11-28 08:20:48",
       "10425": "2026-12-02 16:44:30",
       "10427": "2026-12-02 16:44:33"
     },
-    "limitation": "Exact URL and selected title checks, author/DOI targeted list search no result; full dedup titles/DOI, variant URLs, schema for locution, payload and snapshots pending. Reused chapter URL records focus on different verses; preserve existing title/body."
+    "backup": {
+      "status": "recent_success_database_reported",
+      "started_site": "2026-12-02T09:56:19+01:00",
+      "components_reported": 5,
+      "physical_files_verified": false,
+      "restore_tested": false
+    },
+    "schema": {
+      "type": "pdb_term",
+      "fields": "pdb_original_script,pdb_transliteration,pdb_gloss,pdb_language strings; no dedicated locution field exposed",
+      "ability": "atlas-create-draft accepts string content, title, slug and meta object; no private sanitizer simulation",
+      "observed_multiword_script": [
+        683,
+        1822,
+        2218,
+        2238,
+        2250
+      ],
+      "classification": "explicit in title, gloss, notes and body; kind property only in GitHub proposal, not sent as invented WP metadata",
+      "validation": "read-only compatibility plausible; actual acceptance and renderer test after explicit approval and before publication; stop if data mismatch"
+    },
+    "register_blob": "b12781de72a4ac1d00b8c1de69272f583a2fb7b7",
+    "matrix_blob": "3b7557d832ed529943990327e272ed30436fe9b1",
+    "p03_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
+    "quote_inventory": 390,
+    "quote_coordinate_results": {
+      "Ez31:8": [
+        2353
+      ],
+      "Gen35:8": [],
+      "Es25:5": [],
+      "Es25:9": [],
+      "Es25:12": [],
+      "Es30:1": [],
+      "Es30:5": []
+    },
+    "limitation": "Exact title/DOI/URL variants and normalized term scan plus targeted review, not exhaustive semantic equivalence."
   },
   "reserves": [
-    "All prior reservations retained.",
-    "Gen 12:6 and thymiama eleventh link separate.",
+    "All prior reservations retained, including A1–A6, BIB-R05, A7 and G01–G08.",
     "No forced botanical equivalence, no independent-witness claim for Swete/Rahlfs; no source #5730 metadata edits.",
-    "LSJ βάλανος page not accessible; Bevacqua abstract only; no full text claimed.",
-    "Locution separate classification from plant lemma; if schema cannot represent appropriately, defer and propose alternative.",
-    "No new passage terms, quotes, identifications, images or WPVibe."
+    "LSJ βάλανος standalone page unavailable, indexed pertinent sense checked; Bevacqua institutional facsimile restricted; extended text HTML read, no original page-by-page collation.",
+    "Locution classified textually, no dedicated structured field exposed; actual draft validation deferred until approval.",
+    "No physical backup verification/restore, no public renderer check in proposal phase, no exhaustive semantic duplicate guarantee.",
+    "No new passage terms, quotes, identifications, images or WPVibe. Gen12:6 and eleventh link separate."
   ],
   "constraints": {
     "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
     "A1_A6": "closed",
     "A8": "not_started",
     "B": "not_started"
-  }
+  },
+  "preliminary_blob": "1de43bcd1d746e1c9585cd23947d07c3e144dceb",
+  "reused_source_ids": [
+    775,
+    10425,
+    10427
+  ],
+  "decisions": [
+    "Preserve scope 2 lemmas, 1 locution, 5 sources, 3 reuses, 10 links. Represent locution textually in pdb_term; no invented schema field; conditional on approved draft readback.",
+    "Reused #10425 and #10427 point to full chapters but titles and bodies focus on other verses; precise link locator, no modifications to existing records.",
+    "#5730 Rahlfs existing, incomplete metadata, keep unchanged; Swete separately documented edition, no independent-witness claim.",
+    "Bevacqua locator upgraded from abstract to text HTML pp. 34,36–37; retain facsimile reserve. Same DOI and candidate source, no additional source record.",
+    "Exact quote coordinates absent for Gen35:8 and checked Ex25/30 verses. Record candidate review separately; reconcile Swete vs Hebrew verse numbering first; no new citations or associations.",
+    "Gen12:6 and thymiama eleventh link remain separate."
+  ]
 }
