@@ -1,0 +1,164 @@
+{
+  "phase": "A7-P04-L02-G10",
+  "date": "2026-12-02",
+  "status": "preliminary_scientific_proposal_no_wordpress_writes_blocked_pending_G09_resolution",
+  "register_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
+  "terms": [
+    {
+      "key": "bad",
+      "lemma": "בַּד",
+      "transliteration": "baḏ",
+      "strong": "H906",
+      "row": "T12-041",
+      "page": 191,
+      "attestation": "בָד",
+      "locator": "Es 28:42",
+      "gloss": "Lino o tessuto di lino bianco",
+      "assessment": "BDB I. בַּד, בָּד distingue il nome del tessuto; Es 28:42 letto nell'interlineare ebraico, indumenti sacerdotali. Distinguere omonimi H905 e altri sensi; non prova specie-specifica."
+    },
+    {
+      "key": "buts",
+      "lemma": "בּוּץ",
+      "transliteration": "bûṣ",
+      "strong": "H948",
+      "row": "T12-041",
+      "page": 191,
+      "attestation": "הַבֻּץ",
+      "locator": "1 Cr 4:21",
+      "gloss": "Bis(s)o, tessuto fine",
+      "assessment": "BDB registra il bisso, tradizionalmente lino fine egiziano, etimologia discussa. Interlineare 1 Cr 4:21: famiglie dei lavoratori del tessuto; non prova indipendente della fibra o specie."
+    },
+    {
+      "key": "shesh",
+      "lemma": "שֵׁשׁ",
+      "transliteration": "šēš",
+      "strong": "H8336",
+      "row": "T12-041",
+      "page": 191,
+      "attestation": "וְשֵׁשׁ",
+      "locator": "Es 25:4",
+      "gloss": "Lino fine, filato o tessuto",
+      "assessment": "BDB distingue III. שֵׁשׁ tessuto/filato da II. שֵׁשׁ pietra/marmo e dal numerale. Es 25:4 letto direttamente; non un binomio botanico."
+    }
+  ],
+  "sources": [
+    {
+      "key": "bad_bdb",
+      "title": "Brown–Driver–Briggs — בַּד (H906), senso tessile",
+      "url": "https://biblehub.com/bdb/906.htm",
+      "verification": "voce letta direttamente",
+      "locator": "H906"
+    },
+    {
+      "key": "bad_text",
+      "title": "Testo ebraico — Es 28:42, בָד",
+      "url": "https://biblehub.com/text/exodus/28-42.htm",
+      "verification": "interlineare morfologico letto direttamente",
+      "locator": "Es 28:42"
+    },
+    {
+      "key": "buts_bdb",
+      "title": "Brown–Driver–Briggs — בּוּץ (H948), senso tessile",
+      "url": "https://biblehub.com/bdb/948.htm",
+      "verification": "voce letta direttamente",
+      "locator": "H948"
+    },
+    {
+      "key": "buts_text",
+      "title": "Testo ebraico — 1 Cr 4:21, הַבֻּץ",
+      "url": "https://biblehub.com/text/1_chronicles/4-21.htm",
+      "verification": "interlineare morfologico letto direttamente",
+      "locator": "1 Cr 4:21"
+    },
+    {
+      "key": "shesh_bdb",
+      "title": "Brown–Driver–Briggs — שֵׁשׁ (H8336), senso tessile",
+      "url": "https://biblehub.com/bdb/8336.htm",
+      "verification": "voce letta direttamente",
+      "locator": "H8336"
+    },
+    {
+      "key": "shesh_text",
+      "title": "Testo ebraico — Es 25:4, וְשֵׁשׁ",
+      "url": "https://biblehub.com/text/exodus/25-4.htm",
+      "verification": "interlineare morfologico letto direttamente",
+      "locator": "Es 25:4"
+    }
+  ],
+  "source_links": [
+    {
+      "term": "bad",
+      "source_key": "bad_bdb",
+      "locator": "H906"
+    },
+    {
+      "term": "bad",
+      "source_key": "bad_text",
+      "locator": "Es 28:42"
+    },
+    {
+      "term": "bad",
+      "source_id": 775,
+      "locator": "Tabella 12, p. 191, Linum usitatissimum"
+    },
+    {
+      "term": "buts",
+      "source_key": "buts_bdb",
+      "locator": "H948"
+    },
+    {
+      "term": "buts",
+      "source_key": "buts_text",
+      "locator": "1 Cr 4:21"
+    },
+    {
+      "term": "buts",
+      "source_id": 775,
+      "locator": "Tabella 12, p. 191, Linum usitatissimum"
+    },
+    {
+      "term": "shesh",
+      "source_key": "shesh_bdb",
+      "locator": "H8336"
+    },
+    {
+      "term": "shesh",
+      "source_key": "shesh_text",
+      "locator": "Es 25:4"
+    },
+    {
+      "term": "shesh",
+      "source_id": 775,
+      "locator": "Tabella 12, p. 191, Linum usitatissimum"
+    }
+  ],
+  "counts": {
+    "terms": 3,
+    "new_source_candidates": 6,
+    "reused_sources": [
+      775
+    ],
+    "link_candidates": 9
+  },
+  "preflight": {
+    "live_terms": 237,
+    "includes_draft_10441": true,
+    "source_records": 2608,
+    "exact_matches_for_bdb_strongs_urls": 0,
+    "normalized_term_matches": 0,
+    "limitation": "Interlinear URLs and all titles not yet checked; targeted BDB/Strong URL scan only. Compare #8726/#8724/#8712 and #1976, snapshot and final payload pending."
+  },
+  "reserves": [
+    "All prior reservations retained.",
+    "G09 remains open: draft #10441, two dependent sources and four links held. Do not start G10 writes or close G09 without resolving preview gate.",
+    "Gen 12:6 and thymiama eleventh link separate.",
+    "No forced botanical equivalence, textile terms not taxonomic assertions; distinguish homographs and BDB senses.",
+    "No new passage terms, quotes, identifications, images or WPVibe."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "B": "not_started"
+  }
+}
