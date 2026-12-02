@@ -1,6 +1,6 @@
 {
   "phase": "A6-P02",
-  "scope": "live all-status quote inventory; interval overlap, not equivalence; book code mapping provisional",
+  "scope": "live all-status inventory, canonical codes and observed aliases, direct chapter/verse overlap only; alternative numbering and text search separate",
   "inventory_count": 373,
   "book_codes": {
     "Nm": "NUM",
@@ -60,7 +60,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia 1649 (trascrizione digitale)"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -101,7 +102,8 @@
             "pdb_translation_name": [
               "Parafrasi italiana del testo ebraico e confronto Settanta"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -146,7 +148,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia storica 1649"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -187,7 +190,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia storica 1649"
             ]
-          }
+          },
+          "match": "covers_interval"
         },
         {
           "id": 2720,
@@ -219,7 +223,8 @@
             "pdb_translation_name": [
               "Parafrasi italiana originale"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -256,7 +261,8 @@
             "pdb_translation_name": [
               "Parafrasi redazionale originale, confronto con ebraico H6196 e traduzioni storiche"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -297,7 +303,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia storica 1649"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -334,7 +341,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia 1649 (trascrizione digitale confrontata)"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -371,7 +379,8 @@
             "pdb_translation_name": [
               "Parafrasi italiana originale"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -412,7 +421,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia 1649 (trascrizione digitale confrontata)"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -453,7 +463,8 @@
             "pdb_translation_name": [
               "Bibbia Diodati, versione storica riveduta 1821"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -494,7 +505,41 @@
             "pdb_translation_name": [
               "Sintesi redazionale; confronto CEI 2008 e testo greco"
             ]
-          }
+          },
+          "match": "overlaps_only"
+        },
+        {
+          "id": 2051,
+          "title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+          "status": "publish",
+          "modified": "2026-11-25 09:08:55",
+          "meta": {
+            "pdb_editorial_status": [
+              ""
+            ],
+            "pdb_bible_book": [
+              "Siracide"
+            ],
+            "pdb_chapter": [
+              "24"
+            ],
+            "pdb_verse_start": [
+              "14"
+            ],
+            "pdb_verse_end": [
+              "14"
+            ],
+            "pdb_reference_label": [
+              "Siracide 24:14"
+            ],
+            "pdb_testament": [
+              "Antico Testamento"
+            ],
+            "pdb_translation_name": [
+              "Parafrasi redazionale originale"
+            ]
+          },
+          "match": "overlaps_only"
         },
         {
           "id": 7755,
@@ -526,7 +571,8 @@
             "pdb_translation_name": [
               "Parafrasi italiana originale"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -536,7 +582,41 @@
     },
     {
       "ref": "Ct 6:2",
-      "candidates": []
+      "candidates": [
+        {
+          "id": 1858,
+          "title": "Cantico 6:2–3 — Il giardino e la raccolta dei gigli",
+          "status": "publish",
+          "modified": "2026-11-25 23:05:01",
+          "meta": {
+            "pdb_editorial_status": [
+              "revisionata"
+            ],
+            "pdb_bible_book": [
+              "Cantico dei Cantici"
+            ],
+            "pdb_chapter": [
+              "6"
+            ],
+            "pdb_verse_start": [
+              "2"
+            ],
+            "pdb_verse_end": [
+              "3"
+            ],
+            "pdb_reference_label": [
+              "Cantico 6:2–3"
+            ],
+            "pdb_testament": [
+              "Antico Testamento"
+            ],
+            "pdb_translation_name": [
+              "Parafrasi redazionale italiana"
+            ]
+          },
+          "match": "covers_interval"
+        }
+      ]
     },
     {
       "ref": "Mt 2:11",
@@ -571,7 +651,8 @@
             "pdb_translation_name": [
               "Parafrasi redazionale, senza riproduzione letterale"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -608,7 +689,8 @@
             "pdb_translation_name": [
               "Parafrasi redazionale originale"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -645,7 +727,8 @@
             "pdb_translation_name": [
               "Parafrasi italiana originale"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -690,7 +773,8 @@
             "pdb_translation_name": [
               "Bibbia Diodati, versione storica riveduta 1821"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -727,7 +811,8 @@
             "pdb_translation_name": [
               "Parafrasi italiana originale"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -764,13 +849,47 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia riveduta 1821"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
     {
       "ref": "Sir 24:1–14",
       "candidates": [
+        {
+          "id": 2051,
+          "title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+          "status": "publish",
+          "modified": "2026-11-25 09:08:55",
+          "meta": {
+            "pdb_editorial_status": [
+              ""
+            ],
+            "pdb_bible_book": [
+              "Siracide"
+            ],
+            "pdb_chapter": [
+              "24"
+            ],
+            "pdb_verse_start": [
+              "14"
+            ],
+            "pdb_verse_end": [
+              "14"
+            ],
+            "pdb_reference_label": [
+              "Siracide 24:14"
+            ],
+            "pdb_testament": [
+              "Antico Testamento"
+            ],
+            "pdb_translation_name": [
+              "Parafrasi redazionale originale"
+            ]
+          },
+          "match": "overlaps_only"
+        },
         {
           "id": 7755,
           "title": "Siracide 24:13 — Il cedro del Libano e il cipresso dell’Ermon",
@@ -801,7 +920,8 @@
             "pdb_translation_name": [
               "Parafrasi italiana originale"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -838,7 +958,8 @@
             "pdb_translation_name": [
               "Parafrasi italiana originale"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -875,7 +996,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia storica 1649"
             ]
-          }
+          },
+          "match": "covers_interval"
         },
         {
           "id": 2432,
@@ -907,7 +1029,8 @@
             "pdb_translation_name": [
               "Parafrasi editoriale italiana originale, NON trascrizione letterale di una Bibbia"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -944,7 +1067,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia storica 1649"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -985,7 +1109,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia 1649 — breve estratto verificato su trascrizione digitale"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -1022,7 +1147,8 @@
             "pdb_translation_name": [
               "Bibbia CEI 2008 — breve estratto del testo deuterocanonico"
             ]
-          }
+          },
+          "match": "overlaps_only"
         },
         {
           "id": 1144,
@@ -1054,7 +1180,41 @@
             "pdb_translation_name": [
               "Sintesi redazionale; confronto CEI 2008 e testo greco"
             ]
-          }
+          },
+          "match": "overlaps_only"
+        },
+        {
+          "id": 2051,
+          "title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+          "status": "publish",
+          "modified": "2026-11-25 09:08:55",
+          "meta": {
+            "pdb_editorial_status": [
+              ""
+            ],
+            "pdb_bible_book": [
+              "Siracide"
+            ],
+            "pdb_chapter": [
+              "24"
+            ],
+            "pdb_verse_start": [
+              "14"
+            ],
+            "pdb_verse_end": [
+              "14"
+            ],
+            "pdb_reference_label": [
+              "Siracide 24:14"
+            ],
+            "pdb_testament": [
+              "Antico Testamento"
+            ],
+            "pdb_translation_name": [
+              "Parafrasi redazionale originale"
+            ]
+          },
+          "match": "overlaps_only"
         },
         {
           "id": 7755,
@@ -1086,7 +1246,8 @@
             "pdb_translation_name": [
               "Parafrasi italiana originale"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -1123,7 +1284,8 @@
             "pdb_translation_name": [
               "Bibbia Diodati, versione storica riveduta 1821"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
     },
@@ -1164,7 +1326,8 @@
             "pdb_translation_name": [
               "Bibbia CEI 2008 — breve estratto del testo deuterocanonico"
             ]
-          }
+          },
+          "match": "overlaps_only"
         },
         {
           "id": 1144,
@@ -1196,7 +1359,41 @@
             "pdb_translation_name": [
               "Sintesi redazionale; confronto CEI 2008 e testo greco"
             ]
-          }
+          },
+          "match": "overlaps_only"
+        },
+        {
+          "id": 2051,
+          "title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+          "status": "publish",
+          "modified": "2026-11-25 09:08:55",
+          "meta": {
+            "pdb_editorial_status": [
+              ""
+            ],
+            "pdb_bible_book": [
+              "Siracide"
+            ],
+            "pdb_chapter": [
+              "24"
+            ],
+            "pdb_verse_start": [
+              "14"
+            ],
+            "pdb_verse_end": [
+              "14"
+            ],
+            "pdb_reference_label": [
+              "Siracide 24:14"
+            ],
+            "pdb_testament": [
+              "Antico Testamento"
+            ],
+            "pdb_translation_name": [
+              "Parafrasi redazionale originale"
+            ]
+          },
+          "match": "overlaps_only"
         },
         {
           "id": 7755,
@@ -1228,7 +1425,8 @@
             "pdb_translation_name": [
               "Parafrasi italiana originale"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -1265,7 +1463,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, testo storico 1649"
             ]
-          }
+          },
+          "match": "overlaps_only"
         },
         {
           "id": 717,
@@ -1297,7 +1496,8 @@
             "pdb_translation_name": [
               "Sintesi redazionale, senza citazione letterale"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -1334,7 +1534,8 @@
             "pdb_translation_name": [
               "Giovanni Diodati, Bibbia riveduta 1821"
             ]
-          }
+          },
+          "match": "overlaps_only"
         }
       ]
     },
@@ -1399,9 +1600,404 @@
             "pdb_translation_name": [
               "Parafrasi redazionale e commento filologico"
             ]
-          }
+          },
+          "match": "covers_interval"
         }
       ]
+    }
+  ],
+  "aliases": {
+    "NUM": [
+      "Numeri"
+    ],
+    "1KI": [
+      "1 Re"
+    ],
+    "EZK": [
+      "EZE"
+    ],
+    "SNG": [
+      "Cantico dei Cantici"
+    ],
+    "PSA": [
+      "Salmi"
+    ],
+    "SIR": [
+      "Siracide"
+    ],
+    "JHN": [
+      "Giovanni"
+    ],
+    "GEN": [
+      "Genesi"
+    ],
+    "HOS": [
+      "Osea"
+    ],
+    "EXO": [
+      "Esodo"
+    ]
+  },
+  "unmatched_titles_scan": [
+    {
+      "id": "272",
+      "title": "1 Re 5:6–10 — I cedri del Libano per il Tempio",
+      "meta": {
+        "pdb_editorial_status": [
+          "revisionata"
+        ],
+        "pdb_bible_book": [
+          "1KI"
+        ],
+        "pdb_chapter": [
+          "5"
+        ],
+        "pdb_verse_start": [
+          "6"
+        ],
+        "pdb_verse_end": [
+          "10"
+        ],
+        "pdb_reference_label": [
+          "1 Re 5:6–10"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Giovanni Diodati, Bibbia storica 1649"
+        ]
+      }
+    },
+    {
+      "id": "274",
+      "title": "Salmo 92:12 — Il giusto cresce come il cedro del Libano",
+      "meta": {
+        "pdb_editorial_status": [
+          "revisionata"
+        ],
+        "pdb_bible_book": [
+          "PSA"
+        ],
+        "pdb_chapter": [
+          "92"
+        ],
+        "pdb_verse_start": [
+          "12"
+        ],
+        "pdb_verse_end": [
+          "12"
+        ],
+        "pdb_reference_label": [
+          "Salmi 92:12"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Giovanni Diodati, Bibbia storica 1649"
+        ]
+      }
+    },
+    {
+      "id": "275",
+      "title": "Ezechiele 17:22–24 — Il ramo alto del cedro",
+      "meta": {
+        "pdb_editorial_status": [
+          "revisionata"
+        ],
+        "pdb_bible_book": [
+          "EZK"
+        ],
+        "pdb_chapter": [
+          "17"
+        ],
+        "pdb_verse_start": [
+          "22"
+        ],
+        "pdb_verse_end": [
+          "24"
+        ],
+        "pdb_reference_label": [
+          "Ezechiele 17:22–24"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Giovanni Diodati, Bibbia storica 1649"
+        ]
+      }
+    },
+    {
+      "id": "605",
+      "title": "Daniele 13:54–59 — Il lentisco e il leccio nella storia di Susanna",
+      "meta": {
+        "pdb_editorial_status": [
+          "revisionata"
+        ],
+        "pdb_bible_book": [
+          "DAN"
+        ],
+        "pdb_chapter": [
+          "13"
+        ],
+        "pdb_verse_start": [
+          "54"
+        ],
+        "pdb_verse_end": [
+          "59"
+        ],
+        "pdb_reference_label": [
+          "Daniele 13:54–59 (Susanna)"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Bibbia CEI 2008, breve estratto da traduzione moderna"
+        ]
+      }
+    },
+    {
+      "id": "930",
+      "title": "Osea 10:8 — Cardi e spine sugli altari",
+      "meta": {
+        "pdb_editorial_status": [
+          ""
+        ],
+        "pdb_bible_book": [
+          "HOS"
+        ],
+        "pdb_chapter": [
+          "10"
+        ],
+        "pdb_verse_start": [
+          "8"
+        ],
+        "pdb_verse_end": [
+          "8"
+        ],
+        "pdb_reference_label": [
+          "Osea 10:8"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Parafrasi redazionale e commento filologico"
+        ]
+      }
+    },
+    {
+      "id": "1360",
+      "title": "Osea 10:4 — La giustizia spunta come una pianta velenosa",
+      "meta": {
+        "pdb_editorial_status": [
+          ""
+        ],
+        "pdb_bible_book": [
+          "HOS"
+        ],
+        "pdb_chapter": [
+          "10"
+        ],
+        "pdb_verse_start": [
+          "4"
+        ],
+        "pdb_verse_end": [
+          "4"
+        ],
+        "pdb_reference_label": [
+          "Osea 10:4"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Parafrasi italiana originale del testo ebraico con confronto LXX e traduzioni storiche"
+        ]
+      }
+    },
+    {
+      "id": "1488",
+      "title": "Isaia 28:25 — La semina del cumino (kammōn H3646)",
+      "meta": {
+        "pdb_editorial_status": [
+          ""
+        ],
+        "pdb_bible_book": [
+          "ISA"
+        ],
+        "pdb_chapter": [
+          "28"
+        ],
+        "pdb_verse_start": [
+          "25"
+        ],
+        "pdb_verse_end": [
+          "25"
+        ],
+        "pdb_reference_label": [
+          "Isaia 28:25"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Parafrasi redazionale originale"
+        ]
+      }
+    },
+    {
+      "id": "1489",
+      "title": "Isaia 28:27 — La trebbiatura delicata del cumino",
+      "meta": {
+        "pdb_editorial_status": [
+          ""
+        ],
+        "pdb_bible_book": [
+          "ISA"
+        ],
+        "pdb_chapter": [
+          "28"
+        ],
+        "pdb_verse_start": [
+          "27"
+        ],
+        "pdb_verse_end": [
+          "27"
+        ],
+        "pdb_reference_label": [
+          "Isaia 28:27"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Parafrasi redazionale originale"
+        ]
+      }
+    },
+    {
+      "id": "1858",
+      "title": "Cantico 6:2–3 — Il giardino e la raccolta dei gigli",
+      "meta": {
+        "pdb_editorial_status": [
+          "revisionata"
+        ],
+        "pdb_bible_book": [
+          "Cantico dei Cantici"
+        ],
+        "pdb_chapter": [
+          "6"
+        ],
+        "pdb_verse_start": [
+          "2"
+        ],
+        "pdb_verse_end": [
+          "3"
+        ],
+        "pdb_reference_label": [
+          "Cantico 6:2–3"
+        ],
+        "pdb_testament": [
+          "Antico Testamento"
+        ],
+        "pdb_translation_name": [
+          "Parafrasi redazionale italiana"
+        ]
+      }
+    },
+    {
+      "id": "2412",
+      "title": "Ezechiele 17:5–6 — Ṣapṣāpâ, salice o pioppo accanto alle acque",
+      "meta": {
+        "pdb_editorial_status": [
+          "revisionata"
+        ],
+        "pdb_bible_book": [
+          "EZK"
+        ],
+        "pdb_chapter": [
+          "17"
+        ],
+        "pdb_verse_start": [
+          "5"
+        ],
+        "pdb_verse_end": [
+          "6"
+        ],
+        "pdb_reference_label": [
+          "Ezechiele 17:5–6"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Parafrasi originale dell'Atlante; non citazione letterale di traduzione moderna"
+        ]
+      }
+    },
+    {
+      "id": "5877",
+      "title": "1 Re 5:11 — Il frumento fornito da Salomone a Hiram",
+      "meta": {
+        "pdb_editorial_status": [
+          "revisionata"
+        ],
+        "pdb_bible_book": [
+          "1KI"
+        ],
+        "pdb_chapter": [
+          "5"
+        ],
+        "pdb_verse_start": [
+          "11"
+        ],
+        "pdb_verse_end": [
+          "11"
+        ],
+        "pdb_reference_label": [
+          "1 Re 5:11 (5:25 nella numerazione ebraica e CEI)"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Parafrasi italiana originale"
+        ]
+      }
+    },
+    {
+      "id": "5992",
+      "title": "Salmo 52:8 — L'olivo verde nella casa di Dio",
+      "meta": {
+        "pdb_editorial_status": [
+          "revisionata"
+        ],
+        "pdb_bible_book": [
+          "PSA"
+        ],
+        "pdb_chapter": [
+          "52"
+        ],
+        "pdb_verse_start": [
+          "8"
+        ],
+        "pdb_verse_end": [
+          "8"
+        ],
+        "pdb_reference_label": [
+          "Salmo 52:8 (52:10 nel testo ebraico; 51:10 nella numerazione greco-latina)"
+        ],
+        "pdb_testament": [
+          "AT"
+        ],
+        "pdb_translation_name": [
+          "Parafrasi italiana originale"
+        ]
+      }
     }
   ]
 }
