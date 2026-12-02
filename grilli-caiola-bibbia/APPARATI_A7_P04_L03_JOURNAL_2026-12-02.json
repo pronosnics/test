@@ -1,0 +1,33 @@
+{
+  "phase": "A7-P04-L03",
+  "date": "2026-12-02",
+  "status": "proposal_pending_approval_and_residual_checks",
+  "proposal_commit": "0d811ede406c7a109c6c967c0c8a6dfb6c7fb939",
+  "parent_report_commit": "5d36291312ff262e115c49b79ecdcda40d6d7f18",
+  "counts": {
+    "new_passage_terms": 3,
+    "identification_updates": 2,
+    "content_updates": 2,
+    "source_citation_locator_updates": 1,
+    "new_sources": 0,
+    "new_terms": 0,
+    "new_identifications": 0
+  },
+  "reserves": [
+    "All prior reserves including H5669 H6016; 28 unresolved and 4 contextual forms preserved; no absence-from-corpus inference.",
+    "H1061/H1063: #10260, #10225 and relation #7379 still contain outdated H1061; targeted correction proposed L03, not executed. #7419 already H1063; unchanged.",
+    "No physical backup/restore or public HTTP/browser verified. Audit and publishing separate; no atomicity guarantee. No A6 reopened."
+  ],
+  "wordpress_writes": 0,
+  "admin_gate": "atlas-reconcile-preview; approval exclusively in WordPress admin panel; verify before applying",
+  "next": "Approve G14 and L02 concluding reports, and L03 proposal (3 passage-term links, 2 identification updates, 2 targeted content updates and 1 locator update; admin approval for reconcile where required).",
+  "constraints": {
+    "A1_A6": "closed",
+    "A7": "open",
+    "A8": "not_started",
+    "B": "not_started",
+    "wpvibe_calls": 0,
+    "images": 0,
+    "L03_wordpress_writes": 0
+  }
+}
