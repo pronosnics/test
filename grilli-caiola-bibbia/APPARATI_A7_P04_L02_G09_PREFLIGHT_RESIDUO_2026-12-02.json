@@ -1,0 +1,36 @@
+{
+  "status": "verified_preflight_residual",
+  "proposal_blob": "d761a477c38e5add98584dc5fa159a2cb54ddcd7",
+  "snapshots": "21/21 matched across previous and current turn; 3/3 registry blobs",
+  "backup": "recent_success_database_reported; 5 components; physical files and restore not verified",
+  "schema": "verified",
+  "source_scan": {
+    "scanned": 2608,
+    "complete": true,
+    "queries": 14,
+    "matches": []
+  },
+  "term_scan": {
+    "count": 237,
+    "complete": true,
+    "matches": [
+      {
+        "id": 10441,
+        "title": "Xýla ásēpta — ξύλα ἄσηπτα: locuzione del legname resistente alla decomposizione",
+        "status": "draft"
+      }
+    ]
+  },
+  "draft": {
+    "id": 10441,
+    "status": "draft",
+    "fingerprint": "c66ce7aa0de455268c96109a73345588d7ebe6e3024f5deef9170d8e2fdb3e7b",
+    "gate_passed": true,
+    "source_citations": 0
+  },
+  "residual": {
+    "sources": 2,
+    "existing_draft": 1,
+    "links": 4
+  }
+}
