@@ -1,0 +1,90 @@
+{
+  "phase": "A7-P04-L03",
+  "date": "2026-12-02",
+  "baseline": "A7-P02",
+  "comparison": {
+    "passage_terms": {
+      "baseline_blob": "4d7980df5878e83c5d093a5fdf43470bb7915de7",
+      "before_count": 497,
+      "after_count": 500,
+      "fields": [
+        "quote_id",
+        "term_id"
+      ],
+      "added": [
+        {
+          "id": "513",
+          "quote_id": "10259",
+          "term_id": "10308"
+        },
+        {
+          "id": "514",
+          "quote_id": "5952",
+          "term_id": "10309"
+        },
+        {
+          "id": "515",
+          "quote_id": "10260",
+          "term_id": "10310"
+        }
+      ],
+      "removed": [],
+      "changed": [],
+      "complete": true
+    },
+    "identifications": {
+      "baseline_blob": "529f3e65b0000a8fdc28cd3bdb73c5661497049d",
+      "before_count": 750,
+      "after_count": 750,
+      "fields": [
+        "quote_id",
+        "term_id",
+        "plant_id",
+        "status",
+        "source_id"
+      ],
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "before": {
+            "id": "748",
+            "quote_id": "10259",
+            "term_id": null,
+            "plant_id": "152",
+            "status": "probabile",
+            "source_id": "775"
+          },
+          "after": {
+            "id": "748",
+            "quote_id": "10259",
+            "term_id": "10308",
+            "plant_id": "152",
+            "status": "probabile",
+            "source_id": "775"
+          }
+        },
+        {
+          "before": {
+            "id": "749",
+            "quote_id": "10260",
+            "term_id": null,
+            "plant_id": "152",
+            "status": "probabile",
+            "source_id": "775"
+          },
+          "after": {
+            "id": "749",
+            "quote_id": "10260",
+            "term_id": "10310",
+            "plant_id": "152",
+            "status": "probabile",
+            "source_id": "775"
+          }
+        }
+      ],
+      "complete": true
+    }
+  },
+  "pass": true
+}
