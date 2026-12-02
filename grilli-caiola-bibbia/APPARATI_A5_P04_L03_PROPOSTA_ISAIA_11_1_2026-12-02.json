@@ -1,0 +1,248 @@
+{
+  "phase": "A5-P04-L03",
+  "date": "2026-12-02",
+  "status": "proposal_only_pending_approval",
+  "trigger": "Utente ha approvato integralmente L02, autorizzando applicazione L02 e successiva proposta Is11:1; nessuna autorizzazione di scrittura L03",
+  "previous_checkpoint": "7ee487f381330412301fb1620494cf0f39087c13",
+  "live_checks": {
+    "quote_inventory": {
+      "count": 372,
+      "target_chapter_ISA11_matches": 0
+    },
+    "term_inventory": {
+      "count": 205,
+      "autonomous_matches": 0,
+      "normalized_script_and_codes": true,
+      "context_match": "#2379 déšeʾ, not target lemma"
+    },
+    "source_scan": {
+      "all_status": true,
+      "scanned": 2514,
+      "pages": 6,
+      "queries": 16,
+      "exact_matches": 0
+    },
+    "source_title_search": {
+      "H2415": 0,
+      "H1503": 0,
+      "H5342": 0,
+      "H8328": 0,
+      "H6509": 0,
+      "Iesse": 0,
+      "radice di Jesse": 0,
+      "Isaia 11": "23 broad search hits, no specific target title among first 20; not conclusive edition-equivalence proof"
+    },
+    "contextual_existing_quote": {
+      "id": 568,
+      "reference": "Isaia 6:13",
+      "read": "body and source relations",
+      "note": "Immagine del ceppo del resto, con termini arborei differenti H424/H437; non duplicato e non trasferire taxa o identificazioni."
+    }
+  },
+  "passage": {
+    "book": "ISA",
+    "chapter": 11,
+    "start": 1,
+    "end": 1,
+    "testament": "AT",
+    "reference": "Isaia 11:1",
+    "title": "Isaia 11:1 — Il germoglio dal tronco di Iesse: rigenerazione vegetale e speranza messianica",
+    "paraphrase": "Dalla stirpe di Iesse è annunciato un nuovo inizio, raffigurato mediante il germoglio che emerge dal ceppo e il virgulto che cresce dalle radici.",
+    "comment": "Iesse è padre di Davide: nel contesto profetico (11:1–9) l'immagine esprime il rinnovamento della discendenza e l'attesa di un re giusto; lettura messianica documentata nella nota CEI. Dal punto di vista botanico si tratta di organi e sviluppo vegetativo descritti in modo generale. La capacità di ricaccio da ceppaia o radici dipende dalla specie, dalle gemme e dallo stato fisiologico: il testo non identifica una pianta, non prescrive tecniche di propagazione e non dimostra un processo di rigenerazione universale. Non equiparare ai taxa di Is6:13. La Settanta usa ῥάβδος, due occorrenze della forma ῥίζης e ἄνθος; il verbo ἀναβήσεται indica il sorgere/crescere. Il confronto non aggiunge una specie né associazioni primarie greche. Nella CEI il verbo ebraico di fruttificazione è reso con germogliare. Non contare il frutto come sostantivo presente nel testo.",
+    "context_link": {
+      "id": 568,
+      "kind": "rinvio interno unidirezionale nel nuovo passo, nessuna modifica al record #568",
+      "target": "Isaia 6:13, immagine del ceppo"
+    },
+    "terms": [
+      "HOTER",
+      "GEZA",
+      "NETSER",
+      "SHORESH",
+      "PARAH"
+    ],
+    "identifications": [],
+    "sources": [
+      "CEI-IS11",
+      "TXT-IS11",
+      "LEX-HOTER",
+      "LEX-GEZA",
+      "LEX-NETSER",
+      "LEX-SHORESH",
+      "LEX-PARAH",
+      "LXX-IS11"
+    ]
+  },
+  "terms": [
+    {
+      "key": "HOTER",
+      "language": "hbo",
+      "script": "חֹטֶר",
+      "transliteration": "ḥōṭer",
+      "strong": "H2415",
+      "attested_form": "חֹטֶר",
+      "gloss": "Ramo giovane, germoglio o verga; sostantivo maschile. Isaia 11:1 uso figurato; Proverbi 14:3 diverso contesto. Nessuna specie identificabile.",
+      "source_keys": [
+        "TXT-IS11",
+        "LEX-HOTER"
+      ]
+    },
+    {
+      "key": "GEZA",
+      "language": "hbo",
+      "script": "גֶּזַע",
+      "transliteration": "gezaʿ",
+      "strong": "H1503",
+      "attested_form": "מִגֵּזַע",
+      "gloss": "Tronco, ceppo o fusto; nel passo preceduto da preposizione min. BDB distingue l'uso arboreo di Gb14:8 da quello genealogico di Is11:1. Non è il nome del terebinto o della quercia.",
+      "source_keys": [
+        "TXT-IS11",
+        "LEX-GEZA"
+      ]
+    },
+    {
+      "key": "NETSER",
+      "language": "hbo",
+      "script": "נֵצֶר",
+      "transliteration": "nēṣer",
+      "strong": "H5342",
+      "attested_form": "וְנֵצֶר",
+      "gloss": "Virgulto, germoglio; in Isaia 11:1 immagine della discendenza. Distinguere ṣemaḥ H6780, altro lemma, e altri vocaboli per germogli. Non dedurre specie o etimologie teologiche controverse.",
+      "source_keys": [
+        "TXT-IS11",
+        "LEX-NETSER"
+      ]
+    },
+    {
+      "key": "SHORESH",
+      "language": "hbo",
+      "script": "שֹׁרֶשׁ",
+      "transliteration": "šōreš",
+      "strong": "H8328",
+      "attested_form": "מִשָּׁרָשָׁיו",
+      "gloss": "Radice, base, origine genealogica; forma plurale con preposizione e suffisso possessivo. Distinguere organo vegetale e metafora della discendenza; Is11:10 solo confronto, non nuova scheda.",
+      "source_keys": [
+        "TXT-IS11",
+        "LEX-SHORESH"
+      ]
+    },
+    {
+      "key": "PARAH",
+      "language": "hbo",
+      "script": "פָּרָה",
+      "transliteration": "pārāh",
+      "strong": "H6509",
+      "attested_form": "יִפְרֶה",
+      "gloss": "Verbo fruttificare, essere fecondo; Qal imperfetto terza persona maschile singolare nel passo. Distinguere il sostantivo frutto H6529 e l'uso figurato umano/animale da una diagnosi botanica. CEI traduce il verbo con germogliare; non contare un ulteriore sostantivo frutto.",
+      "source_keys": [
+        "TXT-IS11",
+        "LEX-PARAH"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "key": "CEI-IS11",
+      "authors": "Conferenza Episcopale Italiana",
+      "title": "La Sacra Bibbia, CEI 2008 — Isaia 11:1",
+      "year": 2008,
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Is/11/",
+      "locator": "11:1; nota 11:1–9",
+      "access": "consultazione digitale diretta; non facsimile o apparato critico completo",
+      "status": "candidate_pending_approval"
+    },
+    {
+      "key": "TXT-IS11",
+      "authors": "BibleHub — testo e analisi morfologica ebraici",
+      "title": "Isaia 11:1 — testo e analisi morfologica ebraici",
+      "year": null,
+      "url": "https://biblehub.com/text/isaiah/11-1.htm",
+      "locator": "11:1",
+      "access": "consultazione digitale diretta; non facsimile o apparato critico completo",
+      "status": "candidate_pending_approval"
+    },
+    {
+      "key": "LEX-HOTER",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — ḥōṭer H2415, germoglio e ramo",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/2415.htm",
+      "locator": "s.v. חֹטֶר",
+      "access": "consultazione digitale diretta; non facsimile o apparato critico completo",
+      "status": "candidate_pending_approval"
+    },
+    {
+      "key": "LEX-GEZA",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — gezaʿ H1503, tronco e ceppo",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/1503.htm",
+      "locator": "s.v. גֶּזַע",
+      "access": "consultazione digitale diretta; non facsimile o apparato critico completo",
+      "status": "candidate_pending_approval"
+    },
+    {
+      "key": "LEX-NETSER",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — nēṣer H5342, virgulto",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/5342.htm",
+      "locator": "s.v. נֵצֶר",
+      "access": "consultazione digitale diretta; non facsimile o apparato critico completo",
+      "status": "candidate_pending_approval"
+    },
+    {
+      "key": "LEX-SHORESH",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — šōreš H8328, radice",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/8328.htm",
+      "locator": "s.v. שֹׁרֶשׁ",
+      "access": "consultazione digitale diretta; non facsimile o apparato critico completo",
+      "status": "candidate_pending_approval"
+    },
+    {
+      "key": "LEX-PARAH",
+      "authors": "Francis Brown; S. R. Driver; Charles A. Briggs",
+      "title": "Brown–Driver–Briggs — pārāh H6509, fruttificare",
+      "year": 1906,
+      "url": "https://biblehub.com/hebrew/6509.htm",
+      "locator": "s.v. פָּרָה",
+      "access": "consultazione digitale diretta; non facsimile o apparato critico completo",
+      "status": "candidate_pending_approval"
+    },
+    {
+      "key": "LXX-IS11",
+      "authors": "Alfred Rahlfs; Robert Hanhart (eds.)",
+      "title": "Septuaginta — Isaia 11:1, verga, radice e fiore",
+      "year": 2006,
+      "url": "https://www.die-bibel.de/bibel/LXX/ISA.11",
+      "locator": "11:1; 11:10 confronto contestuale",
+      "access": "consultazione digitale diretta; non facsimile o apparato critico completo",
+      "status": "candidate_pending_approval"
+    }
+  ],
+  "counts": {
+    "new_quotes": 1,
+    "new_terms": 5,
+    "new_hebrew_nouns": 4,
+    "new_hebrew_verbs": 1,
+    "passage_terms": 5,
+    "selected_original_lemma_tokens": 5,
+    "candidate_sources": 8,
+    "proposed_source_citations": 18,
+    "contextual_internal_links": 1,
+    "new_plants": 0,
+    "new_medicines": 0,
+    "new_images": 0,
+    "identifications": 0
+  },
+  "bibliography_plan": "8 citations to the quote, 2 per each of 5 terms, total 18 before dedup. The approved L01/L02 sources remain unchanged. No existing source claimed directly to document Isa11:1; #775 tables aggregate and contextual #568 uses separate textual evidence. Do not assign #775 based only on chapter context.",
+  "limits": [
+    "Official CEI verse and editorial note read directly; Hebrew text, BDB sections and Rahlfs/Hanhart LXX direct; second find for H8328 failed but direct original page returned definition and BDB; not a manuscript collation.",
+    "No full critical apparatus or source title-equivalence check beyond reported scans; no inferred ancient species; 5 selected lexemes including one verb, not 5 taxa or count in Table 7.",
+    "No WP write for L03; proposed approval required; check new backup or current recent history, repeat targeted dedup and validate drafts before publication. No WPVibe calls/reset. A3/A4 closed A6–A8 not started, all reserves preserved; BIB-R05 retained.",
+    "Existing source #775 not attached without passage-specific evidence; contextual #568 may be linked from new record only. Greek comparative vocabulary not an automatic new lemma project A7."
+  ],
+  "next": "Approval of L03 required, then apply/verify and proceed to A5-P05 closure reconciliation; no automatic A6–A8."
+}
