@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G13",
   "date": "2026-12-02",
-  "status": "PROPOSTA SCIENTIFICA PREDISPOSTA – NON APPLICATA",
+  "status": "applied_verified_pending_formal_report_approval",
   "proposal": {
     "path": "grilli-caiola-bibbia/APPARATI_A7_P04_L02_G13_PROPOSTA_2026-12-02.json",
     "commit": "af0978b9e44d4aee2ed09cc587b56185a0f6d958",
@@ -53,10 +53,13 @@
     "All previous reserves retained, including G12 H5669 transcription.",
     "BDB and interlinears digital; original facsimiles not collated.",
     "No species determination from karmel or okel; shemen requires contextual oil provenance; no inference for ʿēṣ šemen.",
-    "Before writing: repeat backup/schema/version snapshots/title and URL duplicate checks, quote alias coordinates, compare semantic overlap and approved payload; authenticated draft audit and fingerprint reconfirmation."
+    "Before writing: repeat backup/schema/version snapshots/title and URL duplicate checks, quote alias coordinates, compare semantic overlap and approved payload; authenticated draft audit and fingerprint reconfirmation.",
+    "Audit locale, non HTTP pubblico o browser; fingerprint e pubblicazione separati, non atomici.",
+    "Nessuna equivalenza semantica globale certificata; #218 Dt8:8 esistente non modificata; nessuna associazione passo–lemma.",
+    "H1061/H1063 e #10260/#748/#749 rimangono separati; myrtos non risolto."
   ],
   "constraints": {
-    "wordpress_writes": 0,
+    "wordpress_writes": "7 drafts, 9 relations, 7 publications",
     "wpvibe_calls": 0,
     "images": 0,
     "A1_A6": "closed",
@@ -64,6 +67,97 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "wordpress_writes": 0,
-  "next": "Approvazione verbale G12 e proposta G13; verifiche residue, preflight, audit autenticato, riconferma fingerprint prima di eventuale pubblicazione."
+  "wordpress_writes": "7 drafts, 9 relations, 7 publications",
+  "next": "G14 proposed: λινοῦς (adjective) and H1061 (first fruits), subject to approval; then reconcile L02 and unresolved/contextual rows before L03.",
+  "approval": {
+    "G12_report": "approved",
+    "G13_proposal": "approved",
+    "date": "2026-12-02",
+    "G12_journal_commit": "f054036cefcb1aff9638a65464bc7692ea2a28bb"
+  },
+  "residual_checks": {
+    "direct_resources_reopened": 6,
+    "backup": "UpdraftPlus recent_success_database_reported; 2026-12-02 09:56:19 CET, five components; physical files and restore not verified",
+    "schema": "registered term/source fields checked; extra fields verified by reread",
+    "comparison_versions_matched": 7,
+    "source_scan": 2629,
+    "queries": 28,
+    "new_candidate_matches": 0,
+    "reused_sources_matches": [
+      10477,
+      10499
+    ],
+    "term_scan": 246,
+    "exact_term_matches": 0,
+    "related_non_equivalent": [
+      140,
+      10101,
+      10482,
+      10503
+    ],
+    "quote_scan": 390,
+    "quote_coordinate_match": [
+      218
+    ],
+    "quote_218_unchanged": true,
+    "other_coordinates_without_match": [
+      "Lv 2:14",
+      "Gen 41:35"
+    ]
+  },
+  "execution": {
+    "sources": [
+      10514,
+      10515,
+      10516,
+      10517
+    ],
+    "terms": [
+      10518,
+      10519,
+      10520
+    ],
+    "relations": {
+      "10518": [
+        7524,
+        7525,
+        7526
+      ],
+      "10519": [
+        7527,
+        7528,
+        7529
+      ],
+      "10520": [
+        7530,
+        7531,
+        7532
+      ]
+    },
+    "draft_reread_exact": 7,
+    "draft_audits": 7,
+    "fingerprint_reconfirmations_immediately_before_individual_publish": 7,
+    "fingerprints": {
+      "10514": "612082e7f9085e645ca3e3f65a98db499966026181b9372ef915d2368c361c3e",
+      "10515": "d4ae5b28f5eaab6e93b5771fff2af5de186d93b2a0fc164a9a186362f354dfde",
+      "10516": "168a7a9a788fbb0878ce6cd7170d490e4248f1e609442f0e4b79e227b1ea4e0c",
+      "10517": "7a28a449aefd2e9df68f7d0ffa6872b370bdf057c8e19be1fcc372b22ccce375",
+      "10518": "197b5d9aa3ac825e23df099b56d7cdef8ba1810fc272a1b08c088ec2fdad0a98",
+      "10519": "4f181615b113650d7cca48189247af176421eeafdbf9fb18a711a297de692668",
+      "10520": "82d418b6d709ae7dc13f72b91dc6897a3dfc6f4d6c68c2d71d33eb35c145f630"
+    },
+    "published": 7,
+    "post_publish_exact_title_html_meta": 7,
+    "relations_verified": 9,
+    "relation_duplicate_candidates": 0,
+    "local_renderer": 7,
+    "h1_unique": 7,
+    "warnings": 0,
+    "reused_source_versions_unchanged": [
+      775,
+      10477,
+      10499
+    ],
+    "public_http_verified": false
+  }
 }
