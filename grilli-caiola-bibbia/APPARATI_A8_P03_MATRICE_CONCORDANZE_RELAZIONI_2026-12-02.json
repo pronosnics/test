@@ -8,11 +8,12 @@
     "index_rows_with_other_sources": 215,
     "unresolved_index_page_scope": {
       "intro_context": 44,
-      "monographic_chapters": 118,
+      "monographic_chapters": 115,
       "concluding_notes": 20,
       "preface": 13
     },
-    "bibliography_rows_with_candidates_used": 47
+    "bibliography_rows_with_candidates_used": 47,
+    "index_rows_with_verified_contextual_plant_links": 5
   },
   "quotes": [
     {
@@ -259,14 +260,17 @@
     {
       "id": "I013",
       "reference": "Apocalisse 19,8-14",
-      "classification": "preface_context_standalone_absent",
+      "classification": "context_present_partial_range",
       "volume_pages": [
         8
       ],
       "source_sections": [
         "preface"
       ],
-      "atlas_matches": []
+      "atlas_matches": [],
+      "contextual_plant_ids": [
+        "1976"
+      ]
     },
     {
       "id": "I014",
@@ -5037,7 +5041,7 @@
     {
       "id": "I259",
       "reference": "Luca 23, 53",
-      "classification": "no_direct_coordinate_match",
+      "classification": "context_present_no_standalone",
       "volume_pages": [
         156,
         158
@@ -5045,7 +5049,10 @@
       "source_sections": [
         "monographic_chapters"
       ],
-      "atlas_matches": []
+      "atlas_matches": [],
+      "contextual_plant_ids": [
+        "1976"
+      ]
     },
     {
       "id": "I260",
@@ -5249,14 +5256,17 @@
     {
       "id": "I272",
       "reference": "Marco 15,26",
-      "classification": "no_direct_coordinate_match",
+      "classification": "refuso_corrected_in_existing_context",
       "volume_pages": [
         156
       ],
       "source_sections": [
         "monographic_chapters"
       ],
-      "atlas_matches": []
+      "atlas_matches": [],
+      "contextual_plant_ids": [
+        "1976"
+      ]
     },
     {
       "id": "I273",
@@ -5762,7 +5772,7 @@
     {
       "id": "I304",
       "reference": "Matteo 27, 59",
-      "classification": "no_direct_coordinate_match",
+      "classification": "context_present_no_standalone",
       "volume_pages": [
         156,
         158
@@ -5770,7 +5780,10 @@
       "source_sections": [
         "monographic_chapters"
       ],
-      "atlas_matches": []
+      "atlas_matches": [],
+      "contextual_plant_ids": [
+        "1976"
+      ]
     },
     {
       "id": "I305",
@@ -6137,7 +6150,7 @@
     {
       "id": "I323",
       "reference": "Pietro, 1Lettera 1, 24 -25",
-      "classification": "standalone_coordinate_absent_context_verified",
+      "classification": "context_present_no_standalone",
       "volume_pages": [
         72,
         74
@@ -6145,7 +6158,11 @@
       "source_sections": [
         "monographic_chapters"
       ],
-      "atlas_matches": []
+      "atlas_matches": [],
+      "contextual_plant_ids": [
+        "4774",
+        "4752"
+      ]
     },
     {
       "id": "I324",
