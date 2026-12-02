@@ -1,0 +1,237 @@
+{
+  "phase": "A5-P04-L03",
+  "date": "2026-12-02",
+  "status": "applied_verified",
+  "approval": "User approved L02 conclusions and full L03 proposal",
+  "proposal": "APPARATI_A5_P04_L03_PROPOSTA_ISAIA_11_1_2026-12-02.json",
+  "proposal_commit": "e8bf6d324f7e3e5007e8793a0bb048a4c9b7962b",
+  "backup": {
+    "started_site": "2026-12-02T09:56:19+01:00",
+    "age_seconds": 3835,
+    "manifest_consistent": true,
+    "standard_components": true,
+    "physical_files_verified": false,
+    "restore_tested": false
+  },
+  "dedup": {
+    "all_status_sources_scanned": 2514,
+    "queries": 16,
+    "exact_matches": 0,
+    "target_quote_title_search_no_exact": true,
+    "strong_title_search_no_matches": true,
+    "previous_inventory": 372,
+    "previous_terms": 205
+  },
+  "source_ids": {
+    "CEI-IS11": 10141,
+    "TXT-IS11": 10142,
+    "LEX-HOTER": 10143,
+    "LEX-GEZA": 10144,
+    "LEX-NETSER": 10145,
+    "LEX-SHORESH": 10146,
+    "LEX-PARAH": 10147,
+    "LXX-IS11": 10148
+  },
+  "term_ids": {
+    "HOTER": 10149,
+    "GEZA": 10150,
+    "NETSER": 10151,
+    "SHORESH": 10152,
+    "PARAH": 10153
+  },
+  "quote_id": 10154,
+  "quote_url": "https://piantedellabibbia.altervista.org/citazioni/isaia-11-1-germoglio-tronco-iesse/",
+  "context_link": {
+    "target": 568,
+    "target_unmodified": true
+  },
+  "passage_terms": [
+    {
+      "id": 499,
+      "quote_id": 10154,
+      "term_id": 10149
+    },
+    {
+      "id": 500,
+      "quote_id": 10154,
+      "term_id": 10150
+    },
+    {
+      "id": 501,
+      "quote_id": 10154,
+      "term_id": 10151
+    },
+    {
+      "id": 502,
+      "quote_id": 10154,
+      "term_id": 10152
+    },
+    {
+      "id": 503,
+      "quote_id": 10154,
+      "term_id": 10153
+    }
+  ],
+  "bibliographic_relations": [
+    {
+      "id": 7317,
+      "source_id": 10141,
+      "object_type": "pdb_quote",
+      "object_id": 10154
+    },
+    {
+      "id": 7318,
+      "source_id": 10142,
+      "object_type": "pdb_quote",
+      "object_id": 10154
+    },
+    {
+      "id": 7319,
+      "source_id": 10143,
+      "object_type": "pdb_quote",
+      "object_id": 10154
+    },
+    {
+      "id": 7320,
+      "source_id": 10144,
+      "object_type": "pdb_quote",
+      "object_id": 10154
+    },
+    {
+      "id": 7321,
+      "source_id": 10145,
+      "object_type": "pdb_quote",
+      "object_id": 10154
+    },
+    {
+      "id": 7322,
+      "source_id": 10146,
+      "object_type": "pdb_quote",
+      "object_id": 10154
+    },
+    {
+      "id": 7323,
+      "source_id": 10147,
+      "object_type": "pdb_quote",
+      "object_id": 10154
+    },
+    {
+      "id": 7324,
+      "source_id": 10148,
+      "object_type": "pdb_quote",
+      "object_id": 10154
+    },
+    {
+      "id": 7325,
+      "source_id": 10142,
+      "object_type": "pdb_term",
+      "object_id": 10149
+    },
+    {
+      "id": 7326,
+      "source_id": 10143,
+      "object_type": "pdb_term",
+      "object_id": 10149
+    },
+    {
+      "id": 7327,
+      "source_id": 10142,
+      "object_type": "pdb_term",
+      "object_id": 10150
+    },
+    {
+      "id": 7328,
+      "source_id": 10144,
+      "object_type": "pdb_term",
+      "object_id": 10150
+    },
+    {
+      "id": 7329,
+      "source_id": 10142,
+      "object_type": "pdb_term",
+      "object_id": 10151
+    },
+    {
+      "id": 7330,
+      "source_id": 10145,
+      "object_type": "pdb_term",
+      "object_id": 10151
+    },
+    {
+      "id": 7331,
+      "source_id": 10142,
+      "object_type": "pdb_term",
+      "object_id": 10152
+    },
+    {
+      "id": 7332,
+      "source_id": 10146,
+      "object_type": "pdb_term",
+      "object_id": 10152
+    },
+    {
+      "id": 7333,
+      "source_id": 10142,
+      "object_type": "pdb_term",
+      "object_id": 10153
+    },
+    {
+      "id": 7334,
+      "source_id": 10147,
+      "object_type": "pdb_term",
+      "object_id": 10153
+    }
+  ],
+  "final_counts": {
+    "published": 14,
+    "passages": 1,
+    "terms": 5,
+    "sources": 8,
+    "passage_terms": 5,
+    "bibliographic_relations": 18,
+    "identifications": 0,
+    "images": 0,
+    "wpvibe_calls": 0,
+    "context_links": 1
+  },
+  "verification": {
+    "drafts_read": 14,
+    "published_read": 14,
+    "relation_sets_read": 23,
+    "duplicate_candidates": 0,
+    "local_audit": 14,
+    "h1_unique": 14,
+    "warnings": 0,
+    "http_public_verified": false
+  },
+  "coverage": {
+    "pdb_plant": [
+      261,
+      261
+    ],
+    "pdb_quote": [
+      373,
+      372
+    ],
+    "pdb_term": [
+      210,
+      195
+    ],
+    "pdb_medicine": [
+      218,
+      218
+    ],
+    "pdb_source": [
+      2521,
+      2492
+    ]
+  },
+  "limits": [
+    "All previous reservations and BIB-R05 retained, including Numbers 6:3 CEI direct access and LXX variant.",
+    "No full critical apparatus or edition-equivalence proof. Digital source verification from approved proposal, renewed Hebrew text, BDB H8328, CEI page and LXX opening.",
+    "No physical backup verification or restoration; local renderer only.",
+    "Publication split after 20-call limit; remaining drafts published and all 14 reread. No WPVibe. BibleHub text analysis undated, field 0 represents unknown year.",
+    "A3/A4 closed; A6–A8 not started."
+  ],
+  "next": "A5-P05 closure reconciliation, read-only; approval before phase closure."
+}
