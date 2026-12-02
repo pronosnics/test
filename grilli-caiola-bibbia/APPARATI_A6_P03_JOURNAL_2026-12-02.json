@@ -1,0 +1,290 @@
+{
+  "phase": "A6-P03",
+  "date": "2026-12-02",
+  "status": "review_complete_with_reserves_pending_user_approval",
+  "approval": "A6-P02 and matrix approved; P03 read-only review authorized",
+  "matrix": {
+    "file": "APPARATI_A6_P03_MATRICE_SCIENTIFICA_2026-12-02.json",
+    "commit": "52e9d5fac19dbe91dc642ffacd76afe81eaf5999",
+    "blob": "f0dfcdccddb74461e47920a0c4cf93e6948721af"
+  },
+  "lots": [
+    {
+      "file": "APPARATI_A6_P03_L01_VERIFICA_2026-12-02.json",
+      "commit": "31a08c500619920d015ce03e207035134a19c206",
+      "blob": "71a83ca1b304f2ef25fe7656931d9cf3d0212baa",
+      "verified": true,
+      "count": 22
+    },
+    {
+      "file": "APPARATI_A6_P03_L02_VERIFICA_2026-12-02.json",
+      "commit": "d4a33f1ea9bf974f8d27f52475e15abb099d31ed",
+      "blob": "517032b68da2cd78b40bfedf536b08d7ea5565c1",
+      "verified": true,
+      "count": 14
+    },
+    {
+      "file": "APPARATI_A6_P03_L03_VERIFICA_2026-12-02.json",
+      "commit": "3ae594d99cc2868fb0afd51b123da8c7227589f2",
+      "blob": "2a843beecb28244d755149431ed5a6e26c13d904",
+      "verified": true,
+      "count": 9
+    }
+  ],
+  "counts": {
+    "reviewed": 45,
+    "reused": 22,
+    "total": 67,
+    "verdicts": {
+      "Q": 19,
+      "E": 21,
+      "T": 3,
+      "R": 2
+    },
+    "actions": {
+      "new_candidate": 18,
+      "integrate_candidate": 22,
+      "context_only": 1,
+      "reserve_only": 2,
+      "retain_or_context": 2
+    }
+  },
+  "checks": {
+    "all_67_ids_and_refs": true,
+    "unique_ids": true,
+    "reviewed_45": true,
+    "reused_22": true,
+    "all_reviewed_have_sources": true,
+    "all_unapproved": true,
+    "lot_sum": true
+  },
+  "sources": [
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Pr/5/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Am/2/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://hts.org.za/index.php/hts/article/view/5042/11974",
+      "access": "indexed article text, title/DOI and scholarly conclusions",
+      "scope": "Naudé & Miller-Naudé 2018, HTS 74(3), a5042 DOI 10.4102/hts.v74i3.5042; methodology and lexicography, not commentary on all individual verses"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/1Re/5/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ez/17/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gdc/9/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ez/31/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ct/5/",
+      "access": "indexed passage excerpt",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Is/41/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Is/55/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/1Mac/14/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Is/28/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Sir/24/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/GRECO_LXX/at/Sir/24/",
+      "access": "indexed Greek passage extract, Sir24:15,17,19–20; complementary Greek witnesses indexed",
+      "scope": "targeted comparison, not direct critical edition facsimile"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/375952078_BIBLICAL_PLANT_HERMENEUTICS_AND_THE_TRANSLATION_OF_PLANTS_AND_PLANT_PRODUCTS_IN_THE_BOOK_OF_BEN_SIRA_2413-17",
+      "access": "indexed excerpt consulted",
+      "scope": "Naudé/Miller-Naudé chapter on Ben Sira 24:13–17, Peeters; indexed extracts only; full publication details and full text to verify before citation in WordPress"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Dn/13/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://hts.org.za/index.php/hts/article/view/4940/11478",
+      "access": "article opened, lines 159–167 and 273",
+      "scope": "Kanonge 2018, Être and paraître: The games of truth in the book of Susanna, HTS, article 4940; anthroponym and literary characterization; Exum 2005 indirect only"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ct/6/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Mt/2/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0103309.htm",
+      "access": "digital translation opened, chapter III.9.2, line 19",
+      "scope": "Irenaeus, Against Heresies, primary source of later Christian reception, not a critical Greek edition"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ger/11/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus; find 'olivo' failed; chapter opened, verse interpretation reused #5994; verify spelling ulivo directly before P04"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/2Re/7/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gb/29/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://classic.net.bible.org/passage.php/xml/passage.php?passage=Job+29%3A18-20",
+      "access": "indexed excerpt consulted",
+      "scope": "NET translation and text-critical note on Job29:18, indexed excerpt; Dahood 1967 indirect only"
+    },
+    {
+      "url": "https://www.reformatusszemle.ro/en/article/2019/112-2/113-142",
+      "access": "indexed excerpt consulted",
+      "scope": "Palm, Sand, or Phoenix? (2019), 112(2),113–142, indexed abstract only; do not claim full article read"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Is/6/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Os/10/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Ct/4/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gen/2/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Gen/3/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Dt/12/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.doria.fi/bitstream/handle/10024/181206/huoponen_kirsi.pdf?isAllowed=y&sequence=1",
+      "access": "indexed excerpt consulted",
+      "scope": "Huoponen dissertation indexed extract p.146 in PDF, not opened or visually checked; reserve full bibliographic verification."
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Es/34/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://academic.oup.com/book/5292/chapter-abstract/148025973",
+      "access": "indexed excerpt consulted",
+      "scope": "Remembering Eden: The Reception History of Genesis 3:22–24, chapter The Tree of Life, abstract only"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Pr/11/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.thegospelcoalition.org/themelios/article/the-tree-of-life-in-the-book-of-proverbs/",
+      "access": "indexed excerpt consulted",
+      "scope": "The Tree of Life in the Book of Proverbs, Themelios 50.1 (2025),41–56, indexed excerpt only; specific intertextual thesis not consensus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/nt/Ap/22/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    },
+    {
+      "url": "https://www.bibbiaedu.it/CEI2008/at/Sal/1/",
+      "access": "page retrieved with targeted text or contextual lines; some verse wording from index and previous checkpoint",
+      "scope": "CEI 2008 passage and context, not independent full corpus or critical apparatus"
+    }
+  ],
+  "unique_new_candidate_targets": [
+    "Pr5:4–5",
+    "Am2:9",
+    "Ez17:3–4",
+    "Ez31:3–10; rinvio #2353",
+    "Ct5:15",
+    "1Mac14:12 (unico per fico e vite)",
+    "Is28:4",
+    "Os10:1",
+    "Sir24:17",
+    "Gen3:1–7",
+    "Dt12:2–3",
+    "Es34:13",
+    "Gen2:9",
+    "Gen3:24 (contesto 22–24)",
+    "Pr11:30",
+    "Ap22:2",
+    "Sal1:3"
+  ],
+  "reserve_coordinates": [
+    "Sir24:19",
+    "Gb29:19"
+  ],
+  "reserves": [
+    "All prior reservations retained. P03 checks focus on passage and interpretation, no fresh verification of every taxonomy or individual bibliography.",
+    "Some source passages available only as indexed extracts; no complete critical apparatus, direct primary-language collation only targeted Sir24 and reported Job variant. Secondary academic citations contextual, not independent authority on every verse. No page facsimile read. Source access register in journal.",
+    "No WordPress access or mutation this turn; no WPVibe; no new images; A1–A5 closed, A7–A8 not started, BIB-R05 retained.",
+    "All actions are candidates, not approvals; no automatic creation. 2 unresolved coordinates Sir24:19 and Gb29:19; no silent amendment."
+  ],
+  "decision": "45 associations evaluated and 22 reused. Candidates only, no editorial approval or automatic creation. P04 proposals should be consolidated by passage and existing ID, with complete bibliography, duplicate checks and exact drafts; source access limitations must be resolved where necessary or carried as explicit reserves. Do not reopen A1–A5 or start A7/A8.",
+  "operations": {
+    "wp_reads": 0,
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "bib_r05": "retained"
+  }
+}
