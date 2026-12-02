@@ -1,0 +1,115 @@
+{
+  "map": {
+    "settanta-numeri-11-5-ortaggi": 10319,
+    "lsj-krommyon": 10320,
+    "lsj-skordon": 10321,
+    "thayer-g894-apsinthos": 10322,
+    "greco-apocalisse-8-11-apsinthos": 10323,
+    "krommyon": 10324,
+    "skordon": 10325,
+    "apsinthos-g894": 10326
+  },
+  "before": [
+    {
+      "id": 10324,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10325,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10326,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "term": "krommyon",
+      "source_key": "settanta-numeri-11-5-ortaggi",
+      "locator": "Nm 11:5, κρόμμυα",
+      "claim": "Attestazione testuale della forma"
+    },
+    {
+      "term": "krommyon",
+      "source_key": "lsj-krommyon",
+      "locator": "LSJ, s.v. κρόμμυον",
+      "claim": "Significato lessicografico e varianti; non prova tassonomica"
+    },
+    {
+      "term": "krommyon",
+      "source_id": 775,
+      "locator": "Tabella 12, p.190, Allium cepa",
+      "claim": "Denominazione storica comparativa, non identificazione esclusiva"
+    },
+    {
+      "term": "skordon",
+      "source_key": "settanta-numeri-11-5-ortaggi",
+      "locator": "Nm 11:5, σκόρδα",
+      "claim": "Attestazione testuale della forma"
+    },
+    {
+      "term": "skordon",
+      "source_key": "lsj-skordon",
+      "locator": "LSJ, s.v. σκόρδον; rinvio σκόροδον",
+      "claim": "Significato lessicografico e varianti; non prova tassonomica"
+    },
+    {
+      "term": "skordon",
+      "source_id": 775,
+      "locator": "Tabella 12, p.190, Allium sativum",
+      "claim": "Denominazione storica comparativa, non identificazione esclusiva"
+    },
+    {
+      "term": "apsinthos-g894",
+      "source_key": "thayer-g894-apsinthos",
+      "locator": "Thayer, G894, ἄψινθος",
+      "claim": "Significato lessicografico e varianti; non prova tassonomica"
+    },
+    {
+      "term": "apsinthos-g894",
+      "source_key": "greco-apocalisse-8-11-apsinthos",
+      "locator": "Ap 8:11, Nestle 1904 / Scrivener 1894",
+      "claim": "Attestazione testuale della forma"
+    },
+    {
+      "term": "apsinthos-g894",
+      "source_id": 775,
+      "locator": "Tabella 12, p.190, Artemisia herba-alba",
+      "claim": "Denominazione storica comparativa, non identificazione esclusiva"
+    }
+  ]
+}
