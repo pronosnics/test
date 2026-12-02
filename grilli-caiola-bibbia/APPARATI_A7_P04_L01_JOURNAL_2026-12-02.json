@@ -1,0 +1,201 @@
+{
+  "phase": "A7-P04-L01",
+  "date": "2026-12-02",
+  "status": "applied_verified_pending_report_approval",
+  "P03_approval": {
+    "file": "APPARATI_A7_P03_JOURNAL_2026-12-02.json",
+    "commit": "a9850fc24eabfbcbe2cabbd38474ff1586a21bd4",
+    "blob": "ca701c54ffeb3a8ec40ac728bff3e6c9992cc7a2"
+  },
+  "application": {
+    "file": "APPARATI_A7_P04_L01_APPLICAZIONE_2026-12-02.json",
+    "commit": "104b3104792336718378a71818a44412fd5ce121",
+    "blob": "0e92b9af1d5cb5161aae27e42b1b3e7730b73e35",
+    "readback": true
+  },
+  "counts": {
+    "body_appends": 6,
+    "new_source_citations": 4,
+    "preexisting_source_citations": 17,
+    "new_sources": 0,
+    "new_terms": 0,
+    "new_identifications": 0,
+    "local_renderer": 6,
+    "VERIFICA_PASSAGE_TERMS": 497,
+    "VERIFICA_IDENTIFICAZIONI": 750
+  },
+  "checks": {
+    "preflight_records": true,
+    "preflight_relations": true,
+    "dedup": true,
+    "sources": true,
+    "body": true,
+    "source_delta": true,
+    "renderer": true,
+    "VERIFICA_PASSAGE_TERMS": true,
+    "VERIFICA_IDENTIFICAZIONI": true
+  },
+  "backup": {
+    "status": "recent_success_database_reported",
+    "started_site": "2026-12-02T09:56:19+01:00",
+    "age_seconds": 14740,
+    "manifest_consistent": true,
+    "all_standard_components_reported": true,
+    "physical_files_verified": false,
+    "restore_tested": false
+  },
+  "records": [
+    {
+      "id": 434,
+      "modified_gmt": "2026-12-02 13:03:42",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    },
+    {
+      "id": 4318,
+      "modified_gmt": "2026-12-02 13:04:01",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    },
+    {
+      "id": 672,
+      "modified_gmt": "2026-12-02 13:04:05",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    },
+    {
+      "id": 1809,
+      "modified_gmt": "2026-12-02 13:04:09",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    },
+    {
+      "id": 2094,
+      "modified_gmt": "2026-12-02 13:04:27",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    },
+    {
+      "id": 2713,
+      "modified_gmt": "2026-12-02 13:04:32",
+      "checks": {
+        "body": true,
+        "meta": true,
+        "title": true,
+        "status": true,
+        "url": true,
+        "excerpt": true,
+        "append_once": true
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": 7408,
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 434,
+      "source_id": 4305,
+      "locator": "NET Bible, Giona 2:5 (numerazione da verificare)",
+      "claim_summary": "Variante interpretativa della vocalizzazione, non identificazione tassonomica"
+    },
+    {
+      "id": 7409,
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 434,
+      "source_id": 4069,
+      "locator": "Tristram 1867, pp.435–436",
+      "claim_summary": "Interpretazioni storiche della vegetazione acquatica e marina"
+    },
+    {
+      "id": 7410,
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 434,
+      "source_id": 4300,
+      "locator": "Moldenke 1952, p.249",
+      "claim_summary": "Interpretazione storica, non prova di specie"
+    },
+    {
+      "id": 7411,
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 672,
+      "source_id": 1554,
+      "locator": "Zohary 1982, p.163, Galgal",
+      "claim_summary": "Galgal non propriamente nome botanico; gundelia esempio candidato"
+    }
+  ],
+  "next_proposal": {
+    "file": "APPARATI_A7_P04_L02_G01_PROPOSTA_2026-12-02.json",
+    "commit": "49378437220a2315b07b2d7228d60c912373caee",
+    "blob": "87287bffde9f0b83587b10d3d16e38090f9e5b71",
+    "counts": {
+      "new_terms": 3,
+      "new_sources": 5,
+      "reused_sources": 3,
+      "bibliographic_links": 9,
+      "passage_terms": 0,
+      "identification_changes": 0,
+      "quote_changes": 0
+    },
+    "status": "proposal_only_pending_approval"
+  },
+  "reserves": [
+    "Three existing sources #4305,#4069,#4300 have incomplete structured bibliographic metadata; #1554 also lacks publisher/edition. No metadata modifications authorized or made. Reused documented localizers, not independently recollated old works in L01.",
+    "Backup metadata only; renderer local main, no public HTTP, CSS, JS, head or remote links.",
+    "All previous A1–A6, BIB-R05, A7-P01–P03 reservations retained. No deletion, WPVibe, new images, redirect or relation migration. A8 not started.",
+    "No semantic source equivalence certified by exact URL/title dedup; 2560 sources and 210 terms scanned for first L02 group. New source proposed BDB H1063 focused page; no duplicate exact match. Three reused sources are published. H1061 remains separate candidate; other 38 forms and 28 reserves not automatically authorized.",
+    "For L02-G01 direct external text and historical lexicon checks performed in this turn, do not retrospectively certify all earlier P03 claims. No L02 WP write. Verify fields and backup again before application."
+  ],
+  "constraints": {
+    "wp_writes_L01": {
+      "body": 6,
+      "links": 4,
+      "other": 0
+    },
+    "wp_writes_L02": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "deletions": 0,
+    "A1_A6": "closed",
+    "A8": "not_started"
+  },
+  "next": "Approval of L01 report and L02-G01 three new lemmas, five sources and nine bibliographic links before applying."
+}
