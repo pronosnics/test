@@ -1,0 +1,101 @@
+{
+  "phase": "A6-P01",
+  "date": "2026-12-02",
+  "status": "complete_native_text_pending_user_approval",
+  "plan_approval": "User explicitly approved A6 plan and P01, no WordPress modifications.",
+  "plan": {
+    "file": "APPARATI_A6_PIANO_OPERATIVO_2026-12-02.md",
+    "commit": "e199ab0713b81204fc553aa4b0e1e9ec01c51ede"
+  },
+  "source": {
+    "wp_id": 775,
+    "bibliography": "Grilli Caiola, Guarrera, Travaglini (2013), Le piante nella Bibbia, Tabella 11",
+    "printed_pages": [
+      188,
+      189
+    ],
+    "pdf_pages": [
+      190,
+      191
+    ],
+    "pdf_total_pages": 210,
+    "library_file_id": "libfile_10ea9523efec8191a244d8579f95d988",
+    "version": "1",
+    "access": "native text both pages, no warnings; facsimile request failed internally"
+  },
+  "registry": {
+    "file": "APPARATI_A6_P01_REGISTRO_TABELLA11_2026-12-02.json",
+    "commit": "befce452365f884f5fe97b34560d2118a344a11e",
+    "blob": "5a96ad01cbbbd5f7c3831bb65b53fa371e758876"
+  },
+  "counts": {
+    "main_entries": 23,
+    "main_assertions": 48,
+    "main_reference_links": 58,
+    "main_unique_exact_reference_strings": 40,
+    "note_entries": 5,
+    "note_reference_links": 9,
+    "combined_entries": 28,
+    "combined_assertions": 53,
+    "combined_reference_links": 67,
+    "combined_unique_exact_reference_strings": 49,
+    "main_assertions_by_printed_page": {
+      "188": 34,
+      "189": 14
+    },
+    "unique_books": [
+      "1Mac",
+      "1Re",
+      "2Re",
+      "Am",
+      "Ap",
+      "Ct",
+      "Dn",
+      "Dt",
+      "Es",
+      "Ez",
+      "Gb",
+      "Gdc",
+      "Gen",
+      "Ger",
+      "Gv",
+      "Is",
+      "Mt",
+      "Nm",
+      "Os",
+      "Pr",
+      "Sal",
+      "Sir"
+    ]
+  },
+  "checks": {
+    "entry_count": true,
+    "main_assertions": true,
+    "unique_ids": true,
+    "all_refs_nonempty": true,
+    "all_localizers": true,
+    "reference_count": true,
+    "unique_strings": true,
+    "palm_continuation": true
+  },
+  "reserves": [
+    "All prior A1–A5 reserves and definitive closures retained; BIB-R05 retained.",
+    "Facsimile retrieval failed; native extraction only. Column assignment inferred from text flow; palm spans pp188–189, three continuation assertions assigned to T11-16; footnote linked by asterisk. Layout, italics, and exact typography not visually verified.",
+    "Historical taxon strings are source labels only, not accepted names or certain identifications. Rosa sp. pl. is collective; galbanum, frankincense, myrrh are product names; note generic entities not taxa. No taxonomic revision.",
+    "Interpretations and references not verified against biblical text or academic commentaries; P02 matching and P03 exegesis pending. Specific checks: Dn13:2–3 onomastics; 1Re5:13 humility and cedar; Sir24:19 and olive; Mt2:11 incense and myrrh distinction textual gift vs later symbolism; 2Re7:1 barley context; Is6:13 immortality and taxon uncertainty; Is41:19 multiple attributions including repeated myrtle coordinate; Gb29:19 palm textual/translation context. All original coordinates retained; no corrections yet.",
+    "Overlapping Sir24 ranges not identical passages nor independent verses; Psalm numbering and translations to resolve P02/P03. No corpus count. No assumption table exhaustive (title limits scope).",
+    "No WordPress access or mutation this step; no WPVibe; no images; A7/A8 not started."
+  ],
+  "footnote": "T11-F01",
+  "operations": {
+    "wp_reads": 0,
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "images_created": 0,
+    "facsimile_attempt": "internal error; no image available",
+    "a1_a5": "closed",
+    "a7_a8": "not_started",
+    "bib_r05": "retained"
+  },
+  "decision": "P01 completed on native text only; no exegetical validation or atlas concordance claimed. P02 targeted read-only concordance after approval."
+}
