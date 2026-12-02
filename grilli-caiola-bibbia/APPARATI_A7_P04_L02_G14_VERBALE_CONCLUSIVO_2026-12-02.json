@@ -1,0 +1,157 @@
+{
+  "phase": "A7-P04-L02-G14",
+  "date": "2026-12-02",
+  "status": "applied_verified_pending_formal_report_approval",
+  "proposal": {
+    "path": "grilli-caiola-bibbia/APPARATI_A7_P04_L02_G14_PROPOSTA_2026-12-02.json",
+    "commit": "353f76d8e72226f7db0a2cf2d0d1128476feeb29",
+    "blob": "482ceabd32b29d727db541ec14b737fbf7cbe6bb",
+    "verified": true
+  },
+  "counts": {
+    "terms": 2,
+    "new_sources": 4,
+    "reused_sources": [
+      775,
+      10499
+    ],
+    "bibliographic_links": 6,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0
+  },
+  "preflight": {
+    "live_terms": 249,
+    "live_sources": 2633,
+    "term_inventory_complete": true,
+    "term_matches_exact": 0,
+    "related_non_equivalent": [
+      10310,
+      10376,
+      10464
+    ],
+    "source_search_complete": true,
+    "source_queries": 20,
+    "new_candidate_matches": 0,
+    "reused_url_matches": [
+      10499
+    ],
+    "comparison_versions": {
+      "775": "2026-11-28 08:20:48",
+      "10260": "2026-12-02 11:17:32",
+      "10310": "2026-12-02 13:18:23",
+      "10376": "2026-12-02 14:53:07",
+      "10464": "2026-12-02 18:42:15",
+      "10499": "2026-12-02 19:13:58"
+    }
+  },
+  "decisions": [
+    "G14 two candidates only, not a forced group of three. F034 separate contextual adjective; H1061 explicitly listed as extra priority in P03, distinct from H1063.",
+    "Reuse #10499 actual verse URL supporting H1061 although existing source title focuses on H1643; no edit to source.",
+    "Defer L03 rectification #10260 and #748/#749; do not correct automatically here. Reconcile entire 73-form register after G14 before closure; contextual/nonbotanical and unresolved forms not automatically published."
+  ],
+  "reserves": [
+    "All previous reserves retained including H5669 and H6016.",
+    "Ap15:6 variants not collated; no fabricated Strong number for Greek adjective.",
+    "H1061/H1063 indexing discrepancy maintained; Is28:4 direct interlinear H1063, no H1061 association to it. BDB online forms index not identical to lexical article.",
+    "Facsimiles and critical apparatus not collated; Swete digital edition year unspecified.",
+    "Before application verify new-source titles/URL variants, backup/schema, snapshots, verse aliases and relations; authenticated draft audit and fingerprint reconfirmation.",
+    "Audit locale non HTTP/browser; fingerprint/pubblicazione non atomici; backup fisico/ripristino non verificati.",
+    "BDB digitale H1061 include Nehemiah 3:12 nella lista, mentre Naum 3:12 è verificato indipendentemente nell'interlineare; non inferire che la lista BDB attesti direttamente Naum. Nessuna rettifica automatica."
+  ],
+  "constraints": {
+    "wordpress_writes": "6 drafts, 6 relations, 6 publications",
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A7": "open",
+    "A8": "not_started",
+    "B": "not_started"
+  },
+  "next": "Riconciliazione delle 73 forme e G01–G14, L03 separato e non avviato",
+  "approval": {
+    "G13_report": "approved",
+    "G14_proposal": "approved",
+    "date": "2026-12-02",
+    "G13_journal_commit": "4eb14c4035d2f657f00076ab655da6349dc2f84f"
+  },
+  "residual_checks": {
+    "direct_resources_reopened": 6,
+    "backup": "UpdraftPlus metadata only, 02/12 09:56:19 CET, 5 standard components; physical files and restore not verified",
+    "schema": "registered fields verified; additional metadata checked by exact reread",
+    "comparison_versions_matched": 6,
+    "source_scan": 2633,
+    "queries": 20,
+    "new_candidate_matches": 0,
+    "reused_url_matches": [
+      10499
+    ],
+    "term_scan": 249,
+    "exact_term_matches": 0,
+    "related_non_equivalent": [
+      10310,
+      10376,
+      10464
+    ],
+    "quote_scan": 390,
+    "quote_matches": [
+      10260
+    ],
+    "other_coordinates_without_match": [
+      "Lv16:4",
+      "Lv2:14",
+      "Na3:12"
+    ]
+  },
+  "execution": {
+    "sources": [
+      10528,
+      10529,
+      10530,
+      10531
+    ],
+    "terms": [
+      10532,
+      10533
+    ],
+    "relations": {
+      "10532": [
+        7533,
+        7534,
+        7535
+      ],
+      "10533": [
+        7536,
+        7537,
+        7538
+      ]
+    },
+    "draft_reread_exact": 6,
+    "draft_audits": 6,
+    "fingerprint_reconfirmations_immediately_before_individual_publish": 6,
+    "fingerprints": {
+      "10528": "66956ff41f602a8a7b309daafd3c5904b5778723d2664f2f73469a2546f70478",
+      "10529": "29ca09b2096c628582bc07b9a34bc853f37f4a0ef545e3b1ee36b6a247661c8c",
+      "10530": "0c04db7d3fbe9d4cbf94cc01fcb21d0807f1a1a49a2624164bcb1d33300a5bab",
+      "10531": "345489b758ac01524746a0bc6c3fe2c2f8fbf7f676a479d3f65983f11dc6be4d",
+      "10532": "5010434c61f02ddb65e5648aadac5ad725f480e6940664cd3826fb9ae65c536c",
+      "10533": "f282fb749f4b04b95ad66ff51d49720fcf7ba80b78e4e083ca751ae901aeb047"
+    },
+    "published": 6,
+    "post_publish_exact_title_html_meta": 6,
+    "relations_verified": 6,
+    "relation_duplicate_candidates": 0,
+    "local_renderer": 6,
+    "h1_unique": 6,
+    "warnings": 0,
+    "reused_source_versions_unchanged": [
+      775,
+      10499
+    ],
+    "quote_10260_unchanged": true,
+    "public_http_verified": false
+  },
+  "wordpress_writes": "6 drafts, 6 relations, 6 publications",
+  "document_type": "verbale_conclusivo",
+  "journal_commit": "932588a44d530622a60aea8ad477227c9b8ea662"
+}
