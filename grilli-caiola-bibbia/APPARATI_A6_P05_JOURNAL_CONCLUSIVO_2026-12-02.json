@@ -1,0 +1,104 @@
+{
+  "phase": "A6-P05",
+  "date": "2026-12-02",
+  "status": "reconciled_with_reserves_pending_closure_approval",
+  "approval": "L02 conclusion and L03 proposal explicitly approved; P05 single reconciliation requested. P05 conclusion pending formal approval.",
+  "matrix": {
+    "file": "APPARATI_A6_P05_MATRICE_CONCLUSIVA_TABELLA11_2026-12-02.json",
+    "commit": "9c3edf7d398edde0c647d10a24769f41521cf65e",
+    "blob": "81fb02a3aaa9ba8c9e820ef4d9cd2c7f832b2bda"
+  },
+  "l03_application": {
+    "file": "APPARATI_A6_P04_L03_APPLICAZIONE_2026-12-02.json",
+    "commit": "7b9f3b5e2b4944830facf5032709412b50bb06ba",
+    "blob": "8a198539f0ace7085e7d31252cf988608feb3b25"
+  },
+  "counts": {
+    "reference_links": 67,
+    "assertions": 53,
+    "reused": 22,
+    "l01": 22,
+    "l02": 18,
+    "l03": 3,
+    "reserve_only": 2,
+    "new_quotes": 17,
+    "existing_updates": 15,
+    "editorial_refinements": 3,
+    "body_operations": 18,
+    "new_sources": 38,
+    "bibliographic_links": 73,
+    "term_links": 9,
+    "identifications": 10
+  },
+  "checks": {
+    "all_67_unique": true,
+    "all_53_assertions": true,
+    "p3_id_set": true,
+    "mapping_exact": true,
+    "source_38": true,
+    "bib_73": true,
+    "terms_9": true,
+    "idents_10": true,
+    "new_quote_17": true,
+    "l1_13": true,
+    "footnote": true,
+    "prior_journals_verified": true
+  },
+  "footnote": {
+    "id": "T11-F01",
+    "printed_page": 189,
+    "record_id": 1859,
+    "disposition": "L03_contextual; anthroponym, no botanical occurrence; not counted among the 67 reference links"
+  },
+  "method": "Single structural reconciliation of the full Table 11: reuse P02/P03 and approved P04 lot readbacks, verify live inventory and relation identifiers; not a new philological or taxonomic audit.",
+  "live_inventory": {
+    "quotes": 390,
+    "source_window": 38,
+    "bibliographic_window": 73,
+    "passage_terms_window": 9,
+    "identifications_window": 10
+  },
+  "renderer": {
+    "lot_L01": 25,
+    "lot_L02": 41,
+    "lot_L03": 7,
+    "total_checks": 73,
+    "unique_records": 70,
+    "mode": "local; HTTP/CSS/JS not verified"
+  },
+  "reserves": [
+    "All A1–A5 reserves and A6-P01 reserves retained. No facsimile review, no independent biblical text or exegesis in P02.",
+    "Coordinate comparison uses observed aliases, direct intervals, title scan and three confirmed alternate-numbering coordinates; missing means no appropriate independent sheet located, not absence from whole site. Coverage of wide ranges and semantic relevance distinguished; no creation quota.",
+    "26 monographs were read and excerpts retained; no all-site full-text search; all baseline linked lemma/plant IDs resolved, nine specific lemma bodies reread; source relations checked but individual editions/primary sources not reread in P02.",
+    "pdb_symbolism readable but not listed in atlas-schema quote fields; exact field text not located in local main of #139, where body discussion appears. No conclusion about write support or universal renderer behavior; no HTTP/head/CSS audit. Prefer scientific proposals for visible body, pending P03/P04.",
+    "No WP modifications, WPVibe calls or images; A1–A5 closed, A7–A8 not started, BIB-R05 retained.",
+    "All prior reservations retained. P03 checks focus on passage and interpretation, no fresh verification of every taxonomy or individual bibliography.",
+    "Some source passages available only as indexed extracts; no complete critical apparatus, direct primary-language collation only targeted Sir24 and reported Job variant. Secondary academic citations contextual, not independent authority on every verse. No page facsimile read. Source access register in journal.",
+    "No WordPress access or mutation this turn; no WPVibe; no new images; A1–A5 closed, A7–A8 not started, BIB-R05 retained.",
+    "All actions are candidates, not approvals; no automatic creation. 2 unresolved coordinates Sir24:19 and Gb29:19; no silent amendment.",
+    "All prior reserves retained, including facsimile and pdb_symbolism renderer/write. No new links to taxa or lemmas; galbanum #1758/#1756 already linked; #531 oil-tree and #532 conifer caution; #2051 olivo no automatic identification. No changes to meta or template.",
+    "Direct CEI chapter verse text checked in this turn, Ger11:16–17 resolved direct; Greek witness institutional digital text, not critical edition; Irenaeus translation, not Greek critical edition. 2023 chapter abstract only. No claims of independent full source collation in prior P03; current targeted rechecks documented.",
+    "Exact source search 2522 all statuses, six pages; separate live source inventory title scan; no semantic exhaustive dedup. Candidate exact titles to recheck before applying; backup not yet checked because no mutation authorized.",
+    "Contextual related IDs are references for editor, not authorized changes; the exact text of proposed paragraphs is stored. CEI chapter source for #2051 cited in prose, no duplicate source record. No WP writes, WPVibe calls or images.",
+    "Backup metadata only, no physical verification/restore. Local renderer main only, no public HTTP, CSS, JS, head SEO or external links verification.",
+    "This turn actually retrieved primary and scholarly pages directly; earlier P03/P04 proposal source-access claims not retrospectively verified solely by earlier GitHub record.",
+    "Historical duplicate relations not deleted; no new taxon or lemma or identification. All prior reservations retained.",
+    "All prior reservations retained. Direct CEI chapters and targeted verses read this turn; Greek Sir24:17 and 1Mac14:12 direct; Hebrew interlinear digital witnesses targeted, not critical edition/facsimile. Academic reception and historical Asherah literature not fully read; no unsupported historical claim.",
+    "Check complete exact title/URL dedup and source meta, live duplicate/backup immediately before application; some source existing record title narrower, user may decide to broaden later. P04-L01 closed operationally subject to approval of verbale, A7 and A8 not started.",
+    "No physical backup file/restore check, local renderer only.",
+    "Inventory relation endpoint omits locators; first strict comparison false for sources and identifications due to omitted fields, corrected via detailed atlas-relations: exact 45/45 and 10/10; no data correction needed.",
+    "CEI Ez31:3 note on possible textual emendation; retain Assyria wording as transmitted, propose clarification L03.",
+    "No exhaustive semantic duplicate guarantee; numeric gaps in IDs not counted as our records; no unapproved WP writes. All prior reserves maintained.",
+    "All prior A1–A6 reserves retained; no facsimile/critical apparatus, backup physical verification or public HTTP renderer verification.",
+    "No independent recollation of sources cited by Kanonge; previous external checks reused. BIB-R05 maintained.",
+    "Sir 24:19 and Job 29:19 remain without corrective publication; Ez31:3 alternative reading remains explicitly qualified; all earlier reservations, BIB-R05, facsimile, critical apparatus, pdb_symbolism, public HTTP and physical backup/restore unverified retained."
+  ],
+  "constraints": {
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A5": "closed",
+    "A7_A8": "not_started"
+  },
+  "next": "Formal approval of A6 conclusion with reserves; no further Table 11 audits unless new evidence or discrepancy; A7 and A8 remain not started."
+}
