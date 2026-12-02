@@ -1,0 +1,247 @@
+{
+  "phase": "A7-P04-L02-G03",
+  "date": "2026-12-02",
+  "status": "applied_verified_pending_report_approval",
+  "approval": "User explicitly approved G03 three new lemmas, six sources, reused source #775 and nine bibliographic links.",
+  "proposal_blob": "245b174fb5bc839f3ac7a12aeeda72d517be6fb8",
+  "backup": {
+    "success": true,
+    "data": {
+      "status": "recent_success_database_reported",
+      "updraft_runtime_detected": true,
+      "backup_started_utc": "2026-12-02T08:56:19+00:00",
+      "backup_started_site": "2026-12-02T09:56:19+01:00",
+      "age_seconds": 17202,
+      "max_age_hours": 24,
+      "last_success_flag": true,
+      "history_record_present": true,
+      "job_identity_matches": true,
+      "manifest_consistent": true,
+      "history_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "last_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "all_standard_components_reported": true,
+      "recorded_messages_count": 0,
+      "physical_files_verified": false,
+      "restore_tested": false,
+      "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+    }
+  },
+  "checkpoint_blobs": {
+    "APPARATI_A7_P04_L02_G03_PREFLIGHT_2026-12-02.json": "eb893540e223bb557941e444cea55b7ff646c962",
+    "APPARATI_A7_P04_L02_G03_VERIFICA_MIRATA_2026-12-02.json": "80f33e0218b241e2e884ba5fbf2093c9af757623",
+    "APPARATI_A7_P04_L02_G03_VERIFICA_BOZZE_2026-12-02.json": "0b6795b974acdec2fb8d5b233ce6fe890ce7a1fc",
+    "APPARATI_A7_P04_L02_G03_PUBBLICAZIONE_2026-12-02.json": "62a871561cb1528d1694ab01be2a8ef9ac51b8b1",
+    "APPARATI_A7_P04_L02_G03_RILETTURA_2026-12-02.json": "af5d43867fdfcabe6f938c8d5ac98c0be8e043b6",
+    "APPARATI_A7_P04_L02_G03_RELAZIONI_2026-12-02.json": "238abe67c90c719c3d24966de741dd6052c638b7",
+    "APPARATI_A7_P04_L02_G03_VERIFICA_RELAZIONI_RENDERER_2026-12-02.json": "394fb4caadb897a4d18aa6a8b42efdc2687c8f74"
+  },
+  "checks": {
+    "preflight": true,
+    "bozze": true,
+    "publication": true,
+    "readback": true,
+    "links": true,
+    "renderer": true
+  },
+  "records": [
+    {
+      "key": "settanta-qoelet-12-5-cappero",
+      "id": 10335,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-qoelet-12-5-cappero/",
+      "modified_gmt": "2026-12-02 13:46:04"
+    },
+    {
+      "key": "lsj-kapparis",
+      "id": 10336,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-kapparis/",
+      "modified_gmt": "2026-12-02 13:46:06"
+    },
+    {
+      "key": "settanta-cantico-4-14-zafferano",
+      "id": 10337,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-cantico-4-14-zafferano/",
+      "modified_gmt": "2026-12-02 13:46:07"
+    },
+    {
+      "key": "lsj-krokos",
+      "id": 10338,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/lsj-krokos/",
+      "modified_gmt": "2026-12-02 13:46:09"
+    },
+    {
+      "key": "settanta-swete-genesi-25-34-lenticchia",
+      "id": 10339,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-swete-genesi-25-34-lenticchia/",
+      "modified_gmt": "2026-12-02 13:46:10"
+    },
+    {
+      "key": "perseus-phakos-lenticchia",
+      "id": 10340,
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/perseus-phakos-lenticchia/",
+      "modified_gmt": "2026-12-02 13:46:12"
+    },
+    {
+      "key": "kapparis",
+      "id": 10341,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/kapparis/",
+      "modified_gmt": "2026-12-02 13:46:14"
+    },
+    {
+      "key": "krokos",
+      "id": 10342,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/krokos/",
+      "modified_gmt": "2026-12-02 13:46:16"
+    },
+    {
+      "key": "phakos",
+      "id": 10343,
+      "url": "https://piantedellabibbia.altervista.org/nomi-biblici/phakos/",
+      "modified_gmt": "2026-12-02 13:46:17"
+    }
+  ],
+  "relations": [
+    {
+      "id": "7430",
+      "source_id": "10335",
+      "object_type": "pdb_term",
+      "object_id": "10341",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Qo 12:5, κάππαρις",
+      "claim_summary": "Attestazione testuale della forma",
+      "checked_at": "2026-12-02 14:46:54"
+    },
+    {
+      "id": "7431",
+      "source_id": "10336",
+      "object_type": "pdb_term",
+      "object_id": "10341",
+      "page_start": "",
+      "page_end": "",
+      "locator": "LSJ, s.v. κάππαρις",
+      "claim_summary": "Significato lessicografico o indice; non prova tassonomica",
+      "checked_at": "2026-12-02 14:46:56"
+    },
+    {
+      "id": "7432",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10341",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.190, Capparis spinosa",
+      "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+      "checked_at": "2026-12-02 14:46:58"
+    },
+    {
+      "id": "7433",
+      "source_id": "10337",
+      "object_type": "pdb_term",
+      "object_id": "10342",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Ct 4:14, κρόκος",
+      "claim_summary": "Attestazione testuale della forma",
+      "checked_at": "2026-12-02 14:47:00"
+    },
+    {
+      "id": "7434",
+      "source_id": "10338",
+      "object_type": "pdb_term",
+      "object_id": "10342",
+      "page_start": "",
+      "page_end": "",
+      "locator": "LSJ, s.v. κρόκος",
+      "claim_summary": "Significato lessicografico o indice; non prova tassonomica",
+      "checked_at": "2026-12-02 14:47:02"
+    },
+    {
+      "id": "7435",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10342",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.191, Crocus sativus",
+      "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+      "checked_at": "2026-12-02 14:47:04"
+    },
+    {
+      "id": "7436",
+      "source_id": "10339",
+      "object_type": "pdb_term",
+      "object_id": "10343",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Gen 25:34, ἕψεμα φακοῦ",
+      "claim_summary": "Attestazione testuale della forma",
+      "checked_at": "2026-12-02 14:47:05"
+    },
+    {
+      "id": "7437",
+      "source_id": "10340",
+      "object_type": "pdb_term",
+      "object_id": "10343",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Perseus Greek Vocabulary Tool, lemma 88360",
+      "claim_summary": "Significato lessicografico o indice; non prova tassonomica",
+      "checked_at": "2026-12-02 14:47:07"
+    },
+    {
+      "id": "7438",
+      "source_id": "775",
+      "object_type": "pdb_term",
+      "object_id": "10343",
+      "page_start": "",
+      "page_end": "",
+      "locator": "Tabella 12, p.191, Lens culinaris",
+      "claim_summary": "Denominazione storica comparativa, non identificazione esclusiva",
+      "checked_at": "2026-12-02 14:47:09"
+    }
+  ],
+  "counts": {
+    "new_terms": 3,
+    "new_sources": 6,
+    "reused_sources": 1,
+    "bibliographic_links": 9,
+    "renderer": 9,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0
+  },
+  "evidence": [
+    "https://www.septuagint.bible/-/ekklesiastes-kephalaio-12",
+    "https://biblija.net/grsko-angleski-slovar/kapparis",
+    "https://www.septuagint.bible/-/aisma-aismaton-kephalaio-4",
+    "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n60093/",
+    "https://biblehub.com/sepd/genesis/25.htm",
+    "https://vocab.perseus.org/lemma/88360/?filter=urn:cts:greekLit:tlg0057.tlg019.opp-grc1"
+  ],
+  "reserves": [
+    "All prior A1–A6, BIB-R05, A7 and L01/G01/G02 reservations retained. Backup metadata only, not physical file verification or restore. Renderer local only, no anonymous HTTP or head/CSS/JS/remote links.",
+    "Exact URL/title and term search plus targeted related-source review #1436/#1408/#5032: no duplicate identified. Not exhaustive semantic equivalence. Original LSJ phakos full-entry reserve retained; approved Perseus index and Swete verified. Internal wording in approved lexical notes preserved; no renderer markers.",
+    "No new passage associations or identification/quote changes; H1061 and #748/#749 remain pending."
+  ],
+  "constraints": {
+    "wpvibe_calls": 0,
+    "images": 0,
+    "deletions": 0,
+    "A1_A6": "closed",
+    "A8": "not_started"
+  }
+}
