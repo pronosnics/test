@@ -1,7 +1,7 @@
 {
   "phase": "A7-P01",
   "date": "2026-12-02",
-  "status": "register_complete_pending_approval",
+  "status": "approved_complete_with_reserves",
   "approval": "User explicitly approved full A7 plan and authorized P01 only, no WordPress modifications.",
   "plan": {
     "file": "APPARATI_A7_PIANO_OPERATIVO_2026-12-02.md",
@@ -109,5 +109,10 @@
     "new_images": 0,
     "repeat_A6_audit": false
   },
-  "next": "A7-P02 after approval: one read-only inventory and concordance, reuse prior checkpoints; no WordPress mutation."
+  "next": "A7-P02 performed; see concordance and journal.",
+  "formal_approval": {
+    "date": "2026-12-02",
+    "statement": "User explicitly approved A7-P01 report and 81-row Table 12 register; authorized A7-P02 read-only inventory.",
+    "previous_blob": "febf8706732786d6f5bf1ef0887712229daf036b"
+  }
 }
