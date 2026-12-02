@@ -1,7 +1,7 @@
 {
   "phase": "A7-P04-L02-G14",
   "date": "2026-12-02",
-  "status": "applied_verified_pending_formal_report_approval",
+  "status": "applied_verified_report_approved",
   "proposal": {
     "path": "grilli-caiola-bibbia/APPARATI_A7_P04_L02_G14_PROPOSTA_2026-12-02.json",
     "commit": "353f76d8e72226f7db0a2cf2d0d1128476feeb29",
@@ -68,7 +68,7 @@
     "A8": "not_started",
     "B": "not_started"
   },
-  "next": "Riconciliazione delle 73 forme e G01–G14, L03 separato e non avviato",
+  "next": "L02 reconciled and approved; L03 in progress",
   "approval": {
     "G13_report": "approved",
     "G14_proposal": "approved",
@@ -151,5 +151,10 @@
     "quote_10260_unchanged": true,
     "public_http_verified": false
   },
-  "wordpress_writes": "6 drafts, 6 relations, 6 publications"
+  "wordpress_writes": "6 drafts, 6 relations, 6 publications",
+  "formal_approval": {
+    "status": "approved",
+    "date": "2026-12-02",
+    "scope": "Verbali G14 e L02 e proposta L03, comprese due rettifiche supplementari"
+  }
 }
