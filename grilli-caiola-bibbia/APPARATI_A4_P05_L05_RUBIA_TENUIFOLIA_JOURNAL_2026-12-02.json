@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "phase": "A4-P05-L05",
+  "row": 79,
+  "original_matrix_lot": "L08",
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Rubia tenuifolia d'Urv.",
+  "destination": {
+    "id": 2689,
+    "modified_gmt": "2026-11-29 17:36:22",
+    "reason": "Existing Rubia tinctorum dye and Timna section; contextual comparison with R. tenuifolia; no separate biblical plant."
+  },
+  "taxonomy": {
+    "accepted": "Rubia tenuifolia d'Urv., Mém. Soc. Linn. Paris 1:273 (1822)",
+    "family": "Rubiaceae",
+    "range": "E Mediterranean to Iraq and N Somalia, Palestine/Sinai native",
+    "subspecies": [
+      "subsp. brachypoda",
+      "subsp. doniettii",
+      "subsp. tenuifolia"
+    ],
+    "verification": "POWO direct HTML 765362-1; no protologue collation. Both experimental studies cite L. erroneously; preserve attribution of material while following Kew for name."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Rubia tenuifolia d'Urv.",
+      "authors": "Royal Botanic Gardens, Kew",
+      "url": "https://powo.science.kew.org/taxon/765362-1",
+      "locator": "Taxon 765362-1; nome accettato, areale e sottospecie"
+    },
+    {
+      "title": "Plant-based red colouration of shell beads 15,000 years ago in Kebara Cave, Mount Carmel (Israel)",
+      "authors": "Laurent Davin; Ludovic Bellot-Gurlet; Julien Navas",
+      "year": 2023,
+      "journal": "PLOS ONE 18(10):e0292264",
+      "doi": "10.1371/journal.pone.0292264",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0292264",
+      "locator": "Results, figg. 8–10; S1 Fig.; Discussion and conclusion",
+      "verification": "Publisher original HTML; modern roots from near Jerusalem, Raman references; Natufian beads probable Rubiaceae, species not identified with certainty. No specimens reexamined."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "existing_relation": 5480,
+      "locator": "p.105 fig60",
+      "verification": "P03 matrix contextual mention, facsimile not recollated; no duplicate link."
+    },
+    {
+      "id": 2685,
+      "existing_relation": 1807,
+      "locator": "Results, figg.9–10; HPLC at 454 nm",
+      "verification": "Publisher original HTML confirms lower alizarin concentration and paler orange-brown dye for experimental R. tenuifolia; authors report no local dyeing tradition. New distinct relation."
+    }
+  ],
+  "proposed": {
+    "html": "<h2>La robbia a foglie strette e le prove archeometriche</h2><p>Grilli Caiola, Guarrera e Travaglini (2013, p. 105) ricordano <em>Rubia tenuifolia</em> d'Urv. nel confronto fra le robbie tintorie. Kew POWO accetta il nome (<em>Mém. Soc. Linn. Paris</em> 1:273, 1822) per una perenne rampicante delle Rubiaceae, nativa dal Mediterraneo orientale all'Iraq e nella Somalia settentrionale, comprendendo Palestina e Sinai; riconosce tre sottospecie. Sukenik et al. (2017, risultati, figg. 9–10) hanno confrontato mediante HPLC campioni di lana tinti sperimentalmente con <em>R. tinctorum</em> e con materiale attribuito a <em>R. tenuifolia</em> (citata nell'articolo con l'autoria L., qui aggiornata secondo Kew). Il confronto ha rilevato componenti analoghi, ma per <em>R. tenuifolia</em> una concentrazione di alizarina inferiore e una colorazione arancio-bruna molto più tenue nelle condizioni sperimentali. Gli autori non documentano una tradizione locale di tintura con questa specie e ritengono il profilo dei tessuti di Timna più compatibile con <em>R. tinctorum</em>. Davin, Bellot-Gurlet e Navas (2023, figg. 8–10 e fig. supplementare S1) hanno misurato mediante spettroscopia Raman radici non lavorate di diverse robbie, fra cui materiale attribuito a <em>R. tenuifolia</em> raccolto presso Gerusalemme, per confrontarle con residui rossi su perline di conchiglia natufiane della grotta di Kebara, risalenti a circa 15.000 anni fa. Le somiglianze sostengono un'origine vegetale del colorante, compatibile con antrachinoni delle Rubiaceae, ma non consentono una determinazione certa della specie. I due lavori forniscono riscontri sperimentali specifici sul materiale moderno studiato, non una conferma dell'uso storico di <em>R. tenuifolia</em> in ogni contesto né della presenza del glicoside acido ruberitrico. Non costituiscono identificazione di pûʾâ, dei coloranti dei tessuti biblici o prova di efficacia e sicurezza medicinale. Il confronto non modifica l'identificazione principale della robbia dei tintori né le riserve tossicologiche della monografia.</p>",
+    "counts": {
+      "new_sources": 2,
+      "reuse": 2,
+      "new_structured_relations": 3,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Rubia tenuifolia",
+        "object": 2689,
+        "locator": "Taxon 765362-1; nome accettato, areale e sottospecie"
+      },
+      {
+        "source": "Davin et al. 2023",
+        "object": 2689,
+        "locator": "Results, figg. 8–10; S1 Fig.; Discussion and conclusion"
+      },
+      {
+        "source": 2685,
+        "object": 2689,
+        "locator": "Results, figg. 9–10; HPLC 454 nm; Rubia tenuifolia",
+        "claim_summary": "Experimental modern wool comparison: lower alizarin concentration, paler orange-brown dye; archaeological Timna more compatible with R. tinctorum; distinct from generic relation 1807."
+      }
+    ]
+  },
+  "dedup": "Native searches Rubia tenuifolia, 765362-1, 0292264, Davin, Plant-based red colouration empty. DOI 0179014 identifies existing #2685. Recheck prewrite.",
+  "progress": {
+    "applied": 21,
+    "pending": 1
+  },
+  "reserves": "All preceding maintained; Grilli p105 facsimile and protologue not collated; no vouchers/reperto reexamined; specific confirmation of ruberythric acid not obtained; both articles use incorrect authorship L.; species attribution of archaeological residues remains unresolved. UpdraftPlus history checked 02/12; files/restore untested. No WP writes for Rubia before approval.",
+  "next": "specific approval, prewrite, apply/readback; reconcile five L05 integrations; close A4-P05 with reconciliation of all 22 rows and existing reserves, without starting A5–A8."
+}
