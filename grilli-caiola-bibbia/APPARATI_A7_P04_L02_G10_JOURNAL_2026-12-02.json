@@ -1,0 +1,60 @@
+{
+  "phase": "A7-P04-L02-G10",
+  "date": "2026-12-02",
+  "status": "scientific_proposal_final_pending_approval",
+  "proposal": {
+    "path": "APPARATI_A7_P04_L02_G10_PROPOSTA_2026-12-02.json",
+    "commit": "b555a085c9d6c7b289bd4e4e5823422ad6bb1f46",
+    "blob": "6292b5cb39b2f5e67f376ddcc0dd674dce4bad58",
+    "verified": true
+  },
+  "counts": {
+    "terms": 3,
+    "new_sources": 6,
+    "reused_sources": [
+      775
+    ],
+    "bibliographic_links": 9,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0
+  },
+  "preflight": {
+    "live_terms": 237,
+    "live_sources": 2610,
+    "source_queries": 24,
+    "exact_source_matches": 0,
+    "normalized_term_matches": 0,
+    "source_search_complete": true,
+    "term_inventory_complete": true,
+    "targeted_source_search": "H906/H948/H8336/Esodo 28:42/Cronache 4:21/Esodo 25:4: zero results",
+    "comparison_versions": {
+      "775": "2026-11-28 08:20:48",
+      "1976": "2026-11-29 21:33:27",
+      "8712": "2026-11-28 06:37:24",
+      "8724": "2026-11-28 06:37:37",
+      "8726": "2026-11-28 06:37:39"
+    },
+    "quote_inventory": 390,
+    "quote_coordinate_results": {
+      "Es28:42": [],
+      "1Cr4:21": [],
+      "Es25:4": []
+    },
+    "limitation": "Exact title/URL and normalized lemma checks; not exhaustive semantic duplicate guarantee. Backup/schema and snapshots to be rechecked before approved application. Greek linon comparison to be identified independently; no invented ID."
+  },
+  "reserves": [
+    "All prior reservations retained.",
+    "G09 fully applied and verified; formal final report approval pending.",
+    "Three textile lemmas do not assert plant identity; BDB digital text and interlinear read, original facsimile not collated.",
+    "No new passage terms, quotes, identifications, images or WPVibe. Missing coordinates to review separately.",
+    "Gen12:6 and thymiama eleventh link separate."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "B": "not_started"
+  },
+  "next": "Await explicit approval before any WordPress writes; verify backup/schema/snapshots/duplicates and render drafts using new ability where supported."
+}
