@@ -1,0 +1,92 @@
+{
+  "phase": "A5-P04-L01",
+  "date": "2026-12-02",
+  "status": "drafts_verified_links_in_progress",
+  "approval": "Previously approved entire lot; user confirmed extension installation",
+  "backup": {
+    "manual_completion": "09:56:37",
+    "native_start": "2026-12-02T09:56:19+01:00",
+    "status": "recent_success_database_reported",
+    "manifest_consistent": true,
+    "components": {
+      "db": 1,
+      "plugins": 1,
+      "themes": 1,
+      "uploads": 1,
+      "others": 1
+    },
+    "messages": 0,
+    "physical_files_verified": false,
+    "restore_tested": false
+  },
+  "extension": {
+    "discovery": 4,
+    "health": "0.2.15",
+    "source_search": {
+      "scanned": 2480,
+      "pages": 5,
+      "queries": 34,
+      "exact_matches": 0
+    },
+    "inventory": "verified 31 drafts without duplicate/truncated metadata",
+    "schema": "fields registered; actual aramaic arc and five book codes verified by draft readback"
+  },
+  "source_ids": {
+    "CEI-EZD": 10019,
+    "CEI-TOB": 10020,
+    "CEI-JDT": 10021,
+    "CEI-OBA": 10022,
+    "CEI-ACT": 10023,
+    "TXT-EZD": 10024,
+    "TXT-TOB": 10025,
+    "TXT-JDT": 10026,
+    "TXT-OBA": 10027,
+    "TXT-ACT": 10028,
+    "LEX-EZD": 10029,
+    "LEX-SITOS": 10030,
+    "LEX-RHOA": 10031,
+    "LEX-SYKON": 10032,
+    "LEX-KRITHE": 10033,
+    "LEX-BATSAR": 10034,
+    "LEX-OLELOT": 10035
+  },
+  "term_ids": {
+    "AR-WHEAT": 10018,
+    "AR-WINE": 10036,
+    "AR-OIL": 10037,
+    "GR-SITOS": 10038,
+    "GR-RHOA": 10039,
+    "GR-SYKON": 10040,
+    "GR-KRITHE": 10041,
+    "HE-BATSAR": 10042,
+    "HE-OLELOT": 10043
+  },
+  "quote_ids": {
+    "EZD": 10044,
+    "TOB": 10045,
+    "JDT": 10046,
+    "OBA": 10047,
+    "ACT": 10048
+  },
+  "relations": {
+    "source_citations": [
+      {
+        "id": 7211,
+        "source_id": 10024,
+        "object_type": "pdb_term",
+        "object_id": 10018
+      }
+    ],
+    "passage_terms": [],
+    "identifications": []
+  },
+  "published": [],
+  "updated_terms": [],
+  "limits": [
+    "WPVibe not used; physical backup not independently checked",
+    "Tob S digital transcription attribution unverified; metadata deliberately descriptive; Hanhart critical edition not read",
+    "LSJ two indexed records, direct URLs inaccessible to web client; corroborated by direct textual and other lexical evidence",
+    "Unknown year stored as 0 by plugin, not year of edition",
+    "No additional monographs or images; no A6–A8"
+  ]
+}
