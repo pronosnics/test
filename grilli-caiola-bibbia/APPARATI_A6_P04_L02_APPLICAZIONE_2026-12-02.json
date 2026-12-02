@@ -1,0 +1,1587 @@
+{
+  "phase": "A6-P04-L02",
+  "date": "2026-12-02",
+  "status": "applied_verified_pending_closure_approval",
+  "approval": "L01 verbale approved; L02 17 quotes,24 sources,45 bibliographic relations,9 passage_terms,10 identifications approved explicitly",
+  "approved_proposal": {
+    "commit": "902b96b6c82de4c9ea87cafebca81af073ce0840",
+    "blob": "eeb7caa1a65b3832fa16623397ee37527a34f8e5"
+  },
+  "counts": {
+    "quotes": 17,
+    "sources": 24,
+    "bibliographic": 45,
+    "passage_terms": 9,
+    "identifications": 10,
+    "probable": 9,
+    "controversial": 1,
+    "without_lemma": 2,
+    "local_renderer": 41,
+    "associations": 18
+  },
+  "checks": {
+    "backup": true,
+    "source_dedup": true,
+    "quote_dedup": true,
+    "all_quotes": true,
+    "all_sources": true,
+    "all_bibliographic": true,
+    "all_terms": true,
+    "all_identifications": true,
+    "null_lemma": true,
+    "no_taxon_generic": true,
+    "renderer": true
+  },
+  "quotes": [
+    {
+      "id": 10254,
+      "ref": "Proverbi 5:4–5",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/proverbi-5-4-5-l-assenzio-e-l-amarezza-della-seduzione/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:17:12"
+    },
+    {
+      "id": 10255,
+      "ref": "Amos 2:9",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/amos-2-9-cedri-querce-e-la-scomparsa-degli-amorrei/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:17:15"
+    },
+    {
+      "id": 10256,
+      "ref": "Ezechiele 17:3–4",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/ezechiele-17-3-4-l-aquila-e-la-cima-del-cedro/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:17:18"
+    },
+    {
+      "id": 10257,
+      "ref": "Ezechiele 31:3–7",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/ezechiele-31-3-7-il-cedro-dell-assiria-e-lo-splendore-del-potere/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:17:22"
+    },
+    {
+      "id": 10258,
+      "ref": "Cantico 5:15",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/cantico-5-15-la-magnificenza-dei-cedri-nella-poesia-amorosa/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:17:25"
+    },
+    {
+      "id": 10259,
+      "ref": "1 Maccabei 14:12",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/1-maccabei-14-12-vite-e-fico-come-immagini-della-pace/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:17:28"
+    },
+    {
+      "id": 10260,
+      "ref": "Isaia 28:4",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/isaia-28-4-il-fico-primaticcio-e-la-gloria-che-svanisce/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:17:32"
+    },
+    {
+      "id": 10261,
+      "ref": "Osea 10:1",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/osea-10-1-israele-come-vite-rigogliosa-e-la-denuncia-dell-idolatria/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:17:35"
+    },
+    {
+      "id": 10262,
+      "ref": "Siracide 24:17",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/siracide-24-17-la-vite-nella-poesia-della-sapienza/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:17:53"
+    },
+    {
+      "id": 10263,
+      "ref": "Genesi 3:1–6",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/genesi-3-1-6-l-albero-della-conoscenza-e-il-limite-umano/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:17:56"
+    },
+    {
+      "id": 10264,
+      "ref": "Deuteronomio 12:2–3",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/deuteronomio-12-2-3-alberi-e-pali-nei-luoghi-di-culto/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:18:00"
+    },
+    {
+      "id": 10265,
+      "ref": "Esodo 34:13",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/esodo-34-13-i-pali-sacri-nel-contesto-dell-alleanza/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:18:03"
+    },
+    {
+      "id": 10266,
+      "ref": "Genesi 2:9",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/genesi-2-9-l-albero-della-vita-e-l-albero-della-conoscenza/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:18:06"
+    },
+    {
+      "id": 10267,
+      "ref": "Genesi 3:24",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/genesi-3-24-la-via-custodita-all-albero-della-vita/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:18:10"
+    },
+    {
+      "id": 10268,
+      "ref": "Proverbi 11:30",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/proverbi-11-30-il-frutto-del-giusto-come-albero-di-vita/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:18:13"
+    },
+    {
+      "id": 10269,
+      "ref": "Apocalisse 22:2",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/apocalisse-22-2-l-albero-della-vita-e-la-guarigione-delle-nazioni/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:18:17"
+    },
+    {
+      "id": 10270,
+      "ref": "Salmo 1:3",
+      "url": "https://piantedellabibbia.altervista.org/citazioni/salmo-1-3-l-albero-presso-i-corsi-d-acqua-e-il-giusto/",
+      "status": "publish",
+      "body_exact": true,
+      "meta_exact": true,
+      "modified": "2026-12-02 11:18:20"
+    }
+  ],
+  "sources": [
+    {
+      "id": 10206,
+      "key": "CEI_Pr_5",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-proverbi-54-5-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10207,
+      "key": "CEI_Am_2",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-amos-29-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10208,
+      "key": "CEI_Ez_17",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-ezechiele-173-4-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10209,
+      "key": "CEI_Ez_31",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-ezechiele-313-7-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10210,
+      "key": "CEI_Ct_5",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-cantico-515-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10211,
+      "key": "CEI_1Mac_14",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-1-maccabei-1412-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10212,
+      "key": "CEI_Is_28",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-isaia-284-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10213,
+      "key": "CEI_Os_10",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-osea-101-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10214,
+      "key": "CEI_Dt_12",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-deuteronomio-122-3-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10215,
+      "key": "CEI_Es_34",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-esodo-3413-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10216,
+      "key": "CEI_Gen_2",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-genesi-29-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10217,
+      "key": "CEI_Pr_11",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-proverbi-1130-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10218,
+      "key": "CEI_Ap_22",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-apocalisse-222-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10219,
+      "key": "CEI_Sal_1",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/la-sacra-bibbia-cei-2008-salmo-13-contesto/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10220,
+      "key": "Pr_5_4",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/testo-ebraico-interlineare-proverbi-54/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10221,
+      "key": "Am_2_9",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/testo-ebraico-interlineare-amos-29/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10222,
+      "key": "Ez_17",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/testo-ebraico-interlineare-ezechiele-173-4/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10223,
+      "key": "Ez_31_3",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/testo-ebraico-interlineare-ezechiele-313/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10224,
+      "key": "Ct_5_15",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/testo-ebraico-interlineare-cantico-515/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10225,
+      "key": "Is_28_4",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/testo-ebraico-interlineare-isaia-284/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10226,
+      "key": "Os_10_1",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/testo-ebraico-interlineare-osea-101/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10227,
+      "key": "Dt_12_3",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/testo-ebraico-interlineare-deuteronomio-123/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10228,
+      "key": "Es_34_13",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/testo-ebraico-interlineare-esodo-3413/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    },
+    {
+      "id": 10229,
+      "key": "LXX_1MAC14",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/settanta-1-maccabei-1412-vite-e-fico/",
+      "status": "publish",
+      "title": true,
+      "authors": true,
+      "source_url": true,
+      "body": true,
+      "rights": true
+    }
+  ],
+  "relations": [
+    {
+      "id": 10254,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7359",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10254",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 p.188",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:18:42"
+        },
+        {
+          "id": "7360",
+          "source_id": "10206",
+          "object_type": "pdb_quote",
+          "object_id": "10254",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Proverbi 5:3–6",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:18:44"
+        },
+        {
+          "id": "7361",
+          "source_id": "10220",
+          "object_type": "pdb_quote",
+          "object_id": "10254",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Proverbi 5:4; laʿănāh H3939",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:18:46"
+        }
+      ]
+    },
+    {
+      "id": 10255,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7362",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10255",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 p.188",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:18:49"
+        },
+        {
+          "id": "7363",
+          "source_id": "10207",
+          "object_type": "pdb_quote",
+          "object_id": "10255",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Amos 2:9",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:18:50"
+        },
+        {
+          "id": "7364",
+          "source_id": "10221",
+          "object_type": "pdb_quote",
+          "object_id": "10255",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Amos 2:9; ʾerez H730; ʾallôn H437",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:18:52"
+        }
+      ]
+    },
+    {
+      "id": 10256,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7365",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10256",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 p.188",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:18:54"
+        },
+        {
+          "id": "7366",
+          "source_id": "10208",
+          "object_type": "pdb_quote",
+          "object_id": "10256",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Ezechiele 17:3–4,12",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:18:56"
+        },
+        {
+          "id": "7367",
+          "source_id": "10222",
+          "object_type": "pdb_quote",
+          "object_id": "10256",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Ezechiele 17:3–4; ʾerez H730 al v3",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:18:58"
+        }
+      ]
+    },
+    {
+      "id": 10257,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7368",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 p.188",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:19:00"
+        },
+        {
+          "id": "7369",
+          "source_id": "10209",
+          "object_type": "pdb_quote",
+          "object_id": "10257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Ezechiele 31:3–10",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:01"
+        },
+        {
+          "id": "7370",
+          "source_id": "10223",
+          "object_type": "pdb_quote",
+          "object_id": "10257",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Ezechiele 31:3; ʾerez H730",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:03"
+        }
+      ]
+    },
+    {
+      "id": 10258,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7371",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10258",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 p.188",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:19:05"
+        },
+        {
+          "id": "7372",
+          "source_id": "10210",
+          "object_type": "pdb_quote",
+          "object_id": "10258",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Cantico dei Cantici 5:10–16",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:07"
+        },
+        {
+          "id": "7373",
+          "source_id": "10224",
+          "object_type": "pdb_quote",
+          "object_id": "10258",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Cantico 5:15; ʾerez H730",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:08"
+        }
+      ]
+    },
+    {
+      "id": 10259,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7374",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10259",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 pp.188–189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:19:10"
+        },
+        {
+          "id": "7375",
+          "source_id": "10211",
+          "object_type": "pdb_quote",
+          "object_id": "10259",
+          "page_start": "",
+          "page_end": "",
+          "locator": "1 Maccabei 14:8–13",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:24"
+        },
+        {
+          "id": "7376",
+          "source_id": "10229",
+          "object_type": "pdb_quote",
+          "object_id": "10259",
+          "page_start": "",
+          "page_end": "",
+          "locator": "1Mac14:12, riga 53",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:26"
+        }
+      ]
+    },
+    {
+      "id": 10260,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7377",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10260",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 p.188",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:19:28"
+        },
+        {
+          "id": "7378",
+          "source_id": "10212",
+          "object_type": "pdb_quote",
+          "object_id": "10260",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Isaia 28:1–6",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:30"
+        },
+        {
+          "id": "7379",
+          "source_id": "10225",
+          "object_type": "pdb_quote",
+          "object_id": "10260",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Isaia 28:4; bikkūrāh H1061, non təʾēnāh",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:32"
+        }
+      ]
+    },
+    {
+      "id": 10261,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7380",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10261",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 p.189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:19:34"
+        },
+        {
+          "id": "7381",
+          "source_id": "10213",
+          "object_type": "pdb_quote",
+          "object_id": "10261",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Osea 10:1–2",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:36"
+        },
+        {
+          "id": "7382",
+          "source_id": "10226",
+          "object_type": "pdb_quote",
+          "object_id": "10261",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Osea 10:1; géfen H1612",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:38"
+        }
+      ]
+    },
+    {
+      "id": 10262,
+      "count": 2,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7383",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10262",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 p.189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:19:40"
+        },
+        {
+          "id": "7384",
+          "source_id": "10179",
+          "object_type": "pdb_quote",
+          "object_id": "10262",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Sir24:17, greco digitale riga 51; URL contiene tutto il capitolo",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:41"
+        }
+      ]
+    },
+    {
+      "id": 10263,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7385",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10263",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 nota p.189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:19:43"
+        },
+        {
+          "id": "7386",
+          "source_id": "10178",
+          "object_type": "pdb_quote",
+          "object_id": "10263",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Genesi 3:1–6 (contesto v7); URL contiene tutto il capitolo",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:45"
+        },
+        {
+          "id": "7387",
+          "source_id": "10216",
+          "object_type": "pdb_quote",
+          "object_id": "10263",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Genesi 2:9,17, contesto dell'albero della conoscenza",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:47"
+        }
+      ]
+    },
+    {
+      "id": 10264,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7388",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10264",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 nota p.189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:19:49"
+        },
+        {
+          "id": "7389",
+          "source_id": "10214",
+          "object_type": "pdb_quote",
+          "object_id": "10264",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Deuteronomio 12:2–4",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:50"
+        },
+        {
+          "id": "7390",
+          "source_id": "10227",
+          "object_type": "pdb_quote",
+          "object_id": "10264",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Deuteronomio 12:3; ʾăšērāh H842, forme plurali",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:19:52"
+        }
+      ]
+    },
+    {
+      "id": 10265,
+      "count": 3,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7391",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10265",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 nota p.189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:20:06"
+        },
+        {
+          "id": "7392",
+          "source_id": "10215",
+          "object_type": "pdb_quote",
+          "object_id": "10265",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Esodo 34:12–14",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:20:09"
+        },
+        {
+          "id": "7393",
+          "source_id": "10228",
+          "object_type": "pdb_quote",
+          "object_id": "10265",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Esodo 34:13; ʾăšērāh H842",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:20:10"
+        }
+      ]
+    },
+    {
+      "id": 10266,
+      "count": 2,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7394",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10266",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 nota p.189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:20:12"
+        },
+        {
+          "id": "7395",
+          "source_id": "10216",
+          "object_type": "pdb_quote",
+          "object_id": "10266",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Genesi 2:8–17",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:20:14"
+        }
+      ]
+    },
+    {
+      "id": 10267,
+      "count": 2,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7396",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10267",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 nota p.189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:20:16"
+        },
+        {
+          "id": "7397",
+          "source_id": "10178",
+          "object_type": "pdb_quote",
+          "object_id": "10267",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Genesi 3:22–24",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:20:18"
+        }
+      ]
+    },
+    {
+      "id": 10268,
+      "count": 2,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7398",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10268",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 nota p.189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:20:19"
+        },
+        {
+          "id": "7399",
+          "source_id": "10217",
+          "object_type": "pdb_quote",
+          "object_id": "10268",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Proverbi 11:28–31",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:20:21"
+        }
+      ]
+    },
+    {
+      "id": 10269,
+      "count": 2,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7400",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10269",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 nota p.189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:20:23"
+        },
+        {
+          "id": "7401",
+          "source_id": "10218",
+          "object_type": "pdb_quote",
+          "object_id": "10269",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Apocalisse 22:1–5",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:20:25"
+        }
+      ]
+    },
+    {
+      "id": 10270,
+      "count": 2,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "7402",
+          "source_id": "775",
+          "object_type": "pdb_quote",
+          "object_id": "10270",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Tab.11 nota p.189",
+          "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+          "checked_at": "2026-12-02 12:20:27"
+        },
+        {
+          "id": "7403",
+          "source_id": "10219",
+          "object_type": "pdb_quote",
+          "object_id": "10270",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Salmo 1:1–6",
+          "claim_summary": "Documentazione testuale e contestuale del passo.",
+          "checked_at": "2026-12-02 12:20:29"
+        }
+      ]
+    }
+  ],
+  "term_links": [
+    {
+      "id": "504",
+      "quote_id": "10254",
+      "term_id": "1365"
+    },
+    {
+      "id": "505",
+      "quote_id": "10255",
+      "term_id": "269"
+    },
+    {
+      "id": "506",
+      "quote_id": "10255",
+      "term_id": "563"
+    },
+    {
+      "id": "507",
+      "quote_id": "10256",
+      "term_id": "269"
+    },
+    {
+      "id": "508",
+      "quote_id": "10257",
+      "term_id": "269"
+    },
+    {
+      "id": "509",
+      "quote_id": "10258",
+      "term_id": "269"
+    },
+    {
+      "id": "510",
+      "quote_id": "10259",
+      "term_id": "145"
+    },
+    {
+      "id": "511",
+      "quote_id": "10261",
+      "term_id": "190"
+    },
+    {
+      "id": "512",
+      "quote_id": "10262",
+      "term_id": "145"
+    }
+  ],
+  "identifications": [
+    {
+      "id": 10254,
+      "count": 1,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "742",
+          "quote_id": "10254",
+          "term_id": "1365",
+          "plant_id": "4836",
+          "status": "controversa",
+          "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+          "source_id": "775",
+          "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+          "reviewed_at": "2026-12-02 12:21:15"
+        }
+      ]
+    },
+    {
+      "id": 10255,
+      "count": 1,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "743",
+          "quote_id": "10255",
+          "term_id": "269",
+          "plant_id": "266",
+          "status": "probabile",
+          "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+          "source_id": "775",
+          "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+          "reviewed_at": "2026-12-02 12:21:17"
+        }
+      ]
+    },
+    {
+      "id": 10256,
+      "count": 1,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "744",
+          "quote_id": "10256",
+          "term_id": "269",
+          "plant_id": "266",
+          "status": "probabile",
+          "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+          "source_id": "775",
+          "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+          "reviewed_at": "2026-12-02 12:21:19"
+        }
+      ]
+    },
+    {
+      "id": 10257,
+      "count": 1,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "745",
+          "quote_id": "10257",
+          "term_id": "269",
+          "plant_id": "266",
+          "status": "probabile",
+          "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+          "source_id": "775",
+          "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+          "reviewed_at": "2026-12-02 12:21:20"
+        }
+      ]
+    },
+    {
+      "id": 10258,
+      "count": 1,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "746",
+          "quote_id": "10258",
+          "term_id": "269",
+          "plant_id": "266",
+          "status": "probabile",
+          "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+          "source_id": "775",
+          "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+          "reviewed_at": "2026-12-02 12:21:22"
+        }
+      ]
+    },
+    {
+      "id": 10259,
+      "count": 2,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "747",
+          "quote_id": "10259",
+          "term_id": "145",
+          "plant_id": "143",
+          "status": "probabile",
+          "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+          "source_id": "775",
+          "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+          "reviewed_at": "2026-12-02 12:21:24"
+        },
+        {
+          "id": "748",
+          "quote_id": "10259",
+          "term_id": null,
+          "plant_id": "152",
+          "status": "probabile",
+          "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+          "source_id": "775",
+          "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+          "reviewed_at": "2026-12-02 12:21:26"
+        }
+      ]
+    },
+    {
+      "id": 10260,
+      "count": 1,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "749",
+          "quote_id": "10260",
+          "term_id": null,
+          "plant_id": "152",
+          "status": "probabile",
+          "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+          "source_id": "775",
+          "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+          "reviewed_at": "2026-12-02 12:21:28"
+        }
+      ]
+    },
+    {
+      "id": 10261,
+      "count": 1,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "750",
+          "quote_id": "10261",
+          "term_id": "190",
+          "plant_id": "143",
+          "status": "probabile",
+          "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+          "source_id": "775",
+          "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+          "reviewed_at": "2026-12-02 12:21:30"
+        }
+      ]
+    },
+    {
+      "id": 10262,
+      "count": 1,
+      "complete": true,
+      "exact": true,
+      "items": [
+        {
+          "id": "751",
+          "quote_id": "10262",
+          "term_id": "145",
+          "plant_id": "143",
+          "status": "probabile",
+          "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+          "source_id": "775",
+          "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+          "reviewed_at": "2026-12-02 12:21:32"
+        }
+      ]
+    },
+    {
+      "id": 10263,
+      "count": 0,
+      "complete": true,
+      "exact": true,
+      "items": []
+    },
+    {
+      "id": 10264,
+      "count": 0,
+      "complete": true,
+      "exact": true,
+      "items": []
+    },
+    {
+      "id": 10265,
+      "count": 0,
+      "complete": true,
+      "exact": true,
+      "items": []
+    },
+    {
+      "id": 10266,
+      "count": 0,
+      "complete": true,
+      "exact": true,
+      "items": []
+    },
+    {
+      "id": 10267,
+      "count": 0,
+      "complete": true,
+      "exact": true,
+      "items": []
+    },
+    {
+      "id": 10268,
+      "count": 0,
+      "complete": true,
+      "exact": true,
+      "items": []
+    },
+    {
+      "id": 10269,
+      "count": 0,
+      "complete": true,
+      "exact": true,
+      "items": []
+    },
+    {
+      "id": 10270,
+      "count": 0,
+      "complete": true,
+      "exact": true,
+      "items": []
+    }
+  ],
+  "backup": {
+    "status": "recent_success_database_reported",
+    "updraft_runtime_detected": true,
+    "backup_started_utc": "2026-12-02T08:56:19+00:00",
+    "backup_started_site": "2026-12-02T09:56:19+01:00",
+    "age_seconds": 8150,
+    "max_age_hours": 24,
+    "last_success_flag": true,
+    "history_record_present": true,
+    "job_identity_matches": true,
+    "manifest_consistent": true,
+    "history_component_counts": {
+      "db": 1,
+      "plugins": 1,
+      "themes": 1,
+      "uploads": 1,
+      "others": 1,
+      "wpcore": 0
+    },
+    "last_component_counts": {
+      "db": 1,
+      "plugins": 1,
+      "themes": 1,
+      "uploads": 1,
+      "others": 1,
+      "wpcore": 0
+    },
+    "all_standard_components_reported": true,
+    "recorded_messages_count": 0,
+    "physical_files_verified": false,
+    "restore_tested": false,
+    "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+  },
+  "preflight": {
+    "scans": [
+      {
+        "field": "url",
+        "scanned": 2534,
+        "pages": 6,
+        "matches": [],
+        "complete": true
+      },
+      {
+        "field": "title",
+        "scanned": 2534,
+        "pages": 6,
+        "matches": [],
+        "complete": true
+      }
+    ],
+    "inventory": 373,
+    "coordinates": [
+      {
+        "ref": "Proverbi 5:4–5",
+        "matches": []
+      },
+      {
+        "ref": "Amos 2:9",
+        "matches": []
+      },
+      {
+        "ref": "Ezechiele 17:3–4",
+        "matches": []
+      },
+      {
+        "ref": "Ezechiele 31:3–7",
+        "matches": []
+      },
+      {
+        "ref": "Cantico 5:15",
+        "matches": []
+      },
+      {
+        "ref": "1 Maccabei 14:12",
+        "matches": []
+      },
+      {
+        "ref": "Isaia 28:4",
+        "matches": []
+      },
+      {
+        "ref": "Osea 10:1",
+        "matches": []
+      },
+      {
+        "ref": "Siracide 24:17",
+        "matches": []
+      },
+      {
+        "ref": "Genesi 3:1–6",
+        "matches": []
+      },
+      {
+        "ref": "Deuteronomio 12:2–3",
+        "matches": []
+      },
+      {
+        "ref": "Esodo 34:13",
+        "matches": []
+      },
+      {
+        "ref": "Genesi 2:9",
+        "matches": []
+      },
+      {
+        "ref": "Genesi 3:24",
+        "matches": []
+      },
+      {
+        "ref": "Proverbi 11:30",
+        "matches": []
+      },
+      {
+        "ref": "Apocalisse 22:2",
+        "matches": []
+      },
+      {
+        "ref": "Salmo 1:3",
+        "matches": []
+      }
+    ],
+    "backup": {
+      "status": "recent_success_database_reported",
+      "updraft_runtime_detected": true,
+      "backup_started_utc": "2026-12-02T08:56:19+00:00",
+      "backup_started_site": "2026-12-02T09:56:19+01:00",
+      "age_seconds": 8150,
+      "max_age_hours": 24,
+      "last_success_flag": true,
+      "history_record_present": true,
+      "job_identity_matches": true,
+      "manifest_consistent": true,
+      "history_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "last_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "all_standard_components_reported": true,
+      "recorded_messages_count": 0,
+      "physical_files_verified": false,
+      "restore_tested": false,
+      "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+    },
+    "without_lemma": "schema term_id optional integer >=0; existing #543 on #2051 term_id null; omit term_id and verify readback"
+  },
+  "checkpoints": [
+    {
+      "file": "APPARATI_A6_P04_L02_PREFLIGHT_2026-12-02.json",
+      "blob": "37e5d490c6252eddca8fbbe7d34fd7e7328005ac"
+    },
+    {
+      "file": "APPARATI_A6_P04_L02_RILETTURA_PASSI_2026-12-02.json",
+      "blob": "fc061e70484202f39ace70d6ecb2ab7d31a1cc5f"
+    },
+    {
+      "file": "APPARATI_A6_P04_L02_RILETTURA_FONTI_A_2026-12-02.json",
+      "blob": "d817bf574aa7f7ed6a5237a3697776722379e09a"
+    },
+    {
+      "file": "APPARATI_A6_P04_L02_RILETTURA_FONTI_B_2026-12-02.json",
+      "blob": "c76cd439a43d5e95c70687f6b99d14f86d14c316"
+    },
+    {
+      "file": "APPARATI_A6_P04_L02_RILETTURA_RELAZIONI_2026-12-02.json",
+      "blob": "013a3a7902c56aa2731cdc748253cf2a8233fc07"
+    },
+    {
+      "file": "APPARATI_A6_P04_L02_RILETTURA_FONTI_RELAZIONI_2026-12-02.json",
+      "blob": "45b9fc2c4a0f0f2dcd9f9db564a0ad934c463df9"
+    },
+    {
+      "file": "APPARATI_A6_P04_L02_RILETTURA_IDENTIFICAZIONI_2026-12-02.json",
+      "blob": "b37478d24e56ef95683b9b48649177bc3892af84"
+    },
+    {
+      "file": "APPARATI_A6_P04_L02_RENDERER_2026-12-02.json",
+      "blob": "3428c976b4e79dc8a0eb81e895fffb38ffc69f66"
+    }
+  ],
+  "verification_direct_this_turn": {
+    "CEI": "All 16 chapter URLs opened; targeted text and notes confirmed (Pr5,Am2,Ez17,Ez31,Ct5,1Mac14,Is28,Os10,Dt12,Es34,Gen2,Gen3,Pr11,Ap22,Sal1,Sir24). Ez31:3 note raises possible scribal error Assyria/Egypt; CEI and MT actually read Assyria; new contextual reserve and proposed clarification L03, no unapproved modification.",
+    "hebrew": "9 approved interlinear URLs opened; H3939,H730,H437,H1061,H1612,H842 confirmed in targeted loci.",
+    "Greek": "1Mac14:12 line 53 actual forms ἄμπελον and συκῆν; Sir24:17 line51 ἄμπελος, both digital witnesses opened, not critical editions."
+  },
+  "reserves": [
+    "All prior reservations retained. Direct CEI chapters and targeted verses read this turn; Greek Sir24:17 and 1Mac14:12 direct; Hebrew interlinear digital witnesses targeted, not critical edition/facsimile. Academic reception and historical Asherah literature not fully read; no unsupported historical claim.",
+    "Check complete exact title/URL dedup and source meta, live duplicate/backup immediately before application; some source existing record title narrower, user may decide to broaden later. P04-L01 closed operationally subject to approval of verbale, A7 and A8 not started.",
+    "No physical backup file/restore check, local renderer only.",
+    "Inventory relation endpoint omits locators; first strict comparison false for sources and identifications due to omitted fields, corrected via detailed atlas-relations: exact 45/45 and 10/10; no data correction needed.",
+    "CEI Ez31:3 note on possible textual emendation; retain Assyria wording as transmitted, propose clarification L03.",
+    "No exhaustive semantic duplicate guarantee; numeric gaps in IDs not counted as our records; no unapproved WP writes. All prior reserves maintained."
+  ],
+  "operations": {
+    "wp_writes": "24+17 create drafts,24+17 publish,64 links; approved scope",
+    "wpvibe_calls": 0,
+    "images": 0,
+    "a1_a5": "closed",
+    "a7_a8": "not_started",
+    "bib_r05": "retained"
+  }
+}
