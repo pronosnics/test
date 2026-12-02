@@ -1,0 +1,70 @@
+{
+  "phase": "A7-P04-L02-G12",
+  "date": "2026-12-02",
+  "status": "scientific_proposal_pending_approval_and_residual_checks",
+  "proposal": {
+    "path": "APPARATI_A7_P04_L02_G12_PROPOSTA_2026-12-02.json",
+    "commit": "8447c6738aafc78046941081a90ebe89a5d53c18",
+    "blob": "03e12f4c71153f933afceabae678063e832bf864",
+    "verified": true
+  },
+  "counts": {
+    "terms": 3,
+    "new_sources": 7,
+    "reused_sources": [
+      775
+    ],
+    "bibliographic_links": 10,
+    "quotes": 0,
+    "identifications": 0,
+    "passage_terms": 0
+  },
+  "preflight": {
+    "live_terms": 243,
+    "live_sources": 2622,
+    "source_queries": 20,
+    "exact_matches": 0,
+    "normalized_term_matches": 0,
+    "source_search_complete": true,
+    "term_inventory_complete": true,
+    "comparison_versions": {
+      "775": "2026-11-28 08:20:48",
+      "3953": "2026-11-26 09:52:35",
+      "5747": "2026-11-25 10:12:15",
+      "5750": "2026-11-25 13:48:24",
+      "6177": "2026-11-25 16:00:43",
+      "6178": "2026-11-25 15:49:17",
+      "6254": "2026-11-25 16:00:40",
+      "9831": "2026-12-01 16:58:42",
+      "10038": "2026-12-02 09:12:19",
+      "10099": "2026-12-02 09:30:19",
+      "10482": "2026-12-02 18:56:37",
+      "10483": "2026-12-02 18:56:41",
+      "10484": "2026-12-02 18:56:44"
+    },
+    "quote_inventory": 390,
+    "quote_coordinate_results_canonical_book_codes": {
+      "Gs5:11": [],
+      "Lv23:10": [],
+      "Lv2:14": [],
+      "Es16:22": []
+    },
+    "limitation": "Seven exact candidate titles and URLs plus six alternative Strong URLs checked; variants http and quote book aliases pending. Not exhaustive semantic equivalence."
+  },
+  "reserves": [
+    "All previous reserves retained.",
+    "BDB digitized text and four interlinears read; original facsimiles not collated.",
+    "Avur BDB transcription discrepancy: printed construct עֲבוּד vs attested מֵעֲבוּר; distinguish H5668; verify facsimile independently. Joshua 5:12, Lev 2:16 and Ex 16:36 cited via BDB, not directly reopened.",
+    "No automatic species identifications or measure-to-litre conversion; distinguish both omer senses. No new associations or quotes.",
+    "No WordPress writes G12 before approval. G11 report formal approval pending."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "B": "not_started"
+  },
+  "next": "Await explicit approval before any WordPress writes; verify source variants, quote book aliases, backup/schema/snapshots/duplicates and render drafts."
+}
