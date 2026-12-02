@@ -1,0 +1,169 @@
+{
+  "phase": "A8-P03",
+  "date": "2026-12-02",
+  "status": "concordance_register_complete_targeted_scientific_checks_with_open_reserves_pending_approval",
+  "P02_approval_commit": "cd34d51f06e79e74a9e30e187212cd8b9e5741c1",
+  "plan_commit": "443f918e4dd16ea3724db510d43d068f92fa3e46",
+  "source_id": 775,
+  "manifest": [
+    {
+      "file": "APPARATI_A8_P03_CONCORDANZA_VERSETTI_2026-12-02.json",
+      "blob": "5a69d135ea8fcd6bd667eb23037a0cebf1f11233",
+      "readback_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P03_CONCORDANZA_VERSETTI_REVISIONE_2026-12-02.json",
+      "blob": "b641487ec0b0c108bd196b2b66cd65771babe525",
+      "readback_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P03_CONCORDANZA_BIBLIOGRAFIA_2026-12-02.json",
+      "blob": "23f4c9f451c124ae8f3076b86a8067a873d94026",
+      "readback_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P03_CONCORDANZA_BIBLIOGRAFIA_REVISIONE_2026-12-02.json",
+      "blob": "2dc8c9881daec964cae92e7f2eff1dc6f1164cbd",
+      "readback_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P03_BIBLIOGRAFIA_RICERCA_ALTERNATIVA_2026-12-02.json",
+      "blob": "2108393c3a10b2d8c46a2270a6e8e89d3639190b",
+      "readback_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P03_FONTE775_RELAZIONI_DETTAGLIO_2026-12-02.json",
+      "blob": "df421be80ac40cff54f2b7641fdec6fa15f16aa3",
+      "readback_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P03_AUDIT_FONTE775_2026-12-02.json",
+      "blob": "0a648c1b80a8fd17e86e6838fdac6a146ae2c487",
+      "readback_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P03_VERIFICHE_MIRATE_FONTE775_2026-12-02.json",
+      "blob": "a557246ba5b6239c3b6db94c5689771aaca81a30",
+      "readback_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P03_MATRICE_CONCORDANZE_RELAZIONI_2026-12-02.json",
+      "blob": "871e283c85a7787e2453b6a4f55d4e6614c132e8",
+      "readback_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P03_RICERCHE_CONTESTUALI_2026-12-02.json",
+      "blob": "fc1067e082b019834854b7e93644f6b9c8da4ce1",
+      "readback_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P03_VERIFICHE_CONTESTUALI_SCHEDE_2026-12-02.json",
+      "blob": "cc6b390da0765555ea260906787994b0e6b1c686",
+      "readback_verified": true
+    }
+  ],
+  "counts": {
+    "index": 398,
+    "bibliography": 170,
+    "index_review": {
+      "partial_overlap": 48,
+      "exact_coordinate": 134,
+      "preface_context_standalone_absent": 11,
+      "invalid_verse_context_verified": 1,
+      "context_present_partial_range": 1,
+      "no_direct_coordinate_match": 141,
+      "covered_by_interval_or_union": 49,
+      "known_A1_refuso_existing": 1,
+      "known_contextual_refuso_candidate": 1,
+      "known_A1_refuso_existing_or_contextual": 1,
+      "refuso_candidate_source_context_verified": 1,
+      "generic_reference": 3,
+      "context_present_no_standalone": 3,
+      "refuso_corrected_in_existing_context": 1,
+      "canonical_numbering_equivalence": 1,
+      "invalid_range_context_verified": 1
+    },
+    "bibliography_review": {
+      "no_candidate_by_heuristic": 106,
+      "matching_work_metadata": 26,
+      "weak_candidate": 7,
+      "edition_fragment_existing": 1,
+      "work_present_edition_reserve": 7,
+      "compound_modified_version_existing": 2,
+      "metadata_existing_indirect_content_reserve": 1,
+      "internal_cross_reference": 1,
+      "work_present_multiple_scoped_records": 2,
+      "same_title_different_work_rejected": 1,
+      "indirect_citation_in_775": 2,
+      "edition_not_matched": 1,
+      "historical_domain_not_found": 10,
+      "modern_related_resource_not_historical_url": 1,
+      "historical_domain_candidate": 2
+    },
+    "relation_matrix": {
+      "quote_rows": 398,
+      "bibliography_rows": 170,
+      "index_rows_with_any_matched_quote": 232,
+      "index_rows_with_775_relation": 105,
+      "index_rows_with_other_sources": 215,
+      "unresolved_index_page_scope": {
+        "intro_context": 44,
+        "monographic_chapters": 115,
+        "concluding_notes": 20,
+        "preface": 13
+      },
+      "bibliography_rows_with_candidates_used": 47,
+      "index_rows_with_verified_contextual_plant_links": 5
+    },
+    "source775": {
+      "relations": 463,
+      "p02_tuple_delta": 0,
+      "p02_count": 463,
+      "missing_locator": 0,
+      "missing_claim": 0,
+      "with_machine_page": 463,
+      "quote_relations_with_index_coordinate": 93,
+      "quote_relations_with_page_intersection": 63,
+      "exact_locator_claim_duplicates": 0,
+      "flags": {
+        "no_index_page_intersection_not_error": 30,
+        "qualified_historical_or_contextual": 77,
+        "indirect_or_unverified_wording": 5
+      }
+    }
+  },
+  "checks": {
+    "index_unique_ids": 398,
+    "bibliography_unique_ids": 170,
+    "source775_relation_tuples_match_P02": true,
+    "all_locators_and_claims_nonempty": true,
+    "source775_targeted_native_checks": 5,
+    "source775_all_original_claims_individually_certified": false,
+    "full_semantic_absence_verified": false,
+    "full_bibliography_independent_edition_verification": false
+  },
+  "findings": [
+    "Nm13:23 CEI = Diodati 1821 13:24 within quote #195; no new quote for numbering alone. 1Cr11:12 prior A1 correction #3789 retained. Ap8:16 invalid (chapter ends at 13); Ps23:1–9 invalid range (chapter ends at 6, printed p19 quotes 1–3); Gdc19:2 p135 inconsistent with terebinth, intended reference not established; Mk15:26 p156 shroud context actually 15:46 already discussed in #1976.",
+    "1Pt1:24–25 not a standalone quote, present in #4774 and #4752; Lk23:53 and Mt27:59 in #1976; Ap19:8 in #1976, no full range proof. Search positives can be false positives; targeted searches verified separately.",
+    "B071 2006 article not #775 2013 volume. B031/B032 #8652 modified compound version, distinct original parts. Delaveau #9948 metadata only, content reserve unchanged. B049 internal Dioscorides→Mattioli, no separate publication. Hepper and Hareuveni indirect p121/p72. Moldenke edition imprint, classical work editions and historical sites remain qualified.",
+    "463 #775 rows match P02 IDs/targets, all with locator and claim, 463 machine page candidates; 93 quote relations have coordinate candidate, 63 page intersection, 30 no intersection not automatically errors. Five indirect statements individually checked on pp72,90,121,156; no new botanical identification."
+  ],
+  "reserves": [
+    "A8-P03-VERSE: 141 rows no direct coordinate after targeted revisions, 48 partial overlaps; these are not confirmed scientific omissions. Explicit and implicit canon variants, references beyond saved quote metadata, contextual coverage and substantive relevance need targeted verification before proposing additions. 11 preface contextual candidates and 3 generic refs not automatically new records.",
+    "A8-P03-BIB: 106 works no heuristic match, 7 weak candidates, additional edition/related/indirect cases; second pass 119 entries, 23 alternative candidates, four classical work matches retained with edition reserve. No independent full text verification or live historical URLs. 47 matrix rows have used candidates, not 47 verified editions.",
+    "A8-P03-775: 458 of 463 claims not independently reread against original page in P03, existing A1–A7 checks remain valid with reserves; source metadata ISBN extraction damaged, no visual certification. 30 nonintersecting locator signals, no automated correction. 77 qualified historical/context flags and 5 indirect flags can overlap.",
+    "A8-P01-FAC (printed198 no text, inaccessible facsimile), A8-P01-REF/BIB, A8-P02-INT/DUP/SNAP, BIB-R05, H5669/H6016, H1061/H1063, Ap15:6, myrtos, 28 comparative/unresolved, 4 contextual unpublished and all other prior reservations preserved. No A1–A7 re-audit or structural triage performed. P04 must verify candidate relevance, claims, editions and existing coverage before proposing any intervention.",
+    "Alternative bibliography search first saved under nested grilli-caiola-bibbia/grilli-caiola-bibbia/ in error; identical copy created at intended path commit 07141fa5324868684d4507f47d0335b8ee4e7963, readback verified. Nested historical copy left untouched."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "A8": "P03_documentary_concordance_complete_with_reserves",
+    "P04": "not_started",
+    "B": "not_started"
+  },
+  "next": "Approval of P03 documentary matrix with open scientific candidates. P04 targeted triage and finite proposals, not automatic publication; no global reinventory.",
+  "journal_commit": "5b59bf2b869de68909a9cc87042d32bd549ea44f"
+}
