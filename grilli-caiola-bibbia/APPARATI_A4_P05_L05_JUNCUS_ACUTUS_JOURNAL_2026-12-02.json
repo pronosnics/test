@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-02",
+  "phase": "A4-P05-L05",
+  "row": 42,
+  "original_matrix_lot": "L05",
+  "status": "proposal_pending_specific_approval",
+  "taxon": "Juncus acutus L.",
+  "historical_name": "Juncus acutus Torr.",
+  "destination": {
+    "id": 3329,
+    "modified_gmt": "2026-11-27 17:25:42",
+    "reason": "Existing fassonis discussion; no modification to #1910 or #1906."
+  },
+  "taxonomy": {
+    "accepted": "Juncus acutus L., Sp. Pl. 325 (1753)",
+    "family": "Juncaceae",
+    "range": "Temperate and subtropical; Palestine and Sardinia native in POWO",
+    "verification": "POWO HTML opened and native distribution verified. World Plants direct HTML lists Juncus acutus Torr., Comp. Fl. N. Middle Stat. 156 (1826), under J. roemerianus Scheele, not J. acutus L. Do not equate; Torrey original not collated, exact nomenclatural status remains reserved."
+  },
+  "new_sources": [
+    {
+      "title": "Kew POWO — Juncus acutus L.",
+      "url": "https://powo.science.kew.org/taxon/442636-1",
+      "locator": "Taxon 442636-1; nome accettato e distribuzione"
+    },
+    {
+      "title": "World Plants — Juncus roemerianus Scheele e Juncus acutus Torr.",
+      "url": "https://www.worldplants.de/world-plants-complete-list/complete-plant-list/?name=Juncus-acutus",
+      "locator": "Juncus roemerianus; sinonimi; Torrey 1826 p156",
+      "verification": "Secondary checklist; original Torrey not collated; no formal nomenclatural ruling."
+    },
+    {
+      "title": "Guida alla flora degli stagni temporanei della Sardegna — Juncus acutus subsp. acutus",
+      "authors": "Università degli Studi di Trieste; Portale della Flora d’Italia",
+      "url": "https://dryades.units.it/stagnisardi/index.php?id=7082&num=2585&procedure=taxon_page",
+      "locator": "Scheda taxon 7082; habitat e intreccio",
+      "verification": "Direct HTML; no species identification of fassonis specifically."
+    },
+    {
+      "title": "Museo Nazionale Scienza e Tecnologia — Modello di fassone sardo in scala 1:10",
+      "authors": "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci",
+      "url": "https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-027678/modello-fassone-sardo-scala-1-10",
+      "locator": "IT-MUST-NTR001-027678; descrizione e materiali",
+      "verification": "Direct museum catalog: bundles of wetland hay tied by rush ropes; acquisition 2026; no species determination."
+    }
+  ],
+  "reuse": [
+    {
+      "id": 775,
+      "existing_relation": 6138,
+      "locator": "p.142 fig91",
+      "verification": "P03 matrix recorded both plants; original facsimile not recollated; existing same-page relation, no duplicate."
+    },
+    {
+      "id": 8390,
+      "existing_relation": 6185,
+      "locator": "§6.8 p142",
+      "verification": "Existing documented Pauli Majori plan, fenu/scirpo material; no voucher."
+    },
+    {
+      "id": 8392,
+      "existing_relation": 6186,
+      "locator": "Distribuzione regionale e sinonimia dei due taxa",
+      "verification": "Existing regional flora comparison S. lacustris/S. tabernaemontani."
+    }
+  ],
+  "proposed": {
+    "html": "<h2>Il giunco pungente e i fassonis della Sardegna</h2><p>Nel confronto sui materiali vegetali delle imbarcazioni tradizionali sarde, Grilli Caiola, Guarrera e Travaglini (2013, p. 142) ricordano anche il giunco pungente. Il nome accettato da Kew POWO è <em>Juncus acutus</em> L. (<em>Species Plantarum</em>, p. 325, 1753), specie perenne delle Juncaceae, nativa fra l'altro della Sardegna e della Palestina. L'attribuzione «Torr.» riportata nella tabella del volume non va assunta come sinonimia: World Plants registra <em>Juncus acutus</em> Torr. (1826) sotto <em>J. roemerianus</em> Scheele, taxon americano distinto. Il riferimento storico all'autore richiede verifica dell'originale e non documenta la presenza di quel taxon americano in Sardegna. La Guida alla flora degli stagni temporanei della Sardegna dell'Università di Trieste documenta <em>J. acutus</em> subsp. <em>acutus</em> presso le zone umide costiere e il suo impiego nell'intreccio artigianale. Il catalogo del Museo Nazionale Scienza e Tecnologia Leonardo da Vinci (scheda del modello di fassone sardo, acquisito nel 2026) descrive imbarcazioni ottenute con fasci di fieno palustre legati da corde di giunco, senza identificazione scientifica del materiale. Occorre distinguere i giunchi delle Juncaceae dagli scirpi delle Cyperaceae e non assegnare la specie delle fibre di singoli manufatti senza campioni identificati. Questa tradizione sarda è un confronto tecnologico ed etnobotanico, non una prova dell'identità di ʾagmōn o di gōmeʾ nella Bibbia, né di una trasmissione storica dall'Egitto antico.</p>",
+    "counts": {
+      "new_sources": 4,
+      "reuse": 3,
+      "new_structured_relations": 4,
+      "updated_monographs": 1,
+      "new_monographs": 0,
+      "new_identifications": 0,
+      "new_images": 0
+    },
+    "relations": [
+      {
+        "source": "POWO Juncus acutus",
+        "object": 3329,
+        "locator": "Taxon 442636-1; nome accettato e distribuzione"
+      },
+      {
+        "source": "World Plants Juncus roemerianus",
+        "object": 3329,
+        "locator": "Juncus roemerianus; sinonimi; Torrey 1826 p156"
+      },
+      {
+        "source": "Guida flora Sardegna Juncus acutus",
+        "object": 3329,
+        "locator": "Scheda taxon 7082; habitat e intreccio"
+      },
+      {
+        "source": "Museo modello fassone",
+        "object": 3329,
+        "locator": "IT-MUST-NTR001-027678; descrizione e materiali"
+      }
+    ]
+  },
+  "dedup": "Native title/taxon/identifier searches empty for proposed sources; existing #775/#8390/#8392 relations retained. Repeat prewrite.",
+  "progress": {
+    "applied": 18,
+    "pending": 4
+  },
+  "reserves": "All previous reserves retained; Grilli p142 facsimile and Torrey p156 original not collated; no specimen determination for boat fibers; World Plants secondary listing not a formal nomenclatural ruling. UpdraftPlus history checked 2026-12-02 for backup ed0018288f42; physical files/checksum recomputation/restore not tested. No WP writes for this species before approval.",
+  "next": "specific approval, prewrite, apply/readback; then Nelumbo nucifera"
+}
