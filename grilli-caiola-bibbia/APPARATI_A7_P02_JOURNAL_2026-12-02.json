@@ -1,0 +1,284 @@
+{
+  "phase": "A7-P02",
+  "date": "2026-12-02",
+  "status": "concordance_complete_with_reserves_pending_approval",
+  "approval": "A7-P01 approved in full. Read-only A7-P02 authorized.",
+  "matrix": {
+    "file": "APPARATI_A7_P02_MATRICE_CONCORDANZA_TABELLA12_2026-12-02.json",
+    "commit": "9b50fd775d95c4e06352f4880b2ff70a7b92556a",
+    "blob": "5161ec1415ca96def2765a81c0d01c674bb67115",
+    "readback": true
+  },
+  "P01_approval": {
+    "register_commit": "324eb493a1c344b5afd652be0b944e9a57d0a230",
+    "journal_commit": "1a49ce28b6f77df2b8c09b81e2da94392af9d209"
+  },
+  "inventory": {
+    "pdb_term": {
+      "file": "APPARATI_A7_P02_INVENTARIO_pdb_term_2026-12-02.json",
+      "blob": "38c14de7fcc810b9994fa21745b00ebef2c5d87f",
+      "count": 210,
+      "pages": [
+        {
+          "after": 0,
+          "count": 200,
+          "next": 10100,
+          "complete": false
+        },
+        {
+          "after": 10100,
+          "count": 10,
+          "next": null,
+          "complete": true
+        }
+      ]
+    },
+    "pdb_quote": {
+      "file": "APPARATI_A7_P02_INVENTARIO_pdb_quote_2026-12-02.json",
+      "blob": "f4315e930d096b7115c51eac7cea038de9e3a8f9",
+      "count": 390,
+      "pages": [
+        {
+          "after": 0,
+          "count": 200,
+          "next": 2432,
+          "complete": false
+        },
+        {
+          "after": 2432,
+          "count": 190,
+          "next": null,
+          "complete": true
+        }
+      ]
+    },
+    "pdb_plant": {
+      "file": "APPARATI_A7_P02_INVENTARIO_pdb_plant_2026-12-02.json",
+      "blob": "d1b8d8a0d0984b3c2d83d5e02d0ada1047ab3a01",
+      "count": 261,
+      "pages": [
+        {
+          "after": 0,
+          "count": 200,
+          "next": 4218,
+          "complete": false
+        },
+        {
+          "after": 4218,
+          "count": 61,
+          "next": null,
+          "complete": true
+        }
+      ]
+    },
+    "passage_terms": {
+      "file": "APPARATI_A7_P02_INVENTARIO_passage_terms_2026-12-02.json",
+      "blob": "4d7980df5878e83c5d093a5fdf43470bb7915de7",
+      "count": 497,
+      "pages": [
+        {
+          "after": 0,
+          "count": 200,
+          "next": 210,
+          "complete": false
+        },
+        {
+          "after": 210,
+          "count": 200,
+          "next": 415,
+          "complete": false
+        },
+        {
+          "after": 415,
+          "count": 97,
+          "next": null,
+          "complete": true
+        }
+      ]
+    },
+    "identifications": {
+      "file": "APPARATI_A7_P02_INVENTARIO_identifications_2026-12-02.json",
+      "blob": "529f3e65b0000a8fdc28cd3bdb73c5661497049d",
+      "count": 750,
+      "pages": [
+        {
+          "after": 0,
+          "count": 200,
+          "next": 200,
+          "complete": false
+        },
+        {
+          "after": 200,
+          "count": 200,
+          "next": 401,
+          "complete": false
+        },
+        {
+          "after": 401,
+          "count": 200,
+          "next": 601,
+          "complete": false
+        },
+        {
+          "after": 601,
+          "count": 150,
+          "next": null,
+          "complete": true
+        }
+      ]
+    }
+  },
+  "counts": {
+    "rows": 81,
+    "forms": 552,
+    "forms_by_class": {
+      "contextual_only": 13,
+      "variant_candidate": 117,
+      "unmatched_review": 73,
+      "comparative_language_not_biblical_lemma": 241,
+      "modern_or_foreign_context": 34,
+      "nominal_correspondence": 70,
+      "cross_column_candidate": 4
+    },
+    "rows_by_status": {
+      "nominal_or_variant_candidate": 75,
+      "contextual_only": 5,
+      "no_lexical_candidate": 1
+    },
+    "distinct_candidate_terms": 113,
+    "distinct_lexical_candidate_terms": 105,
+    "distinct_plant_candidates": 93,
+    "duplicate_script_groups": 7,
+    "relation_statuses": {
+      "consolidata": 118,
+      "probabile": 117,
+      "controversa": 515
+    },
+    "null_term_identifications": 133,
+    "duplicate_lemma_candidate_groups": 3,
+    "unvocalized_homograph_groups": 4,
+    "null_quote_identifications": 1,
+    "repeated_passage_term_groups": 0,
+    "repeated_identification_groups": 4,
+    "statuses": {
+      "terms": {
+        "publish": 210
+      },
+      "quotes": {
+        "publish": 390
+      },
+      "plants": {
+        "publish": 261
+      }
+    }
+  },
+  "checks": {
+    "row_count": true,
+    "ids_unique": true,
+    "form_count": true,
+    "all_rows_match_register": true,
+    "all_inventory_pages_complete": true,
+    "reference_integrity": true,
+    "duplicate_partition": true,
+    "form_class_sum": true,
+    "row_class_sum": true,
+    "identification_status_sum": true
+  },
+  "reserves": [
+    "All A1–A6 and BIB-R05 retained; A7-P01 glyph-level reference/diacritic reserves retained.",
+    "No independent lexical verification, full text/locator reread or automatic identification. Unmatched review includes historical, modern and foreign-language forms, not confirmed lacunae; no publication quota.",
+    "Source citation relation inventory not included; source IDs present in identification snapshot. Full source and cross-relations audit reserved A8; targeted references in P03.",
+    "Initial inventory execution exceeded tool call limit after saving term, quote, plant and passage_terms; passage_terms reread unnecessarily during attempted save, identifications re-exported once for persistence. No repeated scientific audit, no writes WP; logical snapshot not transactional.",
+    "First referential check treated nullable quote_id on relation #63 as dangling; corrected after direct detailed read. Optional null not an orphan. No non-null target missing among inventoried relations. No claim that nullable relationship is scientifically correct."
+  ],
+  "priority_P03": {
+    "duplicate_candidates": [
+      [
+        434,
+        4318
+      ],
+      [
+        672,
+        1809
+      ],
+      [
+        2094,
+        2713
+      ]
+    ],
+    "homographs_keep_separate": [
+      [
+        310,
+        350
+      ],
+      [
+        561,
+        8138
+      ],
+      [
+        562,
+        563
+      ],
+      [
+        2827,
+        5471
+      ]
+    ],
+    "repeated_identification_groups": [
+      {
+        "key": "606|603|747",
+        "relation_ids": [
+          125,
+          509
+        ]
+      },
+      {
+        "key": "607|603|747",
+        "relation_ids": [
+          126,
+          510
+        ]
+      },
+      {
+        "key": "751|603|747",
+        "relation_ids": [
+          127,
+          511
+        ]
+      },
+      {
+        "key": "752|603|747",
+        "relation_ids": [
+          128,
+          512
+        ]
+      }
+    ],
+    "priority_lexical": [
+      "G4808 συκῆ (#748)",
+      "G1636 ἐλαία",
+      "H1061 (#749)",
+      "G4810 already exists #10040; not a new lemma",
+      "73 unmatched-review forms screened for biblical attestations and autonomous lemma necessity; no creation quota",
+      "4 cross-column candidates and 34 modern/foreign contextual forms; 241 comparative Latin/Arabic forms not automatic biblical lemmas"
+    ],
+    "contextual_rows": [
+      "T12-016",
+      "T12-022",
+      "T12-043",
+      "T12-055",
+      "T12-081"
+    ],
+    "unmatched_row": "T12-052"
+  },
+  "constraints": {
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "new_images": 0,
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "source_citations_inventory": "not performed; A8 full bibliographic cross-relations audit; targeted P03 only",
+    "repeat_A6_audit": false
+  },
+  "next": "A7-P03 targeted scientific review before proposals; no WordPress writes."
+}
