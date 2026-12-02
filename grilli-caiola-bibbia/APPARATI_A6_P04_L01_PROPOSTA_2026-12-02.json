@@ -19,7 +19,8 @@
     "no_heading_duplicate": true,
     "no_duplicate_pair": true,
     "all_relations_complete": true,
-    "no_write_approval": true
+    "no_write_approval": true,
+    "all_candidate_exact_queries_clear": true
   },
   "entries": [
     {
@@ -305,7 +306,7 @@
       "assertion_ids": [
         "T11-14-S07-R1"
       ],
-      "append_html": "<h2>L'olivo nella rappresentazione della Sapienza</h2><p>Siracide 24:14 accosta la palma, le piante di rosa, l'olivo e il platano nella poesia della Sapienza. L'espressione greca ἐλαία εὐπρεπής presenta l'olivo come figura di bellezza e imponenza; la CEI 2008 lo rende con un'immagine di maestà. Grilli Caiola e collaboratori (2013, tab. 11, p. 188) lo associano alla Sapienza. La similitudine non identifica una cultivar o un esemplare concreto e non risolve il distinto problema delle rose di Gerico.</p>",
+      "append_html": "<h2>L'olivo nella rappresentazione della Sapienza</h2><p>Siracide 24:14 accosta la palma, le piante di rosa, l'olivo e il platano nella poesia della Sapienza. L'espressione greca ἐλαία εὐπρεπής presenta l'olivo come figura di bellezza e imponenza; la <a href=\"https://www.bibbiaedu.it/CEI2008/at/Sir/24/\">CEI 2008 (Siracide 24:14)</a> lo rende con un'immagine di maestà. Grilli Caiola e collaboratori (2013, tab. 11, p. 188) lo associano alla Sapienza. La similitudine non identifica una cultivar o un esemplare concreto e non risolve il distinto problema delle rose di Gerico.</p>",
       "bibliographic_links": [
         {
           "source": "LXX_SIR24",
@@ -595,5 +596,132 @@
     "Exact source search 2522 all statuses, six pages; separate live source inventory title scan; no semantic exhaustive dedup. Candidate exact titles to recheck before applying; backup not yet checked because no mutation authorized.",
     "Contextual related IDs are references for editor, not authorized changes; the exact text of proposed paragraphs is stored. CEI chapter source for #2051 cited in prose, no duplicate source record. No WP writes, WPVibe calls or images."
   ],
-  "next": "After explicit approval, check backup, freshness, exact candidate-title and relation dedup, apply only approved additions, reread and audit local renderer, update journal/matrix/roadmap."
+  "next": "After explicit approval, check backup, freshness, exact candidate-title and relation dedup, apply only approved additions, reread and audit local renderer, update journal/matrix/roadmap.",
+  "exact_candidate_dedup": {
+    "scanned": 2522,
+    "pages": 6,
+    "complete": true,
+    "matches": [
+      {
+        "field": "title",
+        "value": "La Sacra Bibbia, CEI 2008 — 1 Re 5:9–14",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.bibbiaedu.it/CEI2008/at/1Re/5/",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "La Sacra Bibbia, CEI 2008 — Giudici 9:8–20",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.bibbiaedu.it/CEI2008/at/Gdc/9/",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "La Sacra Bibbia, CEI 2008 — Isaia 41:17–20",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.bibbiaedu.it/CEI2008/at/Is/41/",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "La Sacra Bibbia, CEI 2008 — Isaia 55:12–13",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.bibbiaedu.it/CEI2008/at/Is/55/",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "La Sacra Bibbia, CEI 2008 — Cantico dei Cantici 6:2–3",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.bibbiaedu.it/CEI2008/at/Ct/6/",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "La Sacra Bibbia, CEI 2008 — Matteo 2:11",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.bibbiaedu.it/CEI2008/nt/Mt/2/",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "La Sacra Bibbia, CEI 2008 — Geremia 11:16–17",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.bibbiaedu.it/CEI2008/at/Ger/11/",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "La Sacra Bibbia, CEI 2008 — 2 Re 7:1,16–18",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.bibbiaedu.it/CEI2008/at/2Re/7/",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "La Sacra Bibbia, CEI 2008 — Cantico dei Cantici 4:8–16",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.bibbiaedu.it/CEI2008/at/Ct/4/",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "La Sacra Bibbia, CEI 2008 — Genesi 3:17–19",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.bibbiaedu.it/CEI2008/at/Gen/3/",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "Settanta — Siracide 24:14–15, olivo e aromi della Sapienza",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.septuagint.bible/-/sophia-seirach-kephalaio-24",
+        "matches": []
+      },
+      {
+        "field": "title",
+        "value": "Ireneo di Lione — Adversus haereses III, 9, 2: i doni dei Magi",
+        "matches": []
+      },
+      {
+        "field": "url",
+        "value": "https://www.newadvent.org/fathers/0103309.htm",
+        "matches": []
+      }
+    ]
+  }
 }
