@@ -1,0 +1,6599 @@
+{
+  "phase": "A5-P02",
+  "date": "2026-12-02",
+  "status": "structured_inventory_complete_product_screening_provisional",
+  "approval": "User approved A5-P01 and requested complete read-only inventory; no WP mutation",
+  "sources": {
+    "CPT": {
+      "file": "APPARATI_A5_P02_INVENTARIO_CPT_2026-12-02.json",
+      "blob": "411a01347270714015c76b130407f84f1a4ba1db"
+    },
+    "relations": {
+      "file": "APPARATI_A5_P02_INVENTARIO_RELAZIONI_2026-12-02.json",
+      "blob": "069daf670ed0422342503dd83b9d102cd137e74f"
+    },
+    "native_health": "pdb-atlante 0.2.15, five CPTs, no autonomous product CPT",
+    "native_coverage": {
+      "pdb_plant": [
+        261,
+        261
+      ],
+      "pdb_quote": [
+        363,
+        362
+      ],
+      "pdb_term": [
+        189,
+        174
+      ],
+      "pdb_medicine": [
+        218,
+        218
+      ],
+      "pdb_source": [
+        2479,
+        2450
+      ]
+    },
+    "native_taxonomy": {
+      "pdb_book": "empty result, not proof no underlying taxonomy",
+      "pdb_family": "returned list; no product taxonomy exposed"
+    }
+  },
+  "counts": {
+    "pdb_plant/publish": 261,
+    "pdb_quote/publish": 363,
+    "pdb_term/publish": 189
+  },
+  "relations": {
+    "passage_terms": 459,
+    "identifications": 725,
+    "source_citations": 7071
+  },
+  "book_normalization": {
+    "aliases": {
+      "EZE": "EZK",
+      "Baruc": "BAR",
+      "2 Maccabei": "2MA",
+      "Rut": "RUT",
+      "Giovanni": "JHN",
+      "Esodo": "EXO",
+      "Cantico dei Cantici": "SNG",
+      "Giosuè": "JOS",
+      "Siracide": "SIR",
+      "2 Esdras (4 Esdra)": "2ES",
+      "1 Re": "1KI",
+      "2 Cronache": "2CH",
+      "Levitico": "LEV",
+      "Salmi": "PSA",
+      "1 Cronache": "1CH",
+      "Genesi": "GEN",
+      "Osea": "HOS",
+      "2 Samuele": "2SA",
+      "Numeri": "NUM",
+      "Ebrei": "HEB"
+    },
+    "refs": [
+      {
+        "id": 139,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 11,
+        "last": 11,
+        "label": "Genesi 8:11",
+        "translation": "Giovanni Diodati, Bibbia riveduta 1821",
+        "text_length": 212
+      },
+      {
+        "id": 144,
+        "raw_book": "JHN",
+        "book": "JHN",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 15,
+        "first": 1,
+        "last": 6,
+        "label": "Giovanni 15:1–6",
+        "translation": "Giovanni Diodati, Bibbia riveduta 1821",
+        "text_length": 742
+      },
+      {
+        "id": 153,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 3,
+        "first": 7,
+        "last": 7,
+        "label": "Genesi 3:7",
+        "translation": "Giovanni Diodati, Bibbia riveduta 1821",
+        "text_length": 207
+      },
+      {
+        "id": 154,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 38,
+        "first": 21,
+        "last": 21,
+        "label": "Isaia 38:21",
+        "translation": "Giovanni Diodati, Bibbia riveduta 1821",
+        "text_length": 154
+      },
+      {
+        "id": 191,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 8,
+        "last": 13,
+        "label": "Giudici 9:8–13",
+        "translation": "Bibbia Diodati, versione storica riveduta 1821",
+        "text_length": 72
+      },
+      {
+        "id": 192,
+        "raw_book": "DEU",
+        "book": "DEU",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 24,
+        "first": 20,
+        "last": 20,
+        "label": "Deuteronomio 24:20",
+        "translation": "Bibbia Diodati, versione storica riveduta 1821",
+        "text_length": 37
+      },
+      {
+        "id": 193,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 27,
+        "first": 20,
+        "last": 20,
+        "label": "Esodo 27:20",
+        "translation": "Bibbia Diodati, versione storica riveduta 1821",
+        "text_length": 50
+      },
+      {
+        "id": 194,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 20,
+        "last": 21,
+        "label": "Genesi 9:20–21",
+        "translation": "Bibbia Diodati, versione storica riveduta 1821",
+        "text_length": 66
+      },
+      {
+        "id": 195,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 13,
+        "first": 24,
+        "last": 25,
+        "label": "Numeri 13:24–25 (Diodati storica)",
+        "translation": "Giovanni Diodati, edizione storica riveduta 1821",
+        "text_length": 51
+      },
+      {
+        "id": 196,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 13,
+        "first": 6,
+        "last": 9,
+        "label": "Luca 13:6–9",
+        "translation": "Giovanni Diodati, edizione storica riveduta 1821",
+        "text_length": 47
+      },
+      {
+        "id": 197,
+        "raw_book": "MIC",
+        "book": "MIC",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 4,
+        "last": 4,
+        "label": "Michea 4:4",
+        "translation": "Giovanni Diodati, edizione storica riveduta 1821",
+        "text_length": 66
+      },
+      {
+        "id": 218,
+        "raw_book": "DEU",
+        "book": "DEU",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 8,
+        "last": 8,
+        "label": "Deuteronomio 8:8",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 105
+      },
+      {
+        "id": 219,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 28,
+        "first": 33,
+        "last": 34,
+        "label": "Esodo 28:33–34",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 78
+      },
+      {
+        "id": 220,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 3,
+        "last": 3,
+        "label": "Cantico dei Cantici 4:3",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 68
+      },
+      {
+        "id": 221,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 2,
+        "last": 2,
+        "label": "Cantico dei Cantici 8:2",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 71
+      },
+      {
+        "id": 222,
+        "raw_book": "JOL",
+        "book": "JOL",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 12,
+        "last": 12,
+        "label": "Gioele 1:12",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 96
+      },
+      {
+        "id": 223,
+        "raw_book": "HAG",
+        "book": "HAG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 19,
+        "last": 19,
+        "label": "Aggeo 2:19",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 73
+      },
+      {
+        "id": 241,
+        "raw_book": "1SA",
+        "book": "1SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 14,
+        "first": 2,
+        "last": 2,
+        "label": "1 Samuele 14:2",
+        "translation": "Giovanni Diodati, testo storico 1649",
+        "text_length": 142
+      },
+      {
+        "id": 242,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 18,
+        "last": 20,
+        "label": "1 Re 7:18–20",
+        "translation": "Giovanni Diodati, testo storico 1649",
+        "text_length": 81
+      },
+      {
+        "id": 243,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 20,
+        "first": 5,
+        "last": 5,
+        "label": "Numeri 20:5",
+        "translation": "Giovanni Diodati, testo storico 1649",
+        "text_length": 99
+      },
+      {
+        "id": 244,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 13,
+        "last": 13,
+        "label": "Cantico dei Cantici 4:13",
+        "translation": "Giovanni Diodati, testo storico 1649",
+        "text_length": 123
+      },
+      {
+        "id": 270,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 15,
+        "last": 15,
+        "label": "Giudici 9:15",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 62
+      },
+      {
+        "id": 271,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 33,
+        "last": 33,
+        "label": "1 Re 4:33",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 95
+      },
+      {
+        "id": 272,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 5,
+        "first": 6,
+        "last": 10,
+        "label": "1 Re 5:6–10",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 59
+      },
+      {
+        "id": 273,
+        "raw_book": "2SA",
+        "book": "2SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 5,
+        "first": 11,
+        "last": 11,
+        "label": "2 Samuele 5:11",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 71
+      },
+      {
+        "id": 274,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 92,
+        "first": 12,
+        "last": 12,
+        "label": "Salmi 92:12",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 69
+      },
+      {
+        "id": 275,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 17,
+        "first": 22,
+        "last": 24,
+        "label": "Ezechiele 17:22–24",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 60
+      },
+      {
+        "id": 293,
+        "raw_book": "2KI",
+        "book": "2KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 14,
+        "first": 9,
+        "last": 9,
+        "label": "2 Re 14:9",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 117
+      },
+      {
+        "id": 294,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 17,
+        "last": 17,
+        "label": "Cantico dei Cantici 1:17",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 75
+      },
+      {
+        "id": 295,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 14,
+        "first": 8,
+        "last": 8,
+        "label": "Isaia 14:8",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 148
+      },
+      {
+        "id": 296,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 29,
+        "first": 5,
+        "last": 5,
+        "label": "Salmi 29:5",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 76
+      },
+      {
+        "id": 297,
+        "raw_book": "ZEC",
+        "book": "ZEC",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 11,
+        "first": 1,
+        "last": 2,
+        "label": "Zaccaria 11:1–2",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 66
+      },
+      {
+        "id": 298,
+        "raw_book": "2SA",
+        "book": "2SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 2,
+        "last": 2,
+        "label": "2 Samuele 7:2",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 80
+      },
+      {
+        "id": 315,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 15,
+        "first": 27,
+        "last": 27,
+        "label": "Esodo 15:27",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 42
+      },
+      {
+        "id": 316,
+        "raw_book": "LEV",
+        "book": "LEV",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 23,
+        "first": 40,
+        "last": 40,
+        "label": "Levitico 23:40",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 19
+      },
+      {
+        "id": 317,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 5,
+        "last": 5,
+        "label": "Giudici 4:5",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 26
+      },
+      {
+        "id": 318,
+        "raw_book": "2CH",
+        "book": "2CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 3,
+        "first": 5,
+        "last": 5,
+        "label": "2 Cronache 3:5",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 34
+      },
+      {
+        "id": 319,
+        "raw_book": "NEH",
+        "book": "NEH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 15,
+        "last": 15,
+        "label": "Neemia 8:15",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 22
+      },
+      {
+        "id": 320,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 7,
+        "last": 8,
+        "label": "Cantico 7:7–8",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 42
+      },
+      {
+        "id": 321,
+        "raw_book": "JHN",
+        "book": "JHN",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 12,
+        "first": 13,
+        "last": 13,
+        "label": "Giovanni 12:13",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 25
+      },
+      {
+        "id": 322,
+        "raw_book": "REV",
+        "book": "REV",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 7,
+        "first": 9,
+        "last": 9,
+        "label": "Apocalisse 7:9",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 34
+      },
+      {
+        "id": 351,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 29,
+        "last": 29,
+        "label": "1 Re 6:29",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 45
+      },
+      {
+        "id": 352,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 41,
+        "first": 18,
+        "last": 20,
+        "label": "Ezechiele 41:18–20",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 36
+      },
+      {
+        "id": 353,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 10,
+        "first": 5,
+        "last": 5,
+        "label": "Geremia 10:5",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 53
+      },
+      {
+        "id": 377,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 10,
+        "first": 27,
+        "last": 27,
+        "label": "1 Re 10:27",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 52
+      },
+      {
+        "id": 378,
+        "raw_book": "1CH",
+        "book": "1CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 27,
+        "first": 28,
+        "last": 28,
+        "label": "1 Cronache 27:28",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 63
+      },
+      {
+        "id": 379,
+        "raw_book": "2CH",
+        "book": "2CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 15,
+        "last": 15,
+        "label": "2 Cronache 1:15",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 53
+      },
+      {
+        "id": 380,
+        "raw_book": "2CH",
+        "book": "2CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 27,
+        "last": 27,
+        "label": "2 Cronache 9:27",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 51
+      },
+      {
+        "id": 381,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 78,
+        "first": 47,
+        "last": 47,
+        "label": "Salmi 78:47",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 33
+      },
+      {
+        "id": 382,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 10,
+        "last": 10,
+        "label": "Isaia 9:10",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 61
+      },
+      {
+        "id": 383,
+        "raw_book": "AMO",
+        "book": "AMO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 14,
+        "last": 14,
+        "label": "Amos 7:14",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 53
+      },
+      {
+        "id": 384,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 19,
+        "first": 4,
+        "last": 4,
+        "label": "Luca 19:4",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 56
+      },
+      {
+        "id": 436,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 3,
+        "last": 5,
+        "label": "Esodo 2:3–5",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 106
+      },
+      {
+        "id": 437,
+        "raw_book": "JOB",
+        "book": "JOB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 11,
+        "last": 11,
+        "label": "Giobbe 8:11",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 39
+      },
+      {
+        "id": 438,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 18,
+        "first": 2,
+        "last": 2,
+        "label": "Isaia 18:2",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 38
+      },
+      {
+        "id": 439,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 19,
+        "first": 6,
+        "last": 7,
+        "label": "Isaia 19:6–7",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 91
+      },
+      {
+        "id": 440,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 35,
+        "first": 7,
+        "last": 7,
+        "label": "Isaia 35:7",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 79
+      },
+      {
+        "id": 441,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 58,
+        "first": 5,
+        "last": 5,
+        "label": "Isaia 58:5",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 41
+      },
+      {
+        "id": 473,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 30,
+        "first": 37,
+        "last": 37,
+        "label": "Genesi 30:37",
+        "translation": "Giovanni Diodati, Bibbia 1649 — estratto da trascrizione digitale confrontata",
+        "text_length": 74
+      },
+      {
+        "id": 474,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 43,
+        "first": 11,
+        "last": 11,
+        "label": "Genesi 43:11",
+        "translation": "Giovanni Diodati, Bibbia 1649 — estratto da trascrizione digitale confrontata",
+        "text_length": 103
+      },
+      {
+        "id": 475,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 25,
+        "first": 33,
+        "last": 36,
+        "label": "Esodo 25:33–36",
+        "translation": "Giovanni Diodati, Bibbia 1649 — estratto da trascrizione digitale confrontata",
+        "text_length": 55
+      },
+      {
+        "id": 476,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 37,
+        "first": 19,
+        "last": 20,
+        "label": "Esodo 37:19–20",
+        "translation": "Giovanni Diodati, Bibbia 1649 — estratto da trascrizione digitale confrontata",
+        "text_length": 59
+      },
+      {
+        "id": 477,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 17,
+        "first": 8,
+        "last": 8,
+        "label": "Numeri 17:8",
+        "translation": "Giovanni Diodati, Bibbia 1649 — estratto da trascrizione digitale confrontata",
+        "text_length": 63
+      },
+      {
+        "id": 478,
+        "raw_book": "ECC",
+        "book": "ECC",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 12,
+        "first": 5,
+        "last": 5,
+        "label": "Ecclesiaste 12:5",
+        "translation": "Giovanni Diodati, Bibbia 1649 — estratto da trascrizione digitale confrontata",
+        "text_length": 70
+      },
+      {
+        "id": 479,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 11,
+        "last": 12,
+        "label": "Geremia 1:11–12",
+        "translation": "Giovanni Diodati, Bibbia 1649 — estratto da trascrizione digitale confrontata",
+        "text_length": 48
+      },
+      {
+        "id": 498,
+        "raw_book": "JOB",
+        "book": "JOB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 26,
+        "last": 26,
+        "label": "Giobbe 9:26",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 27
+      },
+      {
+        "id": 499,
+        "raw_book": "2JN",
+        "book": "2JN",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 1,
+        "first": 12,
+        "last": 12,
+        "label": "2 Giovanni 1:12",
+        "translation": "Giovanni Diodati, Bibbia storica 1649",
+        "text_length": 29
+      },
+      {
+        "id": 531,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 41,
+        "first": 19,
+        "last": 19,
+        "label": "Isaia 41:19",
+        "translation": "Giovanni Diodati, Bibbia 1649 (trascrizione digitale confrontata)",
+        "text_length": 65
+      },
+      {
+        "id": 532,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 55,
+        "first": 13,
+        "last": 13,
+        "label": "Isaia 55:13",
+        "translation": "Giovanni Diodati, Bibbia 1649 (trascrizione digitale confrontata)",
+        "text_length": 38
+      },
+      {
+        "id": 533,
+        "raw_book": "ZEC",
+        "book": "ZEC",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 8,
+        "last": 11,
+        "label": "Zaccaria 1:8–11",
+        "translation": "Giovanni Diodati, Bibbia 1649 (trascrizione digitale confrontata)",
+        "text_length": 45
+      },
+      {
+        "id": 534,
+        "raw_book": "EST",
+        "book": "EST",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 7,
+        "last": 7,
+        "label": "Ester 2:7",
+        "translation": "Giovanni Diodati, Bibbia 1649 (trascrizione digitale confrontata)",
+        "text_length": 42
+      },
+      {
+        "id": 565,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 18,
+        "first": 8,
+        "last": 8,
+        "label": "Genesi 18:8",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto verificato su trascrizione digitale",
+        "text_length": 51
+      },
+      {
+        "id": 566,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 35,
+        "first": 4,
+        "last": 4,
+        "label": "Genesi 35:4",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto verificato su trascrizione digitale",
+        "text_length": 58
+      },
+      {
+        "id": 567,
+        "raw_book": "1SA",
+        "book": "1SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 17,
+        "first": 2,
+        "last": 19,
+        "label": "1 Samuele 17:2,19",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto verificato su trascrizione digitale",
+        "text_length": 33
+      },
+      {
+        "id": 568,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 13,
+        "last": 13,
+        "label": "Isaia 6:13",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto verificato su trascrizione digitale",
+        "text_length": 69
+      },
+      {
+        "id": 569,
+        "raw_book": "HOS",
+        "book": "HOS",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 13,
+        "last": 13,
+        "label": "Osea 4:13",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto verificato su trascrizione digitale",
+        "text_length": 73
+      },
+      {
+        "id": 570,
+        "raw_book": "2SA",
+        "book": "2SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 18,
+        "first": 9,
+        "last": 9,
+        "label": "2 Samuele 18:9",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto da trascrizione digitale",
+        "text_length": 41
+      },
+      {
+        "id": 571,
+        "raw_book": "SIR",
+        "book": "SIR",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 24,
+        "first": 16,
+        "last": 16,
+        "label": "Siracide 24:16",
+        "translation": "Bibbia CEI 2008 — breve estratto del testo deuterocanonico",
+        "text_length": 42
+      },
+      {
+        "id": 572,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 11,
+        "last": 11,
+        "label": "Giudici 6:11",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto da trascrizione digitale",
+        "text_length": 46
+      },
+      {
+        "id": 573,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 30,
+        "last": 30,
+        "label": "Isaia 1:30",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto da trascrizione digitale",
+        "text_length": 56
+      },
+      {
+        "id": 574,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 13,
+        "last": 13,
+        "label": "Ezechiele 6:13",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto da trascrizione digitale",
+        "text_length": 58
+      },
+      {
+        "id": 605,
+        "raw_book": "DAN",
+        "book": "DAN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 13,
+        "first": 54,
+        "last": 59,
+        "label": "Daniele 13:54–59 (Susanna)",
+        "translation": "Bibbia CEI 2008, breve estratto da traduzione moderna",
+        "text_length": 34
+      },
+      {
+        "id": 606,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 37,
+        "first": 25,
+        "last": 25,
+        "label": "Genesi 37:25",
+        "translation": "Giovanni Diodati, Bibbia 1649 — estratto verificato su trascrizione digitale",
+        "text_length": 68
+      },
+      {
+        "id": 607,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 22,
+        "last": 22,
+        "label": "Geremia 8:22",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto verificato",
+        "text_length": 66
+      },
+      {
+        "id": 608,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 27,
+        "first": 17,
+        "last": 17,
+        "label": "Ezechiele 27:17",
+        "translation": "Giovanni Diodati, Bibbia 1649 — breve estratto verificato",
+        "text_length": 57
+      },
+      {
+        "id": 626,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 11,
+        "first": 5,
+        "last": 6,
+        "label": "Numeri 11:5–6",
+        "translation": "Giovanni Diodati, Bibbia 1649 (trascrizione digitale)",
+        "text_length": 38
+      },
+      {
+        "id": 673,
+        "raw_book": "JHN",
+        "book": "JHN",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 19,
+        "first": 39,
+        "last": 40,
+        "label": "Giovanni 19:39–40",
+        "translation": "Parafrasi redazionale, confronto testo greco e traduzioni storiche",
+        "text_length": null
+      },
+      {
+        "id": 674,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 83,
+        "first": 13,
+        "last": 13,
+        "label": "Salmo 83:13 (83:14 MT)",
+        "translation": "Parafrasi redazionale con confronto KJV e lessico BDB",
+        "text_length": null
+      },
+      {
+        "id": 675,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 17,
+        "first": 13,
+        "last": 13,
+        "label": "Isaia 17:13",
+        "translation": "Parafrasi redazionale con confronto traduzioni storiche",
+        "text_length": null
+      },
+      {
+        "id": 712,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 6,
+        "first": 28,
+        "last": 30,
+        "label": "Matteo 6:28–30",
+        "translation": "Sintesi redazionale, senza citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 713,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 12,
+        "first": 27,
+        "last": 28,
+        "label": "Luca 12:27–28",
+        "translation": "Sintesi redazionale, senza citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 714,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 24,
+        "first": 6,
+        "last": 6,
+        "label": "Numeri 24:6",
+        "translation": "Sintesi redazionale, senza citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 715,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 45,
+        "first": 8,
+        "last": 9,
+        "label": "Salmo 45:8–9",
+        "translation": "Sintesi redazionale, senza citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 716,
+        "raw_book": "PRO",
+        "book": "PRO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 17,
+        "last": 17,
+        "label": "Proverbi 7:17",
+        "translation": "Sintesi redazionale, senza citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 717,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 14,
+        "last": 14,
+        "label": "Cantico 4:14",
+        "translation": "Sintesi redazionale, senza citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 751,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 46,
+        "first": 11,
+        "last": 11,
+        "label": "Geremia 46:11",
+        "translation": "Parafrasi redazionale, nessun testo letterale",
+        "text_length": 0
+      },
+      {
+        "id": 752,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 51,
+        "first": 8,
+        "last": 8,
+        "label": "Geremia 51:8",
+        "translation": "Parafrasi redazionale, nessun testo letterale",
+        "text_length": 0
+      },
+      {
+        "id": 768,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 30,
+        "first": 34,
+        "last": 38,
+        "label": "Esodo 30:34–38",
+        "translation": "Parafrasi redazionale, senza riproduzione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 769,
+        "raw_book": "LEV",
+        "book": "LEV",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 1,
+        "last": 2,
+        "label": "Levitico 2:1–2",
+        "translation": "Parafrasi redazionale, senza riproduzione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 770,
+        "raw_book": "LEV",
+        "book": "LEV",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 24,
+        "first": 7,
+        "last": 7,
+        "label": "Levitico 24:7",
+        "translation": "Parafrasi redazionale, senza riproduzione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 771,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 3,
+        "first": 6,
+        "last": 6,
+        "label": "Cantico 3:6",
+        "translation": "Parafrasi redazionale, senza riproduzione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 772,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 60,
+        "first": 6,
+        "last": 6,
+        "label": "Isaia 60:6",
+        "translation": "Parafrasi redazionale, senza riproduzione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 773,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 2,
+        "first": 11,
+        "last": 11,
+        "label": "Matteo 2:11",
+        "translation": "Parafrasi redazionale, senza riproduzione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 813,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 13,
+        "first": 31,
+        "last": 32,
+        "label": "Matteo 13:31–32",
+        "translation": "Parafrasi redazionale, non citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 814,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 17,
+        "first": 20,
+        "last": 20,
+        "label": "Matteo 17:20",
+        "translation": "Parafrasi redazionale, non citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 815,
+        "raw_book": "MRK",
+        "book": "MRK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 4,
+        "first": 30,
+        "last": 32,
+        "label": "Marco 4:30–32",
+        "translation": "Parafrasi redazionale, non citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 816,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 13,
+        "first": 18,
+        "last": 19,
+        "label": "Luca 13:18–19",
+        "translation": "Parafrasi redazionale, non citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 817,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 17,
+        "first": 6,
+        "last": 6,
+        "label": "Luca 17:6",
+        "translation": "Parafrasi redazionale, non citazione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 837,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 41,
+        "first": 2,
+        "last": 2,
+        "label": "Genesi 41:2",
+        "translation": "Parafrasi redazionale",
+        "text_length": 0
+      },
+      {
+        "id": 838,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 41,
+        "first": 18,
+        "last": 18,
+        "label": "Genesi 41:18",
+        "translation": "Parafrasi redazionale",
+        "text_length": 0
+      },
+      {
+        "id": 857,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 60,
+        "first": 13,
+        "last": 13,
+        "label": "Isaia 60:13",
+        "translation": "Parafrasi redazionale",
+        "text_length": 0
+      },
+      {
+        "id": 858,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 27,
+        "first": 6,
+        "last": 6,
+        "label": "Ezechiele 27:6",
+        "translation": "Parafrasi redazionale",
+        "text_length": 0
+      },
+      {
+        "id": 879,
+        "raw_book": "DEU",
+        "book": "DEU",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 32,
+        "first": 32,
+        "last": 32,
+        "label": "Deuteronomio 32:32",
+        "translation": "Parafrasi redazionale",
+        "text_length": null
+      },
+      {
+        "id": 929,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 3,
+        "first": 18,
+        "last": 18,
+        "label": "Genesi 3:18",
+        "translation": "Parafrasi redazionale e commento filologico",
+        "text_length": null
+      },
+      {
+        "id": 930,
+        "raw_book": "HOS",
+        "book": "HOS",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 10,
+        "first": 8,
+        "last": 8,
+        "label": "Osea 10:8",
+        "translation": "Parafrasi redazionale e commento filologico",
+        "text_length": null
+      },
+      {
+        "id": 931,
+        "raw_book": "HEB",
+        "book": "HEB",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 6,
+        "first": 8,
+        "last": 8,
+        "label": "Ebrei 6:8",
+        "translation": "Parafrasi redazionale del greco",
+        "text_length": null
+      },
+      {
+        "id": 978,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 13,
+        "first": 24,
+        "last": 30,
+        "label": "Matteo 13:24–30",
+        "translation": "Parafrasi redazionale del greco e commento",
+        "text_length": null
+      },
+      {
+        "id": 999,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 15,
+        "first": 16,
+        "last": 16,
+        "label": "Luca 15:16",
+        "translation": "Parafrasi redazionale del testo greco",
+        "text_length": null
+      },
+      {
+        "id": 1000,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 3,
+        "first": 4,
+        "last": 4,
+        "label": "Matteo 3:4",
+        "translation": "Parafrasi redazionale",
+        "text_length": null
+      },
+      {
+        "id": 1001,
+        "raw_book": "MRK",
+        "book": "MRK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 1,
+        "first": 6,
+        "last": 6,
+        "label": "Marco 1:6",
+        "translation": "Parafrasi redazionale",
+        "text_length": null
+      },
+      {
+        "id": 1019,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 27,
+        "first": 5,
+        "last": 5,
+        "label": "Matteo 27:5",
+        "translation": "Parafrasi redazionale",
+        "text_length": null
+      },
+      {
+        "id": 1038,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 30,
+        "first": 24,
+        "last": 24,
+        "label": "Isaia 30:24",
+        "translation": "Parafrasi redazionale dal testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 1039,
+        "raw_book": "2KI",
+        "book": "2KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 25,
+        "last": 25,
+        "label": "2 Re 6:25",
+        "translation": "Parafrasi redazionale dal testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 1065,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 12,
+        "first": 8,
+        "last": 8,
+        "label": "Esodo 12:8",
+        "translation": "Parafrasi redazionale del testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 1066,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 11,
+        "last": 11,
+        "label": "Numeri 9:11",
+        "translation": "Parafrasi redazionale dal testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 1112,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 30,
+        "first": 24,
+        "last": 24,
+        "label": "Esodo 30:24",
+        "translation": "Sintesi redazionale dal testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 1113,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 27,
+        "first": 19,
+        "last": 19,
+        "label": "Ezechiele 27:19",
+        "translation": "Sintesi redazionale",
+        "text_length": null
+      },
+      {
+        "id": 1142,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 30,
+        "first": 23,
+        "last": 23,
+        "label": "Esodo 30:23",
+        "translation": "Sintesi redazionale dal testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 1143,
+        "raw_book": "REV",
+        "book": "REV",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 18,
+        "first": 13,
+        "last": 13,
+        "label": "Apocalisse 18:13",
+        "translation": "Parafrasi redazionale dal testo greco",
+        "text_length": null
+      },
+      {
+        "id": 1144,
+        "raw_book": "SIR",
+        "book": "SIR",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 24,
+        "first": 15,
+        "last": 15,
+        "label": "Siracide 24:15 (Vulgata 24:20)",
+        "translation": "Sintesi redazionale; confronto CEI 2008 e testo greco",
+        "text_length": null
+      },
+      {
+        "id": 1236,
+        "raw_book": "2KI",
+        "book": "2KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 39,
+        "last": 40,
+        "label": "2 Re 4:39–40",
+        "translation": "Sintesi redazionale dal testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 1237,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 18,
+        "last": 18,
+        "label": "1 Re 6:18",
+        "translation": "Sintesi redazionale testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 1238,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 24,
+        "last": 24,
+        "label": "1 Re 7:24",
+        "translation": "Sintesi redazionale",
+        "text_length": null
+      },
+      {
+        "id": 1289,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 12,
+        "last": 12,
+        "label": "Genesi 2:12",
+        "translation": "Parafrasi italiana dell'ebraico con confronto Diodati 1649 e Settanta",
+        "text_length": 81
+      },
+      {
+        "id": 1290,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 11,
+        "first": 7,
+        "last": 7,
+        "label": "Numeri 11:7",
+        "translation": "Parafrasi italiana dell'ebraico con confronto Diodati 1649 e Settanta",
+        "text_length": 81
+      },
+      {
+        "id": 1328,
+        "raw_book": "EST",
+        "book": "EST",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 12,
+        "last": 12,
+        "label": "Ester 2:12",
+        "translation": "Parafrasi italiana filologica del testo ebraico",
+        "text_length": 81
+      },
+      {
+        "id": 1329,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 13,
+        "last": 13,
+        "label": "Cantico 1:13",
+        "translation": "Parafrasi italiana filologica",
+        "text_length": 55
+      },
+      {
+        "id": 1330,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 5,
+        "first": 5,
+        "last": 13,
+        "label": "Cantico 5:5 e 5:13",
+        "translation": "Parafrasi originale del testo ebraico",
+        "text_length": 142
+      },
+      {
+        "id": 1331,
+        "raw_book": "MRK",
+        "book": "MRK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 15,
+        "first": 23,
+        "last": 23,
+        "label": "Marco 15:23",
+        "translation": "Parafrasi italiana del testo greco",
+        "text_length": 74
+      },
+      {
+        "id": 1360,
+        "raw_book": "HOS",
+        "book": "HOS",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 10,
+        "first": 4,
+        "last": 4,
+        "label": "Osea 10:4",
+        "translation": "Parafrasi italiana originale del testo ebraico con confronto LXX e traduzioni storiche",
+        "text_length": 76
+      },
+      {
+        "id": 1361,
+        "raw_book": "AMO",
+        "book": "AMO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 12,
+        "last": 12,
+        "label": "Amos 6:12",
+        "translation": "Parafrasi italiana del testo ebraico e confronto Settanta",
+        "text_length": 88
+      },
+      {
+        "id": 1362,
+        "raw_book": "DEU",
+        "book": "DEU",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 29,
+        "first": 18,
+        "last": 18,
+        "label": "Deuteronomio 29:18 (numerazione variabile)",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 49
+      },
+      {
+        "id": 1363,
+        "raw_book": "LAM",
+        "book": "LAM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 3,
+        "first": 19,
+        "last": 19,
+        "label": "Lamentazioni 3:19",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 62
+      },
+      {
+        "id": 1385,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 16,
+        "first": 31,
+        "last": 31,
+        "label": "Esodo 16:31",
+        "translation": "Parafrasi italiana filologica originale",
+        "text_length": 113
+      },
+      {
+        "id": 1403,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 4,
+        "last": 4,
+        "label": "Cantico 6:4",
+        "translation": "Parafrasi italiana filologica con confronto ebraico e Settanta",
+        "text_length": 75
+      },
+      {
+        "id": 1459,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 8,
+        "last": 8,
+        "label": "Isaia 1:8",
+        "translation": "Parafrasi italiana",
+        "text_length": null
+      },
+      {
+        "id": 1488,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 28,
+        "first": 25,
+        "last": 25,
+        "label": "Isaia 28:25",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 137
+      },
+      {
+        "id": 1489,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 28,
+        "first": 27,
+        "last": 27,
+        "label": "Isaia 28:27",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 129
+      },
+      {
+        "id": 1490,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 23,
+        "first": 23,
+        "last": 23,
+        "label": "Matteo 23:23",
+        "translation": "Parafrasi redazionale originale sul testo greco",
+        "text_length": 175
+      },
+      {
+        "id": 1559,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 11,
+        "last": 11,
+        "label": "1 Re 9:11",
+        "translation": "Parafrasi editoriale italiana originale",
+        "text_length": 109
+      },
+      {
+        "id": 1560,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 27,
+        "first": 5,
+        "last": 5,
+        "label": "Ezechiele 27:5",
+        "translation": "Parafrasi editoriale italiana originale",
+        "text_length": 146
+      },
+      {
+        "id": 1561,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 14,
+        "last": 14,
+        "label": "Genesi6:14",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 115
+      },
+      {
+        "id": 1562,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 44,
+        "first": 14,
+        "last": 14,
+        "label": "Isaia 44:14",
+        "translation": null,
+        "text_length": null
+      },
+      {
+        "id": 1563,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 60,
+        "first": 13,
+        "last": 13,
+        "label": "Isaia 60:13",
+        "translation": null,
+        "text_length": null
+      },
+      {
+        "id": 1587,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 20,
+        "last": 20,
+        "label": "Geremia 6:20",
+        "translation": "Parafrasi italiana originale",
+        "text_length": null
+      },
+      {
+        "id": 1588,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 43,
+        "first": 24,
+        "last": 24,
+        "label": "Isaia 43:24",
+        "translation": "Parafrasi italiana originale",
+        "text_length": null
+      },
+      {
+        "id": 1601,
+        "raw_book": "JOB",
+        "book": "JOB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 30,
+        "first": 4,
+        "last": 4,
+        "label": "Giobbe 30:4",
+        "translation": "Parafrasi editoriale italiana originale",
+        "text_length": 161
+      },
+      {
+        "id": 1706,
+        "raw_book": "EZE",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 27,
+        "first": 15,
+        "last": 15,
+        "label": "Ezechiele 27:15",
+        "translation": "Parafrasi italiana originale del testo masoretico",
+        "text_length": 116
+      },
+      {
+        "id": 1776,
+        "raw_book": "Baruc",
+        "book": "BAR",
+        "raw_testament": "Antico Testamento (deuterocanonico)",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 10,
+        "last": 10,
+        "label": "Baruc 1:10",
+        "translation": "Parafrasi italiana originale e confronto con Moldenke; non trascrizione integrale di traduzione protetta",
+        "text_length": null
+      },
+      {
+        "id": 1793,
+        "raw_book": "EST",
+        "book": "EST",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 5,
+        "last": 6,
+        "label": "Ester 1:5–6",
+        "translation": "Parafrasi italiana e confronto CEI, NRSVCE, ESV",
+        "text_length": null
+      },
+      {
+        "id": 1821,
+        "raw_book": "2 Maccabei",
+        "book": "2MA",
+        "raw_testament": "Antico Testamento deuterocanonico",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 7,
+        "last": 7,
+        "label": "2 Maccabei 6:7",
+        "translation": "Parafrasi redazionale italiana del testo greco della Settanta",
+        "text_length": null
+      },
+      {
+        "id": 1836,
+        "raw_book": "Rut",
+        "book": "RUT",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 22,
+        "last": 22,
+        "label": "Rut 1:22",
+        "translation": "Parafrasi redazionale italiana, non riproduzione di versione moderna",
+        "text_length": null
+      },
+      {
+        "id": 1837,
+        "raw_book": "Giovanni",
+        "book": "JHN",
+        "raw_testament": "Nuovo Testamento",
+        "scope": "NT",
+        "chapter": 6,
+        "first": 9,
+        "last": 9,
+        "label": "Giovanni 6:9",
+        "translation": "Parafrasi redazionale italiana",
+        "text_length": null
+      },
+      {
+        "id": 1838,
+        "raw_book": "Esodo",
+        "book": "EXO",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 31,
+        "last": 32,
+        "label": "Esodo 9:31–32",
+        "translation": "Parafrasi redazionale italiana",
+        "text_length": null
+      },
+      {
+        "id": 1857,
+        "raw_book": "Cantico dei Cantici",
+        "book": "SNG",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 1,
+        "last": 2,
+        "label": "Cantico 2:1–2",
+        "translation": "Parafrasi redazionale del testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 1858,
+        "raw_book": "Cantico dei Cantici",
+        "book": "SNG",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 2,
+        "last": 3,
+        "label": "Cantico 6:2–3",
+        "translation": "Parafrasi redazionale italiana",
+        "text_length": null
+      },
+      {
+        "id": 1875,
+        "raw_book": "Giosuè",
+        "book": "JOS",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 15,
+        "first": 11,
+        "last": 11,
+        "label": "Giosuè 15:11",
+        "translation": "Parafrasi redazionale del testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 2051,
+        "raw_book": "Siracide",
+        "book": "SIR",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 24,
+        "first": 14,
+        "last": 14,
+        "label": "Siracide 24:14",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 99
+      },
+      {
+        "id": 2052,
+        "raw_book": "Siracide",
+        "book": "SIR",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 39,
+        "first": 13,
+        "last": 13,
+        "label": "Siracide 39:13",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 65
+      },
+      {
+        "id": 2053,
+        "raw_book": "2 Esdras (4 Esdra)",
+        "book": "2ES",
+        "raw_testament": "Tradizione apocrifa",
+        "scope": "extra_canonical",
+        "chapter": 9,
+        "first": 26,
+        "last": 26,
+        "label": "2 Esdras / 4 Esdra 9:26",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 80
+      },
+      {
+        "id": 2089,
+        "raw_book": "JOB",
+        "book": "JOB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 31,
+        "first": 40,
+        "last": 40,
+        "label": "Giobbe 31:40",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2090,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 34,
+        "first": 13,
+        "last": 13,
+        "label": "Isaia 34:13",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2091,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 7,
+        "last": 7,
+        "label": "Giudici 8:7",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2092,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 16,
+        "last": 16,
+        "label": "Giudici 8:16",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2123,
+        "raw_book": "1 Re",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 19,
+        "last": 26,
+        "label": "1 Re 7:19, 22, 26",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 119
+      },
+      {
+        "id": 2124,
+        "raw_book": "2 Cronache",
+        "book": "2CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 5,
+        "last": 5,
+        "label": "2 Cronache 4:5",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 92
+      },
+      {
+        "id": 2143,
+        "raw_book": "Esodo",
+        "book": "EXO",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 12,
+        "first": 22,
+        "last": 22,
+        "label": "Esodo 12:22",
+        "translation": "Sintesi parafrastica redazionale",
+        "text_length": null
+      },
+      {
+        "id": 2144,
+        "raw_book": "Levitico",
+        "book": "LEV",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 14,
+        "first": 4,
+        "last": 52,
+        "label": "Levitico 14:4–6; 14:49–52",
+        "translation": "Sintesi parafrastica redazionale",
+        "text_length": null
+      },
+      {
+        "id": 2145,
+        "raw_book": "Salmi",
+        "book": "PSA",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 51,
+        "first": 9,
+        "last": 9,
+        "label": "Salmo 51:9 (51:7 in altre numerazioni)",
+        "translation": "Sintesi parafrastica redazionale",
+        "text_length": null
+      },
+      {
+        "id": 2146,
+        "raw_book": "1 Re",
+        "book": "1KI",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 33,
+        "last": 33,
+        "label": "1 Re 4:33 (5:13 nella numerazione ebraica)",
+        "translation": "Sintesi parafrastica redazionale",
+        "text_length": null
+      },
+      {
+        "id": 2149,
+        "raw_book": "Giovanni",
+        "book": "JHN",
+        "raw_testament": "Nuovo Testamento",
+        "scope": "NT",
+        "chapter": 19,
+        "first": 29,
+        "last": 29,
+        "label": "Giovanni 19:29",
+        "translation": "Sintesi parafrastica redazionale",
+        "text_length": null
+      },
+      {
+        "id": 2165,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 27,
+        "first": 29,
+        "last": 29,
+        "label": "Matteo 27:29",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2166,
+        "raw_book": "MRK",
+        "book": "MRK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 15,
+        "first": 17,
+        "last": 17,
+        "label": "Marco 15:17",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2167,
+        "raw_book": "JHN",
+        "book": "JHN",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 19,
+        "first": 2,
+        "last": 5,
+        "label": "Giovanni 19:2–5",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2168,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 23,
+        "last": 25,
+        "label": "Isaia 7:23–25",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2192,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 35,
+        "first": 1,
+        "last": 1,
+        "label": "Isaia 35:1",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2214,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 9,
+        "last": 9,
+        "label": "Ezechiele 4:9",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2236,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 27,
+        "first": 34,
+        "last": 34,
+        "label": "Matteo 27:34",
+        "translation": "Parafrasi italiana redazionale",
+        "text_length": null
+      },
+      {
+        "id": 2247,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 14,
+        "first": 15,
+        "last": 15,
+        "label": "1 Re 14:15",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2248,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 11,
+        "first": 7,
+        "last": 7,
+        "label": "Matteo 11:7",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2249,
+        "raw_book": "3JN",
+        "book": "3JN",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 1,
+        "first": 13,
+        "last": 13,
+        "label": "3 Giovanni 1:13",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 2353,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 31,
+        "first": 8,
+        "last": 8,
+        "label": "Ezechiele 31:8",
+        "translation": "Parafrasi redazionale originale, confronto con ebraico H6196 e traduzioni storiche",
+        "text_length": 190
+      },
+      {
+        "id": 2378,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 11,
+        "last": 12,
+        "label": "Genesi 1:11–12",
+        "translation": "Parafrasi redazionale originale, confrontata col testo ebraico e traduzioni storiche",
+        "text_length": 174
+      },
+      {
+        "id": 2411,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 137,
+        "first": 1,
+        "last": 3,
+        "label": "Salmo 137:1–3",
+        "translation": "Parafrasi originale dell'Atlante; non citazione letterale di traduzione moderna",
+        "text_length": 160
+      },
+      {
+        "id": 2412,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 17,
+        "first": 5,
+        "last": 6,
+        "label": "Ezechiele 17:5–6",
+        "translation": "Parafrasi originale dell'Atlante; non citazione letterale di traduzione moderna",
+        "text_length": 145
+      },
+      {
+        "id": 2413,
+        "raw_book": "2SA",
+        "book": "2SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 5,
+        "first": 23,
+        "last": 24,
+        "label": "2 Samuele 5:23–24",
+        "translation": "Parafrasi originale dell'Atlante; non citazione letterale di traduzione moderna",
+        "text_length": 163
+      },
+      {
+        "id": 2414,
+        "raw_book": "1CH",
+        "book": "1CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 14,
+        "first": 14,
+        "last": 15,
+        "label": "1 Cronache 14:14–15",
+        "translation": "Parafrasi originale dell'Atlante; non citazione letterale di traduzione moderna",
+        "text_length": 153
+      },
+      {
+        "id": 2430,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 3,
+        "last": 3,
+        "label": "Cantico dei Cantici 2:3",
+        "translation": "Parafrasi editoriale italiana originale, NON trascrizione letterale di una Bibbia",
+        "text_length": 150
+      },
+      {
+        "id": 2431,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 5,
+        "last": 5,
+        "label": "Cantico dei Cantici 2:5",
+        "translation": "Parafrasi editoriale italiana originale, NON trascrizione letterale di una Bibbia",
+        "text_length": 137
+      },
+      {
+        "id": 2432,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 8,
+        "last": 8,
+        "label": "Cantico dei Cantici 7:8 (numerazione variabile)",
+        "translation": "Parafrasi editoriale italiana originale, NON trascrizione letterale di una Bibbia",
+        "text_length": 124
+      },
+      {
+        "id": 2433,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 5,
+        "last": 5,
+        "label": "Cantico dei Cantici 8:5",
+        "translation": "Parafrasi editoriale italiana originale, NON trascrizione letterale di una Bibbia",
+        "text_length": 128
+      },
+      {
+        "id": 2434,
+        "raw_book": "PRO",
+        "book": "PRO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 25,
+        "first": 11,
+        "last": 11,
+        "label": "Proverbi 25:11",
+        "translation": "Parafrasi editoriale italiana originale, NON trascrizione letterale di una Bibbia",
+        "text_length": 132
+      },
+      {
+        "id": 2451,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 10,
+        "first": 11,
+        "last": 12,
+        "label": "1 Re 10:11–12",
+        "translation": "Parafrasi editoriale italiana originale, non traduzione letterale",
+        "text_length": 185
+      },
+      {
+        "id": 2452,
+        "raw_book": "2CH",
+        "book": "2CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 10,
+        "last": 11,
+        "label": "2 Cronache 9:10–11",
+        "translation": "Parafrasi editoriale italiana originale, non traduzione letterale",
+        "text_length": 174
+      },
+      {
+        "id": 2453,
+        "raw_book": "2CH",
+        "book": "2CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 8,
+        "last": 8,
+        "label": "2 Cronache 2:8",
+        "translation": "Parafrasi editoriale italiana originale, non traduzione letterale",
+        "text_length": 142
+      },
+      {
+        "id": 2457,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 13,
+        "last": 13,
+        "label": "Isaia 2:13",
+        "translation": "Parafrasi editoriale italiana originale, non traduzione letterale",
+        "text_length": 76
+      },
+      {
+        "id": 2604,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 19,
+        "first": 4,
+        "last": 5,
+        "label": "1 Re 19:4–5",
+        "translation": "Parafrasi editoriale italiana originale",
+        "text_length": 136
+      },
+      {
+        "id": 2606,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 120,
+        "first": 4,
+        "last": 4,
+        "label": "Salmo 120:4",
+        "translation": "Parafrasi editoriale italiana originale",
+        "text_length": 124
+      },
+      {
+        "id": 2608,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 33,
+        "first": 18,
+        "last": 19,
+        "label": "Numeri 33:18–19",
+        "translation": "Parafrasi editoriale italiana originale",
+        "text_length": 133
+      },
+      {
+        "id": 2625,
+        "raw_book": "ECC",
+        "book": "ECC",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 10,
+        "first": 8,
+        "last": 8,
+        "label": "Ecclesiaste 10:8",
+        "translation": "Parafrasi editoriale italiana originale",
+        "text_length": 118
+      },
+      {
+        "id": 2642,
+        "raw_book": "JON",
+        "book": "JON",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 6,
+        "last": 10,
+        "label": "Giona 4:6–10",
+        "translation": "Parafrasi editoriale italiana originale",
+        "text_length": 160
+      },
+      {
+        "id": 2666,
+        "raw_book": "WIS",
+        "book": "WIS",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 8,
+        "last": 8,
+        "label": "Sapienza 2:8",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 65
+      },
+      {
+        "id": 2667,
+        "raw_book": "2ES",
+        "book": "2ES",
+        "raw_testament": "AT",
+        "scope": "extra_canonical",
+        "chapter": 2,
+        "first": 19,
+        "last": 19,
+        "label": "2 Esdra 2:19 (tradizione apocrifa)",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 88
+      },
+      {
+        "id": 2692,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 46,
+        "first": 13,
+        "last": 13,
+        "label": "Genesi 46:13",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 240
+      },
+      {
+        "id": 2693,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 26,
+        "first": 23,
+        "last": 23,
+        "label": "Numeri 26:23",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 240
+      },
+      {
+        "id": 2694,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 10,
+        "first": 1,
+        "last": 1,
+        "label": "Giudici 10:1",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 239
+      },
+      {
+        "id": 2695,
+        "raw_book": "1CH",
+        "book": "1CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 1,
+        "last": 1,
+        "label": "1 Cronache 7:1",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 240
+      },
+      {
+        "id": 2699,
+        "raw_book": "SIR",
+        "book": "SIR",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 50,
+        "first": 8,
+        "last": 8,
+        "label": "Siracide 50:8",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 114
+      },
+      {
+        "id": 2715,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 6,
+        "first": 44,
+        "last": 44,
+        "label": "Luca 6:44",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 92
+      },
+      {
+        "id": 2716,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 3,
+        "first": 2,
+        "last": 4,
+        "label": "Esodo 3:2–4",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 96
+      },
+      {
+        "id": 2717,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 33,
+        "first": 55,
+        "last": 55,
+        "label": "Numeri 33:55",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 99
+      },
+      {
+        "id": 2718,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 7,
+        "last": 7,
+        "label": "Giudici 8:7",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 99
+      },
+      {
+        "id": 2719,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 16,
+        "last": 16,
+        "label": "Giudici 8:16",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 101
+      },
+      {
+        "id": 2720,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 14,
+        "last": 15,
+        "label": "Giudici 9:14–15",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 100
+      },
+      {
+        "id": 2724,
+        "raw_book": "PRO",
+        "book": "PRO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 22,
+        "first": 5,
+        "last": 5,
+        "label": "Proverbi 22:5",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 93
+      },
+      {
+        "id": 2757,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 6,
+        "last": 6,
+        "label": "Ezechiele 2:6",
+        "translation": "Parafrasi redazionale dal testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 2758,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 28,
+        "first": 24,
+        "last": 24,
+        "label": "Ezechiele 28:24",
+        "translation": "Parafrasi redazionale dal testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 2769,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 11,
+        "first": 42,
+        "last": 42,
+        "label": "Luca 11:42",
+        "translation": "Parafrasi redazionale dal testo greco",
+        "text_length": null
+      },
+      {
+        "id": 2829,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "OT",
+        "scope": "AT",
+        "chapter": 12,
+        "first": 15,
+        "last": 20,
+        "label": "Esodo 12:15–20",
+        "translation": "Parafrasi redazionale del contenuto biblico",
+        "text_length": null
+      },
+      {
+        "id": 2830,
+        "raw_book": "LEV",
+        "book": "LEV",
+        "raw_testament": "OT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 11,
+        "last": 11,
+        "label": "Levitico 2:11",
+        "translation": "Parafrasi redazionale del contenuto biblico",
+        "text_length": null
+      },
+      {
+        "id": 2831,
+        "raw_book": "LEV",
+        "book": "LEV",
+        "raw_testament": "OT",
+        "scope": "AT",
+        "chapter": 23,
+        "first": 17,
+        "last": 17,
+        "label": "Levitico 23:17",
+        "translation": "Parafrasi redazionale del contenuto biblico",
+        "text_length": null
+      },
+      {
+        "id": 2832,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 13,
+        "first": 33,
+        "last": 33,
+        "label": "Matteo 13:33",
+        "translation": "Parafrasi redazionale del contenuto biblico",
+        "text_length": null
+      },
+      {
+        "id": 2833,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 13,
+        "first": 20,
+        "last": 21,
+        "label": "Luca 13:20–21",
+        "translation": "Parafrasi redazionale del contenuto biblico",
+        "text_length": null
+      },
+      {
+        "id": 2834,
+        "raw_book": "MAT",
+        "book": "MAT",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 16,
+        "first": 6,
+        "last": 12,
+        "label": "Matteo 16:6–12",
+        "translation": "Parafrasi redazionale del contenuto biblico",
+        "text_length": null
+      },
+      {
+        "id": 2835,
+        "raw_book": "1CO",
+        "book": "1CO",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 5,
+        "first": 6,
+        "last": 8,
+        "label": "1 Corinzi 5:6–8",
+        "translation": "Parafrasi redazionale del contenuto biblico",
+        "text_length": null
+      },
+      {
+        "id": 2836,
+        "raw_book": "AMO",
+        "book": "AMO",
+        "raw_testament": "OT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 5,
+        "last": 5,
+        "label": "Amos 4:5",
+        "translation": "Parafrasi redazionale del contenuto biblico",
+        "text_length": null
+      },
+      {
+        "id": 2917,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "OT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 22,
+        "last": 22,
+        "label": "Geremia 2:22",
+        "translation": "Parafrasi redazionale dal testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 2918,
+        "raw_book": "MAL",
+        "book": "MAL",
+        "raw_testament": "OT",
+        "scope": "AT",
+        "chapter": 3,
+        "first": 2,
+        "last": 2,
+        "label": "Malachia 3:2",
+        "translation": "Parafrasi redazionale dal testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 2978,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 44,
+        "first": 3,
+        "last": 4,
+        "label": "Isaia 44:3–4",
+        "translation": "Parafrasi redazionale del testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 2979,
+        "raw_book": "JOB",
+        "book": "JOB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 40,
+        "first": 22,
+        "last": 22,
+        "label": "Giobbe 40:22",
+        "translation": "Parafrasi redazionale del testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 2980,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 15,
+        "first": 7,
+        "last": 7,
+        "label": "Isaia 15:7",
+        "translation": "Parafrasi redazionale del testo ebraico",
+        "text_length": null
+      },
+      {
+        "id": 3193,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 37,
+        "first": 17,
+        "last": 18,
+        "label": "Esodo 37:17–18",
+        "translation": "Parafrasi editoriale del testo ebraico, senza riproduzione letterale",
+        "text_length": 0
+      },
+      {
+        "id": 3248,
+        "raw_book": "HOS",
+        "book": "HOS",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 8,
+        "last": 8,
+        "label": "Osea 2:8",
+        "translation": "Parafrasi editoriale del testo originale",
+        "text_length": 0
+      },
+      {
+        "id": 3249,
+        "raw_book": "ECC",
+        "book": "ECC",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 6,
+        "last": 6,
+        "label": "Ecclesiaste 7:6",
+        "translation": "Parafrasi editoriale del testo originale",
+        "text_length": 0
+      },
+      {
+        "id": 3250,
+        "raw_book": "NAM",
+        "book": "NAM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 10,
+        "last": 10,
+        "label": "Naum 1:10",
+        "translation": "Parafrasi editoriale del testo originale",
+        "text_length": 0
+      },
+      {
+        "id": 3251,
+        "raw_book": "JHN",
+        "book": "JHN",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 19,
+        "first": 5,
+        "last": 5,
+        "label": "Giovanni 19:5",
+        "translation": "Parafrasi editoriale del testo originale",
+        "text_length": 0
+      },
+      {
+        "id": 3331,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 13,
+        "last": 14,
+        "label": "Isaia 9:13 (Diodati e CEI; 9:14 KJV)",
+        "translation": "Giovanni Diodati, Bibbia storica (1649/1821)",
+        "text_length": 41
+      },
+      {
+        "id": 3332,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 19,
+        "first": 15,
+        "last": 15,
+        "label": "Isaia 19:15",
+        "translation": "Giovanni Diodati, Bibbia storica (1649/1821)",
+        "text_length": 40
+      },
+      {
+        "id": 3450,
+        "raw_book": "DEU",
+        "book": "DEU",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 33,
+        "first": 16,
+        "last": 16,
+        "label": "Deuteronomio 33:16",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 132
+      },
+      {
+        "id": 3484,
+        "raw_book": "2CH",
+        "book": "2CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 25,
+        "first": 18,
+        "last": 18,
+        "label": "2 Cronache 25:18",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 102
+      },
+      {
+        "id": 3546,
+        "raw_book": "PRO",
+        "book": "PRO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 15,
+        "first": 19,
+        "last": 19,
+        "label": "Proverbi 15:19",
+        "translation": "Parafrasi italiana editoriale originale",
+        "text_length": 107
+      },
+      {
+        "id": 3547,
+        "raw_book": "MIC",
+        "book": "MIC",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 4,
+        "last": 4,
+        "label": "Michea 7:4",
+        "translation": "Parafrasi italiana editoriale originale",
+        "text_length": 82
+      },
+      {
+        "id": 3612,
+        "raw_book": "PRO",
+        "book": "PRO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 24,
+        "first": 31,
+        "last": 31,
+        "label": "Proverbi 24:31",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 136
+      },
+      {
+        "id": 3716,
+        "raw_book": "1 Cronache",
+        "book": "1CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 5,
+        "last": 5,
+        "label": "1 Cronache 4:5",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 78
+      },
+      {
+        "id": 3717,
+        "raw_book": "1 Cronache",
+        "book": "1CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 8,
+        "first": 26,
+        "last": 26,
+        "label": "1 Cronache 8:26",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 74
+      },
+      {
+        "id": 3718,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 17,
+        "first": 6,
+        "last": 6,
+        "label": "Geremia 17:6",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 142
+      },
+      {
+        "id": 3719,
+        "raw_book": "JOB",
+        "book": "JOB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 39,
+        "first": 6,
+        "last": 6,
+        "label": "Giobbe 39:6",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 75
+      },
+      {
+        "id": 3720,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 107,
+        "first": 34,
+        "last": 34,
+        "label": "Salmo 107:34",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 105
+      },
+      {
+        "id": 3786,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 21,
+        "first": 33,
+        "last": 33,
+        "label": "Genesi 21:33",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 94
+      },
+      {
+        "id": 3787,
+        "raw_book": "1SA",
+        "book": "1SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 22,
+        "first": 6,
+        "last": 6,
+        "label": "1 Samuele 22:6",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 120
+      },
+      {
+        "id": 3788,
+        "raw_book": "1SA",
+        "book": "1SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 31,
+        "first": 13,
+        "last": 13,
+        "label": "1 Samuele 31:13",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 112
+      },
+      {
+        "id": 3789,
+        "raw_book": "1CH",
+        "book": "1CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 10,
+        "first": 12,
+        "last": 12,
+        "label": "1 Cronache 10:12",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 132
+      },
+      {
+        "id": 3790,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 21,
+        "first": 15,
+        "last": 15,
+        "label": "Genesi 21:15",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 86
+      },
+      {
+        "id": 3851,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 16,
+        "first": 4,
+        "last": 15,
+        "label": "Esodo 16:4–15",
+        "translation": "Parafrasi redazionale originale in italiano",
+        "text_length": 258
+      },
+      {
+        "id": 3852,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 11,
+        "first": 8,
+        "last": 9,
+        "label": "Numeri 11:8–9",
+        "translation": "Parafrasi redazionale originale in italiano",
+        "text_length": 147
+      },
+      {
+        "id": 3919,
+        "raw_book": "REV",
+        "book": "REV",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 18,
+        "first": 12,
+        "last": 12,
+        "label": "Apocalisse 18:12",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 142
+      },
+      {
+        "id": 4121,
+        "raw_book": "2SA",
+        "book": "2SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 17,
+        "first": 28,
+        "last": 28,
+        "label": "2 Samuele 17:28",
+        "translation": "Parafrasi redazionale",
+        "text_length": 0
+      },
+      {
+        "id": 4161,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 5,
+        "first": 2,
+        "last": 4,
+        "label": "Isaia 5:2–4",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 0
+      },
+      {
+        "id": 4162,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 21,
+        "last": 21,
+        "label": "Geremia 2:21",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 0
+      },
+      {
+        "id": 4163,
+        "raw_book": "EZK",
+        "book": "EZK",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 15,
+        "first": 2,
+        "last": 6,
+        "label": "Ezechiele 15:2–6",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 0
+      },
+      {
+        "id": 4183,
+        "raw_book": "HOS",
+        "book": "HOS",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 9,
+        "first": 6,
+        "last": 6,
+        "label": "Osea 9:6",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 0
+      },
+      {
+        "id": 4235,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 19,
+        "last": 23,
+        "label": "Genesi 4:19–23",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": 0
+      },
+      {
+        "id": 4260,
+        "raw_book": "JOB",
+        "book": "JOB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 40,
+        "first": 21,
+        "last": 21,
+        "label": "Giobbe 40:21",
+        "translation": "Parafrasi redazionale",
+        "text_length": 0
+      },
+      {
+        "id": 4319,
+        "raw_book": "JON",
+        "book": "JON",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 5,
+        "last": 5,
+        "label": "Giona 2:5",
+        "translation": "Parafrasi editoriale originale",
+        "text_length": 90
+      },
+      {
+        "id": 4374,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 25,
+        "first": 10,
+        "last": 10,
+        "label": "Esodo 25:10",
+        "translation": "Parafrasi editoriale italiana originale",
+        "text_length": 85
+      },
+      {
+        "id": 4403,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 26,
+        "first": 15,
+        "last": 15,
+        "label": "Esodo 26:15",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 80
+      },
+      {
+        "id": 4434,
+        "raw_book": "JOB",
+        "book": "JOB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 30,
+        "first": 7,
+        "last": 7,
+        "label": "Giobbe 30:7",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 77
+      },
+      {
+        "id": 4435,
+        "raw_book": "ZEP",
+        "book": "ZEP",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 9,
+        "last": 9,
+        "label": "Sofonia 2:9",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 86
+      },
+      {
+        "id": 4548,
+        "raw_book": "JOB",
+        "book": "JOB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 6,
+        "last": 6,
+        "label": "Giobbe 6:6",
+        "translation": "Parafrasi originale del testo biblico",
+        "text_length": 138
+      },
+      {
+        "id": 4698,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 46,
+        "first": 16,
+        "last": 16,
+        "label": "Genesi 46:16",
+        "translation": "Parafrasi originale del versetto",
+        "text_length": 103
+      },
+      {
+        "id": 4751,
+        "raw_book": "2 Esdras (4 Esdra)",
+        "book": "2ES",
+        "raw_testament": "Tradizione apocrifa",
+        "scope": "extra_canonical",
+        "chapter": 9,
+        "first": 24,
+        "last": 24,
+        "label": "2 Esdras / 4 Esdra 9:24",
+        "translation": "Parafrasi originale del passo",
+        "text_length": 143
+      },
+      {
+        "id": 4830,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 23,
+        "first": 15,
+        "last": 15,
+        "label": "Geremia 23:15",
+        "translation": "Parafrasi redazionale del testo",
+        "text_length": 110
+      },
+      {
+        "id": 4831,
+        "raw_book": "AMO",
+        "book": "AMO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 5,
+        "first": 7,
+        "last": 7,
+        "label": "Amos 5:7",
+        "translation": "Parafrasi redazionale del testo",
+        "text_length": 97
+      },
+      {
+        "id": 4832,
+        "raw_book": "REV",
+        "book": "REV",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 8,
+        "first": 11,
+        "last": 11,
+        "label": "Apocalisse 8:11",
+        "translation": "Parafrasi redazionale del testo",
+        "text_length": 102
+      },
+      {
+        "id": 5453,
+        "raw_book": "Genesi",
+        "book": "GEN",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 25,
+        "first": 29,
+        "last": 34,
+        "label": "Genesi 25:29–34",
+        "translation": "Parafrasi scientifica originale",
+        "text_length": null
+      },
+      {
+        "id": 5454,
+        "raw_book": "Cantico dei Cantici",
+        "book": "SNG",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 11,
+        "last": 11,
+        "label": "Cantico dei Cantici 6:11",
+        "translation": "Parafrasi scientifica originale",
+        "text_length": null
+      },
+      {
+        "id": 5470,
+        "raw_book": "Rut",
+        "book": "RUT",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 14,
+        "last": 14,
+        "label": "Rut 2:14",
+        "translation": "Parafrasi scientifica originale",
+        "text_length": null
+      },
+      {
+        "id": 5496,
+        "raw_book": "Osea",
+        "book": "HOS",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 14,
+        "first": 5,
+        "last": 5,
+        "label": "Osea 14:5 (14:6 nella numerazione ebraica)",
+        "translation": "Parafrasi scientifica originale",
+        "text_length": null
+      },
+      {
+        "id": 5711,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 30,
+        "first": 14,
+        "last": 16,
+        "label": "Genesi 30:14–16",
+        "translation": "Parafrasi editoriale italiana originale, non trascrizione letterale di una traduzione biblica",
+        "text_length": 141
+      },
+      {
+        "id": 5712,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 13,
+        "last": 13,
+        "label": "Cantico dei Cantici 7:13 (numerazione ebraica 7:14)",
+        "translation": "Parafrasi editoriale italiana originale, non trascrizione letterale di una traduzione biblica",
+        "text_length": 115
+      },
+      {
+        "id": 5751,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 42,
+        "first": 3,
+        "last": 3,
+        "label": "Genesi 42:3",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 69
+      },
+      {
+        "id": 5789,
+        "raw_book": "1MA",
+        "book": "1MA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 13,
+        "first": 51,
+        "last": 51,
+        "label": "1 Maccabei 13:51",
+        "translation": "Parafrasi originale del testo biblico",
+        "text_length": null
+      },
+      {
+        "id": 5791,
+        "raw_book": "2MA",
+        "book": "2MA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 10,
+        "first": 7,
+        "last": 7,
+        "label": "2 Maccabei 10:7",
+        "translation": "Parafrasi originale del testo biblico",
+        "text_length": null
+      },
+      {
+        "id": 5809,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 40,
+        "first": 9,
+        "last": 11,
+        "label": "Genesi 40:9–11",
+        "translation": "Parafrasi originale",
+        "text_length": null
+      },
+      {
+        "id": 5811,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 49,
+        "first": 11,
+        "last": 12,
+        "label": "Genesi 49:11–12",
+        "translation": "Parafrasi originale",
+        "text_length": null
+      },
+      {
+        "id": 5813,
+        "raw_book": "1TI",
+        "book": "1TI",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 5,
+        "first": 23,
+        "last": 23,
+        "label": "1 Timoteo 5:23",
+        "translation": "Parafrasi originale",
+        "text_length": null
+      },
+      {
+        "id": 5847,
+        "raw_book": "2KI",
+        "book": "2KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 20,
+        "first": 7,
+        "last": 7,
+        "label": "2 Re 20:7",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 93
+      },
+      {
+        "id": 5849,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 13,
+        "last": 13,
+        "label": "Cantico 2:13",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 116
+      },
+      {
+        "id": 5851,
+        "raw_book": "1SA",
+        "book": "1SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 25,
+        "first": 18,
+        "last": 18,
+        "label": "1 Samuele 25:18",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 101
+      },
+      {
+        "id": 5875,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 41,
+        "first": 5,
+        "last": 7,
+        "label": "Genesi 41:5–7,22–24",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 115
+      },
+      {
+        "id": 5877,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 5,
+        "first": 11,
+        "last": 11,
+        "label": "1 Re 5:11 (5:25 nella numerazione ebraica e CEI)",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 92
+      },
+      {
+        "id": 5879,
+        "raw_book": "1SA",
+        "book": "1SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 12,
+        "first": 17,
+        "last": 18,
+        "label": "1 Samuele 12:17–18",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 91
+      },
+      {
+        "id": 5881,
+        "raw_book": "LEV",
+        "book": "LEV",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 24,
+        "first": 5,
+        "last": 5,
+        "label": "Levitico 24:5",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 66
+      },
+      {
+        "id": 5902,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 39,
+        "first": 24,
+        "last": 26,
+        "label": "Esodo 39:24–26",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 92
+      },
+      {
+        "id": 5904,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 52,
+        "first": 22,
+        "last": 23,
+        "label": "Geremia 52:22–23",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 115
+      },
+      {
+        "id": 5906,
+        "raw_book": "2CH",
+        "book": "2CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 13,
+        "last": 13,
+        "label": "2 Cronache 4:13",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 95
+      },
+      {
+        "id": 5917,
+        "raw_book": "2KI",
+        "book": "2KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 25,
+        "first": 17,
+        "last": 17,
+        "label": "2 Re 25:17",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 121
+      },
+      {
+        "id": 5919,
+        "raw_book": "2CH",
+        "book": "2CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 3,
+        "first": 16,
+        "last": 16,
+        "label": "2 Cronache 3:16",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 99
+      },
+      {
+        "id": 5921,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 42,
+        "last": 42,
+        "label": "1 Re 7:42",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 108
+      },
+      {
+        "id": 5923,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 7,
+        "last": 7,
+        "label": "Cantico 6:7",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 85
+      },
+      {
+        "id": 5925,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 12,
+        "last": 12,
+        "label": "Cantico 7:12 (7:13 nel testo ebraico e CEI)",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 113
+      },
+      {
+        "id": 5952,
+        "raw_book": "ROM",
+        "book": "ROM",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 11,
+        "first": 17,
+        "last": 24,
+        "label": "Romani 11:17–24",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 98
+      },
+      {
+        "id": 5954,
+        "raw_book": "ZEC",
+        "book": "ZEC",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 3,
+        "last": 14,
+        "label": "Zaccaria 4:3,11–14",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 104
+      },
+      {
+        "id": 5956,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 128,
+        "first": 3,
+        "last": 3,
+        "label": "Salmo 128:3 (127:3 nella numerazione greco-latina)",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 68
+      },
+      {
+        "id": 5958,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 10,
+        "first": 34,
+        "last": 34,
+        "label": "Luca 10:34",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 90
+      },
+      {
+        "id": 5960,
+        "raw_book": "JAS",
+        "book": "JAS",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 5,
+        "first": 14,
+        "last": 14,
+        "label": "Giacomo 5:14",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 124
+      },
+      {
+        "id": 5962,
+        "raw_book": "MRK",
+        "book": "MRK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 6,
+        "first": 13,
+        "last": 13,
+        "label": "Marco 6:13",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 85
+      },
+      {
+        "id": 5964,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 17,
+        "first": 6,
+        "last": 6,
+        "label": "Isaia 17:6",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 109
+      },
+      {
+        "id": 5966,
+        "raw_book": "JOB",
+        "book": "JOB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 15,
+        "first": 33,
+        "last": 33,
+        "label": "Giobbe 15:33",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 122
+      },
+      {
+        "id": 5968,
+        "raw_book": "REV",
+        "book": "REV",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 11,
+        "first": 4,
+        "last": 4,
+        "label": "Apocalisse 11:4",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 98
+      },
+      {
+        "id": 5988,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 23,
+        "last": 33,
+        "label": "1 Re 6:23,31–33",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 109
+      },
+      {
+        "id": 5990,
+        "raw_book": "HOS",
+        "book": "HOS",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 14,
+        "first": 6,
+        "last": 7,
+        "label": "Osea 14:6–7 (14:7–8 in alcune edizioni)",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 118
+      },
+      {
+        "id": 5992,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 52,
+        "first": 8,
+        "last": 8,
+        "label": "Salmo 52:8 (52:10 nel testo ebraico; 51:10 nella numerazione greco-latina)",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 91
+      },
+      {
+        "id": 5994,
+        "raw_book": "JER",
+        "book": "JER",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 11,
+        "first": 16,
+        "last": 16,
+        "label": "Geremia 11:16",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 91
+      },
+      {
+        "id": 5996,
+        "raw_book": "MIC",
+        "book": "MIC",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 15,
+        "last": 15,
+        "label": "Michea 6:15",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 80
+      },
+      {
+        "id": 6014,
+        "raw_book": "JDG",
+        "book": "JDG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 13,
+        "last": 13,
+        "label": "Giudici 7:13",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 90
+      },
+      {
+        "id": 6016,
+        "raw_book": "2KI",
+        "book": "2KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 4,
+        "first": 42,
+        "last": 44,
+        "label": "2 Re 4:42–44",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 100
+      },
+      {
+        "id": 6018,
+        "raw_book": "REV",
+        "book": "REV",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 6,
+        "first": 6,
+        "last": 6,
+        "label": "Apocalisse 6:6",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 99
+      },
+      {
+        "id": 6020,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 5,
+        "first": 15,
+        "last": 15,
+        "label": "Numeri 5:15",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 99
+      },
+      {
+        "id": 6022,
+        "raw_book": "2KI",
+        "book": "2KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 1,
+        "last": 1,
+        "label": "2 Re 7:1",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 102
+      },
+      {
+        "id": 6024,
+        "raw_book": "1CH",
+        "book": "1CH",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 11,
+        "first": 13,
+        "last": 13,
+        "label": "1 Cronache 11:13",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 101
+      },
+      {
+        "id": 6224,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 6,
+        "first": 1,
+        "last": 2,
+        "label": "Luca 6:1–2",
+        "translation": "Parafrasi italiana; confronto testo greco",
+        "text_length": null
+      },
+      {
+        "id": 6276,
+        "raw_book": "2 Samuele",
+        "book": "2SA",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 23,
+        "first": 11,
+        "last": 12,
+        "label": "2 Samuele 23:11–12",
+        "translation": "Parafrasi originale",
+        "text_length": null
+      },
+      {
+        "id": 6306,
+        "raw_book": "1MA",
+        "book": "1MA",
+        "raw_testament": "OT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 34,
+        "last": 34,
+        "label": "1 Maccabei 6:34",
+        "translation": "Parafrasi redazionale, non citazione letterale",
+        "text_length": null
+      },
+      {
+        "id": 6373,
+        "raw_book": "EXO",
+        "book": "EXO",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 23,
+        "first": 11,
+        "last": 11,
+        "label": "Esodo 23:11",
+        "translation": "Parafrasi italiana originale",
+        "text_length": null
+      },
+      {
+        "id": 6375,
+        "raw_book": "DEU",
+        "book": "DEU",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 6,
+        "first": 11,
+        "last": 11,
+        "label": "Deuteronomio 6:11",
+        "translation": "Parafrasi italiana originale",
+        "text_length": null
+      },
+      {
+        "id": 6377,
+        "raw_book": "DEU",
+        "book": "DEU",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 28,
+        "first": 40,
+        "last": 40,
+        "label": "Deuteronomio 28:40",
+        "translation": "Parafrasi italiana originale",
+        "text_length": null
+      },
+      {
+        "id": 6379,
+        "raw_book": "HAB",
+        "book": "HAB",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 3,
+        "first": 17,
+        "last": 17,
+        "label": "Abacuc 3:17",
+        "translation": "Parafrasi italiana originale",
+        "text_length": null
+      },
+      {
+        "id": 6682,
+        "raw_book": "JAS",
+        "book": "JAS",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 1,
+        "first": 9,
+        "last": 11,
+        "label": "Giacomo 1:9–11",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 6700,
+        "raw_book": "ISA",
+        "book": "ISA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 40,
+        "first": 6,
+        "last": 8,
+        "label": "Isaia 40:6–8",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 6715,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 12,
+        "last": 12,
+        "label": "Cantico 2:12",
+        "translation": "Parafrasi redazionale originale",
+        "text_length": null
+      },
+      {
+        "id": 7161,
+        "raw_book": "Numeri",
+        "book": "NUM",
+        "raw_testament": "Antico Testamento",
+        "scope": "AT",
+        "chapter": 19,
+        "first": 6,
+        "last": 18,
+        "label": "Numeri 19:6,18",
+        "translation": "Sintesi parafrastica redazionale",
+        "text_length": null
+      },
+      {
+        "id": 7163,
+        "raw_book": "Ebrei",
+        "book": "HEB",
+        "raw_testament": "Nuovo Testamento",
+        "scope": "NT",
+        "chapter": 9,
+        "first": 19,
+        "last": 19,
+        "label": "Ebrei 9:19",
+        "translation": "Sintesi parafrastica redazionale",
+        "text_length": null
+      },
+      {
+        "id": 7231,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 12,
+        "last": 12,
+        "label": "Cantico 1:12",
+        "translation": "Sintesi del passo, confronto CEI 2008",
+        "text_length": null
+      },
+      {
+        "id": 7233,
+        "raw_book": "MRK",
+        "book": "MRK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 14,
+        "first": 3,
+        "last": 3,
+        "label": "Marco 14:3",
+        "translation": "Sintesi del passo, confronto CEI 2008",
+        "text_length": null
+      },
+      {
+        "id": 7235,
+        "raw_book": "JHN",
+        "book": "JHN",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 12,
+        "first": 3,
+        "last": 3,
+        "label": "Giovanni 12:3",
+        "translation": "Sintesi del passo, confronto CEI 2008",
+        "text_length": null
+      },
+      {
+        "id": 7689,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 37,
+        "first": 35,
+        "last": 35,
+        "label": "Salmo 37:35 (36:35 LXX)",
+        "translation": "Parafrasi editoriale italiana originale",
+        "text_length": 89
+      },
+      {
+        "id": 7700,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 5,
+        "first": 1,
+        "last": 1,
+        "label": "Cantico 5:1",
+        "translation": "Parafrasi editoriale originale",
+        "text_length": 61
+      },
+      {
+        "id": 7755,
+        "raw_book": "SIR",
+        "book": "SIR",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 24,
+        "first": 13,
+        "last": 13,
+        "label": "Siracide 24:13",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 110
+      },
+      {
+        "id": 7775,
+        "raw_book": "SIR",
+        "book": "SIR",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 50,
+        "first": 10,
+        "last": 10,
+        "label": "Siracide 50:10",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 91
+      },
+      {
+        "id": 7777,
+        "raw_book": "PSA",
+        "book": "PSA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 104,
+        "first": 17,
+        "last": 17,
+        "label": "Salmo 104:17",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 99
+      },
+      {
+        "id": 7812,
+        "raw_book": "SNG",
+        "book": "SNG",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 1,
+        "first": 14,
+        "last": 14,
+        "label": "Cantico dei Cantici 1:14",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 70
+      },
+      {
+        "id": 8056,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 13,
+        "first": 18,
+        "last": 18,
+        "label": "Genesi 13:18",
+        "translation": "Parafrasi originale",
+        "text_length": null
+      },
+      {
+        "id": 8069,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 18,
+        "first": 1,
+        "last": 1,
+        "label": "Genesi 18:1",
+        "translation": "Parafrasi originale",
+        "text_length": null
+      },
+      {
+        "id": 8140,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 13,
+        "first": 14,
+        "last": 14,
+        "label": "1 Re 13:14",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 127
+      },
+      {
+        "id": 8142,
+        "raw_book": "JOS",
+        "book": "JOS",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 24,
+        "first": 26,
+        "last": 26,
+        "label": "Giosuè 24:26",
+        "translation": "Parafrasi italiana originale redazionale",
+        "text_length": 123
+      },
+      {
+        "id": 8728,
+        "raw_book": "NUM",
+        "book": "NUM",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 33,
+        "first": 9,
+        "last": 10,
+        "label": "Numeri 33,9–10",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 122
+      },
+      {
+        "id": 8730,
+        "raw_book": "LUK",
+        "book": "LUK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 16,
+        "first": 19,
+        "last": 19,
+        "label": "Luca 16,19",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 65
+      },
+      {
+        "id": 8732,
+        "raw_book": "MRK",
+        "book": "MRK",
+        "raw_testament": "NT",
+        "scope": "NT",
+        "chapter": 15,
+        "first": 46,
+        "last": 46,
+        "label": "Marco 15,46",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 80
+      },
+      {
+        "id": 8734,
+        "raw_book": "GEN",
+        "book": "GEN",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 50,
+        "first": 10,
+        "last": 11,
+        "label": "Genesi 50,10–11",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 93
+      },
+      {
+        "id": 8736,
+        "raw_book": "1KI",
+        "book": "1KI",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 7,
+        "first": 48,
+        "last": 49,
+        "label": "1 Re 7,48–49",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 108
+      },
+      {
+        "id": 8738,
+        "raw_book": "1SA",
+        "book": "1SA",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 17,
+        "first": 1,
+        "last": 1,
+        "label": "1 Samuele 17,1",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 78
+      },
+      {
+        "id": 8740,
+        "raw_book": "JOS",
+        "book": "JOS",
+        "raw_testament": "AT",
+        "scope": "AT",
+        "chapter": 2,
+        "first": 6,
+        "last": 6,
+        "label": "Giosuè 2,6",
+        "translation": "Parafrasi italiana originale",
+        "text_length": 94
+      }
+    ],
+    "by_scope": {
+      "AT": {
+        "records": 305,
+        "books": 42,
+        "expanded_slots": 540,
+        "unique_coordinates": 530
+      },
+      "NT": {
+        "records": 55,
+        "books": 12,
+        "expanded_slots": 99,
+        "unique_coordinates": 98
+      },
+      "extra_canonical": {
+        "records": 3,
+        "books": 1,
+        "expanded_slots": 3,
+        "unique_coordinates": 3
+      },
+      "unmapped": {
+        "records": 0,
+        "books": 0,
+        "expanded_slots": 0,
+        "unique_coordinates": 0
+      }
+    },
+    "book_counts": [
+      {
+        "book": "GEN",
+        "scope": "AT",
+        "records": 28,
+        "coordinate_count": 47
+      },
+      {
+        "book": "EXO",
+        "scope": "AT",
+        "records": 21,
+        "coordinate_count": 54
+      },
+      {
+        "book": "LEV",
+        "scope": "AT",
+        "records": 7,
+        "coordinate_count": 56
+      },
+      {
+        "book": "NUM",
+        "scope": "AT",
+        "records": 14,
+        "coordinate_count": 31
+      },
+      {
+        "book": "DEU",
+        "scope": "AT",
+        "records": 7,
+        "coordinate_count": 7
+      },
+      {
+        "book": "JOS",
+        "scope": "AT",
+        "records": 3,
+        "coordinate_count": 3
+      },
+      {
+        "book": "JDG",
+        "scope": "AT",
+        "records": 11,
+        "coordinate_count": 14
+      },
+      {
+        "book": "RUT",
+        "scope": "AT",
+        "records": 2,
+        "coordinate_count": 2
+      },
+      {
+        "book": "1SA",
+        "scope": "AT",
+        "records": 7,
+        "coordinate_count": 25
+      },
+      {
+        "book": "2SA",
+        "scope": "AT",
+        "records": 6,
+        "coordinate_count": 8
+      },
+      {
+        "book": "1KI",
+        "scope": "AT",
+        "records": 18,
+        "coordinate_count": 39
+      },
+      {
+        "book": "2KI",
+        "scope": "AT",
+        "records": 7,
+        "coordinate_count": 10
+      },
+      {
+        "book": "1CH",
+        "scope": "AT",
+        "records": 7,
+        "coordinate_count": 8
+      },
+      {
+        "book": "2CH",
+        "scope": "AT",
+        "records": 9,
+        "coordinate_count": 10
+      },
+      {
+        "book": "EZR",
+        "scope": "AT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "NEH",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "TOB",
+        "scope": "AT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "JDT",
+        "scope": "AT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "EST",
+        "scope": "AT",
+        "records": 3,
+        "coordinate_count": 4
+      },
+      {
+        "book": "1MA",
+        "scope": "AT",
+        "records": 2,
+        "coordinate_count": 2
+      },
+      {
+        "book": "2MA",
+        "scope": "AT",
+        "records": 2,
+        "coordinate_count": 2
+      },
+      {
+        "book": "JOB",
+        "scope": "AT",
+        "records": 10,
+        "coordinate_count": 10
+      },
+      {
+        "book": "PSA",
+        "scope": "AT",
+        "records": 13,
+        "coordinate_count": 16
+      },
+      {
+        "book": "PRO",
+        "scope": "AT",
+        "records": 5,
+        "coordinate_count": 5
+      },
+      {
+        "book": "ECC",
+        "scope": "AT",
+        "records": 3,
+        "coordinate_count": 3
+      },
+      {
+        "book": "SNG",
+        "scope": "AT",
+        "records": 25,
+        "coordinate_count": 35
+      },
+      {
+        "book": "WIS",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "SIR",
+        "scope": "AT",
+        "records": 7,
+        "coordinate_count": 7
+      },
+      {
+        "book": "ISA",
+        "scope": "AT",
+        "records": 32,
+        "coordinate_count": 40
+      },
+      {
+        "book": "JER",
+        "scope": "AT",
+        "records": 12,
+        "coordinate_count": 14
+      },
+      {
+        "book": "LAM",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "BAR",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "EZK",
+        "scope": "AT",
+        "records": 14,
+        "coordinate_count": 23
+      },
+      {
+        "book": "DAN",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 6
+      },
+      {
+        "book": "HOS",
+        "scope": "AT",
+        "records": 7,
+        "coordinate_count": 8
+      },
+      {
+        "book": "JOL",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "AMO",
+        "scope": "AT",
+        "records": 4,
+        "coordinate_count": 4
+      },
+      {
+        "book": "OBA",
+        "scope": "AT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "JON",
+        "scope": "AT",
+        "records": 2,
+        "coordinate_count": 6
+      },
+      {
+        "book": "MIC",
+        "scope": "AT",
+        "records": 3,
+        "coordinate_count": 3
+      },
+      {
+        "book": "NAM",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "HAB",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "ZEP",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "HAG",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "ZEC",
+        "scope": "AT",
+        "records": 3,
+        "coordinate_count": 18
+      },
+      {
+        "book": "MAL",
+        "scope": "AT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "MAT",
+        "scope": "NT",
+        "records": 13,
+        "coordinate_count": 28
+      },
+      {
+        "book": "MRK",
+        "scope": "NT",
+        "records": 7,
+        "coordinate_count": 9
+      },
+      {
+        "book": "LUK",
+        "scope": "NT",
+        "records": 12,
+        "coordinate_count": 19
+      },
+      {
+        "book": "JHN",
+        "scope": "NT",
+        "records": 8,
+        "coordinate_count": 16
+      },
+      {
+        "book": "ACT",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "ROM",
+        "scope": "NT",
+        "records": 1,
+        "coordinate_count": 8
+      },
+      {
+        "book": "1CO",
+        "scope": "NT",
+        "records": 1,
+        "coordinate_count": 3
+      },
+      {
+        "book": "2CO",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "GAL",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "EPH",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "PHP",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "COL",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "1TH",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "2TH",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "1TI",
+        "scope": "NT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "2TI",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "TIT",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "PHM",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "HEB",
+        "scope": "NT",
+        "records": 2,
+        "coordinate_count": 2
+      },
+      {
+        "book": "JAS",
+        "scope": "NT",
+        "records": 2,
+        "coordinate_count": 4
+      },
+      {
+        "book": "1PE",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "2PE",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "1JN",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "2JN",
+        "scope": "NT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "3JN",
+        "scope": "NT",
+        "records": 1,
+        "coordinate_count": 1
+      },
+      {
+        "book": "JUD",
+        "scope": "NT",
+        "records": 0,
+        "coordinate_count": 0
+      },
+      {
+        "book": "REV",
+        "scope": "NT",
+        "records": 6,
+        "coordinate_count": 6
+      }
+    ],
+    "exact_interval_duplicate_candidates": [
+      [
+        "1KI:4:33:33",
+        [
+          271,
+          2146
+        ]
+      ],
+      [
+        "ISA:60:13:13",
+        [
+          857,
+          1563
+        ]
+      ],
+      [
+        "JDG:8:7:7",
+        [
+          2091,
+          2718
+        ]
+      ],
+      [
+        "JDG:8:16:16",
+        [
+          2092,
+          2719
+        ]
+      ]
+    ],
+    "overlapping_coordinate_candidates": [
+      [
+        "1KI:7:19",
+        [
+          242,
+          2123
+        ]
+      ],
+      [
+        "1KI:7:20",
+        [
+          242,
+          2123
+        ]
+      ],
+      [
+        "JDG:9:15",
+        [
+          270,
+          2720
+        ]
+      ],
+      [
+        "1KI:4:33",
+        [
+          271,
+          2146
+        ]
+      ],
+      [
+        "SNG:7:8",
+        [
+          320,
+          2432
+        ]
+      ],
+      [
+        "1KI:6:29",
+        [
+          351,
+          5988
+        ]
+      ],
+      [
+        "ISA:60:13",
+        [
+          857,
+          1563
+        ]
+      ],
+      [
+        "1KI:7:24",
+        [
+          1238,
+          2123
+        ]
+      ],
+      [
+        "JDG:8:7",
+        [
+          2091,
+          2718
+        ]
+      ],
+      [
+        "JDG:8:16",
+        [
+          2092,
+          2719
+        ]
+      ],
+      [
+        "JHN:19:5",
+        [
+          2167,
+          3251
+        ]
+      ]
+    ],
+    "total_slots": 642,
+    "unique_coordinates": 631,
+    "limits": "Provisional expansion of numeric endpoints as stored, not checked against CEI chapter length, verse numbering, alternate versions, omissions or actual presence of plant mention in every verse. No independent corpus count; exclude 2ES from CEI comparisons."
+  },
+  "lemmas": {
+    "languages": {
+      "he": 108,
+      "grc": 38,
+      "el": 6,
+      "hebrew": 2,
+      "ebraico": 7,
+      "heb": 4,
+      "greco antico": 1,
+      "ebraico biblico": 4,
+      "greco biblico": 1,
+      "hbo": 12,
+      "Ebraico biblico": 6
+    },
+    "strong_in_title": 132,
+    "translation_labels": {
+      "Giovanni Diodati, Bibbia riveduta 1821": 4,
+      "Bibbia Diodati, versione storica riveduta 1821": 4,
+      "Giovanni Diodati, edizione storica riveduta 1821": 3,
+      "Giovanni Diodati, Bibbia storica 1649": 45,
+      "Giovanni Diodati, testo storico 1649": 4,
+      "Giovanni Diodati, Bibbia 1649 — estratto da trascrizione digitale confrontata": 7,
+      "Giovanni Diodati, Bibbia 1649 (trascrizione digitale confrontata)": 4,
+      "Giovanni Diodati, Bibbia 1649 — breve estratto verificato su trascrizione digitale": 5,
+      "Giovanni Diodati, Bibbia 1649 — breve estratto da trascrizione digitale": 4,
+      "Bibbia CEI 2008 — breve estratto del testo deuterocanonico": 1,
+      "Bibbia CEI 2008, breve estratto da traduzione moderna": 1,
+      "Giovanni Diodati, Bibbia 1649 — estratto verificato su trascrizione digitale": 1,
+      "Giovanni Diodati, Bibbia 1649 — breve estratto verificato": 2,
+      "Giovanni Diodati, Bibbia 1649 (trascrizione digitale)": 1,
+      "Parafrasi redazionale, confronto testo greco e traduzioni storiche": 1,
+      "Parafrasi redazionale con confronto KJV e lessico BDB": 1,
+      "Parafrasi redazionale con confronto traduzioni storiche": 1,
+      "Sintesi redazionale, senza citazione letterale": 6,
+      "Parafrasi redazionale, nessun testo letterale": 2,
+      "Parafrasi redazionale, senza riproduzione letterale": 6,
+      "Parafrasi redazionale, non citazione letterale": 6,
+      "Parafrasi redazionale": 10,
+      "Parafrasi redazionale e commento filologico": 2,
+      "Parafrasi redazionale del greco": 1,
+      "Parafrasi redazionale del greco e commento": 1,
+      "Parafrasi redazionale del testo greco": 1,
+      "Parafrasi redazionale dal testo ebraico": 7,
+      "Parafrasi redazionale del testo ebraico": 6,
+      "Sintesi redazionale dal testo ebraico": 3,
+      "Sintesi redazionale": 2,
+      "Parafrasi redazionale dal testo greco": 2,
+      "Sintesi redazionale; confronto CEI 2008 e testo greco": 1,
+      "Sintesi redazionale testo ebraico": 1,
+      "Parafrasi italiana dell'ebraico con confronto Diodati 1649 e Settanta": 2,
+      "Parafrasi italiana filologica del testo ebraico": 1,
+      "Parafrasi italiana filologica": 1,
+      "Parafrasi originale del testo ebraico": 1,
+      "Parafrasi italiana del testo greco": 1,
+      "Parafrasi italiana originale del testo ebraico con confronto LXX e traduzioni storiche": 1,
+      "Parafrasi italiana del testo ebraico e confronto Settanta": 1,
+      "Parafrasi italiana originale": 73,
+      "Parafrasi italiana filologica originale": 1,
+      "Parafrasi italiana filologica con confronto ebraico e Settanta": 1,
+      "Parafrasi italiana": 1,
+      "Parafrasi redazionale originale": 28,
+      "Parafrasi redazionale originale sul testo greco": 1,
+      "Parafrasi editoriale italiana originale": 10,
+      "null": 2,
+      "Parafrasi italiana originale del testo masoretico": 1,
+      "Parafrasi italiana originale e confronto con Moldenke; non trascrizione integrale di traduzione protetta": 1,
+      "Parafrasi italiana e confronto CEI, NRSVCE, ESV": 1,
+      "Parafrasi redazionale italiana del testo greco della Settanta": 1,
+      "Parafrasi redazionale italiana, non riproduzione di versione moderna": 1,
+      "Parafrasi redazionale italiana": 3,
+      "Sintesi parafrastica redazionale": 7,
+      "Parafrasi italiana redazionale": 1,
+      "Parafrasi redazionale originale, confronto con ebraico H6196 e traduzioni storiche": 1,
+      "Parafrasi redazionale originale, confrontata col testo ebraico e traduzioni storiche": 1,
+      "Parafrasi originale dell'Atlante; non citazione letterale di traduzione moderna": 4,
+      "Parafrasi editoriale italiana originale, NON trascrizione letterale di una Bibbia": 5,
+      "Parafrasi editoriale italiana originale, non traduzione letterale": 4,
+      "Parafrasi redazionale del contenuto biblico": 8,
+      "Parafrasi editoriale del testo ebraico, senza riproduzione letterale": 1,
+      "Parafrasi editoriale del testo originale": 4,
+      "Giovanni Diodati, Bibbia storica (1649/1821)": 2,
+      "Parafrasi italiana editoriale originale": 2,
+      "Parafrasi italiana originale redazionale": 16,
+      "Parafrasi redazionale originale in italiano": 2,
+      "Parafrasi editoriale originale": 2,
+      "Parafrasi originale del testo biblico": 3,
+      "Parafrasi originale del versetto": 1,
+      "Parafrasi originale del passo": 1,
+      "Parafrasi redazionale del testo": 3,
+      "Parafrasi scientifica originale": 4,
+      "Parafrasi editoriale italiana originale, non trascrizione letterale di una traduzione biblica": 2,
+      "Parafrasi originale": 6,
+      "Parafrasi italiana; confronto testo greco": 1,
+      "Sintesi del passo, confronto CEI 2008": 3
+    },
+    "nonempty_verse_text": 229,
+    "limits": "Strong titles not complete Strong inventory, lexical forms not necessarily unique lemmas; stored text includes paraphrases and excerpts."
+  },
+  "products": {
+    "autonomous_type": false,
+    "candidate_lexical_screen": [
+      {
+        "id": 140,
+        "title": "Zayit (זַיִת) — Il nome ebraico dell'olivo",
+        "gloss": "Olivo / oliva secondo il contesto del testo biblico.",
+        "passage_ids": [
+          139,
+          191,
+          192,
+          193,
+          218,
+          223,
+          319,
+          6373,
+          6375,
+          6377,
+          6379,
+          5966,
+          378
+        ]
+      },
+      {
+        "id": 145,
+        "title": "Ámpelos (ἄμπελος) — Il nome greco della vite",
+        "gloss": "Vite; nel Vangelo di Giovanni, «vera vite».",
+        "passage_ids": [
+          144
+        ]
+      },
+      {
+        "id": 190,
+        "title": "Géfen — גֶּפֶן: la vite nell'ebraico biblico",
+        "gloss": "Vite; distinguere da kerem (vigna) e anavim (uve)",
+        "passage_ids": [
+          191,
+          197,
+          218,
+          223,
+          243,
+          6379,
+          5454,
+          5925,
+          5966,
+          5849,
+          381
+        ]
+      },
+      {
+        "id": 269,
+        "title": "’Erez — אֶרֶז: il cedro nell'ebraico biblico",
+        "gloss": "Cedro: nei riferimenti chiari al Libano, Cedrus libani; altri passi possono designare legni o conifere differenti.",
+        "passage_ids": [
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298
+        ]
+      },
+      {
+        "id": 434,
+        "title": "Sûph — סוּף: vegetazione acquatica e cesta di Mosè",
+        "gloss": "Vegetazione acquatica o canneto; in Esodo 2:3–5 indica le piante della riva, non identifica necessariamente solo il papiro.",
+        "passage_ids": [
+          436,
+          439
+        ]
+      },
+      {
+        "id": 528,
+        "title": "Hădas — הֲדַס: il nome ebraico del mirto",
+        "gloss": "Mirto, arbusto sempreverde aromatico; vocabolo H1918 di Neemia, Isaia e Zaccaria.",
+        "passage_ids": [
+          531,
+          532,
+          533,
+          319,
+          316
+        ]
+      },
+      {
+        "id": 602,
+        "title": "Schînos — σχῖνος: il lentisco nella storia di Susanna",
+        "gloss": "Lentisco, albero del mastice; identificazione lessicale tradizionale con Pistacia lentiscus L.",
+        "passage_ids": [
+          605
+        ]
+      },
+      {
+        "id": 603,
+        "title": "Ṣŏrî — צֳרִי: balsamo di Galaad, non un nome di specie",
+        "gloss": "Balsamo o sostanza resinosa, H6875; prodotto, non specie botanica dimostrata.",
+        "passage_ids": [
+          606,
+          607,
+          608,
+          474,
+          751,
+          752
+        ]
+      },
+      {
+        "id": 683,
+        "title": "Alóē — ἀλόη (G250): l'aloe di Giovanni 19:39",
+        "gloss": "aloe, sostanza aromatica; specie botanica non determinata",
+        "passage_ids": [
+          673
+        ]
+      },
+      {
+        "id": 709,
+        "title": "ʾĂhālîm / ʾăhālōt — אֲהָלִים / אֲהָלוֹת (H174)",
+        "gloss": "aloe aromatico, legno d'aloè; H174",
+        "passage_ids": [
+          714,
+          715,
+          716,
+          717
+        ]
+      },
+      {
+        "id": 765,
+        "title": "Ləḇônāh — לְבוֹנָה (H3828): incenso e olibano biblico",
+        "gloss": "incenso puro o olibano, resina aromatica H3828",
+        "passage_ids": [
+          768,
+          769,
+          770,
+          771,
+          772,
+          717
+        ]
+      },
+      {
+        "id": 766,
+        "title": "Líbanos — λίβανος (G3030): incenso dei Magi",
+        "gloss": "Olibano, incenso aromatico, resina profumata (G3030).",
+        "passage_ids": [
+          773
+        ]
+      },
+      {
+        "id": 979,
+        "title": "Zizánion — ζιζάνιον (G2215): la zizzania di Matteo 13",
+        "gloss": "Zizzania: malerba del grano, specie non identificabile con certezza; loglio tradizionale, Cephalaria alternativa controversa",
+        "passage_ids": [
+          978
+        ]
+      },
+      {
+        "id": 1114,
+        "title": "Qiddāh — קִדָּה (H6916): la cassia di Esodo ed Ezechiele",
+        "gloss": "Cassia, sostanza aromatica di commercio e unzione, H6916",
+        "passage_ids": [
+          1112,
+          1113
+        ]
+      },
+      {
+        "id": 1115,
+        "title": "Qəṣîʿōt — קְצִיעוֹת (H7102): la cassia del Salmo e le alternative",
+        "gloss": "Aroma delle vesti regali, spesso tradotto 'cassia' ma con identità discussa",
+        "passage_ids": [
+          715
+        ]
+      },
+      {
+        "id": 1145,
+        "title": "Qinnāmôn — קִנָּמוֹן (H7076): la cannella ebraica",
+        "gloss": "Cannella, corteccia aromatica (H7076); Esodo 30:23, Proverbi 7:17, Cantico 4:14.",
+        "passage_ids": [
+          1142,
+          716,
+          717
+        ]
+      },
+      {
+        "id": 1146,
+        "title": "Kinnámōmon — κιννάμωμον (G2792): la cannella greca",
+        "gloss": "Cannella in Apocalisse 18:13 e Siracide 24:15 greco; G2792 nel Nuovo Testamento.",
+        "passage_ids": [
+          1143,
+          1144
+        ]
+      },
+      {
+        "id": 1176,
+        "title": "Lōṭ — לֹט (H3910): ladano o mirra nella Genesi?",
+        "gloss": "Resina aromatica, spesso resa mirra ma interpretata come ladano; Genesi 37:25 e 43:11, Strong H3910.",
+        "passage_ids": [
+          606,
+          474
+        ]
+      },
+      {
+        "id": 1291,
+        "title": "Bedolaḥ — בְּדֹלַח (H916): bdellio, resina o pietra?",
+        "gloss": "Bdellio, resina preziosa o minerale: identificazione controversa; Genesi 2:12 e Numeri 11:7, Strong H916.",
+        "passage_ids": [
+          1289,
+          1290
+        ]
+      },
+      {
+        "id": 1332,
+        "title": "Mōr — מֹר (H4753): mirra ebraica e specie candidate",
+        "gloss": "Mirra come prodotto resinoso, H4753; fonte botanica controversa.",
+        "passage_ids": [
+          1142,
+          1328,
+          715,
+          716,
+          1329,
+          771,
+          717,
+          1330
+        ]
+      },
+      {
+        "id": 1333,
+        "title": "Smýrna — σμύρνα (G4666): la mirra nel greco del Nuovo Testamento",
+        "gloss": "Mirra, prodotto aromatico resinoso, G4666.",
+        "passage_ids": [
+          773,
+          673
+        ]
+      },
+      {
+        "id": 1350,
+        "title": "Smyrnízō — σμυρνίζω (G4669): vino aromatizzato con mirra",
+        "gloss": "Aromatizzare/mescolare con mirra, verbo G4669",
+        "passage_ids": [
+          1331
+        ]
+      },
+      {
+        "id": 1557,
+        "title": "Gōfer — גֹפֶר (H1613): il legno dell'arca di Noè",
+        "gloss": "Legno di interpretazione incerta impiegato per l'arca in Genesi6:14.",
+        "passage_ids": [
+          1561
+        ]
+      },
+      {
+        "id": 1586,
+        "title": "Qāneh — קָנֶה (H7070): canna aromatica e specie candidate",
+        "gloss": "Canna, stelo, giunco o unità di misura; nei contesti aromatici canna odorosa, specie incerta.",
+        "passage_ids": [
+          1142,
+          1587,
+          1588,
+          717,
+          2247,
+          1113
+        ]
+      },
+      {
+        "id": 1726,
+        "title": "ʿĒṣ šemen — עֵץ שֶׁמֶן: l'albero dell'olio nella Bibbia",
+        "gloss": "albero dell'olio",
+        "passage_ids": [
+          319,
+          531
+        ]
+      },
+      {
+        "id": 1758,
+        "title": "Ḥelbənāh — חֶלְבְּנָה (H2464): il galbano in Esodo 30:34",
+        "gloss": "galbano, gommaresina aromatica",
+        "passage_ids": [
+          768,
+          1144
+        ]
+      },
+      {
+        "id": 1794,
+        "title": "Karpas — כַּרְפַּס (H3768): cotone o lino fine in Ester 1:6",
+        "gloss": "cotone o lino fine; tessuto di pregio",
+        "passage_ids": [
+          1793
+        ]
+      },
+      {
+        "id": 2066,
+        "title": "Qeṣaḥ — קֶצַח (H7100): il cumino nero di Isaia 28",
+        "gloss": "Cumino nero, nigella; seme aromatico distinto dal vero cumino.",
+        "passage_ids": [
+          1488,
+          1489
+        ]
+      },
+      {
+        "id": 2395,
+        "title": "Livneh — לִבְנֶה: pioppo o storace nella Bibbia",
+        "gloss": "Albero detto 'bianco': pioppo o storace; Gen30:37 LXX storace, Os4:13 LXX pioppo; non equivale certamente a Populus alba.",
+        "passage_ids": [
+          473,
+          569
+        ]
+      },
+      {
+        "id": 2410,
+        "title": "Bəḵāʾîm — בְּכָאִים: alberi di Davide, pioppo o balsamifero",
+        "gloss": "Alberi del racconto di Davide, tradotti gelsi e proposti come pioppi o balsamiferi; identificazione incerta.",
+        "passage_ids": [
+          2413,
+          2414
+        ]
+      },
+      {
+        "id": 2448,
+        "title": "ʾAlmuggîm — אַלְמֻגִּים (H484): legno di Ofir, specie controversa",
+        "gloss": "Legno pregiato da Ofir, spesso traslitterato almug; specie botanica incerta.",
+        "passage_ids": [
+          2451
+        ]
+      },
+      {
+        "id": 2449,
+        "title": "ʾAlgummîm — אַלְגּוּמִּים (H418): legno di Libano e Ofir",
+        "gloss": "Legname pregiato in 2 Cronache; attribuzione al sandalo rosso o ad altre specie controversa.",
+        "passage_ids": [
+          2452,
+          2453
+        ]
+      },
+      {
+        "id": 2770,
+        "title": "πήγανον — Pḗganon, ruta (G4076)",
+        "gloss": "Ruta, erba aromatica delle Rutaceae. Non identifica una specie botanica esclusiva.",
+        "passage_ids": [
+          2769
+        ]
+      },
+      {
+        "id": 2826,
+        "title": "שְׂאֹר — śə’ōr, fermento del pane (H7603)",
+        "gloss": "Fermento o porzione di pasta fermentata usata per far lievitare il pane; non un nome di specie fungina.",
+        "passage_ids": [
+          2829,
+          2830
+        ]
+      },
+      {
+        "id": 2827,
+        "title": "חָמֵץ — ḥāmēṣ, alimento fermentato (H2557)",
+        "gloss": "Ciò che è lievitato o fermentato; in contesto alimentare pane lievitato.",
+        "passage_ids": [
+          2829,
+          2831,
+          2836
+        ]
+      },
+      {
+        "id": 2828,
+        "title": "ζύμη — zýmē, lievito nelle parabole (G2219)",
+        "gloss": "Lievito/fermento, letterale o figurato.",
+        "passage_ids": [
+          2832,
+          2833,
+          2834,
+          2835
+        ]
+      },
+      {
+        "id": 3655,
+        "title": "Šəḥēleṯ — שְׁחֵלֶת (H7827): l'onice dell'incenso sacro",
+        "gloss": "Ingrediente aromatico non identificato dell'incenso sacro di Esodo 30:34; possibile opercolo di mollusco, resina o altro materiale odoroso.",
+        "passage_ids": [
+          768
+        ]
+      },
+      {
+        "id": 3918,
+        "title": "Thýïnos — θύϊνος (G2367): legno profumato dell'Apocalisse",
+        "gloss": "Relativo a un legno odoroso e pregiato, tradizionalmente detto legno di tuia/citro, NON l'agrume Citrus medica.",
+        "passage_ids": [
+          3919
+        ]
+      },
+      {
+        "id": 4160,
+        "title": "Géfen nokhriyyāh — גֶּפֶן נָכְרִיָּה: la vite estranea di Geremia",
+        "gloss": "vite estranea, altro vitigno (metafora)",
+        "passage_ids": [
+          4162
+        ]
+      },
+      {
+        "id": 4345,
+        "title": "Bərôtîm — בְּרוֹתִים (H1266): il legno del Cantico 1:17",
+        "gloss": "Legname della struttura lignea nel Cantico 1:17, tradotto cipresso, abete o altra conifera, non taxon certo.",
+        "passage_ids": [
+          294
+        ]
+      },
+      {
+        "id": 4373,
+        "title": "Shiṭṭāh — שִׁטָּה (H7848): legno di shittim e acacie",
+        "gloss": "Acacia/albero o legname da costruzione in Esodo25 e Isaia41:19; non specie botanica univoca.",
+        "passage_ids": [
+          4374,
+          4403,
+          531
+        ]
+      },
+      {
+        "id": 4595,
+        "title": "Aspálathos — ἀσπάλαθος: il profumo del Siracide 24:15",
+        "gloss": "Materiale aromatico nel Siracide 24:15, specie non identificata.",
+        "passage_ids": [
+          1144
+        ]
+      },
+      {
+        "id": 4725,
+        "title": "Ἄνηθον (ánēthon, G432) — Aneto di Matteo 23:23",
+        "gloss": "Aneto, pianta aromatica usata come condimento e soggetta alla decima nel contesto di Matteo 23:23; non Pimpinella anisum in senso botanico moderno.",
+        "passage_ids": [
+          1490
+        ]
+      },
+      {
+        "id": 4912,
+        "title": "Nĕkōʾt — נְכֹאת (H5219): aromi e possibile adragante di Genesi",
+        "gloss": "Prodotto aromatico o gommoso di pregio; possibile gomma adragante in Genesi 37:25 e 43:11, identificazione controversa.",
+        "passage_ids": [
+          606,
+          474
+        ]
+      },
+      {
+        "id": 5471,
+        "title": "Ḥōmeṣ — חֹמֶץ (H2558): aceto e vino inacidito biblico",
+        "gloss": "Aceto, liquido acidulo o vino inacidito; condimento e immagine poetica.",
+        "passage_ids": [
+          5470
+        ]
+      },
+      {
+        "id": 5750,
+        "title": "Ḥiṭṭāh — חִטָּה (H2406): il frumento biblico",
+        "gloss": "Frumento",
+        "passage_ids": [
+          218
+        ]
+      },
+      {
+        "id": 6393,
+        "title": "Kérem — כֶּרֶם (H3754): la vigna",
+        "gloss": "Vigna, vigneto; in alcuni contesti terreno coltivato.",
+        "passage_ids": [
+          6373,
+          6375,
+          5925,
+          194
+        ]
+      },
+      {
+        "id": 6395,
+        "title": "ʿĒnāb — עֵנָב (H6025): l'uva",
+        "gloss": "Uva, acini; al plurale grappoli o uve secondo contesto.",
+        "passage_ids": [
+          5809,
+          5811,
+          195
+        ]
+      },
+      {
+        "id": 6397,
+        "title": "Staphylḗ — σταφυλή (G4718): l'uva e il grappolo",
+        "gloss": "Uva, grappolo d'uva.",
+        "passage_ids": [
+          6306
+        ]
+      },
+      {
+        "id": 6420,
+        "title": "Dĕvēlāh — דְּבֵלָה (H1690): la massa di fichi pressati",
+        "gloss": "Massa o focaccia di fichi pressati",
+        "passage_ids": [
+          154,
+          5847,
+          5851
+        ]
+      },
+      {
+        "id": 6445,
+        "title": "ʾĂšîšāh — אֲשִׁישָׁה (H809): la focaccia di uva passa",
+        "gloss": "Focaccia di uva passa pressata, secondo BDB.",
+        "passage_ids": [
+          2431
+        ]
+      },
+      {
+        "id": 6453,
+        "title": "Élaion — ἔλαιον (G1637): l'olio nel Nuovo Testamento",
+        "gloss": "Olio, normalmente olio d'oliva nel contesto neotestamentario.",
+        "passage_ids": [
+          5958,
+          5960,
+          5962
+        ]
+      },
+      {
+        "id": 6455,
+        "title": "Oînos — οἶνος (G3631): il vino nel Nuovo Testamento",
+        "gloss": "Vino; bevanda distinta dalla vite, dall'uva e dal vigneto.",
+        "passage_ids": [
+          5958,
+          5813
+        ]
+      },
+      {
+        "id": 6990,
+        "title": "Ámōmon — ἄμωμον (G6007 / 299a): amòmo",
+        "gloss": "amòmo, spezia aromatica; candidato cardamomo nero",
+        "passage_ids": [
+          1143
+        ]
+      },
+      {
+        "id": 7227,
+        "title": "Nērd — נֵרְדְּ (H5373): il nardo nel Cantico",
+        "gloss": "Nardo, prodotto aromatico.",
+        "passage_ids": [
+          7231,
+          244,
+          717
+        ]
+      },
+      {
+        "id": 7229,
+        "title": "Nárdos — νάρδος (G3487): il profumo di nardo",
+        "gloss": "Nardo, profumo o unguento prezioso.",
+        "passage_ids": [
+          7233,
+          7235
+        ]
+      },
+      {
+        "id": 7295,
+        "title": "Nāṭāf — נָטָף (H5198): stacte e resine aromatiche",
+        "gloss": "Goccia; in Esodo 30:34 sostanza aromatica detta stacte, fonte botanica incerta.",
+        "passage_ids": [
+          768
+        ]
+      },
+      {
+        "id": 7698,
+        "title": "Bōśem — בֹּשֶׂם (H1314): aromi, spezie e balsamo",
+        "gloss": "Aroma, spezia, profumo o balsamo, secondo il contesto.",
+        "passage_ids": [
+          7700
+        ]
+      },
+      {
+        "id": 7810,
+        "title": "Kōfer — כֹּפֶר (H3724): l’henné del Cantico",
+        "gloss": "Henné, arbusto profumato del Cantico; senso botanico distinto dagli omonimi.",
+        "passage_ids": [
+          7812,
+          244
+        ]
+      },
+      {
+        "id": 8712,
+        "title": "Býssos — βύσσος (G1040), il lino fine nella parabola del ricco",
+        "gloss": "Lino fine, tessuto pregiato.",
+        "passage_ids": [
+          8730
+        ]
+      },
+      {
+        "id": 8714,
+        "title": "Sindṓn — σινδών (G4616), il telo della sepoltura",
+        "gloss": "Telo, lenzuolo di lino.",
+        "passage_ids": [
+          8732
+        ]
+      },
+      {
+        "id": 8716,
+        "title": "Othónion — ὀθόνιον (G3608), i teli nel Vangelo di Giovanni",
+        "gloss": "Pezza di lino, tela per avvolgere.",
+        "passage_ids": [
+          673
+        ]
+      },
+      {
+        "id": 8724,
+        "title": "Pištê — פִשְׁתֵּי (H6593), il lino in steli",
+        "gloss": "Lino, in Giosuè 2,6 in steli.",
+        "passage_ids": [
+          8740
+        ]
+      },
+      {
+        "id": 8726,
+        "title": "Pištāh — פִּשְׁתָּה (H6594), il lino coltivato",
+        "gloss": "Lino, pianta da fibra.",
+        "passage_ids": [
+          1838
+        ]
+      }
+    ],
+    "t7a_screen": [
+      {
+        "name": "Farina",
+        "term_candidates": [],
+        "quote_title_candidates": [
+          5881,
+          6020
+        ],
+        "plant_title_candidates": []
+      },
+      {
+        "name": "Focacce",
+        "term_candidates": [
+          6420,
+          6445
+        ],
+        "quote_title_candidates": [
+          6014
+        ],
+        "plant_title_candidates": []
+      },
+      {
+        "name": "Frumento",
+        "term_candidates": [
+          5750
+        ],
+        "quote_title_candidates": [
+          5877,
+          5879,
+          6018
+        ],
+        "plant_title_candidates": [
+          3953
+        ]
+      },
+      {
+        "name": "Grano",
+        "term_candidates": [
+          979
+        ],
+        "quote_title_candidates": [
+          978,
+          2089,
+          5751
+        ],
+        "plant_title_candidates": [
+          3953,
+          5747
+        ]
+      },
+      {
+        "name": "Pane",
+        "term_candidates": [
+          2826,
+          2827
+        ],
+        "quote_title_candidates": [
+          770,
+          1001,
+          1837,
+          2214,
+          2831,
+          5470,
+          5881,
+          6016
+        ],
+        "plant_title_candidates": [
+          1834,
+          2814
+        ]
+      },
+      {
+        "name": "Vigna",
+        "term_candidates": [
+          190,
+          6393,
+          6455
+        ],
+        "quote_title_candidates": [
+          194,
+          4161,
+          5925,
+          6373,
+          6375,
+          7812
+        ],
+        "plant_title_candidates": []
+      },
+      {
+        "name": "Vite",
+        "term_candidates": [
+          145,
+          190,
+          4160,
+          6455
+        ],
+        "quote_title_candidates": [
+          144,
+          191,
+          197,
+          223,
+          243,
+          879,
+          4162,
+          4163,
+          5809,
+          5811,
+          6379
+        ],
+        "plant_title_candidates": [
+          143,
+          3523,
+          4144
+        ]
+      },
+      {
+        "name": "Uva",
+        "term_candidates": [
+          190,
+          6395,
+          6397,
+          6445,
+          6455
+        ],
+        "quote_title_candidates": [
+          195,
+          2715,
+          4161,
+          6306
+        ],
+        "plant_title_candidates": []
+      },
+      {
+        "name": "Tralcio",
+        "term_candidates": [],
+        "quote_title_candidates": [],
+        "plant_title_candidates": [
+          143
+        ]
+      },
+      {
+        "name": "Mosto",
+        "term_candidates": [],
+        "quote_title_candidates": [
+          221
+        ],
+        "plant_title_candidates": []
+      },
+      {
+        "name": "Vino",
+        "term_candidates": [
+          1350,
+          5471,
+          6455
+        ],
+        "quote_title_candidates": [
+          221,
+          1331,
+          2236,
+          5813,
+          5958
+        ],
+        "plant_title_candidates": [
+          2814
+        ]
+      },
+      {
+        "name": "Bevande inebrianti",
+        "term_candidates": [],
+        "quote_title_candidates": [],
+        "plant_title_candidates": []
+      },
+      {
+        "name": "Olio",
+        "term_candidates": [
+          1726,
+          6453
+        ],
+        "quote_title_candidates": [
+          193,
+          1112,
+          1142,
+          1328,
+          5958,
+          5962,
+          5996
+        ],
+        "plant_title_candidates": [
+          129,
+          1723
+        ]
+      },
+      {
+        "name": "Ulivo",
+        "term_candidates": [
+          140
+        ],
+        "quote_title_candidates": [
+          139,
+          191,
+          192,
+          223,
+          378,
+          5952,
+          5954,
+          5956,
+          5966,
+          5968,
+          5990,
+          5992,
+          5994,
+          6379,
+          7775
+        ],
+        "plant_title_candidates": [
+          129
+        ]
+      }
+    ],
+    "limits": "Title/gloss screening is not exhaustive semantic inventory of product mentions in bodies, sources or verses. False positives possible, absences are only lack of matched title/gloss; no inferred occurrence or taxon. P03 verify candidate contexts and product coverage."
+  },
+  "rel_checks": {
+    "invalid_nonnull_endpoints": [],
+    "identification_statuses": {
+      "consolidata": 114,
+      "probabile": 97,
+      "controversa": 514
+    },
+    "null_term": [
+      5,
+      11,
+      12,
+      52,
+      60,
+      61,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      81,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      150,
+      155,
+      156,
+      163,
+      164,
+      166,
+      167,
+      169,
+      171,
+      172,
+      173,
+      174,
+      175,
+      190,
+      201,
+      245,
+      246,
+      247,
+      250,
+      251,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      263,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      293,
+      302,
+      303,
+      313,
+      350,
+      351,
+      352,
+      353,
+      447,
+      528,
+      529,
+      530,
+      540,
+      541,
+      542,
+      543,
+      544,
+      545,
+      546,
+      547,
+      548,
+      549,
+      550,
+      551,
+      552,
+      553,
+      554,
+      555,
+      556,
+      557,
+      558,
+      559,
+      560,
+      561,
+      562,
+      563,
+      564,
+      565,
+      566,
+      567,
+      568,
+      569,
+      570,
+      571,
+      572,
+      573,
+      574,
+      575,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      584,
+      585,
+      586,
+      587,
+      588,
+      592,
+      593,
+      674,
+      704,
+      705,
+      707,
+      708
+    ],
+    "missing_passage_term_link_candidates": [
+      [
+        25,
+        222,
+        190
+      ],
+      [
+        26,
+        222,
+        155
+      ],
+      [
+        63,
+        null,
+        350
+      ],
+      [
+        403,
+        475,
+        3192
+      ],
+      [
+        404,
+        476,
+        3192
+      ],
+      [
+        475,
+        4319,
+        4318
+      ],
+      [
+        598,
+        4121,
+        5455
+      ],
+      [
+        599,
+        2214,
+        5455
+      ]
+    ],
+    "source_relation_types": {
+      "pdb_plant": 3936,
+      "pdb_quote": 1020,
+      "pdb_term": 441,
+      "pdb_medicine": 1650,
+      "pdb_source": 24
+    },
+    "source_status": {
+      "publish": 7070,
+      "null": 1
+    },
+    "object_status": {
+      "publish": 7061,
+      "null": 4,
+      "draft": 6
+    },
+    "orphan_or_mismatch_candidates": [
+      [
+        1056,
+        135,
+        "pdb_plant",
+        1924,
+        "publish",
+        null,
+        null
+      ],
+      [
+        1057,
+        136,
+        "pdb_plant",
+        1924,
+        "publish",
+        null,
+        null
+      ],
+      [
+        1058,
+        1554,
+        "pdb_plant",
+        1924,
+        "publish",
+        null,
+        null
+      ],
+      [
+        1059,
+        1928,
+        "pdb_plant",
+        1924,
+        null,
+        null,
+        null
+      ]
+    ],
+    "coverage": {
+      "quotes_with_terms": 320,
+      "terms_with_quotes": 188,
+      "quotes_with_identifications": 334,
+      "plants_with_identifications": 222,
+      "terms_with_identifications": 162
+    },
+    "sourceCoverage": {
+      "pdb_quote": {
+        "total": 363,
+        "covered": 362,
+        "without": [
+          8740
+        ]
+      },
+      "pdb_term": {
+        "total": 189,
+        "covered": 174,
+        "without": [
+          6393,
+          6397,
+          7202,
+          7227,
+          7229,
+          8138,
+          8710,
+          8712,
+          8714,
+          8716,
+          8718,
+          8720,
+          8722,
+          8724,
+          8726
+        ]
+      },
+      "pdb_plant": {
+        "total": 261,
+        "covered": 261,
+        "without": []
+      }
+    },
+    "duplicates": {
+      "passage_terms": 0,
+      "identifications_same_tuple_candidates": 0
+    }
+  },
+  "technical_limits": [
+    "Initial relation extraction truncated by GROUP_CONCAT 1024, corrected with groups of ten and full counts matched; no truncation on final extraction.",
+    "Independent all-schema/duplicate-meta SELECT failed due to UNION collation mismatch; no additional WPVibe reset. MAX projections not proof of meta uniqueness. All-state SQL core CPTs and native totals agree; relation counts reconciled per bucket but no independent count query succeeded.",
+    "No transaction-wide snapshot; SELECTs are sequential same-session reads. Full narrative content, relation notes, locator strings and claim summaries not copied. No fresh backup check required for read-only; all previous reserves preserved."
+  ],
+  "next": "A5-P03 after review of structured inventory and product screening; targeted semantic verification required, no claim of full corpus occurrence counts. A3/A4 closed, A6–A8 not started, no WP writes, no reset, BIB-R05 and Isaiah 11:1 retained."
+}
