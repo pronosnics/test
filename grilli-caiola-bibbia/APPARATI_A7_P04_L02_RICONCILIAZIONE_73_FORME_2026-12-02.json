@@ -1,0 +1,1314 @@
+{
+  "phase": "A7-P04-L02",
+  "date": "2026-12-02",
+  "status": "reconciled_pending_formal_approval",
+  "register_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
+  "method": "73 form rows compared against published L02 term inventory; normalize Unicode diacritics and Greek final sigma for comparison only; alternative forms split by slash; historical assessment retained. No negative corpus assertion; no automatic publication.",
+  "counts": {
+    "forms": 73,
+    "published_forms": 41,
+    "published_unique_records": 39,
+    "contextual_not_published": 4,
+    "reserve_not_published": 28,
+    "unmatched_supported": 0,
+    "additional_terms": [
+      10310,
+      10533
+    ]
+  },
+  "rows": [
+    {
+      "row": "T12-001",
+      "column": "greek_column",
+      "form": "xyla asepta",
+      "review_id": "T12-F001",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "ξύλα ἄσηπτα",
+      "locator": "Es 25:5; 30:1",
+      "evidence_url": "https://mxc.biblindex.org/en/bible/septuaginta/ex-25%3A5",
+      "assessment": "Locuzione legno non soggetto a marciume, non nome di Abies; confronto shittim #4373, non nuovo lemma specifico.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10441
+      ],
+      "term_titles": [
+        "Xýla ásēpta — ξύλα ἄσηπτα: locuzione del legname resistente alla decomposizione"
+      ]
+    },
+    {
+      "row": "T12-002",
+      "column": "greek_column",
+      "form": "akakìa",
+      "review_id": "T12-F002",
+      "category": "contextual_or_nonbotanical_attestation",
+      "normalized_candidate": "ἀκακία",
+      "locator": "Gb 4:6; Sal 7:9 LXX",
+      "evidence_url": "https://thekoinebible.com/text/lexicon/rahlfs/ακακια.html",
+      "assessment": "Indice Rahlfs restituisce innocenza/integrità; omonimia con nome botanico classico da distinguere; nessuna prova acacia nel passo.",
+      "publication": "not_authorized",
+      "reconciliation_status": "contextual_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-003",
+      "column": "greek_column",
+      "form": "krómmuon",
+      "review_id": "T12-F003",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "κρόμμυον",
+      "locator": "Nm 11:5",
+      "evidence_url": "https://www.septuagint.bible/-/arithmoi-kephalaio--3",
+      "assessment": "κρόμμυα plurale; cipolla; candidato autonomo greco LXX, confronto #630 e #626.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10324
+      ],
+      "term_titles": [
+        "Krómmyon — κρόμμυον: la cipolla nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-004",
+      "column": "greek_column",
+      "form": "skorodon",
+      "review_id": "T12-F004",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "σκόροδον / σκόρδον",
+      "locator": "Nm 11:5",
+      "evidence_url": "https://www.biblindex.org/en/bible/septuaginta/nm-11",
+      "assessment": "σκόρδα effettivamente letto, variante grafica della denominazione; verificare lemma lessicale, non equiparare grafia esatta.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10325
+      ],
+      "term_titles": [
+        "Skórdon — σκόρδον: l’aglio nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-005",
+      "column": "greek_column",
+      "form": "karyon",
+      "review_id": "T12-F005",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "κάρυον",
+      "locator": "Gen 43:11; Nm 17:23 (numerazione indice)",
+      "evidence_url": "https://thekoinebible.com/text/lexicon/rahlfs/καρυον.html",
+      "assessment": "Indice morfologico mostra κάρυα; non specifico del mandorlo. Ct 6:11 non confermato con questa forma in Swete. Riserva frutto e tradizione.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10429
+      ],
+      "term_titles": [
+        "Káryon — κάρυον: i frutti a guscio nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-006",
+      "column": "hebrew_column",
+      "form": "sabtu",
+      "review_id": "T12-F006",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "sabtu",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Forma in colonna ebraica, possibile altra lingua semitica; nessuna attestazione biblica verificata; non normalizzare come ebraico.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-007",
+      "column": "greek_column",
+      "form": "apsinthos",
+      "review_id": "T12-F007",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "ἄψινθος",
+      "locator": "Ap 8:11",
+      "evidence_url": "https://www.openbible.com/text/revelation/8-11.htm",
+      "assessment": "Nome stella e sostanza amara; confronto #1365 e #4832; nessuna specie certa.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10326
+      ],
+      "term_titles": [
+        "Ápsinthos — ἄψινθος (G894): l’assenzio nell’Apocalisse"
+      ]
+    },
+    {
+      "row": "T12-009",
+      "column": "greek_column",
+      "form": "àlimon",
+      "review_id": "T12-F008",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "ἅλιμον / ἅλιμα",
+      "locator": "Gb 30:4",
+      "evidence_url": "https://www.biblindex.org/en/bible/septuaginta/jb-30",
+      "assessment": "Forma plurale neutra ἅλιμα; erba salata, non certezza Atriplex halimus; candidato confronto #1602.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10359
+      ],
+      "term_titles": [
+        "Hálimon — ἅλιμον: l'erba salata nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-012",
+      "column": "greek_column",
+      "form": "kapparis",
+      "review_id": "T12-F009",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "κάππαρις",
+      "locator": "Qo 12:5",
+      "evidence_url": "https://www.septuagint.bible/-/ekklesiastes-kephalaio-12",
+      "assessment": "Cappero in traduzione greca; distinto da incertezza ebraico #894; #478.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10341
+      ],
+      "term_titles": [
+        "Kápparis — κάππαρις: il cappero nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-013",
+      "column": "greek_column",
+      "form": "kedros",
+      "review_id": "T12-F010",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "κέδρος",
+      "locator": "Ez 27:5",
+      "evidence_url": "https://biblehub.com/sepd/ezekiel/27.htm",
+      "assessment": "Nel testimone Swete resa di legno del Senir; non trasferire tutte le occorrenze a Cedrus libani; cfr. indice Rahlfs e #269.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10411
+      ],
+      "term_titles": [
+        "Kédros — κέδρος: cedro e conifere nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-015",
+      "column": "hebrew_column",
+      "form": "haruvim",
+      "review_id": "T12-F011",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "ḥaruvim",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Probabile forma postbiblica/moderna plurale del carrubo; fonte lessicale specifica non verificata; non dichiarare assenza dal corpus.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-015",
+      "column": "hebrew_column",
+      "form": "kharuv",
+      "review_id": "T12-F012",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "ḥaruv",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Probabile nome moderno/postbiblico, distinto dal greco #1002; verifica cronologica residua.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-016",
+      "column": "greek_column",
+      "form": "erébintos",
+      "review_id": "T12-F013",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "ἐρέβινθος",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome classico del cece, non prova del referente ebraico ḥāmîṣ; pagina indice non accessibile, nessuna attestazione biblica confermata.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-017",
+      "column": "greek_column",
+      "form": "séris",
+      "review_id": "T12-F014",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "σέρις",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome classico comparativo di cicoria/insalata; non dimostra l'identità di mərōrîm; indice non accessibile.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-018",
+      "column": "greek_column",
+      "form": "kasìa",
+      "review_id": "T12-F015",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "κασία",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Possibile denominazione greca di cassia in altra tradizione; in Es 30:24 Swete ha ἴρεως, non κασία; occorrenza da verificare.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-018",
+      "column": "greek_column",
+      "form": "trochìa",
+      "review_id": "T12-F016",
+      "category": "contextual_or_nonbotanical_attestation",
+      "normalized_candidate": "τροχιά",
+      "locator": "Pr 2:15; 4:26; Eb 12:13",
+      "evidence_url": "https://thekoinebible.com/text/lexicon/rahlfs/τροχια.html",
+      "assessment": "Indice mostra traccia/percorso; non prova cassia, possibile altra forma commerciale/classica da verificare.",
+      "publication": "not_authorized",
+      "reconciliation_status": "contextual_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-020",
+      "column": "greek_column",
+      "form": "làdanon",
+      "review_id": "T12-F017",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "λάδανον",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Resina del cisto, non prova della resa di lōṭ nella LXX; pagina indice non accessibile.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-021",
+      "column": "greek_column",
+      "form": "kolokuntís",
+      "review_id": "T12-F018",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "κολοκυνθίς",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Non confondere con κολοκύνθη di Giona; occorrenza specifica in 4 Re 4:39 da collazionare; Swete ricerca della stringa non conclusiva.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-022",
+      "column": "greek_column",
+      "form": "kitróphiton",
+      "review_id": "T12-F019",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "κιτρόφυτον",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Denominazione comparativa agronomica del cedro; grafia e attestazione biblica non confermate.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-024",
+      "column": "greek_column",
+      "form": "opobalsamum",
+      "review_id": "T12-F020",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "ὀποβάλσαμον",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome prodotto aromatico greco-latino; non prova della specie Commiphora, attestazione biblica non verificata.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-024",
+      "column": "greek_column",
+      "form": "thymiama",
+      "review_id": "T12-F021",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "θυμίαμα",
+      "locator": "Es 30:35,37",
+      "evidence_url": "https://biblehub.com/sepd/exodus/30.htm",
+      "assessment": "Incenso/miscela aromatica, non specifica Commiphora; candidato scheda prodotto con #768.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10430
+      ],
+      "term_titles": [
+        "Thymíama — θυμίαμα: incenso e preparati aromatici"
+      ]
+    },
+    {
+      "row": "T12-025",
+      "column": "greek_column",
+      "form": "krokos",
+      "review_id": "T12-F022",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "κρόκος",
+      "locator": "Ct 4:14",
+      "evidence_url": "https://www.septuagint.bible/-/aisma-aismaton-kephalaio-4",
+      "assessment": "Zafferano nella tradizione greca; confronto #910 e #717, non sciogliere tutte le alternative ebraiche.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10342
+      ],
+      "term_titles": [
+        "Krókos — κρόκος: lo zafferano nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-029",
+      "column": "greek_column",
+      "form": "papyros",
+      "review_id": "T12-F023",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "πάπυρος",
+      "locator": "Gb 8:11",
+      "evidence_url": "https://www.biblindex.org/en/bible/septuaginta/jb-8",
+      "assessment": "Papiro nella resa greca, distinto da gōmeʾ e ʾāḥû; candidato autonomo.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10360
+      ],
+      "term_titles": [
+        "Pápyros — πάπυρος: il papiro nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-030",
+      "column": "greek_column",
+      "form": "ébenos",
+      "review_id": "T12-F024",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "ἔβενος",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome greco classico per ebano; verificare Ez 27:15 nelle versioni greche; non attestato in fonte consultata specifica.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-031",
+      "column": "greek_column",
+      "form": "syké",
+      "review_id": "T12-F025",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "συκῆ",
+      "locator": "1Mac 14:12; Mt 21:19",
+      "evidence_url": "https://www.septuagint.bible/-/makkabaion-a-kephalaio-14",
+      "assessment": "G4808; συκῆν nel passo; albero distinto da σῦκον #10040. Priorità.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10308
+      ],
+      "term_titles": [
+        "Sykê — συκῆ (G4808): l'albero di fico nel greco biblico"
+      ]
+    },
+    {
+      "row": "T12-033",
+      "column": "greek_column",
+      "form": "karpasos",
+      "review_id": "T12-F026",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "κάρπασος",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome comparativo tessile, non automaticamente corrispondente a karpas in Est 1:6; indice non accessibile.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-037",
+      "column": "greek_column",
+      "form": "karía persiché",
+      "review_id": "T12-F027",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "καρύα / καρία περσική",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Locuzione classica riferita al noce; grafia e attestazione biblica non confermate; non equiparare a ʾegōz.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-038",
+      "column": "greek_column",
+      "form": "dàfne",
+      "review_id": "T12-F028",
+      "category": "contextual_or_nonbotanical_attestation",
+      "normalized_candidate": "δάφνη",
+      "locator": "2Mac 4:33",
+      "evidence_url": "https://thekoinebible.com/text/lexicon/rahlfs/δαφνη.html",
+      "assessment": "Attestazione Δάφνης toponimo, non pianta. Nessun nuovo fitonimo.",
+      "publication": "not_authorized",
+      "reconciliation_status": "contextual_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-040",
+      "column": "greek_column",
+      "form": "phakos",
+      "review_id": "T12-F029",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "φακός",
+      "locator": "Gen 25:34",
+      "evidence_url": "https://biblehub.com/sepd/genesis/25.htm",
+      "assessment": "φακοῦ genitivo, lenticchia. Candidato autonomo; altri sensi (recipiente) da distinguere.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10343
+      ],
+      "term_titles": [
+        "Phakós — φακός: la lenticchia nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-041",
+      "column": "hebrew_column",
+      "form": "bod",
+      "review_id": "T12-F030",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "בָּד",
+      "locator": "H906; Es 28:42; Lv 16:4",
+      "evidence_url": "https://biblehub.com/hebrew/906.htm",
+      "assessment": "Lino/tessuto, non omonimo H905; verificare coordinate prima di collegare.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10464
+      ],
+      "term_titles": [
+        "Baḏ — בַּד (H906): il lino delle vesti sacerdotali"
+      ]
+    },
+    {
+      "row": "T12-041",
+      "column": "hebrew_column",
+      "form": "bus",
+      "review_id": "T12-F031",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "בּוּץ",
+      "locator": "H948",
+      "evidence_url": "https://biblehub.com/hebrew/948.htm",
+      "assessment": "Bis(s)o/tessuto fine; fibre lino o cotone controverse. Non taxon certo.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10465
+      ],
+      "term_titles": [
+        "Bûṣ — בּוּץ (H948): bisso e tessuto fine"
+      ]
+    },
+    {
+      "row": "T12-041",
+      "column": "hebrew_column",
+      "form": "shes",
+      "review_id": "T12-F032",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "שֵׁשׁ",
+      "locator": "H8336",
+      "evidence_url": "https://biblehub.com/hebrew/8336.htm",
+      "assessment": "Tessuto fine, altri sensi in contesti distinti; non attribuzione automatica alla specie.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10466
+      ],
+      "term_titles": [
+        "Šēš — שֵׁשׁ (H8336): filato e lino fine del Tabernacolo"
+      ]
+    },
+    {
+      "row": "T12-041",
+      "column": "greek_column",
+      "form": "linon",
+      "review_id": "T12-F033",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "λίνον",
+      "locator": "Mt 12:20; Es 9:31 LXX in indice",
+      "evidence_url": "https://openbible.com/text/matthew/12-20.htm",
+      "assessment": "G3043; stoppino nel NT, pianta/fibra in LXX; distinto da βύσσος #8712.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10376
+      ],
+      "term_titles": [
+        "Línon — λίνον (G3043): il lino e lo stoppino"
+      ]
+    },
+    {
+      "row": "T12-041",
+      "column": "greek_column",
+      "form": "linous",
+      "review_id": "T12-F034",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "λινοῦς",
+      "locator": "Es 28:42; Lv 16:4",
+      "evidence_url": "https://thekoinebible.com/text/lexicon/rahlfs/λινους.html",
+      "assessment": "Aggettivo di lino; forme flesse nell'indice, variante Ap 15:6 da collazionare. Non nuova specie.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10532
+      ],
+      "term_titles": [
+        "Linoûs — λινοῦς (λίνεος): di lino, aggettivo tessile"
+      ]
+    },
+    {
+      "row": "T12-043",
+      "column": "hebrew_column",
+      "form": "yikshat",
+      "review_id": "T12-F035",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "yikshat",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Grafia e significato non certificati, nessuna attestazione per Lycium.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-043",
+      "column": "greek_column",
+      "form": "lùkion",
+      "review_id": "T12-F036",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "λύκιον",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Denominazione farmacobotanica classica, specie Lycium non dimostrata; indice non accessibile.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-045",
+      "column": "greek_column",
+      "form": "melon",
+      "review_id": "T12-F037",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "μῆλον",
+      "locator": "Ct 2:3,5",
+      "evidence_url": "https://biblehub.com/sepd/songs/2.htm",
+      "assessment": "Frutto/melo, ampio significato, non Malus sylvestris certo; confronto #2428.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10393
+      ],
+      "term_titles": [
+        "Mêlon — μῆλον: il frutto nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-046",
+      "column": "greek_column",
+      "form": "maláke",
+      "review_id": "T12-F038",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "μαλάχη",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome greco classico per malva; relazione con halamuth non accertata; indice non accessibile.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-047",
+      "column": "greek_column",
+      "form": "mandragora",
+      "review_id": "T12-F039",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "μανδραγόρας",
+      "locator": "Gen 30:14–16",
+      "evidence_url": "https://biblehub.com/sepd/genesis/30.htm",
+      "assessment": "μανδραγόρου, μανδραγορῶν, μανδραγόρας; candidato autonomo greco, non specie certa.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10377
+      ],
+      "term_titles": [
+        "Mandragóras — μανδραγόρας: la mandragora nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-047",
+      "column": "greek_column",
+      "form": "mandragōras",
+      "review_id": "T12-F040",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "μανδραγόρας",
+      "locator": "Ct 7:13; Gen 30:15",
+      "evidence_url": "https://biblehub.com/sepd/songs/7.htm",
+      "assessment": "μανδραγόραι plurale; stessa voce del precedente, non nuova scheda duplicata.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10377
+      ],
+      "term_titles": [
+        "Mandragóras — μανδραγόρας: la mandragora nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-049",
+      "column": "hebrew_column",
+      "form": "mesukan",
+      "review_id": "T12-F041",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "mesukan",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Possibile lettura storica di Is 40:20, identità gelso non certa, forma originale da verificare.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-049",
+      "column": "hebrew_column",
+      "form": "messukan",
+      "review_id": "T12-F042",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "messukan",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Variante grafica precedente; non nuova voce senza collazione ebraica.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-050",
+      "column": "greek_column",
+      "form": "myrsine",
+      "review_id": "T12-F043",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "μυρσίνη",
+      "locator": "Is 41:19; 55:13; Ne 8:15",
+      "evidence_url": "https://thekoinebible.com/text/lexicon/rahlfs/μυρσινη.html",
+      "assessment": "Indice Rahlfs 2Esdr 18:15 = Ne 8:15; mirto; verifica versetti diretta prima della proposta.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10412
+      ],
+      "term_titles": [
+        "Myrsínē — μυρσίνη: il mirto nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-050",
+      "column": "greek_column",
+      "form": "myrtos",
+      "review_id": "T12-F044",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "μύρτος",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome greco comparativo del mirto, distinto da μυρσίνη; indice non accessibile, nessuna attestazione confermata.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-051",
+      "column": "greek_column",
+      "form": "narkom",
+      "review_id": "T12-F045",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "narkom",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Grafia sospetta, possibile confusione fra aromi; non normalizzare a νάρδος senza fonte.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-052",
+      "column": "greek_column",
+      "form": "phyto-rhodon",
+      "review_id": "T12-F046",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "phyto-rhodon",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Forma descrittiva comparativa, nessuna prova di Nerium nel testo biblico.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-052",
+      "column": "greek_column",
+      "form": "rhododendron",
+      "review_id": "T12-F047",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "ῥοδόδενδρον",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome storico greco di oleandro/altro referente; non equivale al genere moderno Rhododendron; indice non accessibile.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-053",
+      "column": "greek_column",
+      "form": "melánthion",
+      "review_id": "T12-F048",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "μελάνθιον",
+      "locator": "Is 28:25",
+      "evidence_url": "https://www.septuagint.bible/-/hesaias-kephalaio-28",
+      "assessment": "Traduzione greca nel contesto semina, non Sesamum; confronto #2066.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10378
+      ],
+      "term_titles": [
+        "Melánthion — μελάνθιον: il cumino nero nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-054",
+      "column": "hebrew_column",
+      "form": "shemen",
+      "review_id": "T12-F049",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "שֶׁמֶן",
+      "locator": "H8081",
+      "evidence_url": "https://biblehub.com/hebrew/8081.htm",
+      "assessment": "Olio/grasso e usi figurati; non identificare con yiṣhār #10101; #140 ne parla già.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10519
+      ],
+      "term_titles": [
+        "Šemen — שֶׁמֶן (H8081): olio e grasso"
+      ]
+    },
+    {
+      "row": "T12-054",
+      "column": "greek_column",
+      "form": "elaia",
+      "review_id": "T12-F050",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "ἐλαία",
+      "locator": "Rm 11:17,24",
+      "evidence_url": "https://www.openbible.com/text/romans/11-17.htm",
+      "assessment": "G1636, ἐλαίας genitivo; albero/frutto distinto da ἔλαιον #6453. Priorità.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10309
+      ],
+      "term_titles": [
+        "Elaía — ἐλαία (G1636): l'olivo e il suo frutto nel greco biblico"
+      ]
+    },
+    {
+      "row": "T12-054",
+      "column": "greek_column",
+      "form": "elaïa",
+      "review_id": "T12-F051",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "ἐλαία",
+      "locator": "Rm 11:17",
+      "evidence_url": "https://biblehub.com/greek/1636.htm",
+      "assessment": "Variante di traslitterazione della precedente, stesso lemma, nessuna scheda aggiuntiva.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10309
+      ],
+      "term_titles": [
+        "Elaía — ἐλαία (G1636): l'olivo e il suo frutto nel greco biblico"
+      ]
+    },
+    {
+      "row": "T12-058",
+      "column": "greek_column",
+      "form": "pistákion",
+      "review_id": "T12-F052",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "πιστάκιον",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome greco del pistacchio; non prova che botnim sia Pistacia vera; indice non accessibile.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-059",
+      "column": "greek_column",
+      "form": "terebinthos",
+      "review_id": "T12-F053",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "τερέβινθος / τερέμινθος",
+      "locator": "Is 6:13; Gen 35:4",
+      "evidence_url": "https://thekoinebible.com/text/lexicon/rahlfs/τερεβινθος.html",
+      "assessment": "Indice attesta entrambe grafie; Sir 24:16 τερέμινθος nel testimone consultato; non risolvere specie.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10431
+      ],
+      "term_titles": [
+        "Terébinthos — τερέβινθος: terebinto e varianti nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-060",
+      "column": "greek_column",
+      "form": "elate",
+      "review_id": "T12-F054",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "ἐλάτη",
+      "locator": "Ez 31:8; Ct 5:11",
+      "evidence_url": "https://thekoinebible.com/text/lexicon/rahlfs/ελατη.html",
+      "assessment": "Indice conifera e possibili omografi/usi non arborei; non equivalente a Platanus. Rileggere singoli passi.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10445
+      ],
+      "term_titles": [
+        "Elátē — ἐλάτη: abete e conifere nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-063",
+      "column": "greek_column",
+      "form": "balanos",
+      "review_id": "T12-F055",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "βάλανος",
+      "locator": "Gen 35:8; Is 6:13",
+      "evidence_url": "https://thekoinebible.com/text/lexicon/rahlfs/βαλανος.html",
+      "assessment": "Ghianda/albero secondo contesto; non un singolo taxon.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10446
+      ],
+      "term_titles": [
+        "Bálanos — βάλανος: ghianda e quercia nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-063",
+      "column": "greek_column",
+      "form": "drys",
+      "review_id": "T12-F056",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "δρῦς",
+      "locator": "Gen 12:6; 18:1",
+      "evidence_url": "https://thekoinebible.com/text/lexicon/rahlfs/δρυς.html",
+      "assessment": "Quercia o resa greca per grandi alberi ebraici; distinguere da πρῖνος #2527.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10413
+      ],
+      "term_titles": [
+        "Drŷs — δρῦς: quercia e grande albero nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-065",
+      "column": "greek_column",
+      "form": "kolokyntha",
+      "review_id": "T12-F057",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "κολοκύνθη",
+      "locator": "Giona 4:6–10",
+      "evidence_url": "https://www.septuagint.bible/-/ionas-kephalio-4",
+      "assessment": "κολοκύνθῃ/κολοκύνθαν, zucca nella LXX, non ricino certo; #2641/#2642.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10394
+      ],
+      "term_titles": [
+        "Kolokýnthē — κολοκύνθη: la zucca nella Settanta di Giona"
+      ]
+    },
+    {
+      "row": "T12-065",
+      "column": "greek_column",
+      "form": "kolucunti",
+      "review_id": "T12-F058",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "kolucunti",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Traslitterazione storica candidata della precedente, non attestazione indipendente; conservare riserva.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-067",
+      "column": "greek_column",
+      "form": "erithródanon",
+      "review_id": "T12-F059",
+      "category": "contextual_or_nonbotanical_attestation",
+      "normalized_candidate": "ἐρυθρόδανον / ἐρυθροδανόω",
+      "locator": "Es 35:7",
+      "evidence_url": "https://www.die-bibel.de/en/bible/LXX%2CKJV/EXO.35",
+      "assessment": "Attestato ἠρυθροδανωμένα (tinti in rosso), non sostantivo botanico; materiale/dye, specie Rubia non certa.",
+      "publication": "not_authorized",
+      "reconciliation_status": "contextual_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-069",
+      "column": "greek_column",
+      "form": "iteai",
+      "review_id": "T12-F060",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "ἰτέα",
+      "locator": "Is 44:4",
+      "evidence_url": "https://biblehub.com/sepd/isaiah/44.htm",
+      "assessment": "Nel testimone ἰτέα, non forma plurale esatta iteai; candidato greco, non Salix alba specifico.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10361
+      ],
+      "term_titles": [
+        "Itéa — ἰτέα: il salice nella Settanta"
+      ]
+    },
+    {
+      "row": "T12-072",
+      "column": "greek_column",
+      "form": "stúrax",
+      "review_id": "T12-F061",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "στύραξ",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome comparativo storico di storace; Sir 24:15 usa στακτή nel testimone consultato, non στύραξ; nessuna attestazione autonoma confermata.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-073",
+      "column": "greek_column",
+      "form": "aroura",
+      "review_id": "T12-F062",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "ἄρουρα",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Campo/terra arabile, possibile resa o confusione con nome della tamerice; non attribuire taxon; Gen 21:33 da verificare direttamente.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-074",
+      "column": "hebrew_column",
+      "form": "bar",
+      "review_id": "T12-F063",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "בָּר",
+      "locator": "H1250",
+      "evidence_url": "https://biblehub.com/hebrew/1250.htm",
+      "assessment": "Granella, non Triticum specifico, distinguere omografi.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10482
+      ],
+      "term_titles": [
+        "Bār — בָּר (H1250): granella e scorte di cereali"
+      ]
+    },
+    {
+      "row": "T12-074",
+      "column": "hebrew_column",
+      "form": "kamah",
+      "review_id": "T12-F064",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "קָמָה",
+      "locator": "H7054",
+      "evidence_url": "https://biblehub.com/hebrew/7054.htm",
+      "assessment": "Cereale in piedi, steli; non specie.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10483
+      ],
+      "term_titles": [
+        "Qāmāh — קָמָה (H7054): cereali ancora in piedi"
+      ]
+    },
+    {
+      "row": "T12-074",
+      "column": "hebrew_column",
+      "form": "okel",
+      "review_id": "T12-F065",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "אֹכֶל",
+      "locator": "H400; Gen 41:35",
+      "evidence_url": "https://biblehub.com/hebrew/400.htm",
+      "assessment": "Alimento/provvista, nel contesto cereali; non lemma botanico autonomo prioritario.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10520
+      ],
+      "term_titles": [
+        "ʾŌḵel — אֹכֶל (H400): alimento e provvista"
+      ]
+    },
+    {
+      "row": "T12-074",
+      "column": "hebrew_column",
+      "form": "sheber",
+      "review_id": "T12-F066",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "שֶׁבֶר",
+      "locator": "H7668",
+      "evidence_url": "https://biblehub.com/hebrew/7668.htm",
+      "assessment": "Granella derrata; distinguere omonimo H7667 frattura.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10484
+      ],
+      "term_titles": [
+        "Šeḇer — שֶׁבֶר (H7668): granella come derrata alimentare"
+      ]
+    },
+    {
+      "row": "T12-074",
+      "column": "hebrew_column",
+      "form": "avur",
+      "review_id": "T12-F067",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "עָבוּר",
+      "locator": "H5669; Gs 5:11–12",
+      "evidence_url": "https://biblehub.com/hebrew/5669.htm",
+      "assessment": "Prodotto/raccolto; pagina intestata erroneamente come congiunzione, BDB/Strong corpo pertinente; distinguere H5668.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10501
+      ],
+      "term_titles": [
+        "ʿĀḇûr — עָבוּר (H5669): prodotto della terra"
+      ]
+    },
+    {
+      "row": "T12-074",
+      "column": "hebrew_column",
+      "form": "omer",
+      "review_id": "T12-F068",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "עֹמֶר",
+      "locator": "H6016; Lv 23:10–15; Es 16:22",
+      "evidence_url": "https://biblehub.com/hebrew/6016.htm",
+      "assessment": "Covone e misura di capacità, due sensi, non taxon.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10502
+      ],
+      "term_titles": [
+        "ʿŌmer — עֹמֶר (H6016): covone e misura di capacità"
+      ]
+    },
+    {
+      "row": "T12-074",
+      "column": "hebrew_column",
+      "form": "geresh",
+      "review_id": "T12-F069",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "גֶּרֶשׂ",
+      "locator": "H1643; Lv 2:14,16",
+      "evidence_url": "https://biblehub.com/hebrew/1643.htm",
+      "assessment": "Granella frantumata, prodotto, non specie; traslitterazione geres da distinguere.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10503
+      ],
+      "term_titles": [
+        "Gereś — גֶּרֶשׂ (H1643): granella frantumata"
+      ]
+    },
+    {
+      "row": "T12-074",
+      "column": "hebrew_column",
+      "form": "carmel",
+      "review_id": "T12-F070",
+      "category": "lexicon_or_index_supported",
+      "normalized_candidate": "כַּרְמֶל",
+      "locator": "H3759",
+      "evidence_url": "https://biblehub.com/hebrew/3759.htm",
+      "assessment": "Terreno fertile o spighe fresche; distinguere toponimo e prodotto.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10518
+      ],
+      "term_titles": [
+        "Karmel — כַּרְמֶל (H3759): terreno fertile e prodotto fresco"
+      ]
+    },
+    {
+      "row": "T12-076",
+      "column": "hebrew_column",
+      "form": "seravim",
+      "review_id": "T12-F071",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "seravim",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Grafia e identificativo da verificare (possibile riferimento a spine); non associare automaticamente Urtica.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    },
+    {
+      "row": "T12-076",
+      "column": "greek_column",
+      "form": "phryganon",
+      "review_id": "T12-F072",
+      "category": "textual_attestation_supported",
+      "normalized_candidate": "φρύγανον",
+      "locator": "Is 41:2; Gb 30:7",
+      "evidence_url": "https://biblehub.com/sepd/isaiah/41.htm",
+      "assessment": "φρύγανα nel testo; ramaglie/sterpi, non ortica specifica.",
+      "publication": "published",
+      "reconciliation_status": "published_correspondence",
+      "term_ids": [
+        10395
+      ],
+      "term_titles": [
+        "Phrýganon — φρύγανον (G5434): ramaglie e sterpi"
+      ]
+    },
+    {
+      "row": "T12-077",
+      "column": "greek_column",
+      "form": "kyamos",
+      "review_id": "T12-F073",
+      "category": "unresolved_or_comparative_not_verified",
+      "normalized_candidate": "κύαμος",
+      "locator": null,
+      "evidence_url": null,
+      "assessment": "Nome greco fava; 2Sam 17:28 da collazionare; ricerca nel testimone Swete non conclusiva, nessuna occorrenza verificata in questa lettura.",
+      "publication": "not_authorized",
+      "reconciliation_status": "reserve_not_published",
+      "term_ids": [],
+      "term_titles": []
+    }
+  ],
+  "additional_terms": [
+    {
+      "id": 10310,
+      "code": "H1063",
+      "reason": "A7-P03 extra priority, female early fruit"
+    },
+    {
+      "id": 10533,
+      "code": "H1061",
+      "reason": "A7-P03 extra priority, masculine firstfruits"
+    }
+  ],
+  "variant_pairs": [
+    {
+      "forms": [
+        "T12-F039",
+        "T12-F040"
+      ],
+      "id": 10377
+    },
+    {
+      "forms": [
+        "T12-F050",
+        "T12-F051"
+      ],
+      "id": 10309
+    }
+  ],
+  "reserves": [
+    "Unresolved forms are not asserted absent in Bible; for several Greek index URLs access failed, no exhaustive corpus query. Some spellings require source facsimile at adequate resolution and original citations. Existing lexical metadata only as baseline, no new taxonomic claim.",
+    "All A1–A6, BIB-R05, and A7-P01/P02 reserves remain. No images, WPVibe or WordPress changes. A8 not started.",
+    "H1061/H1063 indexing differs in concordance; direct interlinear and BDB feminine entry favor H1063 for Is28:4; no automatic equivalence.",
+    "No new WordPress writes during reconciliation; 4 contextual/nonbotanical forms are not published as botanical terms; 28 unresolved or comparative forms remain reserves, not claims of absence."
+  ]
+}
