@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-02",
+  "task": "DRAFT-AUDIT-01",
+  "status": "live_draft_gate_passed_limited_scope",
+  "user_instruction": "prova: test only; no publication approved in this turn",
+  "versions": {
+    "core": "0.2.15",
+    "extension": "0.1.1",
+    "mcp_opt_in": true
+  },
+  "discovery": {
+    "new_ability": "pdb/atlas-draft-audit",
+    "legacy_autonomy_abilities_present": 4,
+    "readonly": true
+  },
+  "draft": {
+    "id": 10441,
+    "status_before": "draft",
+    "status_after": "draft",
+    "modified_gmt": "0000-00-00 00:00:00",
+    "source_citations_count": 0,
+    "method": "local_atlas_draft_main",
+    "renderer_verified": true,
+    "complete": true,
+    "gate_passed": true,
+    "h1_count": 1,
+    "title_present": true,
+    "original_script_present": true,
+    "gloss_present": true,
+    "locution_classification_present": true,
+    "image_count": 0,
+    "missing_alt_count": 0,
+    "link_count": 1,
+    "possible_editorial_notes": [],
+    "warnings": [],
+    "main_bytes": 3609,
+    "main_sha256": "a37868371e03615e58a14496413c33f862f0ecdb6278221d42c1e4fda86b72e8",
+    "fingerprint": "c66ce7aa0de455268c96109a73345588d7ebe6e3024f5deef9170d8e2fdb3e7b",
+    "snapshot_unchanged": true,
+    "repeat_with_expected_fingerprint": "pass; fingerprint and main hash identical"
+  },
+  "negative_tests": {
+    "wrong_fingerprint": "fingerprint_conflict",
+    "published_target_10445": "unsupported_status"
+  },
+  "legacy": {
+    "draft_10441": "not_public",
+    "public_10445_10446": "local audit complete; H1 1, no warnings or notes",
+    "schema": true,
+    "backup": "recent_success_database_reported"
+  },
+  "limitations": [
+    "No separate anonymous or insufficient-capability account test, no staging instrumentation of all persistent writes/cache/network, no HTTP/browser/head/CSS/JS verification. Fingerprint scope target plus known Atlas metadata and direct relations; not all site state. Backup metadata only.",
+    "Live successful DOM execution resolves local missing DOM blocker for this target; does not certify all CPTs in live WP."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "G09": "open, remaining 2 sources, draft publication, 4 links; explicit continuation approval required",
+    "G10": "preliminary",
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "B": "not_started"
+  }
+}
