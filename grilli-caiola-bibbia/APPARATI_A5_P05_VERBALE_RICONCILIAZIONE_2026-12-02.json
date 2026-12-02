@@ -1,0 +1,199 @@
+{
+  "phase": "A5-P05",
+  "date": "2026-12-02",
+  "status": "reconciliation_complete_pending_user_approval",
+  "method": "Read-only delta reconciliation using approved P01–P04 checkpoints and PDB live inventories; no recursive full audit; no WP mutation in P05.",
+  "checkpoints": [
+    "APPARATI_A5_P01_REGISTRO_JOURNAL_2026-12-02.json",
+    "APPARATI_A5_P02_INVENTARIO_CPT_2026-12-02.json",
+    "APPARATI_A5_P02_INVENTARIO_RELAZIONI_2026-12-02.json",
+    "APPARATI_A5_P02_JOURNAL_RICONCILIAZIONE_2026-12-02.json",
+    "APPARATI_A5_P03_MATRICE_RICONCILIAZIONE_2026-12-02.json",
+    "APPARATI_A5_P04_L01_APPLICAZIONE_2026-12-02.json",
+    "APPARATI_A5_P04_L02_APPLICAZIONE_2026-12-02.json",
+    "APPARATI_A5_P04_L03_APPLICAZIONE_2026-12-02.json"
+  ],
+  "table_reconciliation": {
+    "T7": {
+      "rows": 83,
+      "classified": 83,
+      "citations_declared_sum": 1225
+    },
+    "T7a": {
+      "rows": 14,
+      "classified": 14,
+      "group_subtotals_arithmetically_match": true,
+      "book_counts_not_unique": true
+    },
+    "T8": {
+      "rows": 80,
+      "classified": 80,
+      "citations_declared_sum": 1110,
+      "total_row": "T8-81 excluded from data row count; checked arithmetically"
+    },
+    "T9": {
+      "rows": 46,
+      "classified": 46,
+      "citations_declared_sum": 1062
+    },
+    "T10": {
+      "rows": 27,
+      "classified": 27,
+      "citations_declared_sum": 128
+    },
+    "total_rows": 250,
+    "matched_to_P03": 250,
+    "denomination_matrix_rows": 85,
+    "books_matrix_rows": 73,
+    "product_matrix_rows": 14,
+    "deltas": {
+      "T7_minus_T8": 115,
+      "T9_T10_minus_T8": 80,
+      "T7_minus_T9_T10": 35
+    },
+    "notes": "All stable data IDs covered; P03 correspondence is candidate alignment, not taxonomic/semantic equivalence or independent CEI corpus count."
+  },
+  "lots": [
+    {
+      "lot": "L01",
+      "passages": 5,
+      "terms": 9,
+      "sources": 17,
+      "publication_count": 31,
+      "term_update_events": 2,
+      "passage_terms": 12,
+      "identifications": 8,
+      "source_citations": 50
+    },
+    {
+      "lot": "L02",
+      "passages": 4,
+      "terms": 7,
+      "sources": 17,
+      "publication_count": 28,
+      "term_update_events": 3,
+      "passage_terms": 12,
+      "identifications": 7,
+      "source_citations": 56
+    },
+    {
+      "lot": "L03",
+      "passages": 1,
+      "terms": 5,
+      "sources": 8,
+      "publication_count": 14,
+      "term_update_events": 0,
+      "passage_terms": 5,
+      "identifications": 0,
+      "source_citations": 18
+    }
+  ],
+  "totals": {
+    "new_passages": 10,
+    "new_terms": 21,
+    "new_sources": 42,
+    "new_published": 73,
+    "term_update_events": 5,
+    "distinct_updated_terms": 4,
+    "updated_ids": [
+      6453,
+      6455,
+      5471,
+      6395
+    ],
+    "passage_terms": 29,
+    "identifications": 15,
+    "source_citations": 124,
+    "relations": 168,
+    "context_links_L03": 1,
+    "new_plants": 0,
+    "new_medicines": 0,
+    "images": 0,
+    "wpvibe_calls": 0
+  },
+  "live_delta_check": {
+    "new_quotes": {
+      "expected": 10,
+      "found": 10,
+      "published": 10
+    },
+    "new_terms": {
+      "expected": 21,
+      "found": 21,
+      "published": 21
+    },
+    "new_sources": {
+      "expected": 42,
+      "found": 42,
+      "published": 42
+    },
+    "relations": {
+      "passage_terms": [
+        29,
+        29
+      ],
+      "identifications": [
+        15,
+        15
+      ],
+      "source_citations": [
+        124,
+        124
+      ]
+    },
+    "missing": 0,
+    "unexpected_in_delta": 0,
+    "new_records_duplicate_meta_candidates": 0,
+    "distinct_updated_terms_currently_publish": 4,
+    "overlap": "6455 updated in L01 and L02; later version matches L02",
+    "scope": "complete endpoint pages from earliest approved new ID in each type/table; no full baseline reread"
+  },
+  "coverage": {
+    "baseline_P02": {
+      "pdb_plant": 261,
+      "pdb_quote": 363,
+      "pdb_term": 189,
+      "pdb_medicine": 218,
+      "pdb_source": 2479,
+      "canonical_books": 54
+    },
+    "final_live": {
+      "pdb_plant": 261,
+      "pdb_quote": 373,
+      "pdb_term": 210,
+      "pdb_medicine": 218,
+      "pdb_source": 2521
+    },
+    "with_sources": {
+      "pdb_plant": 261,
+      "pdb_quote": 372,
+      "pdb_term": 195,
+      "pdb_medicine": 218,
+      "pdb_source": 2492
+    },
+    "canonical_books_reconciled": {
+      "total": 59,
+      "AT": 46,
+      "NT": 13,
+      "volume_positive_and_wp": 56,
+      "volume_positive_only": 0,
+      "wp_only": 3,
+      "both_zero": 14
+    },
+    "relation_totals_derived_not_full_live_recount": {
+      "passage_terms": 488,
+      "identifications": 740,
+      "source_citations": 7195
+    },
+    "notes": "Coverage counts records, not unique verses, textual occurrences or proof of complete coverage of books."
+  },
+  "reserves": [
+    "All prior A1–A5 reservations and A3/A4 closures preserved; BIB-R05 retained.",
+    "Facsimile/corsivi/layout unverified; no full machine-readable CEI 2008 corpus; no independent corpus-wide occurrence or coverage percentage.",
+    "T2 21/85 vs 22/84 vs declared 23/83; T7/T8/T9+T10 different totals 1225/1110/1190; seven book-minimum conflicts incl platano, with platano three books documented; aloe 6/9, carrubo 1/2, cannella 4/3, grano 175/106, coloquintide 2/1, collective terms and derivatives; book counts not unique and literal labels not taxa.",
+    "P02 historical #1056–1059, absent #1924 and #1928, six draft links, eight identification pairs missing corresponding passage_terms, #8740 and 15 terms without structured citations; no automatic removal or corrections. Historical duplicate metadata/collation issue remains; products semantic screen not exhaustive.",
+    "CEI Nm6:3 direct-access reservation, LXX repeated wording variants; digital not critical facsimile; exact title/URL dedup not equivalence of editions. H8328 opened directly in L03. No full public HTTP or CSS/SEO audit; backup metadata only, no physical restoration test.",
+    "H1534/H5488 and G4808/G4810/G1636 remain A7 candidates; no A6–A8 started."
+  ],
+  "decision": "All 250 data rows classified in structured matrix; differences explained or reserved. All authorized P04 delta IDs verified. Proposed single closure of A5 subject to explicit approval; no automatic further audit or phase advancement."
+}
