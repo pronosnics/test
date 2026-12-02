@@ -3,7 +3,7 @@
   "phase": "A4-P05-L05",
   "row": 22,
   "original_matrix_lot": "L03",
-  "status": "proposal_pending_specific_approval",
+  "status": "applied_verified_local",
   "taxon": "Camphora officinarum Boerh. ex Fabr.",
   "historical_name": "Cinnamomum camphora (L.) J.Presl",
   "destination": {
@@ -84,9 +84,188 @@
   },
   "dedup": "Native source searches Camphora officinarum, Cinnamomum camphora, taxon identifiers, Ormerod, camphor, 9378 and title empty. #775 and #2042 already present. Recheck prewrite.",
   "progress": {
-    "applied": 17,
-    "pending": 5
+    "applied": 18,
+    "pending": 4,
+    "new_sources": 45,
+    "structured_relations": 37,
+    "inline_links": 30,
+    "internal_crosslinks": 3,
+    "distinct_updated_records": 8
   },
   "reserves": "All earlier reserves maintained; p91 facsimile not newly collated, original nomenclatural publications not collated, difference of authority Nees vs Boerh. ex Fabr., plastid/nuclear discordance noted in later literature. WPVibe 111/100 zero remaining, backup ed0018288f42 last documented, restore untested. No WP writes before approval.",
-  "next": "specific approval, prewrite, apply/readback; then Juncus acutus"
+  "next": "A4-P05-L05 Juncus acutus",
+  "applied": {
+    "date": "2026-12-02",
+    "phase": "A4-P05-L05",
+    "row": 22,
+    "taxon": "Camphora officinarum Boerh. ex Fabr.",
+    "status": "applied_verified_local",
+    "record": {
+      "id": 1955,
+      "modified_gmt": "2026-12-02 03:56:20",
+      "plate": "7791",
+      "relations_before": 26,
+      "relations_after": 29
+    },
+    "sources": [
+      9986,
+      9988
+    ],
+    "reuse": [
+      775,
+      2042
+    ],
+    "relations": [
+      7195,
+      7196,
+      7197
+    ],
+    "snapshot": "b16735e96986019fc28df3b0bfdd2bdab07e314e",
+    "checks": {
+      "old_html_preserved": true,
+      "exact_append": true,
+      "meta_unchanged": true,
+      "published": true,
+      "sources_publish": true,
+      "old_relations_preserved": true,
+      "new_relations": true,
+      "count": true,
+      "doi_groups_unchanged": true
+    },
+    "doi_scan": {
+      "before": 884,
+      "after": 885,
+      "groups": 5
+    },
+    "audit": {
+      "success": true,
+      "data": {
+        "mode": "local",
+        "items": [
+          {
+            "id": 1955,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 7791,
+              "plate_id": 7791,
+              "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/lawsonia-inermis-tavola-revisionata.webp",
+              "featured_alt": "Lawsonia inermis: foglie opposte, fiori a quattro petali e otto stami, capsule con numerosi semi e polvere di foglie."
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 3,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 9986,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 9988,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 775,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          },
+          {
+            "id": 2042,
+            "method": "local_atlas_main",
+            "wordpress": {
+              "featured_id": 0,
+              "plate_id": 0,
+              "featured_url": null,
+              "featured_alt": null
+            },
+            "public_http_verified": false,
+            "local_main_audit_complete": true,
+            "h1_count": 1,
+            "possible_editorial_notes": [],
+            "image_count": 0,
+            "missing_alt_count": 0,
+            "warnings": [],
+            "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+          }
+        ],
+        "count": 5,
+        "public_http_verified": false
+      }
+    },
+    "backup": {
+      "id": "ed0018288f42",
+      "last_documented": "2026-12-01 11:19 Europe/Rome",
+      "fresh_check": true,
+      "history_option": "updraft_backup_history",
+      "components": [
+        "db",
+        "plugins",
+        "themes",
+        "uploads",
+        "mu-plugins",
+        "others"
+      ],
+      "db_size": 15854121,
+      "db_sha256": "406f8d8f662d701a655d36f87fcc8f3d66890958aac3edd46da75c021730bca4",
+      "physical_files_checked": false,
+      "restore_tested": false
+    },
+    "source_verification": "2026-12-02 POWO accepted and synonym records directly opened; PMC article metadata and original text accessed; targeted repeat find returned CAPTCHA. Prior journal treatment retained. Grilli facsimile not collated.",
+    "reserves": "All preceding reserves retained, except backup history accessible again and checked; physical files/checksum recomputation and restore untested. Grilli facsimile/protologues not collated; repeat PMC targeted retrieval CAPTCHA, previously documented treatment retained. Local renderer not anonymous HTTP; no new image. A3 closed; A5–A8 not started.",
+    "counts": {
+      "applied": 18,
+      "pending": 4,
+      "new_sources": 45,
+      "structured_relations": 37,
+      "inline_links": 30,
+      "internal_crosslinks": 3,
+      "distinct_updated_records": 8
+    },
+    "next": "A4-P05-L05 Juncus acutus"
+  }
 }
