@@ -1,7 +1,7 @@
 {
   "phase": "A6-P05",
   "date": "2026-12-02",
-  "status": "reconciled_with_reserves_pending_closure_approval",
+  "status": "closed_approved_with_reserves",
   "method": "Single structural reconciliation of the full Table 11: reuse P02/P03 and approved P04 lot readbacks, verify live inventory and relation identifiers; not a new philological or taxonomic audit.",
   "counts": {
     "reference_links": 67,
@@ -2026,5 +2026,23 @@
     "images": 0,
     "A1_A5": "closed",
     "A7_A8": "not_started"
+  },
+  "closure": {
+    "date": "2026-12-02",
+    "approval": "User explicitly approved the final A6-P05 report and closure of A6 with all documented reserves; do not repeat Table 11 audits.",
+    "previous_matrix_blob": "81fb02a3aaa9ba8c9e820ef4d9cd2c7f832b2bda",
+    "previous_matrix_commit": "9c3edf7d398edde0c647d10a24769f41521cf65e",
+    "no_new_audit": true,
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A7": {
+      "file": "APPARATI_A7_PIANO_OPERATIVO_2026-12-02.md",
+      "commit": "b37f5749d33780018d03354f43b7c2fb150d2750",
+      "blob": "b779f238713bc6370ed6f0eb47d61a944fd47dc6",
+      "status": "planned_not_started"
+    },
+    "A8": "not_started"
   }
 }
