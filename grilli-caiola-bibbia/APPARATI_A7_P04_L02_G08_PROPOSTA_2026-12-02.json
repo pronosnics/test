@@ -1,136 +1,265 @@
 {
   "phase": "A7-P04-L02-G08",
   "date": "2026-12-02",
-  "status": "preliminary_scientific_proposal_no_wordpress_writes",
+  "status": "final_scientific_proposal_pending_explicit_approval",
   "register_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
   "terms": [
     {
       "key": "karyon",
-      "lemma": "κάρυον",
-      "transliteration": "káryon",
-      "row": "T12-005",
-      "page": 190,
-      "taxon": "Amygdalus communis",
-      "attestation": "κάρυα",
+      "slug": "karyon",
+      "title": "Káryon — κάρυον: i frutti a guscio nella Settanta",
+      "meta": {
+        "pdb_language": "grc",
+        "pdb_original_script": "κάρυον",
+        "pdb_transliteration": "káryon",
+        "pdb_variants": "karyon (Tabella 12); κάρυα (accusativo plurale, Genesi 43:11)",
+        "pdb_gloss": "Noce o frutto a guscio in senso generico.",
+        "pdb_lexicon_ref": "Scaife ATLAS, lemma 13707; LXX Gen 43:11",
+        "pdb_lexical_notes": "Distinguere la denominazione del frutto dalla specie botanica. Non assimilare automaticamente a šāqēd H8247, lûz H3869 o Amygdalus communis. La pagina morfologica è stata consultata direttamente; la voce LSJ autonoma non è stata accessibile.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>I doni a Giuseppe</h2><p>In Genesi 43:11 la Settanta secondo Swete annovera κάρυα fra i prodotti inviati in Egitto. Si tratta dell'accusativo plurale neutro di κάρυον. La risorsa morfologica Scaife ATLAS registra il significato generale di noce o frutto a guscio.</p><h2>Limiti dell'identificazione</h2><p>La Tabella 12 di Grilli Caiola, Guarrera e Travaglini accosta il termine al mandorlo, sotto il nome storico Amygdalus communis. Tale concordanza non dimostra che ogni occorrenza designi esclusivamente il mandorlo. Occorre distinguere i nomi dei frutti, le denominazioni ebraiche e le identificazioni tassonomiche moderne.</p>",
+      "compare_terms": [
+        470,
+        471
+      ],
+      "candidate_quotes": [
+        474
+      ],
+      "compare_plants": [
+        467
+      ],
+      "register_row": "T12-005",
       "locator": "Gen 43:11",
-      "gloss": "Frutto a guscio / noce in senso generico",
-      "assessment": "Il plurale neutro κάρυα è letto direttamente fra i doni in Gen 43:11. Non equivale necessariamente al mandorlo; distinguere il nome del frutto dalla specie botanica. Scaife lemma 13707 conferma significato generico e morfologia; non attribuire lettura integrale LSJ."
+      "attestation": "κάρυα"
     },
     {
       "key": "thymiama",
-      "lemma": "θυμίαμα",
-      "transliteration": "thymíama",
-      "row": "T12-024",
-      "page": 190,
-      "taxon": "Commiphora gileadensis",
-      "attestation": "θυμίαμα",
+      "slug": "thymiama",
+      "title": "Thymíama — θυμίαμα: incenso e preparati aromatici",
+      "meta": {
+        "pdb_language": "grc",
+        "pdb_original_script": "θυμίαμα",
+        "pdb_transliteration": "thymíama",
+        "pdb_variants": "thymiama (Tabella 12); θυμιάματος (genitivo, Es 30:1,27)",
+        "pdb_gloss": "Incenso; sostanza o miscela aromatica destinata a essere bruciata.",
+        "pdb_lexicon_ref": "LSJ, s.v. θυμίαμα; LXX Es 30:35,37; Gen 43:11",
+        "pdb_lexical_notes": "Distinguere l'incenso composito dai singoli ingredienti (tra cui λίβανος) e da bōśem H1314. Non sinonimo di Commiphora gileadensis. La voce LSJ è stata letta direttamente. Genesi 43:11 è un'attestazione ulteriore; il relativo collegamento a θυμίαμα è proposto per una futura autorizzazione separata, non aggiunto ai dieci collegamenti G08.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Il preparato aromatico</h2><p>In Esodo 30:34–37 la Settanta secondo Swete distingue gli ingredienti aromatici dal θυμίαμα ottenuto mediante la loro composizione. Il termine ricorre ai versetti 35 e 37, e anche fra i doni di Genesi 43:11. Il LSJ documenta il significato generale di incenso e di sostanze aromatiche da bruciare.</p><h2>Limiti botanici</h2><p>Il lemma indica un prodotto o una categoria di materiali aromatici, non un taxon. La sua presenza nella riga del balsamo in Tabella 12 non consente di identificarlo automaticamente con Commiphora gileadensis né con una singola resina. Va distinto dal nome di ciascun ingrediente.</p>",
+      "compare_terms": [
+        7698
+      ],
+      "candidate_quotes": [
+        768,
+        474
+      ],
+      "compare_plants": [
+        1307
+      ],
+      "register_row": "T12-024",
       "locator": "Es 30:35,37",
-      "gloss": "Incenso, sostanza o miscela aromatica da bruciare",
-      "assessment": "Swete Es 30:34–37 distingue componenti e preparato; LSJ conferma significato generico e usi rituali. Non sinonimo di Commiphora gileadensis o di una singola resina; confrontare #768 senza modificare."
+      "attestation": "θυμίαμα"
     },
     {
       "key": "terebinthos",
-      "lemma": "τερέβινθος",
-      "transliteration": "terébinthos",
-      "variants": "τερέμινθος; τέρμινθος",
-      "row": "T12-059",
-      "page": 192,
-      "taxon": "Pistacia atlantica; Pistacia palaestina",
-      "attestation": "τερέβινθον (Gen 35:4); τερέμινθον (Gen 43:11)",
+      "slug": "terebinthos",
+      "title": "Terébinthos — τερέβινθος: terebinto e varianti nella Settanta",
+      "meta": {
+        "pdb_language": "grc",
+        "pdb_original_script": "τερέβινθος",
+        "pdb_transliteration": "terébinthos",
+        "pdb_variants": "terebinthos (Tabella 12); τερέμινθος; τέρμινθος; τερέβινθον (Gen 35:4); τερέμινθον (Gen 43:11)",
+        "pdb_gloss": "Terebinto; denominazione storica di albero o prodotti, referente specifico incerto.",
+        "pdb_lexicon_ref": "LSJ, s.v. τέρμινθος (estratti indicizzati); LXX Gen 35:4; Gen 43:11",
+        "pdb_lexical_notes": "Distinguere il contesto arboreo di Gen 35:4 dai prodotti di Gen 43:11 e da ʾēlāh H424, ʾēlôn H436, ʾallôn H437 e δρῦς. La pagina autonoma LSJ non è accessibile; significati e varianti pertinenti sono documentati dagli estratti indicizzati. Nessuna identificazione specifica di Pistacia.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Il terebinto presso Sichem</h2><p>In Genesi 35:4 la Settanta secondo Swete usa τερέβινθον per l'albero sotto il quale Giacobbe nasconde gli oggetti. In Genesi 43:11 compare invece la variante τερέμινθον nell'elenco dei prodotti destinati a Giuseppe. I due contesti vanno distinti.</p><h2>Varianti e identificazione</h2><p>Gli estratti indicizzati del LSJ, alla voce τέρμινθος, documentano le varianti con τερεμινθ- e τερεβινθ- e il riferimento storico al terebinto, Pistacia terebinthus. La pagina autonoma non è risultata accessibile durante la consultazione. La Tabella 12 presenta Pistacia atlantica e Pistacia palaestina; queste denominazioni comparative, come le diverse rese ebraiche e greche, non stabiliscono da sole la specie di ciascuna occorrenza.</p>",
+      "compare_terms": [
+        561,
+        562,
+        563,
+        10413
+      ],
+      "candidate_quotes": [
+        566,
+        474
+      ],
+      "compare_plants": [
+        2291,
+        557
+      ],
+      "register_row": "T12-059",
       "locator": "Gen 35:4; confronto Gen 43:11",
-      "gloss": "Terebinto, denominazione storica; referente specifico incerto",
-      "assessment": "Swete Gen 35:4 presenta τερέβινθον, Gen 43:11 τερέμινθον; quest'ultimo contesto riguarda prodotti offerti, non necessariamente il medesimo referente specifico. LSJ s.v. τέρμινθος documenta le varianti e Pistacia terebinthus nel lessico classico. Non fondere automaticamente taxa moderni o termini ebraici."
+      "attestation": "τερέβινθον (Gen 35:4); τερέμινθον (Gen 43:11)"
     }
   ],
   "sources": [
     {
       "key": "karyon_swete",
+      "slug": "settanta-swete-karyon-genesi-43-11",
       "title": "Settanta (Swete) — Genesi 43:11, κάρυα",
-      "url": "https://biblehub.com/sepd/genesis/43.htm",
-      "verification": "testo letto direttamente",
-      "locator": "Gen 43:11"
+      "meta": {
+        "pdb_authors": "Henry Barclay Swete (edizione greca); tradizione della Settanta",
+        "pdb_title_full": "Settanta (Swete) — Genesi 43:11, κάρυα",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Bible Hub",
+        "pdb_edition": "Trascrizione digitale LXX-Swete-1930; numerazione dei versetti adattata dalla risorsa",
+        "pdb_url": "https://biblehub.com/sepd/genesis/43.htm",
+        "pdb_rights": "Analisi originale di singoli lemmi e rinvio al testo; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>In Genesi 43:11 il testo greco della Settanta registra κάρυα fra i doni, insieme a θυμίαμα e τερέμινθον. La fonte documenta la formulazione dell'edizione Swete; il dato testuale non permette di assegnare automaticamente una specie botanica a ciascun prodotto.</p><p><a href=\"https://biblehub.com/sepd/genesis/43.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Testo letto direttamente, Gen 43:11; edizione Swete identificata dalla pagina. Fonte #2330 BiblIndex già esistente, stessa pericope e diverso portale/focus, edizione non specificata nei metadati: non prova di testimoni indipendenti."
     },
     {
       "key": "karyon_lex",
+      "slug": "scaife-karyon-lemma-13707",
       "title": "Scaife ATLAS — κάρυον, lemma e morfologia",
-      "url": "https://atlas.perseus.tufts.edu/lemma/13707/",
-      "verification": "pagina lemma letta direttamente, non intera voce LSJ",
-      "locator": "lemma 13707"
+      "meta": {
+        "pdb_authors": "Scaife ATLAS / Perseus",
+        "pdb_title_full": "Scaife ATLAS — κάρυον, lemma e morfologia",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Scaife ATLAS / Perseus",
+        "pdb_edition": "Scheda morfologica lemma 13707",
+        "pdb_url": "https://atlas.perseus.tufts.edu/lemma/13707/",
+        "pdb_rights": "Analisi originale di singoli lemmi e rinvio al testo; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>La scheda morfologica Scaife ATLAS del lemma κάρυον registra il significato generale di noce e le forme neutre, tra cui κάρυα al nominativo e accusativo plurale. Non è una determinazione botanica né una collazione integrale della voce LSJ.</p><p><a href=\"https://atlas.perseus.tufts.edu/lemma/13707/\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Pagina lemma 13707 letta direttamente; collegamento LSJ n53538 non accessibile, nessuna lettura integrale rivendicata."
     },
     {
       "key": "thymiama_swete",
+      "slug": "settanta-swete-thymiama-esodo-30",
       "title": "Settanta (Swete) — Esodo 30:35,37, θυμίαμα",
-      "url": "https://biblehub.com/sepd/exodus/30.htm",
-      "verification": "testo letto direttamente",
-      "locator": "Es 30:34–37"
+      "meta": {
+        "pdb_authors": "Henry Barclay Swete (edizione greca); tradizione della Settanta",
+        "pdb_title_full": "Settanta (Swete) — Esodo 30:35,37, θυμίαμα",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Bible Hub",
+        "pdb_edition": "Trascrizione digitale LXX-Swete-1930; numerazione dei versetti adattata dalla risorsa",
+        "pdb_url": "https://biblehub.com/sepd/exodus/30.htm",
+        "pdb_rights": "Analisi originale di singoli lemmi e rinvio al testo; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>Esodo 30:34–37 distingue i componenti aromatici dal preparato composto; θυμίαμα compare nei versetti 35 e 37. Il termine non individua da solo una resina o specie botanica.</p><p><a href=\"https://biblehub.com/sepd/exodus/30.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Testo letto direttamente, Es 30:34–37."
     },
     {
       "key": "thymiama_lsj",
+      "slug": "lsj-thymiama",
       "title": "Liddell–Scott–Jones — θυμίαμα",
-      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n49377/",
-      "verification": "sensi pertinenti in risultato indicizzato",
-      "locator": "s.v. θυμίαμα"
+      "meta": {
+        "pdb_authors": "Henry George Liddell; Robert Scott; Henry Stuart Jones; Roderick McKenzie",
+        "pdb_title_full": "Liddell–Scott–Jones — θυμίαμα",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Scaife ATLAS / Perseus",
+        "pdb_edition": "LSJ, trascrizione digitale, lsj-n49377",
+        "pdb_url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n49377/",
+        "pdb_rights": "Analisi originale di singoli lemmi e rinvio al testo; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>La voce θυμίαμα del LSJ documenta il significato generale di incenso e materiali aromatici destinati a essere bruciati, con esempi classici e biblici. Gli usi particolari non implicano un'identificazione univoca di specie.</p><p><a href=\"https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n49377/\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Voce autonoma Scaife n49377, sensi e citazioni letti direttamente."
     },
     {
       "key": "terebinthos_swete",
+      "slug": "settanta-swete-terebinthos-genesi-35-4",
       "title": "Settanta (Swete) — Genesi 35:4, τερέβινθος",
-      "url": "https://biblehub.com/sepd/genesis/35.htm",
-      "verification": "testo letto direttamente",
-      "locator": "Gen 35:4"
+      "meta": {
+        "pdb_authors": "Henry Barclay Swete (edizione greca); tradizione della Settanta",
+        "pdb_title_full": "Settanta (Swete) — Genesi 35:4, τερέβινθος",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Bible Hub",
+        "pdb_edition": "Trascrizione digitale LXX-Swete-1930; numerazione dei versetti adattata dalla risorsa",
+        "pdb_url": "https://biblehub.com/sepd/genesis/35.htm",
+        "pdb_rights": "Analisi originale di singoli lemmi e rinvio al testo; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>In Genesi 35:4 il testo greco di Swete presenta τερέβινθον per l'albero presso Sichem. La resa greca non determina una specie botanica precisa.</p><p><a href=\"https://biblehub.com/sepd/genesis/35.htm\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Testo letto direttamente, Gen 35:4."
     },
     {
       "key": "terebinthos_lsj",
+      "slug": "lsj-terminthos-varianti",
       "title": "Liddell–Scott–Jones — τέρμινθος e varianti",
-      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n103172/",
-      "verification": "sensi e varianti pertinenti in risultato indicizzato",
-      "locator": "s.v. τέρμινθος"
+      "meta": {
+        "pdb_authors": "Henry George Liddell; Robert Scott; Henry Stuart Jones; Roderick McKenzie",
+        "pdb_title_full": "Liddell–Scott–Jones — τέρμινθος e varianti",
+        "pdb_year": 0,
+        "pdb_source_type": "website",
+        "pdb_publisher": "Scaife ATLAS / Perseus",
+        "pdb_edition": "LSJ, trascrizione digitale, lsj-n103172",
+        "pdb_url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n103172/",
+        "pdb_rights": "Analisi originale di singoli lemmi e rinvio al testo; nessuna riproduzione integrale.",
+        "pdb_editorial_status": "revisionata"
+      },
+      "body_html": "<h2>Contenuto e pertinenza</h2><p>Gli estratti indicizzati della voce τέρμινθος documentano le varianti con τερεμινθ- e τερεβινθ- e il riferimento storico al terebinto (Pistacia terebinthus). L'accesso alla pagina autonoma non è riuscito: la verifica è limitata a questi riscontri pertinenti, senza collazione integrale.</p><p><a href=\"https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n103172/\">Consulta la risorsa digitale</a>.</p>",
+      "verification": "Due estratti indicizzati Scaife n103172: grafie varianti e significato botanico storico; pagina autonoma non accessibile."
     }
   ],
   "source_links": [
     {
       "term": "karyon",
       "source_key": "karyon_swete",
-      "locator": "Gen 43:11"
+      "locator": "Gen 43:11",
+      "claim": "Attestazione testuale della denominazione greca"
     },
     {
       "term": "karyon",
       "source_key": "karyon_lex",
-      "locator": "lemma 13707"
+      "locator": "lemma 13707",
+      "claim": "Significato generale e morfologia del lemma"
     },
     {
       "term": "karyon",
       "source_id": 775,
-      "locator": "Tabella 12, p.190, Amygdalus communis"
+      "locator": "Tabella 12, p.190, Amygdalus communis",
+      "claim": "Concordanza storica comparativa, non determinazione botanica"
     },
     {
       "term": "thymiama",
       "source_key": "thymiama_swete",
-      "locator": "Es 30:34–37"
+      "locator": "Es 30:34–37",
+      "claim": "Attestazione testuale della denominazione greca"
     },
     {
       "term": "thymiama",
       "source_key": "thymiama_lsj",
-      "locator": "s.v. θυμίαμα"
+      "locator": "s.v. θυμίαμα",
+      "claim": "Significati lessicografici storici e limiti dell’identificazione specifica"
     },
     {
       "term": "thymiama",
       "source_id": 775,
-      "locator": "Tabella 12, p.190, Commiphora gileadensis"
+      "locator": "Tabella 12, p.190, Commiphora gileadensis",
+      "claim": "Concordanza storica comparativa, non determinazione botanica"
     },
     {
       "term": "terebinthos",
       "source_key": "terebinthos_swete",
-      "locator": "Gen 35:4"
+      "locator": "Gen 35:4",
+      "claim": "Attestazione testuale della denominazione greca"
     },
     {
       "term": "terebinthos",
       "source_key": "terebinthos_lsj",
-      "locator": "s.v. τέρμινθος"
+      "locator": "s.v. τέρμινθος",
+      "claim": "Significati lessicografici storici e limiti dell’identificazione specifica"
     },
     {
       "term": "terebinthos",
       "source_id": 775,
-      "locator": "Tabella 12, p.192, Pistacia atlantica; Pistacia palaestina"
+      "locator": "Tabella 12, p.192, Pistacia atlantica; Pistacia palaestina",
+      "claim": "Concordanza storica comparativa, non determinazione botanica"
     },
     {
       "term": "terebinthos",
@@ -140,31 +269,96 @@
     }
   ],
   "counts": {
-    "terms": 3,
-    "new_source_candidates": 6,
-    "reused_sources": [
-      775
-    ],
-    "link_candidates": 10
+    "new_terms": 3,
+    "new_sources": 6,
+    "reused_sources": 1,
+    "bibliographic_links": 10,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0
   },
   "preflight": {
     "live_terms": 231,
     "normalized_candidate_matches": 0,
     "source_records": 2599,
-    "exact_url_matches": 0,
-    "limitation": "Title, variant URLs, semantic equivalents, current comparison snapshots and full payload to be finalized; LSJ excerpt only for two entries."
+    "exact_title_url_matches": 0,
+    "source_related_review": [
+      2330,
+      2329,
+      559,
+      763,
+      2315,
+      5687
+    ],
+    "source_775_modified_gmt": "2026-11-28 08:20:48",
+    "comparison_versions": {
+      "467": "2026-11-29 15:42:22",
+      "470": "2026-11-17 15:53:59",
+      "471": "2026-11-25 17:42:30",
+      "474": "2026-11-27 21:35:16",
+      "557": "2026-12-01 20:20:56",
+      "559": "2026-11-17 17:26:46",
+      "561": "2026-11-27 11:57:31",
+      "562": "2026-11-17 17:26:50",
+      "563": "2026-11-28 07:58:49",
+      "566": "2026-11-17 17:27:01",
+      "763": "2026-11-18 09:34:46",
+      "768": "2026-11-27 21:35:25",
+      "775": "2026-11-28 08:20:48",
+      "1307": "2026-11-28 07:59:18",
+      "2291": "2026-11-27 14:46:34",
+      "2315": "2026-11-27 10:27:43",
+      "2329": "2026-11-21 13:44:06",
+      "2330": "2026-11-21 13:44:09",
+      "5687": "2026-11-24 22:33:06",
+      "7698": "2026-11-27 02:13:33",
+      "7700": "2026-11-27 02:13:37",
+      "10413": "2026-12-02 15:44:06"
+    },
+    "backup": {
+      "status": "recent_success_database_reported",
+      "started_site": "2026-12-02T09:56:19+01:00",
+      "components_reported": 5,
+      "physical_files_verified": false,
+      "restore_tested": false
+    },
+    "schema": "pdb_term and pdb_source registered; extra metadata confirmed only at creation/readback",
+    "register_blob": "b12781de72a4ac1d00b8c1de69272f583a2fb7b7",
+    "matrix_blob": "3b7557d832ed529943990327e272ed30436fe9b1",
+    "p03_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
+    "quote_inventory": 390,
+    "genesis_43_11_matches": [
+      474
+    ],
+    "limitation": "Exact title and URL variant checks, normalized terms, targeted review of related sources; not exhaustive semantic equivalence."
   },
   "reserves": [
     "All prior reservations retained.",
     "Gen 12:6 separate and not created.",
     "No botanical species inference from a generic fruit or incense; historical taxon labels retained as such.",
     "Gen 43:11 source shared, no duplicate; extra crosslink to terebinthos proposed, not applied.",
-    "No new passage_terms, quotes, identifications, images or WPVibe."
+    "No new passage_terms, quotes, identifications, images or WPVibe.",
+    "All previous A1–A6, BIB-R05, A7 and G01–G07 reservations retained.",
+    "LSJ κάρυον page not accessible; direct morphological lemma page supports gloss and form. LSJ τέρμινθος autonomous page not accessible, two pertinent indexed excerpts only. LSJ θυμίαμα read directly.",
+    "No physical backup verification or restore; no public HTTP renderer test in proposal phase; no exhaustive semantic duplicate guarantee or complete critical apparatus.",
+    "The potential extra θυμίαμα–Gen 43:11 source link is excluded from approved ten-link scope until separately authorized."
   ],
   "constraints": {
     "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
     "A1_A6": "closed",
     "A8": "not_started",
     "B": "not_started"
-  }
+  },
+  "preliminary_blob": "9b4e05bd2a341ac7b029b4395d0540cc37fb62b0",
+  "reused_source_ids": [
+    775
+  ],
+  "decisions": [
+    "Preserve ten proposed links exactly; Gen 43:11 also attests θυμίαμα, a possible eleventh link to shared Swete source noted for separate approval, not included.",
+    "Existing #2330 BiblIndex on Gen 43:11 has different platform and focus, unspecified edition; distinct Swete edition reference proposed, not independent witness or exhaustive proof of editorial non-equivalence. Keep #2330 unchanged.",
+    "Existing quotes #474, #768, #566: no creation or associations in G08. Gen 12:6 separate.",
+    "No forced Strong numbers or plant identifications. Historical labels from Tabella 12 not taxonomic assertions."
+  ]
 }
