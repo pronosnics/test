@@ -1,0 +1,109 @@
+{
+  "phase": "A6-P04-L03",
+  "date": "2026-12-02",
+  "status": "proposal_pending_approval",
+  "prior_L02": {
+    "file": "APPARATI_A6_P04_L02_APPLICAZIONE_2026-12-02.json",
+    "commit": "1927b9f6877e735ed6f330bcbf491d4254b4c6df",
+    "blob": "f72d9ac72a1587a28436669e0c03cbf07dcfc51f"
+  },
+  "proposal": {
+    "file": "APPARATI_A6_P04_L03_PROPOSTA_2026-12-02.json",
+    "commit": "9a66dd160a5194134390784847e7b358a3c144f3",
+    "blob": "7086fd07aae6ed159bea36559081f5b09c440b17"
+  },
+  "snapshot": {
+    "file": "APPARATI_A6_P04_L03_SNAPSHOT_DEDUP_2026-12-02.json",
+    "blob": "1e90c763d261946a9c98459218307f02e83b8fcc"
+  },
+  "counts": {
+    "updates": 5,
+    "contextual_scientific_integrations": 2,
+    "editorial_refinements": 3,
+    "new_sources": 2,
+    "bibliographic_links": 4,
+    "new_quotes": 0,
+    "new_terms": 0,
+    "new_identifications": 0
+  },
+  "checks": {
+    "all_published": true,
+    "exact_source_dedup": true,
+    "no_pair_duplicates": true,
+    "unique_targets": true,
+    "all_source_keys_resolved": true,
+    "all_replacements_unique": true
+  },
+  "verification": {
+    "Kanonge": "Original article HTML opened; DOI and bibliographic metadata verified at lines92–104, passage lines159–162; secondary authorities cited by Kanonge not independently collated.",
+    "CEI": "Dn13:2–3, Is6:13 note, Is11:1 note, Ez31:3 note, Gen2:9 and Gen3:1–7, Pr11:30, Ap22:2, Sir24:19, Gb29:18–19 directly read.",
+    "Greek": "Sir24:14,19 text digital directly read; no critical apparatus.",
+    "dedup": {
+      "scanned": 2558,
+      "pages": 6,
+      "matches": [],
+      "complete": true,
+      "queries": [
+        {
+          "field": "doi",
+          "value": "10.4102/hts.v74i3.4940"
+        },
+        {
+          "field": "url",
+          "value": "https://hts.org.za/index.php/hts/article/view/4940/11478"
+        },
+        {
+          "field": "url",
+          "value": "https://doi.org/10.4102/hts.v74i3.4940"
+        },
+        {
+          "field": "title",
+          "value": "Être and paraître: The games of truth in the book of Susanna"
+        },
+        {
+          "field": "title",
+          "value": "Kanonge (2018) — Être and paraître: The games of truth in the book of Susanna"
+        },
+        {
+          "field": "url",
+          "value": "https://www.bibbiaedu.it/CEI2008/at/Is/6/"
+        },
+        {
+          "field": "title",
+          "value": "La Sacra Bibbia, CEI 2008 — Isaia 6:13"
+        }
+      ]
+    }
+  },
+  "decisions": [
+    "No new record for Dn13:2–3 because anthroponym, not botanical occurrence; no change to #605 or identifications.",
+    "No new taxon association or lemma for Is6:13; reciprocal literary link to existing #10154 without changing it.",
+    "Three targeted editorial refinements proposed, not applied: newly verified textual reserve Ez31:3 and removal of internal workflow sentence; transform two Genesis references into reader-facing links. This extends residual L03 scope only with explicit approval.",
+    "No change to the original approved proposal or WP until L03 approval; preserve all prior reservations."
+  ],
+  "reserve_only": [
+    {
+      "id": "T11-14-S02-R1",
+      "ref": "Siracide 24:19",
+      "reason": "CEI2008 and Greek digital verse directly reread: invitation to eat Wisdom's fruit; olive at v14; no silent emendation; edition dependence remains."
+    },
+    {
+      "id": "T11-16-S03-R1",
+      "ref": "Giobbe 29:19",
+      "reason": "CEI2008 directly reread: v18 phoenix, v19 roots/dew; other versions and critical apparatus not collated here; no Phoenix dactylifera association."
+    }
+  ],
+  "reserves": [
+    "All A1–A5/A6 reservations maintained; no facsimile/critical apparatus, backup physical verification or public HTTP renderer verification.",
+    "No changes WP for L03; all entries pending approval, backup and freshness/dedup recheck before applying; A7/A8 not started."
+  ],
+  "operations": {
+    "wp_writes_L03": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "a1_a5": "closed",
+    "a7_a8": "not_started",
+    "bib_r05": "retained"
+  },
+  "next": "After explicit approval, check backup/freshness/dedup, publish only 2 sources and apply approved 5 body changes plus 4 links, reread and audit local renderer; then A6-P05 single reconciliation."
+}
