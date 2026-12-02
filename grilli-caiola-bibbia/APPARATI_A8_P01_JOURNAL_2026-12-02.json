@@ -1,0 +1,288 @@
+{
+  "phase": "A8-P01",
+  "date": "2026-12-02",
+  "status": "native_text_acquisition_completed_with_open_documentary_reserve_pending_approval",
+  "source": {
+    "id": 775,
+    "file_id": "file_0000000072348210a6154e2d5313769a",
+    "printed_pdf_offset": 2,
+    "sections": {
+      "index_printed": [
+        194,
+        195,
+        196,
+        197
+      ],
+      "index_pdf": [
+        196,
+        197,
+        198,
+        199
+      ],
+      "unavailable_printed": 198,
+      "unavailable_pdf": 200,
+      "glossary_printed": 199,
+      "bibliography_printed": [
+        200,
+        201,
+        202,
+        203
+      ],
+      "bibliography_pdf": [
+        202,
+        203,
+        204,
+        205
+      ],
+      "analytical_index_printed": 204
+    }
+  },
+  "checkpoint": {
+    "plan": "443f918e4dd16ea3724db510d43d068f92fa3e46",
+    "A7_approval": "ad47f88b99ec52e9068f7aa2f9243b9e10605c5e",
+    "register_commit": "47ea7cf1a7bc050b837558fb5d8a76ea3a926bc1",
+    "register_blob": "03c476b2375f514408c01d9e935ffdc2526b7f8b"
+  },
+  "counts": {
+    "index": 398,
+    "bibliography": 156,
+    "bibliography_cross_references": 1,
+    "web": 13,
+    "types": {
+      "range": 128,
+      "single": 262,
+      "discontinuous": 5,
+      "chapter_only": 2,
+      "book_only": 1
+    },
+    "pageCounts": {
+      "194": {
+        "index": 103
+      },
+      "195": {
+        "index": 116
+      },
+      "196": {
+        "index": 108
+      },
+      "197": {
+        "index": 71
+      },
+      "200": {
+        "bibliography": 42,
+        "web": 0
+      },
+      "201": {
+        "bibliography": 44,
+        "web": 0
+      },
+      "202": {
+        "bibliography": 35,
+        "web": 0
+      },
+      "203": {
+        "bibliography": 36,
+        "web": 13
+      }
+    },
+    "unparsed": 0
+  },
+  "checks": {
+    "register_readback_exact": true,
+    "index_rows_unique": true,
+    "normalized_reference_duplicates": 0,
+    "unparsed_dot_leader_rows": 0,
+    "invalid_numeric_locators": 0,
+    "site_numbers_1_through_13": true,
+    "visual_collation": false,
+    "pdf_200_native_text_available": false,
+    "bibliographic_independent_verification": false,
+    "wordPress_live_inventory": false
+  },
+  "flagged_index": [
+    {
+      "id": "I035",
+      "reference": "1 Cronache 11,12",
+      "flags": [
+        "candidate_reference_check_not_corrected",
+        "A1_known_refuso_do_not_reopen"
+      ]
+    },
+    {
+      "id": "I037",
+      "reference": "2 Cronache 2,25",
+      "flags": [
+        "candidate_reference_check_not_corrected"
+      ]
+    },
+    {
+      "id": "I062",
+      "reference": "Esodo 10, 25",
+      "flags": [
+        "candidate_reference_check_not_corrected"
+      ]
+    },
+    {
+      "id": "I076",
+      "reference": "Esodo 25, 33; 34;",
+      "flags": [
+        "trailing_punctuation"
+      ]
+    },
+    {
+      "id": "I102",
+      "reference": "Genesi 1, 11.",
+      "flags": [
+        "trailing_punctuation"
+      ]
+    },
+    {
+      "id": "I103",
+      "reference": "Genesi 1,11-12.",
+      "flags": [
+        "trailing_punctuation"
+      ]
+    },
+    {
+      "id": "I119",
+      "reference": "Genesi 9,20.",
+      "flags": [
+        "trailing_punctuation"
+      ]
+    },
+    {
+      "id": "I124",
+      "reference": "Genesi 12, 2.",
+      "flags": [
+        "trailing_punctuation"
+      ]
+    },
+    {
+      "id": "I125",
+      "reference": "Genesi 12, 5-6.",
+      "flags": [
+        "trailing_punctuation"
+      ]
+    },
+    {
+      "id": "I140",
+      "reference": "Genesi 35,8.",
+      "flags": [
+        "trailing_punctuation"
+      ]
+    },
+    {
+      "id": "I192",
+      "reference": "Giudici 8,7",
+      "flags": [
+        "trailing_punctuation"
+      ]
+    },
+    {
+      "id": "I198",
+      "reference": "Giudici 19,2",
+      "flags": [
+        "candidate_reference_check_not_corrected"
+      ]
+    },
+    {
+      "id": "I218",
+      "reference": "Isaia 41",
+      "flags": [
+        "non_specific"
+      ]
+    },
+    {
+      "id": "I270",
+      "reference": "Marco 15, 16-17.",
+      "flags": [
+        "trailing_punctuation"
+      ]
+    },
+    {
+      "id": "I310",
+      "reference": "Numeri 13, 23.",
+      "flags": [
+        "trailing_punctuation"
+      ]
+    },
+    {
+      "id": "I351",
+      "reference": "2 Re",
+      "flags": [
+        "non_specific"
+      ]
+    },
+    {
+      "id": "I356",
+      "reference": "Salmo 23, 1-9",
+      "flags": [
+        "candidate_reference_check_not_corrected"
+      ]
+    },
+    {
+      "id": "I359",
+      "reference": "Salmo 30",
+      "flags": [
+        "non_specific"
+      ]
+    },
+    {
+      "id": "I368",
+      "reference": "Salmo 96 (95), 11-12",
+      "flags": [
+        "dual_numbering"
+      ]
+    },
+    {
+      "id": "I369",
+      "reference": "Salmo 104 (103), 14",
+      "flags": [
+        "dual_numbering"
+      ]
+    }
+  ],
+  "baseline": {
+    "plants": 261,
+    "quotes": 390,
+    "terms": 251,
+    "medicine": 218,
+    "sources_coverage": 2636,
+    "passage_terms": 500,
+    "identifications": 750,
+    "coverage_signals": {
+      "quote_without_source": 1,
+      "term_without_source": 15,
+      "source_without_links": 29
+    }
+  },
+  "reserves": [
+    "Page PDF200 printed198 no native text returned; facsimile/bytes unauthorized; cannot assert blank.",
+    "Column boundaries and glyphs unverified; bibliographic segmentation provisional, no DOI/title correction yet.",
+    "Bible numbering, variants and refusi require targeted checks in P03, known A1 corrections not reopened.",
+    "All prior reserves including BIB-R05 maintained, no WP modifications.",
+    "Bibliographic line joining/dehyphenation and column segmentation may affect spelling; no source metadata changes proposed.",
+    "Punctuation and dual Psalm numbering preserved; chapter/book references not expanded; candidates not asserted as confirmed errors. A1 1 Chronicles refuso already dealt with, no reopen.",
+    "No automatic inference of 8 missing quotes from 398 vs 390; no comparison yet with live records.",
+    "All existing reserves remain unchanged: BIB-R05, facsimile/apices, H5669/H6016, H1061/H1063, Ap15:6, myrtos, 28 comparative/unresolved and 4 contextual unpublished, other philological/bibliographic/taxonomic/technical reserves, physical backup/restore and HTTP/browser not certified."
+  ],
+  "constraints": {
+    "wordpress_calls": 0,
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images_created": 0,
+    "A1_A7": "closed_with_reserves",
+    "A8": "started_P01",
+    "B": "not_started",
+    "P02": "not_started"
+  },
+  "next": "Formal review/approval of P01 with documentary reserve; P02 read-only inventory only after gate. Attempt access to printed 198/facsimile if available, retain unresolved reserve otherwise.",
+  "document_type": "journal",
+  "steps": [
+    "Retrieved five requested files at plan commit; read current roadmap and reserve matrix.",
+    "Located original library PDF, 18,254,842 bytes; materialization denied; native pages 196–199 and 201–206 returned; PDF200 omitted, image request denied.",
+    "Generated factual index and bibliographic register by page/column; exact reread verified.",
+    "Checked unique normalized keys, numeric localizers, reference classes and numbered web items. No live WP access.",
+    "Preserve previous reserves append-only; report P01 before P02."
+  ]
+}
