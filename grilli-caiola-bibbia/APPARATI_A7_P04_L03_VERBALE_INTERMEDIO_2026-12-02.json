@@ -1,0 +1,129 @@
+{
+  "phase": "A7-P04-L03",
+  "date": "2026-12-02",
+  "status": "partial_application_verified_pending_wordpress_admin_reconcile",
+  "proposal_commit": "0d811ede406c7a109c6c967c0c8a6dfb6c7fb939",
+  "parent_report_commit": "5d36291312ff262e115c49b79ecdcda40d6d7f18",
+  "counts": {
+    "new_passage_terms": 3,
+    "identification_updates": 2,
+    "content_updates": 2,
+    "source_citation_locator_updates": 1,
+    "new_sources": 0,
+    "new_terms": 0,
+    "new_identifications": 0
+  },
+  "reserves": [
+    "All prior reserves including H5669 H6016; 28 unresolved and 4 contextual forms preserved; no absence-from-corpus inference.",
+    "H1061/H1063: #10260, #10225 and relation #7379 still contain outdated H1061; targeted correction proposed L03, not executed. #7419 already H1063; unchanged.",
+    "No physical backup/restore or public HTTP/browser verified. Audit and publishing separate; no atomicity guarantee. No A6 reopened."
+  ],
+  "wordpress_writes": "2 existing published content updates, 3 passage-term links, 1 pending plan (3 operations not applied)",
+  "admin_gate": "atlas-reconcile-preview; approval exclusively in WordPress admin panel; verify before applying",
+  "next": "User approves existing plan in WordPress admin; then read status, verify three applied relations and protected fields, final renderer, reconcile inventory, conclude L03. A7 remains open, A8/B not started.",
+  "constraints": {
+    "A1_A6": "closed",
+    "A7": "open",
+    "A8": "not_started",
+    "B": "not_started",
+    "wpvibe_calls": 0,
+    "images": 0,
+    "L03_wordpress_writes": "2 existing published content updates, 3 passage-term links, 1 pending plan (3 operations not applied)"
+  },
+  "approval": {
+    "date": "2026-12-02",
+    "G14_report": "approved",
+    "L02_report": "approved",
+    "L03_proposal": "approved including supplementary corrections",
+    "L02_approval_commit": "c2cb24bb0df6917552a0436bf227bbf06398db6d"
+  },
+  "residual_checks": {
+    "backup": "UpdraftPlus 02/12 09:56:19 CET metadata only; five standard components",
+    "schema": true,
+    "comparison_snapshots": 10,
+    "exact_original_html_meta": 2,
+    "direct_resources_reopened": 4,
+    "duplicate_candidate_passage_terms": 0,
+    "pending_plan_before": null
+  },
+  "execution": {
+    "content_updates": [
+      {
+        "id": 10260,
+        "modified_gmt": "2026-12-02 19:50:58",
+        "exact_reread": true
+      },
+      {
+        "id": 10225,
+        "modified_gmt": "2026-12-02 19:50:59",
+        "exact_reread": true
+      }
+    ],
+    "passage_terms": [
+      {
+        "id": 513,
+        "quote_id": 10259,
+        "term_id": 10308
+      },
+      {
+        "id": 514,
+        "quote_id": 5952,
+        "term_id": 10309
+      },
+      {
+        "id": 515,
+        "quote_id": 10260,
+        "term_id": 10310
+      }
+    ],
+    "relations_reread": 3,
+    "duplicates": 0,
+    "local_renderer_ids": [
+      10225,
+      10259,
+      5952,
+      10260,
+      10308,
+      10309,
+      10310
+    ],
+    "local_renderer_ok": 7,
+    "warnings": 0,
+    "public_http_verified": false,
+    "unchanged_ids": [
+      747,
+      568,
+      7419
+    ],
+    "reconciliation_pending": {
+      "plan_id": "b0c30959-5946-4d59-913d-0261ae4acada",
+      "approval_url": "https://piantedellabibbia.altervista.org/wp-admin/admin.php?page=pdba-reconcile",
+      "status": "pending",
+      "applied": false,
+      "operations": [
+        {
+          "id": 748,
+          "term_id": 10308,
+          "fingerprint": "587af5afd3af25aacfcd7349820e406c812db95a6b7c75ee1a5080814b495e5d"
+        },
+        {
+          "id": 749,
+          "term_id": 10310,
+          "fingerprint": "93b931335c95df07c43d8e13ba58abce0a65893d3406c902a6610244bb36926d"
+        },
+        {
+          "id": 7379,
+          "locator": "Isaia 28:4; bikkūrāh H1063 nell’interlineare consultato, non təʾēnāh",
+          "fingerprint": "eb6c8fd416302c4d799620d5c6cfe409c0bb41720b66a05f27f14d2f93dc420b"
+        }
+      ],
+      "no_merge": true,
+      "passage_term_snapshots": [
+        513,
+        515
+      ]
+    }
+  },
+  "document_type": "verbale_intermedio",
+  "journal_commit": "7fa69fd650dc82f7396a08d37da2fd553e01b11a"
+}
