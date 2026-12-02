@@ -1,0 +1,2030 @@
+{
+  "phase": "A6-P05",
+  "date": "2026-12-02",
+  "status": "reconciled_with_reserves_pending_closure_approval",
+  "method": "Single structural reconciliation of the full Table 11: reuse P02/P03 and approved P04 lot readbacks, verify live inventory and relation identifiers; not a new philological or taxonomic audit.",
+  "counts": {
+    "reference_links": 67,
+    "assertions": 53,
+    "reused": 22,
+    "l01": 22,
+    "l02": 18,
+    "l03": 3,
+    "reserve_only": 2,
+    "new_quotes": 17,
+    "existing_updates": 15,
+    "editorial_refinements": 3,
+    "body_operations": 18,
+    "new_sources": 38,
+    "bibliographic_links": 73,
+    "term_links": 9,
+    "identifications": 10
+  },
+  "checks": {
+    "all_67_unique": true,
+    "all_53_assertions": true,
+    "p3_id_set": true,
+    "mapping_exact": true,
+    "source_38": true,
+    "bib_73": true,
+    "terms_9": true,
+    "idents_10": true,
+    "new_quote_17": true,
+    "l1_13": true,
+    "footnote": true,
+    "prior_journals_verified": true
+  },
+  "checkpoints": {
+    "p2": {
+      "file": "APPARATI_A6_P02_MATRICE_CONCORDANZA_2026-12-02.json",
+      "blob": "348331a2cad5f93f1543290463be0695282a98db"
+    },
+    "p3": {
+      "file": "APPARATI_A6_P03_MATRICE_SCIENTIFICA_2026-12-02.json",
+      "blob": "f0dfcdccddb74461e47920a0c4cf93e6948721af"
+    },
+    "p1": {
+      "file": "APPARATI_A6_P04_L01_PROPOSTA_2026-12-02.json",
+      "blob": "38fd2a994c24dcf686726f8a28550c5d786eed56"
+    },
+    "a1": {
+      "file": "APPARATI_A6_P04_L01_APPLICAZIONE_2026-12-02.json",
+      "blob": "ecafeeb1ea70daf3c89de7b0f1749adec532fc2d"
+    },
+    "pL2": {
+      "file": "APPARATI_A6_P04_L02_PROPOSTA_2026-12-02.json",
+      "blob": "eeb7caa1a65b3832fa16623397ee37527a34f8e5"
+    },
+    "a2": {
+      "file": "APPARATI_A6_P04_L02_APPLICAZIONE_2026-12-02.json",
+      "blob": "f72d9ac72a1587a28436669e0c03cbf07dcfc51f"
+    },
+    "pL3": {
+      "file": "APPARATI_A6_P04_L03_PROPOSTA_2026-12-02.json",
+      "blob": "c3c4058af94a827e49dacc16cec170f9770e1e5b"
+    },
+    "a3": {
+      "file": "APPARATI_A6_P04_L03_APPLICAZIONE_2026-12-02.json",
+      "blob": "8a198539f0ace7085e7d31252cf988608feb3b25"
+    }
+  },
+  "rows": [
+    {
+      "id": "T11-01-S01-R1",
+      "assertion_id": "T11-01-S01",
+      "ref": "Nm 11:5",
+      "label": "Aglio",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        626
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 626,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-02-S01-R1",
+      "assertion_id": "T11-02-S01",
+      "ref": "Pr 5:4–5",
+      "label": "Assenzio",
+      "printed_page": 188,
+      "baseline": "L",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        10254
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10254,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-02-S01-R2",
+      "assertion_id": "T11-02-S01",
+      "ref": "Am 6:12",
+      "label": "Assenzio",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        1361
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 1361,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S01-R1",
+      "assertion_id": "T11-03-S01",
+      "ref": "Am 2:9",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "L",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        10255
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10255,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S01-R2",
+      "assertion_id": "T11-03-S01",
+      "ref": "1Re 5:13",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        271
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 271,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S01-R3",
+      "assertion_id": "T11-03-S01",
+      "ref": "2Re 14:9",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        293
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 293,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S01-R4",
+      "assertion_id": "T11-03-S01",
+      "ref": "Ez 17:3",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "L",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        10256
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10256,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S02-R1",
+      "assertion_id": "T11-03-S02",
+      "ref": "Gdc 9:15",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        270
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 270,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S02-R2",
+      "assertion_id": "T11-03-S02",
+      "ref": "Ez 31:3–10",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        10257
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10257,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S03-R1",
+      "assertion_id": "T11-03-S03",
+      "ref": "Ct 5:15",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "L",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        10258
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10258,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S04-R1",
+      "assertion_id": "T11-03-S04",
+      "ref": "Sal 29:5",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        296
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 296,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S04-R2",
+      "assertion_id": "T11-03-S04",
+      "ref": "Is 41:19",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "E",
+      "record_ids": [
+        531
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 531,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S05-R1",
+      "assertion_id": "T11-03-S05",
+      "ref": "Sir 24:1–13",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        7755
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 7755,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-03-S06-R1",
+      "assertion_id": "T11-03-S06",
+      "ref": "Sal 92:13",
+      "label": "Cedro del Libano",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        274
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 274,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-04-S01-R1",
+      "assertion_id": "T11-04-S01",
+      "ref": "Nm 11:5",
+      "label": "Cipolla",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        626
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 626,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-05-S01-R1",
+      "assertion_id": "T11-05-S01",
+      "ref": "Is 55:12–13",
+      "label": "Cipresso",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "E",
+      "record_ids": [
+        532
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 532,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-05-S02-R1",
+      "assertion_id": "T11-05-S02",
+      "ref": "Sir 24:1–13",
+      "label": "Cipresso",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        7755
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 7755,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-06-S01-R1",
+      "assertion_id": "T11-06-S01",
+      "ref": "1Mac 14:12",
+      "label": "Fico",
+      "printed_page": 188,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10259
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10259,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-06-S02-R1",
+      "assertion_id": "T11-06-S02",
+      "ref": "Gdc 9:10–11",
+      "label": "Fico",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        191
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 191,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-06-S02-R2",
+      "assertion_id": "T11-06-S02",
+      "ref": "Is 28:4",
+      "label": "Fico",
+      "printed_page": 188,
+      "baseline": "L",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        10260
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10260,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-07-S01-R1",
+      "assertion_id": "T11-07-S01",
+      "ref": "Sir 24:1–15",
+      "label": "Gàlbano",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "E",
+      "record_ids": [
+        1144
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 1144,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-08-S01-R1",
+      "assertion_id": "T11-08-S01",
+      "ref": "Dn 13:2–3",
+      "label": "Giglio",
+      "printed_page": 188,
+      "baseline": "R",
+      "scientific_verdict": "T",
+      "record_ids": [
+        1859
+      ],
+      "disposition": "L03_contextual",
+      "record_status": [
+        {
+          "id": 1859,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-08-S01-R2",
+      "assertion_id": "T11-08-S01",
+      "ref": "Ct 6:2",
+      "label": "Giglio",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        1858
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 1858,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-09-S01-R1",
+      "assertion_id": "T11-09-S01",
+      "ref": "Mt 2:11",
+      "label": "Incenso",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "T",
+      "record_ids": [
+        773
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 773,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-09-S02-R1",
+      "assertion_id": "T11-09-S02",
+      "ref": "Sir 24:1–15",
+      "label": "Incenso",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "E",
+      "record_ids": [
+        1144
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 1144,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-10-S01-R1",
+      "assertion_id": "T11-10-S01",
+      "ref": "1Re 5:13",
+      "label": "Issòpo",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        271
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 271,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-11-S01-R1",
+      "assertion_id": "T11-11-S01",
+      "ref": "Mt 2:11",
+      "label": "Mirra",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "T",
+      "record_ids": [
+        773
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 773,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-11-S02-R1",
+      "assertion_id": "T11-11-S02",
+      "ref": "Sir 24:1–15",
+      "label": "Mirra",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        1144
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 1144,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-12-S01-R1",
+      "assertion_id": "T11-12-S01",
+      "ref": "Is 41:19",
+      "label": "Mirto",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        531
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 531,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-12-S02-R1",
+      "assertion_id": "T11-12-S02",
+      "ref": "Is 55:12–13",
+      "label": "Mirto",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "E",
+      "record_ids": [
+        532
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 532,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-12-S03-R1",
+      "assertion_id": "T11-12-S03",
+      "ref": "Is 41:19",
+      "label": "Mirto",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "E",
+      "record_ids": [
+        531
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 531,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-13-S01-R1",
+      "assertion_id": "T11-13-S01",
+      "ref": "Is 35:1–2",
+      "label": "Narciso",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        2192
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 2192,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S01-R1",
+      "assertion_id": "T11-14-S01",
+      "ref": "Os 14:7",
+      "label": "Olivo",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        5990
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 5990,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S01-R2",
+      "assertion_id": "T11-14-S01",
+      "ref": "Is 41:19",
+      "label": "Olivo",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        531
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 531,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S02-R1",
+      "assertion_id": "T11-14-S02",
+      "ref": "Sir 24:19",
+      "label": "Olivo",
+      "printed_page": 188,
+      "baseline": "R",
+      "scientific_verdict": "R",
+      "record_ids": [],
+      "disposition": "reserve_only",
+      "reason": "CEI2008 and Greek digital verse directly reread: invitation to eat Wisdom's fruit; olive at v14; no silent emendation; edition dependence remains.",
+      "record_status": []
+    },
+    {
+      "id": "T11-14-S02-R2",
+      "assertion_id": "T11-14-S02",
+      "ref": "Sal 52:10",
+      "label": "Olivo",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        5992
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 5992,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S03-R1",
+      "assertion_id": "T11-14-S03",
+      "ref": "Gdc 9:8–9",
+      "label": "Olivo",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "E",
+      "record_ids": [
+        191
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 191,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S04-R1",
+      "assertion_id": "T11-14-S04",
+      "ref": "Ger 11:16",
+      "label": "Olivo",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        5994
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 5994,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S05-R1",
+      "assertion_id": "T11-14-S05",
+      "ref": "Gen 8:11",
+      "label": "Olivo",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        139
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 139,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S06-R1",
+      "assertion_id": "T11-14-S06",
+      "ref": "Is 41:19",
+      "label": "Olivo",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "E",
+      "record_ids": [
+        531
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 531,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-14-S07-R1",
+      "assertion_id": "T11-14-S07",
+      "ref": "Sir 24:1–14",
+      "label": "Olivo",
+      "printed_page": 188,
+      "baseline": "P",
+      "scientific_verdict": "E",
+      "record_ids": [
+        2051
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 2051,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-15-S01-R1",
+      "assertion_id": "T11-15-S01",
+      "ref": "2Re 7:1",
+      "label": "Orzo",
+      "printed_page": 188,
+      "baseline": "R",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        6022
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 6022,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-16-S01-R1",
+      "assertion_id": "T11-16-S01",
+      "ref": "Ct 7:8",
+      "label": "Palma da dattero",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        320
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 320,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-16-S02-R1",
+      "assertion_id": "T11-16-S02",
+      "ref": "Gv 12:12–13",
+      "label": "Palma da dattero",
+      "printed_page": 188,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        321
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 321,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-16-S03-R1",
+      "assertion_id": "T11-16-S03",
+      "ref": "Gb 29:19",
+      "label": "Palma da dattero",
+      "printed_page": 189,
+      "baseline": "R",
+      "scientific_verdict": "R",
+      "record_ids": [],
+      "disposition": "reserve_only",
+      "reason": "CEI2008 directly reread: v18 phoenix, v19 roots/dew; other versions and critical apparatus not collated here; no Phoenix dactylifera association.",
+      "record_status": []
+    },
+    {
+      "id": "T11-16-S04-R1",
+      "assertion_id": "T11-16-S04",
+      "ref": "Sir 24:1–14",
+      "label": "Palma da dattero",
+      "printed_page": 189,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        2051
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 2051,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-16-S05-R1",
+      "assertion_id": "T11-16-S05",
+      "ref": "Sal 92:13",
+      "label": "Palma da dattero",
+      "printed_page": 189,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        274
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 274,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-17-S01-R1",
+      "assertion_id": "T11-17-S01",
+      "ref": "Nm 11:5",
+      "label": "Porro",
+      "printed_page": 189,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        626
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 626,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-18-S01-R1",
+      "assertion_id": "T11-18-S01",
+      "ref": "Sir 24:1–14",
+      "label": "Platano",
+      "printed_page": 189,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        2051
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 2051,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-19-S01-R1",
+      "assertion_id": "T11-19-S01",
+      "ref": "Is 6:13",
+      "label": "Quercia",
+      "printed_page": 189,
+      "baseline": "R",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        568
+      ],
+      "disposition": "L03_contextual",
+      "record_status": [
+        {
+          "id": 568,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-20-S01-R1",
+      "assertion_id": "T11-20-S01",
+      "ref": "Sir 24:1–14",
+      "label": "Rosa",
+      "printed_page": 189,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        2051
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 2051,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-21-S01-R1",
+      "assertion_id": "T11-21-S01",
+      "ref": "Is 6:13",
+      "label": "Terebinto",
+      "printed_page": 189,
+      "baseline": "R",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        568
+      ],
+      "disposition": "L03_contextual",
+      "record_status": [
+        {
+          "id": 568,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-21-S02-R1",
+      "assertion_id": "T11-21-S02",
+      "ref": "Sir 24:1–16",
+      "label": "Terebinto",
+      "printed_page": 189,
+      "baseline": "C",
+      "scientific_verdict": "C_reused",
+      "record_ids": [
+        571
+      ],
+      "disposition": "P02_reused",
+      "record_status": [
+        {
+          "id": 571,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-22-S01-R1",
+      "assertion_id": "T11-22-S01",
+      "ref": "1Mac 14:12",
+      "label": "Vite",
+      "printed_page": 189,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10259
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10259,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-22-S02-R1",
+      "assertion_id": "T11-22-S02",
+      "ref": "Gdc 9:12–13",
+      "label": "Vite",
+      "printed_page": 189,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        191
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 191,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-22-S03-R1",
+      "assertion_id": "T11-22-S03",
+      "ref": "Os 10:1",
+      "label": "Vite",
+      "printed_page": 189,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10261
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10261,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-22-S04-R1",
+      "assertion_id": "T11-22-S04",
+      "ref": "Sir 24:1–17",
+      "label": "Vite",
+      "printed_page": 189,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10262
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10262,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-23-S01-R1",
+      "assertion_id": "T11-23-S01",
+      "ref": "Ct 4:13–14",
+      "label": "Zafferano",
+      "printed_page": 189,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        717
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 717,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-N01-R1",
+      "assertion_id": "T11-N01",
+      "ref": "Gen 3:1–7",
+      "label": "Albero della conoscenza",
+      "printed_page": 189,
+      "baseline": "P",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10263
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10263,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-N02-R1",
+      "assertion_id": "T11-N02",
+      "ref": "Dt 12:2–3",
+      "label": "Alberi e pali sacri",
+      "printed_page": 189,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10264
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10264,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-N02-R2",
+      "assertion_id": "T11-N02",
+      "ref": "Es 34:13",
+      "label": "Alberi e pali sacri",
+      "printed_page": 189,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10265
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10265,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-N03-R1",
+      "assertion_id": "T11-N03",
+      "ref": "Gen 2:9",
+      "label": "Albero della vita",
+      "printed_page": 189,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10266
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10266,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-N03-R2",
+      "assertion_id": "T11-N03",
+      "ref": "Gen 3:24",
+      "label": "Albero della vita",
+      "printed_page": 189,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10267
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10267,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-N03-R3",
+      "assertion_id": "T11-N03",
+      "ref": "Pr 11:30",
+      "label": "Albero della vita",
+      "printed_page": 189,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10268
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10268,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-N03-R4",
+      "assertion_id": "T11-N03",
+      "ref": "Ap 22:2",
+      "label": "Albero della vita",
+      "printed_page": 189,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10269
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10269,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-N04-R1",
+      "assertion_id": "T11-N04",
+      "ref": "Sal 1:3",
+      "label": "Albero presso corsi d'acqua",
+      "printed_page": 189,
+      "baseline": "L",
+      "scientific_verdict": "E",
+      "record_ids": [
+        10270
+      ],
+      "disposition": "L02_new_passage",
+      "record_status": [
+        {
+          "id": 10270,
+          "status": "publish"
+        }
+      ]
+    },
+    {
+      "id": "T11-N05-R1",
+      "assertion_id": "T11-N05",
+      "ref": "Gen 3:18",
+      "label": "Vegetazione spinosa",
+      "printed_page": 189,
+      "baseline": "P",
+      "scientific_verdict": "Q",
+      "record_ids": [
+        929
+      ],
+      "disposition": "L01_integrated",
+      "record_status": [
+        {
+          "id": 929,
+          "status": "publish"
+        }
+      ]
+    }
+  ],
+  "footnote": {
+    "id": "T11-F01",
+    "printed_page": 189,
+    "record_id": 1859,
+    "disposition": "L03_contextual; anthroponym, no botanical occurrence; not counted among the 67 reference links"
+  },
+  "live_checks": {
+    "sourceChecks": [
+      [
+        10169,
+        true
+      ],
+      [
+        10170,
+        true
+      ],
+      [
+        10171,
+        true
+      ],
+      [
+        10172,
+        true
+      ],
+      [
+        10173,
+        true
+      ],
+      [
+        10174,
+        true
+      ],
+      [
+        10175,
+        true
+      ],
+      [
+        10176,
+        true
+      ],
+      [
+        10177,
+        true
+      ],
+      [
+        10178,
+        true
+      ],
+      [
+        10179,
+        true
+      ],
+      [
+        10180,
+        true
+      ],
+      [
+        10206,
+        true
+      ],
+      [
+        10207,
+        true
+      ],
+      [
+        10208,
+        true
+      ],
+      [
+        10209,
+        true
+      ],
+      [
+        10210,
+        true
+      ],
+      [
+        10211,
+        true
+      ],
+      [
+        10212,
+        true
+      ],
+      [
+        10213,
+        true
+      ],
+      [
+        10214,
+        true
+      ],
+      [
+        10215,
+        true
+      ],
+      [
+        10216,
+        true
+      ],
+      [
+        10217,
+        true
+      ],
+      [
+        10218,
+        true
+      ],
+      [
+        10219,
+        true
+      ],
+      [
+        10220,
+        true
+      ],
+      [
+        10221,
+        true
+      ],
+      [
+        10222,
+        true
+      ],
+      [
+        10223,
+        true
+      ],
+      [
+        10224,
+        true
+      ],
+      [
+        10225,
+        true
+      ],
+      [
+        10226,
+        true
+      ],
+      [
+        10227,
+        true
+      ],
+      [
+        10228,
+        true
+      ],
+      [
+        10229,
+        true
+      ],
+      [
+        10288,
+        true
+      ],
+      [
+        10289,
+        true
+      ]
+    ],
+    "bibCheck": [
+      [
+        7335,
+        true
+      ],
+      [
+        7336,
+        true
+      ],
+      [
+        7337,
+        true
+      ],
+      [
+        7338,
+        true
+      ],
+      [
+        7339,
+        true
+      ],
+      [
+        7340,
+        true
+      ],
+      [
+        7341,
+        true
+      ],
+      [
+        7342,
+        true
+      ],
+      [
+        7343,
+        true
+      ],
+      [
+        7344,
+        true
+      ],
+      [
+        7345,
+        true
+      ],
+      [
+        7346,
+        true
+      ],
+      [
+        7347,
+        true
+      ],
+      [
+        7348,
+        true
+      ],
+      [
+        7349,
+        true
+      ],
+      [
+        7350,
+        true
+      ],
+      [
+        7351,
+        true
+      ],
+      [
+        7352,
+        true
+      ],
+      [
+        7353,
+        true
+      ],
+      [
+        7354,
+        true
+      ],
+      [
+        7355,
+        true
+      ],
+      [
+        7356,
+        true
+      ],
+      [
+        7357,
+        true
+      ],
+      [
+        7358,
+        true
+      ],
+      [
+        7359,
+        true
+      ],
+      [
+        7360,
+        true
+      ],
+      [
+        7361,
+        true
+      ],
+      [
+        7362,
+        true
+      ],
+      [
+        7363,
+        true
+      ],
+      [
+        7364,
+        true
+      ],
+      [
+        7365,
+        true
+      ],
+      [
+        7366,
+        true
+      ],
+      [
+        7367,
+        true
+      ],
+      [
+        7368,
+        true
+      ],
+      [
+        7369,
+        true
+      ],
+      [
+        7370,
+        true
+      ],
+      [
+        7371,
+        true
+      ],
+      [
+        7372,
+        true
+      ],
+      [
+        7373,
+        true
+      ],
+      [
+        7374,
+        true
+      ],
+      [
+        7375,
+        true
+      ],
+      [
+        7376,
+        true
+      ],
+      [
+        7377,
+        true
+      ],
+      [
+        7378,
+        true
+      ],
+      [
+        7379,
+        true
+      ],
+      [
+        7380,
+        true
+      ],
+      [
+        7381,
+        true
+      ],
+      [
+        7382,
+        true
+      ],
+      [
+        7383,
+        true
+      ],
+      [
+        7384,
+        true
+      ],
+      [
+        7385,
+        true
+      ],
+      [
+        7386,
+        true
+      ],
+      [
+        7387,
+        true
+      ],
+      [
+        7388,
+        true
+      ],
+      [
+        7389,
+        true
+      ],
+      [
+        7390,
+        true
+      ],
+      [
+        7391,
+        true
+      ],
+      [
+        7392,
+        true
+      ],
+      [
+        7393,
+        true
+      ],
+      [
+        7394,
+        true
+      ],
+      [
+        7395,
+        true
+      ],
+      [
+        7396,
+        true
+      ],
+      [
+        7397,
+        true
+      ],
+      [
+        7398,
+        true
+      ],
+      [
+        7399,
+        true
+      ],
+      [
+        7400,
+        true
+      ],
+      [
+        7401,
+        true
+      ],
+      [
+        7402,
+        true
+      ],
+      [
+        7403,
+        true
+      ],
+      [
+        7404,
+        true
+      ],
+      [
+        7405,
+        true
+      ],
+      [
+        7406,
+        true
+      ],
+      [
+        7407,
+        true
+      ]
+    ],
+    "termCheck": [
+      [
+        504,
+        true
+      ],
+      [
+        505,
+        true
+      ],
+      [
+        506,
+        true
+      ],
+      [
+        507,
+        true
+      ],
+      [
+        508,
+        true
+      ],
+      [
+        509,
+        true
+      ],
+      [
+        510,
+        true
+      ],
+      [
+        511,
+        true
+      ],
+      [
+        512,
+        true
+      ]
+    ],
+    "identCheck": [
+      [
+        742,
+        true
+      ],
+      [
+        743,
+        true
+      ],
+      [
+        744,
+        true
+      ],
+      [
+        745,
+        true
+      ],
+      [
+        746,
+        true
+      ],
+      [
+        747,
+        true
+      ],
+      [
+        748,
+        true
+      ],
+      [
+        749,
+        true
+      ],
+      [
+        750,
+        true
+      ],
+      [
+        751,
+        true
+      ]
+    ],
+    "newQuoteChecks": [
+      [
+        10254,
+        true
+      ],
+      [
+        10255,
+        true
+      ],
+      [
+        10256,
+        true
+      ],
+      [
+        10257,
+        true
+      ],
+      [
+        10258,
+        true
+      ],
+      [
+        10259,
+        true
+      ],
+      [
+        10260,
+        true
+      ],
+      [
+        10261,
+        true
+      ],
+      [
+        10262,
+        true
+      ],
+      [
+        10263,
+        true
+      ],
+      [
+        10264,
+        true
+      ],
+      [
+        10265,
+        true
+      ],
+      [
+        10266,
+        true
+      ],
+      [
+        10267,
+        true
+      ],
+      [
+        10268,
+        true
+      ],
+      [
+        10269,
+        true
+      ],
+      [
+        10270,
+        true
+      ]
+    ],
+    "l1Checks": [
+      [
+        271,
+        true
+      ],
+      [
+        270,
+        true
+      ],
+      [
+        531,
+        true
+      ],
+      [
+        532,
+        true
+      ],
+      [
+        191,
+        true
+      ],
+      [
+        1144,
+        true
+      ],
+      [
+        1858,
+        true
+      ],
+      [
+        773,
+        true
+      ],
+      [
+        5994,
+        true
+      ],
+      [
+        2051,
+        true
+      ],
+      [
+        6022,
+        true
+      ],
+      [
+        717,
+        true
+      ],
+      [
+        929,
+        true
+      ]
+    ],
+    "inventory_quote_count": 390,
+    "scope": "structural fields; exact locators and body checks reused from application journals"
+  },
+  "reserves": [
+    "All A1–A5 reserves and A6-P01 reserves retained. No facsimile review, no independent biblical text or exegesis in P02.",
+    "Coordinate comparison uses observed aliases, direct intervals, title scan and three confirmed alternate-numbering coordinates; missing means no appropriate independent sheet located, not absence from whole site. Coverage of wide ranges and semantic relevance distinguished; no creation quota.",
+    "26 monographs were read and excerpts retained; no all-site full-text search; all baseline linked lemma/plant IDs resolved, nine specific lemma bodies reread; source relations checked but individual editions/primary sources not reread in P02.",
+    "pdb_symbolism readable but not listed in atlas-schema quote fields; exact field text not located in local main of #139, where body discussion appears. No conclusion about write support or universal renderer behavior; no HTTP/head/CSS audit. Prefer scientific proposals for visible body, pending P03/P04.",
+    "No WP modifications, WPVibe calls or images; A1–A5 closed, A7–A8 not started, BIB-R05 retained.",
+    "All prior reservations retained. P03 checks focus on passage and interpretation, no fresh verification of every taxonomy or individual bibliography.",
+    "Some source passages available only as indexed extracts; no complete critical apparatus, direct primary-language collation only targeted Sir24 and reported Job variant. Secondary academic citations contextual, not independent authority on every verse. No page facsimile read. Source access register in journal.",
+    "No WordPress access or mutation this turn; no WPVibe; no new images; A1–A5 closed, A7–A8 not started, BIB-R05 retained.",
+    "All actions are candidates, not approvals; no automatic creation. 2 unresolved coordinates Sir24:19 and Gb29:19; no silent amendment.",
+    "All prior reserves retained, including facsimile and pdb_symbolism renderer/write. No new links to taxa or lemmas; galbanum #1758/#1756 already linked; #531 oil-tree and #532 conifer caution; #2051 olivo no automatic identification. No changes to meta or template.",
+    "Direct CEI chapter verse text checked in this turn, Ger11:16–17 resolved direct; Greek witness institutional digital text, not critical edition; Irenaeus translation, not Greek critical edition. 2023 chapter abstract only. No claims of independent full source collation in prior P03; current targeted rechecks documented.",
+    "Exact source search 2522 all statuses, six pages; separate live source inventory title scan; no semantic exhaustive dedup. Candidate exact titles to recheck before applying; backup not yet checked because no mutation authorized.",
+    "Contextual related IDs are references for editor, not authorized changes; the exact text of proposed paragraphs is stored. CEI chapter source for #2051 cited in prose, no duplicate source record. No WP writes, WPVibe calls or images.",
+    "Backup metadata only, no physical verification/restore. Local renderer main only, no public HTTP, CSS, JS, head SEO or external links verification.",
+    "This turn actually retrieved primary and scholarly pages directly; earlier P03/P04 proposal source-access claims not retrospectively verified solely by earlier GitHub record.",
+    "Historical duplicate relations not deleted; no new taxon or lemma or identification. All prior reservations retained.",
+    "All prior reservations retained. Direct CEI chapters and targeted verses read this turn; Greek Sir24:17 and 1Mac14:12 direct; Hebrew interlinear digital witnesses targeted, not critical edition/facsimile. Academic reception and historical Asherah literature not fully read; no unsupported historical claim.",
+    "Check complete exact title/URL dedup and source meta, live duplicate/backup immediately before application; some source existing record title narrower, user may decide to broaden later. P04-L01 closed operationally subject to approval of verbale, A7 and A8 not started.",
+    "No physical backup file/restore check, local renderer only.",
+    "Inventory relation endpoint omits locators; first strict comparison false for sources and identifications due to omitted fields, corrected via detailed atlas-relations: exact 45/45 and 10/10; no data correction needed.",
+    "CEI Ez31:3 note on possible textual emendation; retain Assyria wording as transmitted, propose clarification L03.",
+    "No exhaustive semantic duplicate guarantee; numeric gaps in IDs not counted as our records; no unapproved WP writes. All prior reserves maintained.",
+    "All prior A1–A6 reserves retained; no facsimile/critical apparatus, backup physical verification or public HTTP renderer verification.",
+    "No independent recollation of sources cited by Kanonge; previous external checks reused. BIB-R05 maintained.",
+    "Sir 24:19 and Job 29:19 remain without corrective publication; Ez31:3 alternative reading remains explicitly qualified; all earlier reservations, BIB-R05, facsimile, critical apparatus, pdb_symbolism, public HTTP and physical backup/restore unverified retained."
+  ],
+  "constraints": {
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A5": "closed",
+    "A7_A8": "not_started"
+  }
+}
