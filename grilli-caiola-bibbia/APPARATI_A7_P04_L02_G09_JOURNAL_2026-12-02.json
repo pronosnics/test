@@ -1,0 +1,129 @@
+{
+  "phase": "A7-P04-L02-G09",
+  "date": "2026-12-02",
+  "status": "scientific_proposal_final_pending_approval",
+  "user_instruction": "Verbale G08 approvato. G09 verifica e proposta definitiva, nessuna pubblicazione prima di nuova approvazione.",
+  "proposal": {
+    "path": "APPARATI_A7_P04_L02_G09_PROPOSTA_2026-12-02.json",
+    "commit": "79c2dd15016a38c2122ce88fed480572f2d6c363",
+    "blob": "d761a477c38e5add98584dc5fa159a2cb54ddcd7",
+    "verified": true
+  },
+  "counts": {
+    "new_terms": 2,
+    "new_locutions": 1,
+    "new_pdb_term_records": 3,
+    "new_sources": 5,
+    "reused_sources": 3,
+    "bibliographic_links": 10,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0
+  },
+  "preflight": {
+    "live_terms": 234,
+    "normalized_candidate_matches": 0,
+    "source_records": 2605,
+    "exact_title_doi_url_matches": 0,
+    "source_search_queries": 29,
+    "source_related_review": [
+      5730,
+      2340,
+      4384,
+      4362,
+      775,
+      10425,
+      10427
+    ],
+    "comparison_versions": {
+      "561": "2026-11-27 11:57:31",
+      "562": "2026-11-17 17:26:50",
+      "563": "2026-11-28 07:58:49",
+      "775": "2026-11-28 08:20:48",
+      "1556": "2026-11-27 03:29:37",
+      "2336": "2026-12-02 07:32:40",
+      "2340": "2026-11-24 20:10:06",
+      "2351": "2026-11-21 14:07:34",
+      "2353": "2026-11-21 14:08:02",
+      "2359": "2026-11-21 14:09:34",
+      "2455": "2026-11-27 13:14:55",
+      "2464": "2026-11-27 14:41:37",
+      "2540": "2026-11-27 14:41:05",
+      "4328": "2026-11-27 14:04:54",
+      "4362": "2026-11-23 17:22:57",
+      "4373": "2026-11-27 01:51:51",
+      "4384": "2026-11-23 19:32:52",
+      "5730": "2026-11-25 07:12:27",
+      "10413": "2026-12-02 15:44:06",
+      "10425": "2026-12-02 16:44:30",
+      "10427": "2026-12-02 16:44:33"
+    },
+    "reuse_versions": {
+      "775": "2026-11-28 08:20:48",
+      "10425": "2026-12-02 16:44:30",
+      "10427": "2026-12-02 16:44:33"
+    },
+    "backup": {
+      "status": "recent_success_database_reported",
+      "started_site": "2026-12-02T09:56:19+01:00",
+      "components_reported": 5,
+      "physical_files_verified": false,
+      "restore_tested": false
+    },
+    "schema": {
+      "type": "pdb_term",
+      "fields": "pdb_original_script,pdb_transliteration,pdb_gloss,pdb_language strings; no dedicated locution field exposed",
+      "ability": "atlas-create-draft accepts string content, title, slug and meta object; no private sanitizer simulation",
+      "observed_multiword_script": [
+        683,
+        1822,
+        2218,
+        2238,
+        2250
+      ],
+      "classification": "explicit in title, gloss, notes and body; kind property only in GitHub proposal, not sent as invented WP metadata",
+      "validation": "read-only compatibility plausible; actual acceptance and renderer test after explicit approval and before publication; stop if data mismatch"
+    },
+    "register_blob": "b12781de72a4ac1d00b8c1de69272f583a2fb7b7",
+    "matrix_blob": "3b7557d832ed529943990327e272ed30436fe9b1",
+    "p03_blob": "beb7a27465d064d26d07682edcf65d3725403ec8",
+    "quote_inventory": 390,
+    "quote_coordinate_results": {
+      "Ez31:8": [
+        2353
+      ],
+      "Gen35:8": [],
+      "Es25:5": [],
+      "Es25:9": [],
+      "Es25:12": [],
+      "Es30:1": [],
+      "Es30:5": []
+    },
+    "limitation": "Exact title/DOI/URL variants and normalized term scan plus targeted review, not exhaustive semantic equivalence."
+  },
+  "decisions": [
+    "Preserve scope 2 lemmas, 1 locution, 5 sources, 3 reuses, 10 links. Represent locution textually in pdb_term; no invented schema field; conditional on approved draft readback.",
+    "Reused #10425 and #10427 point to full chapters but titles and bodies focus on other verses; precise link locator, no modifications to existing records.",
+    "#5730 Rahlfs existing, incomplete metadata, keep unchanged; Swete separately documented edition, no independent-witness claim.",
+    "Bevacqua locator upgraded from abstract to text HTML pp. 34,36–37; retain facsimile reserve. Same DOI and candidate source, no additional source record.",
+    "Exact quote coordinates absent for Gen35:8 and checked Ex25/30 verses. Record candidate review separately; reconcile Swete vs Hebrew verse numbering first; no new citations or associations.",
+    "Gen12:6 and thymiama eleventh link remain separate."
+  ],
+  "reserves": [
+    "All prior reservations retained, including A1–A6, BIB-R05, A7 and G01–G08.",
+    "No forced botanical equivalence, no independent-witness claim for Swete/Rahlfs; no source #5730 metadata edits.",
+    "LSJ βάλανος standalone page unavailable, indexed pertinent sense checked; Bevacqua institutional facsimile restricted; extended text HTML read, no original page-by-page collation.",
+    "Locution classified textually, no dedicated structured field exposed; actual draft validation deferred until approval.",
+    "No physical backup verification/restore, no public renderer check in proposal phase, no exhaustive semantic duplicate guarantee.",
+    "No new passage terms, quotes, identifications, images or WPVibe. Gen12:6 and eleventh link separate."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "B": "not_started"
+  },
+  "next": "Approvazione esplicita G09; ricontrollo versioni/dedup/backup/schema; verificare locuzione mediante bozza riletta e renderer locale prima di pubblicare. Nessuna modifica schema autorizzata."
+}
