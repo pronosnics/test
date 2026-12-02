@@ -1,0 +1,81 @@
+{
+  "phase": "A7-P04-L02-G07",
+  "date": "2026-12-02",
+  "status": "scientific_proposal_final_pending_approval",
+  "user_instruction": "Ok procedi: completamento della verifica e della proposta definitiva; nessuna pubblicazione G07.",
+  "proposal": {
+    "path": "APPARATI_A7_P04_L02_G07_PROPOSTA_2026-12-02.json",
+    "commit": "b77a85efe8feaea71c3c20ba7be2da0a9928188c",
+    "blob": "0ff468fee423ce080930aea39ca577dd4247db9a",
+    "verified": true
+  },
+  "preflight": {
+    "live_terms": 228,
+    "normalized_candidate_matches": 0,
+    "source_records": 2593,
+    "exact_title_url_matches": 0,
+    "source_related_review": [
+      7753,
+      7643,
+      5197,
+      4337,
+      1918,
+      527,
+      559
+    ],
+    "source_775_modified_gmt": "2026-11-28 08:20:48",
+    "backup": {
+      "status": "recent_success_database_reported",
+      "started_site": "2026-12-02T09:56:19+01:00",
+      "physical_files_verified": false,
+      "restore_tested": false
+    },
+    "schema": "pdb_term and pdb_source registered; extra metadata confirmed only at creation/readback",
+    "register_blob": "b12781de72a4ac1d00b8c1de69272f583a2fb7b7",
+    "matrix_blob": "3b7557d832ed529943990327e272ed30436fe9b1",
+    "quote_inventory": 390,
+    "genesis_12_6_matches": 0,
+    "comparison_versions": {
+      "269": "2026-11-27 03:04:43",
+      "528": "2026-11-25 11:43:19",
+      "532": "2026-12-02 10:53:16",
+      "561": "2026-11-27 11:57:31",
+      "562": "2026-11-17 17:26:50",
+      "563": "2026-11-28 07:58:49",
+      "1560": "2026-11-19 17:14:42",
+      "2527": "2026-11-27 08:23:42"
+    },
+    "limitation": "Exact title and URL plus targeted related-source review, not exhaustive semantic equivalence."
+  },
+  "counts": {
+    "new_terms": 3,
+    "new_sources": 6,
+    "reused_sources": 1,
+    "bibliographic_links": 9,
+    "passage_terms": 0,
+    "identification_changes": 0,
+    "quote_changes": 0
+  },
+  "decisions": [
+    "Exact Swete wording Σενεὶρ corrected from preliminary Σενείρ.",
+    "Source #7753 relevant but a distinct scholarly study; not newly linked or changed in this scope.",
+    "No independently confirmed quote at Gen 12:6 in 390-record coordinate inventory; defer candidate creation to a separate proposal. No automatic associations even for existing #1560 and #532.",
+    "Direct LSJ δρῦς entry unavailable; pertinent section directly read on linked Scaife page. Do not claim full-entry collation."
+  ],
+  "reserves": [
+    "All prior A1–A6, BIB-R05, A7 and G01–G06 reservations retained.",
+    "No critical apparatus, no physical backup verification or restore, no HTTP renderer check in proposal phase, no exhaustive semantic duplicate guarantee.",
+    "myrtos and βάλανος remain separate candidates, no automatic consolidation.",
+    "G07 direct source-entry access δρῦς remains reserved; relevant sense verified on linked Scaife page.",
+    "Gen 12:6 candidate quote creation requires separate approval; not authorized or created."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "B": "not_started"
+  },
+  "next": "Approvazione esplicita della proposta G07; poi ricontrollo versioni e duplicati, pubblicazione controllata, rilettura e renderer. Genesi 12:6 separato."
+}
