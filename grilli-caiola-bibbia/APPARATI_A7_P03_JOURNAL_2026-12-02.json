@@ -1,0 +1,72 @@
+{
+  "phase": "A7-P03",
+  "date": "2026-12-02",
+  "status": "screening_complete_with_reserves_proposals_pending_approval",
+  "approval": "P02 approved; P03 read-only review and proposal authorized.",
+  "P02_approval": {
+    "matrix_commit": "14d6ac958783227f21a09f458c91b7a81d0ef2b2",
+    "journal_commit": "2a63ce6e7bef2cf78feebfd5b288b1e8e113a38c"
+  },
+  "checkpoint_blobs": {
+    "APPARATI_A7_P03_REGISTRO_VERIFICA_73_FORME_2026-12-02.json": "beb7a27465d064d26d07682edcf65d3725403ec8",
+    "APPARATI_A7_P04_PROPOSTE_SCIENTIFICHE_2026-12-02.json": "2d361b2d07efb24ebd7df5722660755afecd9ddf",
+    "APPARATI_A7_P03_SNAPSHOT_LEMMI_DUPLICATI_2026-12-02.json": "3d2857c06ae6e2d9a6ce83bead7bd92044cc32d5",
+    "APPARATI_A7_P03_SNAPSHOT_IDENTIFICAZIONI_2026-12-02.json": "82cc79d0fbc22749d35d9bcc49d9a9986663f89e",
+    "APPARATI_A7_P03_SNAPSHOT_FONTI_DUPLICATI_2026-12-02.json": "b35fa1b8496fef48b226ba4bfc7eb6707ae6cde3",
+    "APPARATI_A7_P03_SNAPSHOT_PASSI_PRIORITARI_2026-12-02.json": "9803c99cd63ce4bf935db1acbe71eda735f96034",
+    "APPARATI_A7_P03_RICERCA_FONTI_PRIORITARIE_2026-12-02.json": "89a764547948bc0b534125b3ead1c0560f8a5793"
+  },
+  "counts": {
+    "textual_attestation_supported": 22,
+    "contextual_or_nonbotanical_attestation": 4,
+    "lexicon_or_index_supported": 19,
+    "unresolved_or_comparative_not_verified": 28,
+    "reviewed": 73,
+    "duplicate_lemma_groups": 3,
+    "duplicate_lemma_records": 6,
+    "source_relations_read": 17,
+    "repeated_identification_groups": 4,
+    "identifications_preserved": 8,
+    "priority_identifications_read": 2,
+    "proposed_body_appends": 6,
+    "proposed_reused_source_links": 4,
+    "priority_lexical_drafts": 3,
+    "additional_candidate_forms": 38,
+    "unresolved_forms": 28
+  },
+  "checks": {
+    "forms_73": true,
+    "forms_unique": true,
+    "counts": true,
+    "duplicate_records": true,
+    "source_links": true,
+    "identification_records": true,
+    "all_eight_preserved": true,
+    "proposal_corrected_H1063": true,
+    "dedup_complete": true,
+    "priority_quotes": true
+  },
+  "conclusions": [
+    "Four repeated identification tuples represent distinct source IDs/localizers and explanations; keep all eight controversial records.",
+    "Conservative editorial reconciliation, no deletion/merge/migration. Main #434/#672/#2094; complementary #4318/#1809/#2713. Existing 17 source links preserved.",
+    "G4808 and G1636 directly confirmed; H1061 general firstfruits distinct from H1063 early fig. Is28:4 direct interlinear codes H1063; BDB feminine entry corroborates, H1061 concordance overlap recorded. Targeted proposal only for #10260 correction and #749 term, not broad A6 audit.",
+    "73 individually classified, 22 textual attestation evidence in digital passages/excerpts,19 lexicon/index evidence,4 contextual/nonbotanical,28 unresolved or comparative not verified. 38 additional supported forms are candidates, not 38 new terms; group variants and products. No exhaustive corpus query; several URLs unavailable. No claim all 73 attestations confirmed.",
+    "Exact URL preflight seven URLs 2560 sources, six pages; 2 matches #10229 and #10225; 5 initial URLs no match; newly verified H1063 URL still to dedup. Title/edition semantic dedup pending. Source relationships copied only as candidates, older works not independently recollated."
+  ],
+  "reserves": [
+    "Unresolved forms are not asserted absent in Bible; for several Greek index URLs access failed, no exhaustive corpus query. Some spellings require source facsimile at adequate resolution and original citations. Existing lexical metadata only as baseline, no new taxonomic claim.",
+    "All A1–A6, BIB-R05, and A7-P01/P02 reserves remain. No images, WPVibe or WordPress changes. A8 not started.",
+    "H1061/H1063 indexing differs in concordance; direct interlinear and BDB feminine entry favor H1063 for Is28:4; no automatic equivalence.",
+    "No critical apparatus, complete facsimile-glyph collation, full taxonomic or older bibliography audit. No backup needed for read-only; verify backup/version/duplicates before any authorized P04 writes.",
+    "H1061 general lemma not ready for automatic association to Is28:4; H1063 proposal needs separate approval."
+  ],
+  "constraints": {
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A6": "closed",
+    "A8": "not_started",
+    "all_prior_reserves": "retained"
+  },
+  "next": "A7-P04-L01 after explicit approval of six editorial appends and four reused-source relations. L02 and L03 separate approvals, unresolved forms not automatically published; no repeated A6 audit."
+}
