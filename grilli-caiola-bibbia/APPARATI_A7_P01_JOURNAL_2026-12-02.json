@@ -1,0 +1,113 @@
+{
+  "phase": "A7-P01",
+  "date": "2026-12-02",
+  "status": "register_complete_pending_approval",
+  "approval": "User explicitly approved full A7 plan and authorized P01 only, no WordPress modifications.",
+  "plan": {
+    "file": "APPARATI_A7_PIANO_OPERATIVO_2026-12-02.md",
+    "commit": "b37f5749d33780018d03354f43b7c2fb150d2750",
+    "blob": "b779f238713bc6370ed6f0eb47d61a944fd47dc6"
+  },
+  "register": {
+    "file": "APPARATI_A7_P01_REGISTRO_TABELLA12_2026-12-02.json",
+    "commit": "9e1c9f8d41dfa0f6dcd03695d9d19c7b952adc3f",
+    "blob": "d1c501db77e6bca24d8f173ce0b11239178d7a2c",
+    "readback": true
+  },
+  "source": {
+    "wp_id": 775,
+    "title": "Le piante nella Bibbia",
+    "authors": "Grilli Caiola, Guarrera, Travaglini",
+    "year": 2013,
+    "table": 12,
+    "printed_pages": [
+      190,
+      191,
+      192,
+      193
+    ],
+    "pdf_pages": [
+      192,
+      193,
+      194,
+      195
+    ],
+    "file_id": "file_0000000072348210a6154e2d5313769a",
+    "version": "1",
+    "access": "native extracted text 4/4 and rendered page facsimiles 4/4 viewed, 512px; grid/row structure checked, glyph-level superscripts not certified"
+  },
+  "counts": {
+    "rows": 81,
+    "pages": {
+      "190": 24,
+      "191": 24,
+      "192": 22,
+      "193": 11
+    },
+    "columns": 4,
+    "notes": 6,
+    "reference_labels": 9,
+    "by_column": {
+      "hebrew_column": {
+        "populated": 80,
+        "blank": 1,
+        "form_entries": 224,
+        "distinct_exact": 218
+      },
+      "greek_column": {
+        "populated": 69,
+        "blank": 12,
+        "form_entries": 87,
+        "distinct_exact": 86
+      },
+      "latin_column": {
+        "populated": 70,
+        "blank": 11,
+        "form_entries": 83,
+        "distinct_exact": 83
+      },
+      "arabic_column": {
+        "populated": 81,
+        "blank": 0,
+        "form_entries": 158,
+        "distinct_exact": 156
+      }
+    },
+    "form_entries_total": 552
+  },
+  "checks": {
+    "row_count": true,
+    "id_sequence": true,
+    "ids_unique": true,
+    "page_counts": true,
+    "page_offset": true,
+    "four_columns": true,
+    "notes_resolve": true,
+    "reference_key": true,
+    "form_counts": true,
+    "unmatched": true
+  },
+  "observations": [
+    "Four printed pages 190–193, PDF 192–195, extracted text and page images actually retrieved; low-resolution facsimiles used to verify layout/rows, not individual glyphs.",
+    "81 historical taxon-label rows, not 81 confirmed species. Compound labels, generics, modern and foreign-language forms, products, plural forms and cross-language column placement retained as candidates.",
+    "Examples: berosh Abies/Cupressus, dardar Centaurea/Silybum, atad two Ziziphus rows; keration, heduosmon and sycamine in Hebrew column require linguistic classification. No automatic changes to Atlas.",
+    "References 1–9 captured at key level, not exact assignment per form; six marked notes summarized with IDs. No new claim of reading cited publications."
+  ],
+  "reserves": [
+    "All A1–A6 and BIB-R05 reserves retained unchanged. Facsimile images viewed for A7 Table 12 only; earlier facsimile reserves not retrospectively removed.",
+    "512px facsimiles insufficient for reliable individual superscript and diacritic collation; text extraction can displace references and line wraps; no independent lexical/critical edition or taxonomic verification yet.",
+    "Counts of form entries refer only to this working split, not distinct biblical lexemes or occurrences; languages are source columns, not validated classifications.",
+    "No live WordPress matching or writes in P01, no WPVibe, no images generated. A8 not started."
+  ],
+  "constraints": {
+    "A1_A6": "closed_with_reserves",
+    "A7": "P01 complete pending approval",
+    "A8": "not_started",
+    "wp_access": 0,
+    "wp_writes": 0,
+    "wpvibe_calls": 0,
+    "new_images": 0,
+    "repeat_A6_audit": false
+  },
+  "next": "A7-P02 after approval: one read-only inventory and concordance, reuse prior checkpoints; no WordPress mutation."
+}
