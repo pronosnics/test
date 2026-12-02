@@ -1,0 +1,116 @@
+{
+  "map": {
+    "settanta-qoelet-12-5-cappero": 10335,
+    "lsj-kapparis": 10336,
+    "settanta-cantico-4-14-zafferano": 10337,
+    "lsj-krokos": 10338,
+    "settanta-swete-genesi-25-34-lenticchia": 10339,
+    "perseus-phakos-lenticchia": 10340,
+    "kapparis": 10341,
+    "krokos": 10342,
+    "phakos": 10343
+  },
+  "before": [
+    {
+      "id": 10341,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10342,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "id": 10343,
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "source_citations",
+          "total": 0,
+          "items": [],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "term": "kapparis",
+      "source_key": "settanta-qoelet-12-5-cappero",
+      "locator": "Qo 12:5, κάππαρις",
+      "claim": "Attestazione testuale della forma"
+    },
+    {
+      "term": "kapparis",
+      "source_key": "lsj-kapparis",
+      "locator": "LSJ, s.v. κάππαρις",
+      "claim": "Significato lessicografico o indice; non prova tassonomica"
+    },
+    {
+      "term": "kapparis",
+      "source_id": 775,
+      "locator": "Tabella 12, p.190, Capparis spinosa",
+      "claim": "Denominazione storica comparativa, non identificazione esclusiva"
+    },
+    {
+      "term": "krokos",
+      "source_key": "settanta-cantico-4-14-zafferano",
+      "locator": "Ct 4:14, κρόκος",
+      "claim": "Attestazione testuale della forma"
+    },
+    {
+      "term": "krokos",
+      "source_key": "lsj-krokos",
+      "locator": "LSJ, s.v. κρόκος",
+      "claim": "Significato lessicografico o indice; non prova tassonomica"
+    },
+    {
+      "term": "krokos",
+      "source_id": 775,
+      "locator": "Tabella 12, p.191, Crocus sativus",
+      "claim": "Denominazione storica comparativa, non identificazione esclusiva"
+    },
+    {
+      "term": "phakos",
+      "source_key": "settanta-swete-genesi-25-34-lenticchia",
+      "locator": "Gen 25:34, ἕψεμα φακοῦ",
+      "claim": "Attestazione testuale della forma"
+    },
+    {
+      "term": "phakos",
+      "source_key": "perseus-phakos-lenticchia",
+      "locator": "Perseus Greek Vocabulary Tool, lemma 88360",
+      "claim": "Significato lessicografico o indice; non prova tassonomica"
+    },
+    {
+      "term": "phakos",
+      "source_id": 775,
+      "locator": "Tabella 12, p.191, Lens culinaris",
+      "claim": "Denominazione storica comparativa, non identificazione esclusiva"
+    }
+  ]
+}
