@@ -58,3 +58,15 @@ Utente approva candidato, sorgenti e 87 test precedenti; autorizzato esclusivame
 | B01-F02–F08 | wp_safe_remote_get, wp_http_validate_url, TLS, redirect manuale, limiti timeout/corpo presenti. Trasporto reale non eseguito; nessuna nuova prova origin HTTP | BLOCCANTE: DNS, resolver, TLS, filtri, redirect e limiti in ambiente isolato. Restano no IP pinning e possibili effetti indiretti |
 | B01-F01/F11–F14 | Nessuna modifica sorgenti, tema, menu o hub; fixture precedenti preservate | Nessuna nuova certificazione live |
 Journal aggiornato: FASE_B_B01_L03A_JOURNAL_2026-12-03.json commit 50066fe5a95ace80f0da9c0f9794b01796e95b68 blob 741979301cdfae4ff04ae9f690f870ff182078a6, rilettura integrale identica. Gate non superato: nessuna ZIP o SHA-256 di pacchetto, nessuna installazione/attivazione; nessuna scrittura WordPress/tema, WPVibe o immagine. A1–A8 chiuse con tutte le riserve; L03b/L04/L05 e B02–B08 non avviati.
+
+
+## Addendum B01-L03a — CI isolata con DOM, 03/12/2026
+Branch pdbdiag-b01-l03a-isolated-ci, sorgente e fixture approvati immutati. Workflow finale 026ff312c44cb6b49cdef8a465cd6131440712e3; test residui 4174654f5b51dc77ad5710138c0b389daf6c3082, riletture integrali identiche. Container PHP senza rete, sorgente montato RO, credenziali checkout non persistenti, nessun deploy. Ambiente locale ancora senza DOM e DNS download non disponibile.
+| ID | Esito CI | Stato |
+|---|---|---|
+| B01-F09–F10 | Run 47085500466: PHP 7.4.33, 8.0.30 e 8.4.28; DOM attivo, 91/91 test originali per ambiente, 0 fallimenti e 0 skip; log 3/3 letti, lint positivi | Gate fixture DOM/PHP superato, non equivalenza con hosting |
+| B01-F09–F10 | Run 47085625196: 12/13 test avversi per ambiente; rifiuto entità file/rete/interne/indefinite, XML malformati, NUL, UTF-8 invalido, codifica non UTF-8, BOM UTF-16, ripristino modo errori libxml e sitemap valida; UTF-8 con charset positivo | Protezioni XML verificate su fixture senza rete; non certificazione totale del parser |
+| B01-F09/F11–F12 | UTF-8 HTML senza charset: 1/13 fallimento riproducibile in ciascuno dei tre ambienti (titolo/link/anchor); namespace sitemap errato e loc mancante accettati come parsed | BLOCCANTE: correzione mirata separatamente approvata; distinguere parsing XML da validità protocollo sitemap |
+| B01-F15 | Registro WP reale, categoria site, schemi e adapter MCP non testati | Aperto |
+| B01-F02–F08 | DNS/TLS/HTTP reali e proxy non testati; test fixture rete disabilitata | Aperto |
+Journal commit 28187520195b176a86359e566e3c72857d73e56f, blob 56bf44255982a4446d904b39b93f24b96214b6c7, rilettura identica. Evidenze: https://github.com/pronosnics/test/actions/runs/47085500466 e https://github.com/pronosnics/test/actions/runs/47085625196. ZIP bloccata; nessun cambio al sorgente approvato, nessuna installazione/attivazione, nessuna scrittura WP/tema, WPVibe o immagini. L03b/L04/L05 e B02–B08 non avviati.
