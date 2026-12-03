@@ -13,7 +13,8 @@ gate('snapshot 3758 distinct posts',count($posts)===3758&&count(array_unique(arr
 gate('snapshot 8661 rows in three distinct families',count($I)===750&&count($T)===500&&count($C)===7411);
 gate('all 750 identifications visible in snapshot assumption',q('identifications',$posts,$I)['total']===750);
 gate('500 passage-term associations',q('passage_terms',$posts,$T)['total']===500);
-gate('four blocked citation rows excluded',q('source_citations',$posts,$C)['total']===7407);
+gate('four blocked and six draft citation rows excluded',q('source_citations',$posts,$C)['total']===7401);
+gate('six original citations to draft #5599 preserved but hidden',count(array_filter($C,function($r){return $r['object_id']==='5599';}))===6&&q('source_citations',$posts,$C,['object_type'=>'pdb_medicine','object_id'=>5599])['total']===0);
 foreach(['consolidata'=>118,'probabile'=>117,'controversa'=>515] as $status=>$expected)gate('status '.$status,q('identifications',$posts,$I,['status'=>$status])['total']===$expected);
 gate('131 missing terms',q('identifications',$posts,$I,['missing_term'=>true])['total']===131);
 gate('one missing quote',ids(q('identifications',$posts,$I,['missing_quote'=>true]))===[63]);
