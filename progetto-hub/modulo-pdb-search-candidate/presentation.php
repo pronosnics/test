@@ -23,13 +23,14 @@ final class PDB_B02_Presentation {
         $p=get_post($id);
         return $p&&$p->post_type===$type&&$p->post_status==='publish'&&$p->post_password===''?$p:null;
     }
-    static function image($id){
+    static function image($id,$type='pdb_plant'){
+        if(!in_array($type,['pdb_plant','page'],true)||!self::public_post($id,$type))return null;
         $aid=(int)get_post_thumbnail_id($id);
         if(!$aid)return null;
         $a=get_post($aid);
         if(!$a||$a->post_type!=='attachment'||$a->post_password!==''||!in_array($a->post_status,['inherit','publish'],true)||!in_array($a->post_mime_type,['image/jpeg','image/png','image/webp','image/avif'],true))return null;
-        if($a->post_parent&&!self::public_post((int)$a->post_parent,'pdb_plant'))return null;
-        $img=wp_get_attachment_image_src($aid,'medium');
+        if($a->post_parent&&!self::public_post((int)$a->post_parent,$type))return null;
+        $img=wp_get_attachment_image_src($aid,$type==='page'?'medium_large':'medium');
         if(!is_array($img)||!isset($img[0],$img[1],$img[2])||$img[1]<1||$img[2]<1||$img[1]>10000||$img[2]>10000)return null;
         $path=self::local_url($img[0],home_url('/'));if($path===null)return null;
         return ['path'=>$path,'width'=>(int)$img[1],'height'=>(int)$img[2],'alt'=>self::meta($aid,'_wp_attachment_image_alt')];
