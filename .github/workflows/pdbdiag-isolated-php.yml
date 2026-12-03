@@ -1,0 +1,33 @@
+name: PDB Diagnostics isolated PHP DOM checks
+on:
+  push:
+    branches: [pdbdiag-b01-l03a-isolated-ci]
+    paths:
+      - '.github/workflows/pdbdiag-isolated-php.yml'
+      - 'progetto-hub/modulo-pdb-diagnostics/**'
+permissions:
+  contents: read
+jobs:
+  fixtures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.0', '8.4']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify approved source and test blobs
+        run: |
+          cd progetto-hub/modulo-pdb-diagnostics
+          test "$(git hash-object pdb-diagnostics.php)" = 3ed26e00aecba353059b211428a58e5a386563c8
+          test "$(git hash-object tests/test.php)" = eb7989043c8a5dffe50adf425dc53d2a20d99eb1
+      - name: Run exact fixtures in disposable PHP container
+        env:
+          PHP_VERSION: ${{ matrix.php }}
+        run: |
+          set -eu
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD/progetto-hub/modulo-pdb-diagnostics:/candidate:ro" -w /candidate "php:${PHP_VERSION}-cli" php -r 'echo PHP_VERSION, PHP_EOL; exit(class_exists("DOMDocument") && class_exists("DOMXPath") ? 0 : 1);'
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD/progetto-hub/modulo-pdb-diagnostics:/candidate:ro" -w /candidate "php:${PHP_VERSION}-cli" sh -ec 'php -l pdb-diagnostics.php; php -l tests/test.php; php tests/test.php > /tmp/result.txt; cat /tmp/result.txt; grep -Eq "^RESULT [0-9]+ checks, 0 failed, 0 skipped$" /tmp/result.txt'
