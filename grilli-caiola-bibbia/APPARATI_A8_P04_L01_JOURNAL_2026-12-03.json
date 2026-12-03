@@ -1,0 +1,247 @@
+{
+  "phase": "A8-P04-L01",
+  "date": "2026-12-03",
+  "status": "documentary_triage_complete_proposal_pending_approval_and_technical_gate",
+  "approval": {
+    "P03": "User approved report and addendum in full, all reserves retained; P04 five lots approved; L01 only, read-only WP.",
+    "report_blob": "3dc8b16317199fa8ea24c4c4643eeefca9d06c27",
+    "addendum_blob": "f31740f290c5b0ff16e636ff2f4f721d52052aac"
+  },
+  "history": {
+    "path": "moldenke-bible-plants/ATL-0122_JUNIPERUS_OXYCEDRUS_DOSSIER_2026-11-20.md",
+    "blob": "b2162aa10b27ea0ff5075b4ccdf0ba3fd2089178",
+    "finding": "20 Nov concurrent executions produced duplicates plant 1924 and source 1928, explicitly moved to trash (not permanent at that date). Canonical plant 1922, source 1930, featured 1927; secondary media 1934 not touched. Current atlas-get 1924/1928 returns Scheda non trovata; current physical trash state not certified."
+  },
+  "live": {
+    "canonical_plant": {
+      "id": 1922,
+      "status": "publish",
+      "modified_gmt": "2026-11-24 20:33:09"
+    },
+    "canonical_source": {
+      "id": 1930,
+      "status": "publish",
+      "modified_gmt": "2026-11-24 20:02:10"
+    },
+    "sources_135_136_1554": "all publish verified",
+    "orphan_rows": [
+      {
+        "id": "1056",
+        "source_id": "135",
+        "object_type": "pdb_plant",
+        "object_id": "1924",
+        "page_start": "121",
+        "page_end": "122",
+        "locator": "Moldenke 1952, voce 120 Juniperus oxycedrus, Geremia 17:6 e 48:6",
+        "claim_summary": "Ipotesi di ar-ar e aro-er come ginepro pungente; Post, tradizioni arabe e esclusione storica delle tamerici da riesaminare.",
+        "checked_at": "2026-11-20 13:43:47"
+      },
+      {
+        "id": "1057",
+        "source_id": "136",
+        "object_type": "pdb_plant",
+        "object_id": "1924",
+        "page_start": "226",
+        "page_end": "228",
+        "locator": "Duke 2008 Cade Juniper, Juniperus oxycedrus",
+        "claim_summary": "Ipotesi biblica e nomi, confronto con J. phoenicea, oli di cade e rischi tossicologici; J. macrocarpa oggi taxon distinto.",
+        "checked_at": "2026-11-20 13:43:48"
+      },
+      {
+        "id": "1058",
+        "source_id": "1554",
+        "object_type": "pdb_plant",
+        "object_id": "1924",
+        "page_start": "117",
+        "page_end": "117",
+        "locator": "Zohary 1982 Phoenician Juniper, Geremia 17:5-6",
+        "claim_summary": "Zohary privilegia Juniperus phoenicea, non J. oxycedrus, per l'arbusto isolato del deserto: identificazione tuttavia controversa.",
+        "checked_at": "2026-11-20 13:43:50"
+      },
+      {
+        "id": "1059",
+        "source_id": "1928",
+        "object_type": "pdb_plant",
+        "object_id": "1924",
+        "page_start": "748",
+        "page_end": "749",
+        "locator": "Post 1896 pp748-749, Lamonaca 2024 pp453-469, Kew POWO 2026, CIR 2001",
+        "claim_summary": "Revisione estesa oltre i tre classici, Post p749 letto direttamente, distinzione Kew J. oxycedrus/J. deltoides/J. macrocarpa, tamerice possibile preferita da Lamonaca.",
+        "checked_at": "2026-11-20 13:43:52"
+      }
+    ],
+    "canonical_rows": [
+      {
+        "id": "1052",
+        "source_id": "135",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "121",
+        "page_end": "122",
+        "locator": "Moldenke (1952), voce 120 Juniperus oxycedrus, Geremia 17:6 e 48:6",
+        "claim_summary": "Documenta ipotesi storica ar'ar/ginepro e confronta Post, Smith, Celsius, Tristram, ma non risolve moderno taxon del Levante.",
+        "checked_at": "2026-11-20 13:39:18"
+      },
+      {
+        "id": "1053",
+        "source_id": "136",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "226",
+        "page_end": "228",
+        "locator": "Duke (2008), Cade Juniper Juniperus oxycedrus, pp226-228",
+        "claim_summary": "Nomi etnobotanici, dibattito ar'ar, usi e tossicità del catrame; macrocarpa indicato come sinonimo storico oggi specie distinta.",
+        "checked_at": "2026-11-20 13:39:20"
+      },
+      {
+        "id": "1054",
+        "source_id": "1554",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "117",
+        "page_end": "117",
+        "locator": "Zohary (1982) Phoenician Juniper p117",
+        "claim_summary": "Propone J. phoenicea s.l. per Geremia ma sottolinea limiti dell'equazione nome arabo e della diffusione geografica; il ginepro aghiforme di Alta Galilea non è il deserto.",
+        "checked_at": "2026-11-20 13:39:22"
+      },
+      {
+        "id": "1055",
+        "source_id": "1930",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "453",
+        "page_end": "469",
+        "locator": "Dossier fonti aggiuntive: Post p749, Tristram p358, Balfour pp50-51, Dafni-Bock 2019, Lamonaca 2024 pp453-469, Kew 2026",
+        "claim_summary": "Controllo oltre i tre autori, revisione tassonomica moderna, confronto etnobotanico e filologico, ricostruzione alternativa di Geremia 17:6.",
+        "checked_at": "2026-11-20 13:39:24"
+      },
+      {
+        "id": "4104",
+        "source_id": "5192",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Kew POWO Juniperus oxycedrus e J. deltoides",
+        "claim_summary": "Nomenclatura moderna: specie separate e differenze di areale",
+        "checked_at": "2026-11-24 15:08:31"
+      },
+      {
+        "id": "4105",
+        "source_id": "5193",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "121",
+        "page_end": "122",
+        "locator": "Moldenke 1952 pp.121–122",
+        "claim_summary": "Interpretazione storica di ʿarʿār come ginepro pungente",
+        "checked_at": "2026-11-24 15:08:33"
+      },
+      {
+        "id": "4106",
+        "source_id": "5194",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "749",
+        "page_end": "749",
+        "locator": "Post 1896 p.749",
+        "claim_summary": "Diagnosi storica di Juniperus oxycedrus",
+        "checked_at": "2026-11-24 15:08:34"
+      },
+      {
+        "id": "4107",
+        "source_id": "5185",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "453",
+        "page_end": "469",
+        "locator": "Lamonaca 2024 pp.453–469",
+        "claim_summary": "Geremia 17:6 e alternative tamerice/ginepro",
+        "checked_at": "2026-11-24 15:08:36"
+      },
+      {
+        "id": "4108",
+        "source_id": "1930",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Dossier botanico e storico Juniperus oxycedrus",
+        "claim_summary": "Confronto Post Balfour Tristram e tassonomia moderna",
+        "checked_at": "2026-11-24 15:08:37"
+      }
+    ],
+    "canonical_duplicate_candidates": [
+      {
+        "source_id": "1930",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "row_count": "2",
+        "first_id": "1055",
+        "last_id": "4108"
+      }
+    ],
+    "source_1928_rows": 1,
+    "identifications_plant_1924": 0,
+    "search_oxycedrus": "5 plant text matches; only #1922 autonomous exact taxon; 0 medicine search matches (not proof of absence)",
+    "repeat_rows_verified": true
+  },
+  "proposal": [
+    {
+      "orphan": 1056,
+      "canonical": 1052,
+      "additional": [
+        4105
+      ],
+      "action": "Archive orphan in journal; candidate retirement only after approved controlled mechanism; keep canonical rows unchanged",
+      "difference": "Historical exclusion of tamarisks is a nuance, not validated as modern exclusion; canonical body preserves historical controversy and Lamonaca alternative."
+    },
+    {
+      "orphan": 1057,
+      "canonical": 1053,
+      "action": "Archive orphan; candidate retirement only after approved controlled mechanism",
+      "difference": "J. phoenicea comparison, cade risks and macrocarpa distinct covered in body; no duplicate reattachment."
+    },
+    {
+      "orphan": 1058,
+      "canonical": 1054,
+      "action": "Archive orphan; candidate retirement only after approved controlled mechanism",
+      "difference": "Jer 17:5–6 and Zohary alternative covered in body; no promotion."
+    },
+    {
+      "orphan": 1059,
+      "canonical": 1055,
+      "additional": [
+        4104,
+        4106,
+        4107,
+        4108
+      ],
+      "action": "HOLD; preserve orphan and exact original locator. Verify Post p748 and CIR 2001 independent reference and scope before any retirement; no wholesale transfer",
+      "difference": "Post p749, Lamonaca, Kew covered. p748 and CIR 2001 absent from canonical body texts; no direct new source verification in L01."
+    }
+  ],
+  "technical_gate": {
+    "preview_schema_readonly": false,
+    "preview_executed": false,
+    "reason": "User prohibited all WordPress writes. Native preview persists a proposal and exposed patch lacks object_id; cross-object merge eligibility unverified. No SQL, no direct deletion, no fallback plugin. Future P05 needs explicit approval, backup/schema, exact before re-read, supported controlled procedure including admin gate; if unavailable keep rows and document reserve.",
+    "conditional_effect": "If 1056–1058 retired, 7399→7396 source_citations, 4→1 orphans, 8649→8646 total relations relative to P02 unchanged baseline; 1059 only after resolved and approved: 7395/8645, 0 orphans. 9 canonical rows unchanged. No CPT or media changes. Counts conditional, not live recount."
+  },
+  "reserves": [
+    "A8-P02-INT historical origin resolved documentary, structural integrity open until authorized repair; trash state not certified.",
+    "A8-P04-L01-CIR: CIR 2001 and Post p748 not certified; retain original text and row #1059; source search cade no explicit CIR title; no external sources consulted.",
+    "A8-P02-DUP #1055/#4108 same source/target but different locators/claims, defer separate assessment; no merge.",
+    "All previous P03/P02/P01 and A1–A7 reserves including BIB-R05, H5669/H6016, H1061/H1063, Ap15:6, myrtos, 28 comparative/unresolved and 4 contextual unpublished maintained."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "P03": "approved with reserves",
+    "P04_L01": "proposal pending approval",
+    "P04_L02_L05": "not started",
+    "P05": "not started",
+    "B": "not started"
+  }
+}
