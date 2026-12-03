@@ -94,3 +94,17 @@ Candidato 0.1.1 esclusivamente branch pdbdiag-b01-l03a-isolated-ci, sorgente blo
 | Pacchetto | Artifact 15709791202 disponibile, non scaduto; ZIP interno 10921 byte SHA-256 a62c227792d5813a8d477af2330f9f10f60cf52dc1d77adda6ef5a292ee05824 verificato in CI |
 | Installazione/attivazione | BLOCCO: discovery 159 abilità, nessuna capacità approvata installazione/attivazione plugin, 0 pdbdiag; nessun aggiramento, nessuna WPVibe |
 Prossimo passaggio: verifica manuale archivi backup e Salute del sito (DOM/libxml, tema, adapter), poi caricamento manuale dello ZIP interno esatto senza attivazione fino al completamento del preflight. Journal f2f937b2c52b06c15878a3358feaaa228e813e70 blob 6dda36dd5e1adc63ff745aa6fd81a67a36aa9ab3, rilettura esatta. Zero scritture WP/tema/core, installazioni, attivazioni, immagini, WPVibe. Tutte le riserve conservate; L04/L05 e B02–B08 non avviati.
+
+
+## B01-L03b — collaudo iniziale in produzione, 03/12/2026
+Installazione manuale riuscita riferita dall'utente; attivazione effettiva confermata da discovery, health e lista plugin attivi, non eseguita dall'assistente. MCP Adapter 0.7.2; PHP 8.0.30/WP 7.1.4 da preflight, tema 1.1.2, DOM e DNS disponibili.
+| Abilità | Esito |
+|---|---|
+| health | PASS 0.1.1, sette abilità registrate, discovery 159→166, tutte readonly/non-destructive e REST diretto disabilitato |
+| theme-inventory | PASS, 28 file, 86201 byte, tree SHA-256 3347ce0694af48606fc401d0beee7a2588cb098ab2b96042a20a4ebca1f0040f; inventario hash più ampio della allowlist lettura contenuti (10 file) |
+| theme-read | PASS style.css, SHA-256 d5f681e4aad08772cda57e268f3afd512755dda0672ddd6d109a7fcbcaed99c4 identico a inventory |
+| navigation | PASS metadati, menu 7 voci e 11 pagine candidate; non HTTP |
+| hub-audit | PASS metadati, 8 hub, 189/189 membri risolti, 8 slug corrispondenti, 3 shortcode; manifest runtime SHA-256 40c85b2fc940eea365b77deaae8f7b952816db310719a2a50c974c45ea0f5e3d |
+| http-audit | BLOCCATO trasporto proxy_connect/http_request_failed, nessuno status HTTP origin, verified=false, HTML non analizzato |
+| sitemap-audit | BLOCCATO stesso trasporto, XML non analizzato, nessuna conclusione sulla sitemap origin |
+Postflight: health/schema identici G02; 3756 pubblicati, fonte #775 466, nessun piano pendente; non censimento integrale. Restano aperti disponibilità fisica backup/restore, prova permessi con utenti anonimi/non admin live, anomalia proxy. Nessun bypass o correzione automatica, zero scritture WordPress da assistente; nessuna modifica tema/core, WPVibe, immagini. Journal 46c7dee37770e54906d9e205a31c005f18ee2051 (blob edfb4bfa63ee8d871b90f9271bfa799b0019b329) riletto integralmente. L03b aperta; non dichiarare collaudo completo. Modulo attivo constatato; decisione amministrativa su mantenimento/rollback da esplicitare. L04/L05 e B02–B08 non avviati.
