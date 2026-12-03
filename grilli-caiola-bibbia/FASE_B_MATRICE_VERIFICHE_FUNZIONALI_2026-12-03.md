@@ -21,3 +21,17 @@ FASE_B_B01_L01_LINK_B01_2026-12-03.json; FASE_B_B01_L01_LINK_B02_2026-12-03.json
 B02 ricerca/filtri relazione-specifici; B03 hub e mobile; B04 homepage/staging; B05 #775/BIB-R05; B06 bidirezionalità; B07 SEO/accessibilità/prestazioni; B08 baseline e regressioni. Ogni test avrà origine, input, atteso, osservato, evidenza, stato e approvazione.
 ## Rollback
 Nessun rollback necessario per L01 (zero scritture WP). Prima di future correzioni snapshot mirato di contenuto/menu/file/regole, versione e fingerprint; applicazione minima; ripristino esatto del delta e ricollaudo, nessun restore globale automatico. Nessuna correzione autorizzata ora.
+
+
+## Addendum B01-L02 — 03/12/2026
+| ID | Esito dell'approfondimento | Stato / prossima azione |
+|---|---|---|
+| B01-F01 | Sorgente Theme Manager 0.1.0: BASE=piante-della-bibbia-theme, root() impone template e stylesheet uguali BASE; tema attivo 1.1.2 con slug differente. README conferma limitazione intenzionale | Causa documentale del blocco individuata; proporre diagnostica separata read-only, non sostituire globalmente BASE |
+| B01-F02–F05 | #8774/#778/#8770/#8767 HTTP200 in entrambi i crawl storici 28/11; nessuna prova odierna; manifest 8/8 ID/slug/publish; indice sorgente usa get_permalink e controllo visibilità | Aperte verifiche pubbliche; nessun redirect proposto senza riproduzione |
+| B01-F06–F07 | Candidato home 1.1.1 usa get_permalink e add_query_arg; build 1.1.2 dichiara home/header/footer immutati; non certificati byte live | Origini effettive e risposte pubbliche da verificare |
+| B01-F08 | Discovery live conferma mancanza di diagnostica HTTP proprietaria compatibile; errore L01 CONNECT403 non ripetuto a strumenti invariati | Bloccante; nessuna prova HTTP nuova |
+| B01-F09–F10 | Report storico 28/11 con sitemap positiva per campione, non head/canonical o catene correnti; nessuna ability proprietaria idonea | Aperti, diagnosticare menu/sitemap/canonical e archivio |
+| B01-F11–F12 | Manifest 189/189 associazioni editoriali presenti nei link salvati e con match CPT storico, 167 membri distinti; indice e backlink generati dinamicamente nel sorgente, non live DOM | Nessuna modifica manifest giustificata; verifica pubblica necessaria |
+| B01-F13 | Nessuna nuova prova di errore URL | Osservazione, non correggere automaticamente |
+| B01-F14 | Menu storico primary=3 (7 voci), footer=0; discovery live priva di ability proprietaria menu | Stato corrente non verificato; acquisire snapshot read-only |
+Documenti: FASE_B_B01_L02_PROPOSTA_DIAGNOSTICA_2026-12-03.md (244efae17070031aec1b88f37d2a3647fb2f35c9), FASE_B_B01_L02_JOURNAL_2026-12-03.json (a837bb427e856b18798b5d3ebd156d9e4b0d30d6). Riletti integralmente. Proposta B01-L03a subordinata ad approvazione distinta: sviluppo e test diagnostica su GitHub, senza installazione; eventuale L03b solo dopo collaudo e autorizzazione. Zero scritture WP/tema, preview, WPVibe, immagini. B02–B08 non avviati.
