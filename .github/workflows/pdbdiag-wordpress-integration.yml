@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/pdbdiag-wordpress-integration.yml'
       - 'progetto-hub/modulo-pdb-diagnostics/tests/wordpress-integration.php'
+      - 'progetto-hub/modulo-pdb-diagnostics/tests/wordpress-http.php'
 permissions:
   contents: read
 jobs:
@@ -27,11 +28,12 @@ jobs:
           cd progetto-hub/modulo-pdb-diagnostics
           test "$(git hash-object pdb-diagnostics.php)" = 230d2cc1cfeee8eab88f4d9207368e8117f6f915
           test "$(git hash-object tests/wordpress-integration.php)" = ac915b17ffa92262fea47944e65897223c1f1eba
+          test "$(git hash-object tests/wordpress-http.php)" = df6a797594a4b60bcfe9080962a8bcc92232e5d9
           docker network create --internal pdbdiag-ci
           trap 'docker rm -f -v pdbdiag-wp pdbdiag-db >/dev/null 2>&1 || true; docker network rm pdbdiag-ci >/dev/null 2>&1 || true' EXIT
           secret="$(openssl rand -hex 24)"
           docker run -d --name pdbdiag-db --network pdbdiag-ci -e MARIADB_DATABASE=pdbdiag -e MARIADB_USER=pdbdiag -e MARIADB_PASSWORD="$secret" -e MARIADB_ROOT_PASSWORD="$secret" mariadb:10.11
-          docker run -d --name pdbdiag-wp --network pdbdiag-ci -e WORDPRESS_DB_HOST=pdbdiag-db -e WORDPRESS_DB_USER=pdbdiag -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbdiag -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL', true); define('DISABLE_WP_CRON', true); define('WP_AUTO_UPDATE_CORE', false);" -e PDBDIAG_CI=1 -v "$PWD:/candidate:ro" wordpress:php8.3-apache
+          docker run -d --name pdbdiag-wp --network pdbdiag-ci -e WORDPRESS_DB_HOST=pdbdiag-db -e WORDPRESS_DB_USER=pdbdiag -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbdiag -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL', true); define('WP_ACCESSIBLE_HOSTS', 'piantedellabibbia.altervista.org'); define('DISABLE_WP_CRON', true); define('WP_AUTO_UPDATE_CORE', false);" -e PDBDIAG_CI=1 -v "$PWD:/candidate:ro" wordpress:php8.3-apache
           for i in $(seq 1 60); do
             if docker exec pdbdiag-db mariadb-admin ping --silent >/dev/null 2>&1 && docker exec pdbdiag-wp test -f /var/www/html/wp-config.php; then break; fi
             sleep 2
@@ -43,3 +45,6 @@ jobs:
           docker exec pdbdiag-wp cp /candidate/pdb-diagnostics.php /var/www/html/wp-content/mu-plugins/pdb-diagnostics.php
           docker exec pdbdiag-wp php -r 'require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/plugin.php"; $r=activate_plugin("mcp-adapter/mcp-adapter.php"); if(is_wp_error($r)){echo $r->get_error_message();exit(1);} echo "Adapter activated only in disposable CI",PHP_EOL;'
           docker exec pdbdiag-wp php /candidate/tests/wordpress-integration.php
+          # Only after offline registration and authorization checks, enable egress for two public GET probes.
+          docker network connect bridge pdbdiag-wp
+          docker exec pdbdiag-wp php /candidate/tests/wordpress-http.php
