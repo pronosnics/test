@@ -1,0 +1,6821 @@
+{
+  "phase": "A8-P04-L02",
+  "date": "2026-12-03",
+  "status": "structural_triage_and_targeted_proposal_pending_approval_semantic_reserves_open",
+  "L01_approval_commit": "9de7162e1a10ada72cb6e2c6ddf735ddc1196023",
+  "input_blobs": {
+    "verse_revision": "b641487ec0b0c108bd196b2b66cd65771babe525",
+    "quote_inventory": "e39e68c8dae5edff3be418acc8ee1c56685738d6",
+    "relation_matrix": "871e283c85a7787e2453b6a4f55d4e6614c132e8"
+  },
+  "scope": "Approved five lots: L01 orphans; L02 biblical citations and canonical variants; L03 bibliography duplicates BIB-R05; L04 records without sources and unlinked sources; L05 locators claims residual scientific reserves.",
+  "counts": {
+    "index": 398,
+    "unique_ids": 398,
+    "quote_snapshot": 390,
+    "prior_no_direct": 141,
+    "prior_partial": 48,
+    "reviewed_counts": {
+      "partial_overlap": 48,
+      "exact_coordinate": 134,
+      "preface_context_standalone_absent": 11,
+      "invalid_verse_context_verified": 1,
+      "context_present_partial_range": 1,
+      "no_direct_coordinate_match": 138,
+      "covered_by_interval_or_union": 49,
+      "known_A1_refuso_existing": 1,
+      "known_contextual_refuso_candidate": 1,
+      "known_A1_refuso_existing_or_contextual": 1,
+      "refuso_candidate_source_context_verified": 1,
+      "existing_numbering_equivalence_documented": 3,
+      "generic_reference": 3,
+      "context_present_no_standalone": 3,
+      "refuso_corrected_in_existing_context": 1,
+      "canonical_numbering_equivalence": 1,
+      "invalid_range_context_verified": 1
+    },
+    "confirmed_new_equivalences": 3,
+    "proposed_labels": 4,
+    "normalized_coordinate_groups": 4
+  },
+  "normalization": {
+    "aliases": {
+      "1 Cronache": "1CH",
+      "1 Re": "1KI",
+      "2 Cronache": "2CH",
+      "2 Esdras (4 Esdra)": "2ES",
+      "2 Maccabei": "2MA",
+      "2 Samuele": "2SA",
+      "Baruc": "BAR",
+      "Cantico dei Cantici": "SNG",
+      "Ebrei": "HEB",
+      "Esodo": "EXO",
+      "EZE": "EZK",
+      "Genesi": "GEN",
+      "Giosuè": "JOS",
+      "Giovanni": "JHN",
+      "Levitico": "LEV",
+      "Numeri": "NUM",
+      "Osea": "HOS",
+      "Rut": "RUT",
+      "Salmi": "PSA",
+      "Siracide": "SIR"
+    },
+    "coordinate_groups": [
+      [
+        "1KI|4|33|33",
+        [
+          {
+            "id": "271",
+            "title": "1 Re 4:33 — Dal cedro del Libano all'isopo del muro",
+            "book": "1KI",
+            "chapter": 4,
+            "start": 33,
+            "end": 33,
+            "label": "1 Re 4:33",
+            "version": "2026-12-02 10:53:12"
+          },
+          {
+            "id": "2146",
+            "title": "1 Re 4:33 — L'ezov che cresce sul muro",
+            "book": "1KI",
+            "chapter": 4,
+            "start": 33,
+            "end": 33,
+            "label": "1 Re 4:33 (5:13 nella numerazione ebraica)",
+            "version": "2026-11-21 07:50:29"
+          }
+        ]
+      ],
+      [
+        "ISA|60|13|13",
+        [
+          {
+            "id": "857",
+            "title": "Isaia 60:13 — Il bosso nella gloria del Libano",
+            "book": "ISA",
+            "chapter": 60,
+            "start": 13,
+            "end": 13,
+            "label": "Isaia 60:13",
+            "version": "2026-11-18 11:30:39"
+          },
+          {
+            "id": "1563",
+            "title": "Isaia 60:13 — Gli alberi del Libano e il santuario",
+            "book": "ISA",
+            "chapter": 60,
+            "start": 13,
+            "end": 13,
+            "label": "Isaia 60:13",
+            "version": "2026-11-27 09:26:04"
+          }
+        ]
+      ],
+      [
+        "JDG|8|7|7",
+        [
+          {
+            "id": "2091",
+            "title": "Giudici 8:7 — Gedeone e i barqannîm del deserto",
+            "book": "JDG",
+            "chapter": 8,
+            "start": 7,
+            "end": 7,
+            "label": "Giudici 8:7",
+            "version": "2026-11-27 19:35:49"
+          },
+          {
+            "id": "2718",
+            "title": "Giudici 8:7 — La minaccia di Gedeone con rovi e spine",
+            "book": "JDG",
+            "chapter": 8,
+            "start": 7,
+            "end": 7,
+            "label": "Giudici 8:7",
+            "version": "2026-11-27 19:37:11"
+          }
+        ]
+      ],
+      [
+        "JDG|8|16|16",
+        [
+          {
+            "id": "2092",
+            "title": "Giudici 8:16 — Le spine del deserto e i barqannîm di Succot",
+            "book": "JDG",
+            "chapter": 8,
+            "start": 16,
+            "end": 16,
+            "label": "Giudici 8:16",
+            "version": "2026-11-27 19:35:52"
+          },
+          {
+            "id": "2719",
+            "title": "Giudici 8:16 — Spine e barqanim nella punizione di Succot",
+            "book": "JDG",
+            "chapter": 8,
+            "start": 16,
+            "end": 16,
+            "label": "Giudici 8:16",
+            "version": "2026-11-27 19:37:14"
+          }
+        ]
+      ]
+    ],
+    "note": "Same numeric coordinates not semantic duplicate; explicit normalized aliases are read-only; snapshot mixed editions."
+  },
+  "coordinate_group_findings": [
+    {
+      "ids": [
+        857,
+        1563
+      ],
+      "decision": "retain complementary thematic records; #857 H8391 bosso, #1563 H1265/H8410, existing body cross-reference",
+      "source_relations": [
+        [
+          478,
+          3955,
+          3956
+        ],
+        [
+          911,
+          1308,
+          3185,
+          3186,
+          3187,
+          3188,
+          5808
+        ]
+      ],
+      "term_relations": [
+        [
+          135
+        ],
+        [
+          199,
+          347
+        ]
+      ],
+      "identification_relations": [
+        [
+          146,
+          147
+        ],
+        [
+          232,
+          302,
+          306,
+          460,
+          680
+        ]
+      ]
+    },
+    {
+      "ids": [
+        271,
+        2146
+      ],
+      "decision": "retain complementary cedar/isopo, normalized alias reveals additional group; distinct lemma and plant; no merge",
+      "source_relations": [
+        [
+          85,
+          86,
+          5776,
+          7335,
+          7336
+        ],
+        [
+          4231
+        ]
+      ],
+      "term_relations": [
+        [
+          34
+        ],
+        [
+          372
+        ]
+      ],
+      "identification_relations": [
+        [
+          38
+        ],
+        [
+          281
+        ]
+      ]
+    },
+    {
+      "ids": [
+        2091,
+        2718
+      ],
+      "decision": "keep for now; broad and focused records overlap but distinct term IDs and source claims; existing cross-reference; separate semantic assessment of H1303 #2094/#2713",
+      "source_relations": [
+        [
+          1157,
+          6199,
+          6260,
+          6263,
+          6266
+        ],
+        [
+          1864,
+          1865,
+          1866,
+          1867
+        ]
+      ],
+      "term_relations": [
+        [
+          235
+        ],
+        [
+          301
+        ]
+      ],
+      "identification_relations": [
+        [
+          268,
+          434,
+          690,
+          692
+        ],
+        [
+          365,
+          368
+        ]
+      ]
+    },
+    {
+      "ids": [
+        2092,
+        2719
+      ],
+      "decision": "same caution; do not merge",
+      "source_relations": [
+        [
+          1158,
+          6200,
+          6261,
+          6264
+        ],
+        [
+          1868,
+          1869
+        ]
+      ],
+      "term_relations": [
+        [
+          236
+        ],
+        [
+          302
+        ]
+      ],
+      "identification_relations": [
+        [
+          269,
+          435,
+          691,
+          693
+        ],
+        [
+          366,
+          369
+        ]
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "id": 382,
+      "version": "2026-11-27 03:00:44",
+      "field": "pdb_reference_label",
+      "before": "Isaia 9:10",
+      "after": "Isaia 9:10 (Diodati; 9:9 nella numerazione ebraica)",
+      "evidence": [
+        164,
+        6021
+      ]
+    },
+    {
+      "id": 271,
+      "version": "2026-12-02 10:53:12",
+      "field": "pdb_reference_label",
+      "before": "1 Re 4:33",
+      "after": "1 Re 4:33 (Diodati; 5:13 CEI 2008)",
+      "evidence": [
+        5776,
+        7335,
+        7336
+      ]
+    },
+    {
+      "id": 274,
+      "version": "2026-11-27 03:00:31",
+      "field": "pdb_reference_label",
+      "before": "Salmi 92:12",
+      "after": "Salmi 92:12 (Diodati; 92:13 CEI 2008)",
+      "evidence": [
+        5778
+      ]
+    },
+    {
+      "id": 195,
+      "version": "2026-11-25 17:46:54",
+      "field": "pdb_reference_label",
+      "before": "Numeri 13:24–25 (Diodati storica)",
+      "after": "Numeri 13:24–25 (Diodati storica; il versetto del grappolo è 13:23 CEI 2008)",
+      "evidence": [
+        32,
+        50
+      ],
+      "note": "P03 already verified exact CEI equivalence; full range not newly certified"
+    }
+  ],
+  "additional_review": {
+    "I006": "Retain original Ap2:15; documentary correction candidate Ap21:15 per P03 addendum. No new standalone WP quote in L02.",
+    "discontinuous_ranges": [
+      {
+        "id": "567",
+        "title": "1 Samuele 17:2,19 — La valle di Ela e il terebinto",
+        "book": "1SA",
+        "chapter": 17,
+        "start": 2,
+        "end": 19,
+        "label": "1 Samuele 17:2,19",
+        "version": "2026-11-17 17:27:02"
+      },
+      {
+        "id": "2123",
+        "title": "1 Re 7:19, 22 e 26 — Capitelli e Mare di bronzo lavorati a giglio",
+        "book": "1KI",
+        "chapter": 7,
+        "start": 19,
+        "end": 26,
+        "label": "1 Re 7:19, 22, 26",
+        "version": "2026-11-21 05:28:35"
+      },
+      {
+        "id": "2144",
+        "title": "Levitico 14:4–6 e 49–52 — L'ezov nella purificazione",
+        "book": "LEV",
+        "chapter": 14,
+        "start": 4,
+        "end": 52,
+        "label": "Levitico 14:4–6; 14:49–52",
+        "version": "2026-11-26 13:21:45"
+      },
+      {
+        "id": "5875",
+        "title": "Genesi 41:5–7,22–24 — Le spighe del sogno del faraone",
+        "book": "GEN",
+        "chapter": 41,
+        "start": 5,
+        "end": 7,
+        "label": "Genesi 41:5–7,22–24",
+        "version": "2026-11-25 10:11:08"
+      },
+      {
+        "id": "5954",
+        "title": "Zaccaria 4:3,11–14 — I due olivi e il candelabro",
+        "book": "ZEC",
+        "chapter": 4,
+        "start": 3,
+        "end": 14,
+        "label": "Zaccaria 4:3,11–14",
+        "version": "2026-11-25 10:32:05"
+      },
+      {
+        "id": "5988",
+        "title": "1 Re 6:23,31–33 — Il legno degli arredi del Tempio",
+        "book": "1KI",
+        "chapter": 6,
+        "start": 23,
+        "end": 33,
+        "label": "1 Re 6:23,31–33",
+        "version": "2026-11-25 10:53:24"
+      },
+      {
+        "id": "7161",
+        "title": "Numeri 19:6,18 — L’ezov nel rito dell’acqua di purificazione",
+        "book": "NUM",
+        "chapter": 19,
+        "start": 6,
+        "end": 18,
+        "label": "Numeri 19:6,18",
+        "version": "2026-11-26 13:20:51"
+      }
+    ],
+    "note": "Labels contain disjoint verses; min/max not proof of intervening verses. Recheck matching rows before claim coverage, no range edit.",
+    "H1303": "#2094 and #2713 same Strong with differing vocalization and lexical details; preserve both, refer L05, no automatic merge.",
+    "source_duplicate_candidates_2718": [
+      1864,
+      1866,
+      1865,
+      1867
+    ],
+    "source_duplicate_note": "same source-object pair, claims not yet compared; L03"
+  },
+  "matrix": [
+    {
+      "id": "I001",
+      "reference": "Aggeo 2, 17-19",
+      "pages": [
+        21
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "223"
+      ],
+      "nearby_snapshot_candidates": [
+        "223"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I002",
+      "reference": "Amos 5, 7",
+      "pages": [
+        88
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "4831"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I003",
+      "reference": "Amos 6, 12",
+      "pages": [
+        88
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1361"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I004",
+      "reference": "Amos 7, 14",
+      "pages": [
+        133
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "383"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I005",
+      "reference": "Amos 7, 14-15",
+      "pages": [
+        19
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "383"
+      ],
+      "nearby_snapshot_candidates": [
+        "383"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I006",
+      "reference": "Apocalisse 2,15",
+      "pages": [
+        8
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "detail": "Original index transcription retained; addendum correction candidate Ap21:15, WP searches Ap21:15 / canna d'oro / Ap2:15 empty; no standalone record proposed without scientific relevance review.",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I007",
+      "reference": "Apocalisse 7,9",
+      "pages": [
+        38
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "322"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I008",
+      "reference": "Apocalisse 8,16",
+      "pages": [
+        8
+      ],
+      "prior": "invalid_verse_context_verified",
+      "outcome": "invalid_verse_context_verified",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I009",
+      "reference": "Apocalisse 14,15",
+      "pages": [
+        7
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I010",
+      "reference": "Apocalisse 14, 18-19",
+      "pages": [
+        8
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I011",
+      "reference": "Apocalisse 18,11-13",
+      "pages": [
+        86,
+        91
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "1143",
+        "3919"
+      ],
+      "nearby_snapshot_candidates": [
+        "1143",
+        "3919"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I012",
+      "reference": "Apocalisse 18,13",
+      "pages": [
+        8
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1143"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I013",
+      "reference": "Apocalisse 19,8-14",
+      "pages": [
+        8
+      ],
+      "prior": "context_present_partial_range",
+      "outcome": "context_present_partial_range",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I014",
+      "reference": "Apocalisse 22,2",
+      "pages": [
+        8,
+        66
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "10269"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I015",
+      "reference": "Apocalisse 22, 19",
+      "pages": [
+        25
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I016",
+      "reference": "Atti degli Apostoli 1,18",
+      "pages": [
+        24
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I017",
+      "reference": "Atti degli Apostoli 5,30",
+      "pages": [
+        8
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I018",
+      "reference": "Atti degli Apostoli 10,39",
+      "pages": [
+        8
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I019",
+      "reference": "Atti degli Apostoli 13,29",
+      "pages": [
+        8
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I020",
+      "reference": "Cantico dei Cantici 1,12",
+      "pages": [
+        103
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "7231"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I021",
+      "reference": "Cantico dei Cantici 1, 13",
+      "pages": [
+        102
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1329"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I022",
+      "reference": "Cantico dei Cantici 1, 14",
+      "pages": [
+        120
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "7812"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I023",
+      "reference": "Cantico dei Cantici 2, 1",
+      "pages": [
+        79,
+        82
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "1857"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I024",
+      "reference": "Cantico dei Cantici 2,3",
+      "pages": [
+        66
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2430"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I025",
+      "reference": "Cantico dei Cantici 2, 11-12",
+      "pages": [
+        71
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "6715"
+      ],
+      "nearby_snapshot_candidates": [
+        "5849",
+        "6715"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I026",
+      "reference": "Cantico dei Cantici 2, 12",
+      "pages": [
+        72
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "6715"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I027",
+      "reference": "Cantico dei Cantici 4, 13",
+      "pages": [
+        89
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "244"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I028",
+      "reference": "Cantico dei Cantici 4, 13-14",
+      "pages": [
+        25,
+        66,
+        91,
+        109
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "244",
+        "717"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I029",
+      "reference": "Cantico dei Cantici 5, 5",
+      "pages": [
+        102
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "1330"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I030",
+      "reference": "Cantico dei Cantici 6, 11",
+      "pages": [
+        25,
+        70
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "5454"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I031",
+      "reference": "Cantico dei Cantici 7, 13",
+      "pages": [
+        66
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "5712"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I032",
+      "reference": "1 Cronache 3,9",
+      "pages": [
+        173
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I033",
+      "reference": "1 Cronache 7, 1",
+      "pages": [
+        105
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2695"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I034",
+      "reference": "1 Cronache 10,12",
+      "pages": [
+        135
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "3789"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I035",
+      "reference": "1 Cronache 11,12",
+      "pages": [
+        171
+      ],
+      "prior": "known_A1_refuso_existing",
+      "outcome": "known_A1_refuso_existing",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I036",
+      "reference": "2 Cronache, 2, 7-8",
+      "pages": [
+        132
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2453"
+      ],
+      "nearby_snapshot_candidates": [
+        "2453"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I037",
+      "reference": "2 Cronache 2,25",
+      "pages": [
+        173
+      ],
+      "prior": "known_contextual_refuso_candidate",
+      "outcome": "known_contextual_refuso_candidate",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I038",
+      "reference": "2 Cronache 9, 10",
+      "pages": [
+        132
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "2452"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I039",
+      "reference": "Daniele 13,1-66",
+      "pages": [
+        173
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "detail": "#605 covers Susanna 13:54–59 only; full narrative not asserted.",
+      "prior_match_ids": [
+        "605"
+      ],
+      "nearby_snapshot_candidates": [
+        "605"
+      ],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I040",
+      "reference": "Daniele 13, 52-54",
+      "pages": [
+        125
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "detail": "#605 specifically records v54 and v58, not whole range 52–54.",
+      "prior_match_ids": [
+        "605"
+      ],
+      "nearby_snapshot_candidates": [
+        "605"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I041",
+      "reference": "Daniele 13, 56-58",
+      "pages": [
+        124
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "605"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I042",
+      "reference": "Deuteronomio 6, 4-9",
+      "pages": [
+        163
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "6375"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I043",
+      "reference": "Deuteronomio 8, 7-8",
+      "pages": [
+        30
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "218"
+      ],
+      "nearby_snapshot_candidates": [
+        "218"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I044",
+      "reference": "Deuteronomio 11, 10",
+      "pages": [
+        171
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I045",
+      "reference": "Deuteronomio 11, 13-17",
+      "pages": [
+        32
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I046",
+      "reference": "Deuteronomio 16,13",
+      "pages": [
+        27
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I047",
+      "reference": "Deuteronomio 16,13-14",
+      "pages": [
+        42
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I048",
+      "reference": "Deuteronomio 20, 19-20",
+      "pages": [
+        65
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I049",
+      "reference": "Deuteronomio 24, 19",
+      "pages": [
+        21
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "192"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I050",
+      "reference": "Deuteronomio 24, 19-21",
+      "pages": [
+        48
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "192"
+      ],
+      "nearby_snapshot_candidates": [
+        "192"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I051",
+      "reference": "Deuteronomio 26, 7",
+      "pages": [
+        42
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I052",
+      "reference": "Deuteronomio 26, 12",
+      "pages": [
+        48
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I053",
+      "reference": "Ebrei 9, 19",
+      "pages": [
+        99
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "7163"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I054",
+      "reference": "Esodo 2, 3",
+      "pages": [
+        7,
+        146
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "436"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I055",
+      "reference": "Esodo 3, 1-2",
+      "pages": [
+        154
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2716"
+      ],
+      "nearby_snapshot_candidates": [
+        "2716"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I056",
+      "reference": "Esodo 3, 1-4",
+      "pages": [
+        150
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2716"
+      ],
+      "nearby_snapshot_candidates": [
+        "2716"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I057",
+      "reference": "Esodo 3, 2",
+      "pages": [
+        7
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "2716"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I058",
+      "reference": "Esodo 3, 8",
+      "pages": [
+        31
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I059",
+      "reference": "Esodo 3,17",
+      "pages": [
+        31
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I060",
+      "reference": "Esodo 9, 31-32",
+      "pages": [
+        21,
+        37,
+        62
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1838"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I061",
+      "reference": "Esodo 10, 12",
+      "pages": [
+        171
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I062",
+      "reference": "Esodo 10, 25",
+      "pages": [
+        171
+      ],
+      "prior": "known_A1_refuso_existing_or_contextual",
+      "outcome": "known_A1_refuso_existing_or_contextual",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I063",
+      "reference": "Esodo 12, 8",
+      "pages": [
+        7,
+        72,
+        76
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1065"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I064",
+      "reference": "Esodo 12, 21-23",
+      "pages": [
+        99
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2143"
+      ],
+      "nearby_snapshot_candidates": [
+        "2143",
+        "2829"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I065",
+      "reference": "Esodo 12, 22",
+      "pages": [
+        7
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2143"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I066",
+      "reference": "Esodo 13,18",
+      "pages": [
+        7
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I067",
+      "reference": "Esodo 15, 27",
+      "pages": [
+        38
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "315"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I068",
+      "reference": "Esodo 16, 31",
+      "pages": [
+        95
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1385"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I069",
+      "reference": "Esodo 18,13-26",
+      "pages": [
+        19
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I070",
+      "reference": "Esodo 23, 10-11",
+      "pages": [
+        48
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "6373"
+      ],
+      "nearby_snapshot_candidates": [
+        "6373"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I071",
+      "reference": "Esodo 23,16",
+      "pages": [
+        42
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I072",
+      "reference": "Esodo 25, 10",
+      "pages": [
+        114
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "4374"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I073",
+      "reference": "Esodo 25, 10-13; 23",
+      "pages": [
+        112
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "4374"
+      ],
+      "nearby_snapshot_candidates": [
+        "4374"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I074",
+      "reference": "Esodo 25, 31-32; 34-35",
+      "pages": [
+        155
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "475"
+      ],
+      "nearby_snapshot_candidates": [
+        "475"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I075",
+      "reference": "Esodo 25, 31-40",
+      "pages": [
+        156
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "475"
+      ],
+      "nearby_snapshot_candidates": [
+        "475"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I076",
+      "reference": "Esodo 25, 33; 34;",
+      "pages": [
+        68
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "475"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I077",
+      "reference": "Esodo 26, 15",
+      "pages": [
+        112
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "4403"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I078",
+      "reference": "Esodo 30, 22-25",
+      "pages": [
+        84
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "1112",
+        "1142"
+      ],
+      "nearby_snapshot_candidates": [
+        "1112",
+        "1142"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I079",
+      "reference": "Esodo 30, 23-24",
+      "pages": [
+        90
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "1112",
+        "1142"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I080",
+      "reference": "Esodo 30, 25",
+      "pages": [
+        102
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "1112",
+        "1142"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I081",
+      "reference": "Esodo 30, 34-35",
+      "pages": [
+        21,
+        25,
+        98,
+        108,
+        161
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "768"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I082",
+      "reference": "Esodo 30, 34-36",
+      "pages": [
+        92,
+        123
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "768"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I083",
+      "reference": "Esodo 37,17-24",
+      "pages": [
+        156
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "476",
+        "3193"
+      ],
+      "nearby_snapshot_candidates": [
+        "476",
+        "3193"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I084",
+      "reference": "Esodo 37, 19",
+      "pages": [
+        68
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "476"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I085",
+      "reference": "Ester 1, 6",
+      "pages": [
+        54
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "1793"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I086",
+      "reference": "Ester 2, 5-6",
+      "pages": [
+        173
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "534"
+      ],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I087",
+      "reference": "Ester 2, 7",
+      "pages": [
+        44
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "534"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I088",
+      "reference": "Ester 2, 12",
+      "pages": [
+        102
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1328"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I089",
+      "reference": "Ezechiele 4, 9",
+      "pages": [
+        47,
+        58
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2214"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I090",
+      "reference": "Ezechiele 6,13",
+      "pages": [
+        135
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "574"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I091",
+      "reference": "Ezechiele 17, 5-6",
+      "pages": [
+        45
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2412"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I092",
+      "reference": "Ezechiele 27, 3-9",
+      "pages": [
+        113
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "858",
+        "1560"
+      ],
+      "nearby_snapshot_candidates": [
+        "858",
+        "1560"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I093",
+      "reference": "Ezechiele 27, 6",
+      "pages": [
+        112
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "858"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I094",
+      "reference": "Ezechiele 27, 15",
+      "pages": [
+        121
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1706"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I095",
+      "reference": "Ezechiele 27, 17",
+      "pages": [
+        116
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "608"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I096",
+      "reference": "Ezechiele 31, 8",
+      "pages": [
+        147
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2353"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I097",
+      "reference": "Ezechiele 34, 29",
+      "pages": [
+        171
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I098",
+      "reference": "Ezechiele 40, 5",
+      "pages": [
+        140
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I099",
+      "reference": "Ezechiele 47, 12",
+      "pages": [
+        66
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I100",
+      "reference": "Filippesi, Lettera ai 1, 11",
+      "pages": [
+        66
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I101",
+      "reference": "Galati, Lettera ai 3,13",
+      "pages": [
+        8
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I102",
+      "reference": "Genesi 1, 11.",
+      "pages": [
+        65
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "2378"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I103",
+      "reference": "Genesi 1,11-12.",
+      "pages": [
+        23
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2378"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I104",
+      "reference": "Genesi 1,12",
+      "pages": [
+        11
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "2378"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I105",
+      "reference": "Genesi 1, 29",
+      "pages": [
+        66
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I106",
+      "reference": "Genesi 1, 29-30",
+      "pages": [
+        23
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I107",
+      "reference": "Genesi 2, 8-9",
+      "pages": [
+        25
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "10266"
+      ],
+      "nearby_snapshot_candidates": [
+        "10266"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I108",
+      "reference": "Genesi 2, 8-11",
+      "pages": [
+        19
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "10266"
+      ],
+      "nearby_snapshot_candidates": [
+        "1289",
+        "10266"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I109",
+      "reference": "Genesi 2, 9",
+      "pages": [
+        7,
+        111
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "10266"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I110",
+      "reference": "Genesi 2,15",
+      "pages": [
+        27
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I111",
+      "reference": "Genesi 3,6",
+      "pages": [
+        24
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "10263"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I112",
+      "reference": "Genesi 3,18",
+      "pages": [
+        150
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "929"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I113",
+      "reference": "Genesi 3,18-19",
+      "pages": [
+        23
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "929"
+      ],
+      "nearby_snapshot_candidates": [
+        "929"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I114",
+      "reference": "Genesi 3,19",
+      "pages": [
+        20
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "929"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I115",
+      "reference": "Genesi 4, 21",
+      "pages": [
+        138
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "4235"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I116",
+      "reference": "Genesi 6,14",
+      "pages": [
+        7
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1561"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I117",
+      "reference": "Genesi 8,10",
+      "pages": [
+        36
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "139"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I118",
+      "reference": "Genesi 8,11",
+      "pages": [
+        7
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "139"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I119",
+      "reference": "Genesi 9,20.",
+      "pages": [
+        19
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "194"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I120",
+      "reference": "Genesi 10,1-32",
+      "pages": [
+        18
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I121",
+      "reference": "Genesi 10,26",
+      "pages": [
+        38,
+        173
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters",
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I122",
+      "reference": "Genesi 11, 27",
+      "pages": [
+        173
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I123",
+      "reference": "Genesi 12,1-9",
+      "pages": [
+        17
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I124",
+      "reference": "Genesi 12, 2.",
+      "pages": [
+        32
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I125",
+      "reference": "Genesi 12, 5-6.",
+      "pages": [
+        130
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I126",
+      "reference": "Genesi 13, 4",
+      "pages": [
+        130
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I127",
+      "reference": "Genesi 13, 18",
+      "pages": [
+        129
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "8056"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I128",
+      "reference": "Genesi 14, 18",
+      "pages": [
+        38
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I129",
+      "reference": "Genesi 15, 17-20",
+      "pages": [
+        18
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I130",
+      "reference": "Genesi 18, 1",
+      "pages": [
+        7,
+        112,
+        130
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "8069"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I131",
+      "reference": "Genesi 21,15",
+      "pages": [
+        7
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "3790"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I132",
+      "reference": "Genesi 21, 33",
+      "pages": [
+        134
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "3786"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I133",
+      "reference": "Genesi 22,13",
+      "pages": [
+        7
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I134",
+      "reference": "Genesi 25, 1",
+      "pages": [
+        173
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I135",
+      "reference": "Genesi 25, 34",
+      "pages": [
+        58
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "5453"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I136",
+      "reference": "Genesi 27, 28",
+      "pages": [
+        32
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I137",
+      "reference": "Genesi 30, 14",
+      "pages": [
+        78
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "5711"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I138",
+      "reference": "Genesi 30, 37-38",
+      "pages": [
+        127
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "473"
+      ],
+      "nearby_snapshot_candidates": [
+        "473"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I139",
+      "reference": "Genesi 35, 4",
+      "pages": [
+        130
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "566"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I140",
+      "reference": "Genesi 35,8.",
+      "pages": [
+        130
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I141",
+      "reference": "Genesi 36,1-43",
+      "pages": [
+        173
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I142",
+      "reference": "Genesi 37, 25",
+      "pages": [
+        25,
+        68,
+        89,
+        161
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "606"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I143",
+      "reference": "Genesi 40, 9",
+      "pages": [
+        30
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "5809"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I144",
+      "reference": "Genesi 40, 11",
+      "pages": [
+        38
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "5809"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I145",
+      "reference": "Genesi 41,2",
+      "pages": [
+        142
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "837"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I146",
+      "reference": "Genesi 42,3",
+      "pages": [
+        34
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "5751"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I147",
+      "reference": "Genesi 43,11",
+      "pages": [
+        68,
+        83,
+        125,
+        128,
+        161
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "474"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I148",
+      "reference": "Genesi, 46, 13",
+      "pages": [
+        105,
+        173
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2692"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters",
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I149",
+      "reference": "Genesi 49,11",
+      "pages": [
+        38
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "5811"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I150",
+      "reference": "Genesi 50,8-11",
+      "pages": [
+        163
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "8734"
+      ],
+      "nearby_snapshot_candidates": [
+        "8734"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I151",
+      "reference": "Geremia 1,11",
+      "pages": [
+        7,
+        68
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "479"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I152",
+      "reference": "Geremia 8, 22",
+      "pages": [
+        84
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "607"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I153",
+      "reference": "Geremia 9, 14",
+      "pages": [
+        88
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I154",
+      "reference": "Geremia 10, 5",
+      "pages": [
+        51
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "353"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I155",
+      "reference": "Geremia 17, 6",
+      "pages": [
+        134
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "3718"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I156",
+      "reference": "Geremia 46, 11",
+      "pages": [
+        84
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "751"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I157",
+      "reference": "Giacomo, Lettera 1, 9-11",
+      "pages": [
+        81
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "6682"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I158",
+      "reference": "Giobbe 31,38-40",
+      "pages": [
+        153
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2089"
+      ],
+      "nearby_snapshot_candidates": [
+        "2089"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I159",
+      "reference": "Giobbe 6, 6",
+      "pages": [
+        100
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "4548"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I160",
+      "reference": "Giobbe 30, 2-4",
+      "pages": [
+        71,
+        139
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "1601"
+      ],
+      "nearby_snapshot_candidates": [
+        "1601"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I161",
+      "reference": "Giobbe 40, 21-22",
+      "pages": [
+        144
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "2979",
+        "4260"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I162",
+      "reference": "Giobbe, 42, 13",
+      "pages": [
+        92
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I163",
+      "reference": "Giobbe 42, 14",
+      "pages": [
+        173
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I164",
+      "reference": "Gioele 1, 12",
+      "pages": [
+        69
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "222"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I165",
+      "reference": "Giona 4,6",
+      "pages": [
+        7,
+        104
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "2642"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I166",
+      "reference": "Giosuè 2,1",
+      "pages": [
+        112
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I167",
+      "reference": "Giosuè 2,6-7",
+      "pages": [
+        18
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "8740"
+      ],
+      "nearby_snapshot_candidates": [
+        "8740"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I168",
+      "reference": "Giosuè 4, 20-24",
+      "pages": [
+        146
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I169",
+      "reference": "Giosuè 4, 23-24",
+      "pages": [
+        25
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I170",
+      "reference": "Giosuè 5,11",
+      "pages": [
+        20
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I171",
+      "reference": "Giosuè 7,14-15",
+      "pages": [
+        19
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I172",
+      "reference": "Giosuè 24,13",
+      "pages": [
+        19
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I173",
+      "reference": "Giovanni 1,48",
+      "pages": [
+        8
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I174",
+      "reference": "Giovanni 4, 35",
+      "pages": [
+        7
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I175",
+      "reference": "Giovanni 6, 1-15",
+      "pages": [
+        20
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "1837"
+      ],
+      "nearby_snapshot_candidates": [
+        "1837"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I176",
+      "reference": "Giovanni 10, 11-13",
+      "pages": [
+        19
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I177",
+      "reference": "Giovanni 12, 1-8",
+      "pages": [
+        103
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "7235"
+      ],
+      "nearby_snapshot_candidates": [
+        "7235"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I178",
+      "reference": "Giovanni 12, 3",
+      "pages": [
+        103
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "7235"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I179",
+      "reference": "Giovanni 12, 6",
+      "pages": [
+        140
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I180",
+      "reference": "Giovanni 12, 12-13",
+      "pages": [
+        38
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "321"
+      ],
+      "nearby_snapshot_candidates": [
+        "321"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I181",
+      "reference": "Giovanni 13, 29",
+      "pages": [
+        140
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I182",
+      "reference": "Giovanni 15,1-2",
+      "pages": [
+        19
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "144"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I183",
+      "reference": "Giovanni 15, 1-5",
+      "pages": [
+        8
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "144"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I184",
+      "reference": "Giovanni 15, 16",
+      "pages": [
+        66
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I185",
+      "reference": "Giovanni 19, 28-29",
+      "pages": [
+        61,
+        140
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2149"
+      ],
+      "nearby_snapshot_candidates": [
+        "2149"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I186",
+      "reference": "Giovanni 19, 38-40",
+      "pages": [
+        155
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "673"
+      ],
+      "nearby_snapshot_candidates": [
+        "673"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I187",
+      "reference": "Giovanni 19, 39",
+      "pages": [
+        158
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "673"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I188",
+      "reference": "Giovanni 19, 40",
+      "pages": [
+        156
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "673"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I189",
+      "reference": "Giovanni 19, 41-42",
+      "pages": [
+        25
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "673"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I190",
+      "reference": "Giudici 6,11",
+      "pages": [
+        135
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "572"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I191",
+      "reference": "Giudici 7,13",
+      "pages": [
+        19
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "6014"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I192",
+      "reference": "Giudici 8,7",
+      "pages": [
+        151,
+        152,
+        153
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2091",
+        "2718"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I193",
+      "reference": "Giudici 8,16",
+      "pages": [
+        151,
+        153
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2092",
+        "2719"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I194",
+      "reference": "Giudici 9, 6; 36-37",
+      "pages": [
+        171
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "191"
+      ],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I195",
+      "reference": "Giudici 9, 7-15",
+      "pages": [
+        27
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "191",
+        "270",
+        "2720"
+      ],
+      "nearby_snapshot_candidates": [
+        "191",
+        "270",
+        "2720"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I196",
+      "reference": "Giudici 9, 14-15",
+      "pages": [
+        166,
+        167
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "270",
+        "2720"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I197",
+      "reference": "Giudici 10,1",
+      "pages": [
+        173
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2694"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I198",
+      "reference": "Giudici 19,2",
+      "pages": [
+        135
+      ],
+      "prior": "refuso_candidate_source_context_verified",
+      "outcome": "refuso_candidate_source_context_verified",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I199",
+      "reference": "Isaia 1, 8",
+      "pages": [
+        51
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1459"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I200",
+      "reference": "Isaia 2, 13",
+      "pages": [
+        112
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2457"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I201",
+      "reference": "Isaia 5, 1-7",
+      "pages": [
+        19
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "4161"
+      ],
+      "nearby_snapshot_candidates": [
+        "4161"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I202",
+      "reference": "Isaia 6, 13",
+      "pages": [
+        135
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "568"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I203",
+      "reference": "Isaia 7, 23-25",
+      "pages": [
+        150
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2168"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I204",
+      "reference": "Isaia 9, 9",
+      "pages": [
+        133
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "existing_numbering_equivalence_documented",
+      "confirmed": {
+        "ids": [
+          382
+        ],
+        "reason": "Body and relation 164 record Isa 9:9 Hebrew numbering; 6021 #775 p133 sicomoro."
+      },
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "382"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I205",
+      "reference": "Isaia 14, 8",
+      "pages": [
+        118
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "295"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I206",
+      "reference": "Isaia 18, 1",
+      "pages": [
+        146
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "438"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I207",
+      "reference": "Isaia 18, 2",
+      "pages": [
+        138
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "438"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I208",
+      "reference": "Isaia 19,6-7",
+      "pages": [
+        142
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "439"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I209",
+      "reference": "Isaia 28, 25",
+      "pages": [
+        59
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1488"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I210",
+      "reference": "Isaia 28, 27",
+      "pages": [
+        96
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1489"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I211",
+      "reference": "Isaia 30, 24",
+      "pages": [
+        50
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1038"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I212",
+      "reference": "Isaia 34, 13",
+      "pages": [
+        149
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2090"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I213",
+      "reference": "Isaia 34, 17",
+      "pages": [
+        16
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I214",
+      "reference": "Isaia 35, 1-2",
+      "pages": [
+        79
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2192"
+      ],
+      "nearby_snapshot_candidates": [
+        "2192"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I215",
+      "reference": "Isaia 35, 7",
+      "pages": [
+        137,
+        142
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "440"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I216",
+      "reference": "Isaia 40, 6-8",
+      "pages": [
+        82
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "6700"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I217",
+      "reference": "Isaia 40, 8",
+      "pages": [
+        72
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "6700"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I218",
+      "reference": "Isaia 41",
+      "pages": [
+        113
+      ],
+      "prior": "generic_reference",
+      "outcome": "generic_reference",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I219",
+      "reference": "Isaia 41, 19",
+      "pages": [
+        25,
+        126
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "531"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I220",
+      "reference": "Isaia 44, 14",
+      "pages": [
+        115
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1562"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I221",
+      "reference": "Isaia 50, 11",
+      "pages": [
+        156
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I222",
+      "reference": "Isaia 55, 12",
+      "pages": [
+        171
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "532"
+      ],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I223",
+      "reference": "Isaia 55, 13",
+      "pages": [
+        44,
+        80
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "532"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I224",
+      "reference": "Isaia 57, 5",
+      "pages": [
+        171
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I225",
+      "reference": "Isaia 58, 5",
+      "pages": [
+        138,
+        142
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "441"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I226",
+      "reference": "Isaia 60, 6",
+      "pages": [
+        123
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "772"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I227",
+      "reference": "Isaia 63, 1",
+      "pages": [
+        105
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I228",
+      "reference": "Levitico 2, 14",
+      "pages": [
+        55
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I229",
+      "reference": "Levitico 14, 6",
+      "pages": [
+        99
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "2144"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I230",
+      "reference": "Levitico 16,30",
+      "pages": [
+        42
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I231",
+      "reference": "Levitico 19, 9-10",
+      "pages": [
+        48
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I232",
+      "reference": "Levitico 19, 23-25",
+      "pages": [
+        66
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I233",
+      "reference": "Levitico 23, 22",
+      "pages": [
+        48
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I234",
+      "reference": "Levitico, 23, 33-43",
+      "pages": [
+        27
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "316"
+      ],
+      "nearby_snapshot_candidates": [
+        "316"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I235",
+      "reference": "Levitico 23, 40",
+      "pages": [
+        27,
+        41,
+        42,
+        145
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "316"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I236",
+      "reference": "Levitico 23, 42-43",
+      "pages": [
+        42
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "316"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I237",
+      "reference": "Levitico 25, 2-4",
+      "pages": [
+        21
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I238",
+      "reference": "Levitico 25, 3-6",
+      "pages": [
+        48
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I239",
+      "reference": "Levitico 26, 20",
+      "pages": [
+        171
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I240",
+      "reference": "Luca 5, 4-11",
+      "pages": [
+        20
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I241",
+      "reference": "Luca 6, 1-2",
+      "pages": [
+        57
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "6224"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I242",
+      "reference": "Luca 6, 43",
+      "pages": [
+        66
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "2715"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I243",
+      "reference": "Luca 6, 44",
+      "pages": [
+        154
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2715"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I244",
+      "reference": "Luca 8,4-1",
+      "pages": [
+        19
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I245",
+      "reference": "Luca 9, 10-17",
+      "pages": [
+        20
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I246",
+      "reference": "Luca 10, 25-37",
+      "pages": [
+        84
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "5958"
+      ],
+      "nearby_snapshot_candidates": [
+        "5958"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I247",
+      "reference": "Luca 11, 42",
+      "pages": [
+        101,
+        106
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2769"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I248",
+      "reference": "Luca 12, 27",
+      "pages": [
+        77
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "713"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I249",
+      "reference": "Luca 13, 6-9",
+      "pages": [
+        7
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "196"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I250",
+      "reference": "Luca 13, 18-19",
+      "pages": [
+        107
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "816"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I251",
+      "reference": "Luca 15, 4-7",
+      "pages": [
+        19
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I252",
+      "reference": "Luca 15, 16",
+      "pages": [
+        117
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "999"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I253",
+      "reference": "Luca 16, 19",
+      "pages": [
+        162
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "8730"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I254",
+      "reference": "Luca 17, 6",
+      "pages": [
+        67
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "817"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I255",
+      "reference": "Luca 19, 1-4",
+      "pages": [
+        133
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "384"
+      ],
+      "nearby_snapshot_candidates": [
+        "384"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I256",
+      "reference": "Luca 19,4",
+      "pages": [
+        7
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "384"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I257",
+      "reference": "Luca 21,29",
+      "pages": [
+        7
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I258",
+      "reference": "Luca 22,39",
+      "pages": [
+        8
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I259",
+      "reference": "Luca 23, 53",
+      "pages": [
+        156,
+        158
+      ],
+      "prior": "context_present_no_standalone",
+      "outcome": "context_present_no_standalone",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I260",
+      "reference": "1 Maccabei 6,34",
+      "pages": [
+        67
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "6306"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I261",
+      "reference": "1 Maccabei 7,19",
+      "pages": [
+        173
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I262",
+      "reference": "2 Maccabei, 6, 7",
+      "pages": [
+        97
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1821"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I263",
+      "reference": "Marco 4,1-20",
+      "pages": [
+        19
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I264",
+      "reference": "Marco, 4, 30-32",
+      "pages": [
+        107
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "815"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I265",
+      "reference": "Marco 4, 31-32",
+      "pages": [
+        7
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "815"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I266",
+      "reference": "Marco 6, 30-44",
+      "pages": [
+        20
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I267",
+      "reference": "Marco 8, 1-10",
+      "pages": [
+        20
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I268",
+      "reference": "Marco 14, 3-9",
+      "pages": [
+        103
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "7233"
+      ],
+      "nearby_snapshot_candidates": [
+        "7233"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I269",
+      "reference": "Marco 14,32",
+      "pages": [
+        8
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I270",
+      "reference": "Marco 15, 16-17.",
+      "pages": [
+        165
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2166"
+      ],
+      "nearby_snapshot_candidates": [
+        "2166"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I271",
+      "reference": "Marco 15, 19",
+      "pages": [
+        61
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "2166"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I272",
+      "reference": "Marco 15,26",
+      "pages": [
+        156
+      ],
+      "prior": "refuso_corrected_in_existing_context",
+      "outcome": "refuso_corrected_in_existing_context",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I273",
+      "reference": "Marco 15,40",
+      "pages": [
+        157
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I274",
+      "reference": "Marco 15, 46",
+      "pages": [
+        158
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "8732"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I275",
+      "reference": "Matteo 2, 11",
+      "pages": [
+        102
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "773"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I276",
+      "reference": "Matteo 6, 28-29",
+      "pages": [
+        7
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "712"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I277",
+      "reference": "Matteo 6, 28-30",
+      "pages": [
+        72,
+        73
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "712"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I278",
+      "reference": "Matteo 6, 30",
+      "pages": [
+        7,
+        74
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "712"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I279",
+      "reference": "Matteo 7, 3-5",
+      "pages": [
+        7
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I280",
+      "reference": "Matteo 7, 15-16",
+      "pages": [
+        153
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I281",
+      "reference": "Matteo 7, 16",
+      "pages": [
+        7
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I282",
+      "reference": "Matteo 7, 18",
+      "pages": [
+        66
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I283",
+      "reference": "Matteo 9, 23",
+      "pages": [
+        138,
+        141
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I284",
+      "reference": "Matteo 11, 7",
+      "pages": [
+        143
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2248"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I285",
+      "reference": "Matteo 12, 1",
+      "pages": [
+        7
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I286",
+      "reference": "Matteo 12, 20",
+      "pages": [
+        141
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I287",
+      "reference": "Matteo 13, 1-23",
+      "pages": [
+        19
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "978"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I288",
+      "reference": "Matteo 13, 3-8",
+      "pages": [
+        48
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I289",
+      "reference": "Matteo 13, 22",
+      "pages": [
+        150
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "978"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I290",
+      "reference": "Matteo 13, 24-25",
+      "pages": [
+        48,
+        63
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "978"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I291",
+      "reference": "Matteo 13, 36-43",
+      "pages": [
+        7
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I292",
+      "reference": "Matteo 14, 13-21",
+      "pages": [
+        20
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I293",
+      "reference": "Matteo 15, 32-39",
+      "pages": [
+        20
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I294",
+      "reference": "Matteo 18, 12-14",
+      "pages": [
+        19
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I295",
+      "reference": "Matteo 21, 33-46",
+      "pages": [
+        8
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I296",
+      "reference": "Matteo 23, 23-24",
+      "pages": [
+        87
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "1490"
+      ],
+      "nearby_snapshot_candidates": [
+        "1490"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I297",
+      "reference": "Matteo 24, 3",
+      "pages": [
+        8
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I298",
+      "reference": "Matteo 26, 6-13",
+      "pages": [
+        103
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I299",
+      "reference": "Matteo 27, 5",
+      "pages": [
+        24
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1019"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I300",
+      "reference": "Matteo 27, 9-28",
+      "pages": [
+        143
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "2165"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I301",
+      "reference": "Matteo 27, 27-29",
+      "pages": [
+        163
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2165"
+      ],
+      "nearby_snapshot_candidates": [
+        "2165"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I302",
+      "reference": "Matteo 27, 28",
+      "pages": [
+        165
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "2165"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I303",
+      "reference": "Matteo 27, 34",
+      "pages": [
+        93
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2236"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I304",
+      "reference": "Matteo 27, 59",
+      "pages": [
+        156,
+        158
+      ],
+      "prior": "context_present_no_standalone",
+      "outcome": "context_present_no_standalone",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I305",
+      "reference": "Michea 4, 4",
+      "pages": [
+        16
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "197"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I306",
+      "reference": "Michea 7,19",
+      "pages": [
+        42
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I307",
+      "reference": "Neemia 8, 15",
+      "pages": [
+        27,
+        43,
+        44,
+        171
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "319"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context",
+        "monographic_chapters",
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I308",
+      "reference": "Numeri 9, 11",
+      "pages": [
+        72
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1066"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I309",
+      "reference": "Numeri 11, 5",
+      "pages": [
+        49,
+        51,
+        52,
+        53,
+        60
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "626"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I310",
+      "reference": "Numeri 13, 23.",
+      "pages": [
+        7,
+        35
+      ],
+      "prior": "canonical_numbering_equivalence",
+      "outcome": "canonical_numbering_equivalence",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I311",
+      "reference": "Numeri 13, 23-24",
+      "pages": [
+        31
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "detail": "Range correspondence supported by #32 and #50, body #195 explicitly verifies grape verse only; no full range reclassification.",
+      "prior_match_ids": [
+        "195"
+      ],
+      "nearby_snapshot_candidates": [
+        "195"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I312",
+      "reference": "Numeri 17, 3",
+      "pages": [
+        141
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "detail": "#477 explicitly 17:8/17:23, not evidence for 17:3; keep unresolved.",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I313",
+      "reference": "Numeri 20, 5",
+      "pages": [
+        33,
+        35
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "243"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I314",
+      "reference": "Numeri 20, 14-21",
+      "pages": [
+        84,
+        172
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters",
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I315",
+      "reference": "Numeri 25, 1-16",
+      "pages": [
+        112
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I316",
+      "reference": "Numeri 28, 7",
+      "pages": [
+        38
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I317",
+      "reference": "Numeri 33, 9-10",
+      "pages": [
+        159
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "8728"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I318",
+      "reference": "Osea 4,13",
+      "pages": [
+        127,
+        135
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "569"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I319",
+      "reference": "Osea 10, 8",
+      "pages": [
+        153
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "930"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I320",
+      "reference": "Osea 14, 6",
+      "pages": [
+        24
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "5990"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I321",
+      "reference": "Osea 14, 6-7",
+      "pages": [
+        77
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "5990"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I322",
+      "reference": "Osea 14,9",
+      "pages": [
+        7
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "detail": "#5990 has 14:6–7 / 14:7–8; not proof for 14:9.",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "5990"
+      ],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I323",
+      "reference": "Pietro, 1Lettera 1, 24 -25",
+      "pages": [
+        72,
+        74
+      ],
+      "prior": "context_present_no_standalone",
+      "outcome": "context_present_no_standalone",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I324",
+      "reference": "Pietro 2,24",
+      "pages": [
+        8
+      ],
+      "prior": "preface_context_standalone_absent",
+      "outcome": "preface_context_standalone_absent",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I325",
+      "reference": "Proverbi 7, 16",
+      "pages": [
+        85
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "716"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I326",
+      "reference": "Proverbi 7, 17",
+      "pages": [
+        102
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "716"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I327",
+      "reference": "Proverbi 22, 5",
+      "pages": [
+        165
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2724"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I328",
+      "reference": "Proverbi 31, 13",
+      "pages": [
+        47
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I329",
+      "reference": "Qoelet 3, 2-4",
+      "pages": [
+        75
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I330",
+      "reference": "Qoelet 12, 5",
+      "pages": [
+        68,
+        75
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "478"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I331",
+      "reference": "1 Re 1, 39-40",
+      "pages": [
+        138,
+        141
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I332",
+      "reference": "1 Re 5,5",
+      "pages": [
+        16
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "detail": "Do not infer CEI/Diodati equivalence without exact verse evidence.",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "272"
+      ],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I333",
+      "reference": "1 Re 5,6",
+      "pages": [
+        118
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "272"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I334",
+      "reference": "1 Re 5, 9-13",
+      "pages": [
+        99
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "detail": "CEI 5:13 represented by #271/#2146; do not infer entire range from mixed editions #272/#5877.",
+      "prior_match_ids": [
+        "272",
+        "5877"
+      ],
+      "nearby_snapshot_candidates": [
+        "272",
+        "5877"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I335",
+      "reference": "1 Re 5, 13",
+      "pages": [
+        7,
+        75
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "existing_numbering_equivalence_documented",
+      "confirmed": {
+        "ids": [
+          271,
+          2146
+        ],
+        "reason": "Both bodies explicitly 1Ki 4:33 = 5:13; relation 5776 and 7335 on #271."
+      },
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "5877"
+      ],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I336",
+      "reference": "1 Re 6, 34",
+      "pages": [
+        113
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "5988"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I337",
+      "reference": "1 Re 7, 19-26",
+      "pages": [
+        144
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "242",
+        "1238",
+        "2123"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I338",
+      "reference": "1 Re 7, 20",
+      "pages": [
+        35
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "242",
+        "2123"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I339",
+      "reference": "1 Re 7, 24",
+      "pages": [
+        94
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1238",
+        "2123"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I340",
+      "reference": "1 Re, 7, 48-49",
+      "pages": [
+        164
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "8736"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I341",
+      "reference": "1 Re 10, 1-13",
+      "pages": [
+        123
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2451"
+      ],
+      "nearby_snapshot_candidates": [
+        "2451"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I342",
+      "reference": "1 Re 13, 14",
+      "pages": [
+        135
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "8140"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I343",
+      "reference": "1 Re 14, 15",
+      "pages": [
+        141
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2247"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I344",
+      "reference": "1 Re 19, 3-4",
+      "pages": [
+        122
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "2604"
+      ],
+      "nearby_snapshot_candidates": [
+        "2604"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I345",
+      "reference": "1 Re 21, 2",
+      "pages": [
+        48
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I346",
+      "reference": "2 Re 4, 39-40",
+      "pages": [
+        94
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1236"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I347",
+      "reference": "2 Re 14, 9",
+      "pages": [
+        152,
+        153
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "293"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I348",
+      "reference": "2 Re 17, 28",
+      "pages": [
+        50
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I349",
+      "reference": "2 Re 18, 21",
+      "pages": [
+        143
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I350",
+      "reference": "2 Re 19, 26",
+      "pages": [
+        171
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I351",
+      "reference": "2 Re",
+      "pages": [
+        119
+      ],
+      "prior": "generic_reference",
+      "outcome": "generic_reference",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I352",
+      "reference": "2 Re 20, 7",
+      "pages": [
+        84
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "5847"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I353",
+      "reference": "Romani, Lettera 11, 24",
+      "pages": [
+        8
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "5952"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I354",
+      "reference": "Rut 2, 7",
+      "pages": [
+        21
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I355",
+      "reference": "Salmo 1, 3",
+      "pages": [
+        7,
+        66
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "10270"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface",
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I356",
+      "reference": "Salmo 23, 1-9",
+      "pages": [
+        19
+      ],
+      "prior": "invalid_range_context_verified",
+      "outcome": "invalid_range_context_verified",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I357",
+      "reference": "Salmo 23, 2",
+      "pages": [
+        7
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "preface"
+      ]
+    },
+    {
+      "id": "I358",
+      "reference": "Salmi 29, 6",
+      "pages": [
+        171
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "296"
+      ],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I359",
+      "reference": "Salmo 30",
+      "pages": [
+        42
+      ],
+      "prior": "generic_reference",
+      "outcome": "generic_reference",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I360",
+      "reference": "Salmo 45, 6",
+      "pages": [
+        92
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "715"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I361",
+      "reference": "Salmo 45, 9",
+      "pages": [
+        85
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "715"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I362",
+      "reference": "Salmo 51, 9",
+      "pages": [
+        99
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2145"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I363",
+      "reference": "Salmo 69, 22",
+      "pages": [
+        93
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I364",
+      "reference": "Salmo 75, 9",
+      "pages": [
+        39
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I365",
+      "reference": "Salmo 78, 47",
+      "pages": [
+        133
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "381"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I366",
+      "reference": "Salmo 83, 14",
+      "pages": [
+        160
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "674"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I367",
+      "reference": "Salmo 92, 13",
+      "pages": [
+        38
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "existing_numbering_equivalence_documented",
+      "confirmed": {
+        "ids": [
+          274
+        ],
+        "reason": "Body and #5778 explicitly CEI92:13=Diodati92:12."
+      },
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "274"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I368",
+      "reference": "Salmo 96 (95), 11-12",
+      "pages": [
+        173
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "detail": "Explicit dual Psalm numbering, no direct record in snapshot.",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "concluding_notes"
+      ]
+    },
+    {
+      "id": "I369",
+      "reference": "Salmo 104 (103), 14",
+      "pages": [
+        72
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "detail": "Explicit dual Psalm numbering, no direct record in snapshot.",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I370",
+      "reference": "Salmo 104, 16",
+      "pages": [
+        118
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [
+        "7777"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I371",
+      "reference": "Salmo 104, 17",
+      "pages": [
+        119
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "7777"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I372",
+      "reference": "Salmo 120, 4",
+      "pages": [
+        122
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2606"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I373",
+      "reference": "Salmo 137, 1-2",
+      "pages": [
+        45
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "2411"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I374",
+      "reference": "1 Samuele, 17, 1",
+      "pages": [
+        167
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "8738"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I375",
+      "reference": "1 Samuele, 17, 2",
+      "pages": [
+        112,
+        135
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "567"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I376",
+      "reference": "1 Samuele 17,19",
+      "pages": [
+        135
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "567"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I377",
+      "reference": "1 Samuele 22, 6",
+      "pages": [
+        134
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "3787"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I378",
+      "reference": "1 Samuele 31,13",
+      "pages": [
+        134
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "3788"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I379",
+      "reference": "2 Samuele 10,14",
+      "pages": [
+        135
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I380",
+      "reference": "2 Samuele 13, 1",
+      "pages": [
+        38
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I381",
+      "reference": "2 Samuele 17, 28",
+      "pages": [
+        20
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "4121"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I382",
+      "reference": "2 Samuele 17, 28-29",
+      "pages": [
+        56
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "4121"
+      ],
+      "nearby_snapshot_candidates": [
+        "4121"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I383",
+      "reference": "2 Samuele, 18, 9",
+      "pages": [
+        135
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "570"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I384",
+      "reference": "Sapienza 2, 8",
+      "pages": [
+        131
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2666"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I385",
+      "reference": "Sapienza 7, 17-20",
+      "pages": [
+        84
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I386",
+      "reference": "Siracide 7, 15",
+      "pages": [
+        19
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I387",
+      "reference": "Siracide 23, 13",
+      "pages": [
+        119
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I388",
+      "reference": "Siracide 24, 13-17",
+      "pages": [
+        27
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "571",
+        "1144",
+        "2051",
+        "7755",
+        "10262"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I389",
+      "reference": "Siracide 24, 14",
+      "pages": [
+        131
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2051"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I390",
+      "reference": "Siracide 24, 15",
+      "pages": [
+        98
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "1144"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I391",
+      "reference": "Siracide 24, 29",
+      "pages": [
+        19
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I392",
+      "reference": "Siracide 38, 4; 6-7",
+      "pages": [
+        84
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I393",
+      "reference": "Siracide 39, 13",
+      "pages": [
+        131,
+        145
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2052"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I394",
+      "reference": "Siracide 50, 8",
+      "pages": [
+        82
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "2699"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I395",
+      "reference": "Zaccaria 1, 7-11",
+      "pages": [
+        44
+      ],
+      "prior": "partial_overlap",
+      "outcome": "partial_overlap",
+      "prior_match_ids": [
+        "533"
+      ],
+      "nearby_snapshot_candidates": [
+        "533"
+      ],
+      "sections": [
+        "monographic_chapters"
+      ]
+    },
+    {
+      "id": "I396",
+      "reference": "Zaccaria 3, 10",
+      "pages": [
+        16
+      ],
+      "prior": "no_direct_coordinate_match",
+      "outcome": "no_direct_coordinate_match",
+      "prior_match_ids": [],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I397",
+      "reference": "Zaccaria 11,1-2",
+      "pages": [
+        27
+      ],
+      "prior": "exact_coordinate",
+      "outcome": "exact_coordinate",
+      "prior_match_ids": [
+        "297"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "intro_context"
+      ]
+    },
+    {
+      "id": "I398",
+      "reference": "Zaccaria 11, 2",
+      "pages": [
+        112
+      ],
+      "prior": "covered_by_interval_or_union",
+      "outcome": "covered_by_interval_or_union",
+      "prior_match_ids": [
+        "297"
+      ],
+      "nearby_snapshot_candidates": [],
+      "sections": [
+        "monographic_chapters"
+      ]
+    }
+  ],
+  "limitations": [
+    "No full independent CEI or original volume access in this read-only scope; variants documented in existing records/relations, not new independent collations.",
+    "Remaining 138 no direct and 48 partial are not confirmed omissions. Candidate screening of all 398, targeted live checks only; semantic review incomplete. No whole range equivalence inferred.",
+    "No new global inventory; adjacent candidates within +/-2 are retrieval suggestions only, no automatic matching. Existing P03 figures retained as historical baseline.",
+    "No application or WordPress preview. P05 must verify schema, backup, versions and exact values and audit after approval. No edits to numeric fields, titles, slugs, texts, statuses, relations or taxonomic certainty.",
+    "All prior reserves including A8-P04-L01-CIR, BIB-R05, H5669/H6016, H1061/H1063, Ap15:6, myrtos retained."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "L01": "approved_deferred_to_P05",
+    "L02": "proposal_pending_approval",
+    "L03_L05": "not_started",
+    "P05": "not_started",
+    "B": "not_started"
+  }
+}
