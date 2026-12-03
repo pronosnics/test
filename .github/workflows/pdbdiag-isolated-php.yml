@@ -31,3 +31,10 @@ jobs:
           set -eu
           docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD/progetto-hub/modulo-pdb-diagnostics:/candidate:ro" -w /candidate "php:${PHP_VERSION}-cli" php -r 'echo PHP_VERSION, PHP_EOL; exit(class_exists("DOMDocument") && class_exists("DOMXPath") ? 0 : 1);'
           docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD/progetto-hub/modulo-pdb-diagnostics:/candidate:ro" -w /candidate "php:${PHP_VERSION}-cli" sh -ec 'php -l pdb-diagnostics.php; php -l tests/test.php; php tests/test.php > /tmp/result.txt; cat /tmp/result.txt; grep -Eq "^RESULT [0-9]+ checks, 0 failed, 0 skipped$" /tmp/result.txt'
+      - name: Additional adversarial parser gates
+        if: always()
+        env:
+          PHP_VERSION: ${{ matrix.php }}
+        run: |
+          set -eu
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD/progetto-hub/modulo-pdb-diagnostics:/candidate:ro" -w /candidate "php:${PHP_VERSION}-cli" sh -ec 'php -l tests/residual-parser.php; php tests/residual-parser.php'
