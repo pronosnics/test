@@ -1,0 +1,44 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><title>B02-L04 viewport tests</title><body data-result="PENDING"><pre id="report"></pre><script>
+(async function(){
+const report=document.getElementById('report');let n=0;
+function check(v,label){if(!v)throw Error(label);n++;report.textContent+='PASS '+label+'\n';}
+try{
+for(const width of [320,360,390,768,1280]){
+  const frame=document.createElement('iframe');frame.style.width=width+'px';frame.style.height='5000px';frame.style.border='0';
+  await new Promise((ok,fail)=>{frame.onload=ok;frame.onerror=fail;frame.src='interface-theme-browser.php';document.body.append(frame);});
+  const d=frame.contentDocument,w=frame.contentWindow,form=d.querySelector('form');
+  check(w.innerWidth===width && d.documentElement.clientWidth>0,'viewport '+width+' inner='+w.innerWidth+' client='+d.documentElement.clientWidth);
+  check(d.documentElement.scrollWidth<=d.documentElement.clientWidth,'no overflow '+width+' scroll='+d.documentElement.scrollWidth+' client='+d.documentElement.clientWidth);
+  check(w.getComputedStyle(d.querySelector('.pdb-b02-cards')).gridTemplateColumns.split(' ').length===(width>=1024?3:width>=640?2:1),'columns '+width);
+  const get=k=>form.elements.namedItem('pdb_search['+k+']');
+  check(!get('family_id').disabled&&get('book').disabled,'direct plant filters '+width);
+  check(w.getComputedStyle(get('book').closest('label')).display==='none','inactive hidden '+width);
+  check(get('family_id').value==='2','family state '+width);
+  get('mode').value='plants_by_passage';get('mode').dispatchEvent(new w.Event('change'));
+  check(get('type').disabled&&get('type').value==='pdb_plant','related target '+width);
+  check(!get('book').disabled&&!get('status').disabled&&!get('family_id').disabled&&get('historical_use').disabled,'related facets '+width);
+  check(!new w.FormData(form).has('pdb_search[historical_use]'),'inactive omitted '+width);
+  check(d.querySelector('button').getBoundingClientRect().height>=44,'touch size '+width);
+  check(d.querySelector('details').open,'active filter disclosure '+width);
+  check(d.querySelectorAll('.pdb-b02-plate img').length===6,'plate markup '+width);
+  check(d.querySelector('.pdb-b02-data i').textContent==='Ficus carica','scientific name '+width);
+  const evidence=d.querySelector('.pdb-b02-evidence');
+  evidence.open=true;
+  check(evidence.textContent.includes('Localizzatore nella fonte: p. 7')&&evidence.querySelectorAll('a').length===2,'evidence details '+width);
+  check(d.documentElement.scrollWidth<=d.documentElement.clientWidth,'open evidence no overflow '+width);
+  const link=d.querySelector('.pdb-b02-card h3 a');link.focus();
+  check(d.activeElement===link,'link focus '+width);
+  frame.remove();
+}
+const nojs=document.createElement('iframe');nojs.style.width='390px';nojs.style.height='5000px';nojs.style.border='0';
+await new Promise((ok,fail)=>{nojs.onload=ok;nojs.onerror=fail;nojs.src='interface-theme-browser.php?nojs=1';document.body.append(nojs);});
+const d=nojs.contentDocument,form=d.querySelector('form');
+check(d.querySelectorAll('script').length===0,'no-JS fixture');
+check(form.method==='get'&&form.elements.namedItem('pdb_search[family_id]').value==='2','no-JS native form');
+check(d.querySelector('.pdb-b02-evidence summary')&&d.querySelector('.pdb-b02-pages a'),'no-JS evidence and paging');
+check(d.documentElement.scrollWidth<=d.documentElement.clientWidth,'no-JS no overflow');
+nojs.remove();
+document.body.dataset.result='PASS';report.textContent+=n+' browser assertions passed';
+}catch(e){document.body.dataset.result='FAIL';report.textContent+=String(e);}
+})();
+</script></body></html>
