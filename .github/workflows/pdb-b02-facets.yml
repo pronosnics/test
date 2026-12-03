@@ -1,0 +1,47 @@
+name: PDB B02-L03b isolated facet regressions
+on:
+  push:
+    branches: [pdb-b02-l03b-facets-candidate]
+    paths:
+      - '.github/workflows/pdb-b02-facets.yml'
+      - 'progetto-hub/modulo-pdb-search-candidate/**'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4','8.0','8.4']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Pin candidate and regression blobs
+        run: |
+          cd progetto-hub/modulo-pdb-search-candidate
+          test "$(git hash-object search-engine.php)" = 9c63f50f29b43fbde247fd36bf037b4ca7b95091
+          test "$(git hash-object wordpress-provider.php)" = 581db98dbfe1eef6987899d0286b01a4f9cd1cf0
+          test "$(git hash-object relational-filters.php)" = 4b6bead61023ac83961281e335a624f401f68492
+          test "$(git hash-object relational-provider.php)" = 8f9877da3df0623f843bb7662f3eac20a2ee3059
+          test "$(git hash-object tests/relations.php)" = 06a7f686b1d5283a01a7dc62b32514a01826af9e
+          test "$(git hash-object facet-search.php)" = baec8d4e1f58b1922e5ce44a6ddb551a1ff2de9a
+          test "$(git hash-object facet-provider.php)" = 49c97abf31f1640312bc8efb6ab525ba7fcc35df
+          test "$(git hash-object tests/facets.php)" = e2b5c9f99112f8f8301247e42fd17e94d6bd20b3
+      - name: L02 L03 and L03b offline tests
+        run: |
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD:/repo:ro" php:${{ matrix.php }}-cli sh -ec '
+            php -v
+            cd /repo/progetto-hub/modulo-pdb-search-candidate
+            php -l relational-filters.php
+            php -l relational-provider.php
+            php -l tests/relations.php
+            php tests/test.php /repo/grilli-caiola-bibbia
+            php tests/relations.php /repo/grilli-caiola-bibbia
+            php -l facet-search.php
+            php -l facet-provider.php
+            php -l tests/facets.php
+            php tests/facets.php /repo/grilli-caiola-bibbia
+          '
