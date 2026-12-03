@@ -65,6 +65,9 @@ final class PDB_B02_Presentation {
         $sql="SELECT id,plant_id,quote_id,term_id,source_id,status,source_locator FROM {$db->prefix}pdb_identifications WHERE id IN ($marks) ORDER BY id";
         $rows=PDB_B02_WordPress_Provider::read($db,$sql,$ids);
         if(count($rows)!==count($ids))throw new RuntimeException('evidence_changed');
+        // Prime only IDs referenced by the bounded evidence page; eligibility still checked below.
+        $prime=[];foreach($rows as $raw)foreach(PDB_B02_Relations::FIELDS as $key=>$type){$id=(int)($raw[$key]??0);if($id>0)$prime[$id]=$id;}
+        if($prime&&function_exists('_prime_post_caches'))_prime_post_caches(array_values($prime),false,false);
         $out=[];
         foreach($rows as $raw){
             $rid=(int)$raw['id'];$w=$wanted[$rid]??null;
