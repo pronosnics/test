@@ -1,0 +1,182 @@
+{
+  "phase": "B02-L01",
+  "date": "2026-12-03",
+  "authorization": "User approved B02-L01 parallel with B01-L03b; analysis of exact source, requirements, schema and indexes only; no WordPress modification, no scientific edits.",
+  "status": "active_partial_schema_requirements_review_complete_source_and_physical_indexes_blocked",
+  "preflight": {
+    "backup_started_site": "2026-12-03T12:02:30+01:00",
+    "age_seconds": 215,
+    "metadata_valid": true,
+    "standard_components": 5,
+    "physical_files_verified": false,
+    "restore_tested": false,
+    "health_exact_G02": true,
+    "schema_exact_G02": true,
+    "core": "0.2.15",
+    "pending": null
+  },
+  "source": {
+    "file": "pdb-atlante-0.2.15-catalogo.zip",
+    "bytes": 3812164,
+    "expected_sha256": "1a35a157f9abcb0c1b744b4e3f2c9b1fede4ba8b32604c020e0e50713f3445b5",
+    "files": 44,
+    "build_report": {
+      "path": "progetto-hub/lotto-16e-qa/BUILD-ATLANTE-0.2.15.md",
+      "blob": "55c7e304dc90a3c56cc9f120f8b1a17bda5720c5"
+    },
+    "prior_verified_report": {
+      "path": "grilli-caiola-bibbia/PDB_AUTONOMIA_MCP_AUDIT_BOZZE_BUILD_0.1.1_2026-12-02.json",
+      "blob": "bf3b84a79e9169be312ed14bbdbdac20f8606d7e",
+      "original_name": "pdb-atlante-0.2.15-catalogo(1).zip"
+    },
+    "prior_raw_block_report": {
+      "path": "grilli-caiola-bibbia/PDB_AUTONOMIA_MCP_AUDIT_BOZZE_BUILD_PREFLIGHT_2026-12-02.json",
+      "blob": "63e6e92250defa9438a841dc8fa8192298d6646a"
+    },
+    "retrieval": "GitHub documents, previous chat identification and file-title searches; no archive present in current container; earlier raw access denial documented, not bypassed. Expected hash historical, not recomputed now.",
+    "documented_implementation": [
+      "WP_Query 12 items per page, title/ID stable ordering, out-of-range returns first page",
+      "SQL search weights unchanged in 0.2.15; renderer cap 100 removed; normalized fallback cap 100 IDs/10000 rows; legacy helper caps 100/60",
+      "noindex for nonempty text searches; unchanged canonical and area policy",
+      "no DB schema change in this build"
+    ],
+    "limits": "Build report is historical, not inspection of actual source. No SQL or EXPLAIN, no physical index inspection, no code changes."
+  },
+  "schema": {
+    "registered_whitelist_counts": {
+      "pdb_plant": 6,
+      "pdb_quote": 8,
+      "pdb_term": 6,
+      "pdb_medicine": 1,
+      "pdb_source": 10
+    },
+    "sample_plant_129": {
+      "status": "publish",
+      "scientific_name": "Olea europaea",
+      "vernacular": "Olivo; ulivo",
+      "synonyms_field": "pdb_scientific_synonyms",
+      "synonyms_scope": "free text with nominal subspecies qualifier; no automatic equivalence expansion",
+      "uses_field": "pdb_uses_nonmedical",
+      "family_id": 69
+    },
+    "sample_medicine_141": {
+      "status": "publish",
+      "plant_id": 129,
+      "part": "Foglie",
+      "evidence_level": "traditional",
+      "fields": [
+        "pdb_plant_id",
+        "pdb_part",
+        "pdb_tradition",
+        "pdb_preparation_historical",
+        "pdb_historical_claim",
+        "pdb_reported_activity",
+        "pdb_reported_indication",
+        "pdb_evidence_level",
+        "pdb_evidence_summary"
+      ],
+      "limits": "Sample get meta fields beyond schema whitelist; not universal field population or registered types."
+    },
+    "family": {
+      "total": 72,
+      "nonempty": 71,
+      "sum_term_counts": 256,
+      "empty": [
+        {
+          "id": 77,
+          "name": "Tamaricaceae"
+        }
+      ],
+      "plant129_assigned_ids": [
+        69
+      ],
+      "next_offset": null,
+      "note": "Sum term counts not distinct plant coverage. Do not assign or rename terms."
+    }
+  },
+  "live_admin_search": {
+    "ability": "pdb/atlas-list",
+    "status": "publish",
+    "page": 1,
+    "limit": 10,
+    "results": [
+      {
+        "type": "pdb_plant",
+        "search": "ulivo",
+        "ids": [
+          1551,
+          152,
+          143,
+          129
+        ]
+      },
+      {
+        "type": "pdb_term",
+        "search": "זַיִת",
+        "ids": [
+          10519,
+          140
+        ]
+      },
+      {
+        "type": "pdb_term",
+        "search": "ἄμπελος",
+        "ids": [
+          145
+        ]
+      },
+      {
+        "type": "pdb_term",
+        "search": "H2132",
+        "ids": [
+          140
+        ]
+      },
+      {
+        "type": "pdb_quote",
+        "search": "Giovanni 15:5",
+        "ids": []
+      }
+    ],
+    "note": "Admin list behavior only. General text matches may be legitimate; no result #144 for exact phrase, snapshot interval matches #144; public engine not tested. No total exposed in these calls beyond returned items/count."
+  },
+  "requirements": {
+    "ranking": "exact name/script/reference before documented variant and mentions; keep matched-field labels; never promote prose synonym qualifiers to exact equivalence without evidence",
+    "bible": "book alias review, numeric interval overlap, separate canonical variants; no invented verses",
+    "relations": "single identifications row binds plant/quote/term/status/source; dedup records, preserve evidence rows, null handling",
+    "medicine": "actual historical claim and evidence category kept separate; no clinical implication",
+    "indexes": "candidate logical access paths only: identification plant/quote/term/status/source; passage_terms quote/term; source_citations source/object_type/object_id; family taxonomy assignments; post_type/status ordering and actual meta fields. Inspect DDL/indexes/EXPLAIN and collations with authorized source/staging before recommending physical indexes. No DDL now.",
+    "security": "prepared SQL, allowlisted columns/filters/order, bounded pagination and search, public post status on all returned endpoints, no drafts or orphan-derived claims, preserve existing URLs and noindex policy until verified"
+  },
+  "next": "Attach original ZIP directly in conversation or provide exact accessible source. Verify size/hash and read real search-seo.php, frontend.php, frontend-layout.php and schema/installation definitions before closing L01. B01-L03b retest only after provider unlock confirmation; no L02 implementation before L01 approval.",
+  "constraints": {
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "plugin_changes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "http_requests": 0,
+    "B01_L03b": "open provider unlock pending",
+    "B01_L04_L05": "not started",
+    "B02_L02_L05": "not started",
+    "B03_B08": "not started",
+    "A1_A8": "closed",
+    "orphans_blocked": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "separate": [
+      1055,
+      4108
+    ],
+    "drafts": [
+      5599,
+      3415
+    ],
+    "BIB_R05": "not started",
+    "Capua": "excluded",
+    "all_previous_reserves": true
+  }
+}
