@@ -34,4 +34,4 @@ jobs:
           google-chrome --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --virtual-time-budget=15000 --dump-dom http://127.0.0.1:8765/tests/interface-theme-browser.html > /tmp/pdb-l04-dom.html
           cat /tmp/pdb-l04-dom.html
           grep -q 'data-result="PASS"' /tmp/pdb-l04-dom.html
-          grep -q '134 browser assertions passed' /tmp/pdb-l04-dom.html
+          grep -q '135 browser assertions passed' /tmp/pdb-l04-dom.html
