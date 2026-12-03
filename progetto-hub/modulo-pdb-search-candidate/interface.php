@@ -81,7 +81,7 @@ final class PDB_B02_Interface {
         foreach(['total','page','pages'] as $k)if(!isset($result[$k])||!is_int($result[$k])||$result[$k]<0)return $h.'<p role="alert">Risposta non disponibile.</p></section>';
         if(!isset($result['items'])||!is_array($result['items'])||count($result['items'])>12||$result['page']!==$req['page'])return $h.'<p role="alert">Risposta non disponibile.</p></section>';
         // Resolve every result before rendering; any drift fails closed, not a misleading partial count.
-        $cards=[];foreach($result['items'] as $item){
+        $cards=[];$illustrated=[];foreach($result['items'] as $item){
             $id=$item['id']??null;$type=$item['type']??null;
             if(!is_int($id)||$id<1||!is_string($type)||!isset(self::TYPES[$type])||$type==='all')return $h.'<p role="alert">Risultati cambiati. Riprova.</p></section>';
             $row=$resolve($id,$type);
@@ -118,8 +118,10 @@ final class PDB_B02_Interface {
                     $documentary.='</ol></details>';
                 }
             }
-            $cards[]='<article class="pdb-b02-card" data-type="'.self::e($type).'">'.$image.'<div class="pdb-b02-card-body"><p class="pdb-b02-kicker">'.self::e(self::TYPES[$type]).'</p><h3><a href="'.self::e($row['path']).'">'.self::e($row['title']).'</a></h3>'.($details!==''?'<dl class="pdb-b02-data">'.$details.'</dl>':'').($match==='browse'?'':'<p class="pdb-b02-match">'.self::e($why).'</p>').$documentary.'<a class="pdb-b02-open" href="'.self::e($row['path']).'" aria-label="'.self::e('Consulta: '.$row['title']).'">Consulta la scheda <span aria-hidden="true">›</span></a></div></article>';
+            $card='<article class="pdb-b02-card" data-type="'.self::e($type).'">'.$image.'<div class="pdb-b02-card-body"><p class="pdb-b02-kicker">'.self::e(self::TYPES[$type]).'</p><h3><a href="'.self::e($row['path']).'">'.self::e($row['title']).'</a></h3>'.($details!==''?'<dl class="pdb-b02-data">'.$details.'</dl>':'').($match==='browse'?'':'<p class="pdb-b02-match">'.self::e($why).'</p>').$documentary.'<a class="pdb-b02-open" href="'.self::e($row['path']).'" aria-label="'.self::e('Consulta: '.$row['title']).'">Consulta la scheda <span aria-hidden="true">›</span></a></div></article>';
+            if($landing&&$image!=='')$illustrated[]=$card;else $cards[]=$card;
         }
+        if($landing)$cards=array_merge($illustrated,$cards);
         $nav='';
         if(!$landing&&($result['pages']>1||$result['page']>1)){
             $nav='<nav class="pdb-b02-pages" aria-label="Pagine dei risultati">';
@@ -153,6 +155,8 @@ final class PDB_B02_Interface {
         if($req!==null&&!isset($result['error'])){
             try{
                 $evidence=PDB_B02_Presentation::evidence($db,$req,$result);
+                $ids=array_column($result['items'],'id');
+                if($ids&&function_exists('_prime_post_caches'))_prime_post_caches($ids,false,true);
                 foreach($result['items'] as $item){
                     $id=$item['id'];$type=$item['type'];$p=PDB_B02_Presentation::public_post($id,$type);
                     if(!$p)throw new RuntimeException('post_changed');
