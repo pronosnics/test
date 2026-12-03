@@ -1,0 +1,2485 @@
+{
+  "manifest": [
+    {
+      "file": "APPARATI_A8_P06_G02_AUDIT_CPT_2026-12-03.json",
+      "blob": "ef68caaa91f2f7cb6347e5d6c684a5f76c26c9c4"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_source_citations_B01_2026-12-03.json",
+      "blob": "a7029e6ecc0b375d93674a34ebba3d599e9286e0"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_source_citations_B02_2026-12-03.json",
+      "blob": "0d2fcc3143e06aef86aaef825cb9c8dfcc1b9cc4"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_source_citations_B03_2026-12-03.json",
+      "blob": "5c9c114e296c0d25de097f49b753b7cea19a0978"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_source_citations_B04_2026-12-03.json",
+      "blob": "99cc0b22f912b00da0319ccf106c0e197f6840d6"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_passage_terms_2026-12-03.json",
+      "blob": "0e16b1126a831818b2b8bb9211bfe91b8457e0ca"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_identifications_2026-12-03.json",
+      "blob": "20ec4e69b545d370d6755111c73238779be0fc0c"
+    }
+  ],
+  "checks": {
+    "total": 8661,
+    "unique_by_table": true,
+    "dangling_citations": [
+      {
+        "row": {
+          "id": "1056",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1924"
+        },
+        "source_exists": true,
+        "object_exists": false
+      },
+      {
+        "row": {
+          "id": "1057",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "1924"
+        },
+        "source_exists": true,
+        "object_exists": false
+      },
+      {
+        "row": {
+          "id": "1058",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "1924"
+        },
+        "source_exists": true,
+        "object_exists": false
+      },
+      {
+        "row": {
+          "id": "1059",
+          "source_id": "1928",
+          "object_type": "pdb_plant",
+          "object_id": "1924"
+        },
+        "source_exists": false,
+        "object_exists": false
+      }
+    ],
+    "dangling_other": [],
+    "nulls_counts": {
+      "term_id": 131,
+      "quote_id": 1
+    },
+    "nulls_exact": true,
+    "nonpublished_citations": [
+      {
+        "row": {
+          "id": "4280",
+          "source_id": "4011",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      },
+      {
+        "row": {
+          "id": "4281",
+          "source_id": "4012",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      },
+      {
+        "row": {
+          "id": "4282",
+          "source_id": "4010",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      },
+      {
+        "row": {
+          "id": "4283",
+          "source_id": "4020",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      },
+      {
+        "row": {
+          "id": "4284",
+          "source_id": "4007",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      },
+      {
+        "row": {
+          "id": "4285",
+          "source_id": "4006",
+          "object_type": "pdb_medicine",
+          "object_id": "5599"
+        },
+        "source_status": "publish",
+        "object_status": "draft"
+      }
+    ],
+    "nonpublished_other": [],
+    "identification_statuses": {
+      "consolidata": 118,
+      "probabile": 117,
+      "controversa": 515
+    },
+    "duplicate_group_counts": {
+      "source_citations": 186,
+      "passage_terms": 0,
+      "identifications": 4
+    },
+    "missing": {
+      "pdb_source": [
+        "4035",
+        "4061",
+        "4204",
+        "4205",
+        "4206",
+        "4207",
+        "4335",
+        "4711",
+        "7098",
+        "8349",
+        "9890",
+        "9892",
+        "9895",
+        "9897",
+        "9899",
+        "9901",
+        "9903",
+        "9905",
+        "9908",
+        "9911",
+        "9913",
+        "9915",
+        "9918",
+        "9920",
+        "9922",
+        "9924",
+        "9927",
+        "9929",
+        "9931"
+      ],
+      "pdb_term": [
+        "8710",
+        "8716"
+      ]
+    },
+    "source775": 466,
+    "capua": 0,
+    "baseline_dangling_exact": true,
+    "baseline_nonpub_exact": true
+  },
+  "nulls": [
+    {
+      "kind": "identifications",
+      "id": "5",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "11",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "12",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "52",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "60",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "61",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "63",
+      "field": "quote_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "64",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "65",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "66",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "67",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "68",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "69",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "70",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "71",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "72",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "73",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "74",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "75",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "76",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "77",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "81",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "84",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "85",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "86",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "87",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "88",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "89",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "90",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "150",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "155",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "156",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "163",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "164",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "166",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "167",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "169",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "171",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "172",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "173",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "174",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "175",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "190",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "201",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "245",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "246",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "247",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "250",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "251",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "255",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "256",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "257",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "258",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "259",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "260",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "263",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "284",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "285",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "286",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "287",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "288",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "289",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "290",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "291",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "293",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "302",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "303",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "313",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "350",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "351",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "352",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "353",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "447",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "528",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "529",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "530",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "540",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "541",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "542",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "543",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "544",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "545",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "546",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "547",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "548",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "549",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "550",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "551",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "552",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "553",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "554",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "555",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "556",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "557",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "558",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "559",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "560",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "561",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "562",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "563",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "564",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "565",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "566",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "567",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "568",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "569",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "570",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "571",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "572",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "573",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "574",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "575",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "576",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "577",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "578",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "579",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "580",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "581",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "582",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "583",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "584",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "585",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "586",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "587",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "588",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "592",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "593",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "674",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "704",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "705",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "707",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    },
+    {
+      "kind": "identifications",
+      "id": "708",
+      "field": "term_id",
+      "value": null,
+      "optional": true
+    }
+  ],
+  "duplicates": {
+    "source_citations": [
+      {
+        "key": "135|pdb_plant|143",
+        "ids": [
+          "7",
+          "25"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|152",
+        "ids": [
+          "14",
+          "4801"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|153",
+        "ids": [
+          "15",
+          "4803"
+        ]
+      },
+      {
+        "key": "136|pdb_medicine|156",
+        "ids": [
+          "18",
+          "27"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|195",
+        "ids": [
+          "39",
+          "50"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|244",
+        "ids": [
+          "69",
+          "5851"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|308",
+        "ids": [
+          "107",
+          "145"
+        ]
+      },
+      {
+        "key": "136|pdb_medicine|309",
+        "ids": [
+          "112",
+          "144"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|319",
+        "ids": [
+          "126",
+          "268",
+          "288",
+          "1305"
+        ]
+      },
+      {
+        "key": "360|pdb_quote|316",
+        "ids": [
+          "135",
+          "267",
+          "287",
+          "754"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|367",
+        "ids": [
+          "146",
+          "175",
+          "176"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|427",
+        "ids": [
+          "184",
+          "185"
+        ]
+      },
+      {
+        "key": "428|pdb_plant|427",
+        "ids": [
+          "187",
+          "6154"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|437",
+        "ids": [
+          "199",
+          "463"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|473",
+        "ids": [
+          "222",
+          "1429"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|478",
+        "ids": [
+          "226",
+          "499"
+        ]
+      },
+      {
+        "key": "526|pdb_plant|525",
+        "ids": [
+          "251",
+          "271"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|525",
+        "ids": [
+          "252",
+          "272"
+        ]
+      },
+      {
+        "key": "136|pdb_plant|525",
+        "ids": [
+          "253",
+          "273"
+        ]
+      },
+      {
+        "key": "136|pdb_medicine|530",
+        "ids": [
+          "254",
+          "274"
+        ]
+      },
+      {
+        "key": "527|pdb_plant|525",
+        "ids": [
+          "255",
+          "275"
+        ]
+      },
+      {
+        "key": "527|pdb_term|528",
+        "ids": [
+          "256",
+          "276"
+        ]
+      },
+      {
+        "key": "527|pdb_term|529",
+        "ids": [
+          "257",
+          "277"
+        ]
+      },
+      {
+        "key": "136|pdb_quote|531",
+        "ids": [
+          "259",
+          "480"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|532",
+        "ids": [
+          "260",
+          "280"
+        ]
+      },
+      {
+        "key": "136|pdb_quote|532",
+        "ids": [
+          "261",
+          "281"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|533",
+        "ids": [
+          "262",
+          "282"
+        ]
+      },
+      {
+        "key": "527|pdb_quote|533",
+        "ids": [
+          "263",
+          "283"
+        ]
+      },
+      {
+        "key": "527|pdb_quote|534",
+        "ids": [
+          "264",
+          "284"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|534",
+        "ids": [
+          "265",
+          "285"
+        ]
+      },
+      {
+        "key": "527|pdb_quote|316",
+        "ids": [
+          "266",
+          "286"
+        ]
+      },
+      {
+        "key": "217|pdb_quote|532",
+        "ids": [
+          "270",
+          "290"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|606",
+        "ids": [
+          "332",
+          "678"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|474",
+        "ids": [
+          "336",
+          "680"
+        ]
+      },
+      {
+        "key": "136|pdb_quote|716",
+        "ids": [
+          "406",
+          "652"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|717",
+        "ids": [
+          "407",
+          "441",
+          "509",
+          "654"
+        ]
+      },
+      {
+        "key": "749|pdb_plant|747",
+        "ids": [
+          "417",
+          "3890"
+        ]
+      },
+      {
+        "key": "775|pdb_quote|218",
+        "ids": [
+          "443",
+          "444",
+          "4369"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|874",
+        "ids": [
+          "482",
+          "483"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|879",
+        "ids": [
+          "487",
+          "488"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|889",
+        "ids": [
+          "491",
+          "492",
+          "493"
+        ]
+      },
+      {
+        "key": "892|pdb_term|894",
+        "ids": [
+          "498",
+          "3992"
+        ]
+      },
+      {
+        "key": "893|pdb_plant|889",
+        "ids": [
+          "501",
+          "3970"
+        ]
+      },
+      {
+        "key": "892|pdb_quote|478",
+        "ids": [
+          "502",
+          "3988"
+        ]
+      },
+      {
+        "key": "136|pdb_plant|905",
+        "ids": [
+          "503",
+          "504"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|922",
+        "ids": [
+          "513",
+          "514"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|929",
+        "ids": [
+          "520",
+          "535"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|930",
+        "ids": [
+          "521",
+          "529"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|1271",
+        "ids": [
+          "744",
+          "745"
+        ]
+      },
+      {
+        "key": "136|pdb_source|1321",
+        "ids": [
+          "778",
+          "790"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|1307",
+        "ids": [
+          "794",
+          "795"
+        ]
+      },
+      {
+        "key": "135|pdb_source|1309",
+        "ids": [
+          "796",
+          "797"
+        ]
+      },
+      {
+        "key": "136|pdb_plant|1358",
+        "ids": [
+          "799",
+          "828"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|1383",
+        "ids": [
+          "813",
+          "814"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|1403",
+        "ids": [
+          "835",
+          "847"
+        ]
+      },
+      {
+        "key": "1262|pdb_plant|1469",
+        "ids": [
+          "873",
+          "4221"
+        ]
+      },
+      {
+        "key": "1473|pdb_plant|1469",
+        "ids": [
+          "874",
+          "4220"
+        ]
+      },
+      {
+        "key": "1481|pdb_plant|1477",
+        "ids": [
+          "881",
+          "4215"
+        ]
+      },
+      {
+        "key": "1494|pdb_plant|1485",
+        "ids": [
+          "890",
+          "4209"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|1551",
+        "ids": [
+          "901",
+          "902"
+        ]
+      },
+      {
+        "key": "135|pdb_term|1558",
+        "ids": [
+          "906",
+          "5801"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|1562",
+        "ids": [
+          "910",
+          "5806"
+        ]
+      },
+      {
+        "key": "1579|pdb_plant|1575",
+        "ids": [
+          "916",
+          "4200"
+        ]
+      },
+      {
+        "key": "1590|pdb_plant|1583",
+        "ids": [
+          "924",
+          "4197"
+        ]
+      },
+      {
+        "key": "1554|pdb_plant|1598",
+        "ids": [
+          "936",
+          "4193"
+        ]
+      },
+      {
+        "key": "1605|pdb_plant|1598",
+        "ids": [
+          "937",
+          "4192"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|1601",
+        "ids": [
+          "938",
+          "1707"
+        ]
+      },
+      {
+        "key": "1554|pdb_quote|1601",
+        "ids": [
+          "939",
+          "1706"
+        ]
+      },
+      {
+        "key": "1718|pdb_plant|1716",
+        "ids": [
+          "957",
+          "4185"
+        ]
+      },
+      {
+        "key": "1727|pdb_plant|1723",
+        "ids": [
+          "964",
+          "4181"
+        ]
+      },
+      {
+        "key": "1554|pdb_plant|1723",
+        "ids": [
+          "967",
+          "969"
+        ]
+      },
+      {
+        "key": "1742|pdb_plant|1738",
+        "ids": [
+          "971",
+          "4178"
+        ]
+      },
+      {
+        "key": "1742|pdb_plant|1745",
+        "ids": [
+          "974",
+          "4175"
+        ]
+      },
+      {
+        "key": "1749|pdb_plant|1745",
+        "ids": [
+          "975",
+          "4174"
+        ]
+      },
+      {
+        "key": "1779|pdb_plant|1771",
+        "ids": [
+          "988",
+          "4167"
+        ]
+      },
+      {
+        "key": "1796|pdb_plant|1791",
+        "ids": [
+          "995",
+          "4161"
+        ]
+      },
+      {
+        "key": "1841|pdb_plant|1834",
+        "ids": [
+          "1015",
+          "4147"
+        ]
+      },
+      {
+        "key": "1878|pdb_plant|1892",
+        "ids": [
+          "1036",
+          "4135"
+        ]
+      },
+      {
+        "key": "1918|pdb_plant|1915",
+        "ids": [
+          "1051",
+          "4113"
+        ]
+      },
+      {
+        "key": "1930|pdb_plant|1922",
+        "ids": [
+          "1055",
+          "4108"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|2080",
+        "ids": [
+          "1147",
+          "6204"
+        ]
+      },
+      {
+        "key": "2137|pdb_plant|2134",
+        "ids": [
+          "1185",
+          "7204"
+        ]
+      },
+      {
+        "key": "1554|pdb_plant|2260",
+        "ids": [
+          "1293",
+          "1294"
+        ]
+      },
+      {
+        "key": "2042|pdb_plant|2260",
+        "ids": [
+          "1295",
+          "1296"
+        ]
+      },
+      {
+        "key": "2043|pdb_plant|2260",
+        "ids": [
+          "1297",
+          "1298"
+        ]
+      },
+      {
+        "key": "1554|pdb_quote|531",
+        "ids": [
+          "1307",
+          "5813"
+        ]
+      },
+      {
+        "key": "2042|pdb_plant|2271",
+        "ids": [
+          "1314",
+          "1315"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|2336",
+        "ids": [
+          "1374",
+          "6169"
+        ]
+      },
+      {
+        "key": "1554|pdb_plant|2391",
+        "ids": [
+          "1420",
+          "5959"
+        ]
+      },
+      {
+        "key": "2042|pdb_plant|2464",
+        "ids": [
+          "1533",
+          "1534"
+        ]
+      },
+      {
+        "key": "2504|pdb_plant|2508",
+        "ids": [
+          "1549",
+          "1561"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|2508",
+        "ids": [
+          "1551",
+          "1552"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|2525",
+        "ids": [
+          "1571",
+          "1572",
+          "1573"
+        ]
+      },
+      {
+        "key": "2537|pdb_plant|2540",
+        "ids": [
+          "1595",
+          "1599"
+        ]
+      },
+      {
+        "key": "2538|pdb_plant|2540",
+        "ids": [
+          "1596",
+          "1598"
+        ]
+      },
+      {
+        "key": "2555|pdb_plant|2567",
+        "ids": [
+          "1617",
+          "1633"
+        ]
+      },
+      {
+        "key": "2565|pdb_plant|2567",
+        "ids": [
+          "1619",
+          "1634"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|2567",
+        "ids": [
+          "1623",
+          "1624"
+        ]
+      },
+      {
+        "key": "2041|pdb_plant|2567",
+        "ids": [
+          "1625",
+          "1626"
+        ]
+      },
+      {
+        "key": "2041|pdb_plant|2585",
+        "ids": [
+          "1651",
+          "1652"
+        ]
+      },
+      {
+        "key": "1554|pdb_plant|2585",
+        "ids": [
+          "1653",
+          "1654"
+        ]
+      },
+      {
+        "key": "2069|pdb_plant|2585",
+        "ids": [
+          "1658",
+          "4982"
+        ]
+      },
+      {
+        "key": "136|pdb_medicine|2587",
+        "ids": [
+          "1662",
+          "1663"
+        ]
+      },
+      {
+        "key": "2069|pdb_medicine|2587",
+        "ids": [
+          "1669",
+          "4983"
+        ]
+      },
+      {
+        "key": "2592|pdb_plant|2610",
+        "ids": [
+          "1671",
+          "1685"
+        ]
+      },
+      {
+        "key": "2598|pdb_plant|2610",
+        "ids": [
+          "1674",
+          "1690"
+        ]
+      },
+      {
+        "key": "135|pdb_plant|2610",
+        "ids": [
+          "1677",
+          "1687",
+          "1708"
+        ]
+      },
+      {
+        "key": "1554|pdb_plant|2610",
+        "ids": [
+          "1678",
+          "1686"
+        ]
+      },
+      {
+        "key": "7848|pdb_plant|2610",
+        "ids": [
+          "1684",
+          "1689"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|2666",
+        "ids": [
+          "1769",
+          "1796"
+        ]
+      },
+      {
+        "key": "1554|pdb_quote|2666",
+        "ids": [
+          "1771",
+          "1797"
+        ]
+      },
+      {
+        "key": "135|pdb_quote|2667",
+        "ids": [
+          "1772",
+          "1798"
+        ]
+      },
+      {
+        "key": "1554|pdb_quote|2667",
+        "ids": [
+          "1774",
+          "1799"
+        ]
+      },
+      {
+        "key": "2685|pdb_plant|2689",
+        "ids": [
+          "1807",
+          "7210"
+        ]
+      },
+      {
+        "key": "1554|pdb_plant|2708",
+        "ids": [
+          "1833",
+          "1873"
+        ]
+      },
+      {
+        "key": "3459|pdb_medicine|3483",
+        "ids": [
+          "2662",
+          "6215"
+        ]
+      },
+      {
+        "key": "3461|pdb_medicine|3483",
+        "ids": [
+          "2663",
+          "6210"
+        ]
+      },
+      {
+        "key": "3462|pdb_medicine|3483",
+        "ids": [
+          "2664",
+          "6211"
+        ]
+      },
+      {
+        "key": "3540|pdb_plant|3535",
+        "ids": [
+          "2712",
+          "2713"
+        ]
+      },
+      {
+        "key": "3542|pdb_plant|3535",
+        "ids": [
+          "2715",
+          "2716",
+          "2743"
+        ]
+      },
+      {
+        "key": "3566|pdb_plant|3561",
+        "ids": [
+          "2727",
+          "2728"
+        ]
+      },
+      {
+        "key": "3755|pdb_quote|3786",
+        "ids": [
+          "2877",
+          "2973"
+        ]
+      },
+      {
+        "key": "3754|pdb_quote|3788",
+        "ids": [
+          "2882",
+          "2971"
+        ]
+      },
+      {
+        "key": "3754|pdb_quote|3790",
+        "ids": [
+          "2884",
+          "2972"
+        ]
+      },
+      {
+        "key": "4570|pdb_plant|4568",
+        "ids": [
+          "3597",
+          "3617"
+        ]
+      },
+      {
+        "key": "4571|pdb_plant|4568",
+        "ids": [
+          "3598",
+          "3618"
+        ]
+      },
+      {
+        "key": "4572|pdb_plant|4568",
+        "ids": [
+          "3599",
+          "3619"
+        ]
+      },
+      {
+        "key": "4573|pdb_plant|4568",
+        "ids": [
+          "3600",
+          "3620"
+        ]
+      },
+      {
+        "key": "3824|pdb_plant|4568",
+        "ids": [
+          "3601",
+          "3621"
+        ]
+      },
+      {
+        "key": "4574|pdb_plant|4568",
+        "ids": [
+          "3602",
+          "3622"
+        ]
+      },
+      {
+        "key": "4575|pdb_plant|4568",
+        "ids": [
+          "3603",
+          "3623"
+        ]
+      },
+      {
+        "key": "4576|pdb_plant|4568",
+        "ids": [
+          "3604",
+          "3624"
+        ]
+      },
+      {
+        "key": "4577|pdb_plant|4568",
+        "ids": [
+          "3605",
+          "3625"
+        ]
+      },
+      {
+        "key": "4578|pdb_plant|4568",
+        "ids": [
+          "3606",
+          "3626"
+        ]
+      },
+      {
+        "key": "4579|pdb_plant|4568",
+        "ids": [
+          "3607",
+          "3627"
+        ]
+      },
+      {
+        "key": "4580|pdb_plant|4568",
+        "ids": [
+          "3608",
+          "3628"
+        ]
+      },
+      {
+        "key": "4814|pdb_quote|4832",
+        "ids": [
+          "3789",
+          "3808"
+        ]
+      },
+      {
+        "key": "4808|pdb_term|1365",
+        "ids": [
+          "3790",
+          "3809"
+        ]
+      },
+      {
+        "key": "5163|pdb_plant|1955",
+        "ids": [
+          "4083",
+          "5834"
+        ]
+      },
+      {
+        "key": "5289|pdb_plant|1551",
+        "ids": [
+          "4203",
+          "5821"
+        ]
+      },
+      {
+        "key": "775|pdb_plant|3953",
+        "ids": [
+          "4366",
+          "6383"
+        ]
+      },
+      {
+        "key": "775|pdb_plant|308",
+        "ids": [
+          "4389",
+          "4531",
+          "6384"
+        ]
+      },
+      {
+        "key": "1554|pdb_plant|6551",
+        "ids": [
+          "4862",
+          "7172"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|6551",
+        "ids": [
+          "5069",
+          "5093"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|2610",
+        "ids": [
+          "5071",
+          "5085"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|2291",
+        "ids": [
+          "5074",
+          "5138",
+          "5145"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|4940",
+        "ids": [
+          "5077",
+          "5135"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|308",
+        "ids": [
+          "5078",
+          "5099"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|5636",
+        "ids": [
+          "5083",
+          "5124"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|3817",
+        "ids": [
+          "5084",
+          "5147"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|2006",
+        "ids": [
+          "5094",
+          "5144"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|874",
+        "ids": [
+          "5095",
+          "5143"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|3940",
+        "ids": [
+          "5096",
+          "5132"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|1892",
+        "ids": [
+          "5097",
+          "5125"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|3099",
+        "ids": [
+          "5102",
+          "5146"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|3152",
+        "ids": [
+          "5108",
+          "5134"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|747",
+        "ids": [
+          "5109",
+          "5133"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|1986",
+        "ids": [
+          "5121",
+          "5142"
+        ]
+      },
+      {
+        "key": "6805|pdb_plant|1834",
+        "ids": [
+          "5123",
+          "5150"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|3940",
+        "ids": [
+          "5151",
+          "5168",
+          "5183",
+          "5209"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|308",
+        "ids": [
+          "5152",
+          "5173"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|2291",
+        "ids": [
+          "5153",
+          "5174"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|4409",
+        "ids": [
+          "5154",
+          "5169"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|2610",
+        "ids": [
+          "5155",
+          "5200"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|3749",
+        "ids": [
+          "5157",
+          "5207"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|3152",
+        "ids": [
+          "5161",
+          "5175"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|4700",
+        "ids": [
+          "5162",
+          "5189"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|4940",
+        "ids": [
+          "5164",
+          "5170",
+          "5187"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|4836",
+        "ids": [
+          "5165",
+          "5185",
+          "5192"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|4856",
+        "ids": [
+          "5166",
+          "5184",
+          "5194"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|1227",
+        "ids": [
+          "5167",
+          "5205"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|2140",
+        "ids": [
+          "5177",
+          "5196"
+        ]
+      },
+      {
+        "key": "6896|pdb_plant|3937",
+        "ids": [
+          "5191",
+          "5202"
+        ]
+      },
+      {
+        "key": "6730|pdb_plant|2006",
+        "ids": [
+          "5433",
+          "7162"
+        ]
+      },
+      {
+        "key": "775|pdb_plant|1326",
+        "ids": [
+          "5444",
+          "5934"
+        ]
+      },
+      {
+        "key": "775|pdb_plant|1955",
+        "ids": [
+          "5822",
+          "7197"
+        ]
+      },
+      {
+        "key": "2042|pdb_plant|1704",
+        "ids": [
+          "5856",
+          "5857"
+        ]
+      },
+      {
+        "key": "775|pdb_plant|427",
+        "ids": [
+          "6152",
+          "6153",
+          "6162",
+          "6163"
+        ]
+      },
+      {
+        "key": "775|pdb_plant|2336",
+        "ids": [
+          "6164",
+          "6170",
+          "6171"
+        ]
+      },
+      {
+        "key": "775|pdb_plant|2080",
+        "ids": [
+          "6187",
+          "6195"
+        ]
+      },
+      {
+        "key": "775|pdb_plant|3482",
+        "ids": [
+          "6205",
+          "6219"
+        ]
+      },
+      {
+        "key": "136|pdb_plant|9544",
+        "ids": [
+          "6919",
+          "6920"
+        ]
+      },
+      {
+        "key": "775|pdb_plant|9600",
+        "ids": [
+          "6952",
+          "6953"
+        ]
+      },
+      {
+        "key": "1554|pdb_plant|9600",
+        "ids": [
+          "6954",
+          "6955"
+        ]
+      },
+      {
+        "key": "9959|pdb_plant|2140",
+        "ids": [
+          "7180",
+          "7184",
+          "7186"
+        ]
+      },
+      {
+        "key": "6062|pdb_plant|557",
+        "ids": [
+          "7188",
+          "7191"
+        ]
+      }
+    ],
+    "passage_terms": [],
+    "identifications": [
+      {
+        "key": "606|603|747",
+        "ids": [
+          "125",
+          "509"
+        ]
+      },
+      {
+        "key": "607|603|747",
+        "ids": [
+          "126",
+          "510"
+        ]
+      },
+      {
+        "key": "751|603|747",
+        "ids": [
+          "127",
+          "511"
+        ]
+      },
+      {
+        "key": "752|603|747",
+        "ids": [
+          "128",
+          "512"
+        ]
+      }
+    ]
+  },
+  "method": "Non-null endpoints matched to expected CPT type. NULLs flagged; structural candidate pairs only, no claim/locator inference. Source coverage uses incoming citation or identification."
+}
