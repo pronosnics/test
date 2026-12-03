@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-03",
+  "phase": "B02-L04b",
+  "authorization": "Procedi dopo B02-L04",
+  "status": "candidate_integrated_in_disposable_WordPress_and_synthetic_theme_context_not_deployable",
+  "branch": "pdb-b02-l04b-integration-candidate",
+  "base": "pdb-b02-l04-interface-candidate",
+  "theme": {
+    "active": "pdb-erbario-biblico-1-1-2",
+    "inventory_sha256": "3347ce0694af48606fc401d0beee7a2588cb098ab2b96042a20a4ebca1f0040f",
+    "css_sha256": [
+      "43cd4509aa6df1386fb3c0b3a2b68772049dc3234b48cacdb4d0516d4383f7f8",
+      "a5c0b0b3eddf0c5751b440c0eafa3cb37aeeceff389682561054175b6482acc0",
+      "655ac4f5082d27d1210278984969b3302b90fad4228711b99cc94e8349a971ca"
+    ]
+  },
+  "source_blobs": {
+    "interface": "620edbd35683032fbc924243e9e49d44055ce9d9",
+    "presentation": "aa7278b7c5dfa455c834bbc5ee4d21e401800541",
+    "css": "78ec59f0dae5177d6311bb4551c4e4318f03d02c",
+    "js": "e82c90fd92909082999282a18985b5751abbfcd0",
+    "wp_fixture": "000682fa89520d0e60a18bfb5354eb20fc130194"
+  },
+  "readme_commit": "5d98138c8df6d697f8b8d856069ba7e8dabbb164",
+  "wp": {
+    "run": 47106552010,
+    "job": 144253788437,
+    "versions": [
+      "WP 7.1.5",
+      "PHP 8.3.37",
+      "MariaDB 10.11.20"
+    ],
+    "new_checks": 24,
+    "passed": 24,
+    "regression": 46,
+    "select_before_mutation": 88,
+    "observed_writes": 0,
+    "failed_runs": [
+      47106099435,
+      47106392194
+    ],
+    "reason": "fixture expected root permalink, actual home subdirectory /var/www/html/; fixed expected path only; no validator relaxation"
+  },
+  "browser": {
+    "run": 47106466547,
+    "job": 144253487034,
+    "chrome": "158.0.8127.36",
+    "passed": 84,
+    "inherited_checks": 55,
+    "additional_checks": 29,
+    "widths": [
+      320,
+      360,
+      390,
+      768,
+      1280
+    ],
+    "no_horizontal_overflow": true,
+    "no_js_fixture": 390,
+    "scope": "synthetic HTML with actual three theme CSS files, not WP full theme"
+  },
+  "http": {
+    "home": "302 self redirect",
+    "sitemap": "302 self redirect",
+    "whitelist": "not certified",
+    "b01_l03b": "open"
+  },
+  "limits": [
+    "featured image only, association with canonical plate meta and live file availability not audited",
+    "no complete theme integration or visual screenshot review, real phone, Safari, WCAG, performance live",
+    "cap 240 evidence per page, full related query repeated after hydration, no transactional guarantee",
+    "full claims/explanations, source_citations UI, controlled facet values, SEO policy, query duplicates, original ZIP complete remain open",
+    "all previous scientific and technical reserves; blocked orphan relations; two drafts; BIB-R05; Capua excluded"
+  ],
+  "writes": {
+    "wordpress": 0,
+    "theme": 0,
+    "core": 0,
+    "scientific_data": 0,
+    "images": 0,
+    "wpvibe": 0
+  },
+  "next": "B02-L04c full-theme staging/integration and release gate; no L05/B03–B08 until approval"
+}
