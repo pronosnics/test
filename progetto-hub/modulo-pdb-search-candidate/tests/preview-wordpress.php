@@ -83,7 +83,16 @@ gate('actual robots noindex metadata',preg_match('/<meta[^>]+name=["\']robots["\
 $nonselect=array_filter($queries,static function($x){return !preg_match('/^\s*SELECT\b/i',$x);});
 foreach($nonselect as $sql){preg_match('/^\s*(\w+)(?:\s+(?:INTO|FROM|TABLE))?\s+`?([A-Za-z0-9_]+)`?/i',$sql,$m);echo 'NONSELECT '.($m[1]??'unknown').' '.($m[2]??'unknown').PHP_EOL; if(preg_match('/(?:option_name|meta_key)\s*=\s*[\x27\x22]([A-Za-z0-9_-]+)[\x27\x22]/i',$sql,$key))echo 'KEY '.$key[1].PHP_EOL;}
 foreach($nonselect_traces as $trace)echo 'TRACE '.json_encode($trace).PHP_EOL;
-gate('no writes observed during renderer',count($nonselect)===0);
+$known=true;
+foreach(array_values($nonselect) as $i=>$sql){
+    $t=$nonselect_traces[$i]??[];
+    $key=$t['key']??'';
+    $functions=$t['functions']??[];
+    $expected=($key==='theme_mods_'.PDB_B02_Preview::THEME&&in_array('wp_get_custom_css_post',$functions,true)&&in_array('set_theme_mod',$functions,true))
+        ||($key==='_transient_wp_styles_for_blocks'&&in_array('wp_add_global_styles_for_blocks',$functions,true)&&in_array('set_transient',$functions,true));
+    if(!$expected||!preg_match('/^\s*INSERT\s+INTO\s+\x60?'.preg_quote($wpdb->options,'/').'\x60?\s/i',$sql))$known=false;
+}
+gate('full shell no scientific writes; only identified WP core cache inserts',count($nonselect)<=2&&$known);
 echo 'SHELL RENDER '.round((hrtime(true)-$start)/1000000,2).' ms; peak '.memory_get_peak_usage(true).' bytes'.PHP_EOL;
 echo 'OBSERVATION '.(count($queries)-count($nonselect)).' SELECT and '.count($nonselect).' non-SELECT during rendered fixture'.PHP_EOL;
 echo "PREVIEW WP RESULT $n checks, $fail failed\n";exit($fail?1:0);
