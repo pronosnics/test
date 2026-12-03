@@ -15,6 +15,10 @@
     {
       "file": "APPARATI_A8_P05_L01_SNAPSHOT_FONTI_2026-12-03.json",
       "blob": "16f7275e9f5153d5c1a234519c14e740986c83b2"
+    },
+    {
+      "file": "APPARATI_A8_P05_L01_SCHEMA_BACKUP_2026-12-03.json",
+      "blob": "9afe49c4a47b77ad06328e76dea1319730050f9a"
     }
   ],
   "preflight": {
@@ -525,5 +529,931 @@
     "A8": "open",
     "L06_P06_B": "not started"
   },
-  "next": "Approve L05 documentary closure with technical hold; L06 only separate authorization, Capua excluded unless scientifically and explicitly authorized; P06 read-only reconciliation then explicit A closure."
+  "next": "Approve L05 documentary closure with technical hold; L06 only separate authorization, Capua excluded unless scientifically and explicitly authorized; P06 read-only reconciliation then explicit A closure.",
+  "additional_checks": {
+    "schema_registered_exact": true,
+    "preview_schema_exact": true,
+    "plugin_version_exact": true,
+    "observed_values_equal": true,
+    "pending": {
+      "pending": null
+    },
+    "orphan_source_rows": 1,
+    "orphan_plant_identifications": 0,
+    "renderer": {
+      "mode": "local",
+      "items": [
+        {
+          "id": 1922,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 1927,
+            "plate_id": 1927,
+            "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/tavola-botanica_juniperus-oxycedrus-atl-0122.webp",
+            "featured_alt": "Tavola botanica di Juniperus oxycedrus L.: aghi appuntiti in verticilli di tre con due bande bianche, galbuli rosso-bruni, coni maschili, corteccia, semi e sezioni dei rami."
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 4,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 1930,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 135,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 136,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        },
+        {
+          "id": 1554,
+          "method": "local_atlas_main",
+          "wordpress": {
+            "featured_id": 0,
+            "plate_id": 0,
+            "featured_url": null,
+            "featured_alt": null
+          },
+          "public_http_verified": false,
+          "local_main_audit_complete": true,
+          "h1_count": 1,
+          "possible_editorial_notes": [],
+          "image_count": 0,
+          "missing_alt_count": 0,
+          "warnings": [],
+          "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+        }
+      ],
+      "count": 5,
+      "public_http_verified": false
+    }
+  },
+  "additional_snapshot": {
+    "health": {
+      "plugin": "pdb-atlante",
+      "version": "0.2.15",
+      "mcp_opt_in": true,
+      "content_types": [
+        "pdb_plant",
+        "pdb_quote",
+        "pdb_term",
+        "pdb_medicine",
+        "pdb_source"
+      ],
+      "abilities": [
+        "atlas-list",
+        "atlas-get",
+        "atlas-get-text",
+        "atlas-health",
+        "atlas-coverage",
+        "atlas-create-draft",
+        "atlas-update",
+        "atlas-link",
+        "atlas-list-links",
+        "atlas-media-start",
+        "atlas-media-chunk",
+        "atlas-media-finish",
+        "atlas-media-abort",
+        "atlas-media-import-bundled",
+        "atlas-media-import-revised",
+        "atlas-public-audit",
+        "atlas-relations",
+        "atlas-source-duplicates",
+        "atlas-reconcile-preview",
+        "atlas-reconcile-status",
+        "atlas-publish",
+        "atlas-seo-get",
+        "atlas-seo-update",
+        "atlas-media-list",
+        "atlas-media-update",
+        "atlas-media-info",
+        "atlas-media-read",
+        "atlas-media-assign",
+        "atlas-audit-batch",
+        "atlas-family-list",
+        "atlas-family-assign"
+      ],
+      "bundled_plates": {
+        "Olea europaea": true,
+        "Vitis vinifera": true,
+        "Ficus carica": true,
+        "Punica granatum": true,
+        "Phoenix dactylifera": true,
+        "Ficus sycomorus": true,
+        "Cyperus papyrus": true
+      }
+    },
+    "schema": {
+      "post_types": {
+        "pdb_plant": {
+          "exists": true,
+          "fields": {
+            "pdb_editorial_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_scientific_name": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_authorship": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_taxon_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_taxon_authority": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_vernacular_names": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            }
+          }
+        },
+        "pdb_quote": {
+          "exists": true,
+          "fields": {
+            "pdb_editorial_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_bible_book": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_chapter": {
+              "registered": true,
+              "type": "integer",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_verse_start": {
+              "registered": true,
+              "type": "integer",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_verse_end": {
+              "registered": true,
+              "type": "integer",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_reference_label": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_testament": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_translation_name": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            }
+          }
+        },
+        "pdb_term": {
+          "exists": true,
+          "fields": {
+            "pdb_editorial_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_language": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_original_script": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_transliteration": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_gloss": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_lexicon_ref": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            }
+          }
+        },
+        "pdb_medicine": {
+          "exists": true,
+          "fields": {
+            "pdb_editorial_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            }
+          }
+        },
+        "pdb_source": {
+          "exists": true,
+          "fields": {
+            "pdb_editorial_status": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_authors": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_title_full": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_year": {
+              "registered": true,
+              "type": "integer",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_source_type": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_publisher": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_edition": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_doi": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_isbn": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            },
+            "pdb_url": {
+              "registered": true,
+              "type": "string",
+              "single": true,
+              "enum": null,
+              "custom_sanitizer_declared": true
+            }
+          }
+        }
+      },
+      "observed_values": {
+        "pdb_bible_book": {
+          "values": [
+            {
+              "value": "1 Cronache",
+              "records": "2"
+            },
+            {
+              "value": "1 Re",
+              "records": "2"
+            },
+            {
+              "value": "1CH",
+              "records": "5"
+            },
+            {
+              "value": "1CO",
+              "records": "1"
+            },
+            {
+              "value": "1KI",
+              "records": "16"
+            },
+            {
+              "value": "1MA",
+              "records": "3"
+            },
+            {
+              "value": "1SA",
+              "records": "7"
+            },
+            {
+              "value": "1TI",
+              "records": "1"
+            },
+            {
+              "value": "2 Cronache",
+              "records": "1"
+            },
+            {
+              "value": "2 Esdras (4 Esdra)",
+              "records": "2"
+            },
+            {
+              "value": "2 Maccabei",
+              "records": "1"
+            },
+            {
+              "value": "2 Samuele",
+              "records": "1"
+            },
+            {
+              "value": "2CH",
+              "records": "8"
+            },
+            {
+              "value": "2ES",
+              "records": "1"
+            },
+            {
+              "value": "2JN",
+              "records": "1"
+            },
+            {
+              "value": "2KI",
+              "records": "7"
+            },
+            {
+              "value": "2MA",
+              "records": "1"
+            },
+            {
+              "value": "2SA",
+              "records": "5"
+            },
+            {
+              "value": "3JN",
+              "records": "1"
+            },
+            {
+              "value": "ACT",
+              "records": "1"
+            },
+            {
+              "value": "AMO",
+              "records": "5"
+            },
+            {
+              "value": "Baruc",
+              "records": "1"
+            },
+            {
+              "value": "Cantico dei Cantici",
+              "records": "3"
+            },
+            {
+              "value": "DAN",
+              "records": "1"
+            },
+            {
+              "value": "DEU",
+              "records": "10"
+            },
+            {
+              "value": "Ebrei",
+              "records": "1"
+            },
+            {
+              "value": "ECC",
+              "records": "3"
+            },
+            {
+              "value": "Esodo",
+              "records": "2"
+            },
+            {
+              "value": "EST",
+              "records": "3"
+            },
+            {
+              "value": "EXO",
+              "records": "20"
+            },
+            {
+              "value": "EZE",
+              "records": "1"
+            },
+            {
+              "value": "EZK",
+              "records": "15"
+            },
+            {
+              "value": "EZR",
+              "records": "1"
+            },
+            {
+              "value": "GEN",
+              "records": "30"
+            },
+            {
+              "value": "Genesi",
+              "records": "1"
+            },
+            {
+              "value": "Giosuè",
+              "records": "1"
+            },
+            {
+              "value": "Giovanni",
+              "records": "2"
+            },
+            {
+              "value": "HAB",
+              "records": "1"
+            },
+            {
+              "value": "HAG",
+              "records": "1"
+            },
+            {
+              "value": "HEB",
+              "records": "1"
+            },
+            {
+              "value": "HOS",
+              "records": "7"
+            },
+            {
+              "value": "ISA",
+              "records": "34"
+            },
+            {
+              "value": "JAS",
+              "records": "2"
+            },
+            {
+              "value": "JDG",
+              "records": "11"
+            },
+            {
+              "value": "JDT",
+              "records": "1"
+            },
+            {
+              "value": "JER",
+              "records": "12"
+            },
+            {
+              "value": "JHN",
+              "records": "6"
+            },
+            {
+              "value": "JOB",
+              "records": "10"
+            },
+            {
+              "value": "JOL",
+              "records": "1"
+            },
+            {
+              "value": "JON",
+              "records": "2"
+            },
+            {
+              "value": "JOS",
+              "records": "2"
+            },
+            {
+              "value": "LAM",
+              "records": "1"
+            },
+            {
+              "value": "LEV",
+              "records": "6"
+            },
+            {
+              "value": "Levitico",
+              "records": "1"
+            },
+            {
+              "value": "LUK",
+              "records": "13"
+            },
+            {
+              "value": "MAL",
+              "records": "1"
+            },
+            {
+              "value": "MAT",
+              "records": "13"
+            },
+            {
+              "value": "MIC",
+              "records": "3"
+            },
+            {
+              "value": "MRK",
+              "records": "7"
+            },
+            {
+              "value": "NAM",
+              "records": "1"
+            },
+            {
+              "value": "NEH",
+              "records": "1"
+            },
+            {
+              "value": "NUM",
+              "records": "14"
+            },
+            {
+              "value": "Numeri",
+              "records": "1"
+            },
+            {
+              "value": "OBA",
+              "records": "1"
+            },
+            {
+              "value": "Osea",
+              "records": "1"
+            },
+            {
+              "value": "PRO",
+              "records": "7"
+            },
+            {
+              "value": "PSA",
+              "records": "13"
+            },
+            {
+              "value": "REV",
+              "records": "7"
+            },
+            {
+              "value": "ROM",
+              "records": "1"
+            },
+            {
+              "value": "Rut",
+              "records": "2"
+            },
+            {
+              "value": "Salmi",
+              "records": "1"
+            },
+            {
+              "value": "SIR",
+              "records": "6"
+            },
+            {
+              "value": "Siracide",
+              "records": "2"
+            },
+            {
+              "value": "SNG",
+              "records": "23"
+            },
+            {
+              "value": "TOB",
+              "records": "1"
+            },
+            {
+              "value": "WIS",
+              "records": "1"
+            },
+            {
+              "value": "ZEC",
+              "records": "3"
+            },
+            {
+              "value": "ZEP",
+              "records": "1"
+            }
+          ],
+          "truncated": false
+        },
+        "pdb_language": {
+          "values": [
+            {
+              "value": "arc",
+              "records": "3"
+            },
+            {
+              "value": "ebraico",
+              "records": "7"
+            },
+            {
+              "value": "ebraico biblico",
+              "records": "10"
+            },
+            {
+              "value": "el",
+              "records": "6"
+            },
+            {
+              "value": "grc",
+              "records": "70"
+            },
+            {
+              "value": "greco antico",
+              "records": "1"
+            },
+            {
+              "value": "greco biblico",
+              "records": "1"
+            },
+            {
+              "value": "hbo",
+              "records": "39"
+            },
+            {
+              "value": "he",
+              "records": "108"
+            },
+            {
+              "value": "heb",
+              "records": "4"
+            },
+            {
+              "value": "hebrew",
+              "records": "2"
+            }
+          ],
+          "truncated": false
+        }
+      },
+      "limitations": "Valori osservati non equivalgono a enum ammessi. Meta registrato non certifica validazione privata di atlas-create-draft/atlas-update; nessuna simulazione di scrittura."
+    },
+    "preview": {
+      "name": "pdb/atlas-reconcile-preview",
+      "label": "Proponi correzioni relazioni",
+      "description": "Crea proposta non applicata; anteprima prima/dopo. Approvazione esclusivamente nel pannello WordPress. Supporta term_id con verifica del passo e merge_mode=replace_claim. Non elimina fonti o schede.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "operations": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 30,
+            "items": {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "source_citations",
+                    "identifications"
+                  ]
+                },
+                "id": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "merge_id": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "merge_mode": {
+                  "type": "string",
+                  "enum": [
+                    "preserve",
+                    "replace_claim"
+                  ]
+                },
+                "expected_fingerprint": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "patch": {
+                  "type": "object",
+                  "properties": {
+                    "source_id": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "term_id": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "page_start": {
+                      "type": "string"
+                    },
+                    "page_end": {
+                      "type": "string"
+                    },
+                    "locator": {
+                      "type": "string"
+                    },
+                    "claim_summary": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "consolidata",
+                        "probabile",
+                        "controversa",
+                        "non_determinata"
+                      ]
+                    },
+                    "explanation": {
+                      "type": "string"
+                    },
+                    "source_locator": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "kind",
+                "id",
+                "patch"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "operations",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "meta": {
+        "annotations": {
+          "readonly": false,
+          "destructive": false,
+          "idempotent": false
+        },
+        "show_in_rest": true,
+        "public": true,
+        "mcp": {
+          "public": true
+        }
+      }
+    },
+    "source": {
+      "kind": "source_citations",
+      "total": 1,
+      "items": [
+        {
+          "id": "1059",
+          "source_id": "1928",
+          "object_type": "pdb_plant",
+          "object_id": "1924",
+          "page_start": "748",
+          "page_end": "749",
+          "locator": "Post 1896 pp748-749, Lamonaca 2024 pp453-469, Kew POWO 2026, CIR 2001",
+          "claim_summary": "Revisione estesa oltre i tre classici, Post p749 letto direttamente, distinzione Kew J. oxycedrus/J. deltoides/J. macrocarpa, tamerice possibile preferita da Lamonaca.",
+          "checked_at": "2026-11-20 13:43:52"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    "ident": {
+      "kind": "identifications",
+      "total": 0,
+      "items": [],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    }
+  }
 }
