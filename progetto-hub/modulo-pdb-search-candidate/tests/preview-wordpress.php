@@ -25,6 +25,7 @@ $wp_query=new WP_Query(['page_id'=>131]);$GLOBALS['wp_the_query']=$wp_query;
 $wp_query->the_post();
 $admin=get_user_by('login','pdb-ci-admin');if(!$admin)throw new RuntimeException('fixture admin');
 wp_set_current_user($admin->ID);
+$_SERVER['SERVER_NAME']='pdbb02.test';$_SERVER['HTTP_HOST']='pdbb02.test';$_SERVER['REQUEST_URI']='/atlante/';
 $_SERVER['REQUEST_METHOD']='GET';
 $_GET=[];$_SERVER['QUERY_STRING']='';
 PDB_B02_Preview::gate();
@@ -64,6 +65,7 @@ gate('actual one main landmark',preg_match_all('/<main\b/i',$html)===1);
 gate('preview form and reset preserve nonce',strpos($html,'name="pdb_atlas_nonce" value="'.$nonce.'"')!==false&&strpos($html,'pdb_atlas_nonce='.$nonce)!==false);
 gate('actual robots noindex metadata',preg_match('/<meta[^>]+name=["\']robots["\'][^>]+content=["\'][^"\']*noindex/i',$html)===1);
 $nonselect=array_filter($queries,static function($x){return !preg_match('/^\s*SELECT\b/i',$x);});
+foreach($nonselect as $sql){preg_match('/^\s*(\w+)(?:\s+(?:INTO|FROM|TABLE))?\s+`?([A-Za-z0-9_]+)`?/i',$sql,$m);echo 'NONSELECT '.($m[1]??'unknown').' '.($m[2]??'unknown').PHP_EOL; if(preg_match('/(?:option_name|meta_key)\s*=\s*[\x27\x22]([A-Za-z0-9_-]+)[\x27\x22]/i',$sql,$key))echo 'KEY '.$key[1].PHP_EOL;}
 gate('no writes observed during renderer',count($nonselect)===0);
-echo 'OBSERVATION '.count($queries).' SELECT during rendered fixture'.PHP_EOL;
+echo 'OBSERVATION '.(count($queries)-count($nonselect)).' SELECT and '.count($nonselect).' non-SELECT during rendered fixture'.PHP_EOL;
 echo "PREVIEW WP RESULT $n checks, $fail failed\n";exit($fail?1:0);
