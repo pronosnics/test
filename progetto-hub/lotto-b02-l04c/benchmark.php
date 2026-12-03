@@ -5,9 +5,9 @@ require '/var/www/html/wp-load.php';
 require '/repo/progetto-hub/modulo-pdb-search-candidate/interface.php';
 global $wpdb,$wp_rewrite;
 $counts=['pdb_plant'=>261,'pdb_quote'=>390,'pdb_term'=>251,'pdb_medicine'=>218,'pdb_source'=>2636];
+$wp_rewrite->set_permalink_structure('/%postname%/');
 foreach($counts as $type=>$n)register_post_type($type,['public'=>true,'rewrite'=>['slug'=>$type]]);
 register_taxonomy('pdb_family','pdb_plant',['public'=>true]);
-$wp_rewrite->set_permalink_structure('/%postname%/');
 require_once ABSPATH.'wp-admin/includes/upgrade.php';
 $charset=$wpdb->get_charset_collate();$prefix=$wpdb->prefix.'pdb_';
 dbDelta("CREATE TABLE {$prefix}identifications (
