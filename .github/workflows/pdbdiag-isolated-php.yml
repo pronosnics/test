@@ -19,11 +19,12 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Verify approved source and test blobs
+      - name: Verify candidate source and regression test blobs
         run: |
           cd progetto-hub/modulo-pdb-diagnostics
-          test "$(git hash-object pdb-diagnostics.php)" = 3ed26e00aecba353059b211428a58e5a386563c8
-          test "$(git hash-object tests/test.php)" = eb7989043c8a5dffe50adf425dc53d2a20d99eb1
+          test "$(git hash-object pdb-diagnostics.php)" = 230d2cc1cfeee8eab88f4d9207368e8117f6f915
+          test "$(git hash-object tests/test.php)" = f914662fec11a8fddb813bcd1efc963777d686a3
+          test "$(git hash-object tests/residual-parser.php)" = 12ae2efdde581c50eeb2f6dcccae86d43a1caebb
       - name: Run exact fixtures in disposable PHP container
         env:
           PHP_VERSION: ${{ matrix.php }}
