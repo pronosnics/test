@@ -82,3 +82,15 @@ Journal commit 28187520195b176a86359e566e3c72857d73e56f, blob 56bf44255982a4446d
 | B01-F01/F11–F14 | Fixture e diagnostica implementate; live aperto | Nessuna scrittura o audit menu/tema live; verificare ambiente hosting, backup, invarianti e permessi solo in L03b autorizzata. |
 | Gate pacchetto | PASS, in attesa di approvazione | Run 47087350513 artifact 15709791202; ZIP interno pdb-diagnostics-0.1.1.zip, 10921 byte, SHA-256 a62c227792d5813a8d477af2330f9f10f60cf52dc1d77adda6ef5a292ee05824. Quattro file esatti verificati; checksum OK, documentazione e rollback inclusi. |
 Candidato 0.1.1 esclusivamente branch pdbdiag-b01-l03a-isolated-ci, sorgente blob 230d2cc1cfeee8eab88f4d9207368e8117f6f915, 0.1.0 su main invariato blob 3ed26e00aecba353059b211428a58e5a386563c8. Totale 413 asserzioni positive (senza ricontare run WP ripetuto), zero fallimenti. [Pacchetto](https://github.com/pronosnics/test/actions/runs/47087350513/artifacts/15709791202) con ZIP interno e SHA256SUMS.txt; scadenza artifact 02/01/2027. Journal commit 57aa8a5bbaacd66fe9cf6b626cdac5e0d5bb0a1f blob 49a5abcee9c8fa7b38508657c1dbf9c87cd03d31, rilettura identica. Nessuna installazione o attivazione sul sito; solo WordPress temporaneo CI. Nessuna modifica tema/core scientifico/WPVibe/immagini. A1–A8 chiuse con riserve; L03b/L04/L05 e B02–B08 non avviati.
+
+
+## B01-L03b — preflight produzione, 03/12/2026
+| Controllo | Esito |
+|---|---|
+| Backup UpdraftPlus | Metadati positivi, avvio 08:42:06 CET, 5/5 componenti, manifest coerente; archivi fisici/restore non verificati |
+| Core e schema | pdb-atlante 0.2.15, health/schema identici integralmente a G02, nessun piano pendente |
+| Ambiente | core/get-environment-info nativo read-only via MCP: produzione PHP 8.0.30, WP 7.1.4; CI integrazione WP 7.1.5/PHP 8.3.37, fixture PHP 8.0.30 positiva; DOM/libxml, versione adapter e tema live ancora da verificare |
+| Invarianti mirate | 3756 pubblicati, distribuzione 261/390/251/218/2636 identica G02; 2 bozze #5599/#3415 confermate, #1056–1059 e #1055/#4108 presenti separatamente, #1864/#1865 presenti e #1866/#1867 assenti, #775 466; non nuovo inventario completo |
+| Pacchetto | Artifact 15709791202 disponibile, non scaduto; ZIP interno 10921 byte SHA-256 a62c227792d5813a8d477af2330f9f10f60cf52dc1d77adda6ef5a292ee05824 verificato in CI |
+| Installazione/attivazione | BLOCCO: discovery 159 abilità, nessuna capacità approvata installazione/attivazione plugin, 0 pdbdiag; nessun aggiramento, nessuna WPVibe |
+Prossimo passaggio: verifica manuale archivi backup e Salute del sito (DOM/libxml, tema, adapter), poi caricamento manuale dello ZIP interno esatto senza attivazione fino al completamento del preflight. Journal f2f937b2c52b06c15878a3358feaaa228e813e70 blob 6dda36dd5e1adc63ff745aa6fd81a67a36aa9ab3, rilettura esatta. Zero scritture WP/tema/core, installazioni, attivazioni, immagini, WPVibe. Tutte le riserve conservate; L04/L05 e B02–B08 non avviati.
