@@ -1,0 +1,1433 @@
+{
+  "phase": "A8-P04-L05",
+  "date": "2026-12-03",
+  "status": "targeted_triage_completed_with_reserves_pending_approval",
+  "L04_approval_commit": "84f119bbf1534bc783ebca13c7f94bbf3673562d",
+  "manifest": [
+    {
+      "file": "APPARATI_A8_P04_L05_REL_775_2026-12-03.json",
+      "blob": "22ac094b02b36eb85efefad0a2134697243cbe4d"
+    },
+    {
+      "file": "APPARATI_A8_P04_L05_TARGETS_B01_2026-12-03.json",
+      "blob": "d6cfd848ae534e10769374f0007ba11da92b91e7"
+    },
+    {
+      "file": "APPARATI_A8_P04_L05_TARGETS_B02_2026-12-03.json",
+      "blob": "cd002595c780ccea8463ff049937cfde6322de53"
+    },
+    {
+      "file": "APPARATI_A8_P04_L05_TARGETS_B03_2026-12-03.json",
+      "blob": "7b08e038d6b8558c9871aa9276de598f56d17561"
+    }
+  ],
+  "source775": {
+    "live_count": 463,
+    "exact_fields_delta": 0,
+    "missing": 0,
+    "blank_claim": 0,
+    "blank_locator": 0,
+    "targeted_rows": 35,
+    "distinct_target_ids": 33,
+    "all_target_records_read": true,
+    "classification": {
+      "thematic_or_chapter_reference_candidate": 13,
+      "table11_symbolic_reference_distinct_from_index": 14,
+      "specific_context_or_locator_reserve": 2,
+      "printed_pdf_numbering_candidate": 1,
+      "indirect_attribution_retained": 5
+    },
+    "qualified_historical_flags": 77,
+    "original_claims_not_independently_recollated_P03": 458,
+    "notes": "35 target rows (30 page signals + 5 indirect flags); 77 historical/context flags not exhaustive new semantic audit; no external or original volume access in this lot."
+  },
+  "rows": [
+    {
+      "id": "443",
+      "object_type": "pdb_quote",
+      "object_id": "218",
+      "locator": "Capitolo 1 «Piante della Terra Promessa», p. 32 e apertura di capitolo senza numero visibile",
+      "claim_summary": "Sette specie, acqua, miele dei datteri come tradizione, arnie archeologiche di Tel Rehov.",
+      "structured_pages": [
+        "32",
+        "32"
+      ],
+      "candidate_printed_pages": [
+        32
+      ],
+      "index_coordinate_rows": [
+        "I043"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Deuteronomio 8:8 — Il melograno tra i frutti della terra promessa",
+      "target_version": "2026-11-25 09:00:28",
+      "index_details": [
+        {
+          "id": "I043",
+          "reference": "Deuteronomio 8, 7-8",
+          "pages": [
+            30
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Chapter opening and p32 distinct from index p30; do not infer missing p30 or exact page.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "444",
+      "object_type": "pdb_quote",
+      "object_id": "218",
+      "locator": "Capitolo 1 «Piante della Terra Promessa»: apertura p. 31 (numero fornito dal lettore), sviluppo p. 32",
+      "claim_summary": "Sette specie, acqua, interpretazione del miele di datteri e testimonianze archeologiche delle arnie di Tel Rehov (p. 32).",
+      "structured_pages": [
+        "31",
+        "32"
+      ],
+      "candidate_printed_pages": [
+        31,
+        32
+      ],
+      "index_coordinate_rows": [
+        "I043"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Deuteronomio 8:8 — Il melograno tra i frutti della terra promessa",
+      "target_version": "2026-11-25 09:00:28",
+      "index_details": [
+        {
+          "id": "I043",
+          "reference": "Deuteronomio 8, 7-8",
+          "pages": [
+            30
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Opening p31 supplied by reader; do not certify printed number.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4369",
+      "object_type": "pdb_quote",
+      "object_id": "218",
+      "locator": "Terra Promessa e grano duro",
+      "claim_summary": "Contesto agricolo di Deuteronomio 8:8; distinzione tra frumenti.",
+      "structured_pages": [
+        "31",
+        "34"
+      ],
+      "candidate_printed_pages": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "index_coordinate_rows": [
+        "I043"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Deuteronomio 8:8 — Il melograno tra i frutti della terra promessa",
+      "target_version": "2026-11-25 09:00:28",
+      "index_details": [
+        {
+          "id": "I043",
+          "reference": "Deuteronomio 8, 7-8",
+          "pages": [
+            30
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Chapter agricultural context pp31–34, not index p30; preserve distinct wheat claim.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4375",
+      "object_type": "pdb_quote",
+      "object_id": "139",
+      "locator": "Voce Olivo",
+      "claim_summary": "Foglia di olivo e ricezione simbolica.",
+      "structured_pages": [
+        "36",
+        "36"
+      ],
+      "candidate_printed_pages": [
+        36
+      ],
+      "index_coordinate_rows": [
+        "I118"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Genesi 8:11 — La colomba e la foglia d&#8217;olivo: testo e significato",
+      "target_version": "2026-11-25 10:34:01",
+      "index_details": [
+        {
+          "id": "I118",
+          "reference": "Genesi 8,11",
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Live body explicitly p36, separate from index p7.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4383",
+      "object_type": "pdb_quote",
+      "object_id": "1837",
+      "locator": "Voce Orzo",
+      "claim_summary": "Forme vestite e nude e impiego alimentare.",
+      "structured_pages": [
+        "37",
+        "37"
+      ],
+      "candidate_printed_pages": [
+        37
+      ],
+      "index_coordinate_rows": [
+        "I175"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Giovanni 6:9 — I cinque pani d&#8217;orzo",
+      "target_version": "2026-11-25 09:00:14",
+      "index_details": [
+        {
+          "id": "I175",
+          "reference": "Giovanni 6, 1-15",
+          "pages": [
+            20
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Live body p37 discusses hulled/naked grain, contextual not determination of bread form.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4405",
+      "object_type": "pdb_quote",
+      "object_id": "5809",
+      "locator": "39",
+      "claim_summary": "Sogno del coppiere e succo appena spremuto",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        39
+      ],
+      "index_coordinate_rows": [
+        "I143",
+        "I144"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Genesi 40:9–11 — La vite nel sogno del coppiere",
+      "target_version": "2026-11-25 09:26:25",
+      "index_details": [
+        {
+          "id": "I143",
+          "reference": "Genesi 40, 9",
+          "pages": [
+            30
+          ]
+        },
+        {
+          "id": "I144",
+          "reference": "Genesi 40, 11",
+          "pages": [
+            38
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Live body p39; dream sequence, no fermentation inference.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4406",
+      "object_type": "pdb_quote",
+      "object_id": "5811",
+      "locator": "39",
+      "claim_summary": "Benedizione di Giuda e vite scelta",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        39
+      ],
+      "index_coordinate_rows": [
+        "I149"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Genesi 49:11–12 — La vite scelta nella benedizione di Giuda",
+      "target_version": "2026-11-25 09:26:59",
+      "index_details": [
+        {
+          "id": "I149",
+          "reference": "Genesi 49,11",
+          "pages": [
+            38
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Live body p39; cultivar not determined.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4520",
+      "object_type": "pdb_quote",
+      "object_id": "531",
+      "locator": "tab.11 p.188",
+      "claim_summary": "Generosità divina nella profezia.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        188
+      ],
+      "index_coordinate_rows": [
+        "I219"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Isaia 41:19 — Il mirto nel deserto e la promessa di rinascita",
+      "target_version": "2026-12-02 10:53:15",
+      "index_details": [
+        {
+          "id": "I219",
+          "reference": "Isaia 41, 19",
+          "pages": [
+            25,
+            126
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4556",
+      "object_type": "pdb_quote",
+      "object_id": "4121",
+      "locator": "p.50",
+      "claim_summary": "Traduzioni che interpretano i prodotti tostati come ceci, senza fitonimo specifico nel testo masoretico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        50
+      ],
+      "index_coordinate_rows": [
+        "I381",
+        "I382"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "2 Samuele 17:28 — Le fave nelle provviste per Davide",
+      "target_version": "2026-11-25 14:38:51",
+      "index_details": [
+        {
+          "id": "I381",
+          "reference": "2 Samuele 17, 28",
+          "pages": [
+            20
+          ]
+        },
+        {
+          "id": "I382",
+          "reference": "2 Samuele 17, 28-29",
+          "pages": [
+            56
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Live body p50 specifies qali translations; not botanical claim of fava or chickpea.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4629",
+      "object_type": "pdb_quote",
+      "object_id": "2214",
+      "locator": "p.56",
+      "claim_summary": "Descrizione della fava e del suo uso alimentare; interpretazione di 2 Samuele 17:28–29; precisazioni cliniche moderne ove pertinenti.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        56
+      ],
+      "index_coordinate_rows": [
+        "I089"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Ezechiele 4:9 — dōḥan, miglio e pane composito del profeta",
+      "target_version": "2026-11-25 15:49:25",
+      "index_details": [
+        {
+          "id": "I089",
+          "reference": "Ezechiele 4, 9",
+          "pages": [
+            47,
+            58
+          ]
+        }
+      ],
+      "classification": "specific_context_or_locator_reserve",
+      "assessment": "Live target Ez4:9 rather than 2Sam17:28–29 named in relation. Body explicitly invokes p56 for mixed flours. Candidate scope mismatch: retain relation; propose no patch absent original reread. Review whether qualify as indirect contextual link; do not reassign.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4787",
+      "object_type": "pdb_quote",
+      "object_id": "2430",
+      "locator": "p. 69",
+      "claim_summary": "Il volume propone Malus sylvestris per il melo biblico; identificazione non esclusiva.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        69
+      ],
+      "index_coordinate_rows": [
+        "I024"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Cantico 2:3 — L&#8217;albero ombroso e il frutto dolce, tappûaḥ",
+      "target_version": "2026-11-25 18:02:04",
+      "index_details": [
+        {
+          "id": "I024",
+          "reference": "Cantico dei Cantici 2,3",
+          "pages": [
+            66
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Live body p69 explicitly Malus sylvestris candidate, not exclusive.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4833",
+      "object_type": "pdb_quote",
+      "object_id": "713",
+      "locator": "Fiori di campo ed erbe amare, pp.72–73",
+      "claim_summary": "Paesaggio primaverile e interpretazione collettiva, non identificazione tassonomica certa.",
+      "structured_pages": [
+        "72",
+        "73"
+      ],
+      "candidate_printed_pages": [
+        72,
+        73
+      ],
+      "index_coordinate_rows": [
+        "I248"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "qualified_historical_or_contextual",
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Luca 12:27–28 — I gigli che crescono senza filare",
+      "target_version": "2026-11-25 21:54:01",
+      "index_details": [
+        {
+          "id": "I248",
+          "reference": "Luca 12, 27",
+          "pages": [
+            77
+          ]
+        }
+      ],
+      "classification": "specific_context_or_locator_reserve",
+      "assessment": "Live body contextual flower comparison but p72–73 not independently established by this reading; nearby references p74/p81. Keep locator reserve.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4901",
+      "object_type": "pdb_quote",
+      "object_id": "1857",
+      "locator": "Giglio bianco, p.77",
+      "claim_summary": "Interpretazioni del giglio, simbolismo e nome Susanna.",
+      "structured_pages": [
+        "77",
+        "77"
+      ],
+      "candidate_printed_pages": [
+        77
+      ],
+      "index_coordinate_rows": [
+        "I023"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Cantico 2:1–2 — Il fiore di Saron e il giglio fra le spine",
+      "target_version": "2026-11-25 23:04:56",
+      "index_details": [
+        {
+          "id": "I023",
+          "reference": "Cantico dei Cantici 2, 1",
+          "pages": [
+            79,
+            82
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Live body p77 explicit Lilium candidate, not same as other pages indexed.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "4929",
+      "object_type": "pdb_quote",
+      "object_id": "5712",
+      "locator": "p.78",
+      "claim_summary": "Descrizione e interpretazione della mandragora autunnale.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        78
+      ],
+      "index_coordinate_rows": [
+        "I031"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Cantico dei Cantici 7:13 — Il profumo dei dûdāʾîm",
+      "target_version": "2026-11-25 21:05:52",
+      "index_details": [
+        {
+          "id": "I031",
+          "reference": "Cantico dei Cantici 7, 13",
+          "pages": [
+            66
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Live body p78, 7:13/14 numeration qualified.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "5006",
+      "object_type": "pdb_quote",
+      "object_id": "6715",
+      "locator": "p.82",
+      "claim_summary": "Confronto con le fioriture primaverili; nessuna identificazione specifica.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        82
+      ],
+      "index_coordinate_rows": [
+        "I025",
+        "I026"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Cantico 2:12 — I fiori appaiono sulla terra",
+      "target_version": "2026-11-25 22:33:19",
+      "index_details": [
+        {
+          "id": "I025",
+          "reference": "Cantico dei Cantici 2, 11-12",
+          "pages": [
+            71
+          ]
+        },
+        {
+          "id": "I026",
+          "reference": "Cantico dei Cantici 2, 12",
+          "pages": [
+            72
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Live body p82 contextual flowering, not diagnostic.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "5276",
+      "object_type": "pdb_quote",
+      "object_id": "474",
+      "locator": "p. 89",
+      "claim_summary": "Ipotesi di gomma adragante per nĕkōʾt, distinta dalle altre merci; specie incerta.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        89
+      ],
+      "index_coordinate_rows": [
+        "I147"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Genesi 43:11 — Le mandorle nel dono a Giuseppe",
+      "target_version": "2026-11-27 21:35:16",
+      "index_details": [
+        {
+          "id": "I147",
+          "reference": "Genesi 43,11",
+          "pages": [
+            68,
+            83,
+            125,
+            128,
+            161
+          ]
+        }
+      ],
+      "classification": "thematic_or_chapter_reference_candidate",
+      "assessment": "Live target multi-product Gn43:11, nĕkōʾt gum candidate distinct from almonds; original p89 not newly collated.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "5780",
+      "object_type": "pdb_quote",
+      "object_id": "7755",
+      "locator": "Tabella11; Sapienza,Siracide24:1–13",
+      "claim_summary": "Cedro come immagine della Sapienza; riferimento specifico controllato nel testoSir24:13.",
+      "structured_pages": [
+        "188",
+        "188"
+      ],
+      "candidate_printed_pages": [
+        188
+      ],
+      "index_coordinate_rows": [
+        "I388"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Siracide 24:13 — Il cedro del Libano e il cipresso dell’Ermon",
+      "target_version": "2026-11-27 03:03:57",
+      "index_details": [
+        {
+          "id": "I388",
+          "reference": "Siracide 24, 13-17",
+          "pages": [
+            27
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "6377",
+      "object_type": "pdb_quote",
+      "object_id": "8732",
+      "locator": "Capitolo 10, p. 156 (PDF 158)",
+      "claim_summary": "L’accusativo σινδόνα e il dativo σινδόνι sono forme dello stesso sostantivo. Giovanni 19,40 descrive la sepoltura con un vocabolo al plurale. Il lessico dei racconti non permette di attribuire a un determinato telo conservato la provenienza dalla scena narrata.",
+      "structured_pages": [
+        "156",
+        "156"
+      ],
+      "candidate_printed_pages": [
+        156
+      ],
+      "index_coordinate_rows": [
+        "I274"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Marco 15,46 — Il telo acquistato da Giuseppe di Arimatea",
+      "target_version": "2026-11-28 06:37:43",
+      "index_details": [
+        {
+          "id": "I274",
+          "reference": "Marco 15, 46",
+          "pages": [
+            158
+          ]
+        }
+      ],
+      "classification": "printed_pdf_numbering_candidate",
+      "assessment": "Printed p156 explicitly PDF158; index p158 may reflect different reference; do not normalize without original edition check.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "6974",
+      "object_type": "pdb_plant",
+      "object_id": "9622",
+      "locator": "Canna aromatica",
+      "claim_summary": "Testimonianza storica egiziana indiretta, non identificazione certa.",
+      "structured_pages": [
+        "90",
+        "90"
+      ],
+      "candidate_printed_pages": [
+        90
+      ],
+      "index_coordinate_rows": [],
+      "index_page_intersections": [],
+      "flags": [
+        "indirect_or_unverified_wording",
+        "qualified_historical_or_contextual"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Cymbopogon schoenanthus (L.) Spreng. — Erba cammellina e canna aromatica biblica",
+      "target_version": "2026-12-01 12:44:45",
+      "index_details": [],
+      "classification": "indirect_attribution_retained",
+      "assessment": "Native p90 mentions C. schoenanthus in ancient Egyptian tombs and uncertain species for unction; indirect historical testimony, no specific identification proof.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "6989",
+      "object_type": "pdb_plant",
+      "object_id": "9644",
+      "locator": "Ebano",
+      "claim_summary": "Ipotesi di Hepper riferita indirettamente.",
+      "structured_pages": [
+        "121",
+        "121"
+      ],
+      "candidate_printed_pages": [
+        121
+      ],
+      "index_coordinate_rows": [],
+      "index_page_intersections": [],
+      "flags": [
+        "indirect_or_unverified_wording"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Dalbergia melanoxylon Guill. &#038; Perr. — Ebano africano, legno di pregio e Bibbia",
+      "target_version": "2026-12-01 13:01:30",
+      "index_details": [],
+      "classification": "indirect_attribution_retained",
+      "assessment": "Native p121 attributes hypothesis on ebony to Hepper 1992; indirect, not original independent work.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7007",
+      "object_type": "pdb_plant",
+      "object_id": "9666",
+      "locator": "Fiori di campo ed erbe amare",
+      "claim_summary": "Consumo pasquale riferito indirettamente a Hareuveni.",
+      "structured_pages": [
+        "72",
+        "72"
+      ],
+      "candidate_printed_pages": [
+        72
+      ],
+      "index_coordinate_rows": [],
+      "index_page_intersections": [],
+      "flags": [
+        "indirect_or_unverified_wording"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Eryngium creticum Lam. — Eringio di Creta e le erbe amare della Pasqua",
+      "target_version": "2026-12-01 13:18:52",
+      "index_details": [],
+      "classification": "indirect_attribution_retained",
+      "assessment": "Native p72 explicitly attributes bitter herbs tradition to Hareuveni 1980; indirect, no independent consultation.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7142",
+      "object_type": "pdb_plant",
+      "object_id": "9851",
+      "locator": "p. 156",
+      "claim_summary": "Ipotesi iconografica indiretta",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        156
+      ],
+      "index_coordinate_rows": [],
+      "index_page_intersections": [],
+      "flags": [
+        "indirect_or_unverified_wording"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Verbascum fruticulosum Post — Verbasco suffruticoso e analogia con la menorah",
+      "target_version": "2026-12-01 17:16:57",
+      "index_details": [],
+      "classification": "indirect_attribution_retained",
+      "assessment": "Native p156 attributes Verbascum alternative menorah models to Maillat et Maillat 1999; iconographic hypothesis, not botanical identification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7151",
+      "object_type": "pdb_plant",
+      "object_id": "9870",
+      "locator": "p. 156",
+      "claim_summary": "Ipotesi iconografica indiretta",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        156
+      ],
+      "index_coordinate_rows": [],
+      "index_page_intersections": [],
+      "flags": [
+        "indirect_or_unverified_wording"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Verbascum sinaiticum Benth. — Verbasco del Sinai e analogia con la menorah",
+      "target_version": "2026-12-01 17:28:37",
+      "index_details": [],
+      "classification": "indirect_attribution_retained",
+      "assessment": "Native p156 attributes Verbascum alternative menorah models to Maillat et Maillat 1999; iconographic hypothesis, not botanical identification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7338",
+      "object_type": "pdb_quote",
+      "object_id": "270",
+      "locator": "Tab.11 p.188",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        188
+      ],
+      "index_coordinate_rows": [
+        "I195",
+        "I196"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Giudici 9:15 — Il rovo e i cedri del Libano",
+      "target_version": "2026-12-02 10:53:13",
+      "index_details": [
+        {
+          "id": "I195",
+          "reference": "Giudici 9, 7-15",
+          "pages": [
+            27
+          ]
+        },
+        {
+          "id": "I196",
+          "reference": "Giudici 9, 14-15",
+          "pages": [
+            166,
+            167
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7343",
+      "object_type": "pdb_quote",
+      "object_id": "191",
+      "locator": "Tab.11 pp.188–189",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        188,
+        189
+      ],
+      "index_coordinate_rows": [
+        "I195"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Giudici 9:8–13 — Olivo, fico e vite nella favola degli alberi",
+      "target_version": "2026-12-02 10:53:18",
+      "index_details": [
+        {
+          "id": "I195",
+          "reference": "Giudici 9, 7-15",
+          "pages": [
+            27
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7345",
+      "object_type": "pdb_quote",
+      "object_id": "1144",
+      "locator": "Tab.11 p.188",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        188
+      ],
+      "index_coordinate_rows": [
+        "I388",
+        "I390"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Siracide 24:15 — Cannella, aspálathos e profumi della Sapienza",
+      "target_version": "2026-12-02 10:53:19",
+      "index_details": [
+        {
+          "id": "I388",
+          "reference": "Siracide 24, 13-17",
+          "pages": [
+            27
+          ]
+        },
+        {
+          "id": "I390",
+          "reference": "Siracide 24, 15",
+          "pages": [
+            98
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7349",
+      "object_type": "pdb_quote",
+      "object_id": "773",
+      "locator": "Tab.11 p.188",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        188
+      ],
+      "index_coordinate_rows": [
+        "I275"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Matteo 2:11 — I Magi offrono oro, incenso e mirra",
+      "target_version": "2026-12-02 10:53:36",
+      "index_details": [
+        {
+          "id": "I275",
+          "reference": "Matteo 2, 11",
+          "pages": [
+            102
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7353",
+      "object_type": "pdb_quote",
+      "object_id": "2051",
+      "locator": "Tab.11 p.188",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        188
+      ],
+      "index_coordinate_rows": [
+        "I388",
+        "I389"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Siracide 24:14 — Le piante di rosa a Gerico: rosa o oleandro?",
+      "target_version": "2026-12-02 10:53:39",
+      "index_details": [
+        {
+          "id": "I388",
+          "reference": "Siracide 24, 13-17",
+          "pages": [
+            27
+          ]
+        },
+        {
+          "id": "I389",
+          "reference": "Siracide 24, 14",
+          "pages": [
+            131
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7356",
+      "object_type": "pdb_quote",
+      "object_id": "717",
+      "locator": "Tab.11 p.189",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        189
+      ],
+      "index_coordinate_rows": [
+        "I028"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Cantico 4:14 — Aloe, cannella, zafferano e aromi del giardino",
+      "target_version": "2026-12-02 10:53:42",
+      "index_details": [
+        {
+          "id": "I028",
+          "reference": "Cantico dei Cantici 4, 13-14",
+          "pages": [
+            25,
+            66,
+            91,
+            109
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7358",
+      "object_type": "pdb_quote",
+      "object_id": "929",
+      "locator": "Tab.11 nota p.189",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        189
+      ],
+      "index_coordinate_rows": [
+        "I112",
+        "I113"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Genesi 3:18 — Spine e cardi: quale pianta?",
+      "target_version": "2026-12-02 10:53:44",
+      "index_details": [
+        {
+          "id": "I112",
+          "reference": "Genesi 3,18",
+          "pages": [
+            150
+          ]
+        },
+        {
+          "id": "I113",
+          "reference": "Genesi 3,18-19",
+          "pages": [
+            23
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7383",
+      "object_type": "pdb_quote",
+      "object_id": "10262",
+      "locator": "Tab.11 p.189",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        189
+      ],
+      "index_coordinate_rows": [
+        "I388"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Siracide 24:17 — La vite nella poesia della Sapienza",
+      "target_version": "2026-12-02 11:17:53",
+      "index_details": [
+        {
+          "id": "I388",
+          "reference": "Siracide 24, 13-17",
+          "pages": [
+            27
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7385",
+      "object_type": "pdb_quote",
+      "object_id": "10263",
+      "locator": "Tab.11 nota p.189",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        189
+      ],
+      "index_coordinate_rows": [
+        "I111"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Genesi 3:1–6 — L&#8217;albero della conoscenza e il limite umano",
+      "target_version": "2026-12-02 11:49:54",
+      "index_details": [
+        {
+          "id": "I111",
+          "reference": "Genesi 3,6",
+          "pages": [
+            24
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7394",
+      "object_type": "pdb_quote",
+      "object_id": "10266",
+      "locator": "Tab.11 nota p.189",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        189
+      ],
+      "index_coordinate_rows": [
+        "I107",
+        "I108",
+        "I109"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Genesi 2:9 — L&#8217;albero della vita e l&#8217;albero della conoscenza",
+      "target_version": "2026-12-02 11:49:56",
+      "index_details": [
+        {
+          "id": "I107",
+          "reference": "Genesi 2, 8-9",
+          "pages": [
+            25
+          ]
+        },
+        {
+          "id": "I108",
+          "reference": "Genesi 2, 8-11",
+          "pages": [
+            19
+          ]
+        },
+        {
+          "id": "I109",
+          "reference": "Genesi 2, 9",
+          "pages": [
+            7,
+            111
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7400",
+      "object_type": "pdb_quote",
+      "object_id": "10269",
+      "locator": "Tab.11 nota p.189",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        189
+      ],
+      "index_coordinate_rows": [
+        "I014"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Apocalisse 22:2 — L&#8217;albero della vita e la guarigione delle nazioni",
+      "target_version": "2026-12-02 11:18:17",
+      "index_details": [
+        {
+          "id": "I014",
+          "reference": "Apocalisse 22,2",
+          "pages": [
+            8,
+            66
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    },
+    {
+      "id": "7402",
+      "object_type": "pdb_quote",
+      "object_id": "10270",
+      "locator": "Tab.11 nota p.189",
+      "claim_summary": "Attribuzione simbolica della Tabella 11, distinta dal contesto biblico.",
+      "structured_pages": [
+        "",
+        ""
+      ],
+      "candidate_printed_pages": [
+        189
+      ],
+      "index_coordinate_rows": [
+        "I355"
+      ],
+      "index_page_intersections": [],
+      "flags": [
+        "no_index_page_intersection_not_error"
+      ],
+      "verification": "structural locator and claim review; original page support not individually recollated",
+      "target_title": "Salmo 1:3 — L&#8217;albero presso i corsi d&#8217;acqua e il giusto",
+      "target_version": "2026-12-02 11:18:20",
+      "index_details": [
+        {
+          "id": "I355",
+          "reference": "Salmo 1, 3",
+          "pages": [
+            7,
+            66
+          ]
+        }
+      ],
+      "classification": "table11_symbolic_reference_distinct_from_index",
+      "assessment": "Live target explicitly attributes symbolic interpretation to Table 11 (pp188–189); index pages not required to match; do not infer species or original page certification.",
+      "decision": "retain unchanged; original page support not newly independently certified"
+    }
+  ],
+  "CIR": {
+    "relation": 1059,
+    "source": 1928,
+    "object": 1924,
+    "canonical_object": 1922,
+    "canonical_source": 1930,
+    "source_5194": "Post p749 verified in historical dossier; not p748",
+    "source_5290": "Post p748 Cupressus, not Juniperus",
+    "search": "CIR 2001 returned unrelated #6797; CIR broad search noisy; no relevant verified record",
+    "decision": "retain #1059 and reserve A8-P04-L01-CIR; no unsupported expansion of acronym or source, no reassignment"
+  },
+  "philology": {
+    "H1303": {
+      "main": 2094,
+      "complement": 2713,
+      "versions": [
+        "2026-12-02 13:04:27",
+        "2026-12-02 13:04:32"
+      ],
+      "direct_source_counts": [
+        6,
+        2
+      ],
+      "passage_terms": [
+        2,
+        2
+      ],
+      "identifications": [
+        8,
+        4
+      ],
+      "decision": "A7 already inserted mutual cross-reference and clarified single lemma, preserve both, no merge; vocalization reserve"
+    },
+    "H5669": {
+      "id": 10501,
+      "decision": "digital BDB discrepancy explicit; facsimile missing"
+    },
+    "H6016": {
+      "id": 10502,
+      "decision": "covone vs capacity unit distinct, no litre conversion"
+    },
+    "H1061_H1063": {
+      "ids": [
+        10533,
+        10310,
+        10260,
+        10225
+      ],
+      "relation": 7379,
+      "decision": "previous correction verified; concordance index discrepancy remains, no reapplication"
+    },
+    "others": "Ap15:6 textual variants, myrtos unresolved, 28 comparative/unresolved and 4 contextual unpublished preserved; no A1–A7 reopening"
+  },
+  "specific_reserves": [
+    "A8-P04-L05-LOC: #4629 target Ez4:9 vs claim 2Sam17:28–29, #4833 p72–73 versus live textual references p74/81; no automatic fix; original verification before any new proposal. All 30 signals retained as qualified, not 30 errors.",
+    "A8-P03-775: 458 claims not independently reread against original in P03, no new independent primary access L05; five indirect attributions preserved, 77 historical/context flags not certified new.",
+    "A8-P04-L01-CIR remains unresolved, #1059 retained.",
+    "A8-P04-L04-LEX, COVERAGE, CAPUA remain; no #8349 link until original access and locator corroborated.",
+    "All prior matrix entries incl facsimiles/apices, P01-FAC p198, P02-INT/DUP/SNAP, P03-VERSE/BIB, BIB-R05, R04 technical/documentary reserves; no closure inferred."
+  ],
+  "preflight_readonly": {
+    "backup": "UpdraftPlus metadata 2026-12-02 09:56:19 CET, 77103 seconds age when checked, five standard components reported, physical_files_verified false, restore_tested false; refresh at P05",
+    "pending_reconcile": null,
+    "labels_4_before_version_exact": true,
+    "atlas_update": "expected_modified_gmt available",
+    "reconcile_preview": "not readonly; no object_id patch, no proven cross-target orphan retirement; native panel approval mandatory; never call in L05",
+    "atlas_link": "not readonly, native admin capability required, not invoked"
+  },
+  "proposals": [],
+  "limitations": [
+    "One read attempted #7379 as CPT, failed because relation ID; corrected by relation endpoint, exact row verified. No missing target among 33 prioritized records.",
+    "P03 source and original page evidence reused; no independent new facsimile, no current global inventory, no HTTP/browser or backup restore test."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "L01_L04": "approved_deferred_to_P05",
+    "L05": "pending_approval",
+    "P05": "planned_not_started",
+    "B": "not_started"
+  }
+}
