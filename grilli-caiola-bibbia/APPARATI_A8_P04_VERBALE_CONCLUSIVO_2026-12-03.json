@@ -1,7 +1,7 @@
 {
   "phase": "A8-P04",
   "date": "2026-12-03",
-  "status": "five_lots_documentary_triage_complete_pending_L05_and_final_P04_approval",
+  "status": "approved_closed_with_reserves",
   "manifest": [
     {
       "file": "APPARATI_A8_P04_L01_JOURNAL_2026-12-03.json",
@@ -94,12 +94,20 @@
   "next": "Approve L05/P04 closure and explicit P05 launch; first read-only preflight, apply only if gates pass, native admin approval separate. P06 final reconciliation then formal approval, B not started.",
   "constraints": {
     "A1_A7": "closed",
-    "A8_P04": "pending_final_approval",
-    "P05": "not_started",
+    "A8_P04": "closed",
+    "P05": "L01_readonly",
     "P06": "not_started",
     "B": "not_started",
     "WP_writes": 0,
     "WPVibe": 0,
     "images": 0
+  },
+  "approval_P04": {
+    "date": "2026-12-03",
+    "status": "approved",
+    "L05_approved": true,
+    "plan_P05_approved": true,
+    "authorization": "P05-L01 read-only preflight only; no WordPress changes",
+    "reserves": "all including L05-LOC and #1059"
   }
 }
