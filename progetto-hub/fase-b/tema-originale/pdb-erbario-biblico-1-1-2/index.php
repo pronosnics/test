@@ -1,0 +1,3 @@
+<?php get_header(); ?>
+<section class="page-head"><div class="container narrow"><p class="eyebrow">BIBLIOTECA</p><h1><?php echo is_home() ? 'Articoli e approfondimenti' : esc_html(wp_get_document_title()); ?></h1><p>Ricerche, storia, testi e botanica per esplorare le piante della Bibbia.</p></div></section><section class="section"><div class="container"><div class="card-grid"><?php if(have_posts()){while(have_posts()){the_post();pdb_theme_card();}}else{echo '<p class="empty-state">Non sono ancora presenti articoli.</p>';} ?></div><div class="pagination"><?php the_posts_pagination(); ?></div></div></section>
+<?php get_footer(); ?>

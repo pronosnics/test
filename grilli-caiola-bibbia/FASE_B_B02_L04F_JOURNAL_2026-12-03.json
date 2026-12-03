@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-03",
+  "phase": "B02-L04f",
+  "authorization": "Utente ha segnalato copertine mancanti nell'anteprima 0.1.1 e approvato il ripristino.",
+  "status": "0.1.2_tested_candidate_pending_private_upgrade",
+  "branch": "pdb-b02-l04f-illustrated-pathways",
+  "base": "pdb-b02-l04e-professional-ui",
+  "covers": {
+    "page_attachment_pairs": [
+      [
+        778,
+        8782
+      ],
+      [
+        8770,
+        8783
+      ],
+      [
+        8771,
+        8788
+      ],
+      [
+        8772,
+        8789
+      ],
+      [
+        8773,
+        8790
+      ],
+      [
+        8774,
+        8791
+      ],
+      [
+        8775,
+        8792
+      ],
+      [
+        8776,
+        8793
+      ]
+    ],
+    "public_pages": 8,
+    "stored_excerpts": 8,
+    "verified_scope": "WordPress page status, password, URL and _thumbnail_id, not actual bytes or CDN",
+    "index": 8767,
+    "atlas_media_info": "rejected page post type; read page-specific metadata instead"
+  },
+  "changes": [
+    "eight illustrated thematic cards using existing media only",
+    "stored excerpts and editorial short titles from original homepage registry",
+    "separate index link",
+    "responsive one/two columns, contain, lazy",
+    "single H1",
+    "suppress exact redundant scientific metadata with Unicode boundary; no title mutation"
+  ],
+  "source_blobs": {
+    "presentation": "716206832f8a5f6ac22aedc5ddf003ada72b2987",
+    "interface": "a1a2427bab468759233148f670d017fc96644205",
+    "css": "a04e105be1d2a9433b738bad0388e1487d61693e",
+    "plugin": "629f1e57e672e2e95092ccffa27082030b38abf0",
+    "template": "f88ea43f9dad987d306e68f16873d762462f2d7a"
+  },
+  "package": {
+    "run": 47117756442,
+    "job": 144293251786,
+    "artifact": 15725802938,
+    "commit": "53fffd0bdc35216caa1f67b01575e9393154c51d",
+    "sha256": "63a231d06121783229e74036bb5573f2993af77ea46faf996c9724776dda5026",
+    "bytes": 31868,
+    "files": 12,
+    "lint_php": 10,
+    "crc_verified": true,
+    "version_header_verified": true,
+    "nested_zip": false
+  },
+  "tests": {
+    "php_wp": 137,
+    "breakdown": [
+      48,
+      25,
+      24,
+      40
+    ],
+    "new": 15,
+    "browser": {
+      "run": 47117765767,
+      "job": 144293286280,
+      "assertions": 170,
+      "new": 35,
+      "widths": [
+        320,
+        360,
+        390,
+        768,
+        1280
+      ]
+    },
+    "direct_render_select": 9,
+    "shell_select": 18,
+    "shell_nonselect": 2,
+    "shell_nonselect_reason": "known WordPress styles option writes in fixture",
+    "new_benchmark": false
+  },
+  "readme_commit": "5ee7d541e172854dd0520b6e7b179da33a5b8df2",
+  "limits": [
+    "0.1.2 production rendering not yet verified",
+    "thumbnail associations verified but not physical file bytes or attachment parent checks on live",
+    "full theme, Safari, physical devices, WCAG, cache isolation, actual private HTTP and SEO, performance and atomicity reserves retained"
+  ],
+  "live_writes": 0,
+  "wpvibe_calls": 0,
+  "images_created": 0,
+  "reserves": "all earlier reservations; A1–A8 closed, B01-L03b open, L05 and B03–B08 not started; four orphans held, two drafts, BIB-R05, Capua excluded",
+  "next": "verify backup/cache, upgrade same slug with exact 0.1.2 zip after approval; preserve 0.1.1 rollback; visual check all eight covers in private preview; no public replacement"
+}
