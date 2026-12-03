@@ -70,7 +70,16 @@ foreach($cases as $name=>[$state,$expected]){
         remove_filter('query',$hook,PHP_INT_MAX);
         $writes=count(array_filter($queries,static function($x){return !preg_match('/^\s*SELECT\b/i',$x);}));
         $ok=strpos($html,'role="alert"')===false&&((strpos($html,'pdb-b02-card"')!==false)===$expected)&&$writes===0;
-        if(!$ok)$fail++;
+        if(!$ok){
+            $fail++;
+            if($round===1){
+                $req=PDB_B02_Interface::parse($state);
+                $result=PDB_B02_Faceted_Provider::run($wpdb,$req);
+                $first=$result['items'][0]??null;
+                $p=$first?get_post($first['id']):null;
+                echo 'DIAGNOSTIC '.json_encode(['case'=>$name,'error'=>$result['error']??null,'total'=>$result['total']??null,'first'=>$first,'permalink'=>$p?get_permalink($p):null,'home'=>home_url('/'),'local'=>$p?PDB_B02_Presentation::local_url(get_permalink($p),home_url('/')):null,'alert'=>strpos($html,'role="alert"')!==false,'html_tail'=>substr($html,-350)],JSON_UNESCAPED_UNICODE).PHP_EOL;
+            }
+        }
         echo 'BENCH '.json_encode(['case'=>$name,'round'=>$round,'ms'=>round($ms,2),'peak_bytes'=>$peak,'sql'=>count($queries),'nonselect'=>$writes,'pass'=>$ok]).PHP_EOL;
     }
 }
