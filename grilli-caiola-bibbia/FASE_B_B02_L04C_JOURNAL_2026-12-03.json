@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-03",
+  "phase": "B02-L04c",
+  "status": "installable_admin_preview_candidate_tested_not_authorized_live",
+  "authorization": "Procedi dopo L04b; scelta alternativa plugin separato da approvare",
+  "branch": "pdb-b02-l04c-preview-candidate",
+  "base": "pdb-b02-l04b-integration-candidate",
+  "theme": {
+    "active": "pdb-erbario-biblico-1-1-2",
+    "raw_zip": "library found, raw materialization denied",
+    "manager": "parent guard rejected",
+    "header_footer_style": "actual readback and SHA256 verified; functions.php stub, not full theme"
+  },
+  "backup": {
+    "start_site": "2026-12-03T12:02:30+01:00",
+    "standard_components": 5,
+    "metadata_valid": true,
+    "physical_verified": false,
+    "restore_tested": false
+  },
+  "core": "0.2.15",
+  "package": {
+    "run": 47108828839,
+    "job": 144261747925,
+    "artifact": 15720364569,
+    "zip": "pdb-atlas-preview-0.1.0.zip",
+    "zip_sha256": "3fe23c430f7976133318f4b2e687aa611bf3e67c781e935c3b32a2eeaf98ccd9",
+    "expires": "2027-01-02T12:46:27Z",
+    "commit": "cbccc6b5db8f6596e2c02022eeb0079dac2f6495",
+    "actual_activation": "disposable WP only"
+  },
+  "tests": {
+    "new_query": 25,
+    "new_wp": 21,
+    "regression_l04": 46,
+    "regression_l04b": 24,
+    "total": 116,
+    "failed_runs": [
+      47108134857,
+      47108373553,
+      47108595710
+    ],
+    "direct_select": 9,
+    "direct_nonselect": 0,
+    "shell_select": 21,
+    "shell_nonselect": 2,
+    "identified_writes": [
+      {
+        "key": "theme_mods_pdb-erbario-biblico-1-1-2",
+        "trace": "wp_get_custom_css_post/set_theme_mod"
+      },
+      {
+        "key": "_transient_wp_styles_for_blocks",
+        "trace": "wp_add_global_styles_for_blocks/set_transient"
+      }
+    ],
+    "scientific_writes": 0,
+    "scope": "WP CLI shell with actual header/footer and stub functions; no HTTP cookie/cache, Yoast actual or full theme certification"
+  },
+  "benchmark": {
+    "run": 47109394872,
+    "job": 144263758002,
+    "fixture": {
+      "cpt": 3758,
+      "published": 3756,
+      "identifications": 750,
+      "body_bytes": 2240,
+      "meta_rows": 6825
+    },
+    "passed": 15,
+    "failed": 0,
+    "first_failed_runs": [
+      47109054859,
+      47109354573
+    ],
+    "cause": "pretty permalinks configured after registration; fixture corrected, no production renderer relaxation",
+    "medians_ms": {
+      "browse_all": 262.57,
+      "plant_text": 20.06,
+      "quote_relation": 338.17,
+      "source_text": 269.26,
+      "no_match": 197.76
+    },
+    "select_per_request": {
+      "browse_all": 140,
+      "plant_text": 38,
+      "quote_relation": 369,
+      "source_text": 110,
+      "no_match": 115
+    },
+    "peak_bytes": 61341696,
+    "nonselect": 0,
+    "limit": "synthetic volume not actual corpus or production performance; relational query count high; optimize before public release"
+  },
+  "media": {
+    "sample": [
+      {
+        "plant": 129,
+        "attachment": 186,
+        "sha256": "ceb9cc1ab378017da1ef3704ce2cf2f11fa11d72c807d31c828c78b5e2aeb7d2"
+      },
+      {
+        "plant": 152,
+        "attachment": 188,
+        "sha256": "0c5028eb819b4a8c8be78a8447d9859232e6fea92d415df6edb15622d5b7740a"
+      },
+      {
+        "plant": 143,
+        "attachment": 187,
+        "sha256": "979e0e135c4a2b4113ee8033d52505e0db7bbc397094d419691787cec831bd03"
+      }
+    ],
+    "missing": [
+      9870,
+      9851,
+      9831
+    ],
+    "scope": "local medium files and IDs only, no CDN full audit"
+  },
+  "http": {
+    "home": "200 canonical correct",
+    "atlas": "200 canonical correct",
+    "sitemap": "200 structure valid 12 entries; repeat 302 loop",
+    "whitelist": "not certified",
+    "b01": "open"
+  },
+  "readme_commit": "3147290007731777c8501fcfcab59612168620aa",
+  "limits": [
+    "full theme source unavailable",
+    "no real HTTP auth/cookie/cache test, external cache may bypass plugin",
+    "Yoast real and physical mobile/Safari/WCAG not tested",
+    "all prior scientific and technical reserves; four orphans blocked; two drafts; BIB-R05; Capua excluded",
+    "no public deploy; performance optimization before public release"
+  ],
+  "writes_live": {
+    "wordpress": 0,
+    "core": 0,
+    "theme": 0,
+    "scientific": 0,
+    "images": 0,
+    "wpvibe": 0
+  },
+  "next": "approve exact ZIP and choice, verify backup and cache exclusions before controlled private preview; L05 and B03-B08 not started"
+}
