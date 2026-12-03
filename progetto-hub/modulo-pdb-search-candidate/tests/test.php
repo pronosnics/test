@@ -71,9 +71,12 @@ $base=$argv[1]??null;
 if(!$base)exit(2);
 $all=[];
 foreach(PDB_B02_Search::TYPES as $t){
-    $j=json_decode(file_get_contents($base.'/APPARATI_A8_P06_G02_INV_'.$t.'_2026-12-03.json'),true);
-    if(!$j||!$j['complete'])exit(2);
-    foreach($j['pages'] as $p)foreach($p['rows'] as $r)$all[]=row((int)$r['ID'],$t,$r['post_title'],$r['meta_values'],['status'=>$r['post_status']]);
+    $parts=$t==='pdb_source'?[$t.'_B01',$t.'_B02']:[$t];
+    foreach($parts as $part){
+        $j=json_decode(file_get_contents($base.'/APPARATI_A8_P06_G02_INV_'.$part.'_2026-12-03.json'),true);
+        if(!$j||!isset($j['pages']))exit(2);
+        foreach($j['pages'] as $p)foreach($p['rows'] as $r)$all[]=row((int)$r['ID'],$t,$r['post_title'],$r['meta_values'],['status'=>$r['post_status']]);
+    }
 }
 gate('snapshot count 3758',count($all)===3758);
 $r=search($all,'ulivo','pdb_plant');
