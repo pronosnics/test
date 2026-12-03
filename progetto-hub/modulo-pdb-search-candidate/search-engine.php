@@ -83,6 +83,15 @@ final class PDB_B02_Search {
             return $best;
         }
         $title=self::clean($row['title']??'');
+        // A standalone Strong query is a lexical reference lookup, not a substring
+        // search in prose. Neither title nor lexicon references assert equivalence.
+        if(preg_match('/\A[HG][0-9]{1,5}\z/i',$q)){
+            if($type!=='pdb_term')return $best;
+            $pattern='/(?<![\p{L}\p{N}])'.preg_quote($q,'/').'(?![\p{L}\p{N}])/iu';
+            if(preg_match($pattern,$title))$add(520,'lexicon_title_pertinence_unverified');
+            foreach(self::values($row,'pdb_lexicon_ref') as $v)if(preg_match($pattern,$v))$add(530,'lexicon_reference_pertinence_unverified');
+            return $best;
+        }
         if(self::eq($title,$q))$add(580,'title_exact');
         elseif(self::eq(self::fold($title),$needle))$add(560,'title_folded');
         elseif(self::contains(self::fold($title),$needle))$add(360,'title_mention');
@@ -98,8 +107,6 @@ final class PDB_B02_Search {
         }
         $related=['pdb_plant'=>['pdb_scientific_synonyms'],'pdb_term'=>['pdb_variants','pdb_gloss'],'pdb_source'=>['pdb_authors'],'pdb_quote'=>[],'pdb_medicine'=>[]];
         foreach($related[$type] as $key)foreach(self::values($row,$key) as $v)if(self::contains(self::fold($v),$needle))$add(390,$key.'_documented_mention');
-        if($type==='pdb_term'&&preg_match('/\A[HG][0-9]{1,5}\z/i',$q))foreach(self::values($row,'pdb_lexicon_ref') as $v)
-            if(preg_match('/(?<![\p{L}\p{N}])'.preg_quote($q,'/').'(?![\p{L}\p{N}])/iu',$v))$add(530,'lexicon_reference_pertinence_unverified');
         if(!empty($row['excerpt_match']))$add(140,'excerpt_mention');
         if(!empty($row['body_match']))$add(40,'body_mention');
         return $best;
