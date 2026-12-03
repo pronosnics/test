@@ -1,0 +1,152 @@
+{
+  "phase": "B02-L03b",
+  "date": "2026-12-03",
+  "authorization": "User Procedi after L03 proposal; complete isolated facets and text composition, no deployment.",
+  "status": "faceted_candidate_tested_awaiting_overall_L03_closure",
+  "prior": {
+    "commit": "5d0349c1fdbdaeba7054ba4a34e9f39262b0c263",
+    "blob": "c95516f4c4ff4a76953e5094da81107378123fd5",
+    "readback_exact": true
+  },
+  "candidate": {
+    "branch": "pdb-b02-l03b-faceted-candidate",
+    "base": "pdb-b02-l03-relational-candidate",
+    "files": {
+      "faceted_search": "ed91a18e9378b33c73e8e8d5ce942a8458fc6892",
+      "faceted_provider": "42fb8c1cef28b928e72a3d2ec916725d66cb2ef9",
+      "tests": "bc06df1439a74c27331232e452334437cafe0fcd",
+      "wp_tests": "710cc7d298f0beb3b686c786bc10a6f7567f6306",
+      "readme": "3f946b70a32a082766c28e9958fdee225622361e"
+    },
+    "readme_commit": "ef40eb1db5cbed1bc08fd4dbdb1bf08e6480443a",
+    "readbacks_exact": true,
+    "scope": "isolated direct and same-edge faceted text search; no hooks or public endpoint; no installation",
+    "facets": [
+      "family_id",
+      "book",
+      "book_code",
+      "testament",
+      "testament_group",
+      "source_type",
+      "nonmedical_use",
+      "historical_use",
+      "evidence_level",
+      "medicine_part"
+    ],
+    "evidence": "distinct record ID, preserve relation IDs and matched endpoint per evidence; apply all filters before ranking/dedup/pagination; explicit endpoint scope; no inferred scientific edges"
+  },
+  "snapshot": {
+    "records": 3758,
+    "relations": 8661,
+    "raw_testament_counts": {
+      "AT": 304,
+      "NT": 55,
+      "OT": 7,
+      "Antico Testamento": 17,
+      "Nuovo Testamento": 3,
+      "Antico Testamento (deuterocanonico)": 1,
+      "Antico Testamento deuterocanonico": 1,
+      "Tradizione apocrifa": 2
+    },
+    "proposed_label_groups": {
+      "AT": 328,
+      "NT": 58,
+      "deuterocanonical": 2,
+      "apocryphal": 2
+    },
+    "group_scope": "group existing labels only, not reclassify canonical membership; no automatic Esdras alias",
+    "case": {
+      "plant": 152,
+      "quote": 153,
+      "term": 155,
+      "source": 135,
+      "evidence": 3,
+      "reference": "Genesi 3:7",
+      "certainty": "probabile",
+      "result": 1,
+      "consolidata": 0
+    },
+    "password_assumption": "empty only for G02 fixtures",
+    "extra_metadata": "family and medical fields tested on declared synthetic fixtures and disposable real WP, not full live inventory"
+  },
+  "tests": {
+    "php": {
+      "run": 47100329912,
+      "workflow_commit": "529cbfc71b636f561b30db8d29e3a2eee7641f8d",
+      "jobs": [
+        {
+          "id": 144232085561,
+          "version": "7.4.33"
+        },
+        {
+          "id": 144232085367,
+          "version": "8.0.30"
+        },
+        {
+          "id": 144232085768,
+          "version": "8.4.28"
+        }
+      ],
+      "L02": 55,
+      "L03": 41,
+      "L03b": 39,
+      "total_per_version": 135,
+      "failed": 0,
+      "logs_read": true
+    },
+    "wp": {
+      "run": 47100370062,
+      "job": 144232223174,
+      "workflow_commit": "b57c1f6ed760f013f813c460cf80c06d5f62b18f",
+      "wordpress": "7.1.5",
+      "php": "8.3.37",
+      "mariadb": "10.11.20",
+      "passed": 15,
+      "failed": 0,
+      "selects_before_mutation_fixture": 112,
+      "logs_read": true,
+      "observed_concurrent_change_rejected": true
+    },
+    "total_final": 420,
+    "new_L03b": 132,
+    "new_distinct": 54
+  },
+  "remaining": [
+    "no UI/URL parser/facet value counts/claim or locator renderer",
+    "double snapshot costly, not transaction, final render revalidation and escaping required",
+    "physical indexes/EXPLAIN/collation/live performance unknown; serialized byte cap not PHP memory cap",
+    "historical use is textual mention not proof of efficacy; exact raw labels may be heterogeneous; conflicting single metadata excluded",
+    "no full live family/medical coverage audit; no live password census",
+    "original archive bytes not transferred to GitHub, baseline manifest retained",
+    "B01-L03b open pending confirmation of provider unlock; no HTTP retest"
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "scientific_writes": 0,
+    "production_plugin_changes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A8": "closed with reserves",
+    "blocked": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "drafts": [
+      5599,
+      3415
+    ],
+    "separate": [
+      1055,
+      4108
+    ],
+    "BIB_R05": "not started",
+    "Capua": "excluded",
+    "B02_L04_L05": "not started",
+    "B03_B08": "not started",
+    "all_previous_reserves": true
+  },
+  "next": "Approve L03 overall closure with reserves and authorize L04 isolated UI/URL design and implementation, no production deployment."
+}
