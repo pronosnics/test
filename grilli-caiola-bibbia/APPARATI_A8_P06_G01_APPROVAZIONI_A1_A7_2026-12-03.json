@@ -1,0 +1,183 @@
+{
+  "documents": [
+    {
+      "file": "APPARATI_A1_A2_2026-11-28.md",
+      "blob": "d8bbf281b995c06192104b4aa0b33c30ad910adb",
+      "length": 11270
+    },
+    {
+      "file": "APPARATI_A2_CONCORDANZA_NOMINALE_2026-11-28.md",
+      "blob": "d2df3bc232749305b5852bc0be0a2df67723cae4",
+      "length": 11764
+    },
+    {
+      "file": "APPARATI_A3_REGISTRO_110_VOCI_2026-11-28.md",
+      "blob": "df4e8654110e70ed7831be637ecae76de4eae2dd",
+      "length": 356645
+    },
+    {
+      "file": "APPARATI_A4_P06_VERBALE_CHIUSURA_GENERALE_2026-12-02.json",
+      "blob": "7667e0f25686b460ec39dfbf6e3b7310454e789a",
+      "length": 56047,
+      "status": "documentary_reconciliation_complete_closure_proposed_pending_approval"
+    },
+    {
+      "file": "APPARATI_A5_P05_VERBALE_RICONCILIAZIONE_2026-12-02.json",
+      "blob": "52dde4dc59e363911393d84075eb66635d9479d1",
+      "length": 7338,
+      "status": "closed_definitively_user_approved_with_all_reserves"
+    },
+    {
+      "file": "APPARATI_A6_P05_JOURNAL_CONCLUSIVO_2026-12-02.json",
+      "blob": "cf91556054af1fdd9f8d7e99d1bdb6b697e66619",
+      "length": 8353,
+      "status": "closed_approved_with_reserves"
+    },
+    {
+      "file": "APPARATI_A6_P05_MATRICE_CONCLUSIVA_TABELLA11_2026-12-02.json",
+      "blob": "2d870991eddd85a6553b35518a5747c9af14386a",
+      "length": 42838,
+      "status": "closed_approved_with_reserves"
+    },
+    {
+      "file": "APPARATI_A7_VERBALE_CONCLUSIVO_2026-12-02.json",
+      "blob": "57a96c48b665b372ccd1765c9ad730dbdeaf87dd",
+      "length": 5960,
+      "status": "completed_verified_pending_formal_approval"
+    },
+    {
+      "file": "APPARATI_A7_APPROVAZIONE_2026-12-02.json",
+      "blob": "c0da330d759c3dcc436f6c801e88a62b26b20540",
+      "length": 3511,
+      "status": "closed_report_approved_with_reserves"
+    },
+    {
+      "file": "MATRICE_RISERVE_APPARATI_2026-11-28.md",
+      "blob": "a8a8f09efeed7c6e826303623a6c1fbb52eb6273",
+      "length": 327026
+    },
+    {
+      "file": "ROADMAP_REVISIONE_VOLUME_E_HUB_2026-11-25.md",
+      "blob": "be1d6b86da57d2ee1eb320b076435f2e23c890fb",
+      "length": 714482
+    }
+  ],
+  "approvals": [
+    {
+      "phase": "A1–A2",
+      "basis": "Dossier and concordance, matrix lines 12 and 16, cumulative explicit A7 approval and current user instruction. Separate original approval record not located in this audit."
+    },
+    {
+      "phase": "A3",
+      "basis": "Registry and matrix A3 closed at A4→A5 transition, cumulative A7 approval and current user instruction. Separate original approval record not located in this audit."
+    },
+    {
+      "phase": "A4",
+      "basis": "Historical report still pending by design; later matrix explicitly records user approval (line 301).",
+      "confirmed": true
+    },
+    {
+      "phase": "A5",
+      "basis": "Final approved report and matrix",
+      "confirmed": true
+    },
+    {
+      "phase": "A6",
+      "basis": "Approved final journal and matrix",
+      "confirmed": true
+    },
+    {
+      "phase": "A7",
+      "basis": "Separate approval record and final report",
+      "confirmed": true
+    }
+  ],
+  "reserves": [
+    {
+      "key": "BIB-R05",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "H5669",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "H6016",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "H1061",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "H1063",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "Ap15:6",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "myrtos",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "CIR",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "CAPUA",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "NATIVE",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "BACKUP",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "COVERAGE",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "RANGE",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "LOC",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "LEX",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "#1056",
+      "matrix": true,
+      "roadmap": true
+    },
+    {
+      "key": "#1059",
+      "matrix": true,
+      "roadmap": true
+    }
+  ],
+  "policy": "Matrix authoritative and cumulative; preserve full contents, not just tokens. No new scientific audit, A1–A7 remain closed. A1–A3 standalone approval files not independently recovered; do not infer missing approval event beyond later cumulative records and current explicit instruction."
+}
