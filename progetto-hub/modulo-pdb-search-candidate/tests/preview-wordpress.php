@@ -1,8 +1,14 @@
 <?php
 if(PHP_SAPI!=='cli'||getenv('PDB_B02_CI')!=='1')exit(2);
 require '/var/www/html/wp-load.php';
-require dirname(__DIR__).'/pdb-atlas-preview.php';
-require dirname(__DIR__).'/interface.php';
+require_once ABSPATH.'wp-admin/includes/plugin.php';
+$plugin='pdb-atlas-preview/pdb-atlas-preview.php';
+if(!is_plugin_active($plugin)){
+    $error=activate_plugin($plugin,'',false,true);
+    if(is_wp_error($error))throw new RuntimeException('plugin activation fixture: '.$error->get_error_message());
+}
+require_once WP_PLUGIN_DIR.'/pdb-atlas-preview/pdb-atlas-preview.php';
+require_once WP_PLUGIN_DIR.'/pdb-atlas-preview/interface.php';
 global $wpdb,$wp_query,$wp_rewrite;
 $n=0;$fail=0;function gate($name,$ok){global $n,$fail;++$n;if(!$ok)++$fail;echo ($ok?'PASS ':'FAIL ').$name.PHP_EOL;}
 foreach(PDB_B02_Search::TYPES as $t)register_post_type($t,['public'=>true,'show_ui'=>false,'rewrite'=>['slug'=>$t]]);
@@ -22,6 +28,7 @@ wp_set_current_user($admin->ID);
 $_SERVER['REQUEST_METHOD']='GET';
 $_GET=[];$_SERVER['QUERY_STRING']='';
 PDB_B02_Preview::gate();
+gate('package active in disposable WordPress',is_plugin_active($plugin));
 gate('normal public request left unchanged',!PDB_B02_Preview::$active&&PDB_B02_Preview::template('public.php')==='public.php');
 gate('actual page and theme guard',is_page(131)&&PDB_B02_Preview::compatible());
 add_filter('wp_die_handler',static function(){return static function($msg,$title,$args){throw new RuntimeException('deny:'.($args['response']??0));};});
@@ -47,7 +54,7 @@ gate('admin nonce authorizes preview',PDB_B02_Preview::$active&&PDB_B02_Preview:
 gate('preview noindex core robots',apply_filters('wp_robots',['index'=>true])===['noindex'=>true,'nofollow'=>true,'noarchive'=>true]);
 gate('preview canonical suppressed',apply_filters('wpseo_canonical','https://example.invalid/')===false&&apply_filters('redirect_canonical','https://example.invalid/')===false);
 gate('private cache directive',defined('DONOTCACHEPAGE')&&DONOTCACHEPAGE);
-gate('template resolves only to candidate',PDB_B02_Preview::template('public.php')===dirname(__DIR__).'/preview-template.php');
+gate('template resolves only to candidate',PDB_B02_Preview::template('public.php')===WP_PLUGIN_DIR.'/pdb-atlas-preview/preview-template.php');
 $queries=[];add_filter('query',function($sql)use(&$queries){$queries[]=$sql;return $sql;},PHP_INT_MAX);
 ob_start();include PDB_B02_Preview::template('public.php');$html=ob_get_clean();
 gate('actual theme shell and candidate body',strpos($html,'pdb-shell')!==false&&strpos($html,'pdb-shell-footer')!==false&&strpos($html,'Fico fixture')!==false&&strpos($html,'<i>Ficus carica</i>')!==false);
