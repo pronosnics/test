@@ -1,0 +1,149 @@
+{
+  "phase": "B01-L03a",
+  "date": "2026-12-03",
+  "approval": "User explicitly approved L02 and authorized exclusively standalone read-only diagnostic module development and local tests, no installation or activation",
+  "status": "candidate_development_and_available_local_tests_complete_release_gate_open_pending_approval",
+  "gate": {
+    "backup_started_site": "2026-12-03T08:42:06+01:00",
+    "age_seconds": 7727,
+    "metadata_valid": true,
+    "standard_components": 5,
+    "manifest_consistent": true,
+    "physical_files_verified": false,
+    "restore_tested": false,
+    "plugin": "pdb-atlante 0.2.15",
+    "schema_exact_G02": true,
+    "health_exact_G02": true,
+    "pending": null,
+    "theme_manager_source_blob": "b54b2d16e49071e22a9190470be419ef87712b05",
+    "approved_L02_proposal_blob": "3949cea4f5967e240759a4ade1a2a22742feb11d"
+  },
+  "candidate": {
+    "name": "PDB Diagnostics",
+    "version": "0.1.0",
+    "path": "progetto-hub/modulo-pdb-diagnostics/",
+    "independent": true,
+    "abilities": [
+      "pdbdiag/health",
+      "pdbdiag/theme-inventory",
+      "pdbdiag/theme-read",
+      "pdbdiag/navigation",
+      "pdbdiag/hub-audit",
+      "pdbdiag/http-audit",
+      "pdbdiag/sitemap-audit"
+    ],
+    "no_explicit_persistent_writes": true,
+    "permissions": "authenticated manage_options; multisite super-admin; guard inside each callback",
+    "theme_exact_slug": "pdb-erbario-biblico-1-1-2",
+    "theme_files_allowlist": 10,
+    "network": {
+      "https_exact_host": "piantedellabibbia.altervista.org",
+      "public_routes_and_query_allowlist": true,
+      "dns_public_precheck": true,
+      "wp_safe_remote_get": true,
+      "automatic_redirects": false,
+      "max_hops": 5,
+      "max_requests": 6,
+      "timeout_per_request_seconds": 4,
+      "max_body_bytes": 1048576,
+      "body_hash": true,
+      "location_redacted_if_rejected": true,
+      "offset_limit_default": 50,
+      "offset_limit_max": 100
+    },
+    "not_installed": true,
+    "release_zip_prepared": false
+  },
+  "tests": {
+    "environment": "PHP 8.4.24 CLI; WordPress stubs, mock transport, temporary local fixture filesystem",
+    "lint_files": 2,
+    "first_run": {
+      "passed": 80,
+      "failed": 0,
+      "skipped_groups": 2
+    },
+    "final_run": {
+      "passed": 87,
+      "failed": 0,
+      "skipped_groups": 2
+    },
+    "skipped": [
+      "DOM HTML canonical/robots/soft404, pagination and anchor",
+      "DOM XML DTD/sitemap and pagination"
+    ],
+    "fallback_no_dom_passed": true,
+    "source_and_test_local_git_blob_match": true,
+    "real_wordpress": false,
+    "real_http": false,
+    "PHP_8_0_live_compatibility_certified": false,
+    "static_write_scan": "heuristic, no explicit writes found; actual WP/cache/HTTP side effects not certified"
+  },
+  "manifest": [
+    {
+      "file": "progetto-hub/modulo-pdb-diagnostics/pdb-diagnostics.php",
+      "commit": "44a4aed150e259adff617184859140f7f23dfab5",
+      "blob": "3ed26e00aecba353059b211428a58e5a386563c8",
+      "local_blob_match": true,
+      "readback_exact": true
+    },
+    {
+      "file": "progetto-hub/modulo-pdb-diagnostics/tests/test.php",
+      "commit": "9da5f00b997cf3e182e7599e056e1cade40d8161",
+      "blob": "eb7989043c8a5dffe50adf425dc53d2a20d99eb1",
+      "local_blob_match": true,
+      "readback_exact": true
+    },
+    {
+      "file": "progetto-hub/modulo-pdb-diagnostics/tests/results.txt",
+      "commit": "7ddc18f59f839a4cbad59781b4d771636f0e66e6",
+      "blob": "cb9715fc202ac1007583d297fd6f3c9a881dd8b5",
+      "local_blob_match": true,
+      "readback_exact": true
+    },
+    {
+      "file": "progetto-hub/modulo-pdb-diagnostics/README.md",
+      "commit": "dfd5d1adb049a99bc7fc0067b1ca7d44709240f0",
+      "blob": "3318e283bb9112b7898257e0bbb04c7765ac62f8",
+      "readback_exact": true
+    }
+  ],
+  "limits": [
+    "DOM extension unavailable locally; HTML/XML conditional tests not run",
+    "No live WordPress Abilities API, MCP adapter, PHP 8.0, DNS/proxy or real HTTP test",
+    "No IP pinning; strict host and DNS/WP validation are not absolute anti-rebinding guarantee",
+    "No persistent rate limiter; bound requests per invocation and use sequentially",
+    "Only known route patterns; obsolete URLs outside allowlist need separate review",
+    "Actual menu/sitemap/canonical and 404/301 cause unresolved; no new public checks",
+    "Backup metadata only; physical archives/restore unverified"
+  ],
+  "constraints": {
+    "A1_A8": "closed with all reserves",
+    "chapters_1_10_R04": "preserved",
+    "orphans_blocked": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "separate_relations": [
+      1055,
+      4108
+    ],
+    "drafts_preserved": [
+      5599,
+      3415
+    ],
+    "BIB_R05": "not started",
+    "Capua": "excluded",
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "software_installation": 0,
+    "WPVibe_calls": 0,
+    "images": 0,
+    "previews": 0,
+    "B01_L03b": "not started",
+    "B01_L04_L05": "not started",
+    "B02_B08": "not started"
+  },
+  "next": "Separate approval for completion of release gates: DOM-enabled PHP compatible environment, fixture tests, review of WP API registration/permissions and security; only after approval and satisfactory checks prepare release package; production installation/activation separately authorized; no link correction before evidence."
+}
