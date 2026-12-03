@@ -1,7 +1,7 @@
 {
   "phase": "A8-P05-L01",
   "date": "2026-12-03",
-  "status": "read_only_preflight_completed_with_blocked_operations_pending_approval",
+  "status": "approved_closed_with_reserves",
   "P04_approval_commit": "459947da25771aad7dfcae19e043ae4ea29d1acc",
   "plan_blob": "5d3203e88de51fc319a4e7ae0781026bc5686522",
   "approved_journal_hash_matches": 5,
@@ -288,5 +288,10 @@
     "P06": "not_started",
     "B": "not_started"
   },
-  "next": "Approve L01 and authorize only P05-L02, refresh backup/schema/versions and exact before snapshot; update four approved labels only, readback/audit and journal. No other operations."
+  "next": "Approve L01 and authorize only P05-L02, refresh backup/schema/versions and exact before snapshot; update four approved labels only, readback/audit and journal. No other operations.",
+  "approval_L01": {
+    "date": "2026-12-03",
+    "status": "approved",
+    "authorization": "Only L02 four approved labels after fresh backup gate; all reservations and blocks preserved"
+  }
 }
