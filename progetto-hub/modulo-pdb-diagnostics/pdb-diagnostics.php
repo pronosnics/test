@@ -168,6 +168,7 @@ final class PDB_Diagnostics {
         $r=self::fetch($url);$body=$r['body']??'';unset($r['body']);$xml=($r['status']??0)===200&&preg_match('~^/[a-z0-9_-]*sitemap[a-z0-9_-]*\\.xml$~i',parse_url($r['final_url']??'',PHP_URL_PATH)??'')?self::sitemap_xml($body,$w[0],$w[1]):['xml_parsed'=>false,'sitemap_structure_valid'=>false,'sitemap_error'=>'http_or_final_url_invalid'];return array_merge($r,$xml);
     }
 
+    const SEO_PAGE_BYTES=524288;
     const SEO_TYPES=['pdb_plant','pdb_quote','pdb_term','pdb_medicine','pdb_source'];
     const SEO_KEYS=['_yoast_wpseo_title','_yoast_wpseo_metadesc','_yoast_wpseo_focuskw','_yoast_wpseo_canonical','_yoast_wpseo_meta-robots-noindex','_yoast_wpseo_meta-robots-nofollow','_yoast_wpseo_meta-robots-adv'];
     static function seo_query($sql){
@@ -218,7 +219,7 @@ final class PDB_Diagnostics {
             else $state='query_failed_or_limit';
         }
         $result['indexable_state']=$state;
-        $seen=[];
+        $seen=[];$page_bytes=0;
         foreach($posts as $p){
             $id=(int)$p['ID'];$flags=[];$raw=[];$duplicates=[];$oversize=[];
             foreach(self::SEO_KEYS as $k){
@@ -253,8 +254,11 @@ final class PDB_Diagnostics {
             elseif(strpos($desc,'%%')!==false)$flags[]='description_template_unresolved';
             elseif(preg_match('/(?:…|\.\.\.)\s*$/u',$desc))$flags[]='description_truncation_candidate';
             if($raw['_yoast_wpseo_meta-robots-noindex']==='1'||(string)($cached['is_robots_noindex']??'')==='1')$flags[]='noindex_candidate';
-            $key=self::seo_title_key($title);if($key!==null)$seen[$key][]=$id;
-            $result['rows'][]=['id'=>$id,'post_title'=>self::clip($p['post_title'],4096),'post_modified_gmt'=>$p['post_modified_gmt'],'permalink'=>$permalink,'saved'=>$raw,'saved_sha256'=>$fingerprint,'fingerprint_scope'=>'raw allowlisted postmeta incl null; not atlas-seo-update fingerprint','duplicate_meta_counts'=>$duplicates,'indexable'=>$cached,'title_candidate'=>$title,'title_origin'=>$title_origin,'description_candidate'=>$desc,'description_origin'=>$desc_origin,'title_key'=>$key,'flags'=>array_values(array_unique($flags)),'public_http_verified'=>false];
+            $key=self::seo_title_key($title);
+            $row=['id'=>$id,'post_title'=>self::clip($p['post_title'],4096),'post_modified_gmt'=>$p['post_modified_gmt'],'permalink'=>$permalink,'saved'=>$raw,'saved_sha256'=>$fingerprint,'fingerprint_scope'=>'raw allowlisted postmeta incl null; not atlas-seo-update fingerprint','duplicate_meta_counts'=>$duplicates,'indexable'=>$cached,'title_candidate'=>$title,'title_origin'=>$title_origin,'description_candidate'=>$desc,'description_origin'=>$desc_origin,'title_key'=>$key,'flags'=>array_values(array_unique($flags)),'public_http_verified'=>false];
+            $bytes=wp_json_encode($row);if(!is_string($bytes))return self::error('seo_encoding_failed');
+            if($page_bytes+strlen($bytes)>self::SEO_PAGE_BYTES){$result['complete']=false;$result['next_after_id']=(int)end($result['rows'])['id'];$result['byte_limit_reached']=true;break;}
+            $page_bytes+=strlen($bytes);$result['rows'][]=$row;if($key!==null)$seen[$key][]=$id;
         }
         $result['duplicate_title_groups_page']=array_values(array_filter($seen,function($v){return count($v)>1;}));
         $result['page_sha256']=hash('sha256',wp_json_encode($result['rows']));
