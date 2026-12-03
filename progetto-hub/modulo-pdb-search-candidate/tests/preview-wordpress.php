@@ -98,7 +98,7 @@ echo 'OBSERVATION '.(count($queries)-count($nonselect)).' SELECT and '.count($no
 $landing=PDB_B02_Interface::wordpress($wpdb,PDB_B02_Presentation::local_url(get_permalink(131),home_url('/')),[],PDB_B02_Preview::$route);
 gate('landing actual plant and no mixed results',strpos($landing,'pdb-b02-landing')!==false&&strpos($landing,'Fico fixture')!==false&&strpos($landing,'role="alert"')===false);
 gate('landing five section links',substr_count($landing,'class="pdb-b02-section-link"')===5);
-gate('landing public count from DB',strpos($landing,'1 schede')!==false);
+gate('landing public count from DB',strpos($landing,'1 scheda')!==false);
 gate('landing no page navigation',strpos($landing,'Pagine dei risultati')===false);
 gate('landing search keeps nonce',strpos($landing,'name="pdb_atlas_nonce" value="'.$nonce.'"')!==false);
 gate('landing native GET',strpos($landing,'type="search"')!==false&&strpos($landing,'method="get"')!==false);
