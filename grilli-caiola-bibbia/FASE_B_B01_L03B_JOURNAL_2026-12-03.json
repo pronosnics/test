@@ -2,7 +2,7 @@
   "phase": "B01-L03b",
   "date": "2026-12-03",
   "authorization": "User proceeded after candidate 0.1.1 and package report; authorized controlled preflight and installation subject to prerequisites; no other phase or WPVibe.",
-  "status": "active_partial_validation_cross_module_proxy_confirmed_admin_check_required",
+  "status": "active_partial_validation_provider_unlock_pending_non_http_checks_pass",
   "package": {
     "version": "0.1.1",
     "source_blob": "230d2cc1cfeee8eab88f4d9207368e8117f6f915",
@@ -75,7 +75,7 @@
     "plugin_install_or_activate_ability": false,
     "notes": "No approved installation/activation mechanism exposed. Do not repurpose upload-link, snippet or theme staging abilities; no WPVibe. Manual administrator action only after checking missing prerequisites."
   },
-  "next": "Administrator verify physical backup availability/restore path, Site Health Info PHP DOM/libxml and active theme/MCP adapter versions; if valid, upload exact inner ZIP (verify SHA-256), without activating until preflight complete and installation verified; report back. No live changes by assistant; separate controlled activation and postchecks after prerequisites.",
+  "next": "Provider identity completed by user, pending whitelist removal per panel up to two hours. Await user confirmation; then bounded G0 retest only. Other candidate groups require positive gate and authorized scope. Do not start L04/L05 or B02–B08.",
   "constraints": {
     "wordpress_writes": 0,
     "theme_writes": 0,
@@ -276,6 +276,72 @@
       "images": 0,
       "previous_reserves_preserved": true,
       "other_phases_started": false
+    }
+  },
+  "pending_unlock_2026_12_03": {
+    "provider_evidence": {
+      "prior_screenshot": "Whitelist restricted, identification required",
+      "user_report": "In attesa sblocco connessioni verso l'esterno; Devi attendere fino a due ore affinché i limiti della white list siano rimossi. Identification completed by user.",
+      "unlock_confirmed": false,
+      "personal_identification_data_retained": false
+    },
+    "checks": {
+      "theme": {
+        "version": "1.1.2",
+        "files": 28,
+        "bytes": 86201,
+        "tree_sha256": "3347ce0694af48606fc401d0beee7a2588cb098ab2b96042a20a4ebca1f0040f",
+        "same_prior_live": true,
+        "build_document_blob": "2010e2e7c4ed946081a6c729936dc1b899fb1890",
+        "source_comparison": "Tool safety block on composite source-read comparison; no bypass; byte identity versus archived build not certified."
+      },
+      "hubs": {
+        "manifest_sha256": "40c85b2fc940eea365b77deaae8f7b952816db310719a2a50c974c45ea0f5e3d",
+        "same_prior_live": true,
+        "counts_exact_L02": true,
+        "rows": 8,
+        "members": 189,
+        "resolved": 189,
+        "slug_match": 8,
+        "shortcodes": 3
+      },
+      "navigation": {
+        "pages": 11,
+        "ids_exact_L01": true,
+        "public_candidates": 11,
+        "saved_canonical_empty": 11,
+        "primary_menu": 3,
+        "items": 7,
+        "item_ids": [
+          252,
+          2036,
+          253,
+          254,
+          255,
+          256,
+          257
+        ],
+        "method_child_of_sources": true,
+        "http_verified": false
+      }
+    },
+    "plan": {
+      "file": "FASE_B_B01_L03B_PIANO_RETEST_HTTP_2026-12-03.md",
+      "commit": "9d9925763bff2feba46b22123fa52b39dde68e32",
+      "blob": "6cbc7104ec6af025ab395a16853a2664ba1b3406",
+      "readback_exact": true,
+      "executed": false,
+      "gate": "User confirmation of provider unlock; health/backup/schema/pending; homepage + sitemap only first, stop on transport failure."
+    },
+    "constraints": {
+      "http_requests_this_continuation": 0,
+      "wordpress_writes": 0,
+      "theme_writes": 0,
+      "core_changes": 0,
+      "wpvibe_calls": 0,
+      "images": 0,
+      "other_phases_started": false,
+      "previous_reserves_preserved": true
     }
   }
 }
