@@ -117,7 +117,7 @@ $h=display_atlas(['type'=>'pdb_medicine','q'=>'Uso storico']);
 gate('actual medicine evidence label no clinical inference',strpos($h,'Livello di evidenza registrato')!==false&&strpos($h,'traditional')!==false);
 $encoded=rtrim(home_url('/'),'/').'/%D7%96%D7%99%D7%AA/';
 $local=PDB_B02_Presentation::local_url($encoded,home_url('/'));
-gate('same origin percent encoded permalink',is_string($local)&&rawurldecode($local)==='/זית/');
+gate('same origin percent encoded permalink',is_string($local)&&rawurldecode($local)===rtrim(parse_url(home_url('/'),PHP_URL_PATH)??'','/').'/זית/');
 echo 'ENCODED PATH '.json_encode($local,JSON_UNESCAPED_UNICODE).PHP_EOL;
 foreach(['//evil.test','/a%2fb','/a/%2e%2e/b','/a%5cb','/a%252fb','/a%00','/a%ZZ'] as $x)gate('reject unsafe path '.$x,!PDB_B02_Presentation::path($x));
 gate('reject external asset',PDB_B02_Presentation::local_url('https://evil.example/fixture.png',home_url('/'))===null);
