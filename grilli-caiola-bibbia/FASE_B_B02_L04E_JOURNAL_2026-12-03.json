@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-03",
+  "phase": "B02-L04e",
+  "authorization": "Concordo ... professionale con ui bella pulita e anche funzionale; Procedi",
+  "status": "0.1.1_tested_candidate_pending_approval_private_upgrade",
+  "branch": "pdb-b02-l04e-professional-ui",
+  "base": "pdb-b02-l04c-preview-candidate",
+  "design": {
+    "landing": "empty preview state only; six botanical cards with priority for eligible existing plates 129/152/143, five dynamic public CPT counts, existing thematic links, no alteration of ranking for explicit search",
+    "search": "progressive disclosure, contextual filters, native GET, top and bottom pagination, desktop sidebar, compact responsive cards, serif headings, system sans, scoped CSS, no external fonts",
+    "decisions": "editorial landing selected rather than mixed results; 2 result columns at desktop with sidebar; original strict query/nonce gate retained; no-JS compatible inputs only"
+  },
+  "source_blobs": {
+    "interface_php": "3f2d2a48a7fb88de54b3bf32d1154cd22db4f9fc",
+    "interface_css": "7162f09ccaf4d703ff2ad2e7d314ee89c55731f4",
+    "interface_js": "e82c90fd92909082999282a18985b5751abbfcd0",
+    "presentation": "46354189c5192cefff95d8510c0b4d61cc86af89",
+    "template": "253c1f9aafef9a05103762c97849b66f5d1ae8ae",
+    "plugin": "96e7b49ce48c4dc8d041c22b702225876752a247",
+    "unchanged_engine": "9c63f50f29b43fbde247fd36bf037b4ca7b95091",
+    "unchanged_wp_provider": "581db98dbfe1eef6987899d0286b01a4f9cd1cf0",
+    "unchanged_relational_filters": "4b6bead61023ac83961281e335a624f401f68492",
+    "unchanged_relational_provider": "8f9877da3df0623f843bb7662f3eac20a2ee3059",
+    "unchanged_faceted_search": "ed91a18e9378b33c73e8e8d5ce942a8458fc6892",
+    "unchanged_faceted_provider": "42fb8c1cef28b928e72a3d2ec916725d66cb2ef9"
+  },
+  "package": {
+    "run": 47112675974,
+    "job": 144275279996,
+    "commit": "350bec7f46d9bd9f1ca3e34b089b0b0519d8fe7b",
+    "artifact": 15723387083,
+    "sha256": "6af2bf113f2008238c33aa416644d0d5f650b740e207e197eb2f6e327483ef02",
+    "bytes": 31030,
+    "files": 12,
+    "inner_archive_crc_verified": true,
+    "header_version_verified": true,
+    "php_syntax_checked": 10,
+    "activation": "disposable WP only"
+  },
+  "tests": {
+    "php_and_wp": 122,
+    "breakdown": [
+      46,
+      25,
+      24,
+      27
+    ],
+    "new_landing_wp": 6,
+    "browser": {
+      "run": 47112682282,
+      "job": 144275302444,
+      "assertions": 135,
+      "new": 51,
+      "widths": [
+        320,
+        360,
+        390,
+        768,
+        1280
+      ],
+      "fixture": "saved actual theme CSS snapshots, synthetic content/plates; not real devices or full theme"
+    },
+    "benchmark": {
+      "run": 47112690671,
+      "job": 144275332085,
+      "passed": 15,
+      "nonselect": 0,
+      "fixture": {
+        "cpt": 3758,
+        "published": 3756,
+        "identifications": 750
+      },
+      "sql_baseline": [
+        140,
+        38,
+        369,
+        110,
+        115
+      ],
+      "sql_candidate": [
+        118,
+        16,
+        242,
+        88,
+        115
+      ],
+      "cases": [
+        "browse_all",
+        "plant_text",
+        "quote_relation",
+        "source_text",
+        "no_match"
+      ],
+      "median_ms": [
+        324.84,
+        23.22,
+        424.72,
+        316.35,
+        238.83
+      ],
+      "peak_bytes": 61341696,
+      "limits": "slower medians than baseline on distinct runner jobs; no demonstrated speedup; query optimization still needed"
+    },
+    "direct_render_select": 9,
+    "shell_nonselect": 2,
+    "shell_nonselect_reason": "previously traced WordPress core styles options"
+  },
+  "public_atlas": {
+    "status": 200,
+    "canonical": "https://piantedellabibbia.altervista.org/atlante/",
+    "robots": "index, follow"
+  },
+  "readme_commit": "f6afcb393d8d29e40809afcd0e196aba6eab63aa",
+  "limits": [
+    "full theme source unavailable",
+    "no real 0.1.1 live visual verification",
+    "cache/CDN anonymous denial and Yoast private SEO not certified",
+    "Safari physical devices WCAG AA not certified",
+    "no-JS incompatible combinations rejected",
+    "performance and atomicity reserves"
+  ],
+  "live_writes": 0,
+  "wpvibe_calls": 0,
+  "images_created": 0,
+  "reserves": "all prior reservations; A1–A8 closed; B01-L03b open; L05 and B03–B08 not started; four orphans held, two drafts, BIB-R05, Capua excluded",
+  "next": "verify backup/cache before same-slug 0.1.1 private upgrade after user approval; retain 0.1.0 rollback, inspect real mobile/desktop and targeted search; no public replacement"
+}
