@@ -1,0 +1,2230 @@
+{
+  "phase": "A8-P04-L03",
+  "date": "2026-12-03",
+  "status": "structural_bibliographic_triage_completed_proposal_pending_approval_semantic_reserves_open",
+  "L02_approval_commit": "0be4e58b1bc758562d908bb16c9537ed4d369420",
+  "manifest": [
+    {
+      "file": "APPARATI_A8_P04_L03_REL_135_2026-12-03.json",
+      "blob": "6f033ec8ff79a781352e537e77b97d2a734bd421"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_REL_CLASSICI_2026-12-03.json",
+      "blob": "01ee1431bbf0f1a2b5b88d477c9992f86ce2eb0d"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_REL_B01_2026-12-03.json",
+      "blob": "6096307c5b5b842e9f59572cc22fcff07c705660"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_REL_B02_2026-12-03.json",
+      "blob": "0133f029ee919ac7e72a79ee7d195c5f404fb7f5"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_REL_B03_2026-12-03.json",
+      "blob": "c45b0e74f514191ed357c592c90757cd7f6f75be"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_REL_B04_2026-12-03.json",
+      "blob": "88a74377d02db7a9731d4e57652811b9a6736484"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_REL_B05_2026-12-03.json",
+      "blob": "927123d0fd6c3c3f72750201ede9d38a1b16f44d"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_MATRICE_FONTI_2026-12-03.json",
+      "blob": "9909400cbdb284c5e3189aa2432a8b731aa92fc5"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_BIB_R05_FONTI_PRINCIPALI_2026-12-03.json",
+      "blob": "feb2ef1cbb733526e35a0749b47428fb2bedf0e8"
+    }
+  ],
+  "counts": {
+    "source_snapshot": 2637,
+    "published": 2636,
+    "doi_groups": 5,
+    "doi_scan_sources": 891,
+    "doi_ids": 11,
+    "isbn_groups": 2,
+    "url_groups": 25,
+    "title_groups": 16,
+    "metadata_group_entries": 48,
+    "unique_source_ids": 98,
+    "volume_bibliographic_rows": 170,
+    "relation_groups": 188,
+    "relation_rows": 399,
+    "unique_relation_ids": 399,
+    "relation_sources": 73,
+    "relation_classification": {
+      "distinct_locator_and_claim": 178,
+      "same_locator_different_claim": 8,
+      "exact_fields_repeat": 2
+    }
+  },
+  "doi_review": [
+    {
+      "ids": [
+        1263,
+        7098
+      ],
+      "canonical_candidate": 1263,
+      "counts": [
+        {
+          "id": 1263,
+          "citations": 2,
+          "identifications": 0
+        },
+        {
+          "id": 7098,
+          "citations": 0,
+          "identifications": 0
+        }
+      ],
+      "decision": "same paper; #7098 specific C. colocynthis limitation, common revised passage; preserve both pending internal links/semantic review; L04 assess unlinked"
+    },
+    {
+      "ids": [
+        2069,
+        4335,
+        4711,
+        4740,
+        4814,
+        4951,
+        1337,
+        1749,
+        3610
+      ],
+      "canonical_candidate": 2069,
+      "counts": [
+        {
+          "id": 2069,
+          "citations": 156,
+          "identifications": 8
+        },
+        {
+          "id": 4335,
+          "citations": 0,
+          "identifications": 0
+        },
+        {
+          "id": 4711,
+          "citations": 0,
+          "identifications": 0
+        },
+        {
+          "id": 4740,
+          "citations": 3,
+          "identifications": 0
+        },
+        {
+          "id": 4814,
+          "citations": 6,
+          "identifications": 0
+        },
+        {
+          "id": 4951,
+          "citations": 2,
+          "identifications": 0
+        },
+        {
+          "id": 1337,
+          "citations": 1,
+          "identifications": 0
+        },
+        {
+          "id": 1749,
+          "citations": 3,
+          "identifications": 0
+        },
+        {
+          "id": 3610,
+          "citations": 3,
+          "identifications": 0
+        }
+      ],
+      "decision": "one parent article candidate, scoped notes berosh, dill, Anthemis, Artemisia, Balanites, myrrh, Eruca, mustard; three DOI-URL-only records missing DOI not automatic duplicates or automatic field patch; retain IDs and claims; defer hierarchy to BIB-R05"
+    },
+    {
+      "ids": [
+        2424,
+        4035
+      ],
+      "canonical_candidate": 2424,
+      "counts": [
+        {
+          "id": 2424,
+          "citations": 15,
+          "identifications": 5
+        },
+        {
+          "id": 4035,
+          "citations": 0,
+          "identifications": 0
+        }
+      ],
+      "decision": "same publication online 2025, issue 2026; #4035 scoped cereal and coriander, preserve independent/indirect source distinction; L04 assess unlinked"
+    },
+    {
+      "ids": [
+        4061,
+        5170
+      ],
+      "canonical_candidate": 5170,
+      "counts": [
+        {
+          "id": 4061,
+          "citations": 0,
+          "identifications": 0
+        },
+        {
+          "id": 5170,
+          "citations": 4,
+          "identifications": 1
+        }
+      ],
+      "decision": "same article, #5170 extensive pp524 discussion; #4061 has transcript URL and nuance; preserve access provenance; L04 assess unlinked"
+    },
+    {
+      "ids": [
+        6319,
+        9037
+      ],
+      "canonical_candidate": null,
+      "counts": [
+        {
+          "id": 6319,
+          "citations": 2,
+          "identifications": 0
+        },
+        {
+          "id": 9037,
+          "citations": 4,
+          "identifications": 0
+        }
+      ],
+      "decision": "same EFSA opinion, almond vs Paliurus/sorghum distinct; preserve safety claims, no merger"
+    }
+  ],
+  "relation_matrix": [
+    {
+      "key": "135|pdb_plant|143",
+      "ids": [
+        "7",
+        "25"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|152",
+      "ids": [
+        "14",
+        "4801"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|153",
+      "ids": [
+        "15",
+        "4803"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_medicine|156",
+      "ids": [
+        "18",
+        "27"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|195",
+      "ids": [
+        "39",
+        "50"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|244",
+      "ids": [
+        "69",
+        "5851"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|308",
+      "ids": [
+        "107",
+        "145"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_medicine|309",
+      "ids": [
+        "112",
+        "144"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|319",
+      "ids": [
+        "126",
+        "268",
+        "288",
+        "1305"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "360|pdb_quote|316",
+      "ids": [
+        "135",
+        "267",
+        "287",
+        "754"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|367",
+      "ids": [
+        "146",
+        "175",
+        "176"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|427",
+      "ids": [
+        "184",
+        "185"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "428|pdb_plant|427",
+      "ids": [
+        "187",
+        "6154"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|437",
+      "ids": [
+        "199",
+        "463"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|473",
+      "ids": [
+        "222",
+        "1429"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|478",
+      "ids": [
+        "226",
+        "499"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "526|pdb_plant|525",
+      "ids": [
+        "251",
+        "271"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|525",
+      "ids": [
+        "252",
+        "272"
+      ],
+      "status": "same_locator_different_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_plant|525",
+      "ids": [
+        "253",
+        "273"
+      ],
+      "status": "same_locator_different_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_medicine|530",
+      "ids": [
+        "254",
+        "274"
+      ],
+      "status": "same_locator_different_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "527|pdb_plant|525",
+      "ids": [
+        "255",
+        "275"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "527|pdb_term|528",
+      "ids": [
+        "256",
+        "276"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "527|pdb_term|529",
+      "ids": [
+        "257",
+        "277"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_quote|531",
+      "ids": [
+        "259",
+        "480"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|532",
+      "ids": [
+        "260",
+        "280"
+      ],
+      "status": "same_locator_different_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_quote|532",
+      "ids": [
+        "261",
+        "281"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|533",
+      "ids": [
+        "262",
+        "282"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "527|pdb_quote|533",
+      "ids": [
+        "263",
+        "283"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "527|pdb_quote|534",
+      "ids": [
+        "264",
+        "284"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|534",
+      "ids": [
+        "265",
+        "285"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "527|pdb_quote|316",
+      "ids": [
+        "266",
+        "286"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "217|pdb_quote|532",
+      "ids": [
+        "270",
+        "290"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|606",
+      "ids": [
+        "332",
+        "678"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|474",
+      "ids": [
+        "336",
+        "680"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_quote|716",
+      "ids": [
+        "406",
+        "652"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|717",
+      "ids": [
+        "407",
+        "441",
+        "509",
+        "654"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "749|pdb_plant|747",
+      "ids": [
+        "417",
+        "3890"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "775|pdb_quote|218",
+      "ids": [
+        "443",
+        "444",
+        "4369"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|874",
+      "ids": [
+        "482",
+        "483"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|879",
+      "ids": [
+        "487",
+        "488"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|889",
+      "ids": [
+        "491",
+        "492",
+        "493"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "892|pdb_term|894",
+      "ids": [
+        "498",
+        "3992"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "893|pdb_plant|889",
+      "ids": [
+        "501",
+        "3970"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "892|pdb_quote|478",
+      "ids": [
+        "502",
+        "3988"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_plant|905",
+      "ids": [
+        "503",
+        "504"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|922",
+      "ids": [
+        "513",
+        "514"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|929",
+      "ids": [
+        "520",
+        "535"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|930",
+      "ids": [
+        "521",
+        "529"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|1271",
+      "ids": [
+        "744",
+        "745"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_source|1321",
+      "ids": [
+        "778",
+        "790"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|1307",
+      "ids": [
+        "794",
+        "795"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_source|1309",
+      "ids": [
+        "796",
+        "797"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_plant|1358",
+      "ids": [
+        "799",
+        "828"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|1383",
+      "ids": [
+        "813",
+        "814"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|1403",
+      "ids": [
+        "835",
+        "847"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1262|pdb_plant|1469",
+      "ids": [
+        "873",
+        "4221"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1473|pdb_plant|1469",
+      "ids": [
+        "874",
+        "4220"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1481|pdb_plant|1477",
+      "ids": [
+        "881",
+        "4215"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1494|pdb_plant|1485",
+      "ids": [
+        "890",
+        "4209"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|1551",
+      "ids": [
+        "901",
+        "902"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_term|1558",
+      "ids": [
+        "906",
+        "5801"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|1562",
+      "ids": [
+        "910",
+        "5806"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1579|pdb_plant|1575",
+      "ids": [
+        "916",
+        "4200"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1590|pdb_plant|1583",
+      "ids": [
+        "924",
+        "4197"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_plant|1598",
+      "ids": [
+        "936",
+        "4193"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1605|pdb_plant|1598",
+      "ids": [
+        "937",
+        "4192"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|1601",
+      "ids": [
+        "938",
+        "1707"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_quote|1601",
+      "ids": [
+        "939",
+        "1706"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1718|pdb_plant|1716",
+      "ids": [
+        "957",
+        "4185"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1727|pdb_plant|1723",
+      "ids": [
+        "964",
+        "4181"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_plant|1723",
+      "ids": [
+        "967",
+        "969"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1742|pdb_plant|1738",
+      "ids": [
+        "971",
+        "4178"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1742|pdb_plant|1745",
+      "ids": [
+        "974",
+        "4175"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1749|pdb_plant|1745",
+      "ids": [
+        "975",
+        "4174"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1779|pdb_plant|1771",
+      "ids": [
+        "988",
+        "4167"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1796|pdb_plant|1791",
+      "ids": [
+        "995",
+        "4161"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1841|pdb_plant|1834",
+      "ids": [
+        "1015",
+        "4147"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1878|pdb_plant|1892",
+      "ids": [
+        "1036",
+        "4135"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1918|pdb_plant|1915",
+      "ids": [
+        "1051",
+        "4113"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1930|pdb_plant|1922",
+      "ids": [
+        "1055",
+        "4108"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|2080",
+      "ids": [
+        "1147",
+        "6204"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2137|pdb_plant|2134",
+      "ids": [
+        "1185",
+        "7204"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_plant|2260",
+      "ids": [
+        "1293",
+        "1294"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2042|pdb_plant|2260",
+      "ids": [
+        "1295",
+        "1296"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2043|pdb_plant|2260",
+      "ids": [
+        "1297",
+        "1298"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_quote|531",
+      "ids": [
+        "1307",
+        "5813"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2042|pdb_plant|2271",
+      "ids": [
+        "1314",
+        "1315"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|2336",
+      "ids": [
+        "1374",
+        "6169"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_plant|2391",
+      "ids": [
+        "1420",
+        "5959"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2042|pdb_plant|2464",
+      "ids": [
+        "1533",
+        "1534"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2504|pdb_plant|2508",
+      "ids": [
+        "1549",
+        "1561"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|2508",
+      "ids": [
+        "1551",
+        "1552"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|2525",
+      "ids": [
+        "1571",
+        "1572",
+        "1573"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2537|pdb_plant|2540",
+      "ids": [
+        "1595",
+        "1599"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2538|pdb_plant|2540",
+      "ids": [
+        "1596",
+        "1598"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2555|pdb_plant|2567",
+      "ids": [
+        "1617",
+        "1633"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2565|pdb_plant|2567",
+      "ids": [
+        "1619",
+        "1634"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|2567",
+      "ids": [
+        "1623",
+        "1624"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2041|pdb_plant|2567",
+      "ids": [
+        "1625",
+        "1626"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2041|pdb_plant|2585",
+      "ids": [
+        "1651",
+        "1652"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_plant|2585",
+      "ids": [
+        "1653",
+        "1654"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2069|pdb_plant|2585",
+      "ids": [
+        "1658",
+        "4982"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_medicine|2587",
+      "ids": [
+        "1662",
+        "1663"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2069|pdb_medicine|2587",
+      "ids": [
+        "1669",
+        "4983"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2592|pdb_plant|2610",
+      "ids": [
+        "1671",
+        "1685"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2598|pdb_plant|2610",
+      "ids": [
+        "1674",
+        "1690"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_plant|2610",
+      "ids": [
+        "1677",
+        "1687",
+        "1708"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_plant|2610",
+      "ids": [
+        "1678",
+        "1686"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "7848|pdb_plant|2610",
+      "ids": [
+        "1684",
+        "1689"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|2666",
+      "ids": [
+        "1769",
+        "1796"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_quote|2666",
+      "ids": [
+        "1771",
+        "1797"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "135|pdb_quote|2667",
+      "ids": [
+        "1772",
+        "1798"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_quote|2667",
+      "ids": [
+        "1774",
+        "1799"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2685|pdb_plant|2689",
+      "ids": [
+        "1807",
+        "7210"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_plant|2708",
+      "ids": [
+        "1833",
+        "1873"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2706|pdb_quote|2718",
+      "ids": [
+        "1864",
+        "1866"
+      ],
+      "status": "exact_fields_repeat",
+      "exact": [
+        [
+          "1864",
+          "1866"
+        ]
+      ],
+      "decision": "candidate retirement of later exact repeat, pending approval"
+    },
+    {
+      "key": "135|pdb_quote|2718",
+      "ids": [
+        "1865",
+        "1867"
+      ],
+      "status": "exact_fields_repeat",
+      "exact": [
+        [
+          "1865",
+          "1867"
+        ]
+      ],
+      "decision": "candidate retirement of later exact repeat, pending approval"
+    },
+    {
+      "key": "3459|pdb_medicine|3483",
+      "ids": [
+        "2662",
+        "6215"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "3461|pdb_medicine|3483",
+      "ids": [
+        "2663",
+        "6210"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "3462|pdb_medicine|3483",
+      "ids": [
+        "2664",
+        "6211"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "3540|pdb_plant|3535",
+      "ids": [
+        "2712",
+        "2713"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "3542|pdb_plant|3535",
+      "ids": [
+        "2715",
+        "2716",
+        "2743"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "3566|pdb_plant|3561",
+      "ids": [
+        "2727",
+        "2728"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "3755|pdb_quote|3786",
+      "ids": [
+        "2877",
+        "2973"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "3754|pdb_quote|3788",
+      "ids": [
+        "2882",
+        "2971"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "3754|pdb_quote|3790",
+      "ids": [
+        "2884",
+        "2972"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4570|pdb_plant|4568",
+      "ids": [
+        "3597",
+        "3617"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4571|pdb_plant|4568",
+      "ids": [
+        "3598",
+        "3618"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4572|pdb_plant|4568",
+      "ids": [
+        "3599",
+        "3619"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4573|pdb_plant|4568",
+      "ids": [
+        "3600",
+        "3620"
+      ],
+      "status": "same_locator_different_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "3824|pdb_plant|4568",
+      "ids": [
+        "3601",
+        "3621"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4574|pdb_plant|4568",
+      "ids": [
+        "3602",
+        "3622"
+      ],
+      "status": "same_locator_different_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4575|pdb_plant|4568",
+      "ids": [
+        "3603",
+        "3623"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4576|pdb_plant|4568",
+      "ids": [
+        "3604",
+        "3624"
+      ],
+      "status": "same_locator_different_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4577|pdb_plant|4568",
+      "ids": [
+        "3605",
+        "3625"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4578|pdb_plant|4568",
+      "ids": [
+        "3606",
+        "3626"
+      ],
+      "status": "same_locator_different_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4579|pdb_plant|4568",
+      "ids": [
+        "3607",
+        "3627"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4580|pdb_plant|4568",
+      "ids": [
+        "3608",
+        "3628"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4814|pdb_quote|4832",
+      "ids": [
+        "3789",
+        "3808"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "4808|pdb_term|1365",
+      "ids": [
+        "3790",
+        "3809"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "5163|pdb_plant|1955",
+      "ids": [
+        "4083",
+        "5834"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "5289|pdb_plant|1551",
+      "ids": [
+        "4203",
+        "5821"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "775|pdb_plant|3953",
+      "ids": [
+        "4366",
+        "6383"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "775|pdb_plant|308",
+      "ids": [
+        "4389",
+        "4531",
+        "6384"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_plant|6551",
+      "ids": [
+        "4862",
+        "7172"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|6551",
+      "ids": [
+        "5069",
+        "5093"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|2610",
+      "ids": [
+        "5071",
+        "5085"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|2291",
+      "ids": [
+        "5074",
+        "5138",
+        "5145"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|4940",
+      "ids": [
+        "5077",
+        "5135"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|308",
+      "ids": [
+        "5078",
+        "5099"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|5636",
+      "ids": [
+        "5083",
+        "5124"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|3817",
+      "ids": [
+        "5084",
+        "5147"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|2006",
+      "ids": [
+        "5094",
+        "5144"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|874",
+      "ids": [
+        "5095",
+        "5143"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|3940",
+      "ids": [
+        "5096",
+        "5132"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|1892",
+      "ids": [
+        "5097",
+        "5125"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|3099",
+      "ids": [
+        "5102",
+        "5146"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|3152",
+      "ids": [
+        "5108",
+        "5134"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|747",
+      "ids": [
+        "5109",
+        "5133"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|1986",
+      "ids": [
+        "5121",
+        "5142"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6805|pdb_plant|1834",
+      "ids": [
+        "5123",
+        "5150"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|3940",
+      "ids": [
+        "5151",
+        "5168",
+        "5183",
+        "5209"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|308",
+      "ids": [
+        "5152",
+        "5173"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|2291",
+      "ids": [
+        "5153",
+        "5174"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|4409",
+      "ids": [
+        "5154",
+        "5169"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|2610",
+      "ids": [
+        "5155",
+        "5200"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|3749",
+      "ids": [
+        "5157",
+        "5207"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|3152",
+      "ids": [
+        "5161",
+        "5175"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|4700",
+      "ids": [
+        "5162",
+        "5189"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|4940",
+      "ids": [
+        "5164",
+        "5170",
+        "5187"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|4836",
+      "ids": [
+        "5165",
+        "5185",
+        "5192"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|4856",
+      "ids": [
+        "5166",
+        "5184",
+        "5194"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|1227",
+      "ids": [
+        "5167",
+        "5205"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|2140",
+      "ids": [
+        "5177",
+        "5196"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6896|pdb_plant|3937",
+      "ids": [
+        "5191",
+        "5202"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6730|pdb_plant|2006",
+      "ids": [
+        "5433",
+        "7162"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "775|pdb_plant|1326",
+      "ids": [
+        "5444",
+        "5934"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "775|pdb_plant|1955",
+      "ids": [
+        "5822",
+        "7197"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "2042|pdb_plant|1704",
+      "ids": [
+        "5856",
+        "5857"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "775|pdb_plant|427",
+      "ids": [
+        "6152",
+        "6153",
+        "6162",
+        "6163"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "775|pdb_plant|2336",
+      "ids": [
+        "6164",
+        "6170",
+        "6171"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "775|pdb_plant|2080",
+      "ids": [
+        "6187",
+        "6195"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "775|pdb_plant|3482",
+      "ids": [
+        "6205",
+        "6219"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "136|pdb_plant|9544",
+      "ids": [
+        "6919",
+        "6920"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "775|pdb_plant|9600",
+      "ids": [
+        "6952",
+        "6953"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "1554|pdb_plant|9600",
+      "ids": [
+        "6954",
+        "6955"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "9959|pdb_plant|2140",
+      "ids": [
+        "7180",
+        "7184",
+        "7186"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    },
+    {
+      "key": "6062|pdb_plant|557",
+      "ids": [
+        "7188",
+        "7191"
+      ],
+      "status": "distinct_locator_and_claim",
+      "exact": [],
+      "decision": "retain; semantic overlap not assessed as equivalence"
+    }
+  ],
+  "proposals": [
+    {
+      "kind": "source_citations",
+      "retain_id": 1864,
+      "retire_candidate_id": 1866,
+      "before": [
+        {
+          "id": "1864",
+          "source_id": "2706",
+          "object_type": "pdb_quote",
+          "object_id": "2718",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Judges8:7 barqanim H1303",
+          "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+          "checked_at": "2026-11-22 09:00:01"
+        },
+        {
+          "id": "1866",
+          "source_id": "2706",
+          "object_type": "pdb_quote",
+          "object_id": "2718",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Judges8:7 barqanim H1303",
+          "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+          "checked_at": "2026-11-22 09:00:11"
+        }
+      ],
+      "after": "one canonical relation #1864 unchanged in scientific fields, original timestamps archived; verify supported native merge gate before any operation"
+    },
+    {
+      "kind": "source_citations",
+      "retain_id": 1865,
+      "retire_candidate_id": 1867,
+      "before": [
+        {
+          "id": "1865",
+          "source_id": "135",
+          "object_type": "pdb_quote",
+          "object_id": "2718",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Moldenke1952 p206-207",
+          "claim_summary": "Palestine bramble one possible source of biblical briers.",
+          "checked_at": "2026-11-22 09:00:02"
+        },
+        {
+          "id": "1867",
+          "source_id": "135",
+          "object_type": "pdb_quote",
+          "object_id": "2718",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Moldenke1952 p206-207",
+          "claim_summary": "Palestine bramble one possible source of biblical briers.",
+          "checked_at": "2026-11-22 09:00:13"
+        }
+      ],
+      "after": "one canonical relation #1865 unchanged in scientific fields, original timestamps archived; verify supported native merge gate before any operation"
+    }
+  ],
+  "technical_gate": {
+    "preview_schema_readonly": false,
+    "invoked": false,
+    "reason": "WordPress writes forbidden; merge_id/merge_mode exposed but no test; verify same-pair merge direction, fingerprint, backup, preservation of timestamps/claim, admin approval and post-read before P05. If unsupported keep both. No CPT merging."
+  },
+  "BIB_R05": {
+    "state": "planned; only preparatory A8 documentary audit, no formal launch of BIB-R05 or phase B",
+    "plan": "progetto-hub/ROADMAP_HUB_RIPROGETTAZIONE_SITO.md",
+    "principals": [
+      135,
+      136,
+      1554,
+      775,
+      2041,
+      2042,
+      2043,
+      2069
+    ],
+    "pilot_135": "499 rows, 1 orphan, 447 distinct valid published targets snapshot, 254 identifications separately",
+    "pilot_775": "463 rows, 448 distinct valid published targets, 63 identifications separately",
+    "proposal": "Separate work/edition from scoped notes, link direct vs indirect, use distinct published IDs by type, exclude orphans and drafts, keep existing ID/permalink; no implementation or new schema in A8. Decide pilot #135/#775 explicitly later."
+  },
+  "conditional_delta": "If L03 two repeats retired alone 7399→7397 source citations, 8649→8647 total; with L01 three approved orphan candidates 7394/8644. #1059 remains; no actual delta.",
+  "reserves": [
+    "BIB-R05 kept planned with six canonical lots; no theme/template/release changes.",
+    "A8-P02-DUP: 186 groups have different claim/locator fields; exact field comparison not semantic independence. Full independent original work/edition verification and internal hyperlink checks incomplete; preserve all source records.",
+    "48 source metadata candidate group entries, 98 unique IDs screened against snapshot; not all 98 bodies reread; 11 DOI records and 3 additional DOI-URL thematic records directly read. P03 170 bibliography rows preserved, 106 no match and 7 weak candidates not missing works proven. No new external sources.",
+    "A8-P04-L01-CIR remains: #5290 documents Post p748 fig338 Cupressus, not verification of orphan Juniperus claim/CIR.",
+    "All earlier reserves incl A8-P04-L02-RANGE, BIB-R05, H5669/H6016, H1061/H1063, Ap15:6, myrtos maintained. No global current inventory or physical backup/restore test in read-only phase.",
+    "One script hit per-execution tool limit after EFSA checks; resumed targeted Dafni records, saved complete 399-row set."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "L01": "approved_deferred_to_P05",
+    "L02": "approved_deferred_to_P05",
+    "L03": "proposal_pending_approval",
+    "L04_L05": "not_started",
+    "P05": "not_started",
+    "B": "not_started"
+  }
+}
