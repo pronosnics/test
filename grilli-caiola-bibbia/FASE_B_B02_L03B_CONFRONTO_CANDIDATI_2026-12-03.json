@@ -1,0 +1,134 @@
+{
+  "phase": "B02-L03b",
+  "date": "2026-12-03",
+  "authorization": "User vai after L03 proposal; isolated development only.",
+  "status": "two_tested_candidates_preserved_prior_candidate_recommended_pending_reconciliation_approval",
+  "disclosure": "Existing L03b journal discovered when create_file returned 422 sha not supplied. This session independently implemented a redundant alternative before inspecting latest main journal. No existing journal/branch overwritten. No merge or deployment. Future start must reread latest main roadmap and journal before creating branch.",
+  "existing": {
+    "journal": {
+      "path": "grilli-caiola-bibbia/FASE_B_B02_L03B_JOURNAL_2026-12-03.json",
+      "blob": "6c808fa7d66884c5db095fbcc50b4d69fb4d8ea9",
+      "commit": "3d3da420f1c38b834a5a45af83babe24757c740c"
+    },
+    "branch": "pdb-b02-l03b-faceted-candidate",
+    "engine": "ed91a18e9378b33c73e8e8d5ce942a8458fc6892",
+    "provider": "42fb8c1cef28b928e72a3d2ec916725d66cb2ef9",
+    "readme": "3f946b70a32a082766c28e9958fdee225622361e",
+    "source_reread": true,
+    "php_run": 47100329912,
+    "wp_run": 47100370062,
+    "php_per_version": 135,
+    "wp_pass": 15,
+    "total": 420,
+    "logs_reread": true
+  },
+  "alternative": {
+    "branch": "pdb-b02-l03b-facets-candidate",
+    "engine": {
+      "commit": "d52ddc01b6edb0f7702a8cc9b06f49466799835e",
+      "blob": "baec8d4e1f58b1922e5ce44a6ddb551a1ff2de9a"
+    },
+    "provider": {
+      "commit": "e33277d94d43aa4901efea42100182cbe126b2d2",
+      "blob": "49c97abf31f1640312bc8efb6ab525ba7fcc35df"
+    },
+    "tests": {
+      "commit": "225d03b473357ea4408c74043786cda5d29a6c7b",
+      "blob": "e2b5c9f99112f8f8301247e42fd17e94d6bd20b3"
+    },
+    "wp_tests": {
+      "commit": "edfee7b27fa9f98b0d6eeec4c81a7a9c9827a319",
+      "blob": "c51c0025a1ca4df84954ce11f55efe1d6dc99bf7"
+    },
+    "readme": {
+      "commit": "e571f3ce4f6b5da1ed01acc7af4ab3fa1eea874d",
+      "blob": "ade24f5eea56554c2889532cd6949508ef901f6d"
+    },
+    "readbacks_exact": true,
+    "tests_evidence": {
+      "php_run": 47101062835,
+      "php_jobs": [
+        144234645635,
+        144234644855,
+        144234645530
+      ],
+      "php_versions": [
+        "7.4.33",
+        "8.0.30",
+        "8.4.28"
+      ],
+      "per_version": {
+        "L02": 55,
+        "L03": 41,
+        "L03b": 42,
+        "total": 138
+      },
+      "wp_run": 47101172773,
+      "wp_job": 144235034692,
+      "wp_version": "7.1.5",
+      "php": "8.3.37",
+      "mariadb": "10.11.20",
+      "wp_checks": 13,
+      "selects_before_mutation": 112,
+      "total": 427,
+      "new_L03b": 139,
+      "failed": 0,
+      "logs_read": true
+    },
+    "fixture_scope": "3758 G02 records, 750 identification for facets; 8661 relation regression; empty passwords assumed in historical fixture only, family/medicine extra synthetic and disposable real WP"
+  },
+  "comparison": {
+    "common": "same-edge AND, public and password eligibility, raw values, evidence IDs, pre-pagination composition, no scientific writes",
+    "existing_advantages": [
+      "all CPT direct browse/search option",
+      "explicit text_scope for linked endpoint and evidence_matches",
+      "book_code aliases and explicit testament label groups without new canonical classification",
+      "medicine_part raw",
+      "fetch only active extra facets and use selected CPT in direct queries",
+      "16 MiB serialized data estimate cap, unset first snapshot before second"
+    ],
+    "alternative_differences": [
+      "medicine_plant_id direct filter checks public plant endpoint",
+      "historical mention searches historical_claim plus reported_activity/indication, broader than existing conservative historical_claim; not recommended to merge automatically",
+      "single target CPT, query on target only",
+      "no global byte cap; full scan all public CPT and two simultaneous snapshots"
+    ],
+    "recommendation": "Keep preexisting faceted-candidate as proposed sole integration baseline, no automatic merge. Alternate tests retained as comparison; do not sum test totals. Assess medicine_plant_id as optional separate requirement; preserve stricter historical-use semantics. No final release certification."
+  },
+  "reserves": [
+    "Both candidates not installable; L04 UI/URL/facet counts/renderer/SEO not started",
+    "physical indexes/EXPLAIN/collation/live performance unknown; double snapshot costly and nontransactional",
+    "no full live family/medical/password audit",
+    "original ZIP bytes still not archived to GitHub",
+    "B01-L03b awaiting provider confirmation; no HTTP retest",
+    "all previous scientific reserves preserved"
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "scientific_writes": 0,
+    "production_plugin_changes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A8": "closed",
+    "orphans_blocked": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "separate_relations": [
+      1055,
+      4108
+    ],
+    "drafts": [
+      5599,
+      3415
+    ],
+    "BIB_R05": "not started",
+    "Capua": "excluded",
+    "L04_L05": "not started",
+    "B03_B08": "not started"
+  },
+  "next": "Approve existing faceted-candidate as baseline and documentary closure L03 with reserves; L04 only after separate authorization. Start next turn by checking main journal and roadmap to avoid duplicate work."
+}
