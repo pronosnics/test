@@ -194,5 +194,118 @@
       "body_summary": "Riferimento bibliograficoAmots Dafni e Barbara Böck, Medicinal plants of the Bible—revisited, Journal of Ethnobiology and Ethnomedicine 15:57 (2019), pubblicato il 27 novembre 2019. DOI 10.1186/s13002-019-0338-8. PubMed.Metodo e limitiGli autori propongono 45 specie, distinguendo l'identificazione botanica dalla documentazione medicinale. Le tabelle separano gli usi espliciti nel testo biblico, le piante bibliche con attestazioni medicinali egizie e mesopotamiche, le testimonianze non bibliche e i casi particolari. Le attestazioni antiche non costituiscono prove cliniche moderne.Alcuni casi documentatiTabella 2, p. 8: Nigella sativa (ketsakh), olivo, melograno e vite; la senape è attribuita a Sinapis alba con Brassica nigra come alternativa. La tabella 4, p. 10, include Eruca sativa con te",
       "body_obsolete_flags": []
     }
-  ]
+  ],
+  "snapshot_counts": {
+    "source_citations_all": 7399,
+    "identifications_all": 750,
+    "counts": [
+      {
+        "id": 135,
+        "citation_rows_P02": 499,
+        "excluded_known_orphan_or_draft": 1,
+        "distinct_targets_by_type": {
+          "pdb_plant": 163,
+          "pdb_quote": 193,
+          "pdb_term": 52,
+          "pdb_medicine": 34,
+          "pdb_source": 5
+        },
+        "distinct_targets_total": 447,
+        "identifications_P02": 254
+      },
+      {
+        "id": 136,
+        "citation_rows_P02": 368,
+        "excluded_known_orphan_or_draft": 1,
+        "distinct_targets_by_type": {
+          "pdb_term": 15,
+          "pdb_medicine": 131,
+          "pdb_plant": 157,
+          "pdb_quote": 48,
+          "pdb_source": 4
+        },
+        "distinct_targets_total": 355,
+        "identifications_P02": 39
+      },
+      {
+        "id": 1554,
+        "citation_rows_P02": 265,
+        "excluded_known_orphan_or_draft": 1,
+        "distinct_targets_by_type": {
+          "pdb_plant": 125,
+          "pdb_term": 36,
+          "pdb_quote": 62,
+          "pdb_source": 3,
+          "pdb_medicine": 25
+        },
+        "distinct_targets_total": 251,
+        "identifications_P02": 86
+      },
+      {
+        "id": 775,
+        "citation_rows_P02": 463,
+        "excluded_known_orphan_or_draft": 0,
+        "distinct_targets_by_type": {
+          "pdb_plant": 171,
+          "pdb_quote": 130,
+          "pdb_term": 80,
+          "pdb_medicine": 67
+        },
+        "distinct_targets_total": 448,
+        "identifications_P02": 63
+      },
+      {
+        "id": 2041,
+        "citation_rows_P02": 105,
+        "excluded_known_orphan_or_draft": 0,
+        "distinct_targets_by_type": {
+          "pdb_plant": 96,
+          "pdb_quote": 2,
+          "pdb_medicine": 5
+        },
+        "distinct_targets_total": 103,
+        "identifications_P02": 1
+      },
+      {
+        "id": 2042,
+        "citation_rows_P02": 138,
+        "excluded_known_orphan_or_draft": 0,
+        "distinct_targets_by_type": {
+          "pdb_plant": 99,
+          "pdb_term": 8,
+          "pdb_quote": 19,
+          "pdb_medicine": 8
+        },
+        "distinct_targets_total": 134,
+        "identifications_P02": 25
+      },
+      {
+        "id": 2043,
+        "citation_rows_P02": 58,
+        "excluded_known_orphan_or_draft": 0,
+        "distinct_targets_by_type": {
+          "pdb_plant": 45,
+          "pdb_term": 4,
+          "pdb_quote": 7,
+          "pdb_medicine": 1
+        },
+        "distinct_targets_total": 57,
+        "identifications_P02": 7
+      },
+      {
+        "id": 2069,
+        "citation_rows_P02": 156,
+        "excluded_known_orphan_or_draft": 0,
+        "distinct_targets_by_type": {
+          "pdb_plant": 91,
+          "pdb_medicine": 54,
+          "pdb_term": 5,
+          "pdb_quote": 4
+        },
+        "distinct_targets_total": 154,
+        "identifications_P02": 8
+      }
+    ],
+    "note": "P02 logical snapshot; direct rows versus distinct target IDs, excluding known orphan/drafts, not live dynamic renderer test; identification separate, not summed."
+  }
 }
