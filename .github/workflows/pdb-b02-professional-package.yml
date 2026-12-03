@@ -26,12 +26,12 @@ jobs:
           test "$(git hash-object relational-provider.php)" = 8f9877da3df0623f843bb7662f3eac20a2ee3059
           test "$(git hash-object faceted-search.php)" = ed91a18e9378b33c73e8e8d5ce942a8458fc6892
           test "$(git hash-object faceted-provider.php)" = 42fb8c1cef28b928e72a3d2ec916725d66cb2ef9
-          test "$(git hash-object interface.php)" = f9b42020f4b0ea569952f96e3f5c319866f19235
+          test "$(git hash-object interface.php)" = 3f2d2a48a7fb88de54b3bf32d1154cd22db4f9fc
           test "$(git hash-object presentation.php)" = 46354189c5192cefff95d8510c0b4d61cc86af89
           test "$(git hash-object tests/interface-wordpress.php)" = 000682fa89520d0e60a18bfb5354eb20fc130194
           test "$(git hash-object pdb-atlas-preview.php)" = 96e7b49ce48c4dc8d041c22b702225876752a247
           test "$(git hash-object preview-template.php)" = 253c1f9aafef9a05103762c97849b66f5d1ae8ae
-          test "$(git hash-object tests/preview-wordpress.php)" = 10f2ded1ad57f5824d440c5f637bee326dfeec09
+          test "$(git hash-object tests/preview-wordpress.php)" = 5a2a99008f5fde405b44ac07bae8609f36d249f3
           printf '%s\n' '47b898e6f3b46ac4805198c0eeacf4096ec47eff92606b0414b1a0169ab4850b  tests/theme-context/header.php' '2a4cdf589759a53650371147f4a4915a13dedc8e91674444627d752d0594e23e  tests/theme-context/footer.php' 'd5f681e4aad08772cda57e268f3afd512755dda0672ddd6d109a7fcbcaed99c4  tests/theme-context/style.css' | sha256sum -c -
           mkdir -p /tmp/pdb-package/pdb-atlas-preview "$GITHUB_WORKSPACE/dist"
           for file in pdb-atlas-preview.php preview-template.php interface.php presentation.php interface.css interface.js search-engine.php wordpress-provider.php relational-filters.php relational-provider.php faceted-search.php faceted-provider.php; do
