@@ -1,0 +1,83 @@
+PASS seven exact ability names
+PASS pdbdiag/health readonly metadata
+PASS pdbdiag/theme-inventory readonly metadata
+PASS pdbdiag/theme-read readonly metadata
+PASS pdbdiag/navigation readonly metadata
+PASS pdbdiag/hub-audit readonly metadata
+PASS pdbdiag/http-audit readonly metadata
+PASS pdbdiag/sitemap-audit readonly metadata
+PASS pdbdiag/health permission and callback reject
+PASS pdbdiag/theme-inventory permission and callback reject
+PASS pdbdiag/theme-read permission and callback reject
+PASS pdbdiag/navigation permission and callback reject
+PASS pdbdiag/hub-audit permission and callback reject
+PASS pdbdiag/http-audit permission and callback reject
+PASS pdbdiag/sitemap-audit permission and callback reject
+PASS inventory hash
+PASS exact read
+PASS missing allowed file
+PASS traversal rejected
+PASS nonallowlisted rejected
+PASS other theme rejected
+PASS symlink rejected
+PASS oversize file rejected
+PASS navigation snapshot
+PASS draft menu hidden
+PASS hub members resolved
+PASS shortcodes separated
+PASS allow /
+PASS allow /atlante/?atlas_area=pdb_plant
+PASS allow /atlante/?atlas_q=Olea+europaea
+PASS allow /nomi-biblici/%d7%90/
+PASS allow /sitemap_index.xml
+PASS allow /pdb_plant-sitemap2.xml
+PASS allow /?p=778
+PASS allow /piante/page/2/
+PASS reject http://piantedellabibbia.altervista.org/
+PASS reject https://evil.example/
+PASS reject https://127.0.0.1/
+PASS reject https://piantedellabibbia.altervista.org.evil.example/
+PASS reject https://user@piantedellabibbia.altervista.org/
+PASS reject https://piantedellabibbia.altervista.org:443/
+PASS reject https://piantedellabibbia.altervista.org/wp-admin/
+PASS reject https://piantedellabibbia.altervista.org/wp-json/
+PASS reject https://piantedellabibbia.altervista.org/logout/
+PASS reject https://piantedellabibbia.altervista.org/piante/%2e%2e/
+PASS reject https://piantedellabibbia.altervista.org/piante/%2f/
+PASS reject https://piantedellabibbia.altervista.org/piante/%252f/
+PASS reject https://piantedellabibbia.altervista.org/piante/%00/
+PASS reject https://piantedellabibbia.altervista.org/piante/%5c/
+PASS reject https://piantedellabibbia.altervista.org/piante/\foo/
+PASS reject https://piantedellabibbia.altervista.org/atlante/?nonce=abc
+PASS reject https://piantedellabibbia.altervista.org/atlante/?atlas_area=all&atlas_area=pdb_plant
+PASS reject https://piantedellabibbia.altervista.org/atlante/?atlas_q=%0a
+PASS reject https://piantedellabibbia.altervista.org/atlante/?paged=-1
+PASS reject https://piantedellabibbia.altervista.org/#fragment
+PASS reject IP 127.0.0.1
+PASS reject IP 10.1.1.1
+PASS reject IP 169.254.169.254
+PASS reject IP 100.64.0.1
+PASS reject IP 192.0.2.1
+PASS reject IP 224.0.0.1
+PASS reject IP ::1
+PASS reject IP ::ffff:127.0.0.1
+PASS reject IP fc00::1
+PASS reject IP 2001:db8::1
+PASS reject IP ff00::1
+PASS allow IP 8.8.8.8
+PASS allow IP 2606:4700:4700::1111
+PASS 301/302 chain and query
+PASS 404 observed not success status
+PASS external redirect blocked/redacted
+PASS downgrade blocked
+PASS scheme relative blocked
+PASS loop blocked
+PASS hop limit
+PASS transport separate from origin
+PASS truncated body excluded
+SKIP DOM HTML canonical/robots/soft404
+SKIP DOM XML DTD and sitemap
+PASS DOM unavailable fails closed
+PASS no explicit persistent writes
+PASS registration hook only
+RESULT 80 checks, 0 failed, 2 skipped
