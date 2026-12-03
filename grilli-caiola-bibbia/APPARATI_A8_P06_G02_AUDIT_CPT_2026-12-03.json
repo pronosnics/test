@@ -201,6 +201,11 @@
           "count": 16,
           "baseline": 16,
           "same_groups": true
+        },
+        "isbn_normalized": {
+          "count": 2,
+          "baseline": 2,
+          "same_groups": true
         }
       }
     }
@@ -26984,8 +26989,25 @@
             "9528"
           ]
         }
+      ],
+      "isbn_normalized": [
+        {
+          "key": "9780849382024",
+          "ids": [
+            "136",
+            "5674",
+            "5691"
+          ]
+        },
+        {
+          "key": "9781842466858",
+          "ids": [
+            "9715",
+            "9769"
+          ]
+        }
       ]
     }
   },
-  "method": "NFC trim lowercase whitespace normalization; alias scan preliminary; candidate groups not semantic duplicates; metadata whitelist only."
+  "method": "NFC trim lowercase whitespace normalization; alias scan preliminary; candidate groups not semantic duplicates; metadata whitelist only. ISBN baseline strips spaces/hyphens, raw screening differs in group members; explicit normalized repeat."
 }
