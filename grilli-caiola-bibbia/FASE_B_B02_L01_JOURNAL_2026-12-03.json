@@ -2,7 +2,7 @@
   "phase": "B02-L01",
   "date": "2026-12-03",
   "authorization": "User approved B02-L01 parallel with B01-L03b; analysis of exact source, requirements, schema and indexes only; no WordPress modification, no scientific edits.",
-  "status": "source_and_requirements_audited_pending_approval_physical_index_reserve",
+  "status": "closed_documentary_with_physical_index_runtime_reserves_user_approved",
   "preflight": {
     "backup_started_site": "2026-12-03T12:02:30+01:00",
     "age_seconds": 215,
@@ -258,5 +258,10 @@
     ],
     "source_modified": false,
     "source_archive_uploaded_to_github": false
+  },
+  "closure": {
+    "approval": "User said vai after proposal of L01 closure and isolated L02 development",
+    "scope": "L01 source and requirements documentary closure only; physical indexes, collation, EXPLAIN, live source hash, performance remain open",
+    "L02": "authorized isolated candidate; no deployment"
   }
 }
