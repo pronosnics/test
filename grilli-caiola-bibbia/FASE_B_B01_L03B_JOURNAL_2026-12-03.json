@@ -1,0 +1,95 @@
+{
+  "phase": "B01-L03b",
+  "date": "2026-12-03",
+  "authorization": "User proceeded after candidate 0.1.1 and package report; authorized controlled preflight and installation subject to prerequisites; no other phase or WPVibe.",
+  "status": "preflight_partial_manual_admin_gate_no_install",
+  "package": {
+    "version": "0.1.1",
+    "source_blob": "230d2cc1cfeee8eab88f4d9207368e8117f6f915",
+    "zip_sha256": "a62c227792d5813a8d477af2330f9f10f60cf52dc1d77adda6ef5a292ee05824",
+    "bytes": 10921,
+    "artifact_id": 15709791202,
+    "artifact_run": 47087350513,
+    "artifact_available": true,
+    "expired": false,
+    "expires_at": "2027-01-02T10:34:23Z",
+    "previous_ci_package_verified": true
+  },
+  "preflight": {
+    "backup": {
+      "started_site": "2026-12-03T08:42:06+01:00",
+      "age_seconds": 10633,
+      "max_age_hours": 24,
+      "metadata_valid": true,
+      "manifest_consistent": true,
+      "standard_components": 5,
+      "physical_files_verified": false,
+      "restore_tested": false
+    },
+    "baseline_G02_gate_blob": "1d306ddef21f44d54ff89ecbfadb503f9a9abae4",
+    "health_exact_G02": true,
+    "schema_exact_G02": true,
+    "pending": null,
+    "core": "pdb-atlante 0.2.15",
+    "environment": {
+      "source": "core/get-environment-info via existing site MCP adapter (native read-only, not WPVibe)",
+      "environment": "production",
+      "php": "8.0.30",
+      "wordpress": "7.1.4",
+      "php_fixture_exact_version": true,
+      "wordpress_real_ci_version": "7.1.5",
+      "dom_live_confirmed": false,
+      "adapter_version_live_confirmed": false,
+      "theme_live_reconfirmed": false
+    },
+    "published_counts": {
+      "pdb_plant": 261,
+      "pdb_quote": 390,
+      "pdb_term": 251,
+      "pdb_medicine": 218,
+      "pdb_source": 2636,
+      "total": 3756,
+      "match_G02": true,
+      "coverage_without_sources": {
+        "pdb_plant": 0,
+        "pdb_quote": 0,
+        "pdb_term": 2,
+        "pdb_medicine": 0,
+        "pdb_source": 29
+      }
+    },
+    "targeted_reserves": {
+      "draft_5599": "draft",
+      "draft_3415": "draft",
+      "orphans_1056_1059_present": true,
+      "separate_1055_4108_present": true,
+      "canonical_1864_1865_present": true,
+      "retired_1866_1867_absent": true,
+      "source775_total": 466
+    },
+    "limitations": "Targeted preflight, not a new complete inventory; 3758 and 8661 are historical G02 totals, not freshly certified. Unfiltered relation count request rejected by native ability (requires at least an ID); no retry or workarounds. Fresh full pre/post comparison required as appropriate after administrative prerequisites."
+  },
+  "discovery": {
+    "total_abilities": 159,
+    "candidate_registered": 0,
+    "plugin_install_or_activate_ability": false,
+    "notes": "No approved installation/activation mechanism exposed. Do not repurpose upload-link, snippet or theme staging abilities; no WPVibe. Manual administrator action only after checking missing prerequisites."
+  },
+  "next": "Administrator verify physical backup availability/restore path, Site Health Info PHP DOM/libxml and active theme/MCP adapter versions; if valid, upload exact inner ZIP (verify SHA-256), without activating until preflight complete and installation verified; report back. No live changes by assistant; separate controlled activation and postchecks after prerequisites.",
+  "constraints": {
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "core_changes": 0,
+    "installations": 0,
+    "activations": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "previews": 0,
+    "A1_A8": "closed with reserves",
+    "BIB_R05": "not started",
+    "Capua": "excluded",
+    "all_previous_reserves": "preserved",
+    "B01_L04_L05": "not started",
+    "B02_B08": "not started"
+  }
+}
