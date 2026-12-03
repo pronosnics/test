@@ -5,3 +5,12 @@
 @media(min-width:1024px){.pdb-b02-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 .pdb-b02 [hidden]{display:none!important}
+
+/* L04b: documentary cards, existing botanical plates, readable RTL text. */
+.pdb-b02-plate{margin:0 0 14px;padding:12px;background:var(--cream);border-radius:8px;display:grid;place-items:center;min-height:130px}
+.pdb-b02-plate img{display:block;max-width:100%;width:auto;height:auto;max-height:210px;object-fit:contain}
+.pdb-b02-data{margin:12px 0;font-size:.95rem;display:grid;gap:8px}
+.pdb-b02-data div{min-width:0}.pdb-b02-data dt{font-weight:600;color:var(--green);font-size:.82rem}.pdb-b02-data dd{margin:0;overflow-wrap:anywhere}
+.pdb-b02-match,.pdb-b02-evidence-note{font-size:.9rem}.pdb-b02-evidence{margin-top:12px}
+.pdb-b02-evidence ol{padding-inline-start:1.35rem;margin:0}.pdb-b02-evidence li{border-top:1px solid #e2e5da;padding:12px 0;overflow-wrap:anywhere}
+.pdb-b02-evidence li div{font-size:.9rem}.pdb-b02-evidence summary{color:var(--green)}
