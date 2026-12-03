@@ -9,7 +9,7 @@ get_header();
 ?>
 <?php echo $owns ? '<main class="pdb-b02-preview-shell">' : '<section class="pdb-b02-preview-shell">'; ?>
   <div class="pdb-b02-preview-banner">
-    <strong>Anteprima riservata agli amministratori — B02-L04c</strong>
+    <strong>Anteprima riservata agli amministratori — Professional UI 0.1.1</strong>
     <a href="<?php echo esc_url(get_permalink(PDB_B02_Preview::PAGE)); ?>">Torna all’Atlante pubblico</a>
   </div>
   <h1 class="pdb-b02-preview-title">Atlante delle piante della Bibbia</h1>
