@@ -59,9 +59,10 @@ final class PDB_B02_Preview {
         if(!defined('DONOTCACHEPAGE'))define('DONOTCACHEPAGE',true);
         if(($_SERVER['REQUEST_METHOD']??'')!=='GET'||!is_user_logged_in()||!current_user_can('manage_options')){self::deny();return;}
         $parsed=self::parse_query($_SERVER['QUERY_STRING']??'');
-        if(!is_page(self::PAGE)||get_post_field('post_name',self::PAGE)!=='atlante'||get_post_status(self::PAGE)!=='publish'||!self::compatible()||!$parsed||!wp_verify_nonce($parsed['route'][self::NONCE],self::ACTION)){self::deny();return;}
+        if(!is_page(self::PAGE)||get_post_field('post_name',self::PAGE)!=='atlante'||get_post_status(self::PAGE)!=='publish'||get_post_field('post_password',self::PAGE)!==''||!self::compatible()||!$parsed||!wp_verify_nonce($parsed['route'][self::NONCE],self::ACTION)){self::deny();return;}
         self::$active=true;self::$route=$parsed['route'];self::$state=$parsed['state'];
         self::headers();
+        add_filter('redirect_canonical','__return_false',PHP_INT_MAX);
         remove_action('wp_head','rel_canonical');
         add_filter('wpseo_canonical','__return_false',PHP_INT_MAX);
         add_filter('wpseo_robots',static function(){return 'noindex, nofollow, noarchive';},PHP_INT_MAX);
