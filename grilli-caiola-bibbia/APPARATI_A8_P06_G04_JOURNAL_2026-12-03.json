@@ -1,7 +1,7 @@
 {
   "phase": "A8-P06-G04",
   "date": "2026-12-03",
-  "status": "documentary_final_audit_complete_closure_proposed_pending_explicit_user_approval",
+  "status": "closed_formally_user_approved_with_all_scientific_and_technical_reserves",
   "approval": "User explicitly approved G03, 398 index entries, 170 bibliographic/sitographic elements, 466 #775 relations, 24 candidates and all reserves; authorized G04 only; no formal closure of A8/phase A or B launch.",
   "gate": {
     "plugin": "pdb-atlante 0.2.15",
@@ -434,8 +434,8 @@
     "G01": "approved by subsequent G02 authorization",
     "G02": "approved by subsequent G03 authorization",
     "G03": "explicitly approved in current user instruction",
-    "G04": "awaiting approval",
-    "A8_phase_A": "not formally closed"
+    "G04": "explicitly approved by user",
+    "A8_phase_A": "formal operational and editorial closure explicitly approved; all reserves remain"
   },
   "balance": {
     "A1": "Critical notes on text, anthroponyms, environmental references and canon; do not treat names, imports or frequencies as species evidence. CEI 1Mac7 and facsimile reserve.",
@@ -706,10 +706,55 @@
     "WPVibe": 0,
     "images": 0,
     "A1_A7": "closed",
-    "A8": "open_pending_explicit_approval",
-    "phase_A": "open_pending_explicit_approval",
+    "A8": "closed_formally_with_reserves",
+    "phase_A": "closed_formally_operational_editorial_with_reserves",
     "B": "not_started",
     "BIB_R05": "planned_not_started"
   },
-  "next": "Request explicit G04 approval and closure of A8 and phase A with all reserves. Do not start B."
+  "next": "No further audit or intervention authorized. Phase B requires distinct explicit authorization; BIB-R05 remains planned_not_started.",
+  "closure": {
+    "date": "2026-12-03",
+    "authorization": "Approvo integralmente il verbale conclusivo A8-P06-G04, il bilancio complessivo delle fasi A1–A8, la rettifica documentale del riferimento SHA del manifest G01 e tutte le riserve scientifiche, botaniche, filologiche, bibliografiche e tecniche mantenute.\n\nAutorizzo la chiusura formale e definitiva di A8 e dell'intera fase A, limitatamente al perimetro operativo ed editoriale documentato, senza dichiarare risolte le riserve ancora aperte.\n\nRegistra l'approvazione conclusiva nel journal, nella matrice e nella roadmap GitHub, con riletture integrali verificate.\n\nMantieni il blocco delle quattro relazioni orfane, le due bozze, BIB-R05, l'esclusione di Capua e tutte le precedenti riserve.\n\nNon ripetere gli audit già approvati. Nessuna modifica WordPress, nessuna anteprima di riconciliazione, nessuna chiamata WPVibe, nessuna nuova immagine.\n\nNon avviare la fase B, che richiederà una distinta autorizzazione. approvo",
+    "previous_report": {
+      "commit": "80bdd56f0d8c148542e801743c4f8aefef84017e",
+      "blob": "3df467be0005b341b0533c6bbba80ceab65f0c6c",
+      "previous_state": {
+        "status": "documentary_final_audit_complete_closure_proposed_pending_explicit_user_approval",
+        "constraints": {
+          "wordpress_writes": 0,
+          "previews": 0,
+          "WPVibe": 0,
+          "images": 0,
+          "A1_A7": "closed",
+          "A8": "open_pending_explicit_approval",
+          "phase_A": "open_pending_explicit_approval",
+          "B": "not_started",
+          "BIB_R05": "planned_not_started"
+        },
+        "next": "Request explicit G04 approval and closure of A8 and phase A with all reserves. Do not start B.",
+        "approvals": {
+          "A1_A3": "cumulative closure confirmed; original standalone approvals not independently recovered",
+          "A4": "later matrix explicit approval, historical report pending preserved",
+          "A5_A6": "approved final journals",
+          "A7": "separate approval",
+          "A8_P01_P05": "approval chain archived and 10/10 documents matched; P05 closed",
+          "G01": "approved by subsequent G02 authorization",
+          "G02": "approved by subsequent G03 authorization",
+          "G03": "explicitly approved in current user instruction",
+          "G04": "awaiting approval",
+          "A8_phase_A": "not formally closed"
+        }
+      }
+    },
+    "scope": "Formal definitive closure of A8 and all phase A solely in documented operational/editorial scope; not unconditional scientific certification.",
+    "reserves": "All historical and current scientific, botanical, philological, bibliographical and technical reserves remain unchanged; G01 reference correction approved. Orphans #1056–1058 technical block, #1059 CIR/Post p748; #1055/#4108 separate; drafts #5599/#3415 preserved; BIB-R05 planned_not_started; Capua excluded.",
+    "audit_repeated": false,
+    "wordpress_calls": 0,
+    "wordpress_writes": 0,
+    "previews": 0,
+    "WPVibe": 0,
+    "images": 0,
+    "B": "not_started_requires_separate_authorization",
+    "recording": "GitHub administrative approval only."
+  }
 }
