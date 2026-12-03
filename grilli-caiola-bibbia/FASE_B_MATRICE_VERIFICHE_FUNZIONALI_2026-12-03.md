@@ -157,3 +157,15 @@ Journal 944f49e8de94db94698a19a28b1c490b77933291 blob 9852fb128f7ccf0fda69b54d71
 | B02-F06 | DDL dichiarato: passage_terms UNIQUE quote_term + KEY term_id; identifications 5 KEY singole; source_citations object_lookup + source_id; tutte PK id. Indici fisici/EXPLAIN/collation live non accessibili, riserva mantenuta, nessun DDL. |
 | B02-F07 | PHP 8.4.24 lint 16/16, fixture di comportamento sorgente non modificato 16/16 con WP/DB stub, non integrazione reale. |
 Audit FASE_B_B02_L01_AUDIT_SORGENTE_2026-12-03.md commit 07d33eed06d67f95b60bc02ecc6143e341c23670 blob bf3809fe82ad5c1e0a65d9ef39e2470f425e0dbe, journal 42dbe24d137262114b3515e53657c63d8dadb0af blob 2181259147bad7643c02509cd8e61459a7de77ba, riletture integrali identiche. Proposta chiusura documentale L01 con riserve, non ancora approvata; L02 richiede autorizzazione distinta per sviluppo isolato e conservazione sorgenti. Nessuna modifica core/tema/WP/DB, WPVibe, immagini. B01-L03b aperta attesa sblocco, nessun HTTP; L02–L05 e B03–B08 non avviati. Tutte le riserve precedenti preservate.
+
+
+## B02-L02 — candidato motore ricerca, 03/12/2026
+| ID | Esito |
+|---|---|
+| B02-F08 | Campo/token esatto, menzione qualificata dei sinonimi, fold greco/ebraico/traslitterazione, token Strong solo titolo/lexicon_ref del lemma con pertinenza non verificata |
+| B02-F09 | Intervalli primari riconciliati con metadata, discontinuità preservate, varianti canoniche non assimilate; copertura parser e alias da completare |
+| B02-F10 | Provider SELECT preparate e limiti espliciti, post_status publish e password vuota, recheck, paginazione stabile; nessun hook/DDL/scrittura |
+| B02-F11 | CI 47095820841: 55/55 per PHP 7.4.33, 8.0.30, 8.4.28; fixture G02 3758 record, password non esportata (assunta vuota solo fixture) |
+| B02-F12 | CI 47095709205: 15/15 reali WP 7.1.5/PHP 8.3.37/MariaDB 10.11.20, 205 record bulk, 61 SELECT, zero fail; 180 asserzioni positive complessive finali, 70 controlli distinti |
+| B02-F13 | Aperto: indici fisici, collation, EXPLAIN, costi scansione body, concorrenza oltre recheck, copertura versetti e Unicode, integrazione shortcode/SEO/UI; nessun rilascio |
+L01 chiusa con riserve (commit d41b24f51b67c232f6e664a5fbfc4c85eb6862a5). Branch pdb-b02-l02-search-candidate, engine blob 9c63f50f29b43fbde247fd36bf037b4ca7b95091, provider 581db98dbfe1eef6987899d0286b01a4f9cd1cf0, README 2ee18562348c06b659b4ae9d41e3fb56889b5ec0. Originale ZIP verificato 44/44 file intatti, manifest GitHub b89961d59b53156f53b3dd75f4cb1457c51556cd; byte originali non caricati su GitHub, riserva di conservazione prima di rilascio. Errori fixture intermedi documentati, non conteggiati nei risultati finali. Journal 38a3c5b4c43147c3ffdb462cd15dcbf75cfce087 blob 6bed8af64656639a17023aeb8cd368203da8f430, rilettura identica. Nessun deploy, nessuna modifica WordPress/tema/core/dati, WPVibe, immagini. B02-L02 candidato in attesa approvazione, L03–L05 non avviati. B01-L03b aperta attesa conferma sblocco, B03–B08 non avviati. Tutte le riserve scientifiche precedenti conservate.
