@@ -6813,9 +6813,31 @@
     "images": 0,
     "A1_A7": "closed",
     "L01": "approved_deferred_to_P05",
-    "L02": "proposal_pending_approval",
+    "L02": "approved, not applied",
     "L03_L05": "not_started",
     "P05": "not_started",
     "B": "not_started"
+  },
+  "approval_L02": {
+    "date": "2026-12-03",
+    "status": "approved_deferred_to_P05",
+    "labels": [
+      382,
+      271,
+      274,
+      195
+    ],
+    "retain_quote_records": [
+      857,
+      1563,
+      271,
+      2146,
+      2091,
+      2718,
+      2092,
+      2719
+    ],
+    "reserves": "All retained including A8-P04-L02-RANGE",
+    "wordpress_writes": 0
   }
 }
