@@ -95,4 +95,11 @@ foreach(array_values($nonselect) as $i=>$sql){
 gate('full shell no scientific writes; only identified WP core cache inserts',count($nonselect)<=2&&$known);
 echo 'SHELL RENDER '.round((hrtime(true)-$start)/1000000,2).' ms; peak '.memory_get_peak_usage(true).' bytes'.PHP_EOL;
 echo 'OBSERVATION '.(count($queries)-count($nonselect)).' SELECT and '.count($nonselect).' non-SELECT during rendered fixture'.PHP_EOL;
+$landing=PDB_B02_Interface::wordpress($wpdb,PDB_B02_Presentation::local_url(get_permalink(131),home_url('/')),[],PDB_B02_Preview::$route);
+gate('landing actual plant and no mixed results',strpos($landing,'pdb-b02-landing')!==false&&strpos($landing,'Fico fixture')!==false&&strpos($landing,'role="alert"')===false);
+gate('landing five section links',substr_count($landing,'class="pdb-b02-section-link"')===5);
+gate('landing public count from DB',strpos($landing,'1 schede')!==false);
+gate('landing no page navigation',strpos($landing,'Pagine dei risultati')===false);
+gate('landing search keeps nonce',strpos($landing,'name="pdb_atlas_nonce" value="'.$nonce.'"')!==false);
+gate('landing native GET',strpos($landing,'type="search"')!==false&&strpos($landing,'method="get"')!==false);
 echo "PREVIEW WP RESULT $n checks, $fail failed\n";exit($fail?1:0);
