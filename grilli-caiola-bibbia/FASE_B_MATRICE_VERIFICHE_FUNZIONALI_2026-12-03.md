@@ -134,3 +134,15 @@ Piano retest FASE_B_B01_L03B_PIANO_RETEST_HTTP_2026-12-03.md commit 9d9925763bff
 
 ## B02 — preistruttoria documentale parallela (03/12/2026)
 Preparazione documentale in attesa sblocco Altervista, senza avvio operativo B02-L01 o modifica della sequenza. Documento FASE_B_B02_L01_PREISTRUTTORIA_2026-12-03.md, commit ad1f90b0268cf712e605b3444ba256570ce26a74, blob 860d4eac3c451a9b4e2584226a1274a0215f8c51, rilettura identica. Requisiti schema e filtri, casi di riferimento da G02, nessuna esecuzione motore. Certezza sulla singola relazione; null, alternative, bozze, orfani e riserve preservati. Sorgente completo core 0.2.15 non individuato nella ricerca filename GitHub; reperire archivio esatto prima di implementare o certificare query/indici. B01-L03b aperta; G0 solo dopo conferma sblocco. Nessuna modifica WordPress, tema, plugin o relazioni; nessuna WPVibe o immagine. B02 operativo richiede approvazione distinta, B03–B08 non avviati.
+
+
+## B02-L01 — analisi operativa autorizzata in parallelo (03/12/2026)
+| ID | Evidenza | Esito |
+|---|---|---|
+| B02-F01 | Backup 12:02:30, 5/5 componenti, health/schema identici G02, nessun pending, core 0.2.15 | PASS metadati; fisico/restore non verificati |
+| B02-F02 | Build storico 0.2.15: ZIP pdb-atlante-0.2.15-catalogo.zip, 3812164 byte, SHA256 1a35a157f9abcb0c1b744b4e3f2c9b1fede4ba8b32604c020e0e50713f3445b5, 44 file; report 55c7e304dc90a3c56cc9f120f8b1a17bda5720c5 e verifica storica 02/12 bf3b84a79e9169be312ed14bbdbdac20f8606d7e | Sorgente non disponibile in questa sessione, hash non ricalcolato; precedente blocco raw non aggirato |
+| B02-F03 | atlas-get #129: sinonimi testo libero con qualifica sottospecie, vernacolari; family-list 72 termini, 71 non vuoti, somma conteggi 256, #77 Tamaricaceae vuota; #129 assegnata #69 Oleaceae | Campione positivo; non dedurre copertura distinta né correggere assegnazioni |
+| B02-F04 | atlas-get #141: plant_id 129, parte Foglie, evidence_level traditional, campi storici distinti da evidenza | Campione positivo; non certifica schema universale |
+| B02-F05 | atlas-list pubblicati: ulivo [1551,152,143,129]; זַיִת [10519,140]; ἄμπελος [145]; H2132 [140]; Giovanni 15:5 [] | Osservazioni amministrative, non motore pubblico; ranking esatto vs menzione e ricerca intervalli da progettare |
+| B02-F06 | Access path logici candidati per relazioni, tassonomia, CPT/stato e meta; query parametrizzate e filtri stessa relazione | DDL, indici fisici, collation ed EXPLAIN non verificati, nessuna migrazione o query arbitraria |
+Journal 944f49e8de94db94698a19a28b1c490b77933291 blob 9852fb128f7ccf0fda69b54d71a2f053d8f8542e riletto integralmente. B02-L01 aperto, richiede ZIP originale allegato o sorgente esatto accessibile prima di certificare implementazione. B02-L02–L05 non avviati. B01-L03b in attesa sblocco, nessun retest HTTP in questa sessione; B01-L04/L05 e B03–B08 non avviati. Zero modifiche WP/core/tema, WPVibe, immagini; tutte le riserve precedenti preservate.
