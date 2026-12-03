@@ -2,12 +2,12 @@
 /**
  * Plugin Name: PDB Diagnostics
  * Description: Diagnostica proprietaria in sola lettura per Piante della Bibbia.
- * Version: 0.1.1
+ * Version: 0.1.2
  * Requires PHP: 7.4
  */
 if (!defined('ABSPATH')) exit;
 final class PDB_Diagnostics {
-    const VERSION='0.1.1';
+    const VERSION='0.1.2';
     const HOST='piantedellabibbia.altervista.org';
     const THEME='pdb-erbario-biblico-1-1-2';
     const PATHS=['front-page.php','header.php','footer.php','page-templates/hub.php','page-percorsi-tematici.php','assets/home-atlas.css','assets/hub-editorial.css','assets/editorial-shell.css','assets/hub-tables.js','style.css'];
@@ -16,7 +16,7 @@ final class PDB_Diagnostics {
     static function error($code){return new WP_Error('pdbdiag_'.$code,$code);}
     static function permission($a=null){return is_user_logged_in() && current_user_can('manage_options') && (!is_multisite() || is_super_admin());}
     static function guard(){return self::permission()?null:self::error('forbidden');}
-    static function health($a=[]){if($e=self::guard())return $e;return ['version'=>self::VERSION,'theme'=>get_stylesheet(),'template'=>get_template(),'dom'=>class_exists('DOMDocument'),'dns'=>function_exists('dns_get_record'),'read_only_abilities'=>7,'http_origin_verified'=>false,'http_scope'=>'server HTTP response; not independent browser'];}
+    static function health($a=[]){if($e=self::guard())return $e;return ['version'=>self::VERSION,'theme'=>get_stylesheet(),'template'=>get_template(),'dom'=>class_exists('DOMDocument'),'dns'=>function_exists('dns_get_record'),'read_only_abilities'=>8,'http_origin_verified'=>false,'http_scope'=>'server HTTP response; not independent browser'];}
     static function root(){
         if(get_stylesheet()!==self::THEME || get_template()!==self::THEME)return self::error('theme_not_allowed');
         $raw=get_stylesheet_directory();$root=realpath($raw);$parent=realpath(get_theme_root(self::THEME));
@@ -167,7 +167,101 @@ final class PDB_Diagnostics {
         if($e=self::guard())return $e;$w=self::window($a);if(is_wp_error($w))return $w;$url=$a['url']??('https://'.self::HOST.'/sitemap_index.xml');if(!self::url($url)||!preg_match('~^/[a-z0-9_-]*sitemap[a-z0-9_-]*\\.xml$~i',parse_url($url,PHP_URL_PATH)??'')||parse_url($url,PHP_URL_QUERY)!==null)return self::error('sitemap_url_not_allowed');
         $r=self::fetch($url);$body=$r['body']??'';unset($r['body']);$xml=($r['status']??0)===200&&preg_match('~^/[a-z0-9_-]*sitemap[a-z0-9_-]*\\.xml$~i',parse_url($r['final_url']??'',PHP_URL_PATH)??'')?self::sitemap_xml($body,$w[0],$w[1]):['xml_parsed'=>false,'sitemap_structure_valid'=>false,'sitemap_error'=>'http_or_final_url_invalid'];return array_merge($r,$xml);
     }
-    static function register(){if(!function_exists('wp_register_ability'))return;$url=['type'=>'string','maxLength'=>2048];$window=['offset'=>['type'=>'integer','minimum'=>0,'maximum'=>100000],'limit'=>['type'=>'integer','minimum'=>1,'maximum'=>100]];$defs=['health'=>['health',[],[]],'theme-inventory'=>['theme_inventory',[],[]],'theme-read'=>['theme_read',['path'=>['type'=>'string','enum'=>self::PATHS]],['path']],'navigation'=>['navigation',[],[]],'hub-audit'=>['hub_audit',[],[]],'http-audit'=>['http_audit',array_merge(['url'=>$url,'anchor'=>['type'=>'string','maxLength'=>256]],$window),['url']],'sitemap-audit'=>['sitemap_audit',array_merge(['url'=>$url],$window),[]]];
+
+    const SEO_TYPES=['pdb_plant','pdb_quote','pdb_term','pdb_medicine','pdb_source'];
+    const SEO_KEYS=['_yoast_wpseo_title','_yoast_wpseo_metadesc','_yoast_wpseo_focuskw','_yoast_wpseo_canonical','_yoast_wpseo_meta-robots-noindex','_yoast_wpseo_meta-robots-nofollow','_yoast_wpseo_meta-robots-adv'];
+    static function seo_query($sql){
+        global $wpdb;
+        $old=$wpdb->suppress_errors(true);
+        try{$rows=$wpdb->get_results($sql,ARRAY_A);return $wpdb->last_error===''&&is_array($rows)?$rows:self::error('seo_query_failed');}
+        finally{$wpdb->suppress_errors($old);}
+    }
+    static function seo_url_key($url){
+        if(!is_string($url)||!self::url($url)||parse_url($url,PHP_URL_QUERY)!==null)return null;
+        return rtrim(rawurldecode($url),'/');
+    }
+    static function seo_title_key($title){
+        if(!is_string($title)||trim($title)===''||strpos($title,'%%')!==false)return null;
+        $s=trim(preg_replace('/\s+/u',' ',html_entity_decode(strip_tags($title),ENT_QUOTES|ENT_HTML5,'UTF-8')));
+        if($s==='')return null;
+        return hash('sha256',function_exists('mb_strtolower')?mb_strtolower($s,'UTF-8'):strtolower($s));
+    }
+    static function seo_inventory($a=[]){
+        if($e=self::guard())return $e;
+        if(!is_array($a)||array_diff(array_keys($a),['kind','after_id','limit','upper_id']))return self::error('seo_input_invalid');
+        $kind=$a['kind']??null;$after=$a['after_id']??0;$limit=$a['limit']??100;$upper=$a['upper_id']??null;
+        if(!in_array($kind,self::SEO_TYPES,true)||!is_int($after)||$after<0||!is_int($limit)||$limit<1||$limit>200||($upper!==null&&(!is_int($upper)||$upper<$after)))return self::error('seo_input_invalid');
+        global $wpdb;
+        $table=$wpdb->prefix.'yoast_indexable';
+        foreach([$wpdb->posts,$wpdb->postmeta,$table] as $t)if(!preg_match('/^[A-Za-z0-9_]+$/D',$t))return self::error('seo_table_invalid');
+        if($upper===null){
+            $max=self::seo_query($wpdb->prepare("SELECT MAX(ID) AS max_id FROM $wpdb->posts WHERE post_type=%s AND post_status='publish' AND post_password=''",$kind));
+            if(is_wp_error($max))return $max;
+            $upper=max($after,(int)($max[0]['max_id']??0));
+        }
+        $posts=self::seo_query($wpdb->prepare("SELECT ID, LEFT(post_title,4097) AS post_title, post_name, post_modified_gmt FROM $wpdb->posts WHERE post_type=%s AND post_status='publish' AND post_password='' AND ID>%d AND ID<=%d ORDER BY ID ASC LIMIT %d",$kind,$after,$upper,$limit+1));
+        if(is_wp_error($posts))return $posts;
+        $more=count($posts)>$limit;if($more)array_pop($posts);
+        $ids=array_map('intval',array_column($posts,'ID'));
+        $result=['kind'=>$kind,'after_id'=>$after,'upper_id'=>$upper,'limit'=>$limit,'next_after_id'=>$ids?end($ids):$after,'complete'=>!$more,'rows'=>[],'public_http_verified'=>false,'scope'=>'Published password-free records; raw Yoast postmeta and existing indexable rows only. No rendering, HTTP, indexing or repairs. Upper ID bounds inserts, not concurrent updates.'];
+        if(!$ids)return $result;
+        $ph=implode(',',array_fill(0,count($ids),'%d'));
+        $kp=implode(',',array_fill(0,count(self::SEO_KEYS),'%s'));
+        $meta=self::seo_query($wpdb->prepare("SELECT post_id,meta_key,LEFT(meta_value,4097) AS value,OCTET_LENGTH(meta_value) AS bytes FROM $wpdb->postmeta WHERE post_id IN ($ph) AND meta_key IN ($kp) ORDER BY post_id,meta_key,meta_id LIMIT 3001",array_merge($ids,self::SEO_KEYS)));
+        if(is_wp_error($meta))return $meta;if(count($meta)>3000)return self::error('seo_meta_limit');
+        $map=[];foreach($meta as $m)$map[(int)$m['post_id']][$m['meta_key']][]=$m;
+        $index=[];$state='unavailable';
+        $exists=self::seo_query($wpdb->prepare('SHOW TABLES LIKE %s',$wpdb->esc_like($table)));
+        if(!is_wp_error($exists)&&$exists&&in_array($table,array_values($exists[0]),true)){
+            $ix=self::seo_query($wpdb->prepare("SELECT object_id,object_sub_type,post_status,LEFT(title,4097) AS title,LEFT(description,4097) AS description,LEFT(canonical,4097) AS canonical,LEFT(permalink,4097) AS permalink,is_robots_noindex,is_robots_nofollow FROM $table WHERE object_type='post' AND object_id IN ($ph) ORDER BY object_id,id LIMIT 401",$ids));
+            if(!is_wp_error($ix)&&count($ix)<=400){$state='read';foreach($ix as $i)$index[(int)$i['object_id']][]=$i;}
+            else $state='query_failed_or_limit';
+        }
+        $result['indexable_state']=$state;
+        $seen=[];
+        foreach($posts as $p){
+            $id=(int)$p['ID'];$flags=[];$raw=[];$duplicates=[];$oversize=[];
+            foreach(self::SEO_KEYS as $k){
+                $vals=$map[$id][$k]??[];
+                if(count($vals)>1)$duplicates[$k]=count($vals);
+                foreach($vals as $v)if((int)$v['bytes']>4096)$oversize[]=$k;
+                $raw[$k]=count($vals)===1&&(int)$vals[0]['bytes']<=4096?(string)$vals[0]['value']:null;
+            }
+            if($duplicates)$flags[]='duplicate_saved_meta';if($oversize)$flags[]='oversize_saved_meta';
+            $fingerprint=null;
+            if(!$duplicates&&!$oversize){$encoded=wp_json_encode($raw);if(is_string($encoded))$fingerprint=hash('sha256',$encoded);}
+            $ix=$index[$id]??[];$cached=count($ix)===1?$ix[0]:null;
+            if($state==='read'&&!$ix)$flags[]='indexable_missing';
+            if(count($ix)>1)$flags[]='indexable_multiple';
+            if($cached&&($cached['object_sub_type']!==$kind||$cached['post_status']!=='publish'))$flags[]='indexable_state_mismatch';
+            if($cached)foreach(['title','description','canonical','permalink'] as $k)if(is_string($cached[$k])&&strlen($cached[$k])>4096){$cached[$k]=null;$flags[]='oversize_indexable_'.$k;}
+            $post=get_post($id);
+            if(!self::public_post($post)||$post->post_type!==$kind||$post->post_modified_gmt!==$p['post_modified_gmt']||$post->post_name!==$p['post_name']){$result['rows'][]=['id'=>$id,'flags'=>['record_changed_during_read'],'public_http_verified'=>false];continue;}
+            $permalink=get_permalink($post);$pk=self::seo_url_key($permalink);
+            if($pk===null)$flags[]='permalink_not_comparable';
+            foreach(['saved'=>$raw['_yoast_wpseo_canonical'],'indexable'=>$cached['canonical']??null] as $origin=>$value){
+                if(is_string($value)&&$value!==''){$ck=self::seo_url_key($value);if($ck===null||$pk===null)$flags[]=$origin.'_canonical_not_comparable';elseif($ck!==$pk)$flags[]=$origin.'_canonical_differs';}
+            }
+            if(!empty($cached['permalink'])&&self::seo_url_key($cached['permalink'])!==$pk)$flags[]='indexable_permalink_differs';
+            $title=$raw['_yoast_wpseo_title'];$desc=$raw['_yoast_wpseo_metadesc'];
+            $title_origin='saved';if($title===null||trim($title)===''){$title=$cached['title']??null;$title_origin='indexable';}
+            $desc_origin='saved';if($desc===null||trim($desc)===''){$desc=$cached['description']??null;$desc_origin='indexable';}
+            if($title===null||trim($title)===''){$flags[]='title_unavailable';$title_origin='none';}
+            elseif(strpos($title,'%%')!==false)$flags[]='title_template_unresolved';
+            elseif(preg_match('/^[^|]+\|\s*(?:Bibliografia(?: biblica)?|Fonti(?: bibliografiche)?|Nomi biblici|Usi medicinali(?: storici)?|Piante nella Bibbia)\s*$/iu',$title))$flags[]='generic_title_candidate';
+            if($desc===null||trim($desc)===''){$flags[]='description_unavailable';$desc_origin='none';}
+            elseif(strpos($desc,'%%')!==false)$flags[]='description_template_unresolved';
+            elseif(preg_match('/(?:…|\.\.\.)\s*$/u',$desc))$flags[]='description_truncation_candidate';
+            if($raw['_yoast_wpseo_meta-robots-noindex']==='1'||(string)($cached['is_robots_noindex']??'')==='1')$flags[]='noindex_candidate';
+            $key=self::seo_title_key($title);if($key!==null)$seen[$key][]=$id;
+            $result['rows'][]=['id'=>$id,'post_title'=>self::clip($p['post_title'],4096),'post_modified_gmt'=>$p['post_modified_gmt'],'permalink'=>$permalink,'saved'=>$raw,'saved_sha256'=>$fingerprint,'fingerprint_scope'=>'raw allowlisted postmeta incl null; not atlas-seo-update fingerprint','duplicate_meta_counts'=>$duplicates,'indexable'=>$cached,'title_candidate'=>$title,'title_origin'=>$title_origin,'description_candidate'=>$desc,'description_origin'=>$desc_origin,'title_key'=>$key,'flags'=>array_values(array_unique($flags)),'public_http_verified'=>false];
+        }
+        $result['duplicate_title_groups_page']=array_values(array_filter($seen,function($v){return count($v)>1;}));
+        $result['page_sha256']=hash('sha256',wp_json_encode($result['rows']));
+        return $result;
+    }
+
+    static function register(){if(!function_exists('wp_register_ability'))return;$url=['type'=>'string','maxLength'=>2048];$window=['offset'=>['type'=>'integer','minimum'=>0,'maximum'=>100000],'limit'=>['type'=>'integer','minimum'=>1,'maximum'=>100]];$defs=['seo-inventory'=>['seo_inventory',['kind'=>['type'=>'string','enum'=>self::SEO_TYPES],'after_id'=>['type'=>'integer','minimum'=>0],'upper_id'=>['type'=>'integer','minimum'=>0],'limit'=>['type'=>'integer','minimum'=>1,'maximum'=>200]],['kind']],'health'=>['health',[],[]],'theme-inventory'=>['theme_inventory',[],[]],'theme-read'=>['theme_read',['path'=>['type'=>'string','enum'=>self::PATHS]],['path']],'navigation'=>['navigation',[],[]],'hub-audit'=>['hub_audit',[],[]],'http-audit'=>['http_audit',array_merge(['url'=>$url,'anchor'=>['type'=>'string','maxLength'=>256]],$window),['url']],'sitemap-audit'=>['sitemap_audit',array_merge(['url'=>$url],$window),[]]];
         foreach($defs as $name=>$d)wp_register_ability('pdbdiag/'.$name,['label'=>'PDB Diagnostics '.$name,'description'=>'Diagnostica amministrativa in sola lettura; nessuna modifica WordPress.','category'=>'site','input_schema'=>['type'=>'object','properties'=>$d[1],'required'=>$d[2],'additionalProperties'=>false],'output_schema'=>['type'=>'object','additionalProperties'=>true],'permission_callback'=>[self::class,'permission'],'execute_callback'=>[self::class,$d[0]],'meta'=>['public'=>true,'show_in_rest'=>false,'mcp'=>['public'=>true],'annotations'=>['readonly'=>true,'destructive'=>false,'idempotent'=>true]]]);
     }
 }
