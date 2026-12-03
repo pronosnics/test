@@ -41,7 +41,7 @@ final class PDB_B02_Interface {
     }
     static function e($v){return htmlspecialchars((string)$v,ENT_QUOTES|ENT_SUBSTITUTE,'UTF-8');}
     static function path($p){return PDB_B02_Presentation::path($p);}
-    static function url($path,$state,$page){unset($state['page']);$state=array_filter($state,static function($v){return is_string($v)&&$v!=='';});$state['page']=(string)$page;return $path.'?'.http_build_query(['pdb_search'=>$state],'','&',PHP_QUERY_RFC3986);}
+    static function url($path,$state,$page,$route=[]){unset($state['page']);$state=array_filter($state,static function($v){return is_string($v)&&$v!=='';});$state['page']=(string)$page;return $path.'?'.http_build_query($route+['pdb_search'=>$state],'','&',PHP_QUERY_RFC3986);}
     static function select($key,$label,$values,$state){
         $h='<label class="pdb-b02-field"><span>'.self::e($label).'</span><select name="pdb_search['.self::e($key).']">';
         foreach($values as $v=>$name)$h.='<option value="'.self::e($v).'"'.(($state[$key]??'')===(string)$v?' selected':'').'>'.self::e($name).'</option>';
@@ -50,11 +50,13 @@ final class PDB_B02_Interface {
     static function field($key,$label,$state){
         return '<label class="pdb-b02-field"><span>'.self::e($label).'</span><input name="pdb_search['.self::e($key).']" maxlength="160" value="'.self::e(is_string($state[$key]??null)?$state[$key]:'').'"></label>';
     }
-    static function render($path,$state,$result,$resolve,$families=[],$evidence=[]){
+    static function render($path,$state,$result,$resolve,$families=[],$evidence=[],$route=[]){
         if(!self::path($path)||!is_array($state)||!is_callable($resolve))return '';
         $req=self::parse($state);$safe=$req===null?[]:$state;
+        $hidden='';foreach($route as $k=>$v)$hidden.='<input type="hidden" name="'.self::e($k).'" value="'.self::e($v).'">';
+        $reset=$path.($route?'?'.http_build_query($route,'','&',PHP_QUERY_RFC3986):'');
         $h='<section class="pdb-b02" aria-label="Consultazione dell’Atlante"><header class="pdb-b02-hero"><p class="pdb-b02-kicker">Erbario biblico · Atlante</p><h2>Esplora le piante della Bibbia</h2><p>Cerca specie, passi, nomi biblici, usi medicinali e fonti documentarie.</p></header>';
-        $h.='<form class="pdb-b02-form" method="get" action="'.self::e($path).'">'.self::field('q','Cerca nell’Atlante',$safe);
+        $h.='<form class="pdb-b02-form" method="get" action="'.self::e($path).'">'.$hidden.self::field('q','Cerca nell’Atlante',$safe);
         $h.='<div class="pdb-b02-grid">'.self::select('type','Tipo di scheda',self::TYPES,$safe+['type'=>'all']).self::select('mode','Percorso di ricerca',self::MODES,$safe+['mode'=>'direct']).'</div>';
         $h.='<details'.(count(array_intersect_key(array_filter($safe,static function($v){return $v!=='';}),self::LABELS+['status'=>'']))>0?' open':'').'><summary>Filtri avanzati</summary><p>Per i filtri di una scheda scegli il tipo corrispondente; nei percorsi collegati il testo cerca nel passo, nome o fonte scelti. Lascia vuoti i filtri non pertinenti. Cambiando percorso o tipo, i filtri non applicabili vengono esclusi (con JavaScript attivo).</p><div class="pdb-b02-grid">';
         $h.=self::select('status','Stato della singola identificazione',[''=>'Qualsiasi']+self::STATUS,$safe);
@@ -63,7 +65,7 @@ final class PDB_B02_Interface {
             elseif($k==='family_id'&&is_array($families)&&$families&&(($safe[$k]??'')===''||isset($families[$safe[$k]])))$h.=self::select($k,'Famiglia botanica',[''=>'Qualsiasi']+$families,$safe);
             else $h.=self::field($k,$label,$safe);
         }
-        $h.='</div><p>Le menzioni storiche non attestano efficacia clinica; le etichette bibliche non ridefiniscono il canone.</p></details><div class="pdb-b02-actions"><button type="submit">Cerca</button><a href="'.self::e($path).'">Azzera filtri</a></div></form>';
+        $h.='</div><p>Le menzioni storiche non attestano efficacia clinica; le etichette bibliche non ridefiniscono il canone.</p></details><div class="pdb-b02-actions"><button type="submit">Cerca</button><a href="'.self::e($reset).'">Azzera filtri</a></div></form>';
         if($req===null||!is_array($result)||isset($result['error']))return $h.'<p role="alert">Ricerca non disponibile o filtri incompatibili. Controlla i filtri e riprova.</p></section>';
         foreach(['total','page','pages'] as $k)if(!isset($result[$k])||!is_int($result[$k])||$result[$k]<0)return $h.'<p role="alert">Risposta non disponibile.</p></section>';
         if(!isset($result['items'])||!is_array($result['items'])||count($result['items'])>12||$result['page']!==$req['page'])return $h.'<p role="alert">Risposta non disponibile.</p></section>';
@@ -111,16 +113,16 @@ final class PDB_B02_Interface {
         if(!$cards)$h.='<p>'.($result['total']?'Nessun risultato in questa pagina. Torna alla prima pagina.':'Nessuna corrispondenza. Prova a ridurre i filtri o cambiare il testo.').'</p>';
         else $h.='<div class="pdb-b02-cards">'.implode('',$cards).'</div>';
         if($result['pages']>1||$result['page']>1){$h.='<nav class="pdb-b02-pages" aria-label="Pagine dei risultati">';
-            if($result['page']>1)$h.='<a href="'.self::e(self::url($path,$safe,1)).'">Prima</a><a href="'.self::e(self::url($path,$safe,$result['page']-1)).'">Precedente</a>';
+            if($result['page']>1)$h.='<a href="'.self::e(self::url($path,$safe,1,$route)).'">Prima</a><a href="'.self::e(self::url($path,$safe,$result['page']-1,$route)).'">Precedente</a>';
             $h.='<span>Pagina '.self::e($result['page']).' di '.self::e($result['pages']).'</span>';
-            if($result['page']<$result['pages'])$h.='<a href="'.self::e(self::url($path,$safe,$result['page']+1)).'">Successiva</a>';
+            if($result['page']<$result['pages'])$h.='<a href="'.self::e(self::url($path,$safe,$result['page']+1,$route)).'">Successiva</a>';
             $h.='</nav>';
         }
         return $h.'</section>';
     }
     // Integration seam only. Caller must supply a trusted local page path, unslashed
     // namespaced GET state, and an approved invocation context; never auto-run.
-    static function wordpress($db,$path,$state){
+    static function wordpress($db,$path,$state,$route=[]){
         $req=self::parse($state);$result=$req===null?['error'=>'invalid']:PDB_B02_Faceted_Provider::run($db,$req);
         $families=[];$terms=get_terms(['taxonomy'=>'pdb_family','hide_empty'=>true,'number'=>500]);
         if(is_array($terms))foreach($terms as $term)if(isset($term->term_id,$term->name)&&is_string($term->name))$families[(int)$term->term_id]=$term->name;
@@ -141,6 +143,6 @@ final class PDB_B02_Interface {
         }
         return self::render($path,$state,$result,static function($id,$type)use($resolved){
             return $resolved[$id]??null;
-        },$families,$evidence);
+        },$families,$evidence,$route);
     }
 }
