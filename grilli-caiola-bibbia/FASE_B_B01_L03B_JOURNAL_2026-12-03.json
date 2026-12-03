@@ -2,7 +2,7 @@
   "phase": "B01-L03b",
   "date": "2026-12-03",
   "authorization": "User proceeded after candidate 0.1.1 and package report; authorized controlled preflight and installation subject to prerequisites; no other phase or WPVibe.",
-  "status": "manual_install_attempt_failed_verified_inner_zip_supplied",
+  "status": "installed_and_active_confirmed_partial_live_validation_http_transport_blocked",
   "package": {
     "version": "0.1.1",
     "source_blob": "230d2cc1cfeee8eab88f4d9207368e8117f6f915",
@@ -110,5 +110,103 @@
     "activation_not_confirmed": true,
     "wordpress_writes_by_assistant": 0,
     "next": "Retry manual installation of verified inner ZIP only; do not activate until prior prerequisites satisfied. If same error persists, inspect actual uploaded archive and installer error; do not bypass."
+  },
+  "live_validation_2026_12_03": {
+    "user_report": "Plugin installato correttamente",
+    "activation": "Confirmed active by discovery, health and active plugin list; activation not performed by assistant; exact user activation action/time unknown",
+    "version": "0.1.1",
+    "discovery": {
+      "before": 159,
+      "after": 166,
+      "new": 7,
+      "all_readonly": true,
+      "all_nondestructive": true,
+      "all_direct_rest_disabled": true
+    },
+    "environment": {
+      "theme": "pdb-erbario-biblico-1-1-2",
+      "theme_version": "1.1.2",
+      "dom": true,
+      "dns_functions": true,
+      "adapter": "0.7.2",
+      "enable_abilities_for_mcp": "2.17.1",
+      "core": "0.2.15",
+      "hub": "0.2.0"
+    },
+    "backup": {
+      "age_seconds": 11084,
+      "metadata_valid": true,
+      "physical_files_verified": false,
+      "restore_tested": false
+    },
+    "tests": {
+      "health": "PASS",
+      "theme_inventory": {
+        "status": "PASS",
+        "files": 28,
+        "bytes": 86201,
+        "tree_sha256": "3347ce0694af48606fc401d0beee7a2588cb098ab2b96042a20a4ebca1f0040f",
+        "note": "Inventory lists all 28 theme files, not only ten paths allowed for file reading. Hash inventory vs actual content access distinguished."
+      },
+      "theme_read": {
+        "status": "PASS",
+        "path": "style.css",
+        "sha256": "d5f681e4aad08772cda57e268f3afd512755dda0672ddd6d109a7fcbcaed99c4",
+        "matches_inventory": true
+      },
+      "navigation": {
+        "status": "PASS metadata only",
+        "menu_items": 7,
+        "pages": 11,
+        "http_verified": false
+      },
+      "hub_audit": {
+        "status": "PASS metadata only",
+        "hubs": 8,
+        "members": 189,
+        "resolved": 189,
+        "slug_match": 8,
+        "shortcodes": 3,
+        "manifest_sha256": "40c85b2fc940eea365b77deaae8f7b952816db310719a2a50c974c45ea0f5e3d",
+        "hash_scope": "runtime decoded JSON"
+      },
+      "http_audit": {
+        "status": "BLOCKED transport",
+        "verified": false,
+        "transport_code": "http_request_failed",
+        "transport_kind": "proxy_connect",
+        "chain": [],
+        "html_parsed": false,
+        "browser_verified": false
+      },
+      "sitemap_audit": {
+        "status": "BLOCKED transport",
+        "verified": false,
+        "transport_code": "http_request_failed",
+        "transport_kind": "proxy_connect",
+        "chain": [],
+        "xml_parsed": false,
+        "sitemap_structure_valid": false,
+        "sitemap_error": "http_or_final_url_invalid"
+      }
+    },
+    "postchecks": {
+      "health_exact_G02": true,
+      "schema_exact_G02": true,
+      "published_counts_exact_G02": true,
+      "total_published": 3756,
+      "source775": 466,
+      "pending": null,
+      "full_census_not_repeated": true
+    },
+    "remaining": "Physical backup/restore confirmation, authenticated nonadmin and anonymous production denial not tested; HTTP proxy transport unresolved; no origin response status or parser conclusion. No broadening allowed paths, proxy changes or further live HTTP retries. Keep module active only pending user decision; no rollback initiated by assistant.",
+    "constraints": {
+      "wordpress_writes_by_assistant": 0,
+      "theme_writes": 0,
+      "core_changes": 0,
+      "wpvibe_calls": 0,
+      "images": 0,
+      "other_phases_started": false
+    }
   }
 }
