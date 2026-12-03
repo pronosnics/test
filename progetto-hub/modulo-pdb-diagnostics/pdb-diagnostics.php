@@ -1,0 +1,133 @@
+<?php
+/**
+ * Plugin Name: PDB Diagnostics
+ * Description: Diagnostica proprietaria in sola lettura per Piante della Bibbia.
+ * Version: 0.1.0
+ * Requires PHP: 7.4
+ */
+if (!defined('ABSPATH')) exit;
+final class PDB_Diagnostics {
+    const VERSION='0.1.0';
+    const HOST='piantedellabibbia.altervista.org';
+    const THEME='pdb-erbario-biblico-1-1-2';
+    const PATHS=['front-page.php','header.php','footer.php','page-templates/hub.php','page-percorsi-tematici.php','assets/home-atlas.css','assets/hub-editorial.css','assets/editorial-shell.css','assets/hub-tables.js','style.css'];
+    const HUBS=[778,8770,8771,8772,8773,8774,8775,8776,8767,131,2035];
+    const MAX_BODY=1048576;
+    static function error($code){return new WP_Error('pdbdiag_'.$code,$code);}
+    static function permission($a=null){return is_user_logged_in() && current_user_can('manage_options') && (!is_multisite() || is_super_admin());}
+    static function guard(){return self::permission()?null:self::error('forbidden');}
+    static function health($a=[]){if($e=self::guard())return $e;return ['version'=>self::VERSION,'theme'=>get_stylesheet(),'template'=>get_template(),'dom'=>class_exists('DOMDocument'),'dns'=>function_exists('dns_get_record'),'read_only_abilities'=>7,'http_origin_verified'=>false];}
+    static function root(){
+        if(get_stylesheet()!==self::THEME || get_template()!==self::THEME)return self::error('theme_not_allowed');
+        $raw=get_stylesheet_directory();$root=realpath($raw);$parent=realpath(get_theme_root(self::THEME));
+        if(!$root||!$parent||is_link($raw)||$root!==$parent.DIRECTORY_SEPARATOR.self::THEME||!is_dir($root))return self::error('theme_root_invalid');
+        return $root;
+    }
+    static function tree($root){
+        $files=[];$total=0;
+        try{$it=new RecursiveIteratorIterator(new RecursiveDirectoryIterator($root,FilesystemIterator::SKIP_DOTS),RecursiveIteratorIterator::SELF_FIRST);
+            foreach($it as $f){if($f->isLink())return self::error('symlink');if($f->isDir())continue;if(!$f->isFile())return self::error('not_regular');
+                $path=$f->getPathname();$real=realpath($path);if(!$real||strpos($real,$root.DIRECTORY_SEPARATOR)!==0)return self::error('outside_root');
+                $size=$f->getSize();$total+=$size;if(count($files)>=800||$total>67108864)return self::error('tree_limit');
+                $hash=hash_file('sha256',$path);if(!$hash)return self::error('hash_failed');$files[substr($path,strlen($root)+1)]=['bytes'=>$size,'sha256'=>$hash];
+            }
+        }catch(Throwable $e){return self::error('tree_failed');}
+        ksort($files,SORT_STRING);return ['files'=>$files,'bytes'=>$total,'tree_sha256'=>hash('sha256',wp_json_encode($files))];
+    }
+    static function theme_inventory($a=[]){if($e=self::guard())return $e;$root=self::root();if(is_wp_error($root))return $root;$t=self::tree($root);if(is_wp_error($t))return $t;return array_merge(['theme'=>self::THEME,'version'=>wp_get_theme()->get('Version'),'allowed_paths'=>self::PATHS],$t);}
+    static function theme_read($a=[]){
+        if($e=self::guard())return $e;$p=$a['path']??null;if(!is_string($p)||!in_array($p,self::PATHS,true))return self::error('path_not_allowed');
+        $root=self::root();if(is_wp_error($root))return $root;$t=self::tree($root);if(is_wp_error($t))return $t;
+        if(!isset($t['files'][$p]))return ['path'=>$p,'exists'=>false];if($t['files'][$p]['bytes']>65536)return self::error('file_limit');
+        $full=$root.'/'.$p;$real=realpath($full);if($real!==$full||is_link($full))return self::error('path_changed');
+        $data=file_get_contents($full,false,null,0,65537);if(!is_string($data)||strlen($data)>65536||!hash_equals($t['files'][$p]['sha256'],hash('sha256',$data)))return self::error('file_changed');
+        return ['path'=>$p,'exists'=>true,'sha256'=>hash('sha256',$data),'base64'=>base64_encode($data)];
+    }
+    static function public_post($p){return $p && $p->post_status==='publish' && $p->post_password==='';}
+    static function page_data($id){$p=get_post($id);if(!self::public_post($p)||$p->post_type!=='page')return ['id'=>$id,'public_candidate'=>false];return ['id'=>$id,'public_candidate'=>true,'slug'=>$p->post_name,'url'=>get_permalink($id),'canonical_saved'=>(string)get_post_meta($id,'_yoast_wpseo_canonical',true)];}
+    static function navigation($a=[]){
+        if($e=self::guard())return $e;$menus=[];$count=0;
+        foreach(get_nav_menu_locations() as $location=>$id){if(!$id)continue;$items=[];foreach((array)wp_get_nav_menu_items($id) as $item){if(++$count>300)return self::error('menu_limit');
+            $target=$item->type==='post_type'?get_post((int)$item->object_id):null;$visible=$item->type!=='post_type'||self::public_post($target);
+            $items[]=['id'=>(int)$item->ID,'parent'=>(int)$item->menu_item_parent,'position'=>(int)$item->menu_order,'type'=>$item->type,'object_id'=>(int)$item->object_id,'title'=>$visible?$item->title:null,'url'=>$visible?$item->url:null,'object_url'=>$target&&$visible?get_permalink($target):null,'public_candidate'=>$visible];
+        }$menus[]=['location'=>$location,'menu_id'=>(int)$id,'items'=>$items];}
+        return ['home'=>home_url('/'),'show_on_front'=>get_option('show_on_front'),'page_on_front'=>(int)get_option('page_on_front'),'permalink_structure'=>get_option('permalink_structure'),'menus'=>$menus,'pages'=>array_map([self::class,'page_data'],self::HUBS),'http_verified'=>false];
+    }
+    static function hub_audit($a=[]){
+        if($e=self::guard())return $e;$rows=[];$manifest=function_exists('pdbhub_manifest')?pdbhub_manifest():[];$hubs=$manifest['hubs']??[];if(!is_array($hubs)||count($hubs)>32)return self::error('manifest_limit');
+        foreach($hubs as $h){$id=(int)($h['id']??0);if(!in_array($id,self::HUBS,true))continue;$p=self::page_data($id);$members=$h['members']??[];if(!is_array($members)||count($members)>200)return self::error('member_limit');$ok=0;
+            foreach($members as $m){if(function_exists('pdbhub_resolve_member')&&pdbhub_resolve_member($m))$ok++;}
+            $rows[]=['id'=>$id,'slug_match'=>($p['slug']??null)===($h['slug']??null),'public_candidate'=>$p['public_candidate'],'url'=>$p['url']??null,'members'=>count($members),'resolved_members'=>$ok];
+        }
+        return ['shortcodes'=>['pdb_hub_index'=>shortcode_exists('pdb_hub_index'),'pdb_hub_related'=>shortcode_exists('pdb_hub_related'),'pdb_atlante'=>shortcode_exists('pdb_atlante')],'manifest_sha256'=>hash('sha256',wp_json_encode($manifest)),'manifest_hash_scope'=>'runtime decoded JSON, not file bytes','template_candidate'=>(bool)locate_template('page-templates/hub.php',false,false),'hubs'=>$rows,'http_verified'=>false];
+    }
+    static function url($url){
+        if(!is_string($url)||strlen($url)>2048||preg_match('/[\\x00-\\x20\\x7f\\\\]/',$url))return false;
+        $u=parse_url($url);if(!$u||($u['scheme']??'')!=='https'||($u['host']??'')!==self::HOST||isset($u['port'])||isset($u['user'])||isset($u['pass'])||isset($u['fragment']))return false;
+        $path=$u['path']??'/';if(preg_match('/%(?![0-9a-f]{2})|%(?:2f|5c|25|00)/i',$path))return false;$decoded=rawurldecode($path);
+        if(preg_match('/[\\x00-\\x20\\x7f\\\\?#]/',$decoded)||preg_match('~(?:^|/)\\.{1,2}(?:/|$)~',$decoded))return false;
+        if(!preg_match('~^/(?:[\\p{L}\\p{M}\\p{N}_-]+(?:/[\\p{L}\\p{M}\\p{N}_-]+)*/?|[a-z0-9_-]*sitemap[a-z0-9_-]*\\.xml|sitemap_index\\.xml)?$~u',$decoded))return false;
+        if(preg_match('~^/(?:wp-(?:admin|json|content|includes|login|cron|signup|activate)|xmlrpc|admin|feed|author)(?:/|$)~i',$decoded))return false;
+        $segments=explode('/',trim($decoded,'/'));$first=$segments[0];$page_slugs=['atlante','percorsi-tematici','identificazioni-botaniche-controverse-bibbia','sette-piante-terra-promessa-bibbia','quattro-specie-sukkot-piante-festa-capanne','cereali-legumi-bibbia','spezie-aromi-resine-bibbia','alberi-da-frutto-bibbia','nomi-lingue-antiche-piante-bibbia','medicina-storica-piante-bibbia','fonti-e-metodologia-dellatlante-delle-piante-della-bibbia'];
+        if($first!==''&&!preg_match('/^[a-z0-9_-]*sitemap[a-z0-9_-]*\\.xml$/D',$first)&&!in_array($first,['piante','citazioni','nomi-biblici','usi-medicinali','fonti-bibliografiche','famiglia','famiglie'],true)&&!(count($segments)===1&&in_array($first,$page_slugs,true)))return false;
+        if(count($segments)>3)return false;
+        if(isset($u['query'])){if(strlen($u['query'])>512)return false;$seen=[];foreach(explode('&',$u['query']) as $kv){$parts=explode('=',$kv,2);if(count($parts)!==2)return false;[$k,$v]=$parts;if(isset($seen[$k])||!in_array($k,['atlas_area','atlas_q','atlas_page','paged','page_id','p'],true))return false;$seen[$k]=true;
+                $v=urldecode($v);if($k==='atlas_area'){if(!in_array($v,['all','pdb_plant','pdb_quote','pdb_term','pdb_medicine','pdb_source'],true))return false;}
+                elseif($k==='atlas_q'){if(!preg_match('/^[\\p{L}\\p{M}\\p{N} .,:;_\\-]+$/u',$v)||strlen($v)>160)return false;}
+                elseif(!preg_match('/^[1-9][0-9]{0,8}$/D',$v))return false;
+            }}
+        return $url;
+    }
+    static function redirect($base,$location){
+        if(!is_string($location)||$location===''||strlen($location)>2048)return false;
+        if(strpos($location,'https://')===0)return self::url($location);
+        if(strpos($location,'//')===0)return false;
+        if($location[0]==='/')return self::url('https://'.self::HOST.$location);
+        if($location[0]==='?')return self::url('https://'.self::HOST.(parse_url($base,PHP_URL_PATH)?:'/').$location);
+        if(preg_match('~^[a-zA-Z][a-zA-Z0-9+.-]*:~',$location))return false;
+        $p=parse_url($base,PHP_URL_PATH)?:'/';return self::url('https://'.self::HOST.substr($p,0,strrpos($p,'/')+1).$location);
+    }
+    static function public_ip($ip){
+        if(!filter_var($ip,FILTER_VALIDATE_IP,FILTER_FLAG_NO_PRIV_RANGE|FILTER_FLAG_NO_RES_RANGE))return false;
+        if(defined('FILTER_FLAG_GLOBAL_RANGE')&&!filter_var($ip,FILTER_VALIDATE_IP,constant('FILTER_FLAG_GLOBAL_RANGE')))return false;
+        $b=inet_pton($ip);if(strlen($b)===16){$h=bin2hex($b);return (ord($b[0])&224)===32&&!preg_match('/^(?:20010|2002|20010db8|3fff)/',$h);}
+        $x=array_values(unpack('C*',$b));return !($x[0]===0||$x[0]>=224||($x[0]===100&&$x[1]>=64&&$x[1]<=127)||($x[0]===192&&in_array($x[1],[0,88],true))||($x[0]===198&&in_array($x[1],[18,19,51],true))||($x[0]===203&&$x[1]===0&&$x[2]===113));
+    }
+    static function dns_ok(){if(!function_exists('dns_get_record'))return false;$rows=@dns_get_record(self::HOST,DNS_A|DNS_AAAA);if(!is_array($rows))return false;$n=0;foreach($rows as $r){$ip=$r['ip']??$r['ipv6']??null;if($ip!==null){$n++;if(!self::public_ip($ip))return false;}}return $n>0;}
+    static function fetch($url,$transport=null){
+        $chain=[];$seen=[];$url=self::url($url);if(!$url)return ['verified'=>false,'error'=>'url_not_allowed','chain'=>[]];
+        for($i=0;$i<=5;$i++){
+            if(isset($seen[$url]))return ['verified'=>false,'error'=>'redirect_loop','chain'=>$chain];$seen[$url]=true;
+            if($transport===null&&(!self::dns_ok()||!wp_http_validate_url($url)))return ['verified'=>false,'error'=>'dns_or_wp_validation','chain'=>$chain];
+            $args=['timeout'=>4,'redirection'=>0,'sslverify'=>true,'reject_unsafe_urls'=>true,'limit_response_size'=>self::MAX_BODY+1,'cookies'=>[],'headers'=>['Accept'=>'text/html, application/xml, text/xml;q=0.9'],'user-agent'=>'PDB-Diagnostics/0.1.0'];
+            $r=$transport===null?wp_safe_remote_get($url,$args):$transport($url,$args);
+            if(is_wp_error($r))return ['verified'=>false,'error'=>'transport','transport_code'=>$r->get_error_code(),'transport_message'=>substr(wp_strip_all_tags($r->get_error_message()),0,250),'chain'=>$chain];
+            $code=(int)wp_remote_retrieve_response_code($r);$loc=wp_remote_retrieve_header($r,'location');$chain[]=['url'=>$url,'status'=>$code,'location'=>is_string($loc)?(self::redirect($url,$loc)?substr($loc,0,2048):'[destinazione non consentita]'):null];
+            if(in_array($code,[301,302,303,307,308],true)){if($i===5)return ['verified'=>false,'error'=>'redirect_limit','chain'=>$chain];$next=self::redirect($url,$loc);if(!$next)return ['verified'=>false,'error'=>'redirect_rejected','chain'=>$chain];$url=$next;continue;}
+            $body=wp_remote_retrieve_body($r);$truncated=strlen($body)>self::MAX_BODY;return ['verified'=>$code>=100&&$code<=599,'final_url'=>$url,'status'=>$code,'chain'=>$chain,'truncated'=>$truncated,'content_type'=>(string)wp_remote_retrieve_header($r,'content-type'),'body'=>$truncated?'':$body];
+        }return ['verified'=>false,'error'=>'redirect_limit','chain'=>$chain];
+    }
+    static function document($body,$xml){
+        if(!class_exists('DOMDocument')||$body===''||strpos($body,"\0")!==false||!preg_match('//u',$body)||($xml&&preg_match('/<!\\s*(?:DOCTYPE|ENTITY)/i',$body)))return false;
+        if($xml&&preg_match('/<\\?xml[^>]*encoding\\s*=\\s*["\']([^"\']+)["\']/i',$body,$m)&&strtolower($m[1])!=='utf-8')return false;
+        $prev=libxml_use_internal_errors(true);try{$dom=new DOMDocument();$ok=$xml?$dom->loadXML($body,LIBXML_NONET):$dom->loadHTML($body,LIBXML_NONET);return $ok?$dom:false;}catch(Throwable $e){return false;}finally{libxml_clear_errors();libxml_use_internal_errors($prev);}
+    }
+    static function html($body){$dom=self::document($body,false);if(!$dom)return ['parsed'=>false];$xp=new DOMXPath($dom);$links=[];$n=0;
+        foreach($xp->query('//a[@href]') as $a){$n++;if(count($links)<250)$links[]=['href'=>substr($a->getAttribute('href'),0,2048),'text'=>substr(trim($a->textContent),0,200)];}
+        $canon=[];foreach($xp->query('//head/link[@rel]') as $el){if(in_array('canonical',preg_split('/\\s+/',strtolower($el->getAttribute('rel'))),true))$canon[]=substr($el->getAttribute('href'),0,2048);}
+        $robots=[];foreach($xp->query('//head/meta[@name]') as $el){if(in_array(strtolower($el->getAttribute('name')),['robots','googlebot'],true))$robots[]=substr($el->getAttribute('content'),0,500);}
+        $title=trim($dom->getElementsByTagName('title')->item(0)->textContent??'');$h1=[];foreach($dom->getElementsByTagName('h1') as $el){if(count($h1)<10)$h1[]=substr(trim($el->textContent),0,300);}
+        return ['parsed'=>true,'canonical'=>$canon,'robots'=>$robots,'title'=>substr($title,0,300),'h1_count'=>$dom->getElementsByTagName('h1')->length,'h1'=>$h1,'soft_404_candidate'=>(bool)preg_match('/(?:404|pagina non trovata|page not found)/iu',$title.' '.implode(' ',$h1)),'links_total'=>$n,'links_truncated'=>$n>count($links),'links'=>$links];
+    }
+    static function http_audit($a=[]){if($e=self::guard())return $e;$r=self::fetch($a['url']??null);$body=$r['body']??'';unset($r['body']);$r['html']=stripos($r['content_type']??'','text/html')!==false?self::html($body):['parsed'=>false];$r['browser_verified']=false;return $r;}
+    static function sitemap_audit($a=[]){
+        if($e=self::guard())return $e;$url=$a['url']??('https://'.self::HOST.'/sitemap_index.xml');if(!self::url($url)||!preg_match('~^/[a-z0-9_-]*sitemap[a-z0-9_-]*\\.xml$~i',parse_url($url,PHP_URL_PATH)??'')||parse_url($url,PHP_URL_QUERY)!==null)return self::error('sitemap_url_not_allowed');
+        $r=self::fetch($url);$body=$r['body']??'';unset($r['body']);$dom=self::document($body,true);$r['xml_parsed']=false;if(!$dom||($r['status']??0)!==200)return $r;
+        $type=$dom->documentElement->localName;if(!in_array($type,['sitemapindex','urlset'],true))return $r;$xp=new DOMXPath($dom);$nodes=$xp->query('/*[local-name()="'.$type.'"]/*[local-name()="'.($type==='sitemapindex'?'sitemap':'url').'"]/*[local-name()="loc"]');$rows=[];foreach($nodes as $node){if(count($rows)>=500)break;$loc=trim($node->textContent);$rows[]=['loc'=>substr($loc,0,2048),'allowed'=>self::url($loc)!==false];}
+        return array_merge($r,['xml_parsed'=>true,'type'=>$type,'total'=>$nodes->length,'truncated_entries'=>$nodes->length>count($rows),'entries'=>$rows]);
+    }
+    static function register(){if(!function_exists('wp_register_ability'))return;$url=['type'=>'string','maxLength'=>2048];$defs=['health'=>['health',[],[]],'theme-inventory'=>['theme_inventory',[],[]],'theme-read'=>['theme_read',['path'=>['type'=>'string','enum'=>self::PATHS]],['path']],'navigation'=>['navigation',[],[]],'hub-audit'=>['hub_audit',[],[]],'http-audit'=>['http_audit',['url'=>$url],['url']],'sitemap-audit'=>['sitemap_audit',['url'=>$url],[]]];
+        foreach($defs as $name=>$d)wp_register_ability('pdbdiag/'.$name,['label'=>'PDB Diagnostics '.$name,'description'=>'Diagnostica amministrativa in sola lettura; nessuna modifica WordPress.','category'=>'site','input_schema'=>['type'=>'object','properties'=>$d[1]?:new stdClass(),'required'=>$d[2],'additionalProperties'=>false],'output_schema'=>['type'=>'object','additionalProperties'=>true],'permission_callback'=>[self::class,'permission'],'execute_callback'=>[self::class,$d[0]],'meta'=>['public'=>true,'show_in_rest'=>false,'mcp'=>['public'=>true],'annotations'=>['readonly'=>true,'destructive'=>false,'idempotent'=>true]]]);
+    }
+}
+add_action('wp_abilities_api_init',[PDB_Diagnostics::class,'register']);
