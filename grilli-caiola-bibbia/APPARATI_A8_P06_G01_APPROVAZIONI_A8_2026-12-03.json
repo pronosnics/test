@@ -1,0 +1,135 @@
+{
+  "documents": [
+    {
+      "file": "APPARATI_A8_P01_APPROVAZIONE_2026-12-02.json",
+      "blob": "e489847351a1923d46fbaff08e5b6832c903cc05",
+      "status": "approved_with_all_reserves"
+    },
+    {
+      "file": "APPARATI_A8_P02_APPROVAZIONE_2026-12-02.json",
+      "blob": "e3d41a8cb7a0e787af3fda82948fa1d2ba81e572",
+      "status": "approved_with_all_reserves"
+    },
+    {
+      "file": "APPARATI_A8_P02_VERBALE_2026-12-02.json",
+      "blob": "3538d9c58bcd81ff93326e61ebd12cc588f384eb",
+      "status": "completed_logical_inventory_with_reserves_pending_approval"
+    },
+    {
+      "file": "APPARATI_A8_P04_L01_JOURNAL_2026-12-03.json",
+      "blob": "54d76debfb405dd43f7227bcb44e77ad3b0729af",
+      "status": "documentary_triage_complete_proposal_pending_approval_and_technical_gate"
+    },
+    {
+      "file": "APPARATI_A8_P04_VERBALE_CONCLUSIVO_2026-12-03.json",
+      "blob": "ffe880f652006e98a6c29381b66cc64b93661f00",
+      "status": "approved_closed_with_reserves"
+    },
+    {
+      "file": "APPARATI_A8_P05_L01_JOURNAL_2026-12-03.json",
+      "blob": "9282f6b56df3260f48718fc2fd935ac23ccf5295",
+      "status": "approved_closed_with_reserves"
+    },
+    {
+      "file": "APPARATI_A8_P05_L02_JOURNAL_2026-12-03.json",
+      "blob": "41a5be0bfff89c1a8caa24b9b065dd5f377b3d6b",
+      "status": "approved_closed_with_reserves"
+    },
+    {
+      "file": "APPARATI_A8_P05_L04_JOURNAL_2026-12-03.json",
+      "blob": "7e5e5890721b176305177793c96bc9591a5cc9f8",
+      "status": "native_preview_verified_pending_admin_approval"
+    },
+    {
+      "file": "APPARATI_A8_P05_L04_VERBALE_CONCLUSIVO_2026-12-03.json",
+      "blob": "3ca0ce6d5413d46db767de3b53c8c5d372222199",
+      "status": "applied_verified_pending_verbal_approval"
+    },
+    {
+      "file": "APPARATI_A8_P05_L06_JOURNAL_2026-12-03.json",
+      "blob": "509c9ff3c02556dfc337f4f6718944ce6d8c39fa",
+      "status": "conclusive_reconciliation_verified_pending_approval"
+    }
+  ],
+  "approvals": [
+    {
+      "phase": "P01",
+      "record": {
+        "phase": "A8-P01",
+        "date": "2026-12-02",
+        "status": "approved_with_all_reserves",
+        "verbale_commit": "f481535dd478f30f64e690f3189393b6e2d5ae43",
+        "authorization": "P02 read-only global paginated inventory; save and reread each block; no WordPress changes, WPVibe or images; A1–A7 closed, B not started"
+      }
+    },
+    {
+      "phase": "P02",
+      "record": {
+        "phase": "A8-P02",
+        "date": "2026-12-02",
+        "status": "approved_with_all_reserves",
+        "report_commit": "1839e660897739c50db4549aeb117b0d3433b93d",
+        "authorization": "P03: concordance 398 index entries, 170 bibliographic/sitographic elements, targeted audit 463 #775 links; readonly only; P04 structural triage deferred; A1–A7 closed, B not started"
+      },
+      "report_status": "completed_logical_inventory_with_reserves_pending_approval"
+    },
+    {
+      "phase": "P03 and addendum",
+      "record": {
+        "P03": "User approved report and addendum in full, all reserves retained; P04 five lots approved; L01 only, read-only WP.",
+        "report_blob": "3dc8b16317199fa8ea24c4c4643eeefca9d06c27",
+        "addendum_blob": "f31740f290c5b0ff16e636ff2f4f721d52052aac"
+      },
+      "notes": "P04 L01 approval references P03/addendum; verify separately from historical pending status."
+    },
+    {
+      "phase": "P04",
+      "record": {
+        "date": "2026-12-03",
+        "status": "approved",
+        "L05_approved": true,
+        "plan_P05_approved": true,
+        "authorization": "P05-L01 read-only preflight only; no WordPress changes",
+        "reserves": "all including L05-LOC and #1059"
+      }
+    },
+    {
+      "phase": "P05 L01",
+      "record": {
+        "date": "2026-12-03",
+        "status": "approved",
+        "authorization": "Only L02 four approved labels after fresh backup gate; all reservations and blocks preserved"
+      }
+    },
+    {
+      "phase": "P05 L02",
+      "record": {
+        "date": "2026-12-03",
+        "status": "approved",
+        "authorization": "Only L03 fourteen approved links; fresh valid backup; exclude Capua and reconciliation; all reserves retained"
+      }
+    },
+    {
+      "phase": "P05 L03",
+      "record": {
+        "user_approved": true,
+        "relations": "7539–7552",
+        "scope": "L04 preview only"
+      }
+    },
+    {
+      "phase": "P05 L04",
+      "native_status": "applied",
+      "notes": "L04 approved in following L05 instruction, archived in L05 journal."
+    },
+    {
+      "phase": "P05 L05",
+      "notes": "L05 fully approved by user, documentary closure with technical holds; exclusive L06 read-only, no Capua."
+    },
+    {
+      "phase": "P05 L06 and P06 plan",
+      "record": "Approvo integralmente il verbale conclusivo A8-P05-L06 e la chiusura di P05 con tutte le riserve scientifiche e tecniche. Approvo il piano operativo A8-P06 articolato nei quattro gruppi G01–G04. Autorizzo esclusivamente A8-P06-G01 per la riconciliazione documentale, la verifica dei manifest, delle approvazioni, degli snapshot, del backup, dello schema e della matrice delle riserve. Mantieni il blocco delle relazioni orfane, escludi Capua e conserva BIB-R05. Non modificare WordPress. Aggiorna journal, matrice e roadmap GitHub con riletture integrali. Usa esclusivamente il nostro plugin proprietario e GitHub, nessuna chiamata WPVibe, nessuna immagine. A1–A7 chiuse, A8 e fase A non ancora formalmente chiuse, fase B non avviata."
+    }
+  ],
+  "decision": "Preserve historical files; this record is approval addendum, P05 closed with reserves and P06 G01 only authorized; G02–G04 not authorized to execute."
+}
