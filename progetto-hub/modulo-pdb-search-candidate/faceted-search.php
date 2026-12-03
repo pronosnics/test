@@ -78,7 +78,7 @@ final class PDB_B02_Faceted {
         return true;
     }
     static function search($posts,$relations,$request){
-        $r=self::validate($request);if($r===null)return ['error'=>'invalid_faceted_request'];
+        $r=self::validate($request);if($r===null||!is_array($posts)||!is_array($relations))return ['error'=>'invalid_faceted_request'];
         try{$map=PDB_B02_Relations::public_map($posts);}catch(RuntimeException $e){return ['error'=>'invalid_post_provider'];}
         $rows=[];foreach($posts as $p){$id=PDB_B02_Relations::id($p['id']);if($map[$id]['public']){$p['id']=$id;$rows[$id]=$p;}}
         $q=PDB_B02_Search::clean($r['query']);$needle=PDB_B02_Search::fold($q);$ref=PDB_B02_Search::reference($q);
@@ -89,9 +89,9 @@ final class PDB_B02_Faceted {
             return $scores[$id];
         };
         $add=function($id,$s,$edge,$matched)use(&$results,$rows){
-            if(!isset($results[$id]))$results[$id]=['id'=>$id,'type'=>$rows[$id]['type'],'title'=>PDB_B02_Search::clean($rows[$id]['title']??''),'score'=>$s['score'],'match'=>$s['match'],'evidence'=>[],'matched_endpoint_ids'=>[]];
+            if(!isset($results[$id]))$results[$id]=['id'=>$id,'type'=>$rows[$id]['type'],'title'=>PDB_B02_Search::clean($rows[$id]['title']??''),'score'=>$s['score'],'match'=>$s['match'],'evidence'=>[],'evidence_matches'=>[],'matched_endpoint_ids'=>[]];
             elseif($s['score']>$results[$id]['score']){$results[$id]['score']=$s['score'];$results[$id]['match']=$s['match'];}
-            if($edge!==null)$results[$id]['evidence'][]=$edge;
+            if($edge!==null){$results[$id]['evidence'][]=$edge;$results[$id]['evidence_matches'][]=['relation_id'=>$edge,'matched_endpoint_id'=>$matched];}
             $results[$id]['matched_endpoint_ids'][$matched]=true;
         };
         if($r['kind']===null){
@@ -124,6 +124,7 @@ final class PDB_B02_Faceted {
         $items=array_values($results);
         foreach($items as &$item){
             sort($item['evidence'],SORT_NUMERIC);
+            usort($item['evidence_matches'],static function($a,$b){return $a['relation_id']<=>$b['relation_id'];});
             $item['matched_endpoint_ids']=array_keys($item['matched_endpoint_ids']);sort($item['matched_endpoint_ids'],SORT_NUMERIC);
         }unset($item);
         usort($items,static function($a,$b){return ($b['score']<=>$a['score'])?:strcmp(PDB_B02_Search::fold($a['title']),PDB_B02_Search::fold($b['title']))?:($a['id']<=>$b['id']);});
