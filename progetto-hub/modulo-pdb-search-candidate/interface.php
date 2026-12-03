@@ -71,7 +71,7 @@ final class PDB_B02_Interface {
             $sections=['pdb_plant'=>['Piante','Specie e famiglie','✿'],'pdb_quote'=>['Bibbia','Passi delle Scritture','▤'],'pdb_term'=>['Nomi antichi','Ebraico, greco e altre lingue','א'],'pdb_medicine'=>['Medicina storica','Usi documentati, non terapie','♧'],'pdb_source'=>['Bibliografia','Fonti e studi scientifici','▥']];
             $h.='<nav class="pdb-b02-sections" aria-label="Sezioni dell’Atlante">';
             foreach($sections as $type=>$section){
-                $h.='<a class="pdb-b02-section-link" href="'.self::e(self::url($path,['type'=>$type],1,$route)).'"><span class="pdb-b02-section-icon" aria-hidden="true">'.self::e($section[2]).'</span><span><strong>'.self::e($section[0]).'</strong><small>'.self::e($section[1]).'</small>'.(isset($counts[$type])?'<span class="pdb-b02-count">'.self::e(number_format($counts[$type],0,',','.')).' schede</span>':'').'</span><span aria-hidden="true">›</span></a>';
+                $h.='<a class="pdb-b02-section-link" href="'.self::e(self::url($path,['type'=>$type],1,$route)).'"><span class="pdb-b02-section-icon" aria-hidden="true">'.self::e($section[2]).'</span><span><strong>'.self::e($section[0]).'</strong><small>'.self::e($section[1]).'</small>'.(isset($counts[$type])?'<span class="pdb-b02-count">'.self::e(number_format($counts[$type],0,',','.')).($counts[$type]===1?' scheda':' schede').'</span>':'').'</span><span aria-hidden="true">›</span></a>';
             }
             $h.='</nav>';
             // Landing results are deliberately botanical, not a mixed search.
@@ -130,12 +130,12 @@ final class PDB_B02_Interface {
             if($result['page']<$result['pages'])$nav.='<a href="'.self::e(self::url($path,$safe,$result['page']+1,$route)).'">Successiva</a>';
             $nav.='</nav>';
         }
-        $h.='<div class="pdb-b02-results-head"><h2 class="pdb-b02-results">'.($landing?'Esplora le specie':self::e($result['total']).' risultati').'</h2>';
+        $h.='<div class="pdb-b02-results-panel"><div class="pdb-b02-results-head"><h2 class="pdb-b02-results">'.($landing?'Esplora le specie':self::e($result['total']).' risultati').'</h2>';
         if($landing)$h.='<a href="'.self::e(self::url($path,['type'=>'pdb_plant'],1,$route)).'">Tutte le piante ›</a>';
         $h.='</div>'.$nav;
         if(!$cards)$h.='<p class="pdb-b02-empty">'.($result['total']?'Nessun risultato in questa pagina. Torna alla prima pagina.':'Nessuna corrispondenza. Prova a ridurre i filtri o cambiare il testo.').'</p>';
         else $h.='<div class="pdb-b02-cards">'.implode('', $landing?array_slice($cards,0,6):$cards).'</div>';
-        $h.=str_replace('aria-label="Pagine dei risultati"','aria-label="Paginazione in fondo ai risultati"',$nav);
+        $h.=str_replace('aria-label="Pagine dei risultati"','aria-label="Paginazione in fondo ai risultati"',$nav).'</div>';
         if($landing&&$paths){
             $h.='<aside class="pdb-b02-paths"><h2>Percorsi tematici</h2><p>Approfondisci le relazioni fra botanica, storia e Scritture.</p><div>';
             foreach($paths as $link)if(self::path($link['path']??null)&&is_string($link['title']??null))$h.='<a href="'.self::e($link['path']).'">'.self::e($link['title']).' <span aria-hidden="true">›</span></a>';
