@@ -6,13 +6,16 @@ final class PDB_B02_Faceted {
     const FACETS=[
         'family_id'=>['pdb_plant','family_ids','id'],
         'book'=>['pdb_quote','pdb_bible_book','raw'],
+        'book_code'=>['pdb_quote','pdb_bible_book','book_code'],
         'testament'=>['pdb_quote','pdb_testament','raw'],
+        'testament_group'=>['pdb_quote','pdb_testament','testament_group'],
         'source_type'=>['pdb_source','pdb_source_type','raw'],
         'nonmedical_use'=>['pdb_plant','pdb_uses_nonmedical','mention'],
         'historical_use'=>['pdb_medicine','pdb_historical_claim','mention'],
         'evidence_level'=>['pdb_medicine','pdb_evidence_level','raw'],
         'medicine_part'=>['pdb_medicine','pdb_part','raw']
     ];
+    const TESTAMENT_GROUPS=['AT'=>['AT','OT','Antico Testamento'],'NT'=>['NT','Nuovo Testamento'],'deuterocanonical'=>['Antico Testamento (deuterocanonico)','Antico Testamento deuterocanonico'],'apocryphal'=>['Tradizione apocrifa']];
     const ENDPOINTS=['identifications'=>PDB_B02_Relations::FIELDS,
         'passage_terms'=>['quote_id'=>'pdb_quote','term_id'=>'pdb_term'],
         'source_citations'=>['source_id'=>'pdb_source','object_id'=>null]];
@@ -47,6 +50,8 @@ final class PDB_B02_Faceted {
                 if($def[2]==='id'){if(!is_int($v)||$v<1)return null;}
                 else{
                     if(!is_string($v)||$v===''||strlen($v)>480||!preg_match('//u',$v)||preg_match('/[\x00-\x1f\x7f]/',$v))return null;
+                    if($def[2]==='book_code'&&PDB_B02_Search::book($v)!==$v)return null;
+                    if($def[2]==='testament_group'&&!isset(self::TESTAMENT_GROUPS[$v]))return null;
                     if($def[2]==='mention'&&PDB_B02_Search::fold($v)==='')return null;
                 }
             }
@@ -58,7 +63,11 @@ final class PDB_B02_Faceted {
             [$type,$field,$mode]=self::FACETS[$key];
             if($row['type']!==$type)return false;
             if($mode==='id'){if(!in_array($value,$row['family_ids']??[],true))return false;}
-            elseif($mode==='raw'){
+            elseif($mode==='book_code'){
+                $raw=PDB_B02_Search::single($row,$field);if($raw===null||PDB_B02_Search::book($raw)!==$value)return false;
+            }elseif($mode==='testament_group'){
+                if(!in_array(PDB_B02_Search::single($row,$field),self::TESTAMENT_GROUPS[$value],true))return false;
+            }elseif($mode==='raw'){
                 // No canonical or evidence-level inference. Conflicting single-value metadata fails closed.
                 if(PDB_B02_Search::single($row,$field)!==$value)return false;
             }else{
