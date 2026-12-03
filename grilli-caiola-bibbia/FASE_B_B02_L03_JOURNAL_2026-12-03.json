@@ -1,0 +1,188 @@
+{
+  "phase": "B02-L03",
+  "date": "2026-12-03",
+  "authorization": "User Vai after L02 report; approve L02 candidate with reserves and start L03 isolated; no deployment.",
+  "status": "relational_component_passed_facet_and_text_composition_remaining",
+  "L02_closure": {
+    "commit": "04af21e211028bf187b5377c9a0f00364b6aa481",
+    "blob": "4f7289db6d182022a4d0617716540cee9ff4bef4",
+    "readback_exact": true
+  },
+  "candidate": {
+    "branch": "pdb-b02-l03-relational-candidate",
+    "base": "pdb-b02-l02-search-candidate",
+    "L02_engine_unchanged": "9c63f50f29b43fbde247fd36bf037b4ca7b95091",
+    "L02_provider_unchanged": "581db98dbfe1eef6987899d0286b01a4f9cd1cf0",
+    "files": {
+      "relational_filters": {
+        "commit": "5a3a22f11786df59adcb7946b060168a71b4bf01",
+        "blob": "4b6bead61023ac83961281e335a624f401f68492"
+      },
+      "relational_provider": {
+        "commit": "eaf5954d4872ea5448a0f7beead19ef1543fa331",
+        "blob": "8f9877da3df0623f843bb7662f3eac20a2ee3059"
+      },
+      "tests": {
+        "commit": "bf1eaf0b2c561fcf9d81461da944d3b72199ae5e",
+        "blob": "06a7f686b1d5283a01a7dc62b32514a01826af9e"
+      },
+      "wp_tests": {
+        "commit": "1e14448d791fcaae3472ef586fdcac916f88fc09",
+        "blob": "1fd699c94c69523e51b10f55585c3b05ef7357ab"
+      },
+      "readme": {
+        "commit": "76cb416425523e710c056025e79d18a5361740f9",
+        "blob": "39548ac97c8a70c1f93867160d8571a4f9fd0c83"
+      }
+    },
+    "readbacks_exact": true,
+    "semantics": "same-row AND on identification, separate passage_terms and source_citations, no inferred edges; null explicit; all non-null endpoints public/password empty/expected CPT; plant and source required as conservative candidate gate; explicit blocked IDs; dedup endpoint preserves relation IDs; no claim/locator fetched; SELECT prepared and snapshot repeated, no transaction; explicit caps 10000 posts/20000 rows"
+  },
+  "snapshot": {
+    "records": 3758,
+    "relations": 8661,
+    "identifications": 750,
+    "passage_terms": 500,
+    "source_citations": 7411,
+    "certainty": {
+      "consolidata": 118,
+      "probabile": 117,
+      "controversa": 515
+    },
+    "null_term": 131,
+    "null_quote": 1,
+    "all_nonnull_identification_endpoints_publish_correct_type": true,
+    "visible_citations": 7401,
+    "excluded_orphans": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "excluded_draft_citations": [
+      4280,
+      4281,
+      4282,
+      4283,
+      4284,
+      4285
+    ],
+    "draft_object": 5599,
+    "source775": 466,
+    "separate": [
+      1055,
+      4108
+    ],
+    "assumption": "empty password only in fixture, not exported",
+    "example": {
+      "id3": {
+        "quote_id": 153,
+        "reference": "Genesi 3:7",
+        "plant_id": 152,
+        "term_id": 155,
+        "status": "probabile"
+      },
+      "id4": {
+        "quote_id": 154,
+        "reference": "Isaia 38:21",
+        "plant_id": 152,
+        "term_id": 155,
+        "status": "consolidata"
+      },
+      "wrong_combination_count": 0,
+      "rectification": "initial user-facing label Genesi 3:21 corrected to Isaia 38:21 from exact quote snapshot; no scientific data changed"
+    }
+  },
+  "tests": {
+    "initial": {
+      "run": 47097624012,
+      "L02": 55,
+      "L03_passed": 39,
+      "L03_failed": 1,
+      "reason": "expected count 7407 omitted six draft citations; oracle corrected to 7401 after independent reconciliation; code unchanged"
+    },
+    "final_php": {
+      "run": 47097810652,
+      "workflow_commit": "24acd0a02b5b4a0909a16a472fc253ea9c0dee41",
+      "jobs": [
+        {
+          "id": 144223340748,
+          "php": "7.4.33"
+        },
+        {
+          "id": 144223340920,
+          "php": "8.0.30"
+        },
+        {
+          "id": 144223340392,
+          "php": "8.4.28"
+        }
+      ],
+      "L02_per_php": 55,
+      "L03_per_php": 41,
+      "failed": 0,
+      "all_logs_read": true
+    },
+    "real_wp": {
+      "run": 47097660137,
+      "job": 144222811176,
+      "workflow_commit": "bff72e2ad9881524c378baa9dd28e5252a97312f",
+      "wordpress": "7.1.5",
+      "php": "8.3.37",
+      "mariadb": "10.11.20",
+      "passed": 15,
+      "failed": 0,
+      "selects_before_mutation_fixture": 48,
+      "observed_concurrency_rejected": true,
+      "original_ddl_fixture_only": true,
+      "logs_read": true
+    },
+    "total_final": 303,
+    "new_L03": 138,
+    "new_distinct": 56
+  },
+  "remaining": {
+    "scope": "Proposed L03b completion before L04, not implemented this turn",
+    "facets": [
+      "family via pdb_family",
+      "book/Testament raw documented values and explicit mappings",
+      "source type raw documented",
+      "historical use/evidence separate from clinical claim"
+    ],
+    "testament_raw_counts": {
+      "AT": 304,
+      "NT": 55,
+      "OT": 7,
+      "Antico Testamento": 17,
+      "Nuovo Testamento": 3,
+      "Antico Testamento (deuterocanonico)": 1,
+      "Antico Testamento deuterocanonico": 1,
+      "Tradizione apocrifa": 2
+    },
+    "composition": "text search and relation-derived endpoint filtering before ranking/pagination, preserve evidence and no across-row false joins",
+    "reserves": [
+      "original ZIP binary not on GitHub, baseline manifest only",
+      "physical indexes/EXPLAIN/collation/live performance",
+      "no transaction or guarantee after recheck",
+      "coverage of alias/canon/Unicode",
+      "UI/URL/SEO integration not begun",
+      "no live password census; backup physical/restore not certified",
+      "B01-L03b awaiting provider confirmation, no retest HTTP"
+    ]
+  },
+  "constraints": {
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "scientific_writes": 0,
+    "production_plugin_changes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A8": "closed with reserves",
+    "BIB_R05": "not started",
+    "Capua": "excluded",
+    "B02_L04_L05": "not started",
+    "B03_B08": "not started",
+    "all_previous_reserves": true
+  },
+  "next": "Review and approve relational component; complete L03b facets and text composition before L04. No live install or migration."
+}
