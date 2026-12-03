@@ -38,6 +38,22 @@ check(form.method==='get'&&form.elements.namedItem('pdb_search[family_id]').valu
 check(d.querySelector('.pdb-b02-evidence summary')&&d.querySelector('.pdb-b02-pages a'),'no-JS evidence and paging');
 check(d.documentElement.scrollWidth<=d.documentElement.clientWidth,'no-JS no overflow');
 nojs.remove();
+for(const width of [320,360,390,768,1280]){
+  const frame=document.createElement('iframe');frame.style.width=width+'px';frame.style.height='5000px';frame.style.border='0';
+  await new Promise((ok,fail)=>{frame.onload=ok;frame.onerror=fail;frame.src='interface-theme-browser.php?landing=1';document.body.append(frame);});
+  const d=frame.contentDocument,w=frame.contentWindow;
+  check(d.querySelectorAll('.pdb-b02-section-link').length===5,'landing five sections '+width);
+  check(d.querySelector('.pdb-b02-count').textContent==='261 schede','landing count '+width);
+  check(d.querySelectorAll('.pdb-b02-card').length===6,'landing six cards '+width);
+  check(d.querySelectorAll('.pdb-b02-card[data-type="pdb_plant"]').length===6,'landing only plants '+width);
+  check(!d.querySelector('.pdb-b02-options').open,'landing options collapsed '+width);
+  check(d.querySelector('.pdb-b02-section-link').getAttribute('href').includes('pdb_atlas_nonce=abc123def4'),'landing route retained '+width);
+  check(d.querySelector('input[type="search"]').getBoundingClientRect().height>=44,'landing search touch target '+width);
+  check(d.documentElement.scrollWidth<=d.documentElement.clientWidth,'landing no overflow '+width);
+  check(d.querySelector('.pdb-b02-paths a')!==null,'thematic links '+width);
+  check(w.getComputedStyle(d.querySelector('.pdb-b02-plate img')).objectFit==='contain','no image crop '+width);
+  frame.remove();
+}
 document.body.dataset.result='PASS';report.textContent+=n+' browser assertions passed';
 }catch(e){document.body.dataset.result='FAIL';report.textContent+=String(e);}
 })();
