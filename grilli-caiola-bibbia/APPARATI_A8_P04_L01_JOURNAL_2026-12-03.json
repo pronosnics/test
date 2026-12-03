@@ -243,5 +243,22 @@
     "P04_L02_L05": "not started",
     "P05": "not started",
     "B": "not started"
+  },
+  "revalidation_2026_12_03": {
+    "orphan_rows_exact": true,
+    "canonical_rows_exact": true,
+    "source_1928_rows": 1,
+    "identifications_1924": 0,
+    "canonical_duplicate_candidates_exact": true,
+    "history_blob_rechecked": "b2162aa10b27ea0ff5075b4ccdf0ba3fd2089178",
+    "canonical_plant_status": "publish",
+    "canonical_source_status": "publish",
+    "sources_135_136_1554_status": "publish",
+    "missing_ids": [
+      1924,
+      1928
+    ],
+    "decision": "Existing L01 proposal confirmed unchanged; no duplicate proposal; no WordPress writes; pending approval and technical gate.",
+    "note": "Rilettura live mirata e confronto esatto con journal precedente, non nuovo inventario globale."
   }
 }
