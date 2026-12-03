@@ -26,7 +26,7 @@ jobs:
           test "$(git hash-object wordpress-provider.php)" = 581db98dbfe1eef6987899d0286b01a4f9cd1cf0
           test "$(git hash-object relational-filters.php)" = 4b6bead61023ac83961281e335a624f401f68492
           test "$(git hash-object relational-provider.php)" = 8f9877da3df0623f843bb7662f3eac20a2ee3059
-          test "$(git hash-object tests/relations.php)" = 4af93a4303f6d84feec0278ba43d6de4ef7d24e1
+          test "$(git hash-object tests/relations.php)" = 06a7f686b1d5283a01a7dc62b32514a01826af9e
       - name: L02 and L03 offline tests
         run: |
           docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD:/repo:ro" php:${{ matrix.php }}-cli sh -ec '
