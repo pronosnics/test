@@ -1,0 +1,91 @@
+{
+  "phase": "A8-P06",
+  "date": "2026-12-03",
+  "status": "plan_only_not_started_pending_explicit_authorization",
+  "scope": "Final read-only reconciliation of A8 and documentary balance of phase A; do not reopen A1–A7, do not launch B or BIB-R05, exclude Capua and preserve all scientific/technical reserves.",
+  "prerequisite": "User approval of L06/P05 with reserves and explicit separate P06 authorization. Before launch re-read L06 journal, matrix, roadmap, P02 baseline and plan; reconfirm backup metadata, schema/version, no pending native plan. On drift stop affected reconciliation; never mutate WP.",
+  "reference_counts": {
+    "CPT_published_coverage": {
+      "pdb_plant": [
+        261,
+        261
+      ],
+      "pdb_quote": [
+        390,
+        390
+      ],
+      "pdb_term": [
+        251,
+        249
+      ],
+      "pdb_medicine": [
+        218,
+        218
+      ],
+      "pdb_source": [
+        2636,
+        2607
+      ]
+    },
+    "source_citations": 7411,
+    "passage_terms": 500,
+    "identifications": 750,
+    "total_relations": 8661,
+    "source775": 466,
+    "known_orphans": [
+      1056,
+      1057,
+      1058,
+      1059
+    ]
+  },
+  "sequence": [
+    {
+      "id": "P06-G01",
+      "scope": "Documentary gate and manifest",
+      "checks": [
+        "Reread P01–P05 journals, P02 inventory manifest, approvals A1–A7 and original plan, plus latest matrix and roadmap; compare blobs and reserve status. Record any missing evidence, no invented closure or reopening.",
+        "Reconfirm plugin and schema, backup timestamp/manifest and limits, pending=null; establish non-transactional snapshot window."
+      ]
+    },
+    {
+      "id": "P06-G02",
+      "scope": "Final inventory and exact delta",
+      "checks": [
+        "Paginate all five CPT inventories and three relation tables from start to completion; record cursors, counts, unique IDs, all statuses and registered metadata; compare with P02 and L06 structures.",
+        "Verify P02→current exactly four approved label changes (#382/#271/#274/#195) in affected metadata, 14 added source citations #7539–7552, retired #1866/#1867, no unintended CPT/term/identification changes; qualify differences and investigate read-only, no automatic correction.",
+        "Check referential integrity for object/source/plant/quote/term IDs and types; distinguish unavailable endpoints from actual deleted/trash status. Preserve #1056–1058 (technical hold) and #1059 (CIR/Post p748), do not merge #1055/#4108. No claim that all anomalies resolved."
+      ]
+    },
+    {
+      "id": "P06-G03",
+      "scope": "Scientific reconciliation and reserve register",
+      "checks": [
+        "Reconcile 398 index entries, 170 bibliographic/sitographic elements, coverage and 466 full rows of #775 against approved P03/P04/P05 registers; preserve historical indirect evidence, range/edition variants, lexical and taxonomic uncertainty.",
+        "Keep #8710/#8716 and 29 unlinked sources as classified, do not create links to force 100%; distinguish contextual species, hub references and sources of same work. Preserve BIB-R05 as planned not launched; Capua explicitly excluded; no new independent collation claimed.",
+        "Reconcile all 24 candidates and evidence including applied 20, suspended 3, excluded conditional 1. Carry all earlier reserves, including facsimiles/apices, H5669/H6016/H1061/H1063, Ap15:6, myrtos, 28 comparative/unresolved and 4 unpublished contextual forms, RANGE, LOC, LEX, CIR, COVERAGE, NATIVE/BACKUP; use full matrix rather than treating this list as exhaustive."
+      ]
+    },
+    {
+      "id": "P06-G04",
+      "scope": "Final report and approval gate",
+      "checks": [
+        "Produce P06 final journal with verified manifests and exact readbacks; update matrix and roadmap, summarize A1–A8 outcomes and distinguish approved conclusions from open reserves and technical limitations.",
+        "Present closure proposal only; A8 and phase A are not formally closed until explicit approval. B and BIB-R05 not started. No WP writes, previews, WPVibe or images."
+      ]
+    }
+  ],
+  "limitations": [
+    "Local renderer not public HTTP/browser audit; backup metadata not physical file verification or restore; inventory logical snapshot not transactional; native orphan fingerprints unavailable in read-only; no fresh independent verification of originals."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "WPVibe": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "A8": "open",
+    "B": "not_started",
+    "BIB_R05": "planned_not_started",
+    "Capua": "excluded"
+  }
+}
