@@ -1,0 +1,538 @@
+{
+  "phase": "A8-P06-G03",
+  "date": "2026-12-03",
+  "status": "scientific_documentary_reconciliation_complete_with_preserved_reserves_pending_approval",
+  "approval": "G02 fully approved: 3758 CPT records, 8661 relations, 20 authorized interventions, all reserves. G03 only authorized.",
+  "manifest": [
+    {
+      "file": "APPARATI_A8_P06_G03_INDICE_2026-12-03.json",
+      "blob": "36fa68edc5f30c409fcddf315549077cefb57180",
+      "full_readback_parsed": true,
+      "exact_previously_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P06_G03_BIBLIOGRAFIA_2026-12-03.json",
+      "blob": "607b25707a5c6ac1339caf8a203eec625bdaf80e",
+      "full_readback_parsed": true,
+      "exact_previously_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P06_G03_FONTE775_2026-12-03.json",
+      "blob": "aca9687ce3e2a9338dcc6898d894037d3841bb57",
+      "full_readback_parsed": true,
+      "exact_previously_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P06_G03_CANDIDATI_2026-12-03.json",
+      "blob": "c9aaa076cf19ba49217ee8469eef5ee2e84250bc",
+      "full_readback_parsed": true,
+      "exact_previously_verified": true
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_GATE_2026-12-03.json",
+      "blob": "1d306ddef21f44d54ff89ecbfadb503f9a9abae4",
+      "full_readback_parsed": true
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_JOURNAL_2026-12-03.json",
+      "blob": "2bdfaab841acc7c41fb45dedc1f3ff95ef7ad90e",
+      "full_readback_parsed": true
+    },
+    {
+      "file": "APPARATI_A8_P06_PIANO_AUDIT_FINALE_2026-12-03.json",
+      "blob": "fcf312934892ee214ea3956ea9799ee92c93c4d4",
+      "full_readback_parsed": true
+    },
+    {
+      "file": "APPARATI_A8_P04_L05_JOURNAL_2026-12-03.json",
+      "blob": "a498b5ce7cff5841eb665df55ac30e2817f229fd",
+      "full_readback_parsed": true
+    }
+  ],
+  "gate": {
+    "backup": {
+      "status": "recent_success_database_reported",
+      "updraft_runtime_detected": true,
+      "backup_started_utc": "2026-12-03T07:42:06+00:00",
+      "backup_started_site": "2026-12-03T08:42:06+01:00",
+      "age_seconds": 5177,
+      "max_age_hours": 24,
+      "last_success_flag": true,
+      "history_record_present": true,
+      "job_identity_matches": true,
+      "manifest_consistent": true,
+      "history_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "last_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "all_standard_components_reported": true,
+      "recorded_messages_count": 0,
+      "physical_files_verified": false,
+      "restore_tested": false,
+      "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+    },
+    "schema_exact": true,
+    "health_exact": true,
+    "plugin": "0.2.15",
+    "pending": null,
+    "coverage_exact": true
+  },
+  "index": {
+    "count": 398,
+    "counts": {
+      "partial_overlap": 48,
+      "exact_coordinate": 134,
+      "preface_context_standalone_absent": 11,
+      "invalid_verse_context_verified": 1,
+      "context_present_partial_range": 1,
+      "no_direct_coordinate_match": 138,
+      "covered_by_interval_or_union": 49,
+      "known_A1_refuso_existing": 1,
+      "known_contextual_refuso_candidate": 1,
+      "known_A1_refuso_existing_or_contextual": 1,
+      "refuso_candidate_source_context_verified": 1,
+      "existing_numbering_equivalence_documented": 3,
+      "generic_reference": 3,
+      "context_present_no_standalone": 3,
+      "refuso_corrected_in_existing_context": 1,
+      "canonical_numbering_equivalence": 1,
+      "invalid_range_context_verified": 1
+    },
+    "known_omission_not_inferred": "138 no direct coordinate and 48 partial overlaps; documentary review not full semantic absence proof",
+    "new_equivalences": [
+      "I204 #382",
+      "I335 #271/#2146",
+      "I367 #274"
+    ],
+    "four_label_changes_applied_prior": "includes #195 I310 existing CEI/Diodati equivalence",
+    "context": "Ap2:15 correction candidate Ap21:15; 1Pt1:24–25 existing contextual coverage; no duplicate/new quote."
+  },
+  "bibliography": {
+    "count": 170,
+    "counts": {
+      "no_candidate_by_heuristic": 106,
+      "matching_work_metadata": 26,
+      "weak_candidate": 7,
+      "edition_fragment_existing": 1,
+      "work_present_edition_reserve": 7,
+      "compound_modified_version_existing": 2,
+      "metadata_existing_indirect_content_reserve": 1,
+      "internal_cross_reference": 1,
+      "work_present_multiple_scoped_records": 2,
+      "same_title_different_work_rejected": 1,
+      "indirect_citation_in_775": 2,
+      "edition_not_matched": 1,
+      "historical_domain_not_found": 10,
+      "modern_related_resource_not_historical_url": 1,
+      "historical_domain_candidate": 2
+    },
+    "source_inventory": 2637,
+    "unlinked_sources": [
+      {
+        "id": 4035,
+        "classification": "same_work_existing_or_prior_reconciliation",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 4061,
+        "classification": "same_work_existing_or_prior_reconciliation",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 4204,
+        "classification": "same_work_existing_or_prior_reconciliation",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 4205,
+        "classification": "same_work_existing_or_prior_reconciliation",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 4206,
+        "classification": "same_work_existing_or_prior_reconciliation",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 4207,
+        "classification": "same_work_existing_or_prior_reconciliation",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 4335,
+        "classification": "same_work_existing_or_prior_reconciliation",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 4711,
+        "classification": "same_work_existing_or_prior_reconciliation",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 7098,
+        "classification": "same_work_existing_or_prior_reconciliation",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 8349,
+        "classification": "relevant_independent_context_candidate",
+        "action": "conditional structured link to #427"
+      },
+      {
+        "id": 9890,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9892,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9895,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9897,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9899,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9901,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9903,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9905,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9908,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9911,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9913,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9915,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9918,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9920,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9922,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9924,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9927,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9929,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      },
+      {
+        "id": 9931,
+        "classification": "editorial_hub_link_verified",
+        "action": "retain; no forced structural link or deletion"
+      }
+    ],
+    "BIB_R05": {
+      "state": "planned; only preparatory A8 documentary audit, no formal launch of BIB-R05 or phase B",
+      "plan": "progetto-hub/ROADMAP_HUB_RIPROGETTAZIONE_SITO.md",
+      "principals": [
+        135,
+        136,
+        1554,
+        775,
+        2041,
+        2042,
+        2043,
+        2069
+      ],
+      "pilot_135": "499 rows, 1 orphan, 447 distinct valid published targets snapshot, 254 identifications separately",
+      "pilot_775": "463 rows, 448 distinct valid published targets, 63 identifications separately",
+      "proposal": "Separate work/edition from scoped notes, link direct vs indirect, use distinct published IDs by type, exclude orphans and drafts, keep existing ID/permalink; no implementation or new schema in A8. Decide pilot #135/#775 explicitly later."
+    }
+  },
+  "source775": {
+    "count": 466,
+    "prior_count": 463,
+    "by_type": {
+      "pdb_plant": 184,
+      "pdb_quote": 132,
+      "pdb_term": 83,
+      "pdb_medicine": 67
+    },
+    "exact_L06": true,
+    "added": [
+      {
+        "id": "7545",
+        "source_id": "775",
+        "object_type": "pdb_term",
+        "object_id": "8712",
+        "page_start": "162",
+        "page_end": "162",
+        "locator": "Cap.10, p.162 (PDF164); #6376",
+        "claim_summary": "Lc16:19 tessuto pregiato, confronto βύσσον e bysso già documentato nell'Atlante; non nuova collazione del greco.",
+        "checked_at": "2026-12-03 08:23:37"
+      },
+      {
+        "id": "7546",
+        "source_id": "775",
+        "object_type": "pdb_term",
+        "object_id": "8714",
+        "page_start": "156",
+        "page_end": "156",
+        "locator": "Cap.10, p.156 (PDF158); #6377",
+        "claim_summary": "Telo della sepoltura e confronto delle forme σινδόνα/σινδόνι documentato nella relazione esistente; nessuna attribuzione di un reperto.",
+        "checked_at": "2026-12-03 08:24:17"
+      },
+      {
+        "id": "7548",
+        "source_id": "775",
+        "object_type": "pdb_term",
+        "object_id": "8720",
+        "page_start": "167",
+        "page_end": "167",
+        "locator": "Cap.10, p.167 (PDF169); #6380",
+        "claim_summary": "Azekà toponimo; somiglianza con nome arabo di Lycium non attestazione botanica.",
+        "checked_at": "2026-12-03 08:24:59"
+      }
+    ],
+    "removed": [],
+    "changed": [],
+    "missing_locator": 0,
+    "missing_claim": 0,
+    "targeted_P04": {
+      "live_count": 463,
+      "exact_fields_delta": 0,
+      "missing": 0,
+      "blank_claim": 0,
+      "blank_locator": 0,
+      "targeted_rows": 35,
+      "distinct_target_ids": 33,
+      "all_target_records_read": true,
+      "classification": {
+        "thematic_or_chapter_reference_candidate": 13,
+        "table11_symbolic_reference_distinct_from_index": 14,
+        "specific_context_or_locator_reserve": 2,
+        "printed_pdf_numbering_candidate": 1,
+        "indirect_attribution_retained": 5
+      },
+      "qualified_historical_flags": 77,
+      "original_claims_not_independently_recollated_P03": 458,
+      "notes": "35 target rows (30 page signals + 5 indirect flags); 77 historical/context flags not exhaustive new semantic audit; no external or original volume access in this lot."
+    },
+    "reserves": [
+      "A8-P04-L05-LOC: #4629 target Ez4:9 vs claim 2Sam17:28–29, #4833 p72–73 versus live textual references p74/81; no automatic fix; original verification before any new proposal. All 30 signals retained as qualified, not 30 errors.",
+      "A8-P03-775: 458 claims not independently reread against original in P03, no new independent primary access L05; five indirect attributions preserved, 77 historical/context flags not certified new.",
+      "A8-P04-L01-CIR remains unresolved, #1059 retained.",
+      "A8-P04-L04-LEX, COVERAGE, CAPUA remain; no #8349 link until original access and locator corroborated.",
+      "All prior matrix entries incl facsimiles/apices, P01-FAC p198, P02-INT/DUP/SNAP, P03-VERSE/BIB, BIB-R05, R04 technical/documentary reserves; no closure inferred."
+    ]
+  },
+  "candidates": {
+    "count": 24,
+    "counts": {
+      "applied": 20,
+      "suspended": 3,
+      "excluded": 1
+    },
+    "verified": true,
+    "orphan_1059": "noncandidate; CIR/Post p748 preserved separately"
+  },
+  "coverage": {
+    "counts": {
+      "pdb_plant": {
+        "total": 261,
+        "with_sources": 261,
+        "without_sources": 0
+      },
+      "pdb_quote": {
+        "total": 390,
+        "with_sources": 390,
+        "without_sources": 0
+      },
+      "pdb_term": {
+        "total": 251,
+        "with_sources": 249,
+        "without_sources": 2
+      },
+      "pdb_medicine": {
+        "total": 218,
+        "with_sources": 218,
+        "without_sources": 0
+      },
+      "pdb_source": {
+        "total": 2636,
+        "with_sources": 2607,
+        "without_sources": 29
+      }
+    },
+    "plant_review_signals": 39,
+    "unlinked_terms": [
+      {
+        "id": 8710,
+        "title": "Akánthinos — ἀκάνθινος (G174), «di spine»",
+        "lexicon_ref": "https://studybible.info/strongs/G174",
+        "version": "2026-11-28 06:37:22",
+        "decision": "retain explicit lexical URL; candidate new dedicated source after verification",
+        "reserve": "G174/G173 historical dossier distinguishes forms, existing botanical sources do not certify morphology; source URL not found in P02."
+      },
+      {
+        "id": 8716,
+        "title": "Othónion — ὀθόνιον (G3608), i teli nel Vangelo di Giovanni",
+        "lexicon_ref": "https://biblehub.com/greek/3608.htm",
+        "version": "2026-11-28 06:37:28",
+        "decision": "retain explicit lexical URL; candidate new dedicated source after verification",
+        "reserve": "G3608 specific morphology not certified by existing Gv19:39–40 sources; #6377 only documents plural comparison; exact lexical URL not in P02."
+      }
+    ],
+    "unlinked_sources": 29,
+    "hub": 19,
+    "same_work": 9,
+    "excluded_conditional": 1,
+    "policy": "No artificial 100% coverage; 39 review signals not established omissions."
+  },
+  "preserved": {
+    "all_previous": "Full historical matrix, chapter matrices and G01 authoritative; no deletion/reopening; BIB-R05 planned only.",
+    "orphan_1056_1058": "technical hold",
+    "orphan_1059": "CIR/Post p748 scientific reserve; preserve",
+    "canonical_1055_4108": "do not merge",
+    "Capua": "excluded",
+    "BIB_R05": "planned_not_started",
+    "native_orphan_fingerprints": "not exposed on readonly reads",
+    "other": "facsimiles/apices; H5669/H6016/H1061/H1063; Ap15:6; myrtos; 28 comparative/unresolved and four unpublished contextual forms; RANGE/LOC/LEX/CIR/COVERAGE/NATIVE/BACKUP and all earlier reserves",
+    "known_orphans": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "drafts": [
+      5599,
+      3415
+    ],
+    "coverage": "unchanged",
+    "philology": {
+      "H1303": {
+        "main": 2094,
+        "complement": 2713,
+        "versions": [
+          "2026-12-02 13:04:27",
+          "2026-12-02 13:04:32"
+        ],
+        "direct_source_counts": [
+          6,
+          2
+        ],
+        "passage_terms": [
+          2,
+          2
+        ],
+        "identifications": [
+          8,
+          4
+        ],
+        "decision": "A7 already inserted mutual cross-reference and clarified single lemma, preserve both, no merge; vocalization reserve"
+      },
+      "H5669": {
+        "id": 10501,
+        "decision": "digital BDB discrepancy explicit; facsimile missing"
+      },
+      "H6016": {
+        "id": 10502,
+        "decision": "covone vs capacity unit distinct, no litre conversion"
+      },
+      "H1061_H1063": {
+        "ids": [
+          10533,
+          10310,
+          10260,
+          10225
+        ],
+        "relation": 7379,
+        "decision": "previous correction verified; concordance index discrepancy remains, no reapplication"
+      },
+      "others": "Ap15:6 textual variants, myrtos unresolved, 28 comparative/unresolved and 4 contextual unpublished preserved; no A1–A7 reopening"
+    },
+    "LOC_CIR": [
+      "A8-P04-L05-LOC: #4629 target Ez4:9 vs claim 2Sam17:28–29, #4833 p72–73 versus live textual references p74/81; no automatic fix; original verification before any new proposal. All 30 signals retained as qualified, not 30 errors.",
+      "A8-P03-775: 458 claims not independently reread against original in P03, no new independent primary access L05; five indirect attributions preserved, 77 historical/context flags not certified new.",
+      "A8-P04-L01-CIR remains unresolved, #1059 retained.",
+      "A8-P04-L04-LEX, COVERAGE, CAPUA remain; no #8349 link until original access and locator corroborated.",
+      "All prior matrix entries incl facsimiles/apices, P01-FAC p198, P02-INT/DUP/SNAP, P03-VERSE/BIB, BIB-R05, R04 technical/documentary reserves; no closure inferred."
+    ]
+  },
+  "limitations": [
+    "Documentary reconciliation of approved P03/P04/P05 and G02 evidence; no new independent original source/edition verification or full semantic absence test.",
+    "All #775 full rows read live, not independent source text collation. 458 historical claims not independently reread in P03, original historical work remains valid with reserves.",
+    "Backup metadata only, no physical or restore test; logical snapshot, no transaction. No new public HTTP/browser audit."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "previews": 0,
+    "WPVibe": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "A8": "open",
+    "P05": "closed",
+    "G02": "approved",
+    "G03": "complete_pending_approval",
+    "G04": "not_started",
+    "B": "not_started",
+    "BIB_R05": "planned_not_started",
+    "Capua": "excluded"
+  },
+  "next": "Request approval of G03 with all reservations; G04 remains not started and requires exclusive separate authorization."
+}
