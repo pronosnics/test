@@ -20,6 +20,7 @@ gate('no generic invented title',!$f(['post_title'=>'Bibliografia','full_title'=
 gate('unresolved placeholder not emitted',!$f(['post_title'=>'%%title%%','full_title'=>''])['title_changed']);
 gate('malformed UTF8 rejected',PDB_Bibliographic_SEO::plain("\xff")==='');
 gate('no title truncation',PDB_Bibliographic_SEO::length($f(['post_title'=>str_repeat('a',200)])['title'])===200);
+gate('long title flagged',in_array('title_length_review',$f(['post_title'=>str_repeat('a',200)])['reason'],true));
 gate('Unicode length',PDB_Bibliographic_SEO::length('βίβλος')===6);
 gate('edition included only if fits',strpos($f(['current_description'=>'','edition'=>'Edizione 1952, p. 71'])['description'],'p. 71')!==false);
 $inventory=[];foreach(['01','02'] as $p){foreach(read_json(__DIR__.'/fixtures/inventory-'.$p.'.json')['records'] as $x){gate('inventory unique '.$x['id'],!isset($inventory[$x['id']]));$inventory[$x['id']]=$x;}}
