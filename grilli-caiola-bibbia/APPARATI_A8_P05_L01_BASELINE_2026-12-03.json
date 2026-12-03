@@ -1,0 +1,906 @@
+{
+  "totals": [
+    {
+      "kind": "pdb_plant",
+      "after_id": 0,
+      "scope": "all statuses, metadata whitelist, no body",
+      "next_after_id": 129,
+      "complete": false
+    },
+    {
+      "kind": "pdb_quote",
+      "after_id": 0,
+      "scope": "all statuses, metadata whitelist, no body",
+      "next_after_id": 139,
+      "complete": false
+    },
+    {
+      "kind": "pdb_term",
+      "after_id": 0,
+      "scope": "all statuses, metadata whitelist, no body",
+      "next_after_id": 140,
+      "complete": false
+    },
+    {
+      "kind": "pdb_medicine",
+      "after_id": 0,
+      "scope": "all statuses, metadata whitelist, no body",
+      "next_after_id": 141,
+      "complete": false
+    },
+    {
+      "kind": "pdb_source",
+      "after_id": 0,
+      "scope": "all statuses, metadata whitelist, no body",
+      "next_after_id": 135,
+      "complete": false
+    },
+    {
+      "kind": "source_citations",
+      "after_id": 0,
+      "scope": "relation structural fields only",
+      "next_after_id": 1,
+      "complete": false
+    },
+    {
+      "kind": "passage_terms",
+      "after_id": 0,
+      "scope": "relation structural fields only",
+      "next_after_id": 1,
+      "complete": false
+    },
+    {
+      "kind": "identifications",
+      "after_id": 0,
+      "scope": "relation structural fields only",
+      "next_after_id": 1,
+      "complete": false
+    }
+  ],
+  "cov": [
+    {
+      "type": "pdb_plant",
+      "result": {
+        "counts": {
+          "pdb_plant": {
+            "total": 261,
+            "with_sources": 261,
+            "without_sources": 0
+          },
+          "pdb_quote": {
+            "total": 390,
+            "with_sources": 389,
+            "without_sources": 1
+          },
+          "pdb_term": {
+            "total": 251,
+            "with_sources": 236,
+            "without_sources": 15
+          },
+          "pdb_medicine": {
+            "total": 218,
+            "with_sources": 218,
+            "without_sources": 0
+          },
+          "pdb_source": {
+            "total": 2636,
+            "with_sources": 2607,
+            "without_sources": 29
+          }
+        },
+        "focus_type": "pdb_plant",
+        "incomplete_total": 39,
+        "items": [
+          {
+            "id": 9831,
+            "type": "pdb_plant",
+            "title": "Triticum monococcum L. — Farro monococco, cereali antichi e agricoltura neolitica",
+            "source_count": 8,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-12-01"
+          },
+          {
+            "id": 9757,
+            "type": "pdb_plant",
+            "title": "Quercus infectoria subsp. veneris — Quercia di Boissier e boschi del Levante",
+            "source_count": 9,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-12-01"
+          },
+          {
+            "id": 9574,
+            "type": "pdb_plant",
+            "title": "Boswellia frereana Birdw. — Incenso somalo, resina maydi e confronto biblico",
+            "source_count": 7,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-12-01"
+          },
+          {
+            "id": 5718,
+            "type": "pdb_plant",
+            "title": "Festuca orientalis (Boiss.) B.Fedtsch. — Festuca orientale e le erbe bibliche",
+            "source_count": 3,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-25"
+          },
+          {
+            "id": 5669,
+            "type": "pdb_plant",
+            "title": "Boswellia serrata Roxb. — Incenso indiano e confronto con la Bibbia",
+            "source_count": 10,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 5662,
+            "type": "pdb_plant",
+            "title": "Boswellia papyrifera (Caill.) Hochst. — Incenso africano e Bibbia",
+            "source_count": 10,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 5654,
+            "type": "pdb_plant",
+            "title": "Avena sterilis L. — Avena maggiore e le erbe della Bibbia",
+            "source_count": 5,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 5645,
+            "type": "pdb_plant",
+            "title": "Atriplex tatarica L. — Atriplice tatarica e mallûaḥ di Giobbe 30:4",
+            "source_count": 8,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 5636,
+            "type": "pdb_plant",
+            "title": "Atriplex rosea L. — Atriplice rosea e l&#8217;erba salata di Giobbe 30:4",
+            "source_count": 10,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 5627,
+            "type": "pdb_plant",
+            "title": "Atriplex dimorphostegia Kar. &#038; Kir. — Atriplice a brattee dimorfe e Giobbe 30:4",
+            "source_count": 9,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 4799,
+            "type": "pdb_plant",
+            "title": "Armoracia rusticana G.Gaertn., B.Mey. &#038; Scherb. — Rafano ed erbe amare",
+            "source_count": 12,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 4752,
+            "type": "pdb_plant",
+            "title": "Anthemis cotula L. — Camomilla fetida, fiori del campo e identificazione biblica",
+            "source_count": 11,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 4700,
+            "type": "pdb_plant",
+            "title": "Anabasis articulata (Forssk.) Moq. — Anabasi articolata e Shuni biblico",
+            "source_count": 13,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 4664,
+            "type": "pdb_plant",
+            "title": "Alopecurus utriculatus subsp. anthoxanthoides — Alopecuro del Levante e l’erba biblica",
+            "source_count": 7,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 4605,
+            "type": "pdb_plant",
+            "title": "Allium ascalonicum L. — Specie spontanea, scalogno e Numeri 11:5",
+            "source_count": 11,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 4478,
+            "type": "pdb_plant",
+            "title": "Aegilops peregrina (sin. Aegilops variabilis) — Egilope selvatica e l&#8217;erba biblica",
+            "source_count": 5,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-23"
+          },
+          {
+            "id": 3992,
+            "type": "pdb_plant",
+            "title": "Urtica dioica L. — Ortica maggiore e i nomi biblici delle ortiche",
+            "source_count": 9,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 3988,
+            "type": "pdb_plant",
+            "title": "Urtica membranacea — Ortica membranosa (sin. Urtica caudata Vahl)",
+            "source_count": 8,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 3980,
+            "type": "pdb_plant",
+            "title": "Typha L. — Le tife, il Nilo e le canne bibliche: confronto scientifico",
+            "source_count": 11,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 3970,
+            "type": "pdb_plant",
+            "title": "Typha angustifolia L. — Tifa e canna evangelica (sin. Typha angustata)",
+            "source_count": 9,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 3966,
+            "type": "pdb_plant",
+            "title": "Tulipa L. — I tulipani e i fiori biblici: confronto fra le specie",
+            "source_count": 15,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 3957,
+            "type": "pdb_plant",
+            "title": "Tulipa montana Lindl. — Tulipano montano e i fiori del Cantico",
+            "source_count": 9,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 3940,
+            "type": "pdb_plant",
+            "title": "Thymelaea hirsuta (L.) Endl. — Mitnan, arbusto fibroso del Sinai",
+            "source_count": 11,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 3937,
+            "type": "pdb_plant",
+            "title": "Zygophyllum dumosum Boiss. (sin. Tetraena dumosa) — Arbusto del deserto del Negev",
+            "source_count": 23,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-27"
+          },
+          {
+            "id": 3817,
+            "type": "pdb_plant",
+            "title": "Tamarix senegalensis DC. (sin. Tamarix mannifera) — Tamerice della manna",
+            "source_count": 20,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-23"
+          },
+          {
+            "id": 3695,
+            "type": "pdb_plant",
+            "title": "Suaeda spp. — Alofite delle terre salate e riferimenti biblici",
+            "source_count": 20,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 2567,
+            "type": "pdb_plant",
+            "title": "Quercus lusitanica Lam. — Quercia lusitana e querce bibliche",
+            "source_count": 20,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 2508,
+            "type": "pdb_plant",
+            "title": "Quercus pseudococcifera Desf. — Quercia pseudococcifera e Bibbia",
+            "source_count": 16,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 2363,
+            "type": "pdb_plant",
+            "title": "Polypogon monspeliensis (L.) Desf. — Polipogone di Montpellier",
+            "source_count": 10,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 1986,
+            "type": "pdb_plant",
+            "title": "Plicosepalus acaciae — Vischio dell’acacia e roveto ardente",
+            "source_count": 12,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 1938,
+            "type": "pdb_plant",
+            "title": "Juniperus phoenicea L. — Ginepro fenicio e il nome ʿarʿār",
+            "source_count": 9,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 1922,
+            "type": "pdb_plant",
+            "title": "Juniperus oxycedrus L. — Ginepro pungente e ʿarʿār di Geremia",
+            "source_count": 9,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 1910,
+            "type": "pdb_plant",
+            "title": "Juncus maritimus Lam. — Giunco marittimo e vegetazione biblica",
+            "source_count": 9,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 1906,
+            "type": "pdb_plant",
+            "title": "Juncus effusus L. — Giunco comune e nomi biblici",
+            "source_count": 7,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 1892,
+            "type": "pdb_plant",
+            "title": "Hyoscyamus muticus L. — Giusquiamo egiziano e Shikkeron",
+            "source_count": 13,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 1873,
+            "type": "pdb_plant",
+            "title": "Hyoscyamus aureus L. — Giusquiamo dorato e Shikkeron",
+            "source_count": 11,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 1,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 1738,
+            "type": "pdb_plant",
+            "title": "Eragrostis cilianensis (All.) Vignolo ex Janch. — Graminacea del Levante",
+            "source_count": 5,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 1452,
+            "type": "pdb_plant",
+            "title": "Crocus kotschyanus K.Koch — Croco di Kotschy e Cantico 6:4",
+            "source_count": 4,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          },
+          {
+            "id": 1449,
+            "type": "pdb_plant",
+            "title": "Crocus vitellinus Wahlenb. — Croco siriano e Cantico 6:4",
+            "source_count": 5,
+            "biblical_overview": true,
+            "identifications": 0,
+            "medicinal_pages": 0,
+            "botanical_review_date": "2026-11-24"
+          }
+        ],
+        "note": "Le assenze sono segnali per una revisione. Non tutte le piante possiedono identificazioni o usi medicinali certi. Nessuna relazione viene creata automaticamente."
+      }
+    },
+    {
+      "type": "pdb_quote",
+      "result": {
+        "counts": {
+          "pdb_plant": {
+            "total": 261,
+            "with_sources": 261,
+            "without_sources": 0
+          },
+          "pdb_quote": {
+            "total": 390,
+            "with_sources": 389,
+            "without_sources": 1
+          },
+          "pdb_term": {
+            "total": 251,
+            "with_sources": 236,
+            "without_sources": 15
+          },
+          "pdb_medicine": {
+            "total": 218,
+            "with_sources": 218,
+            "without_sources": 0
+          },
+          "pdb_source": {
+            "total": 2636,
+            "with_sources": 2607,
+            "without_sources": 29
+          }
+        },
+        "focus_type": "pdb_quote",
+        "incomplete_total": 1,
+        "items": [
+          {
+            "id": 8740,
+            "type": "pdb_quote",
+            "title": "Giosuè 2,6 — Gli steli di lino sul tetto di Raab",
+            "source_count": 0
+          }
+        ],
+        "note": "Le assenze sono segnali per una revisione. Non tutte le piante possiedono identificazioni o usi medicinali certi. Nessuna relazione viene creata automaticamente."
+      }
+    },
+    {
+      "type": "pdb_term",
+      "result": {
+        "counts": {
+          "pdb_plant": {
+            "total": 261,
+            "with_sources": 261,
+            "without_sources": 0
+          },
+          "pdb_quote": {
+            "total": 390,
+            "with_sources": 389,
+            "without_sources": 1
+          },
+          "pdb_term": {
+            "total": 251,
+            "with_sources": 236,
+            "without_sources": 15
+          },
+          "pdb_medicine": {
+            "total": 218,
+            "with_sources": 218,
+            "without_sources": 0
+          },
+          "pdb_source": {
+            "total": 2636,
+            "with_sources": 2607,
+            "without_sources": 29
+          }
+        },
+        "focus_type": "pdb_term",
+        "incomplete_total": 15,
+        "items": [
+          {
+            "id": 8726,
+            "type": "pdb_term",
+            "title": "Pištāh — פִּשְׁתָּה (H6594), il lino coltivato",
+            "source_count": 0
+          },
+          {
+            "id": 8724,
+            "type": "pdb_term",
+            "title": "Pištê — פִשְׁתֵּי (H6593), il lino in steli",
+            "source_count": 0
+          },
+          {
+            "id": 8722,
+            "type": "pdb_term",
+            "title": "Ṣinnîm — צִנִּים (H6791), le spine di Proverbi 22,5",
+            "source_count": 0
+          },
+          {
+            "id": 8720,
+            "type": "pdb_term",
+            "title": "Azekà — עֲזֵקָה (H5825), un luogo della Sefela",
+            "source_count": 0
+          },
+          {
+            "id": 8718,
+            "type": "pdb_term",
+            "title": "Elìm — אֵילִם (H362), la sosta presso le sorgenti",
+            "source_count": 0
+          },
+          {
+            "id": 8716,
+            "type": "pdb_term",
+            "title": "Othónion — ὀθόνιον (G3608), i teli nel Vangelo di Giovanni",
+            "source_count": 0
+          },
+          {
+            "id": 8714,
+            "type": "pdb_term",
+            "title": "Sindṓn — σινδών (G4616), il telo della sepoltura",
+            "source_count": 0
+          },
+          {
+            "id": 8712,
+            "type": "pdb_term",
+            "title": "Býssos — βύσσος (G1040), il lino fine nella parabola del ricco",
+            "source_count": 0
+          },
+          {
+            "id": 8710,
+            "type": "pdb_term",
+            "title": "Akánthinos — ἀκάνθινος (G174), «di spine»",
+            "source_count": 0
+          },
+          {
+            "id": 8138,
+            "type": "pdb_term",
+            "title": "ʾAllāh — אַלָּה (H427): l’albero di Giosuè 24:26",
+            "source_count": 0
+          },
+          {
+            "id": 7229,
+            "type": "pdb_term",
+            "title": "Nárdos — νάρδος (G3487): il profumo di nardo",
+            "source_count": 0
+          },
+          {
+            "id": 7227,
+            "type": "pdb_term",
+            "title": "Nērd — נֵרְדְּ (H5373): il nardo nel Cantico",
+            "source_count": 0
+          },
+          {
+            "id": 7202,
+            "type": "pdb_term",
+            "title": "Hēdýosmon — ἡδύοσμον (G2238): menta nei Vangeli",
+            "source_count": 0
+          },
+          {
+            "id": 6397,
+            "type": "pdb_term",
+            "title": "Staphylḗ — σταφυλή (G4718): l&#8217;uva e il grappolo",
+            "source_count": 0
+          },
+          {
+            "id": 6393,
+            "type": "pdb_term",
+            "title": "Kérem — כֶּרֶם (H3754): la vigna",
+            "source_count": 0
+          }
+        ],
+        "note": "Le assenze sono segnali per una revisione. Non tutte le piante possiedono identificazioni o usi medicinali certi. Nessuna relazione viene creata automaticamente."
+      }
+    },
+    {
+      "type": "pdb_medicine",
+      "result": {
+        "counts": {
+          "pdb_plant": {
+            "total": 261,
+            "with_sources": 261,
+            "without_sources": 0
+          },
+          "pdb_quote": {
+            "total": 390,
+            "with_sources": 389,
+            "without_sources": 1
+          },
+          "pdb_term": {
+            "total": 251,
+            "with_sources": 236,
+            "without_sources": 15
+          },
+          "pdb_medicine": {
+            "total": 218,
+            "with_sources": 218,
+            "without_sources": 0
+          },
+          "pdb_source": {
+            "total": 2636,
+            "with_sources": 2607,
+            "without_sources": 29
+          }
+        },
+        "focus_type": "pdb_medicine",
+        "incomplete_total": 0,
+        "items": [],
+        "note": "Le assenze sono segnali per una revisione. Non tutte le piante possiedono identificazioni o usi medicinali certi. Nessuna relazione viene creata automaticamente."
+      }
+    },
+    {
+      "type": "pdb_source",
+      "result": {
+        "counts": {
+          "pdb_plant": {
+            "total": 261,
+            "with_sources": 261,
+            "without_sources": 0
+          },
+          "pdb_quote": {
+            "total": 390,
+            "with_sources": 389,
+            "without_sources": 1
+          },
+          "pdb_term": {
+            "total": 251,
+            "with_sources": 236,
+            "without_sources": 15
+          },
+          "pdb_medicine": {
+            "total": 218,
+            "with_sources": 218,
+            "without_sources": 0
+          },
+          "pdb_source": {
+            "total": 2636,
+            "with_sources": 2607,
+            "without_sources": 29
+          }
+        },
+        "focus_type": "pdb_source",
+        "incomplete_total": 29,
+        "items": [
+          {
+            "id": 9931,
+            "type": "pdb_source",
+            "title": "Reproductive toxicity potentials of Salvia fruticosa (Labiatae) in rats",
+            "source_count": 0
+          },
+          {
+            "id": 9929,
+            "type": "pdb_source",
+            "title": "Assessment report on Salvia fruticosa Mill., folium",
+            "source_count": 0
+          },
+          {
+            "id": 9927,
+            "type": "pdb_source",
+            "title": "Kew POWO — Salvia fruticosa Mill.",
+            "source_count": 0
+          },
+          {
+            "id": 9924,
+            "type": "pdb_source",
+            "title": "TGA — Proposed changes to the Permissible Ingredients Determination: Low-negligible risk changes 2024-25 (outcome)",
+            "source_count": 0
+          },
+          {
+            "id": 9922,
+            "type": "pdb_source",
+            "title": "Maternal Reproductive Toxicity of Some Essential Oils and Their Constituents",
+            "source_count": 0
+          },
+          {
+            "id": 9920,
+            "type": "pdb_source",
+            "title": "Kew POWO — Petroselinum crispum subsp. crispum",
+            "source_count": 0
+          },
+          {
+            "id": 9918,
+            "type": "pdb_source",
+            "title": "Kew POWO — Petroselinum sativum Hoffm.",
+            "source_count": 0
+          },
+          {
+            "id": 9915,
+            "type": "pdb_source",
+            "title": "Effet des extraits de plantes médicinales sur la dissolution des calculs rénaux de cystine in vitro : étude à l’échelle mésoscopique",
+            "source_count": 0
+          },
+          {
+            "id": 9913,
+            "type": "pdb_source",
+            "title": "Pharmacological and toxicological effects of Paronychia argentea in experimental calcium oxalate nephrolithiasis in rats",
+            "source_count": 0
+          },
+          {
+            "id": 9911,
+            "type": "pdb_source",
+            "title": "Kew POWO — Paronychia argentea Lam.",
+            "source_count": 0
+          },
+          {
+            "id": 9908,
+            "type": "pdb_source",
+            "title": "Kew POWO — Matricaria aurea (Loefl.) Sch.Bip.",
+            "source_count": 0
+          },
+          {
+            "id": 9905,
+            "type": "pdb_source",
+            "title": "LiverTox — Germander",
+            "source_count": 0
+          },
+          {
+            "id": 9903,
+            "type": "pdb_source",
+            "title": "Postpartum hepatotoxicity due to herbal medicine Teucrium polium",
+            "source_count": 0
+          },
+          {
+            "id": 9901,
+            "type": "pdb_source",
+            "title": "Herb-induced hepatitis by Teucrium polium L.: report of two cases and review of the literature",
+            "source_count": 0
+          },
+          {
+            "id": 9899,
+            "type": "pdb_source",
+            "title": "Ethnobotanical survey in the Palestinian area: a classification of the healing potential of medicinal plants",
+            "source_count": 0
+          },
+          {
+            "id": 9897,
+            "type": "pdb_source",
+            "title": "Kew POWO — Teucrium capitatum L.",
+            "source_count": 0
+          },
+          {
+            "id": 9895,
+            "type": "pdb_source",
+            "title": "Kew POWO — Teucrium polium L.",
+            "source_count": 0
+          },
+          {
+            "id": 9892,
+            "type": "pdb_source",
+            "title": "A preliminary classification of the healing potential of medicinal plants, based on a rational analysis of an ethnopharmacological field survey among Bedouins in the Negev desert, Israel",
+            "source_count": 0
+          },
+          {
+            "id": 9890,
+            "type": "pdb_source",
+            "title": "Kew POWO — Phagnalon rupestre (L.) DC.",
+            "source_count": 0
+          },
+          {
+            "id": 8349,
+            "type": "pdb_source",
+            "title": "Rebecca Capua (2015) — La fabbricazione del papiro in Egitto",
+            "source_count": 0
+          },
+          {
+            "id": 7098,
+            "type": "pdb_source",
+            "title": "Pérez-Escobar et al. (2022) — DNA antico e origine delle angurie",
+            "source_count": 0
+          },
+          {
+            "id": 4711,
+            "type": "pdb_source",
+            "title": "Dafni e Böck 2019 — Anethum graveolens, tabella 2 p. 6",
+            "source_count": 0
+          },
+          {
+            "id": 4335,
+            "type": "pdb_source",
+            "title": "Dafni e Böck 2019 — Medicinal plants of the Bible revisited, berosh e Juniperus",
+            "source_count": 0
+          },
+          {
+            "id": 4207,
+            "type": "pdb_source",
+            "title": "Molecules 2018 — Composti fitotossici isolati da foglie di Xanthium spinosum",
+            "source_count": 0
+          },
+          {
+            "id": 4206,
+            "type": "pdb_source",
+            "title": "Xanthium spinosum 2014/2015 — xanthatina in esperimenti antitumorali e antivirali",
+            "source_count": 0
+          },
+          {
+            "id": 4205,
+            "type": "pdb_source",
+            "title": "Cornell Animal Science — Xanthium spp. e carbossiatrattiloside nelle plantule",
+            "source_count": 0
+          },
+          {
+            "id": 4204,
+            "type": "pdb_source",
+            "title": "Poison Control — Xanthium spinosum e Xanthium strumarium, semi tossici",
+            "source_count": 0
+          },
+          {
+            "id": 4061,
+            "type": "pdb_source",
+            "title": "Sherwin 2003 — Isaia 44:14, pioggia e alberi dell&#8217;idolatria",
+            "source_count": 0
+          },
+          {
+            "id": 4035,
+            "type": "pdb_source",
+            "title": "Hansen et al. 2025/2026 — Due rivoluzioni agricole nel Levante meridionale",
+            "source_count": 0
+          }
+        ],
+        "note": "Le assenze sono segnali per una revisione. Non tutte le piante possiedono identificazioni o usi medicinali certi. Nessuna relazione viene creata automaticamente."
+      }
+    }
+  ]
+}
