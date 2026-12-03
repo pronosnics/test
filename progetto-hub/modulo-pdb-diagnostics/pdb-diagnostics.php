@@ -2,12 +2,12 @@
 /**
  * Plugin Name: PDB Diagnostics
  * Description: Diagnostica proprietaria in sola lettura per Piante della Bibbia.
- * Version: 0.1.0
+ * Version: 0.1.1
  * Requires PHP: 7.4
  */
 if (!defined('ABSPATH')) exit;
 final class PDB_Diagnostics {
-    const VERSION='0.1.0';
+    const VERSION='0.1.1';
     const HOST='piantedellabibbia.altervista.org';
     const THEME='pdb-erbario-biblico-1-1-2';
     const PATHS=['front-page.php','header.php','footer.php','page-templates/hub.php','page-percorsi-tematici.php','assets/home-atlas.css','assets/hub-editorial.css','assets/editorial-shell.css','assets/hub-tables.js','style.css'];
@@ -99,7 +99,7 @@ final class PDB_Diagnostics {
         for($i=0;$i<=5;$i++){
             if(isset($seen[$url]))return ['verified'=>false,'error'=>'redirect_loop','chain'=>$chain];$seen[$url]=true;
             if($transport===null&&(!self::dns_ok()||!wp_http_validate_url($url)))return ['verified'=>false,'error'=>'dns_or_wp_validation','chain'=>$chain];
-            $args=['timeout'=>4,'redirection'=>0,'sslverify'=>true,'reject_unsafe_urls'=>true,'limit_response_size'=>self::MAX_BODY+1,'cookies'=>[],'headers'=>['Accept'=>'text/html, application/xml, text/xml;q=0.9'],'user-agent'=>'PDB-Diagnostics/0.1.0'];
+            $args=['timeout'=>4,'redirection'=>0,'sslverify'=>true,'reject_unsafe_urls'=>true,'limit_response_size'=>self::MAX_BODY+1,'cookies'=>[],'headers'=>['Accept'=>'text/html, application/xml, text/xml;q=0.9'],'user-agent'=>'PDB-Diagnostics/'.self::VERSION];
             $r=$transport===null?wp_safe_remote_get($url,$args):$transport($url,$args);
             if(is_wp_error($r))return ['verified'=>false,'error'=>'transport','transport_code'=>$r->get_error_code(),'transport_kind'=>stripos($r->get_error_message(),'CONNECT tunnel')!==false?'proxy_connect':(stripos($r->get_error_message(),'timed out')!==false?'timeout':'other'),'chain'=>$chain];
             $code=(int)wp_remote_retrieve_response_code($r);$loc=wp_remote_retrieve_header($r,'location');$chain[]=['url'=>$url,'status'=>$code,'location'=>is_string($loc)&&$loc!==''?(self::redirect($url,$loc)?$loc:'[destinazione non consentita]'):null];
@@ -110,7 +110,12 @@ final class PDB_Diagnostics {
     static function document($body,$xml){
         if(!class_exists('DOMDocument')||$body===''||strpos($body,"\0")!==false||!preg_match('//u',$body)||($xml&&preg_match('/<!\\s*(?:DOCTYPE|ENTITY)/i',$body)))return false;
         if($xml&&preg_match('/<\\?xml[^>]*encoding\\s*=\\s*["\']([^"\']+)["\']/i',$body,$m)&&strtolower($m[1])!=='utf-8')return false;
-        $prev=libxml_use_internal_errors(true);try{$dom=new DOMDocument();$ok=$xml?$dom->loadXML($body,LIBXML_NONET):$dom->loadHTML($body,LIBXML_NONET);return $ok?$dom:false;}catch(Throwable $e){return false;}finally{libxml_clear_errors();libxml_use_internal_errors($prev);}
+        $prev=libxml_use_internal_errors(true);try{$dom=new DOMDocument('1.0','UTF-8');
+            // Input bytes already passed strict UTF-8 validation. Supply encoding before HTML parsing.
+            $ok=$xml?$dom->loadXML($body,LIBXML_NONET):$dom->loadHTML('<?xml encoding="UTF-8">'.$body,LIBXML_NONET);
+            if(!$ok)return false;
+            if(!$xml){foreach(iterator_to_array($dom->childNodes) as $node){if($node->nodeType===XML_PI_NODE&&$node->nodeName==='xml'){$dom->removeChild($node);break;}}$dom->encoding='UTF-8';}
+            return $dom;}catch(Throwable $e){return false;}finally{libxml_clear_errors();libxml_use_internal_errors($prev);}
     }
     static function clip($s,$limit){$s=(string)$s;if(!preg_match('//u',$s))return '';if(strlen($s)<=$limit)return $s;$s=substr($s,0,$limit);while($s!==''&&!preg_match('//u',$s))$s=substr($s,0,-1);return $s;}
     static function window($a){$o=$a['offset']??0;$l=$a['limit']??50;if(!is_int($o)||!is_int($l)||$o<0||$o>100000||$l<1||$l>100)return self::error('window_invalid');return [$o,$l];}
@@ -128,13 +133,39 @@ final class PDB_Diagnostics {
         $r=self::fetch($a['url']??null);$body=$r['body']??'';unset($r['body']);$r['html']=stripos($r['content_type']??'','text/html')!==false?self::html($body,$w[0],$w[1],$anchor):['parsed'=>false];$r['browser_verified']=false;return $r;
     }
     static function sitemap_xml($body,$offset=0,$limit=50){
-        $dom=self::document($body,true);if(!$dom||!$dom->documentElement)return ['xml_parsed'=>false];$type=$dom->documentElement->localName;if(!in_array($type,['sitemapindex','urlset'],true))return ['xml_parsed'=>false];
-        $xp=new DOMXPath($dom);$nodes=$xp->query('/*[local-name()="'.$type.'"]/*[local-name()="'.($type==='sitemapindex'?'sitemap':'url').'"]/*[local-name()="loc"]');$rows=[];$n=0;foreach($nodes as $node){if($n++<$offset||count($rows)>=$limit)continue;$loc=trim($node->textContent);$rows[]=['loc'=>strlen($loc)<=2048?$loc:null,'allowed'=>self::url($loc)!==false];}
-        return ['xml_parsed'=>true,'type'=>$type,'total'=>$nodes->length,'offset'=>$offset,'next_offset'=>$offset+count($rows)<$nodes->length?$offset+count($rows):null,'entries'=>$rows];
+        $dom=self::document($body,true);
+        if(!$dom||!$dom->documentElement)return ['xml_parsed'=>false,'sitemap_structure_valid'=>false,'sitemap_error'=>'xml_parse_failed'];
+        $root=$dom->documentElement;$type=$root->localName;$ns='http://www.sitemaps.org/schemas/sitemap/0.9';
+        $invalid=function($reason)use($type){return ['xml_parsed'=>true,'sitemap_structure_valid'=>false,'sitemap_error'=>$reason,'type'=>$type,'entries'=>[]];};
+        if(!in_array($type,['sitemapindex','urlset'],true))return $invalid('root_invalid');
+        if($root->namespaceURI!==$ns)return $invalid('namespace_invalid');
+        $item=$type==='sitemapindex'?'sitemap':'url';$locations=[];
+        foreach($root->childNodes as $child){
+            if($child->nodeType===XML_TEXT_NODE&&trim($child->textContent)!=='')return $invalid('root_text_invalid');
+            if($child->nodeType!==XML_ELEMENT_NODE)continue;
+            if($child->namespaceURI!==$ns||$child->localName!==$item)return $invalid('item_invalid');
+            $locs=[];
+            foreach($child->childNodes as $field){
+                if($field->nodeType===XML_TEXT_NODE&&trim($field->textContent)!=='')return $invalid('item_text_invalid');
+                if($field->nodeType!==XML_ELEMENT_NODE||$field->localName!=='loc')continue;
+                if($field->namespaceURI!==$ns)return $invalid('loc_namespace_invalid');
+                foreach($field->childNodes as $part)if($part->nodeType===XML_ELEMENT_NODE)return $invalid('loc_markup_invalid');
+                $locs[]=trim($field->textContent);
+            }
+            if(count($locs)!==1||$locs[0]==='')return $invalid('loc_count_or_empty');
+            $loc=$locs[0];$u=parse_url($loc);
+            if(strlen($loc)>2048||preg_match('/[\\x00-\\x20\\x7f]/',$loc)||!is_array($u)||!in_array($u['scheme']??'',['http','https'],true)||empty($u['host'])||isset($u['user'])||isset($u['pass']))return $invalid('loc_url_invalid');
+            $locations[]=$loc;
+            if(count($locations)>50000)return $invalid('entry_limit');
+        }
+        if(!$locations)return $invalid('empty_sitemap');
+        $rows=[];foreach(array_slice($locations,$offset,$limit) as $loc)$rows[]=['loc'=>$loc,'allowed'=>self::url($loc)!==false];
+        $total=count($locations);
+        return ['xml_parsed'=>true,'sitemap_structure_valid'=>true,'sitemap_validation_scope'=>'root namespace, item and single nonempty absolute loc; not full XSD validation','type'=>$type,'total'=>$total,'offset'=>$offset,'next_offset'=>$offset+count($rows)<$total?$offset+count($rows):null,'entries'=>$rows];
     }
     static function sitemap_audit($a=[]){
         if($e=self::guard())return $e;$w=self::window($a);if(is_wp_error($w))return $w;$url=$a['url']??('https://'.self::HOST.'/sitemap_index.xml');if(!self::url($url)||!preg_match('~^/[a-z0-9_-]*sitemap[a-z0-9_-]*\\.xml$~i',parse_url($url,PHP_URL_PATH)??'')||parse_url($url,PHP_URL_QUERY)!==null)return self::error('sitemap_url_not_allowed');
-        $r=self::fetch($url);$body=$r['body']??'';unset($r['body']);$xml=($r['status']??0)===200&&preg_match('~^/[a-z0-9_-]*sitemap[a-z0-9_-]*\\.xml$~i',parse_url($r['final_url']??'',PHP_URL_PATH)??'')?self::sitemap_xml($body,$w[0],$w[1]):['xml_parsed'=>false];return array_merge($r,$xml);
+        $r=self::fetch($url);$body=$r['body']??'';unset($r['body']);$xml=($r['status']??0)===200&&preg_match('~^/[a-z0-9_-]*sitemap[a-z0-9_-]*\\.xml$~i',parse_url($r['final_url']??'',PHP_URL_PATH)??'')?self::sitemap_xml($body,$w[0],$w[1]):['xml_parsed'=>false,'sitemap_structure_valid'=>false,'sitemap_error'=>'http_or_final_url_invalid'];return array_merge($r,$xml);
     }
     static function register(){if(!function_exists('wp_register_ability'))return;$url=['type'=>'string','maxLength'=>2048];$window=['offset'=>['type'=>'integer','minimum'=>0,'maximum'=>100000],'limit'=>['type'=>'integer','minimum'=>1,'maximum'=>100]];$defs=['health'=>['health',[],[]],'theme-inventory'=>['theme_inventory',[],[]],'theme-read'=>['theme_read',['path'=>['type'=>'string','enum'=>self::PATHS]],['path']],'navigation'=>['navigation',[],[]],'hub-audit'=>['hub_audit',[],[]],'http-audit'=>['http_audit',array_merge(['url'=>$url,'anchor'=>['type'=>'string','maxLength'=>256]],$window),['url']],'sitemap-audit'=>['sitemap_audit',array_merge(['url'=>$url],$window),[]]];
         foreach($defs as $name=>$d)wp_register_ability('pdbdiag/'.$name,['label'=>'PDB Diagnostics '.$name,'description'=>'Diagnostica amministrativa in sola lettura; nessuna modifica WordPress.','category'=>'site','input_schema'=>['type'=>'object','properties'=>$d[1],'required'=>$d[2],'additionalProperties'=>false],'output_schema'=>['type'=>'object','additionalProperties'=>true],'permission_callback'=>[self::class,'permission'],'execute_callback'=>[self::class,$d[0]],'meta'=>['public'=>true,'show_in_rest'=>false,'mcp'=>['public'=>true],'annotations'=>['readonly'=>true,'destructive'=>false,'idempotent'=>true]]]);
