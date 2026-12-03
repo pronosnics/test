@@ -56,7 +56,23 @@ gate('preview noindex core robots',apply_filters('wp_robots',['index'=>true])===
 gate('preview canonical suppressed',apply_filters('wpseo_canonical','https://example.invalid/')===false&&apply_filters('redirect_canonical','https://example.invalid/')===false);
 gate('private cache directive',defined('DONOTCACHEPAGE')&&DONOTCACHEPAGE);
 gate('template resolves only to candidate',PDB_B02_Preview::template('public.php')===WP_PLUGIN_DIR.'/pdb-atlas-preview/preview-template.php');
-$queries=[];add_filter('query',function($sql)use(&$queries){$queries[]=$sql;return $sql;},PHP_INT_MAX);
+$queries=[];$nonselect_traces=[];
+add_filter('query',function($sql)use(&$queries,&$nonselect_traces){
+    $queries[]=$sql;
+    if(!preg_match('/^\s*SELECT\b/i',$sql)){
+        preg_match('/VALUES\s*\(\s*[\x27\x22]([A-Za-z0-9_-]+)[\x27\x22]/i',$sql,$key);
+        $trace=array_column(debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS,20),'function');
+        $nonselect_traces[]=['key'=>$key[1]??'unidentified','functions'=>$trace];
+    }
+    return $sql;
+},PHP_INT_MAX);
+$start=hrtime(true);
+$direct=PDB_B02_Interface::wordpress($wpdb,PDB_B02_Presentation::local_url(get_permalink(131),home_url('/')),PDB_B02_Preview::$state,PDB_B02_Preview::$route);
+$direct_nonselect=array_filter($queries,static function($x){return !preg_match('/^\s*SELECT\b/i',$x);});
+gate('candidate direct render SELECT only',count($direct_nonselect)===0&&strpos($direct,'Fico fixture')!==false);
+echo 'DIRECT OBSERVATION '.count($queries).' queries, '.round((hrtime(true)-$start)/1000000,2).' ms'.PHP_EOL;
+$queries=[];$nonselect_traces=[];
+$start=hrtime(true);
 ob_start();include PDB_B02_Preview::template('public.php');$html=ob_get_clean();
 gate('actual theme shell and candidate body',strpos($html,'pdb-shell')!==false&&strpos($html,'pdb-shell-footer')!==false&&strpos($html,'Fico fixture')!==false&&strpos($html,'<i>Ficus carica</i>')!==false);
 gate('public content not rendered inside private preview',strpos($html,'PUBLIC CATALOG FIXTURE')===false);
@@ -66,6 +82,8 @@ gate('preview form and reset preserve nonce',strpos($html,'name="pdb_atlas_nonce
 gate('actual robots noindex metadata',preg_match('/<meta[^>]+name=["\']robots["\'][^>]+content=["\'][^"\']*noindex/i',$html)===1);
 $nonselect=array_filter($queries,static function($x){return !preg_match('/^\s*SELECT\b/i',$x);});
 foreach($nonselect as $sql){preg_match('/^\s*(\w+)(?:\s+(?:INTO|FROM|TABLE))?\s+`?([A-Za-z0-9_]+)`?/i',$sql,$m);echo 'NONSELECT '.($m[1]??'unknown').' '.($m[2]??'unknown').PHP_EOL; if(preg_match('/(?:option_name|meta_key)\s*=\s*[\x27\x22]([A-Za-z0-9_-]+)[\x27\x22]/i',$sql,$key))echo 'KEY '.$key[1].PHP_EOL;}
+foreach($nonselect_traces as $trace)echo 'TRACE '.json_encode($trace).PHP_EOL;
 gate('no writes observed during renderer',count($nonselect)===0);
+echo 'SHELL RENDER '.round((hrtime(true)-$start)/1000000,2).' ms; peak '.memory_get_peak_usage(true).' bytes'.PHP_EOL;
 echo 'OBSERVATION '.(count($queries)-count($nonselect)).' SELECT and '.count($nonselect).' non-SELECT during rendered fixture'.PHP_EOL;
 echo "PREVIEW WP RESULT $n checks, $fail failed\n";exit($fail?1:0);
