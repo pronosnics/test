@@ -1,0 +1,147 @@
+{
+  "phase": "A8-P05-L02",
+  "date": "2026-12-03",
+  "status": "applied_verified_pending_approval",
+  "approval_L01_commit": "baee54711c4fca32bbb921b6e1fc3bf593f86a74",
+  "manifest": [
+    {
+      "file": "APPARATI_A8_P05_L02_SNAPSHOT_BEFORE_B01_2026-12-03.json",
+      "blob": "4307aa8b5cb2d43248b71008ddc322760be13a5f"
+    },
+    {
+      "file": "APPARATI_A8_P05_L02_SNAPSHOT_BEFORE_B02_2026-12-03.json",
+      "blob": "534c3d2f11a4dbdb0da18e2f9e039836a39a7687"
+    },
+    {
+      "file": "APPARATI_A8_P05_L02_APPLICAZIONE_382_2026-12-03.json",
+      "blob": "f38cf407b8b427a4e62034704fef154bd3e498a4"
+    },
+    {
+      "file": "APPARATI_A8_P05_L02_APPLICAZIONE_271_2026-12-03.json",
+      "blob": "728c7c8609b5252b89115ab223c33e02775aa41d"
+    },
+    {
+      "file": "APPARATI_A8_P05_L02_APPLICAZIONE_274_2026-12-03.json",
+      "blob": "bf8f2e994d1305c22c9b76dc428210a331abca53"
+    },
+    {
+      "file": "APPARATI_A8_P05_L02_APPLICAZIONE_195_2026-12-03.json",
+      "blob": "85af211b7044aa67fa8663c312753c5565bd6a20"
+    }
+  ],
+  "checks": {
+    "backup_each_write": [
+      {
+        "id": 382,
+        "age_seconds": 80044,
+        "status": "recent_success_database_reported"
+      },
+      {
+        "id": 271,
+        "age_seconds": 80076,
+        "status": "recent_success_database_reported"
+      },
+      {
+        "id": 274,
+        "age_seconds": 80107,
+        "status": "recent_success_database_reported"
+      },
+      {
+        "id": 195,
+        "age_seconds": 80140,
+        "status": "recent_success_database_reported"
+      }
+    ],
+    "schema_confirmed": true,
+    "exact_before_snapshots": 4,
+    "exact_after_snapshots": 4,
+    "relations_unchanged": {
+      "source_citations": 14,
+      "passage_terms": 7,
+      "identifications": 9
+    },
+    "total_relations_unchanged": 30,
+    "renderer_local_positive": 4,
+    "public_http_verified": false
+  },
+  "operations": [
+    {
+      "id": 382,
+      "before": "Isaia 9:10",
+      "after": "Isaia 9:10 (Diodati; 9:9 nella numerazione ebraica)",
+      "version_before": "2026-11-27 03:00:44",
+      "version_after": "2026-11-27 03:00:44",
+      "updated_fields": [
+        "pdb_reference_label"
+      ],
+      "exact": true,
+      "relations_exact": true,
+      "status": "publish"
+    },
+    {
+      "id": 271,
+      "before": "1 Re 4:33",
+      "after": "1 Re 4:33 (Diodati; 5:13 CEI 2008)",
+      "version_before": "2026-12-02 10:53:12",
+      "version_after": "2026-12-02 10:53:12",
+      "updated_fields": [
+        "pdb_reference_label"
+      ],
+      "exact": true,
+      "relations_exact": true,
+      "status": "publish"
+    },
+    {
+      "id": 274,
+      "before": "Salmi 92:12",
+      "after": "Salmi 92:12 (Diodati; 92:13 CEI 2008)",
+      "version_before": "2026-11-27 03:00:31",
+      "version_after": "2026-11-27 03:00:31",
+      "updated_fields": [
+        "pdb_reference_label"
+      ],
+      "exact": true,
+      "relations_exact": true,
+      "status": "publish"
+    },
+    {
+      "id": 195,
+      "before": "Numeri 13:24–25 (Diodati storica)",
+      "after": "Numeri 13:24–25 (Diodati storica; il versetto del grappolo è 13:23 CEI 2008)",
+      "version_before": "2026-11-25 17:46:54",
+      "version_after": "2026-11-25 17:46:54",
+      "updated_fields": [
+        "pdb_reference_label"
+      ],
+      "exact": true,
+      "relations_exact": true,
+      "status": "publish"
+    }
+  ],
+  "notes": [
+    "Meta-only native updates did not change modified_gmt on any record; version alone cannot detect meta-only concurrent edits. Exact prewrite and postwrite exported snapshots verified, not transactional atomicity.",
+    "First multi-call read-only snapshot batch exceeded call limit after L01 approval saved; split into two verified batches, no writes before both saved.",
+    "Correct relation count is 30 (14 source citations,7 passage terms,9 identifications), not preliminary commentary 32.",
+    "Backup metadata only; no physical file or restore verification. Renderer local diagnostic only; not public HTTP or visible-label HTML certification. Other fields verified within full atlas-get export; no claim about unexposed DB fields."
+  ],
+  "constraints": {
+    "wordpress_writes": 4,
+    "only_field": "pdb_reference_label",
+    "new_relations": 0,
+    "retired_relations": 0,
+    "WPVibe": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "P04": "closed",
+    "P05_L01": "approved",
+    "P05_L02": "applied_pending_approval",
+    "P05_L03_L06": "not_started",
+    "P06": "not_started",
+    "B": "not_started",
+    "all_reserves_retained": true,
+    "orphan_1059": "untouched",
+    "native_merge_block": "unchanged",
+    "capua": "blocked"
+  },
+  "next": "Approval of L02; explicit separate authorization L03; fresh valid backup and schema, 14 approved pairs only, recheck versions/full snapshots, sources and duplicates before each write; no conditional Capua or reconciliation."
+}
