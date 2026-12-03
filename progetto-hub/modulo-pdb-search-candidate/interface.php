@@ -1,0 +1,97 @@
+<?php
+/** B02-L04 isolated candidate: no hooks, no endpoint, no activation. */
+if (!defined('ABSPATH')) exit;
+require_once __DIR__.'/faceted-provider.php';
+final class PDB_B02_Interface {
+    const TYPES=['all'=>'Tutto l’Atlante','pdb_plant'=>'Piante','pdb_quote'=>'Passi biblici','pdb_term'=>'Nomi biblici','pdb_medicine'=>'Usi medicinali','pdb_source'=>'Fonti'];
+    const MODES=['direct'=>'Ricerca nelle schede','plants_by_passage'=>'Piante nei passi biblici','plants_by_term'=>'Piante associate ai nomi biblici','plants_by_source'=>'Piante nelle fonti delle identificazioni'];
+    const LABELS=['family_id'=>'Famiglia botanica (ID)','nonmedical_use'=>'Menzione di uso non medicinale','book'=>'Libro biblico (etichetta esatta)','book_code'=>'Codice libro','testament'=>'Testamento (etichetta esatta)','testament_group'=>'Gruppo di etichette bibliche','source_type'=>'Tipologia della fonte (esatta)','historical_use'=>'Menzione storica','evidence_level'=>'Livello di evidenza (esatto)','medicine_part'=>'Parte vegetale (esatta)'];
+    const GROUPS=['AT'=>'Antico Testamento (etichette AT/OT)','NT'=>'Nuovo Testamento','deuterocanonical'=>'Etichette deuterocanoniche','apocryphal'=>'Tradizione apocrifa'];
+    const STATUS=['consolidata'=>'Consolidata','probabile'=>'Probabile','controversa'=>'Controversa'];
+    static function parse($input){
+        $keys=array_merge(['q','type','mode','status','page'],array_keys(self::LABELS));
+        if(!is_array($input)||array_diff(array_keys($input),$keys))return null;
+        foreach($input as $v)if(!is_string($v)||strlen($v)>480||!preg_match('//u',$v)||preg_match('/[\x00-\x1f\x7f]/',$v))return null;
+        $mode=$input['mode']??'direct';$type=$input['type']??'all';
+        if(!isset(self::MODES[$mode],self::TYPES[$type]))return null;
+        $page=$input['page']??'1';
+        if(!preg_match('/\A[1-9][0-9]{0,5}\z/',$page)||(int)$page>100000)return null;
+        $req=['type'=>$type,'query'=>trim($input['q']??''),'page'=>(int)$page,'per'=>12];
+        $end=$type;$status=$input['status']??'';
+        if($mode!=='direct'){
+            if(!in_array($type,['all','pdb_plant'],true))return null;
+            $end=['plants_by_passage'=>'pdb_quote','plants_by_term'=>'pdb_term','plants_by_source'=>'pdb_source'][$mode];
+            $scope=['plants_by_passage'=>'quote_id','plants_by_term'=>'term_id','plants_by_source'=>'source_id'][$mode];
+            $req+=['kind'=>'identifications','filters'=>[],'target'=>'plant_id','text_scope'=>$scope];
+            $req['type']='pdb_plant';
+            if($status!==''){if(!isset(self::STATUS[$status]))return null;$req['filters']['status']=$status;}
+        }elseif($status!=='')return null;
+        foreach(self::LABELS as $k=>$label){
+            $v=trim($input[$k]??'');if($v==='')continue;
+            $def=PDB_B02_Faceted::FACETS[$k];
+            if($mode==='direct'){$scope='target';if($def[0]!==$end)return null;}
+            elseif($def[0]==='pdb_plant')$scope='target';
+            elseif($def[0]===$end)$scope=$req['text_scope'];
+            else return null;
+            if($k==='family_id'){$v=PDB_B02_Relations::id($v);if(!$v)return null;}
+            $req['facets'][$scope][$k]=$v;
+        }
+        return PDB_B02_Faceted::validate($req);
+    }
+    static function e($v){return htmlspecialchars((string)$v,ENT_QUOTES|ENT_SUBSTITUTE,'UTF-8');}
+    static function path($p){return is_string($p)&&preg_match('~\A/(?!/)[A-Za-z0-9/_%.-]*\z~D',$p)&&!preg_match('~(?:^|/)\.\.?(?:/|$)|%~',$p);}
+    static function url($path,$state,$page){unset($state['page']);$state=array_filter($state,static function($v){return is_string($v)&&$v!=='';});$state['page']=(string)$page;return $path.'?'.http_build_query(['pdb_search'=>$state],'','&',PHP_QUERY_RFC3986);}
+    static function select($key,$label,$values,$state){
+        $h='<label class="pdb-b02-field"><span>'.self::e($label).'</span><select name="pdb_search['.self::e($key).']">';
+        foreach($values as $v=>$name)$h.='<option value="'.self::e($v).'"'.(($state[$key]??'')===(string)$v?' selected':'').'>'.self::e($name).'</option>';
+        return $h.'</select></label>';
+    }
+    static function field($key,$label,$state){
+        return '<label class="pdb-b02-field"><span>'.self::e($label).'</span><input name="pdb_search['.self::e($key).']" maxlength="160" value="'.self::e(is_string($state[$key]??null)?$state[$key]:'').'"></label>';
+    }
+    static function render($path,$state,$result,$resolve){
+        if(!self::path($path)||!is_array($state)||!is_callable($resolve))return '';
+        $req=self::parse($state);$safe=$req===null?[]:$state;
+        $h='<section class="pdb-b02" aria-label="Consultazione dell’Atlante"><header class="pdb-b02-hero"><p class="pdb-b02-kicker">Erbario biblico · Atlante</p><h2>Esplora le piante della Bibbia</h2><p>Cerca specie, passi, nomi biblici, usi medicinali e fonti documentarie.</p></header>';
+        $h.='<form class="pdb-b02-form" method="get" action="'.self::e($path).'">'.self::field('q','Cerca nell’Atlante',$safe);
+        $h.='<div class="pdb-b02-grid">'.self::select('type','Tipo di scheda',self::TYPES,$safe+['type'=>'all']).self::select('mode','Percorso di ricerca',self::MODES,$safe+['mode'=>'direct']).'</div>';
+        $h.='<details'.(count($safe)>3?' open':'').'><summary>Filtri avanzati</summary><p>Per i filtri di una scheda scegli il tipo corrispondente; nei percorsi collegati il testo cerca nel passo, nome o fonte scelti. Lascia vuoti i filtri non pertinenti.</p><div class="pdb-b02-grid">';
+        $h.=self::select('status','Stato della singola identificazione',[''=>'Qualsiasi']+self::STATUS,$safe);
+        foreach(self::LABELS as $k=>$label)$h.=$k==='testament_group'?self::select($k,$label,[''=>'Qualsiasi']+self::GROUPS,$safe):self::field($k,$label,$safe);
+        $h.='</div><p>Le menzioni storiche non attestano efficacia clinica; le etichette bibliche non ridefiniscono il canone.</p></details><div class="pdb-b02-actions"><button type="submit">Cerca</button><a href="'.self::e($path).'">Azzera filtri</a></div></form>';
+        if($req===null||!is_array($result)||isset($result['error']))return $h.'<p role="alert">Ricerca non disponibile o filtri incompatibili. Controlla i filtri e riprova.</p></section>';
+        foreach(['total','page','pages'] as $k)if(!isset($result[$k])||!is_int($result[$k])||$result[$k]<0)return $h.'<p role="alert">Risposta non disponibile.</p></section>';
+        if(!isset($result['items'])||!is_array($result['items'])||count($result['items'])>12||$result['page']!==$req['page'])return $h.'<p role="alert">Risposta non disponibile.</p></section>';
+        // Resolve every result before rendering; any drift fails closed, not a misleading partial count.
+        $cards=[];foreach($result['items'] as $item){
+            $id=$item['id']??null;$type=$item['type']??null;
+            if(!is_int($id)||$id<1||!is_string($type)||!isset(self::TYPES[$type])||$type==='all')return $h.'<p role="alert">Risultati cambiati. Riprova.</p></section>';
+            $row=$resolve($id,$type);
+            if(!is_array($row)||($row['type']??null)!==$type||($row['status']??null)!=='publish'||($row['password']??null)!==''||!is_string($row['title']??null)||!self::path($row['path']??null))return $h.'<p role="alert">Risultati cambiati. Riprova.</p></section>';
+            $match=$item['match']??'';$why=$match==='browse'?'Consultazione':($match==='primary_reference_overlap'?'Riferimento biblico corrispondente':(strpos((string)$match,'lexicon_')===0?'Pertinenza lessicale da verificare':($match==='body_mention'?'Menzione nel testo':'Corrispondenza nella ricerca')));
+            $cards[]='<article class="pdb-b02-card"><p class="pdb-b02-kicker">'.self::e(self::TYPES[$type]).'</p><h3><a href="'.self::e($row['path']).'">'.self::e($row['title']).'</a></h3><p>'.self::e($why).'</p>'.(!empty($item['evidence'])?'<p>'.count($item['evidence']).' identificazioni documentate corrispondenti; non indicano certezza globale.</p>':'').'</article>';
+        }
+        $h.='<h2 class="pdb-b02-results">'.self::e($result['total']).' risultati</h2>';
+        if(!$cards)$h.='<p>'.($result['total']?'Nessun risultato in questa pagina. Torna alla prima pagina.':'Nessuna corrispondenza. Prova a ridurre i filtri o cambiare il testo.').'</p>';
+        else $h.='<div class="pdb-b02-cards">'.implode('',$cards).'</div>';
+        if($result['pages']>1||$result['page']>1){$h.='<nav class="pdb-b02-pages" aria-label="Pagine dei risultati">';
+            if($result['page']>1)$h.='<a href="'.self::e(self::url($path,$safe,1)).'">Prima</a><a href="'.self::e(self::url($path,$safe,$result['page']-1)).'">Precedente</a>';
+            $h.='<span>Pagina '.self::e($result['page']).' di '.self::e($result['pages']).'</span>';
+            if($result['page']<$result['pages'])$h.='<a href="'.self::e(self::url($path,$safe,$result['page']+1)).'">Successiva</a>';
+            $h.='</nav>';
+        }
+        return $h.'</section>';
+    }
+    // Integration seam only. Caller must supply a trusted local page path, unslashed
+    // namespaced GET state, and an approved invocation context; never auto-run.
+    static function wordpress($db,$path,$state){
+        $req=self::parse($state);$result=$req===null?['error'=>'invalid']:PDB_B02_Faceted_Provider::run($db,$req);
+        return self::render($path,$state,$result,static function($id,$type){
+            $p=get_post($id);
+            if(!$p||$p->post_type!==$type||$p->post_status!=='publish'||$p->post_password!=='')return null;
+            $url=get_permalink($p);$home=wp_parse_url(home_url('/'));$parts=wp_parse_url($url);
+            if(!is_array($parts)||!is_array($home)||($parts['host']??null)!==($home['host']??null)||($parts['scheme']??null)!==($home['scheme']??null)||($parts['port']??null)!==($home['port']??null)||isset($parts['user'],$parts['pass'])||isset($parts['query'])||isset($parts['fragment']))return null;
+            return ['type'=>$p->post_type,'status'=>$p->post_status,'password'=>$p->post_password,'title'=>PDB_B02_Search::clean($p->post_title),'path'=>$parts['path']??''];
+        });
+    }
+}
