@@ -56,7 +56,7 @@ final class PDB_B02_Interface {
         $hidden='';foreach($route as $k=>$v)$hidden.='<input type="hidden" name="'.self::e($k).'" value="'.self::e($v).'">';
         $reset=$path.($route?'?'.http_build_query($route,'','&',PHP_QUERY_RFC3986):'');
         $h='<section class="pdb-b02'.($landing?' pdb-b02-landing':'').'" aria-label="Consultazione dell’Atlante">';
-        $h.='<header class="pdb-b02-hero"><p class="pdb-b02-kicker">Botanica · Filologia · Storia</p><h2>'.($landing?'Alla scoperta delle piante della Bibbia':'Esplora l’Atlante').'</h2><p>Specie botaniche, Sacre Scritture, lingue antiche e fonti scientifiche.</p></header>';
+        $h.='<header class="pdb-b02-hero"><p class="pdb-b02-kicker">Botanica · Filologia · Storia</p><h1>'.($landing?'Alla scoperta delle piante della Bibbia':'Esplora l’Atlante').'</h1><p>Specie botaniche, Sacre Scritture, lingue antiche e fonti scientifiche.</p></header>';
         $h.='<form class="pdb-b02-form" method="get" action="'.self::e($path).'">'.$hidden.'<label class="pdb-b02-field pdb-b02-search"><span>Cerca nell’Atlante</span><input type="search" name="pdb_search[q]" maxlength="160" placeholder="Pianta, versetto, nome antico o fonte…" value="'.self::e($safe['q']??'').'" dir="auto"></label>';
         $h.='<details class="pdb-b02-options"'.(!$landing?' open':'').'><summary>Ambito e percorso di ricerca</summary><div class="pdb-b02-grid">'.self::select('type','Tipo di scheda',self::TYPES,$safe+['type'=>'all']).self::select('mode','Percorso di ricerca',self::MODES,$safe+['mode'=>'direct']).'</div></details>';
         $h.='<details'.(count(array_intersect_key(array_filter($safe,static function($v){return $v!=='';}),self::LABELS+['status'=>'']))>0?' open':'').'><summary>Filtri avanzati</summary><p>Per i filtri di una scheda scegli il tipo corrispondente; nei percorsi collegati il testo cerca nel passo, nome o fonte scelti. Lascia vuoti i filtri non pertinenti. Cambiando percorso o tipo, i filtri non applicabili vengono esclusi (con JavaScript attivo).</p><div class="pdb-b02-grid">';
@@ -95,6 +95,7 @@ final class PDB_B02_Interface {
             $details='';
             foreach($row['details']??[] as $d){
                 if(!is_string($d['label']??null)||!is_string($d['value']??null))continue;
+                if($type==='pdb_plant'&&$d['label']==='Nome scientifico'&&$d['value']!==''&&stripos($row['title'],$d['value'])!==false)continue;
                 $value=self::e($d['value']);
                 if(!empty($d['italic']))$value='<i>'.$value.'</i>';
                 if(!empty($d['bidi']))$value='<bdi dir="auto">'.$value.'</bdi>';
@@ -137,9 +138,20 @@ final class PDB_B02_Interface {
         else $h.='<div class="pdb-b02-cards">'.implode('', $landing?array_slice($cards,0,6):$cards).'</div>';
         $h.=str_replace('aria-label="Pagine dei risultati"','aria-label="Paginazione in fondo ai risultati"',$nav).'</div>';
         if($landing&&$paths){
-            $h.='<aside class="pdb-b02-paths"><h2>Percorsi tematici</h2><p>Approfondisci le relazioni fra botanica, storia e Scritture.</p><div>';
-            foreach($paths as $link)if(self::path($link['path']??null)&&is_string($link['title']??null))$h.='<a href="'.self::e($link['path']).'">'.self::e($link['title']).' <span aria-hidden="true">›</span></a>';
-            $h.='</div></aside>';
+            $h.='<section class="pdb-b02-paths" aria-labelledby="pdb-b02-paths-title"><div class="pdb-b02-paths-head"><h2 id="pdb-b02-paths-title">Percorsi tematici</h2><p>Approfondisci le relazioni fra botanica, storia e Scritture.</p></div><div class="pdb-b02-path-grid">';
+            $index='';
+            foreach($paths as $link){
+                if(!self::path($link['path']??null)||!is_string($link['title']??null))continue;
+                if(!empty($link['index'])){$index='<a class="pdb-b02-path-index" href="'.self::e($link['path']).'">Tutti i percorsi tematici <span aria-hidden="true">›</span></a>';continue;}
+                $img=$link['image']??null;$cover='';
+                if(is_array($img)&&self::path($img['path']??null)&&is_int($img['width']??null)&&is_int($img['height']??null)&&$img['width']>0&&$img['height']>0){
+                    $cover='<figure class="pdb-b02-path-cover"><img src="'.self::e($img['path']).'" width="'.$img['width'].'" height="'.$img['height'].'" alt="'.self::e($img['alt']??'').'" loading="lazy" decoding="async"></figure>';
+                }
+                $h.='<article class="pdb-b02-path-card'.($cover!==''?' has-cover':'').'"><a href="'.self::e($link['path']).'">'.$cover.'<div class="pdb-b02-path-body"><h3>'.self::e($link['title']).'</h3>';
+                if(!empty($link['description'])&&is_string($link['description']))$h.='<p>'.self::e($link['description']).'</p>';
+                $h.='<span class="pdb-b02-path-cta">Leggi il percorso <span aria-hidden="true">›</span></span></div></a></article>';
+            }
+            $h.='</div>'.$index.'</section>';
         }
         return $h.'</section>';
     }
@@ -164,9 +176,11 @@ final class PDB_B02_Interface {
             }
             foreach($result['items'] as $item)if(!isset($featured[$item['id']]))$featured[$item['id']]=$item;
             $result['items']=array_slice(array_values($featured),0,12);
-            foreach([778,8772,8771,8767] as $id){
+            $hubs=[778=>'Sette specie della Terra Promessa',8770=>'Le quattro specie di Sukkot',8771=>'Cereali e legumi',8772=>'Spezie, aromi e resine',8773=>'Alberi da frutto',8774=>'Identificazioni controverse',8775=>'Nomi e lingue antiche',8776=>'Medicina storica',8767=>'Tutti i percorsi tematici'];
+            foreach($hubs as $id=>$title){
                 $p=PDB_B02_Presentation::public_post($id,'page');
-                if($p&&($url=PDB_B02_Presentation::local_url(get_permalink($p),home_url('/')))!==null)$paths[]=['title'=>PDB_B02_Search::clean($p->post_title),'path'=>$url];
+                if(!$p||($url=PDB_B02_Presentation::local_url(get_permalink($p),home_url('/')))===null)continue;
+                $paths[]=['title'=>$title,'path'=>$url,'description'=>PDB_B02_Search::clean($p->post_excerpt),'image'=>$id===8767?null:PDB_B02_Presentation::image($id,'page'),'index'=>$id===8767];
             }
         }
         $families=[];$terms=get_terms(['taxonomy'=>'pdb_family','hide_empty'=>true,'number'=>500]);
