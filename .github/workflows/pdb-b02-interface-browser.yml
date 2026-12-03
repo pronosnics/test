@@ -1,0 +1,36 @@
+name: PDB B02-L04 synthetic browser tests
+on:
+  push:
+    branches: [pdb-b02-l04-interface-candidate]
+    paths:
+      - '.github/workflows/pdb-b02-interface-browser.yml'
+      - 'progetto-hub/modulo-pdb-search-candidate/interface.*'
+      - 'progetto-hub/modulo-pdb-search-candidate/tests/interface-browser.*'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Synthetic viewport and progressive form tests
+        working-directory: progetto-hub/modulo-pdb-search-candidate
+        run: |
+          set -eu
+          node --check interface.js
+          php -l tests/interface-browser.php
+          google-chrome --version
+          php -S 127.0.0.1:8765 > /tmp/pdb-l04-server.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" || true' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8765/tests/interface-browser.php > /dev/null; then break; fi
+            sleep 0.3
+          done
+          google-chrome --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --virtual-time-budget=15000 --dump-dom http://127.0.0.1:8765/tests/interface-browser.html > /tmp/pdb-l04-dom.html
+          cat /tmp/pdb-l04-dom.html
+          grep -q 'data-result="PASS"' /tmp/pdb-l04-dom.html
+          grep -q '55 browser assertions passed' /tmp/pdb-l04-dom.html
