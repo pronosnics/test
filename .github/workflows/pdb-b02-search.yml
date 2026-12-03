@@ -1,0 +1,37 @@
+name: PDB B02-L02 isolated search candidate
+on:
+  push:
+    branches: [pdb-b02-l02-search-candidate]
+    paths:
+      - '.github/workflows/pdb-b02-search.yml'
+      - 'progetto-hub/modulo-pdb-search-candidate/**'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4','8.0','8.4']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Pin reviewed candidate and fixture
+        run: |
+          cd progetto-hub/modulo-pdb-search-candidate
+          test "$(git hash-object search-engine.php)" = 1959bdc3bc55d3b6f63d6c4fdc5dad941c32123b
+          test "$(git hash-object wordpress-provider.php)" = 581db98dbfe1eef6987899d0286b01a4f9cd1cf0
+          test "$(git hash-object tests/test.php)" = df5bda863211c99501fbd8d2d7db02089636e195
+      - name: Offline lint and test against G02 snapshots
+        run: |
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD:/repo:ro" php:${{ matrix.php }}-cli sh -ec '
+            php -v
+            cd /repo/progetto-hub/modulo-pdb-search-candidate
+            php -l search-engine.php
+            php -l wordpress-provider.php
+            php -l tests/test.php
+            php tests/test.php /repo/grilli-caiola-bibbia
+          '
