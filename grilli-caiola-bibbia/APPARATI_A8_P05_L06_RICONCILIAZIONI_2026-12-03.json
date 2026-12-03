@@ -1,0 +1,508 @@
+{
+  "manifest": [
+    {
+      "file": "APPARATI_A8_P05_L04_VERBALE_CONCLUSIVO_2026-12-03.json",
+      "blob": "3ca0ce6d5413d46db767de3b53c8c5d372222199"
+    },
+    {
+      "file": "APPARATI_A8_P05_L05_JOURNAL_2026-12-03.json",
+      "blob": "b02821f3cfc2b696ca017652f0f86d69810c6447"
+    },
+    {
+      "file": "APPARATI_A8_P05_L01_SNAPSHOT_RICONCILIAZIONI_2026-12-03.json",
+      "blob": "45c16da85dbfa9fa1a11105817d376de02a44d63"
+    }
+  ],
+  "checks": {
+    "canonical_repeats_exact": true,
+    "retired_absent": true,
+    "native_journal_exact": false,
+    "orphan_exact": true,
+    "canonical_orphan_exact": true,
+    "quote_2718_exact": true,
+    "pending": null,
+    "renderer_positive": 7
+  },
+  "live": {
+    "kind": "source_citations",
+    "total": 2,
+    "items": [
+      {
+        "id": "1864",
+        "source_id": "2706",
+        "object_type": "pdb_quote",
+        "object_id": "2718",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Judges8:7 barqanim H1303",
+        "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+        "checked_at": "2026-12-03 08:54:23"
+      },
+      {
+        "id": "1865",
+        "source_id": "135",
+        "object_type": "pdb_quote",
+        "object_id": "2718",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Moldenke1952 p206-207",
+        "claim_summary": "Palestine bramble one possible source of biblical briers.",
+        "checked_at": "2026-12-03 08:54:23"
+      }
+    ],
+    "next_after_id": null,
+    "possible_duplicates": [],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "orphan": {
+    "kind": "source_citations",
+    "total": 4,
+    "items": [
+      {
+        "id": "1056",
+        "source_id": "135",
+        "object_type": "pdb_plant",
+        "object_id": "1924",
+        "page_start": "121",
+        "page_end": "122",
+        "locator": "Moldenke 1952, voce 120 Juniperus oxycedrus, Geremia 17:6 e 48:6",
+        "claim_summary": "Ipotesi di ar-ar e aro-er come ginepro pungente; Post, tradizioni arabe e esclusione storica delle tamerici da riesaminare.",
+        "checked_at": "2026-11-20 13:43:47"
+      },
+      {
+        "id": "1057",
+        "source_id": "136",
+        "object_type": "pdb_plant",
+        "object_id": "1924",
+        "page_start": "226",
+        "page_end": "228",
+        "locator": "Duke 2008 Cade Juniper, Juniperus oxycedrus",
+        "claim_summary": "Ipotesi biblica e nomi, confronto con J. phoenicea, oli di cade e rischi tossicologici; J. macrocarpa oggi taxon distinto.",
+        "checked_at": "2026-11-20 13:43:48"
+      },
+      {
+        "id": "1058",
+        "source_id": "1554",
+        "object_type": "pdb_plant",
+        "object_id": "1924",
+        "page_start": "117",
+        "page_end": "117",
+        "locator": "Zohary 1982 Phoenician Juniper, Geremia 17:5-6",
+        "claim_summary": "Zohary privilegia Juniperus phoenicea, non J. oxycedrus, per l'arbusto isolato del deserto: identificazione tuttavia controversa.",
+        "checked_at": "2026-11-20 13:43:50"
+      },
+      {
+        "id": "1059",
+        "source_id": "1928",
+        "object_type": "pdb_plant",
+        "object_id": "1924",
+        "page_start": "748",
+        "page_end": "749",
+        "locator": "Post 1896 pp748-749, Lamonaca 2024 pp453-469, Kew POWO 2026, CIR 2001",
+        "claim_summary": "Revisione estesa oltre i tre classici, Post p749 letto direttamente, distinzione Kew J. oxycedrus/J. deltoides/J. macrocarpa, tamerice possibile preferita da Lamonaca.",
+        "checked_at": "2026-11-20 13:43:52"
+      }
+    ],
+    "next_after_id": null,
+    "possible_duplicates": [],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "canonical": {
+    "kind": "source_citations",
+    "total": 9,
+    "items": [
+      {
+        "id": "1052",
+        "source_id": "135",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "121",
+        "page_end": "122",
+        "locator": "Moldenke (1952), voce 120 Juniperus oxycedrus, Geremia 17:6 e 48:6",
+        "claim_summary": "Documenta ipotesi storica ar'ar/ginepro e confronta Post, Smith, Celsius, Tristram, ma non risolve moderno taxon del Levante.",
+        "checked_at": "2026-11-20 13:39:18"
+      },
+      {
+        "id": "1053",
+        "source_id": "136",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "226",
+        "page_end": "228",
+        "locator": "Duke (2008), Cade Juniper Juniperus oxycedrus, pp226-228",
+        "claim_summary": "Nomi etnobotanici, dibattito ar'ar, usi e tossicità del catrame; macrocarpa indicato come sinonimo storico oggi specie distinta.",
+        "checked_at": "2026-11-20 13:39:20"
+      },
+      {
+        "id": "1054",
+        "source_id": "1554",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "117",
+        "page_end": "117",
+        "locator": "Zohary (1982) Phoenician Juniper p117",
+        "claim_summary": "Propone J. phoenicea s.l. per Geremia ma sottolinea limiti dell'equazione nome arabo e della diffusione geografica; il ginepro aghiforme di Alta Galilea non è il deserto.",
+        "checked_at": "2026-11-20 13:39:22"
+      },
+      {
+        "id": "1055",
+        "source_id": "1930",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "453",
+        "page_end": "469",
+        "locator": "Dossier fonti aggiuntive: Post p749, Tristram p358, Balfour pp50-51, Dafni-Bock 2019, Lamonaca 2024 pp453-469, Kew 2026",
+        "claim_summary": "Controllo oltre i tre autori, revisione tassonomica moderna, confronto etnobotanico e filologico, ricostruzione alternativa di Geremia 17:6.",
+        "checked_at": "2026-11-20 13:39:24"
+      },
+      {
+        "id": "4104",
+        "source_id": "5192",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Kew POWO Juniperus oxycedrus e J. deltoides",
+        "claim_summary": "Nomenclatura moderna: specie separate e differenze di areale",
+        "checked_at": "2026-11-24 15:08:31"
+      },
+      {
+        "id": "4105",
+        "source_id": "5193",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "121",
+        "page_end": "122",
+        "locator": "Moldenke 1952 pp.121–122",
+        "claim_summary": "Interpretazione storica di ʿarʿār come ginepro pungente",
+        "checked_at": "2026-11-24 15:08:33"
+      },
+      {
+        "id": "4106",
+        "source_id": "5194",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "749",
+        "page_end": "749",
+        "locator": "Post 1896 p.749",
+        "claim_summary": "Diagnosi storica di Juniperus oxycedrus",
+        "checked_at": "2026-11-24 15:08:34"
+      },
+      {
+        "id": "4107",
+        "source_id": "5185",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "453",
+        "page_end": "469",
+        "locator": "Lamonaca 2024 pp.453–469",
+        "claim_summary": "Geremia 17:6 e alternative tamerice/ginepro",
+        "checked_at": "2026-11-24 15:08:36"
+      },
+      {
+        "id": "4108",
+        "source_id": "1930",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Dossier botanico e storico Juniperus oxycedrus",
+        "claim_summary": "Confronto Post Balfour Tristram e tassonomia moderna",
+        "checked_at": "2026-11-24 15:08:37"
+      }
+    ],
+    "next_after_id": null,
+    "possible_duplicates": [
+      {
+        "source_id": "1930",
+        "object_type": "pdb_plant",
+        "object_id": "1922",
+        "row_count": "2",
+        "first_id": "1055",
+        "last_id": "4108"
+      }
+    ],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "ret1866": {
+    "kind": "source_citations",
+    "total": 0,
+    "items": [],
+    "next_after_id": null,
+    "possible_duplicates": [],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "ret1867": {
+    "kind": "source_citations",
+    "total": 0,
+    "items": [],
+    "next_after_id": null,
+    "possible_duplicates": [],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "native": {
+    "journal": {
+      "status": "applied",
+      "plan": {
+        "id": "a0dacebe-6596-4daa-b559-e17ed2bdc69e",
+        "status": "pending",
+        "created": "2026-12-03 07:51:45",
+        "reason": "A8-P05-L04 autorizzato: esclusivamente due duplicati esatti di Giudici 8:7 #2718; conservare #1864/#1865 senza variazioni scientifiche, ritirare #1866/#1867 solo dopo approvazione amministrativa. Snapshot GitHub 45c16da85dbfa9fa1a11105817d376de02a44d63; nessun intervento Capua o orfani.",
+        "operations": [
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "1864",
+              "source_id": "2706",
+              "object_type": "pdb_quote",
+              "object_id": "2718",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Judges8:7 barqanim H1303",
+              "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+              "checked_at": "2026-11-22 09:00:01"
+            },
+            "after": {
+              "id": "1864",
+              "source_id": "2706",
+              "object_type": "pdb_quote",
+              "object_id": "2718",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Judges8:7 barqanim H1303",
+              "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+              "checked_at": "2026-11-22 09:00:01"
+            },
+            "merge": {
+              "id": "1866",
+              "source_id": "2706",
+              "object_type": "pdb_quote",
+              "object_id": "2718",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Judges8:7 barqanim H1303",
+              "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+              "checked_at": "2026-11-22 09:00:11"
+            },
+            "merge_mode": "replace_claim",
+            "fingerprint": "70b1801bec22a79855cbb3dd70a7ba5adcedd511f4092b797c64b29b8e63b0a2",
+            "merge_fingerprint": "e0fa542b5dd7943f6be006300cb08b6bb5ff64609e7611c351555840f55a33a1",
+            "passage_term_snapshot": null
+          },
+          {
+            "kind": "source_citations",
+            "before": {
+              "id": "1865",
+              "source_id": "135",
+              "object_type": "pdb_quote",
+              "object_id": "2718",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Moldenke1952 p206-207",
+              "claim_summary": "Palestine bramble one possible source of biblical briers.",
+              "checked_at": "2026-11-22 09:00:02"
+            },
+            "after": {
+              "id": "1865",
+              "source_id": "135",
+              "object_type": "pdb_quote",
+              "object_id": "2718",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Moldenke1952 p206-207",
+              "claim_summary": "Palestine bramble one possible source of biblical briers.",
+              "checked_at": "2026-11-22 09:00:02"
+            },
+            "merge": {
+              "id": "1867",
+              "source_id": "135",
+              "object_type": "pdb_quote",
+              "object_id": "2718",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Moldenke1952 p206-207",
+              "claim_summary": "Palestine bramble one possible source of biblical briers.",
+              "checked_at": "2026-11-22 09:00:13"
+            },
+            "merge_mode": "replace_claim",
+            "fingerprint": "0b84e91e9ab4c8b5e4f5fe700ef339aedf4be1920ddfe6a186d13732c6a1c79f",
+            "merge_fingerprint": "b6772344af84a64c09151f9dfc5cd70a2738b0f294e3ed45a5ee46d1935ec964",
+            "passage_term_snapshot": null
+          }
+        ]
+      },
+      "approved_by": 1,
+      "approved_at": "2026-12-03 07:54:23",
+      "completed_at": "2026-12-03 07:54:23"
+    }
+  },
+  "pending": {
+    "pending": null
+  },
+  "audit": {
+    "mode": "local",
+    "items": [
+      {
+        "id": 2718,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 2,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 2706,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 135,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 1922,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 1927,
+          "plate_id": 1927,
+          "featured_url": "https://piantedellabibbia.altervista.org/wp-content/uploads/2026/11/tavola-botanica_juniperus-oxycedrus-atl-0122.webp",
+          "featured_alt": "Tavola botanica di Juniperus oxycedrus L.: aghi appuntiti in verticilli di tre con due bande bianche, galbuli rosso-bruni, coni maschili, corteccia, semi e sezioni dei rami."
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 4,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 1930,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 136,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      },
+      {
+        "id": 1554,
+        "method": "local_atlas_main",
+        "wordpress": {
+          "featured_id": 0,
+          "plate_id": 0,
+          "featured_url": null,
+          "featured_alt": null
+        },
+        "public_http_verified": false,
+        "local_main_audit_complete": true,
+        "h1_count": 1,
+        "possible_editorial_notes": [],
+        "image_count": 0,
+        "missing_alt_count": 0,
+        "warnings": [],
+        "note": "Main generato dal renderer Atlante nel contesto MCP autenticato, non risposta HTTP pubblica. Head SEO, header/footer, filtri specifici della richiesta, cache, CSS, JavaScript, immagini e link remoti non verificati. Marcatori da revisionare manualmente."
+      }
+    ],
+    "count": 7,
+    "public_http_verified": false
+  },
+  "record": {
+    "id": 2718,
+    "type": "pdb_quote",
+    "title": "Giudici 8:7 — La minaccia di Gedeone con rovi e spine",
+    "body_text": "Per il commento completo e il confronto tra le diverse interpretazioni, si veda Giudici 8:7 — spine del deserto e barqannîm.La minaccia contro SuccotGedeone minaccia di punire gli uomini di Succot dopo la sua vittoria servendosi delle spine del deserto e dei בַּרְקָנִים (barqānîm, H1303). La parola è tradotta «rovi» o «pruni» in alcune versioni, ma altri commentatori la interpretano come attrezzi muniti di punte. Non si distingue una specie vegetale.I rovi del paesaggioMoldenke (1952, pp. 206–207) propone anche il rovo di Palestina fra gli arbusti possibili. Tristram (1867, pp. 430–431) conosceva zone di densi rovi nei pressi dei guadi. Queste osservazioni rendono la presenza di rovi plausibile nel contesto geografico, ma non dimostrano che fossero precisamente Rubus creticus.",
+    "body_html_base64": "PHA+UGVyIGlsIGNvbW1lbnRvIGNvbXBsZXRvIGUgaWwgY29uZnJvbnRvIHRyYSBsZSBkaXZlcnNlIGludGVycHJldGF6aW9uaSwgc2kgdmVkYSA8YSBocmVmPSJodHRwczovL3BpYW50ZWRlbGxhYmliYmlhLmFsdGVydmlzdGEub3JnL2NpdGF6aW9uaS9naXVkaWNpLTg3LWdlZGVvbmUtZS1pLWJhcnFhbm5pbS1kZWwtZGVzZXJ0by8iPkdpdWRpY2kgODo3IOKAlCBzcGluZSBkZWwgZGVzZXJ0byBlIGJhcnFhbm7Drm08L2E+LjwvcD48aDI+TGEgbWluYWNjaWEgY29udHJvIFN1Y2NvdDwvaDI+PHA+R2VkZW9uZSBtaW5hY2NpYSBkaSBwdW5pcmUgZ2xpIHVvbWluaSBkaSBTdWNjb3QgZG9wbyBsYSBzdWEgdml0dG9yaWEgc2VydmVuZG9zaSBkZWxsZSA8c3Ryb25nPnNwaW5lIGRlbCBkZXNlcnRvPC9zdHJvbmc+IGUgZGVpIDxzdHJvbmc+15HWt9a816jWsNen1rjXoNa015nXnSAoPGVtPmJhcnHEgW7Drm08L2VtPiwgSDEzMDMpPC9zdHJvbmc+LiBMYSBwYXJvbGEgw6ggdHJhZG90dGEgwqtyb3ZpwrsgbyDCq3BydW5pwrsgaW4gYWxjdW5lIHZlcnNpb25pLCBtYSBhbHRyaSBjb21tZW50YXRvcmkgbGEgaW50ZXJwcmV0YW5vIGNvbWUgYXR0cmV6emkgbXVuaXRpIGRpIHB1bnRlLiBOb24gc2kgZGlzdGluZ3VlIHVuYSBzcGVjaWUgdmVnZXRhbGUuPC9wPjxoMj5JIHJvdmkgZGVsIHBhZXNhZ2dpbzwvaDI+PHA+TW9sZGVua2UgKDE5NTIsIHBwLiAyMDbigJMyMDcpIHByb3BvbmUgYW5jaGUgaWwgcm92byBkaSBQYWxlc3RpbmEgZnJhIGdsaSBhcmJ1c3RpIHBvc3NpYmlsaS4gVHJpc3RyYW0gKDE4NjcsIHBwLiA0MzDigJM0MzEpIGNvbm9zY2V2YSB6b25lIGRpIGRlbnNpIHJvdmkgbmVpIHByZXNzaSBkZWkgZ3VhZGkuIFF1ZXN0ZSBvc3NlcnZhemlvbmkgcmVuZG9ubyBsYSBwcmVzZW56YSBkaSByb3ZpIHBsYXVzaWJpbGUgbmVsIGNvbnRlc3RvIGdlb2dyYWZpY28sIG1hIG5vbiBkaW1vc3RyYW5vIGNoZSBmb3NzZXJvIHByZWNpc2FtZW50ZSA8ZW0+UnVidXMgY3JldGljdXM8L2VtPi48L3A+",
+    "excerpt_text": "Gedeone minaccia una punizione con spine e barqanim; il termine non identifica una specie di Rubus.",
+    "status": "publish",
+    "modified_gmt": "2026-11-27 19:37:11",
+    "url": "https://piantedellabibbia.altervista.org/citazioni/giudici-8-7-gedeone-rovi-barqanim/",
+    "meta": {
+      "pdb_bible_book": "JDG",
+      "pdb_chapter": "8",
+      "pdb_verse_start": "7",
+      "pdb_verse_end": "7",
+      "pdb_testament": "AT",
+      "pdb_reference_label": "Giudici 8:7",
+      "pdb_pericope": "La minaccia di Gedeone con rovi e spine",
+      "pdb_translation_name": "Parafrasi italiana originale",
+      "pdb_translation_rights": "Parafrasi editoriale originale",
+      "pdb_verse_text": "Gedeone minaccia una punizione con spine e barqanim; il termine non identifica una specie di Rubus.",
+      "pdb_public_summary": "Gedeone minaccia una punizione con spine e barqanim; il termine non identifica una specie di Rubus.",
+      "pdb_historical_context": "Rubus creticus / Rubus sanctus: Kew nomenclatura; Moldenke 1952 pp206–207; Zohary 1982 p157 e p140; Tristram 1867; lessici greci ed ebraici, identità botanica non dimostrata.",
+      "pdb_symbolism": "Punizione e ostacolo",
+      "pdb_notes": "Nessuna determinazione botanica certa a specie.",
+      "pdb_editorial_status": "revisionata"
+    }
+  }
+}
