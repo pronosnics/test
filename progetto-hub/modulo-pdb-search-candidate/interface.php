@@ -50,14 +50,15 @@ final class PDB_B02_Interface {
     static function field($key,$label,$state){
         return '<label class="pdb-b02-field"><span>'.self::e($label).'</span><input name="pdb_search['.self::e($key).']" maxlength="160" value="'.self::e(is_string($state[$key]??null)?$state[$key]:'').'"></label>';
     }
-    static function render($path,$state,$result,$resolve,$families=[],$evidence=[],$route=[]){
+    static function render($path,$state,$result,$resolve,$families=[],$evidence=[],$route=[],$landing=false,$counts=[]){
         if(!self::path($path)||!is_array($state)||!is_callable($resolve))return '';
         $req=self::parse($state);$safe=$req===null?[]:$state;
         $hidden='';foreach($route as $k=>$v)$hidden.='<input type="hidden" name="'.self::e($k).'" value="'.self::e($v).'">';
         $reset=$path.($route?'?'.http_build_query($route,'','&',PHP_QUERY_RFC3986):'');
-        $h='<section class="pdb-b02" aria-label="Consultazione dell’Atlante"><header class="pdb-b02-hero"><p class="pdb-b02-kicker">Erbario biblico · Atlante</p><h2>Esplora le piante della Bibbia</h2><p>Cerca specie, passi, nomi biblici, usi medicinali e fonti documentarie.</p></header>';
-        $h.='<form class="pdb-b02-form" method="get" action="'.self::e($path).'">'.$hidden.self::field('q','Cerca nell’Atlante',$safe);
-        $h.='<div class="pdb-b02-grid">'.self::select('type','Tipo di scheda',self::TYPES,$safe+['type'=>'all']).self::select('mode','Percorso di ricerca',self::MODES,$safe+['mode'=>'direct']).'</div>';
+        $h='<section class="pdb-b02'.($landing?' pdb-b02-landing':'').'" aria-label="Consultazione dell’Atlante">';
+        $h.='<header class="pdb-b02-hero"><p class="pdb-b02-kicker">Botanica · Filologia · Storia</p><h2>'.($landing?'Alla scoperta delle piante della Bibbia':'Esplora l’Atlante').'</h2><p>Specie botaniche, Sacre Scritture, lingue antiche e fonti scientifiche.</p></header>';
+        $h.='<form class="pdb-b02-form" method="get" action="'.self::e($path).'">'.$hidden.'<label class="pdb-b02-field pdb-b02-search"><span>Cerca nell’Atlante</span><input type="search" name="pdb_search[q]" maxlength="160" placeholder="Pianta, versetto, nome antico o fonte…" value="'.self::e($safe['q']??'').'" dir="auto"></label>';
+        $h.='<details class="pdb-b02-options"'.(!$landing?' open':'').'><summary>Ambito e percorso di ricerca</summary><div class="pdb-b02-grid">'.self::select('type','Tipo di scheda',self::TYPES,$safe+['type'=>'all']).self::select('mode','Percorso di ricerca',self::MODES,$safe+['mode'=>'direct']).'</div></details>';
         $h.='<details'.(count(array_intersect_key(array_filter($safe,static function($v){return $v!=='';}),self::LABELS+['status'=>'']))>0?' open':'').'><summary>Filtri avanzati</summary><p>Per i filtri di una scheda scegli il tipo corrispondente; nei percorsi collegati il testo cerca nel passo, nome o fonte scelti. Lascia vuoti i filtri non pertinenti. Cambiando percorso o tipo, i filtri non applicabili vengono esclusi (con JavaScript attivo).</p><div class="pdb-b02-grid">';
         $h.=self::select('status','Stato della singola identificazione',[''=>'Qualsiasi']+self::STATUS,$safe);
         foreach(self::LABELS as $k=>$label){
@@ -66,6 +67,16 @@ final class PDB_B02_Interface {
             else $h.=self::field($k,$label,$safe);
         }
         $h.='</div><p>Le menzioni storiche non attestano efficacia clinica; le etichette bibliche non ridefiniscono il canone.</p></details><div class="pdb-b02-actions"><button type="submit">Cerca</button><a href="'.self::e($reset).'">Azzera filtri</a></div></form>';
+        if($landing){
+            $sections=['pdb_plant'=>['Piante','Specie e famiglie','✿'],'pdb_quote'=>['Bibbia','Passi delle Scritture','▤'],'pdb_term'=>['Nomi antichi','Ebraico, greco e altre lingue','א'],'pdb_medicine'=>['Medicina storica','Usi documentati, non terapie','♧'],'pdb_source'=>['Bibliografia','Fonti e studi scientifici','▥']];
+            $h.='<nav class="pdb-b02-sections" aria-label="Sezioni dell’Atlante">';
+            foreach($sections as $type=>$section){
+                $h.='<a class="pdb-b02-section-link" href="'.self::e(self::url($path,['type'=>$type],1,$route)).'"><span class="pdb-b02-section-icon" aria-hidden="true">'.self::e($section[2]).'</span><span><strong>'.self::e($section[0]).'</strong><small>'.self::e($section[1]).'</small>'.(isset($counts[$type])?'<span class="pdb-b02-count">'.self::e(number_format($counts[$type],0,',','.')).' schede</span>':'').'</span><span aria-hidden="true">›</span></a>';
+            }
+            $h.='</nav>';
+            // Landing results are deliberately botanical, not a mixed search.
+            $req=self::parse(['type'=>'pdb_plant']);
+        }
         if($req===null||!is_array($result)||isset($result['error']))return $h.'<p role="alert">Ricerca non disponibile o filtri incompatibili. Controlla i filtri e riprova.</p></section>';
         foreach(['total','page','pages'] as $k)if(!isset($result[$k])||!is_int($result[$k])||$result[$k]<0)return $h.'<p role="alert">Risposta non disponibile.</p></section>';
         if(!isset($result['items'])||!is_array($result['items'])||count($result['items'])>12||$result['page']!==$req['page'])return $h.'<p role="alert">Risposta non disponibile.</p></section>';
@@ -107,23 +118,35 @@ final class PDB_B02_Interface {
                     $documentary.='</ol></details>';
                 }
             }
-            $cards[]='<article class="pdb-b02-card">'.$image.'<p class="pdb-b02-kicker">'.self::e(self::TYPES[$type]).'</p><h3><a href="'.self::e($row['path']).'">'.self::e($row['title']).'</a></h3>'.($details!==''?'<dl class="pdb-b02-data">'.$details.'</dl>':'').'<p class="pdb-b02-match">'.self::e($why).'</p>'.$documentary.'</article>';
+            $cards[]='<article class="pdb-b02-card" data-type="'.self::e($type).'">'.$image.'<div class="pdb-b02-card-body"><p class="pdb-b02-kicker">'.self::e(self::TYPES[$type]).'</p><h3><a href="'.self::e($row['path']).'">'.self::e($row['title']).'</a></h3>'.($details!==''?'<dl class="pdb-b02-data">'.$details.'</dl>':'').($match==='browse'?'':'<p class="pdb-b02-match">'.self::e($why).'</p>').$documentary.'<a class="pdb-b02-open" href="'.self::e($row['path']).'" aria-label="'.self::e('Consulta: '.$row['title']).'">Consulta la scheda <span aria-hidden="true">›</span></a></div></article>';
         }
-        $h.='<h2 class="pdb-b02-results">'.self::e($result['total']).' risultati</h2>';
-        if(!$cards)$h.='<p>'.($result['total']?'Nessun risultato in questa pagina. Torna alla prima pagina.':'Nessuna corrispondenza. Prova a ridurre i filtri o cambiare il testo.').'</p>';
-        else $h.='<div class="pdb-b02-cards">'.implode('',$cards).'</div>';
-        if($result['pages']>1||$result['page']>1){$h.='<nav class="pdb-b02-pages" aria-label="Pagine dei risultati">';
-            if($result['page']>1)$h.='<a href="'.self::e(self::url($path,$safe,1,$route)).'">Prima</a><a href="'.self::e(self::url($path,$safe,$result['page']-1,$route)).'">Precedente</a>';
-            $h.='<span>Pagina '.self::e($result['page']).' di '.self::e($result['pages']).'</span>';
-            if($result['page']<$result['pages'])$h.='<a href="'.self::e(self::url($path,$safe,$result['page']+1,$route)).'">Successiva</a>';
-            $h.='</nav>';
+        $nav='';
+        if(!$landing&&($result['pages']>1||$result['page']>1)){
+            $nav='<nav class="pdb-b02-pages" aria-label="Pagine dei risultati">';
+            if($result['page']>1)$nav.='<a href="'.self::e(self::url($path,$safe,1,$route)).'">Prima</a><a href="'.self::e(self::url($path,$safe,$result['page']-1,$route)).'">Precedente</a>';
+            $nav.='<span>Pagina '.self::e($result['page']).' di '.self::e($result['pages']).'</span>';
+            if($result['page']<$result['pages'])$nav.='<a href="'.self::e(self::url($path,$safe,$result['page']+1,$route)).'">Successiva</a>';
+            $nav.='</nav>';
         }
+        $h.='<div class="pdb-b02-results-head"><h2 class="pdb-b02-results">'.($landing?'Esplora le specie':self::e($result['total']).' risultati').'</h2>';
+        if($landing)$h.='<a href="'.self::e(self::url($path,['type'=>'pdb_plant'],1,$route)).'">Tutte le piante ›</a>';
+        $h.='</div>'.$nav;
+        if(!$cards)$h.='<p class="pdb-b02-empty">'.($result['total']?'Nessun risultato in questa pagina. Torna alla prima pagina.':'Nessuna corrispondenza. Prova a ridurre i filtri o cambiare il testo.').'</p>';
+        else $h.='<div class="pdb-b02-cards">'.implode('', $landing?array_slice($cards,0,6):$cards).'</div>';
+        $h.=str_replace('aria-label="Pagine dei risultati"','aria-label="Paginazione in fondo ai risultati"',$nav);
         return $h.'</section>';
     }
     // Integration seam only. Caller must supply a trusted local page path, unslashed
     // namespaced GET state, and an approved invocation context; never auto-run.
     static function wordpress($db,$path,$state,$route=[]){
-        $req=self::parse($state);$result=$req===null?['error'=>'invalid']:PDB_B02_Faceted_Provider::run($db,$req);
+        $landing=$route!==[]&&$state===[];
+        $counts=[];
+        if($landing){
+            $types=array_keys(self::TYPES);array_shift($types);
+            $marks=implode(',',array_fill(0,count($types),'%s'));
+            try{foreach(PDB_B02_WordPress_Provider::read($db,"SELECT post_type,COUNT(*) AS n FROM {$db->posts} WHERE post_status='publish' AND post_password='' AND post_type IN ($marks) GROUP BY post_type",$types) as $row){if(in_array($row['post_type'],$types,true))$counts[$row['post_type']]=(int)$row['n'];}}catch(RuntimeException $e){$counts=[];}
+        }
+        $req=self::parse($landing?['type'=>'pdb_plant']:$state);$result=$req===null?['error'=>'invalid']:PDB_B02_Faceted_Provider::run($db,$req);
         $families=[];$terms=get_terms(['taxonomy'=>'pdb_family','hide_empty'=>true,'number'=>500]);
         if(is_array($terms))foreach($terms as $term)if(isset($term->term_id,$term->name)&&is_string($term->name))$families[(int)$term->term_id]=$term->name;
         $evidence=[];$resolved=[];
@@ -143,6 +166,6 @@ final class PDB_B02_Interface {
         }
         return self::render($path,$state,$result,static function($id,$type)use($resolved){
             return $resolved[$id]??null;
-        },$families,$evidence,$route);
+        },$families,$evidence,$route,$landing,$counts);
     }
 }
