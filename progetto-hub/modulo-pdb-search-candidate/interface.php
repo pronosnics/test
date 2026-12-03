@@ -95,7 +95,7 @@ final class PDB_B02_Interface {
             $details='';
             foreach($row['details']??[] as $d){
                 if(!is_string($d['label']??null)||!is_string($d['value']??null))continue;
-                if($type==='pdb_plant'&&$d['label']==='Nome scientifico'&&$d['value']!==''&&stripos($row['title'],$d['value'])!==false)continue;
+                if($type==='pdb_plant'&&$d['label']==='Nome scientifico'&&$d['value']!==''&&preg_match('/(?<![\p{L}\p{N}])'.preg_quote($d['value'],'/').'(?![\p{L}\p{N}])/iu',$row['title'])===1)continue;
                 $value=self::e($d['value']);
                 if(!empty($d['italic']))$value='<i>'.$value.'</i>';
                 if(!empty($d['bidi']))$value='<bdi dir="auto">'.$value.'</bdi>';
