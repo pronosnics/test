@@ -1,0 +1,59 @@
+name: PDB Diagnostics 0.1.1 candidate package
+on:
+  push:
+    branches: [pdbdiag-b01-l03a-isolated-ci]
+    paths:
+      - '.github/workflows/pdbdiag-package.yml'
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify pinned candidate and build reproducible package
+        run: |
+          set -eu
+          cd progetto-hub/modulo-pdb-diagnostics
+          test "$(git hash-object pdb-diagnostics.php)" = 230d2cc1cfeee8eab88f4d9207368e8117f6f915
+          test "$(git hash-object release-docs/README.md)" = 171299ae87d955d24d2b2b2fbe8a8f0d2d233b97
+          test "$(git hash-object release-docs/INSTALLAZIONE.md)" = 9397af41c4e1d990a9d66cd99386f953f9a3d335
+          test "$(git hash-object release-docs/ROLLBACK.md)" = 0685edb89627af85232e2e318ca131ac5e521fea
+          mkdir -p "$RUNNER_TEMP/pdbdiag-package"
+          python3 - <<'PY'
+          import hashlib, os, pathlib, zipfile
+          out=pathlib.Path(os.environ['RUNNER_TEMP'])/'pdbdiag-package'
+          files={'pdb-diagnostics.php':pathlib.Path('pdb-diagnostics.php'), **{n:pathlib.Path('release-docs')/n for n in ('README.md','INSTALLAZIONE.md','ROLLBACK.md')}}
+          archive=out/'pdb-diagnostics-0.1.1.zip'
+          with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+              for n,p in sorted(files.items()):
+                  assert p.is_file() and not p.is_symlink()
+                  i=zipfile.ZipInfo('pdb-diagnostics/'+n,(2026,12,3,0,0,0))
+                  i.create_system=3
+                  i.external_attr=0o100644<<16
+                  z.writestr(i,p.read_bytes(),compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
+          with zipfile.ZipFile(archive) as z:
+              assert z.testzip() is None
+              assert set(z.namelist())=={'pdb-diagnostics/'+n for n in files}
+              for n,p in sorted(files.items()):
+                  b=z.read('pdb-diagnostics/'+n)
+                  assert b==p.read_bytes()
+                  print('VERIFIED',n,len(b),hashlib.sha256(b).hexdigest())
+              assert b'Version: 0.1.1' in z.read('pdb-diagnostics/pdb-diagnostics.php')
+          digest=hashlib.sha256(archive.read_bytes()).hexdigest()
+          (out/'SHA256SUMS.txt').write_text(digest+'  '+archive.name+'\n',encoding='utf-8')
+          print('PACKAGE SHA256',digest)
+          print('PACKAGE BYTES',archive.stat().st_size)
+          PY
+          cd "$RUNNER_TEMP/pdbdiag-package"
+          sha256sum -c SHA256SUMS.txt
+          unzip -l pdb-diagnostics-0.1.1.zip
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pdb-diagnostics-0.1.1-candidate
+          path: ${{ runner.temp }}/pdbdiag-package/
+          if-no-files-found: error
+          retention-days: 30
