@@ -2222,9 +2222,25 @@
     "A1_A7": "closed",
     "L01": "approved_deferred_to_P05",
     "L02": "approved_deferred_to_P05",
-    "L03": "proposal_pending_approval",
+    "L03": "approved, not applied",
     "L04_L05": "not_started",
     "P05": "not_started",
     "B": "not_started"
+  },
+  "approval_L03": {
+    "date": "2026-12-03",
+    "status": "approved_deferred_to_P05",
+    "retire_candidates": [
+      1866,
+      1867
+    ],
+    "retain": [
+      1864,
+      1865
+    ],
+    "retain_all_sources": true,
+    "BIB_R05": "preparatory only",
+    "reserves": "all including A8-P04-L03-BIB",
+    "wordpress_writes": 0
   }
 }
