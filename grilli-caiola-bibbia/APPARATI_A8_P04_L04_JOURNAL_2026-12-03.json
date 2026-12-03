@@ -1,0 +1,784 @@
+{
+  "phase": "A8-P04-L04",
+  "date": "2026-12-03",
+  "status": "triage_complete_targeted_proposals_pending_approval",
+  "L03_approval_commit": "429ea37a8d7d1599104e726b75ea8acb68b27caa",
+  "manifest": [
+    {
+      "file": "APPARATI_A8_P04_L04_LEMMI_PASSO_2026-12-03.json",
+      "blob": "535e63b1d7400c2911d3cb04904c87cbf97de144"
+    },
+    {
+      "file": "APPARATI_A8_P04_L04_FONTI_B01_2026-12-03.json",
+      "blob": "9510a9096a4dc446ce88c443bb3bb1eb5d5a5a46"
+    },
+    {
+      "file": "APPARATI_A8_P04_L04_FONTI_B02_2026-12-03.json",
+      "blob": "9e95df37d0d9fee5769cbd4dce86ffc73c882555"
+    },
+    {
+      "file": "APPARATI_A8_P04_L04_HUB_8776_2026-12-03.json",
+      "blob": "307ac6735d4255bc43ff3e7e8ad39d5f07dc1fbe"
+    }
+  ],
+  "coverage": {
+    "plant": [
+      261,
+      261
+    ],
+    "medicine": [
+      218,
+      218
+    ],
+    "quote": [
+      390,
+      389
+    ],
+    "term": [
+      251,
+      236
+    ],
+    "source": [
+      2636,
+      2607
+    ],
+    "live_matches_P02": true
+  },
+  "counts": {
+    "candidate_records": 45,
+    "source_records": 29,
+    "term_records": 15,
+    "quote_records": 1,
+    "hub_editorial_sources": 19,
+    "hub_editorial_occurrences": 24,
+    "same_work_or_redundant_sources": 9,
+    "additional_contextual_source": 1,
+    "proposed_term_links": 13,
+    "proposed_quote_links": 1,
+    "proposed_plant_link_conditional": 1,
+    "unresolved_terms": 2
+  },
+  "source_decisions": [
+    {
+      "id": 4035,
+      "title": "Hansen et al. 2025/2026 — Due rivoluzioni agricole nel Levante meridionale",
+      "modified_gmt": "2026-11-27 00:37:45",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4035,
+        "canonical": 2424,
+        "evidence": "same DOI; #2424 relation #5343 coriander, #4419 wheat; preserve Neef indirect provenance"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4061,
+      "title": "Sherwin 2003 — Isaia 44:14, pioggia e alberi dell&#8217;idolatria",
+      "modified_gmt": "2026-11-23 11:32:28",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4061,
+        "canonical": 5170,
+        "evidence": "same DOI; #3088 rain and #4090 philology; preserve transcript provenance"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4204,
+      "title": "Poison Control — Xanthium spinosum e Xanthium strumarium, semi tossici",
+      "modified_gmt": "2026-11-23 13:59:29",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4204,
+        "canonical": 4190,
+        "evidence": "same Poison Control URL; #3279/#3289"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4205,
+      "title": "Cornell Animal Science — Xanthium spp. e carbossiatrattiloside nelle plantule",
+      "modified_gmt": "2026-11-23 13:59:32",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4205,
+        "canonical": 4193,
+        "evidence": "same Cornell URL; #3282/#3290"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4206,
+      "title": "Xanthium spinosum 2014/2015 — xanthatina in esperimenti antitumorali e antivirali",
+      "modified_gmt": "2026-11-23 13:59:33",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4206,
+        "canonical": 4194,
+        "evidence": "same title and PMID25481815; #3283/#3291"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4207,
+      "title": "Molecules 2018 — Composti fitotossici isolati da foglie di Xanthium spinosum",
+      "modified_gmt": "2026-11-23 13:59:35",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4207,
+        "canonical": 4195,
+        "evidence": "same DOI 10.3390/molecules23112840; #3284/#3292"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4335,
+      "title": "Dafni e Böck 2019 — Medicinal plants of the Bible revisited, berosh e Juniperus",
+      "modified_gmt": "2026-11-23 16:55:50",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4335,
+        "canonical": 2069,
+        "evidence": "same DOI; A3-R03-L06D #3436/#3449 document reattribution"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4711,
+      "title": "Dafni e Böck 2019 — Anethum graveolens, tabella 2 p. 6",
+      "modified_gmt": "2026-11-26 11:44:20",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4711,
+        "canonical": 2069,
+        "evidence": "same DOI, distinct detailed Egyptian-only row; retain and check existing claim before any link; not independent article"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 7098,
+      "title": "Pérez-Escobar et al. (2022) — DNA antico e origine delle angurie",
+      "modified_gmt": "2026-11-26 20:09:51",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 7098,
+        "canonical": 1263,
+        "evidence": "same DOI; #740/#5333 document genomics and limits"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 8349,
+      "title": "Rebecca Capua (2015) — La fabbricazione del papiro in Egitto",
+      "modified_gmt": "2026-11-27 16:05:20",
+      "status": "publish",
+      "classification": "relevant_independent_context_candidate",
+      "detail": "Propose conditional contextual citation to #427; live plant text discusses papyrus manufacture but does not name Capua; do not claim independent source reread.",
+      "action": "conditional structured link to #427"
+    },
+    {
+      "id": 9890,
+      "title": "Kew POWO — Phagnalon rupestre (L.) DC.",
+      "modified_gmt": "2026-12-01 17:45:27",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9890,
+        "path": "/fonti-bibliografiche/kew-powo-phagnalon-rupestre-l-dc/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9892,
+      "title": "A preliminary classification of the healing potential of medicinal plants, based on a rational analysis of an ethnopharmacological field survey among Bedouins in the Negev desert, Israel",
+      "modified_gmt": "2026-12-01 17:45:32",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9892,
+        "path": "/fonti-bibliografiche/a-preliminary-classification-of-the-healing-potential-of-medicinal-plants-based-on-a-rational-analysis-of-an-ethnopharmacological-field-survey-among-bedouins-in-the-negev-desert-israel/",
+        "occurrences": 2
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9895,
+      "title": "Kew POWO — Teucrium polium L.",
+      "modified_gmt": "2026-12-01 17:55:12",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9895,
+        "path": "/fonti-bibliografiche/kew-powo-teucrium-polium-l/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9897,
+      "title": "Kew POWO — Teucrium capitatum L.",
+      "modified_gmt": "2026-12-01 17:55:17",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9897,
+        "path": "/fonti-bibliografiche/kew-powo-teucrium-capitatum-l/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9899,
+      "title": "Ethnobotanical survey in the Palestinian area: a classification of the healing potential of medicinal plants",
+      "modified_gmt": "2026-12-01 17:55:22",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9899,
+        "path": "/fonti-bibliografiche/ethnobotanical-survey-in-the-palestinian-area-a-classification-of-the-healing-potential-of-medicinal-plants/",
+        "occurrences": 5
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9901,
+      "title": "Herb-induced hepatitis by Teucrium polium L.: report of two cases and review of the literature",
+      "modified_gmt": "2026-12-01 17:55:26",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9901,
+        "path": "/fonti-bibliografiche/herb-induced-hepatitis-by-teucrium-polium-l-report-of-two-cases-and-review-of-the-literature/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9903,
+      "title": "Postpartum hepatotoxicity due to herbal medicine Teucrium polium",
+      "modified_gmt": "2026-12-01 17:55:30",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9903,
+        "path": "/fonti-bibliografiche/postpartum-hepatotoxicity-due-to-herbal-medicine-teucrium-polium/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9905,
+      "title": "LiverTox — Germander",
+      "modified_gmt": "2026-12-01 17:55:34",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9905,
+        "path": "/fonti-bibliografiche/livertox-germander/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9908,
+      "title": "Kew POWO — Matricaria aurea (Loefl.) Sch.Bip.",
+      "modified_gmt": "2026-12-01 18:00:09",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9908,
+        "path": "/fonti-bibliografiche/kew-powo-matricaria-aurea-loefl-sch-bip/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9911,
+      "title": "Kew POWO — Paronychia argentea Lam.",
+      "modified_gmt": "2026-12-01 18:05:22",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9911,
+        "path": "/fonti-bibliografiche/kew-powo-paronychia-argentea-lam/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9913,
+      "title": "Pharmacological and toxicological effects of Paronychia argentea in experimental calcium oxalate nephrolithiasis in rats",
+      "modified_gmt": "2026-12-01 18:05:27",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9913,
+        "path": "/fonti-bibliografiche/pharmacological-and-toxicological-effects-of-paronychia-argentea-in-experimental-calcium-oxalate-nephrolithiasis-in-rats/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9915,
+      "title": "Effet des extraits de plantes médicinales sur la dissolution des calculs rénaux de cystine in vitro : étude à l’échelle mésoscopique",
+      "modified_gmt": "2026-12-01 18:05:33",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9915,
+        "path": "/fonti-bibliografiche/effet-des-extraits-de-plantes-medicinales-sur-la-dissolution-des-calculs-renaux-de-cystine-in-vitro-etude-a-lechelle-mesoscopique/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9918,
+      "title": "Kew POWO — Petroselinum sativum Hoffm.",
+      "modified_gmt": "2026-12-01 18:43:03",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9918,
+        "path": "/fonti-bibliografiche/kew-powo-petroselinum-sativum-hoffm/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9920,
+      "title": "Kew POWO — Petroselinum crispum subsp. crispum",
+      "modified_gmt": "2026-12-01 18:43:08",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9920,
+        "path": "/fonti-bibliografiche/kew-powo-petroselinum-crispum-subsp-crispum/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9922,
+      "title": "Maternal Reproductive Toxicity of Some Essential Oils and Their Constituents",
+      "modified_gmt": "2026-12-01 18:43:15",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9922,
+        "path": "/fonti-bibliografiche/maternal-reproductive-toxicity-of-some-essential-oils-and-their-constituents/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9924,
+      "title": "TGA — Proposed changes to the Permissible Ingredients Determination: Low-negligible risk changes 2024-25 (outcome)",
+      "modified_gmt": "2026-12-01 18:43:21",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9924,
+        "path": "/fonti-bibliografiche/tga-proposed-changes-to-the-permissible-ingredients-determination-low-negligible-risk-changes-2024-25-outcome/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9927,
+      "title": "Kew POWO — Salvia fruticosa Mill.",
+      "modified_gmt": "2026-12-01 18:53:02",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9927,
+        "path": "/fonti-bibliografiche/kew-powo-salvia-fruticosa-mill/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9929,
+      "title": "Assessment report on Salvia fruticosa Mill., folium",
+      "modified_gmt": "2026-12-01 18:53:08",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9929,
+        "path": "/fonti-bibliografiche/assessment-report-on-salvia-fruticosa-mill-folium/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9931,
+      "title": "Reproductive toxicity potentials of Salvia fruticosa (Labiatae) in rats",
+      "modified_gmt": "2026-12-01 18:53:13",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9931,
+        "path": "/fonti-bibliografiche/reproductive-toxicity-potentials-of-salvia-fruticosa-labiatae-in-rats/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    }
+  ],
+  "term_decisions": [
+    {
+      "id": 6393,
+      "title": "Kérem — כֶּרֶם (H3754): la vigna",
+      "lexicon_ref": "https://www.studylight.org/lexicons/eng/hebrew/3754.html",
+      "version": "2026-11-25 17:13:48",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 6397,
+      "title": "Staphylḗ — σταφυλή (G4718): l&#8217;uva e il grappolo",
+      "lexicon_ref": "https://www.biblindex.org/en/bible/septuaginta/1-m-634",
+      "version": "2026-11-25 17:14:02",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 7202,
+      "title": "Hēdýosmon — ἡδύοσμον (G2238): menta nei Vangeli",
+      "lexicon_ref": "https://www.blueletterbible.org/lexicon/g2238/esv/mgnt/0-2/",
+      "version": "2026-11-26 13:40:14",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 7227,
+      "title": "Nērd — נֵרְדְּ (H5373): il nardo nel Cantico",
+      "lexicon_ref": "https://biblehub.com/hebrew/5373.htm",
+      "version": "2026-11-26 13:50:50",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 7229,
+      "title": "Nárdos — νάρδος (G3487): il profumo di nardo",
+      "lexicon_ref": "https://biblehub.com/greek/3487.htm",
+      "version": "2026-11-26 13:50:54",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 8138,
+      "title": "ʾAllāh — אַלָּה (H427): l’albero di Giosuè 24:26",
+      "lexicon_ref": "https://biblehub.com/hebrew/427.htm",
+      "version": "2026-11-27 11:55:55",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 8710,
+      "title": "Akánthinos — ἀκάνθινος (G174), «di spine»",
+      "lexicon_ref": "https://studybible.info/strongs/G174",
+      "version": "2026-11-28 06:37:22",
+      "decision": "retain explicit lexical URL; candidate new dedicated source after verification",
+      "reserve": "G174/G173 historical dossier distinguishes forms, existing botanical sources do not certify morphology; source URL not found in P02."
+    },
+    {
+      "id": 8712,
+      "title": "Býssos — βύσσος (G1040), il lino fine nella parabola del ricco",
+      "lexicon_ref": "https://biblehub.com/greek/1040.htm",
+      "version": "2026-11-28 06:37:24",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 8714,
+      "title": "Sindṓn — σινδών (G4616), il telo della sepoltura",
+      "lexicon_ref": "https://biblehub.com/greek/4616.htm",
+      "version": "2026-11-28 06:37:26",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 8716,
+      "title": "Othónion — ὀθόνιον (G3608), i teli nel Vangelo di Giovanni",
+      "lexicon_ref": "https://biblehub.com/greek/3608.htm",
+      "version": "2026-11-28 06:37:28",
+      "decision": "retain explicit lexical URL; candidate new dedicated source after verification",
+      "reserve": "G3608 specific morphology not certified by existing Gv19:39–40 sources; #6377 only documents plural comparison; exact lexical URL not in P02."
+    },
+    {
+      "id": 8718,
+      "title": "Elìm — אֵילִם (H362), la sosta presso le sorgenti",
+      "lexicon_ref": "https://biblehub.com/hebrew/362.htm",
+      "version": "2026-11-28 06:37:30",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 8720,
+      "title": "Azekà — עֲזֵקָה (H5825), un luogo della Sefela",
+      "lexicon_ref": "https://www.studybible.info/strongs/H5825",
+      "version": "2026-11-28 06:37:32",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 8722,
+      "title": "Ṣinnîm — צִנִּים (H6791), le spine di Proverbi 22,5",
+      "lexicon_ref": "https://cnbible.com/hebrew/6791.htm",
+      "version": "2026-11-28 06:37:35",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 8724,
+      "title": "Pištê — פִשְׁתֵּי (H6593), il lino in steli",
+      "lexicon_ref": "https://biblehub.com/text/joshua/2-6.htm",
+      "version": "2026-11-28 06:37:37",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    },
+    {
+      "id": 8726,
+      "title": "Pištāh — פִּשְׁתָּה (H6594), il lino coltivato",
+      "lexicon_ref": "https://biblehub.com/text/exodus/9-31.htm",
+      "version": "2026-11-28 06:37:39",
+      "decision": "reuse existing context-specific source, no new independent lexical certification",
+      "reserve": null
+    }
+  ],
+  "quote_8740": {
+    "identification": 696,
+    "source": 135,
+    "term": 8724,
+    "plant": 1976,
+    "existing_association": 467,
+    "proposal_source": 5150
+  },
+  "proposals": [
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 6393,
+      "source_id": 1554,
+      "page_start": "54",
+      "page_end": "55",
+      "locator": "Zohary 1982, pp.54–55; cf. identifications #618/#619/#631/#632",
+      "claim_summary": "Distinzione di kérem (vigneto) da géfen (vite) e ʿēnāb (uva), contesto colturale, non cultivar.",
+      "expected_modified_gmt": "2026-11-25 17:13:48",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 6397,
+      "source_id": 135,
+      "page_start": "",
+      "page_end": "",
+      "locator": "Voce Vitis vinifera; 1 Mac 6:34; confronto già documentato in identificazione #620",
+      "claim_summary": "Supporto storico-botanico contestuale alla vite e al prodotto d'uva; non attestazione lessicografica indipendente della forma greca.",
+      "expected_modified_gmt": "2026-11-25 17:14:02",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 7202,
+      "source_id": 5113,
+      "page_start": "88",
+      "page_end": "88",
+      "locator": "Zohary 1982, Mint; Mt23:23 e Lc11:42; #516/#660",
+      "claim_summary": "Menta evangelica, M. longifolia candidata non esclusiva; nessuna determinazione specifica dal fitonimo.",
+      "expected_modified_gmt": "2026-11-26 13:40:14",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 7227,
+      "source_id": 5093,
+      "page_start": "205",
+      "page_end": "205",
+      "locator": "Zohary 1982, Spikenard; Ct1:12,4:13–14; #522/#661/#664",
+      "claim_summary": "Nardo quale prodotto aromatico; N. jatamansi proposta storica, non diagnosi della materia prima.",
+      "expected_modified_gmt": "2026-11-26 13:50:50",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 7229,
+      "source_id": 5093,
+      "page_start": "205",
+      "page_end": "205",
+      "locator": "Zohary 1982, Spikenard; Mc14:3/Gv12:3; #662/#663",
+      "claim_summary": "Nardo come unguento prezioso, identificazione botanica storica non univoca; non prova lessicale della purezza.",
+      "expected_modified_gmt": "2026-11-26 13:50:54",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 8138,
+      "source_id": 1554,
+      "page_start": "110",
+      "page_end": "110",
+      "locator": "Zohary 1982 p.110; Gs24:26; #6056/#687",
+      "claim_summary": "L'albero di Gs24:26 discusso fra i terebinti; H427 distinto da H424, specie controversa.",
+      "expected_modified_gmt": "2026-11-27 11:55:55",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 8712,
+      "source_id": 775,
+      "page_start": "162",
+      "page_end": "162",
+      "locator": "Cap.10, p.162 (PDF164); #6376",
+      "claim_summary": "Lc16:19 tessuto pregiato, confronto βύσσον e bysso già documentato nell'Atlante; non nuova collazione del greco.",
+      "expected_modified_gmt": "2026-11-28 06:37:24",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 8714,
+      "source_id": 775,
+      "page_start": "156",
+      "page_end": "156",
+      "locator": "Cap.10, p.156 (PDF158); #6377",
+      "claim_summary": "Telo della sepoltura e confronto delle forme σινδόνα/σινδόνι documentato nella relazione esistente; nessuna attribuzione di un reperto.",
+      "expected_modified_gmt": "2026-11-28 06:37:26",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 8718,
+      "source_id": 8565,
+      "page_start": "",
+      "page_end": "",
+      "locator": "BDB H362; Es15:27; Nm33:9–10",
+      "claim_summary": "Elim è toponimo; etimologia proposta non identifica Zygophyllum o altra specie.",
+      "expected_modified_gmt": "2026-11-28 06:37:30",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 8720,
+      "source_id": 775,
+      "page_start": "167",
+      "page_end": "167",
+      "locator": "Cap.10, p.167 (PDF169); #6380",
+      "claim_summary": "Azekà toponimo; somiglianza con nome arabo di Lycium non attestazione botanica.",
+      "expected_modified_gmt": "2026-11-28 06:37:32",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 8722,
+      "source_id": 1554,
+      "page_start": "157",
+      "page_end": "157",
+      "locator": "Zohary 1982, Bramble, p.157 (PDF158); #1872",
+      "claim_summary": "Spine figurative in Pr22:5, non prova del genere Rubus; sostegno contestuale non nuova verifica BDB.",
+      "expected_modified_gmt": "2026-11-28 06:37:35",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 8724,
+      "source_id": 5150,
+      "page_start": "129",
+      "page_end": "133",
+      "locator": "Moldenke 1952, voce129, pp.129–133; Gs2:6; #696",
+      "claim_summary": "Lino in steli, distinto dai manufatti; supporto storico-botanico, non certificazione autonoma H6593.",
+      "expected_modified_gmt": "2026-11-28 06:37:37",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 8726,
+      "source_id": 5150,
+      "page_start": "129",
+      "page_end": "133",
+      "locator": "Moldenke 1952, voce129, pp.129–133; Es9:31–32; #515",
+      "claim_summary": "Lino come coltura colpita dalla grandine; non cultivar né prodotto tessile.",
+      "expected_modified_gmt": "2026-11-28 06:37:39",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_quote",
+      "object_id": 8740,
+      "source_id": 5150,
+      "page_start": "129",
+      "page_end": "133",
+      "locator": "Moldenke 1952, voce129, pp.129–133; Gs2:6; #696",
+      "claim_summary": "Steli di lino raccolti sul tetto di Raab; distinguere steli e tessuti.",
+      "expected_modified_gmt": "2026-11-28 06:37:52",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "object_id": 427,
+      "source_id": 8349,
+      "page_start": "",
+      "page_end": "",
+      "locator": "Rebecca Capua (2015), Papyrus Making in Egypt, saggio museale; sezione sulla produzione del supporto",
+      "claim_summary": "Strisce del midollo disposte incrociate nei reperti; distinguere osservazioni materiali e ricostruzioni della tecnica. Verifica precedente accesso e localizzatore prima dell'applicazione.",
+      "expected_modified_gmt": "2026-11-27 17:07:46",
+      "precondition": "conditional on prior original source access evidence, current pair dedup and source version"
+    }
+  ],
+  "technical_gate": {
+    "hub": "page #8776, 0 structured rows, 19 distinct inline sources verified; no artificial relations to CPT; page-type support/coverage and rendering not demonstrated, defer BIB-R05 / B design explicitly",
+    "atlas_link_readonly": false,
+    "invoked": false,
+    "prewrite": "P05 exact source status/version, pair dedup, backup, schema, preflight and approval; no new source creation in current proposal."
+  },
+  "conditional_delta": {
+    "source_citations_P02": 7399,
+    "L04_max_add": 15,
+    "after_L01_L03_and_L04_max": 7409,
+    "terms_after": 249,
+    "quote_after": 390,
+    "source_coverage_after": 2608,
+    "note": "if all 15 applied; 13 term links to existing already-linked sources, one quote link to existing source, one conditional #8349; 19 hub and 9 same-work remain not counted; no actual change."
+  },
+  "reserves": [
+    "All prior including CIR, RANGE, BIB-R05, A8-P04-L03-BIB unchanged.",
+    "A8-P04-L04-COVERAGE: 19 sources editorially used in page #8776 but not structured; avoid artificial linkage, future BIB-R05 count editorial separately. Nine same-work records not deletable without provenance/internal-link check.",
+    "A8-P04-L04-LEX: source refs present in all 15 terms; no exact title/URL match for 14 except #8565 same H362 alternate URL in P02; no new external access, direct morphology not independently verified. 13 contextual proposals, 2 pending; new source records not proposed now. #6397 Balfour p45 and #8710/#8716 lexical claims remain reserved.",
+    "A8-P04-L04-CAPUA: #8349 source body only and pertinent #427 passage verified; original access and exact locator before application.",
+    "pdb/get-content #499 returned content not found; no proof of absence of Capua elsewhere. Native coverage is not semantic completeness; no full site search.",
+    "No external sources or physical backup/restore verification in this read-only phase."
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "L01": "approved_deferred_to_P05",
+    "L02": "approved_deferred_to_P05",
+    "L03": "approved_deferred_to_P05",
+    "L04": "proposal_pending_approval",
+    "L05": "not_started",
+    "P05": "not_started",
+    "B": "not_started"
+  }
+}
