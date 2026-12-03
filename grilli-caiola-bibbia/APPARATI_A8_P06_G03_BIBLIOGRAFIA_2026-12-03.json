@@ -1,0 +1,4397 @@
+{
+  "phase": "A8-P06-G03",
+  "scope": "170 bibliography/site entries, prior semantic classifications plus G02 source existence",
+  "input": [
+    {
+      "file": "APPARATI_A8_P03_CONCORDANZA_BIBLIOGRAFIA_REVISIONE_2026-12-02.json",
+      "blob": "2dc8c9881daec964cae92e7f2eff1dc6f1164cbd"
+    },
+    {
+      "file": "APPARATI_A8_P03_MATRICE_CONCORDANZE_RELAZIONI_2026-12-02.json",
+      "blob": "871e283c85a7787e2453b6a4f55d4e6614c132e8"
+    },
+    {
+      "file": "APPARATI_A8_P04_L04_JOURNAL_2026-12-03.json",
+      "blob": "0dfafab758f2a5e370b1fb9208687b75a44b8ab8"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_JOURNAL_2026-12-03.json",
+      "blob": "28958350b5dbe01a87b871935209aa1ace9e227c"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_pdb_source_B01_2026-12-03.json",
+      "blob": "69b6d35254f0ac09ba0cf2673c103177bf784c40"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_pdb_source_B02_2026-12-03.json",
+      "blob": "22861792c3582dadf1f61d9af3bf388ea0f8a4d4"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_pdb_source_B03_2026-12-03.json",
+      "blob": "7984ba377a727a4d754e511970c5432801749c68"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_pdb_source_B04_2026-12-03.json",
+      "blob": "41e8b15df24768d99de8e088c8dd075d33d0b789"
+    }
+  ],
+  "counts": {
+    "no_candidate_by_heuristic": 106,
+    "matching_work_metadata": 26,
+    "weak_candidate": 7,
+    "edition_fragment_existing": 1,
+    "work_present_edition_reserve": 7,
+    "compound_modified_version_existing": 2,
+    "metadata_existing_indirect_content_reserve": 1,
+    "internal_cross_reference": 1,
+    "work_present_multiple_scoped_records": 2,
+    "same_title_different_work_rejected": 1,
+    "indirect_citation_in_775": 2,
+    "edition_not_matched": 1,
+    "historical_domain_not_found": 10,
+    "modern_related_resource_not_historical_url": 1,
+    "historical_domain_candidate": 2
+  },
+  "valid": true,
+  "source_count": 2637,
+  "missing": [],
+  "rows": [
+    {
+      "id": "B001",
+      "reference": "AA.VV., 1993. The Holy Bible. 1 New Revised Standard Version: Catholic Edition. Geoffrey Chapman, London, UK.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B002",
+      "reference": "AA.VV., 1998. Israele. Da Mosè agli accordi di Oslo. Con introduzione di F. Cardini. Dedalo ed., Bari.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B003",
+      "reference": "AA.VV., 2000 e ss. Nuova versione della Bibbia dai testi antichi. Ed. S. Paolo, Cinisello Balsamo, Milano.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B004",
+      "reference": "Aita C., 2007. Viaggio illustrato nella cucina ebraica. Nardini Editore, Firenze.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B005",
+      "reference": "Al-Jaber H.I., Abrouni K.K., Al-Qudah M.A., Abu Zarga M.H., 2012. New terpenes from Salvia palaestina Benth. and Salvia syriaca L. growing wild in Jordan. Journal of Asian Natural Product Research 1: 1-8.",
+      "printed_page": 200,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "8684"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "8684",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8684",
+          "status": "publish",
+          "title": "Al-Jaber et al. — Terpeni di due salvie della Giordania",
+          "doi": "10.1080/10286020.2012.682151"
+        },
+        {
+          "id": "8686",
+          "status": "publish",
+          "title": "Hala I. Al-Jaber — Olio essenziale di Salvia palaestina",
+          "doi": "10.1080/14786419.2010.543901"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B006",
+      "reference": "Alazzeh A.Y., AbuGhazaleh A.A., Awawdeh F.T., 2009. Impact of feeding saltbush twigs on feed intake, weight gain, and some mineral levels of fattening Awassi lambs. Biological Trace Element Research 130: 13-19.",
+      "printed_page": 200,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "8317"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "8317",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8317",
+          "status": "publish",
+          "title": "Alazzeh e collaboratori (2009) — Atriplici nella razione di agnelli Awassi",
+          "doi": "10.1007/s12011-008-8313-6"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B007",
+      "reference": "Ali-Shtayeh M.S., Yaniv Z., Mahajna J., 2000. Ethnobotanical survey in the Palestinian area: a classification of the healing potential of medicinal plants. Journal of Ethnopharmacology 73: 221-232.",
+      "printed_page": 200,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "9899"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "9899",
+          "citation_count": 0,
+          "object_types": {}
+        }
+      ],
+      "targets": [
+        {
+          "id": "9899",
+          "status": "publish",
+          "title": "Ethnobotanical survey in the Palestinian area: a classification of the healing potential of medicinal plants",
+          "doi": "10.1016/S0378-8741(00)00316-0"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B008",
+      "reference": "Anuradha M., Pullaiah T., 1999. Propagation Studies of Read Sanders (Pterocarpus santalinus L.f.) In Vitro – An Endangered Taxon of Andhra Pradesh, India. Taiwania 44 (3): 311-324.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B009",
+      "reference": "Anzalone B., Guarrera P. M., 1995. Guida alle piante medicinali e all’orto dei semplici. Dipartimento di Biologia Vegetale e Orto Botanico Università di Roma “La Sapienza”, Roma.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B010",
+      "reference": "Atzei A.D., 2003. Le piante nella tradizione popolare della Sardegna. Delfino, Sassari.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B011",
+      "reference": "Bailey C., Danin A., 1981. Bedouin plant utilization in Sinai and the Negev. Economic Botany 35: 145-162.",
+      "printed_page": 200,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "6896"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "6896",
+          "citation_count": 62,
+          "object_types": {
+            "pdb_plant": 52,
+            "pdb_medicine": 10
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "6896",
+          "status": "publish",
+          "title": "Bailey e Danin — Bedouin plant utilization in Sinai and the Negev (1981)",
+          "doi": "10.1007/BF02858682"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B012",
+      "reference": "Barberis B., Boccaletti M., 2010. Il caso Sindone non è chiuso. Ed.San Paolo, Cinisello Balsamo, Milano.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B013",
+      "reference": "Baroni Fornasiero R., Sgarbi E., Baraldi P., 2006. Le piante tintorie nella storia dell’uomo. Informatore Botanico Italiano 38, suppl. 1: 33-39.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B014",
+      "reference": "Ben-Yehoshua S., Borowitz C., Hanuš L. O., 2012. Frankincense, Myrrh, and Balm of Gilead: Ancient Spices of Southern Arabia and Judea. Horticultural Reviews, 39: 1- 76.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B015",
+      "reference": "Boi M., 2012, The Ethno-Cultural significance of the use of plants in ancient funerary rituals and its possible implications in the case of pollen of the Shroud. 1st International congress on the Holy Shroud in Spain Valencia - Centro Espanol de Sindonologia April 28-30 2012 (vedi sito 9)",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B016",
+      "reference": "Bonomi L., 2012. L’asino di Gesù e altri animali della Bibbia. Ancora Editrice, Milano.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B017",
+      "reference": "Bounois L., 2007. La via della seta. Dèi, guerrieri, mercanti. Bompiani, Padova.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B018",
+      "reference": "Boureux C., 2001. Les plants de la Bible. Cerf Ed., Paris.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B019",
+      "reference": "Bright, J., 2006. Storia dell’antico Israele. Newton Compton Editori, Roma.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B020",
+      "reference": "Bruzzone G. B., 1998. Piante e aromi della Bibbia. Ed. Dragonetti Montella, Avellino.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B021",
+      "reference": "Caruso G., Gangale C., Sciandrello S., Uzunov D., 2010. Retama raetam (Forssk.) Webb & Berthel. subsp. gussonei (Webb) Greuter. Informatore Botanico Italiano 42 (2): 583-585.",
+      "printed_page": 200,
+      "classification": "weak_candidate",
+      "review": null,
+      "prior_candidates": [
+        {
+          "id": "7850",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7850",
+          "status": "publish",
+          "title": "Flora of Israel — Retama raetam: rami fotosintetici e habitat",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B022",
+      "reference": "Castiglioni L., Mariotti S., 1996. Vocabolario della Lingua Latina, IL. 3a ed., Loescher, Milano.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B023",
+      "reference": "Catone M. P. (234-149 a.C.). De agricultura. A cura di Canali L. e Lelli E., 2000. Mondadori, Milano.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B024",
+      "reference": "Cattabiani A., 1996. Florario. Miti, leggende e simboli di fiori e piante. Mondadori, Milano.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B025",
+      "reference": "C.E.I., 1978. Il vangelo d’arte. Dei miniaturisti medievali. Ed. San Paolo, Torino.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B026",
+      "reference": "C.E.I.-UELCI, 2008. La Sacra Bibbia. Libreria Editrice Vaticana, Città del Vaticano.",
+      "printed_page": 200,
+      "classification": "edition_fragment_existing",
+      "review": {
+        "class": "edition_fragment_existing",
+        "ids": [
+          "560",
+          "599",
+          "10019",
+          "10020",
+          "10021"
+        ],
+        "note": "CEI 2008 present in passage-specific source records, not verified whole edition; no automatic create."
+      },
+      "prior_candidates": [
+        {
+          "id": "560",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_quote": 1
+          }
+        },
+        {
+          "id": "599",
+          "citation_count": 6,
+          "object_types": {
+            "pdb_plant": 2,
+            "pdb_term": 3,
+            "pdb_quote": 1
+          }
+        },
+        {
+          "id": "10019",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_quote": 1
+          }
+        },
+        {
+          "id": "10020",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_quote": 1
+          }
+        },
+        {
+          "id": "10021",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_quote": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "560",
+          "status": "publish",
+          "title": "CEI 2008 — Siracide 24:16 e il terebinto della Sapienza",
+          "doi": ""
+        },
+        {
+          "id": "599",
+          "status": "publish",
+          "title": "CEI 2008 — Daniele 13:54–59: lentisco e leccio",
+          "doi": ""
+        },
+        {
+          "id": "10019",
+          "status": "publish",
+          "title": "La Sacra Bibbia, CEI 2008 — Esdra 6:9",
+          "doi": ""
+        },
+        {
+          "id": "10020",
+          "status": "publish",
+          "title": "La Sacra Bibbia, CEI 2008 — Tobia 1:7",
+          "doi": ""
+        },
+        {
+          "id": "10021",
+          "status": "publish",
+          "title": "La Sacra Bibbia, CEI 2008 — Giuditta 8:2",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B027",
+      "reference": "Celsus A. C. (ca. 14 a.C.-ca. 37 d.C.) De medicina. Vol.I, II, III. A cura di Spencer W.G., 1935. Hainemann W.E. LTD, London, UK.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B028",
+      "reference": "Chouraqui A., 2003. La Bible. Ed. Desclée de Brouwer. Paris, FR.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B029",
+      "reference": "Columella E. L. M. (4 d.C. - 70 d.C.) Res rustica. Traduzione di R. Calzecchi Onesti, 1977. Einaudi, Torino.",
+      "printed_page": 200,
+      "classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "7109"
+        ],
+        "note": "Columella De re rustica XII, 59, scoped original text; 1977 edition not certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7109",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7109",
+          "status": "publish",
+          "title": "Columella — De re rustica XII, 59: coriandolo nel moretum",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B030",
+      "reference": "Conti F., Abbate G., Alessandrini A., Blasi C., 2005. An annotated checklist of the Italian Vascular Flora. Ministero dell’Ambiente e della Tutela del Territorio, Direzione per la Protezione della Natura. Dipartimento di Biologia Vegetale Università “La Sapienza”, Palombi, Roma.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B031",
+      "reference": "Cristiano L., De Martino G., 2002 a. Profumi e balsami della Bibbia. Prima parte: Sacre, profumate scritture. Erboristeria Domani 3: 74-79.",
+      "printed_page": 200,
+      "classification": "compound_modified_version_existing",
+      "review": {
+        "class": "compound_modified_version_existing",
+        "ids": [
+          "8652"
+        ],
+        "note": "Source metadata identifies both 2002 issue 3 and 4 modified versions; not verified as original published part I."
+      },
+      "prior_candidates": [
+        {
+          "id": "8652",
+          "citation_count": 3,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_term": 1,
+            "pdb_quote": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8652",
+          "status": "publish",
+          "title": "Cristiano e De Martino (2002) — Profumi biblici e ipotesi del ladano",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B032",
+      "reference": "Cristiano L., De Martino G. 2002 b. Profumi e balsami della bibbia. Parte seconda: Le delizie del paradiso. Erboristeria Domani 4: 72-81.",
+      "printed_page": 200,
+      "classification": "compound_modified_version_existing",
+      "review": {
+        "class": "compound_modified_version_existing",
+        "ids": [
+          "8652"
+        ],
+        "note": "Same compound source; distinct original part II, do not collapse editions."
+      },
+      "prior_candidates": [
+        {
+          "id": "8652",
+          "citation_count": 3,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_term": 1,
+            "pdb_quote": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8652",
+          "status": "publish",
+          "title": "Cristiano e De Martino (2002) — Profumi biblici e ipotesi del ladano",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B033",
+      "reference": "Cucca M., Perego G., 2012. Nuovo Atlante Biblico. Edizioni San Paolo, Cinisello Balsamo, Milano.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B034",
+      "reference": "Cultrera P., 1861. Erbario biblico. Ristampa del 2000 a cura di C. Valenziano. Libreria Editrice Vaticana, Città del Vaticano.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B035",
+      "reference": "D’Errico P., 1981. Considerazioni su la entità botanica della corona di spine di Gesù. L’Italia Forestale e Montana 3: 133-137.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B036",
+      "reference": "Dafni A., Levy S., Lev E., 2005. The ethnobotany of Christ’s thorn jujube (Ziziphus spina-christi) in Israel. Journal of Ethnobiology and Ethnomedicine 1 (8), pp 1-11.",
+      "printed_page": 200,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "8691"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "8691",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8691",
+          "status": "publish",
+          "title": "Dafni, Levy e Lev — Etnobotanica del giuggiolo di Cristo",
+          "doi": "10.1186/1746-4269-1-8"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B037",
+      "reference": "Dafni A., Yaniv Z., 1994. Solanaceae as medicinal plants in Israel. Journal of Ethnopharmacology 44: 11-18.",
+      "printed_page": 200,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "8849"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "8849",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_medicine": 1,
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8849",
+          "status": "publish",
+          "title": "Dafni e Yaniv (1994) — Etnobotanica delle Solanaceae in Israele",
+          "doi": "10.1016/0378-8741(94)90093-0"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B038",
+      "reference": "Dafni A., Yaniv Z., Palewitch D., 1984. Ethnobotanical survey of medicinal plants in northern Israel. Journal of Ethnopharmacology 10: 295-310.",
+      "printed_page": 200,
+      "classification": "weak_candidate",
+      "review": null,
+      "prior_candidates": [
+        {
+          "id": "8849",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_medicine": 1,
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8849",
+          "status": "publish",
+          "title": "Dafni e Yaniv (1994) — Etnobotanica delle Solanaceae in Israele",
+          "doi": "10.1016/0378-8741(94)90093-0"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B039",
+      "reference": "Dahler E., 2003. Leggere la Bibbia in modo diverso. Vol. III: La terra e gli uomini. Libreria Editrice Vaticana, Città del Vaticano.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B040",
+      "reference": "Danin A., 1983. Desert Vegetation of Israel & Sinai. Cana Publishing Home, Jerusalem, Israel.",
+      "printed_page": 200,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "6805"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "6805",
+          "citation_count": 84,
+          "object_types": {
+            "pdb_plant": 84
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "6805",
+          "status": "publish",
+          "title": "Danin — Desert Vegetation of Israel and Sinai (1983)",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B041",
+      "reference": "Danin A., 2000. The Nomenclature News of Flora Palaestina. Flora Mediterranea 10: 109-172.",
+      "printed_page": 200,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B042",
+      "reference": "Danin A., 2010. Botany of the Shroud: the story of floral images on the Shroud of Turin. Danin Publishing, Jerusalem, Israel.",
+      "printed_page": 200,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "8646"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "8646",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 2
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8646",
+          "status": "publish",
+          "title": "Danin (2010) — Botany of the Shroud: immagini floreali e distribuzione dei cisti",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B043",
+      "reference": "Danin A., Guerra H., 2008. L’uomo della Sindone. Pontifical Institute Notre Dame of Jerusalem Center. Roma.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B044",
+      "reference": "Danin A., Whanger A. D., Baruch U., Whanger M., 1999. Flora of the Shroud of Turin. Missouri Botanical Garden Press, St. Louis, Missouri, USA.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B045",
+      "reference": "Darom D., 1990. Beautiful plants of the Bible. Palphot Ltd. P. O. t2. 2006 Herlia 46100, Israel.",
+      "printed_page": 201,
+      "classification": "weak_candidate",
+      "review": null,
+      "prior_candidates": [
+        {
+          "id": "135",
+          "citation_count": 499,
+          "object_types": {
+            "pdb_plant": 187,
+            "pdb_quote": 219,
+            "pdb_term": 53,
+            "pdb_medicine": 34,
+            "pdb_source": 6
+          }
+        },
+        {
+          "id": "1554",
+          "citation_count": 265,
+          "object_types": {
+            "pdb_plant": 135,
+            "pdb_term": 36,
+            "pdb_quote": 66,
+            "pdb_source": 3,
+            "pdb_medicine": 25
+          }
+        },
+        {
+          "id": "4032",
+          "citation_count": 9,
+          "object_types": {
+            "pdb_plant": 3,
+            "pdb_quote": 6
+          }
+        },
+        {
+          "id": "4055",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4059",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4462",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_quote": 2
+          }
+        },
+        {
+          "id": "5165",
+          "citation_count": 4,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_term": 1,
+            "pdb_quote": 2
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "135",
+          "status": "publish",
+          "title": "Moldenke — Plants of the Bible (1952): atlas e identificazioni botaniche",
+          "doi": ""
+        },
+        {
+          "id": "1554",
+          "status": "publish",
+          "title": "Michael Zohary — Plants of the Bible (1982): fonte botanica e identificazioni",
+          "doi": ""
+        },
+        {
+          "id": "4032",
+          "status": "publish",
+          "title": "Moldenke 1952 — Triticum, grano, messe, offerte e ḥiṭṭāh, pp.228–233",
+          "doi": ""
+        },
+        {
+          "id": "4055",
+          "status": "publish",
+          "title": "Zohary 1982 — Hairy Elm, ipotesi nešem per gešem, p.128",
+          "doi": ""
+        },
+        {
+          "id": "4059",
+          "status": "publish",
+          "title": "Moldenke 1952 — Ulmus campestris escluso per ʾēlāh / Osea, pp.175,179",
+          "doi": ""
+        },
+        {
+          "id": "4462",
+          "status": "publish",
+          "title": "Moldenke 1952 — Acetobacter, aceto biblico e nomi storici, pp. 27–28",
+          "doi": ""
+        },
+        {
+          "id": "5165",
+          "status": "publish",
+          "title": "Zohary (1982), p.190 — Henna, kōfer e Cantico",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B046",
+      "reference": "Dash M., Kumar J., Panda P.P., 2008. Phytochemical and antimicrobial screening of extracts of Aquilaria agallocha Roxb. African Journal of Biotechnology 7: 3531-3534.",
+      "printed_page": 201,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "6965"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "6965",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "6965",
+          "status": "publish",
+          "title": "Dash, Patra e Panda (2008) — Screening fitochimico e antimicrobico di Aquilaria agallocha",
+          "doi": "10.5897/AJB08.623"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B047",
+      "reference": "Delaveau P., 1982. Histoire et renouveau des plantes médicinales, Albin Michel ed., Paris.",
+      "printed_page": 201,
+      "classification": "metadata_existing_indirect_content_reserve",
+      "review": {
+        "class": "metadata_existing_indirect_content_reserve",
+        "ids": [
+          "9948"
+        ],
+        "note": "Wellcome catalogue metadata; Delaveau content not directly verified in A4-P05. Retain reserve."
+      },
+      "prior_candidates": [
+        {
+          "id": "9948",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "9948",
+          "status": "publish",
+          "title": "Pierre Delaveau — Histoire et renouveau des plantes médicinales (1982)",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B048",
+      "reference": "Di Lazzaro P., Murra D., Santoni A., Nichelati E., Baldacchini G., 2011. Colorazione simil-sindonica di tessuti di lino tramite radiazione nel lontano ultravioletto. RT2011. Servizio Edizioni Scientifiche-ENEA UTFUS- DITE Centro Ricerche Frascati, Roma.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B049",
+      "reference": "Dioscoride, vedi Mattioli.",
+      "printed_page": 201,
+      "classification": "internal_cross_reference",
+      "review": {
+        "class": "internal_cross_reference",
+        "ids": [],
+        "note": "Dioscoride → Mattioli B100, no independent edition; Dioscorides passages in other editions #6494, #6766, #6775, #8206 not equivalent to Mattioli 1568."
+      },
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B050",
+      "reference": "Doglio C., 2010. Introduzione alla Bibbia. Ed. La Scuola, Brescia.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B051",
+      "reference": "Dolara P., Corte B., Ghelardini C., Pugliese A.M., Cerbai E., Menichetti S., Lo Nostro A., 2000. Local anaesthetic, antibacterial and antifungal properties of sesquiterpenes from myrrh. Planta Medica 66: 356-358",
+      "printed_page": 201,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "7207"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7207",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7207",
+          "status": "publish",
+          "title": "Dolara et al. (2000) — Sesquiterpeni della mirra e attività sperimentali",
+          "doi": "10.1055/s-2000-8532"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B052",
+      "reference": "Duke J. A., 1999. Herbs of the Bible. 2000 years of plant medicine. Interweave Press. Loveland, Colorado, USA.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B053",
+      "reference": "Duke J.A., 2008. Duke’s handbook of Medicinal Plants of the Bible. CRC Press, Taylor & Francis Group. Boca Raton, London, New York.",
+      "printed_page": 201,
+      "classification": "work_present_multiple_scoped_records",
+      "review": {
+        "class": "work_present_multiple_scoped_records",
+        "ids": [
+          "136",
+          "4056",
+          "4411"
+        ],
+        "note": "General work and scoped monograph records; not automatically duplicates."
+      },
+      "prior_candidates": [
+        {
+          "id": "136",
+          "citation_count": 368,
+          "object_types": {
+            "pdb_term": 15,
+            "pdb_medicine": 135,
+            "pdb_plant": 162,
+            "pdb_quote": 51,
+            "pdb_source": 5
+          }
+        },
+        {
+          "id": "4056",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        },
+        {
+          "id": "4411",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "136",
+          "status": "publish",
+          "title": "James A. Duke — Handbook of Medicinal Plants of the Bible (2008)",
+          "doi": ""
+        },
+        {
+          "id": "4056",
+          "status": "publish",
+          "title": "Duke 2008 — Hairy Elm, assenza di dati medicinali della specie, pp.478–479",
+          "doi": ""
+        },
+        {
+          "id": "4411",
+          "status": "publish",
+          "title": "Duke 2008 — Biblical Acacia: Acacia tortilis subsp. raddiana, pp. 7–8",
+          "doi": ""
+        },
+        {
+          "id": "1018",
+          "status": "publish",
+          "title": "Moldenke e Duke — Albero di Giuda, Matteo 27:5 e fonti",
+          "doi": ""
+        },
+        {
+          "id": "1033",
+          "status": "publish",
+          "title": "Moldenke e Duke — Ceci in Isaia 30:24 e 2 Re 6:25",
+          "doi": ""
+        },
+        {
+          "id": "1086",
+          "status": "publish",
+          "title": "Moldenke e Duke — Cicoria comune, semi e merorim: pagine 74–75 e 100–104",
+          "doi": ""
+        },
+        {
+          "id": "5060",
+          "status": "publish",
+          "title": "Duke (2008), pp. 461–462 — Tetraena dumosa e Elim",
+          "doi": ""
+        },
+        {
+          "id": "5067",
+          "status": "publish",
+          "title": "Duke (2008), pp. 462–463 — Thymelaea hirsuta, mitnan e Mattanah",
+          "doi": ""
+        },
+        {
+          "id": "1060",
+          "status": "publish",
+          "title": "Moldenke e Duke — Indivia e merorim: confronto pp. 74–75 e 97–100",
+          "doi": ""
+        },
+        {
+          "id": "4542",
+          "status": "publish",
+          "title": "Duke 2008 — Hollyhock Alcea rosea, Giobbe 6:6 e impieghi tradizionali pp11–12",
+          "doi": ""
+        },
+        {
+          "id": "5087",
+          "status": "publish",
+          "title": "Duke (2008), pp. 283–285 — Narcissus tazetta, usi e tossicità",
+          "doi": ""
+        },
+        {
+          "id": "5094",
+          "status": "publish",
+          "title": "Duke (2008), pp. 285–289 — Jatamansi, Nardostachys grandiflora",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B054",
+      "reference": "Duke J. A., Duke P., 1983. Medicinal plants of the Bible. Trado-Media Books, Buffalo, USA.",
+      "printed_page": 201,
+      "classification": "weak_candidate",
+      "review": null,
+      "prior_candidates": [
+        {
+          "id": "135",
+          "citation_count": 499,
+          "object_types": {
+            "pdb_plant": 187,
+            "pdb_quote": 219,
+            "pdb_term": 53,
+            "pdb_medicine": 34,
+            "pdb_source": 6
+          }
+        },
+        {
+          "id": "1554",
+          "citation_count": 265,
+          "object_types": {
+            "pdb_plant": 135,
+            "pdb_term": 36,
+            "pdb_quote": 66,
+            "pdb_source": 3,
+            "pdb_medicine": 25
+          }
+        },
+        {
+          "id": "4032",
+          "citation_count": 9,
+          "object_types": {
+            "pdb_plant": 3,
+            "pdb_quote": 6
+          }
+        },
+        {
+          "id": "4055",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4059",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4462",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_quote": 2
+          }
+        },
+        {
+          "id": "5165",
+          "citation_count": 4,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_term": 1,
+            "pdb_quote": 2
+          }
+        },
+        {
+          "id": "136",
+          "citation_count": 368,
+          "object_types": {
+            "pdb_term": 15,
+            "pdb_medicine": 135,
+            "pdb_plant": 162,
+            "pdb_quote": 51,
+            "pdb_source": 5
+          }
+        },
+        {
+          "id": "1018",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "1033",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "1086",
+          "citation_count": 3,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_quote": 2
+          }
+        },
+        {
+          "id": "4056",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "135",
+          "status": "publish",
+          "title": "Moldenke — Plants of the Bible (1952): atlas e identificazioni botaniche",
+          "doi": ""
+        },
+        {
+          "id": "1554",
+          "status": "publish",
+          "title": "Michael Zohary — Plants of the Bible (1982): fonte botanica e identificazioni",
+          "doi": ""
+        },
+        {
+          "id": "4032",
+          "status": "publish",
+          "title": "Moldenke 1952 — Triticum, grano, messe, offerte e ḥiṭṭāh, pp.228–233",
+          "doi": ""
+        },
+        {
+          "id": "4055",
+          "status": "publish",
+          "title": "Zohary 1982 — Hairy Elm, ipotesi nešem per gešem, p.128",
+          "doi": ""
+        },
+        {
+          "id": "4059",
+          "status": "publish",
+          "title": "Moldenke 1952 — Ulmus campestris escluso per ʾēlāh / Osea, pp.175,179",
+          "doi": ""
+        },
+        {
+          "id": "4462",
+          "status": "publish",
+          "title": "Moldenke 1952 — Acetobacter, aceto biblico e nomi storici, pp. 27–28",
+          "doi": ""
+        },
+        {
+          "id": "5165",
+          "status": "publish",
+          "title": "Zohary (1982), p.190 — Henna, kōfer e Cantico",
+          "doi": ""
+        },
+        {
+          "id": "136",
+          "status": "publish",
+          "title": "James A. Duke — Handbook of Medicinal Plants of the Bible (2008)",
+          "doi": ""
+        },
+        {
+          "id": "1018",
+          "status": "publish",
+          "title": "Moldenke e Duke — Albero di Giuda, Matteo 27:5 e fonti",
+          "doi": ""
+        },
+        {
+          "id": "1033",
+          "status": "publish",
+          "title": "Moldenke e Duke — Ceci in Isaia 30:24 e 2 Re 6:25",
+          "doi": ""
+        },
+        {
+          "id": "1086",
+          "status": "publish",
+          "title": "Moldenke e Duke — Cicoria comune, semi e merorim: pagine 74–75 e 100–104",
+          "doi": ""
+        },
+        {
+          "id": "4056",
+          "status": "publish",
+          "title": "Duke 2008 — Hairy Elm, assenza di dati medicinali della specie, pp.478–479",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B055",
+      "reference": "Fanti G., Gaeta S., 2013. Il mistero della Sindone. Rizzoli, Milano.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B056",
+      "reference": "FAO, 1986. Databook on endangered tree and shrub species and provenances. FAO Forestry Paper 77, Roma.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B057",
+      "reference": "Flavio Giuseppe (I sec. d.C.) La guerra giudaica. vol. 1 e 2. A cura di Vitucci G., 1974. Mondadori, Milano.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B058",
+      "reference": "Flavio Giuseppe (I sec. d.C.) Antichità Giudaiche. vol. 1 e 2 A cura di L. Moraldi, 1998. UTET, Torino.",
+      "printed_page": 201,
+      "classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "7053"
+        ],
+        "note": "Josephus Antiquitates Judaicae passages; 1998 Moraldi edition not certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7053",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7053",
+          "status": "publish",
+          "title": "Giuseppe Flavio — Antichità giudaiche VIII, 6, 6 e XV, 96: il balsamo",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B059",
+      "reference": "Fleg E., 1981. Mosè secondo i saggi. Ediz. Dehoniane, Napoli.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B060",
+      "reference": "Fleisher A., Fleisher Z., 1988. Identification of biblical hyssop and origin of the traditional use of Oregon-group herbs in the Mediterranean region. Economic Botany 42: 232- 241.",
+      "printed_page": 201,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "7151"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7151",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_term": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7151",
+          "status": "publish",
+          "title": "Fleisher e Fleisher (1988) — Identificazione dell'issopo biblico",
+          "doi": "10.1007/BF02858924"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B061",
+      "reference": "Fleisher A., Fleisher Z., 1994. The fragrance of biblical mandrake. Economic Botany 48: 243-251.",
+      "printed_page": 201,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "6591"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "6591",
+          "citation_count": 5,
+          "object_types": {
+            "pdb_plant": 2,
+            "pdb_term": 1,
+            "pdb_quote": 2
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "6591",
+          "status": "publish",
+          "title": "Fleisher e Fleisher — Fragranza della mandragora biblica (1994)",
+          "doi": "10.1007/BF02862323"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B062",
+      "reference": "Foggi B., 1999. Flowers of Israel. Bonechi and Steimatzky, Firenze.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B063",
+      "reference": "Frale B., 2009. La Sindone di Gesù Nazareno. Soc. Ed. Il Mulino, Bologna.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B064",
+      "reference": "Friedman J., Yaniv Z., Dafni A., Palevitch D., 1986. A preliminary classification of the healing potential of medicinal plants, based on a rational analysis of an ethnopharmacological field survey among Bedouins in the Negev desert, Israel. Journal of Ethnopharmacology 16: 275-287.",
+      "printed_page": 201,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "9892"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "9892",
+          "citation_count": 0,
+          "object_types": {}
+        }
+      ],
+      "targets": [
+        {
+          "id": "9892",
+          "status": "publish",
+          "title": "A preliminary classification of the healing potential of medicinal plants, based on a rational analysis of an ethnopharmacological field survey among Bedouins in the Negev desert, Israel",
+          "doi": "10.1016/0378-8741(86)90094-2"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B065",
+      "reference": "Gerard J., 1636. The herbal or generall historie of plantes. A.F.J. Norton and R. Whitakers, London.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B066",
+      "reference": "Ghimire S.K., Lama Y.C., Gurung A.T.N., Thomas Y.A., 2000. Conservation of plant resources, community development and training in applied ethnobotany at Shey-Phoksundo National Park and its bufferzone, Dolpa. Third year (April 1999-February 2000). Final report. WWF and People & Plant Initiative. Kathmandu, Nepal.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B067",
+      "reference": "Goncharov N. P., 2011. Genus Triticum L. taxonomy: the present and the future. Plant Systematics and Evolution 295 (1): 1-11.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B068",
+      "reference": "Greppin J. A. C., 1988. The various Aloes in ancient times. Journal of Indoeuropean Studies, 16: 33-48.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B069",
+      "reference": "Grilli Caiola M., 1999. Le piante velenose in Italia. In: Trattato di Medicina legale e Scienze affini. G. Giusti, Ed. CEDAM, Padova.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B070",
+      "reference": "Grilli Caiola M., 2000. Il Giardino con le piante bibliche. Orto Botanico dell’Università di Roma ”Tor Vergata”, Roma.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B071",
+      "reference": "Grilli Caiola M., 2006. Le piante nella Bibbia. Le Scienze Naturali nella Scuola 28: 55-64.",
+      "printed_page": 201,
+      "classification": "same_title_different_work_rejected",
+      "review": {
+        "class": "same_title_different_work_rejected",
+        "ids": [],
+        "rejected": [
+          "775"
+        ],
+        "note": "2006 journal article not same as 2013 edited volume."
+      },
+      "prior_candidates": [],
+      "targets": [
+        {
+          "id": "775",
+          "status": "publish",
+          "title": "Grilli Caiola, Guarrera e Travaglini — Le piante nella Bibbia (2013)",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B072",
+      "reference": "Grilli Caiola M., Canini A., 2010. Looking for saffron’s (Crocus sativus L.) parents. Functional Plant Science and Biotechnology 4 (S2): 1-13.",
+      "printed_page": 201,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "7306"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7306",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7306",
+          "status": "publish",
+          "title": "Grilli Caiola e Canini (2010) — Ricerca dei progenitori dello zafferano",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B073",
+      "reference": "Grossmann M.E., Mizuno N.K., Schuster T., Clearly M.P., 2010. Punicic acid is an w-5 fatty acid capable of inhibiting breast cancer proliferation. International Journal of Oncology 36: 421-426",
+      "printed_page": 201,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "5888"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "5888",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "5888",
+          "status": "publish",
+          "title": "Grossmann et al. (2010) — Acido punicico e cellule di carcinoma mammario",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B074",
+      "reference": "Guarrera P. M., 2006. Usi e tradizioni della flora italiana. Medicina popolare ed etnobotanica. Aracne, Roma.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B075",
+      "reference": "Guarrera P. M., 2008. Piante autoctone in Israele con usi medicinali, alimentari e rituali nella tradizione attuale e nella memoria biblica. Natural 1, 70: 72-79.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B076",
+      "reference": "Gunther R.W.T., 1934. The Greek Herbal of Dioscorides. Repr. 1959, 1968. Oxford, UK.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B077",
+      "reference": "Hareuveni N., 1980. Nature in Our Biblical Heritage. Kiryat Ono, Neot Kedumim. Israel.",
+      "printed_page": 201,
+      "classification": "indirect_citation_in_775",
+      "review": {
+        "class": "indirect_citation_in_775",
+        "ids": [],
+        "relation_ids": [
+          "7007"
+        ],
+        "note": "p72 refers to Hareuveni 1980; independently not found by inventory metadata."
+      },
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B078",
+      "reference": "Hepper F. N., 1992. Illustrated Encyclopedia of Bible Plants. Flowers and trees. Fruits and vegetables. Ecology, Three’s Company, London, UK.",
+      "printed_page": 201,
+      "classification": "indirect_citation_in_775",
+      "review": {
+        "class": "indirect_citation_in_775",
+        "ids": [],
+        "relation_ids": [
+          "6989"
+        ],
+        "note": "p121 quotes Hepper 1992 on ebony; independently not found by inventory metadata."
+      },
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B079",
+      "reference": "Iluz D., Hoffman M., Gilboa-Garber N., Amar Z., 2010. Medicinal properties of Commiphora gileadensis. African Journal of Pharmacy and Pharmacology 4: 516-520.",
+      "printed_page": 201,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "7049"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7049",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7049",
+          "status": "publish",
+          "title": "Iluz, Hoffman, Gilboa-Garber e Amar (2010) — Proprietà medicinali del balsamo",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B080",
+      "reference": "Ippocrate (460-370 a.C.). Corpus Hippocraticum. In: Testi di Medicina greca. Traduzione di A. Lami, 1983. Biblioteca Universale Rizzoli, Milano.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B081",
+      "reference": "Isasa J. J. N., 2011. La Vegetation de la Biblia. Centro de Publicaciones, Ministerio de Medio Ambiente y Medio Rural y Marino. Madrid, Spagna.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B082",
+      "reference": "Jacob W., 1992 Flora. In: The Anchor Bible Dictionary, Vol. 2, Doubleday, New York, USA. 1992.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B083",
+      "reference": "Kawollek W., Falk H., 2006. Les plantes de la Bible. Ed. Ulmer. Stuttgart, Germany.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B084",
+      "reference": "Kiet L. C., Kessler P. J. A., Eurlings M., 2005. A new species of Aquilaria (Thymelaeaceae) from Vietnam. Blumea 50: 135-141.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B085",
+      "reference": "Krüssman G., 1991. Manual of Cultivated Conifers. Timber Press, Hong Kong.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B086",
+      "reference": "La Bibbia di Gerusalemme, 1974. Testo della Sacra Bibbia della CEI. EDB - BORLA, Bologna.",
+      "printed_page": 201,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B087",
+      "reference": "Larsen H.O., 2005. Impact of replanting on regeneration of the medicinal plant Nardostachys grandiflora DC. (Valerianaceae). Economic Botany 59: 213-220.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B088",
+      "reference": "Lawrence K., Lawrence R., Parihar D., Srivastava R., Charan A., 2012. Antioxidant activity of Palmarosa essential oil (Cymbopogon martinii) grown in north Indian plains. Asian Pacific Journal of Tropical Biomedicine 2: S888- S891.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B089",
+      "reference": "Lentini F., Venza F., 2007. Wild food plants of popular use in Sicily. Journal of Ethnobiology and Ethnomedicine 3 (15).",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B090",
+      "reference": "Lev E., Amar Z., 2000. Ethnopharmacological survey of traditional drugs sold in Israel at the end of the 20th century. Journal of Ethnopharmacology 72: 191-205.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B091",
+      "reference": "Lev-Yadun S., 1999. Traditional use of A’kub (Gundelia tournefortii, Asteraceae), in Israel and the Palestinian Authority area. Economic Botany 53: 217-223.",
+      "printed_page": 202,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "8605"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "8605",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8605",
+          "status": "publish",
+          "title": "Lev-Yadun e Abbo (1999) — Uso tradizionale dell’akkoub",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B092",
+      "reference": "Lev-Yadun S., Ne’eman G., Izhaki J., 2009. Unripe red fruits may be aposematic. Plant Signaling & Behavior 4 (9): 836-841.",
+      "printed_page": 202,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "8484"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "8484",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8484",
+          "status": "publish",
+          "title": "Lev-Yadun, Ne’eman e Izhaki 2009 — Frutti rossi immaturi e ipotesi aposematica",
+          "doi": "10.4161/psb.4.9.9573"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B093",
+      "reference": "Liverani M. (a cura di), 1998; 1999. Le lettere di El-Amarna. Vol. I (1998), II (1999), Paideia Editrice, Brescia.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B094",
+      "reference": "Ljubuncic P., Azaizeh H., Portnaya I., Cogan U., Said O., Abu Saleh K., Bomzon A., 2005. Antioxidant activity and cytotoxicity of eight plants used in traditional Arab medicine in Israel. Journal of Ethnopharmacology 99: 43-47.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B095",
+      "reference": "Maillat S., Maillat J., 1999. Les plantes dans la Bible. Guide de la flore en Terre Sainte. Desiris, Paris.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B096",
+      "reference": "Manor-Friedman T., 2006. The botanist’s Brush. Shmuel Charuvi’s Drawings for the Hareuveni. Floral Treasury of the Land of Israel. The Israel Museum, Jerusalem, Israel.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B097",
+      "reference": "Mariani C., Cabrini R., Danin A., Piffanelli P., Fricano A., Gomarasca S., Dicandilo M., Grassi F., Soave C., 2010. Origin, diffusion and reproduction of the giant reed (Arundo donax L.): a promising weedy energy crop. Annals of Applied Biology 157: 191-202.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B098",
+      "reference": "Marinelli E., 2009. La Sindone. Analisi di un mistero. Ed. Sugarco, Milano.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B099",
+      "reference": "Marinelli E., 2012. La questione dei pollini presenti sulla Sindone di Torino e sul Sudario di Oviedo. 1st International congress on the Holy Shroud in Spain Valencia - Centro Espanol de Sindonologia April 28-30 2012 (vedi sito 9)",
+      "printed_page": 202,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "8543"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "8543",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 2
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8543",
+          "status": "publish",
+          "title": "Marinelli (2012) — Tracce vegetali sulla Sindone e sul Sudario",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B100",
+      "reference": "Mattioli P.A., 1568. I discorsi di M. Pietro A. Mattioli ...nelli sei libri della materia medicinale di Pedacio Dioscoride Anazarbeo, Tip. V. Valgrisi, Venezia.",
+      "printed_page": 202,
+      "classification": "edition_not_matched",
+      "review": {
+        "class": "edition_not_matched",
+        "ids": [],
+        "note": "Dioscorides sources in other editions are not Mattioli 1568."
+      },
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B101",
+      "reference": "Mazar A., Panitz-Cohen N., 2007. It is the land of honey: beekeeping at Tel Rehov. Near Eastern Archaeology 70: 202-219.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B102",
+      "reference": "Mei E., Polli M., Travaglini A., 2009. Tracce di origine animale e vegetali. In M. Picozzi, A. Intini, Scienze Forensi Teoria e prassi dell’investigazione scientifica, UTET, Torino.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B103",
+      "reference": "Miski M., Ulubelen A., Johansson C., Mabri T.J., 1983. Antibacterial activity studies of flavonoids from Salvia palaestina. Journal of Natural Products 46 (6): 874-875.",
+      "printed_page": 202,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "8682"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "8682",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8682",
+          "status": "publish",
+          "title": "Miski et al. — Flavonoidi di Salvia palaestina",
+          "doi": "10.1021/np50030a007"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B104",
+      "reference": "Moldenke H.N., Moldenke A. L., 1952. Plants of the Bible. Dover Publications, New York, USA.",
+      "printed_page": 202,
+      "classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "135",
+          "4032",
+          "4059",
+          "4462"
+        ],
+        "note": "1952 work present, Chronica Botanica versus Dover imprint as cited in volume; scoped records not independent works. Exact imprint unverified."
+      },
+      "prior_candidates": [
+        {
+          "id": "135",
+          "citation_count": 499,
+          "object_types": {
+            "pdb_plant": 187,
+            "pdb_quote": 219,
+            "pdb_term": 53,
+            "pdb_medicine": 34,
+            "pdb_source": 6
+          }
+        },
+        {
+          "id": "4032",
+          "citation_count": 9,
+          "object_types": {
+            "pdb_plant": 3,
+            "pdb_quote": 6
+          }
+        },
+        {
+          "id": "4059",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4462",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_quote": 2
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "135",
+          "status": "publish",
+          "title": "Moldenke — Plants of the Bible (1952): atlas e identificazioni botaniche",
+          "doi": ""
+        },
+        {
+          "id": "4032",
+          "status": "publish",
+          "title": "Moldenke 1952 — Triticum, grano, messe, offerte e ḥiṭṭāh, pp.228–233",
+          "doi": ""
+        },
+        {
+          "id": "4059",
+          "status": "publish",
+          "title": "Moldenke 1952 — Ulmus campestris escluso per ʾēlāh / Osea, pp.175,179",
+          "doi": ""
+        },
+        {
+          "id": "4462",
+          "status": "publish",
+          "title": "Moldenke 1952 — Acetobacter, aceto biblico e nomi storici, pp. 27–28",
+          "doi": ""
+        },
+        {
+          "id": "1554",
+          "status": "publish",
+          "title": "Michael Zohary — Plants of the Bible (1982): fonte botanica e identificazioni",
+          "doi": ""
+        },
+        {
+          "id": "4055",
+          "status": "publish",
+          "title": "Zohary 1982 — Hairy Elm, ipotesi nešem per gešem, p.128",
+          "doi": ""
+        },
+        {
+          "id": "5165",
+          "status": "publish",
+          "title": "Zohary (1982), p.190 — Henna, kōfer e Cantico",
+          "doi": ""
+        },
+        {
+          "id": "5092",
+          "status": "publish",
+          "title": "Moldenke (1952), pp. 148–149 — Nardo biblico e Nardostachys",
+          "doi": ""
+        },
+        {
+          "id": "5097",
+          "status": "publish",
+          "title": "Moldenke (1952), p. 74 — Crescione e ipotesi sulle erbe amare",
+          "doi": ""
+        },
+        {
+          "id": "5103",
+          "status": "publish",
+          "title": "Moldenke (1952), pp. 140–141 — Gelso nero e sicamino",
+          "doi": ""
+        },
+        {
+          "id": "5209",
+          "status": "publish",
+          "title": "Moldenke (1952), pp.119–120 — Juglans regia e il giardino dei noci",
+          "doi": ""
+        },
+        {
+          "id": "4427",
+          "status": "publish",
+          "title": "Moldenke 1952 — Acanthus syriacus, ḥārūl in Giobbe e Sofonia, pp. 26–27",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B105",
+      "reference": "Montanari F., 1995. Vocabolario della Lingua Greca. Loescher, Milano.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B106",
+      "reference": "Moussaieff A., Fride E., Amar Z., Lev E., Steinberg D., Gallily R., Mechoulam R., 2005. The Jerusalem Balsam: From the Franciscan Monastery in the old city of Jerusalem to Martindale 33. Journal of Ethnopharmacology 101: 16-25.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B107",
+      "reference": "Musselman L. J., 2000. Zawan and tares in the Bible. Economic botany 54: 537-542.",
+      "printed_page": 202,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "6265"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "6265",
+          "citation_count": 3,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_quote": 1,
+            "pdb_term": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "6265",
+          "status": "publish",
+          "title": "Musselman (2000) — Zawan and tares in the Bible",
+          "doi": "10.1007/BF02866551"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B108",
+      "reference": "Musselman L. J., 2007. Figs, Dates, Laurel and Myrrh: Plants of the Bible and Kuran. Timber Press, Portland (Oregon), USA.",
+      "printed_page": 202,
+      "classification": "weak_candidate",
+      "review": null,
+      "prior_candidates": [
+        {
+          "id": "135",
+          "citation_count": 499,
+          "object_types": {
+            "pdb_plant": 187,
+            "pdb_quote": 219,
+            "pdb_term": 53,
+            "pdb_medicine": 34,
+            "pdb_source": 6
+          }
+        },
+        {
+          "id": "1554",
+          "citation_count": 265,
+          "object_types": {
+            "pdb_plant": 135,
+            "pdb_term": 36,
+            "pdb_quote": 66,
+            "pdb_source": 3,
+            "pdb_medicine": 25
+          }
+        },
+        {
+          "id": "4032",
+          "citation_count": 9,
+          "object_types": {
+            "pdb_plant": 3,
+            "pdb_quote": 6
+          }
+        },
+        {
+          "id": "4055",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4059",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4462",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_quote": 2
+          }
+        },
+        {
+          "id": "5165",
+          "citation_count": 4,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_term": 1,
+            "pdb_quote": 2
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "135",
+          "status": "publish",
+          "title": "Moldenke — Plants of the Bible (1952): atlas e identificazioni botaniche",
+          "doi": ""
+        },
+        {
+          "id": "1554",
+          "status": "publish",
+          "title": "Michael Zohary — Plants of the Bible (1982): fonte botanica e identificazioni",
+          "doi": ""
+        },
+        {
+          "id": "4032",
+          "status": "publish",
+          "title": "Moldenke 1952 — Triticum, grano, messe, offerte e ḥiṭṭāh, pp.228–233",
+          "doi": ""
+        },
+        {
+          "id": "4055",
+          "status": "publish",
+          "title": "Zohary 1982 — Hairy Elm, ipotesi nešem per gešem, p.128",
+          "doi": ""
+        },
+        {
+          "id": "4059",
+          "status": "publish",
+          "title": "Moldenke 1952 — Ulmus campestris escluso per ʾēlāh / Osea, pp.175,179",
+          "doi": ""
+        },
+        {
+          "id": "4462",
+          "status": "publish",
+          "title": "Moldenke 1952 — Acetobacter, aceto biblico e nomi storici, pp. 27–28",
+          "doi": ""
+        },
+        {
+          "id": "5165",
+          "status": "publish",
+          "title": "Zohary (1982), p.190 — Henna, kōfer e Cantico",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B109",
+      "reference": "Musselman L. J., 2012. A dictionary of Bible plants. Cambridge University Press, Cambridge, UK.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B110",
+      "reference": "Nabavi S.F., Habtemariam S., Sureda A., Nabavi S.M., 2012. Ferula gummosa Boiss. as a rich source of natural antioxidants with numerous therapeutic uses - A short review. Medicinal Plants as Antioxidant Agent: Understanding Their Mechanism of Action and Therapeutic Efficacy. Anna Capasso Ed., 15-26.",
+      "printed_page": 202,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "7142"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7142",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7142",
+          "status": "publish",
+          "title": "Nabavi et al. (2012) — Galbano e attività antiossidanti",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B111",
+      "reference": "Niemeier B., Niemeier W.D., 2000. Aegean frescoes in Syria-Palestina: Alalakh and Tel-Kabri. In: Serratt S. Ed. The Wall Paintings of Thera: Proceedings of the First International Symposium, Thera Foundation, Athens, pp 763-797.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B112",
+      "reference": "Palevitch D., Yaniv Z., Dafni A., 1986. Medicinal plants of Israel: an ethnobotanical survey. In: L. A. Craker, J. E. Simon (eds.), Herbs, Spices and Medicinal Plants. Oryx Press, Phoenix, AZ, USA: 281-345.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B113",
+      "reference": "Pavari Mazzetti E., 1999. Storie di piante nella Bibbia. EL- LEDICI, Torino.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B114",
+      "reference": "Penna R., 2008. Il primato della fede in Abacuc 2,4; Cristianesimo e cultura greca; Paolo apostolo “ghermito” da Gesù Cristo. In: Ravasi G., 2008. Nuova Guida alla Bibbia, pp. 436, 554, 563-564. Ed. San Paolo, Cinisello Balsamo, Milano.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B115",
+      "reference": "Petronio A. (I sec d.C.) Satyricon. A cura di Reverdito G., 2002, Garzanti, Milano.",
+      "printed_page": 202,
+      "classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "7310"
+        ],
+        "note": "Satyricon LX, passage record; 2002 Reverdito edition not certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7310",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7310",
+          "status": "publish",
+          "title": "Petronio — Satyricon 60: zafferano alla cena di Trimalcione",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B116",
+      "reference": "Pieroni A., Nebel S., Quave C., Munz H., Heinrich M., 2002. Ethnopharmacology of liakra: traditional weedy vegetables of the Arbëreshë of the Vulture area in southern Italy. Journal of Ethnopharmacology 81: 165-185.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B117",
+      "reference": "Pignatti S., 1982. Flora d’Italia, vol. 1-3. Edagricole, Bologna.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B118",
+      "reference": "Plinio G. S. (23-79 d. C), Naturalis historia, Botanica vol. III*, vol. III**. Traduzione di Perutelli A., 1984, Einaudi, Torino.",
+      "printed_page": 202,
+      "classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "6730"
+        ],
+        "note": "Latin text chapters not same as 1984 Perutelli edition; work presence only."
+      },
+      "prior_candidates": [
+        {
+          "id": "6730",
+          "citation_count": 38,
+          "object_types": {
+            "pdb_plant": 24,
+            "pdb_medicine": 13,
+            "pdb_term": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "6730",
+          "status": "publish",
+          "title": "Plinio il Vecchio — Naturalis historia: cappero, ortiche, mandragole e gigli",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B119",
+      "reference": "Pratesi F., 2005. O Pio Pellicano. Animali e piante singolari e curiosi della Bibbia. Rubettino (I Piccoli Scarabei), Catanzaro.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B120",
+      "reference": "Raffaelli M., Mosti S., Tardelli M., 2003a. The Frankincense Tree (Boswellia sacra Flueck, Burseraceae) in Ddhofar, Southern Oman: field-investigations on the natural populations, Webbia 58 (1): 133-149.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B121",
+      "reference": "Raffaelli M, Tardelli M., Mosti S., 2003b. The Wadi Doka Frankincense Park in Ddhofar, Oman. First step towards the safeguard and improvement of Boswellia sacra (Burseraceae). Centro Studi Erbario Tropicale di Firenze, Pubbl. n. 93, Firenze.",
+      "printed_page": 202,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B122",
+      "reference": "Raffaelli M., Tardelli M., 2007. L’incenso fra mito e realtà. Centro Studi Erbario Tropicale, Firenze. Pubbl. 108, Firenze.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B123",
+      "reference": "Rao B.R.R., Rajput D.K., Patel R.P., 2009. Essential profiles of different parts of Palmarosa (Cymbopogon martinii) (Roxb.) Watt. Var. motia Burk. Journal of Essential oil Research 21: 23-25.",
+      "printed_page": 203,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "7057"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7057",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7057",
+          "status": "publish",
+          "title": "Rao, Rajput e Patel (2009) — Oli essenziali delle diverse parti della palmarosa",
+          "doi": "10.1080/10412905.2009.9700233"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B124",
+      "reference": "Ratzinger J., 2011. Gesù di Nazaret. Dall’ingresso a Gerusalemme fino alla risurrezione. Rizzoli, Milano.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B125",
+      "reference": "Ravasi G., 2008. Nuova guida alla Bibbia. Ed. San Paolo, Cinisello Balsamo, Milano.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B126",
+      "reference": "Ricci F.M., 1974-1981. Nuovo Testamento. Vol.1-4. Ed. F. M. Ricci, Parma - Milano.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B127",
+      "reference": "Ricciotti G., 1957. La Sacra Bibbia. Salani Ed., Firenze.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B128",
+      "reference": "Rigato M. L., 2010. I.N.R.I. Il titolo della Croce. Ed. Dehoniane Bologna, Bologna.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B129",
+      "reference": "Rinaldi A., 1960. Rilievi della flora palestinese in relazione a tradizione e flora bibliche. Nuovo Giornale Botanico Italiano, n.s., LVII: 266-269.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B130",
+      "reference": "Sallon S., Solowey E., Cohen Y., Korchinsky R., Egli M., Woodhatch I., Simchoni O., Kislev M., 2008. Germination, Genetics, and Growth of an ancient date seed. Science 320: 1464.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B131",
+      "reference": "Samorini G., 1992. Neurotossicologia delle graminacee e dei loro patogeni vegetali. Annali del Museo civico di Rovereto, 2: 253-264.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B132",
+      "reference": "Scannerini S. 1998. Mirra, aloe, polline e altre tracce. Ed. Elledici, Torino.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B133",
+      "reference": "Schneider G., 1981. Tingere con la natura. Ottaviano, Milano.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B134",
+      "reference": "Segura Munguía S., Torres Ripa J., 2011. Las Plantas en la Biblia. Universidad de Bilbao DEUSTO CSIC, Madrid. Bilbao, Spagna.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B135",
+      "reference": "Sereno Sammonico Q. (II-IIId.C.) Liber medicinalis. A cura di C. Ruffato, 1996. UTET, Torino.",
+      "printed_page": 203,
+      "classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "7024",
+          "7257"
+        ],
+        "note": "Liber medicinalis sections XVII/LVII; 1996 Ruffato edition not certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7024",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        },
+        {
+          "id": "7257",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7024",
+          "status": "publish",
+          "title": "Sereno Sammonico — Liber medicinalis XVII: assenzio e digestione",
+          "doi": ""
+        },
+        {
+          "id": "7257",
+          "status": "publish",
+          "title": "Sereno Sammonico — Liber medicinalis: robbia e ittero",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B136",
+      "reference": "Silva F., Abraham A., 1981. The potentiality of the Israeli flora for medicinal purposes. Fitoterapia 52: 195-200.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B137",
+      "reference": "Smit D., 1992. Plants of the Bible. A gardener’s guide, Lion publishing plc., Oxford, UK.",
+      "printed_page": 203,
+      "classification": "weak_candidate",
+      "review": null,
+      "prior_candidates": [
+        {
+          "id": "135",
+          "citation_count": 499,
+          "object_types": {
+            "pdb_plant": 187,
+            "pdb_quote": 219,
+            "pdb_term": 53,
+            "pdb_medicine": 34,
+            "pdb_source": 6
+          }
+        },
+        {
+          "id": "1554",
+          "citation_count": 265,
+          "object_types": {
+            "pdb_plant": 135,
+            "pdb_term": 36,
+            "pdb_quote": 66,
+            "pdb_source": 3,
+            "pdb_medicine": 25
+          }
+        },
+        {
+          "id": "4032",
+          "citation_count": 9,
+          "object_types": {
+            "pdb_plant": 3,
+            "pdb_quote": 6
+          }
+        },
+        {
+          "id": "4055",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4059",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4462",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_quote": 2
+          }
+        },
+        {
+          "id": "5165",
+          "citation_count": 4,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_term": 1,
+            "pdb_quote": 2
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "135",
+          "status": "publish",
+          "title": "Moldenke — Plants of the Bible (1952): atlas e identificazioni botaniche",
+          "doi": ""
+        },
+        {
+          "id": "1554",
+          "status": "publish",
+          "title": "Michael Zohary — Plants of the Bible (1982): fonte botanica e identificazioni",
+          "doi": ""
+        },
+        {
+          "id": "4032",
+          "status": "publish",
+          "title": "Moldenke 1952 — Triticum, grano, messe, offerte e ḥiṭṭāh, pp.228–233",
+          "doi": ""
+        },
+        {
+          "id": "4055",
+          "status": "publish",
+          "title": "Zohary 1982 — Hairy Elm, ipotesi nešem per gešem, p.128",
+          "doi": ""
+        },
+        {
+          "id": "4059",
+          "status": "publish",
+          "title": "Moldenke 1952 — Ulmus campestris escluso per ʾēlāh / Osea, pp.175,179",
+          "doi": ""
+        },
+        {
+          "id": "4462",
+          "status": "publish",
+          "title": "Moldenke 1952 — Acetobacter, aceto biblico e nomi storici, pp. 27–28",
+          "doi": ""
+        },
+        {
+          "id": "5165",
+          "status": "publish",
+          "title": "Zohary (1982), p.190 — Henna, kōfer e Cantico",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B138",
+      "reference": "Smith J., 1877. Bible Plants. Their history. Ristampa anastatica 2009. Kessinger publishing. C. C., UK.",
+      "printed_page": 203,
+      "classification": "work_present_edition_reserve",
+      "review": {
+        "class": "work_present_edition_reserve",
+        "ids": [
+          "7044"
+        ],
+        "note": "Digital excerpt, original 1877/1878, not proof of 2009 facsimile."
+      },
+      "prior_candidates": [
+        {
+          "id": "7044",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_term": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7044",
+          "status": "publish",
+          "title": "John Smith (1877/1878) — Spicery (Nechôth): storace e adragante",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B139",
+      "reference": "Smith W., 1973. Animals, Birds, and Plants of the Bible. Hodder & Stoughton Ltd., London, UK.",
+      "printed_page": 203,
+      "classification": "weak_candidate",
+      "review": null,
+      "prior_candidates": [
+        {
+          "id": "135",
+          "citation_count": 499,
+          "object_types": {
+            "pdb_plant": 187,
+            "pdb_quote": 219,
+            "pdb_term": 53,
+            "pdb_medicine": 34,
+            "pdb_source": 6
+          }
+        },
+        {
+          "id": "1554",
+          "citation_count": 265,
+          "object_types": {
+            "pdb_plant": 135,
+            "pdb_term": 36,
+            "pdb_quote": 66,
+            "pdb_source": 3,
+            "pdb_medicine": 25
+          }
+        },
+        {
+          "id": "4032",
+          "citation_count": 9,
+          "object_types": {
+            "pdb_plant": 3,
+            "pdb_quote": 6
+          }
+        },
+        {
+          "id": "4055",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4059",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4462",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_quote": 2
+          }
+        },
+        {
+          "id": "5165",
+          "citation_count": 4,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_term": 1,
+            "pdb_quote": 2
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "135",
+          "status": "publish",
+          "title": "Moldenke — Plants of the Bible (1952): atlas e identificazioni botaniche",
+          "doi": ""
+        },
+        {
+          "id": "1554",
+          "status": "publish",
+          "title": "Michael Zohary — Plants of the Bible (1982): fonte botanica e identificazioni",
+          "doi": ""
+        },
+        {
+          "id": "4032",
+          "status": "publish",
+          "title": "Moldenke 1952 — Triticum, grano, messe, offerte e ḥiṭṭāh, pp.228–233",
+          "doi": ""
+        },
+        {
+          "id": "4055",
+          "status": "publish",
+          "title": "Zohary 1982 — Hairy Elm, ipotesi nešem per gešem, p.128",
+          "doi": ""
+        },
+        {
+          "id": "4059",
+          "status": "publish",
+          "title": "Moldenke 1952 — Ulmus campestris escluso per ʾēlāh / Osea, pp.175,179",
+          "doi": ""
+        },
+        {
+          "id": "4462",
+          "status": "publish",
+          "title": "Moldenke 1952 — Acetobacter, aceto biblico e nomi storici, pp. 27–28",
+          "doi": ""
+        },
+        {
+          "id": "5165",
+          "status": "publish",
+          "title": "Zohary (1982), p.190 — Henna, kōfer e Cantico",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B140",
+      "reference": "Teofrasto, I profumi, a cura di F. Forcaroli, 2009, La Vita Felice, Milano.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B141",
+      "reference": "Thomas V.P., Sabu M., Gupta U., 2009. Taxonomic studies on cultivars of Amomum subulatum (Zingiberaceae). Rheedea 19: 25-36.",
+      "printed_page": 203,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "6983"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "6983",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "6983",
+          "status": "publish",
+          "title": "Thomas, Sabu e Gupta (2009) — Cultivar di Amomum subulatum",
+          "doi": "10.22244/rheedea.2009.19.01.06"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B142",
+      "reference": "Thulin M., Claeson P., 1991. The botanical origin of scented myrrh (Bissabol or Habak Hadi). Economic Botany 45: 487-494.",
+      "printed_page": 203,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "7205"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7205",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7205",
+          "status": "publish",
+          "title": "Thulin e Claeson (1991) — Origine botanica della mirra profumata",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B143",
+      "reference": "Traini R., 1999. Vocabolario arabo-italiano. Istituto per l’Oriente, Roma.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B144",
+      "reference": "Travaglini A., Mei E., 2010. Un caso di omicidio per la Palinologia Forense. Giornale Europeo di Aerobiologia V(2): 39-43.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B145",
+      "reference": "Tucker A. O., 1986. Frankincense and Myrrh. Economic Botany 40 (4): 425-433.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B146",
+      "reference": "Varrone M.T. (117-27 a.C.), 1974. De lingua latina. De re rustica. In: Opere. A cura di Traglia A. UTET, Torino.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B147",
+      "reference": "Vigini G., 2011. Dizionario del Nuovo Testamento. Paoline Editoriale Libri, Milano.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B148",
+      "reference": "Weberling F., 1975. On the systematics of Nardostachys (Valerianaceae). Taxon 24 (4): 434-442.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B149",
+      "reference": "Wlodarczyk Z., 2003. Plants of Asia Minor in the collections of “Biblical Plants” in the Botanical Garden of the Jagiellonian University. Biuletyn Agradow Botanicznych 12: 165-168.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B150",
+      "reference": "Wlodarczyk Z., 2004. Biblical gardens in dissemination of ideas of the Holy Scripture. Folia Horticulturae 16 / 2: 141-147.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B151",
+      "reference": "Wlodarczyk Z., 2007. Review of plant species cited in the Bible. Folia Horticulturae 129 / 1: 67-85.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B152",
+      "reference": "Yan Y., Hsam S. L. K., Jiang Y., Ohtsuka I., Zeller F. J., 2003. HMW and LMW glutenin alleles among putative tetraploid and hexaploid European spelt wheat (Triticum spelta L.) progenitors. Theoretical and Applied Genetics 107: 1321-1330.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B153",
+      "reference": "Yaniv Z., Dafni A., Friedman J., Palewitch D., 1987. Plants used for the treatment of diabetes in Israel. Journal of Ethnopharmacology 19: 145-151.",
+      "printed_page": 203,
+      "classification": "matching_work_metadata",
+      "review": {
+        "class": "matching_work_metadata",
+        "ids": [
+          "7152"
+        ],
+        "note": "Title/author/year metadata match reviewed; not independently consulted or edition certified."
+      },
+      "prior_candidates": [
+        {
+          "id": "7152",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "7152",
+          "status": "publish",
+          "title": "Yaniv, Dafni, Friedman e Palevitch (1987) — Piante della tradizione antidiabetica",
+          "doi": "10.1016/0378-8741(87)90038-9"
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B154",
+      "reference": "Zohary M., 1982. Plants of the Bible. Cambridge University Press, Cambridge, UK.",
+      "printed_page": 203,
+      "classification": "work_present_multiple_scoped_records",
+      "review": {
+        "class": "work_present_multiple_scoped_records",
+        "ids": [
+          "1554",
+          "4055",
+          "5165"
+        ],
+        "note": "General work and scoped records; no merge."
+      },
+      "prior_candidates": [
+        {
+          "id": "1554",
+          "citation_count": 265,
+          "object_types": {
+            "pdb_plant": 135,
+            "pdb_term": 36,
+            "pdb_quote": 66,
+            "pdb_source": 3,
+            "pdb_medicine": 25
+          }
+        },
+        {
+          "id": "4055",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "5165",
+          "citation_count": 4,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_term": 1,
+            "pdb_quote": 2
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "1554",
+          "status": "publish",
+          "title": "Michael Zohary — Plants of the Bible (1982): fonte botanica e identificazioni",
+          "doi": ""
+        },
+        {
+          "id": "4055",
+          "status": "publish",
+          "title": "Zohary 1982 — Hairy Elm, ipotesi nešem per gešem, p.128",
+          "doi": ""
+        },
+        {
+          "id": "5165",
+          "status": "publish",
+          "title": "Zohary (1982), p.190 — Henna, kōfer e Cantico",
+          "doi": ""
+        },
+        {
+          "id": "135",
+          "status": "publish",
+          "title": "Moldenke — Plants of the Bible (1952): atlas e identificazioni botaniche",
+          "doi": ""
+        },
+        {
+          "id": "4032",
+          "status": "publish",
+          "title": "Moldenke 1952 — Triticum, grano, messe, offerte e ḥiṭṭāh, pp.228–233",
+          "doi": ""
+        },
+        {
+          "id": "4059",
+          "status": "publish",
+          "title": "Moldenke 1952 — Ulmus campestris escluso per ʾēlāh / Osea, pp.175,179",
+          "doi": ""
+        },
+        {
+          "id": "4462",
+          "status": "publish",
+          "title": "Moldenke 1952 — Acetobacter, aceto biblico e nomi storici, pp. 27–28",
+          "doi": ""
+        },
+        {
+          "id": "5086",
+          "status": "publish",
+          "title": "Zohary (1982), pp. 178–179 — Narcissus, profumo e nomi biblici",
+          "doi": ""
+        },
+        {
+          "id": "5093",
+          "status": "publish",
+          "title": "Zohary (1982), p. 205 — Spikenard e commercio degli aromi",
+          "doi": ""
+        },
+        {
+          "id": "5116",
+          "status": "publish",
+          "title": "Zohary (1982), p. 70 — Il tappûaḥ come mela",
+          "doi": ""
+        },
+        {
+          "id": "5210",
+          "status": "publish",
+          "title": "Zohary (1982), p.64 — Walnut nel Cantico 6:11",
+          "doi": ""
+        },
+        {
+          "id": "4429",
+          "status": "publish",
+          "title": "Zohary 1982 — Syrian Acanthus e Lettera di Aristea §70, p. 165",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B155",
+      "reference": "Zohary M., Feinbrun-Dothan N., 1966-1986. Flora Palaestina. Voll. 1-4; Plates voll. 1-4. The Israel Academy of Sciences and Humanities. Jerusalem, Israel.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B156",
+      "reference": "Zohary D., Hopf M., Weiss E., 2012. Domestication of plants in the Old World. 4th edition. Oxford University Press, Oxford, UK.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "B157",
+      "reference": "Zoppi M., 2008. Plants, flowers and scents of the Bible. Ed. Alinea Firenze.",
+      "printed_page": 203,
+      "classification": "no_candidate_by_heuristic",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W01",
+      "reference": "1 Actaplantarum: http: / / www.actaplantarum.org /",
+      "printed_page": 203,
+      "classification": "historical_domain_not_found",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W02",
+      "reference": "2 Flora on-line di Israele (The Hebrew University of Jerusalem): http: / / flora.huji.ac.il /",
+      "printed_page": 203,
+      "classification": "modern_related_resource_not_historical_url",
+      "review": {
+        "class": "modern_related_resource_not_historical_url",
+        "ids": [
+          "2119",
+          "2370",
+          "2622"
+        ],
+        "note": "Flora of Israel and adjacent areas related resource by title, not historical host equivalence."
+      },
+      "prior_candidates": [
+        {
+          "id": "2119",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "2370",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "2622",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "2119",
+          "status": "publish",
+          "title": "Flora of Israel — Nymphaea alba, rarità e habitat storici del Levante",
+          "doi": ""
+        },
+        {
+          "id": "2370",
+          "status": "publish",
+          "title": "Flora of Israel — Polypogon monspeliensis nel Levante",
+          "doi": ""
+        },
+        {
+          "id": "2622",
+          "status": "publish",
+          "title": "Flora of Israel — Rhamnus lycioides, ramno palestinese: caratteri del fiore e del frutto",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W03",
+      "reference": "3 Il cortile dei Gentili: http: / / www.cortiledeigentili.com",
+      "printed_page": 203,
+      "classification": "historical_domain_not_found",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W04",
+      "reference": "4 La Bibbia giorno e notte. Lettura integrale della Bibbia. www.labibbiagiornoenotte.rai.it",
+      "printed_page": 203,
+      "classification": "historical_domain_not_found",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W05",
+      "reference": "5 Neot Kedumim Ltd.: 1999. Riserva paesaggistica biblica in Israele.www.neotkedumim.org.il / public / english / what / trails / plantlist.htm",
+      "printed_page": 203,
+      "classification": "historical_domain_not_found",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W06",
+      "reference": "6 S. Sindone: www.sindone. it",
+      "printed_page": 203,
+      "classification": "historical_domain_not_found",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W07",
+      "reference": "7 S. Sindone: www.shroud2000.Com / ArticlesPapers / Article-PollenUpdate",
+      "printed_page": 203,
+      "classification": "historical_domain_not_found",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W08",
+      "reference": "8 The International Plant Names Index: http: / / www.ipni.org /",
+      "printed_page": 203,
+      "classification": "historical_domain_candidate",
+      "review": {
+        "class": "historical_domain_candidate",
+        "note": "IPNI domain represented; individual taxon records, not independent evidence of historical home URL."
+      },
+      "prior_candidates": [
+        {
+          "id": "3000",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        },
+        {
+          "id": "3022",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3040",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3091",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        },
+        {
+          "id": "3092",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3123",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3141",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3170",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        },
+        {
+          "id": "3200",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3232",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        },
+        {
+          "id": "3281",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        },
+        {
+          "id": "3312",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3339",
+          "citation_count": 2,
+          "object_types": {
+            "pdb_plant": 1,
+            "pdb_medicine": 1
+          }
+        },
+        {
+          "id": "3358",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3381",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3422",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3455",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3490",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3591",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "3833",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "4766",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        },
+        {
+          "id": "9845",
+          "citation_count": 1,
+          "object_types": {
+            "pdb_plant": 1
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "3000",
+          "status": "publish",
+          "title": "IPNI — Salix alba L., Species Plantarum 1753, p. 1021",
+          "doi": ""
+        },
+        {
+          "id": "3022",
+          "status": "publish",
+          "title": "IPNI — Salix babylonica L., Species Plantarum 2:1017 (1753)",
+          "doi": ""
+        },
+        {
+          "id": "3040",
+          "status": "publish",
+          "title": "IPNI — Salix fragilis L. e protologo linneano del 1753",
+          "doi": ""
+        },
+        {
+          "id": "3091",
+          "status": "publish",
+          "title": "IPNI — Caroxylon inerme (Forssk.) Akhani & Roalson, 2007, basionimo 1775",
+          "doi": ""
+        },
+        {
+          "id": "3092",
+          "status": "publish",
+          "title": "IPNI — Salsola inermis Forssk., Flora Aegyptiaco-Arabica 1775, p.57",
+          "doi": ""
+        },
+        {
+          "id": "3123",
+          "status": "publish",
+          "title": "Salsola kali — banca dati IPNI nome originale Linneo 1753",
+          "doi": ""
+        },
+        {
+          "id": "3141",
+          "status": "publish",
+          "title": "IPNI — Salvadora persica L. Species Plantarum 1:122, 1753",
+          "doi": ""
+        },
+        {
+          "id": "3170",
+          "status": "publish",
+          "title": "IPNI — Salvia judaica Boiss., Diagnoses Plantarum Orientalium 12:61, 1853",
+          "doi": ""
+        },
+        {
+          "id": "3200",
+          "status": "publish",
+          "title": "IPNI — Santalum album L., Species Plantarum:349 (1753)",
+          "doi": ""
+        },
+        {
+          "id": "3232",
+          "status": "publish",
+          "title": "IPNI — Sarcopoterium spinosum (L.) Spach, 1846, basionimo Poterium spinosum L.",
+          "doi": ""
+        },
+        {
+          "id": "3281",
+          "status": "publish",
+          "title": "IPNI — Dolomiaea costus (Falc.) Kasana & A.K.Pandey (2020)",
+          "doi": ""
+        },
+        {
+          "id": "3312",
+          "status": "publish",
+          "title": "IPNI — Schoenoplectus lacustris (L.) Palla, combinazione 1888",
+          "doi": ""
+        },
+        {
+          "id": "3339",
+          "status": "publish",
+          "title": "IPNI — Scirpoides holoschoenus (L.) Soják, Časopis Národního muzea 140:127 (1972)",
+          "doi": ""
+        },
+        {
+          "id": "3358",
+          "status": "publish",
+          "title": "IPNI — Bolboschoenus maritimus (L.) Palla, combinazione 1905",
+          "doi": ""
+        },
+        {
+          "id": "3381",
+          "status": "publish",
+          "title": "IPNI — Scolymus hispanicus L., Species Plantarum p. 813 (1753)",
+          "doi": ""
+        },
+        {
+          "id": "3422",
+          "status": "publish",
+          "title": "IPNI — Senna alexandrina Mill., Gardeners Dictionary 8a edizione 1768",
+          "doi": ""
+        },
+        {
+          "id": "3455",
+          "status": "publish",
+          "title": "IPNI — Silybum marianum (L.) Gaertn., pubblicazione 1791",
+          "doi": ""
+        },
+        {
+          "id": "3490",
+          "status": "publish",
+          "title": "IPNI — Solanum anguivi Lam., Tableaux Encyclopédiques 1794",
+          "doi": ""
+        },
+        {
+          "id": "3591",
+          "status": "publish",
+          "title": "IPNI — Holcus bicolor L. (1771), basionimo del sorgo",
+          "doi": ""
+        },
+        {
+          "id": "3833",
+          "status": "publish",
+          "title": "IPNI — Tamarix senegalensis de Candolle, Prodr.3 p96 (1828)",
+          "doi": ""
+        },
+        {
+          "id": "4766",
+          "status": "publish",
+          "title": "IPNI — Cota palaestina Kotschy: protologo, nomenclatura 1865",
+          "doi": ""
+        },
+        {
+          "id": "9845",
+          "status": "publish",
+          "title": "IPNI — Verbascum fruticulosum Post",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W09",
+      "reference": "9) www.shroud.com",
+      "printed_page": 203,
+      "classification": "historical_domain_candidate",
+      "review": {
+        "class": "historical_domain_candidate",
+        "note": "Same domain shroud.com, exact historical URL/availability not checked."
+      },
+      "prior_candidates": [
+        {
+          "id": "8580",
+          "citation_count": 4,
+          "object_types": {
+            "pdb_plant": 4
+          }
+        },
+        {
+          "id": "8627",
+          "citation_count": 3,
+          "object_types": {
+            "pdb_plant": 3
+          }
+        }
+      ],
+      "targets": [
+        {
+          "id": "8580",
+          "status": "publish",
+          "title": "Danin e Baruch — Indicatori floristici e Sindone",
+          "doi": ""
+        },
+        {
+          "id": "8627",
+          "status": "publish",
+          "title": "Frei (1982) — Nove anni di studi palinologici sulla Sindone",
+          "doi": ""
+        }
+      ],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W10",
+      "reference": "10) www.teline.fr",
+      "printed_page": 203,
+      "classification": "historical_domain_not_found",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W11",
+      "reference": "11) www.keytonature.eu",
+      "printed_page": 203,
+      "classification": "historical_domain_not_found",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W12",
+      "reference": "12) http: / / lauraceae.myspecies.info",
+      "printed_page": 203,
+      "classification": "historical_domain_not_found",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    },
+    {
+      "id": "W13",
+      "reference": "13) hubMIUR.pubblica.istruzione.it (30 / 05 / 2013)",
+      "printed_page": 203,
+      "classification": "historical_domain_not_found",
+      "review": null,
+      "prior_candidates": [],
+      "targets": [],
+      "decision": "retain reviewed documentary classification; no new work/edition equivalence or link inferred"
+    }
+  ],
+  "coverage_decisions": [
+    {
+      "id": 4035,
+      "title": "Hansen et al. 2025/2026 — Due rivoluzioni agricole nel Levante meridionale",
+      "modified_gmt": "2026-11-27 00:37:45",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4035,
+        "canonical": 2424,
+        "evidence": "same DOI; #2424 relation #5343 coriander, #4419 wheat; preserve Neef indirect provenance"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4061,
+      "title": "Sherwin 2003 — Isaia 44:14, pioggia e alberi dell&#8217;idolatria",
+      "modified_gmt": "2026-11-23 11:32:28",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4061,
+        "canonical": 5170,
+        "evidence": "same DOI; #3088 rain and #4090 philology; preserve transcript provenance"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4204,
+      "title": "Poison Control — Xanthium spinosum e Xanthium strumarium, semi tossici",
+      "modified_gmt": "2026-11-23 13:59:29",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4204,
+        "canonical": 4190,
+        "evidence": "same Poison Control URL; #3279/#3289"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4205,
+      "title": "Cornell Animal Science — Xanthium spp. e carbossiatrattiloside nelle plantule",
+      "modified_gmt": "2026-11-23 13:59:32",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4205,
+        "canonical": 4193,
+        "evidence": "same Cornell URL; #3282/#3290"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4206,
+      "title": "Xanthium spinosum 2014/2015 — xanthatina in esperimenti antitumorali e antivirali",
+      "modified_gmt": "2026-11-23 13:59:33",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4206,
+        "canonical": 4194,
+        "evidence": "same title and PMID25481815; #3283/#3291"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4207,
+      "title": "Molecules 2018 — Composti fitotossici isolati da foglie di Xanthium spinosum",
+      "modified_gmt": "2026-11-23 13:59:35",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4207,
+        "canonical": 4195,
+        "evidence": "same DOI 10.3390/molecules23112840; #3284/#3292"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4335,
+      "title": "Dafni e Böck 2019 — Medicinal plants of the Bible revisited, berosh e Juniperus",
+      "modified_gmt": "2026-11-23 16:55:50",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4335,
+        "canonical": 2069,
+        "evidence": "same DOI; A3-R03-L06D #3436/#3449 document reattribution"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 4711,
+      "title": "Dafni e Böck 2019 — Anethum graveolens, tabella 2 p. 6",
+      "modified_gmt": "2026-11-26 11:44:20",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 4711,
+        "canonical": 2069,
+        "evidence": "same DOI, distinct detailed Egyptian-only row; retain and check existing claim before any link; not independent article"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 7098,
+      "title": "Pérez-Escobar et al. (2022) — DNA antico e origine delle angurie",
+      "modified_gmt": "2026-11-26 20:09:51",
+      "status": "publish",
+      "classification": "same_work_existing_or_prior_reconciliation",
+      "detail": {
+        "id": 7098,
+        "canonical": 1263,
+        "evidence": "same DOI; #740/#5333 document genomics and limits"
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 8349,
+      "title": "Rebecca Capua (2015) — La fabbricazione del papiro in Egitto",
+      "modified_gmt": "2026-11-27 16:05:20",
+      "status": "publish",
+      "classification": "relevant_independent_context_candidate",
+      "detail": "Propose conditional contextual citation to #427; live plant text discusses papyrus manufacture but does not name Capua; do not claim independent source reread.",
+      "action": "conditional structured link to #427"
+    },
+    {
+      "id": 9890,
+      "title": "Kew POWO — Phagnalon rupestre (L.) DC.",
+      "modified_gmt": "2026-12-01 17:45:27",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9890,
+        "path": "/fonti-bibliografiche/kew-powo-phagnalon-rupestre-l-dc/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9892,
+      "title": "A preliminary classification of the healing potential of medicinal plants, based on a rational analysis of an ethnopharmacological field survey among Bedouins in the Negev desert, Israel",
+      "modified_gmt": "2026-12-01 17:45:32",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9892,
+        "path": "/fonti-bibliografiche/a-preliminary-classification-of-the-healing-potential-of-medicinal-plants-based-on-a-rational-analysis-of-an-ethnopharmacological-field-survey-among-bedouins-in-the-negev-desert-israel/",
+        "occurrences": 2
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9895,
+      "title": "Kew POWO — Teucrium polium L.",
+      "modified_gmt": "2026-12-01 17:55:12",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9895,
+        "path": "/fonti-bibliografiche/kew-powo-teucrium-polium-l/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9897,
+      "title": "Kew POWO — Teucrium capitatum L.",
+      "modified_gmt": "2026-12-01 17:55:17",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9897,
+        "path": "/fonti-bibliografiche/kew-powo-teucrium-capitatum-l/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9899,
+      "title": "Ethnobotanical survey in the Palestinian area: a classification of the healing potential of medicinal plants",
+      "modified_gmt": "2026-12-01 17:55:22",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9899,
+        "path": "/fonti-bibliografiche/ethnobotanical-survey-in-the-palestinian-area-a-classification-of-the-healing-potential-of-medicinal-plants/",
+        "occurrences": 5
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9901,
+      "title": "Herb-induced hepatitis by Teucrium polium L.: report of two cases and review of the literature",
+      "modified_gmt": "2026-12-01 17:55:26",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9901,
+        "path": "/fonti-bibliografiche/herb-induced-hepatitis-by-teucrium-polium-l-report-of-two-cases-and-review-of-the-literature/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9903,
+      "title": "Postpartum hepatotoxicity due to herbal medicine Teucrium polium",
+      "modified_gmt": "2026-12-01 17:55:30",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9903,
+        "path": "/fonti-bibliografiche/postpartum-hepatotoxicity-due-to-herbal-medicine-teucrium-polium/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9905,
+      "title": "LiverTox — Germander",
+      "modified_gmt": "2026-12-01 17:55:34",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9905,
+        "path": "/fonti-bibliografiche/livertox-germander/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9908,
+      "title": "Kew POWO — Matricaria aurea (Loefl.) Sch.Bip.",
+      "modified_gmt": "2026-12-01 18:00:09",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9908,
+        "path": "/fonti-bibliografiche/kew-powo-matricaria-aurea-loefl-sch-bip/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9911,
+      "title": "Kew POWO — Paronychia argentea Lam.",
+      "modified_gmt": "2026-12-01 18:05:22",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9911,
+        "path": "/fonti-bibliografiche/kew-powo-paronychia-argentea-lam/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9913,
+      "title": "Pharmacological and toxicological effects of Paronychia argentea in experimental calcium oxalate nephrolithiasis in rats",
+      "modified_gmt": "2026-12-01 18:05:27",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9913,
+        "path": "/fonti-bibliografiche/pharmacological-and-toxicological-effects-of-paronychia-argentea-in-experimental-calcium-oxalate-nephrolithiasis-in-rats/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9915,
+      "title": "Effet des extraits de plantes médicinales sur la dissolution des calculs rénaux de cystine in vitro : étude à l’échelle mésoscopique",
+      "modified_gmt": "2026-12-01 18:05:33",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9915,
+        "path": "/fonti-bibliografiche/effet-des-extraits-de-plantes-medicinales-sur-la-dissolution-des-calculs-renaux-de-cystine-in-vitro-etude-a-lechelle-mesoscopique/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9918,
+      "title": "Kew POWO — Petroselinum sativum Hoffm.",
+      "modified_gmt": "2026-12-01 18:43:03",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9918,
+        "path": "/fonti-bibliografiche/kew-powo-petroselinum-sativum-hoffm/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9920,
+      "title": "Kew POWO — Petroselinum crispum subsp. crispum",
+      "modified_gmt": "2026-12-01 18:43:08",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9920,
+        "path": "/fonti-bibliografiche/kew-powo-petroselinum-crispum-subsp-crispum/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9922,
+      "title": "Maternal Reproductive Toxicity of Some Essential Oils and Their Constituents",
+      "modified_gmt": "2026-12-01 18:43:15",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9922,
+        "path": "/fonti-bibliografiche/maternal-reproductive-toxicity-of-some-essential-oils-and-their-constituents/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9924,
+      "title": "TGA — Proposed changes to the Permissible Ingredients Determination: Low-negligible risk changes 2024-25 (outcome)",
+      "modified_gmt": "2026-12-01 18:43:21",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9924,
+        "path": "/fonti-bibliografiche/tga-proposed-changes-to-the-permissible-ingredients-determination-low-negligible-risk-changes-2024-25-outcome/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9927,
+      "title": "Kew POWO — Salvia fruticosa Mill.",
+      "modified_gmt": "2026-12-01 18:53:02",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9927,
+        "path": "/fonti-bibliografiche/kew-powo-salvia-fruticosa-mill/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9929,
+      "title": "Assessment report on Salvia fruticosa Mill., folium",
+      "modified_gmt": "2026-12-01 18:53:08",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9929,
+        "path": "/fonti-bibliografiche/assessment-report-on-salvia-fruticosa-mill-folium/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    },
+    {
+      "id": 9931,
+      "title": "Reproductive toxicity potentials of Salvia fruticosa (Labiatae) in rats",
+      "modified_gmt": "2026-12-01 18:53:13",
+      "status": "publish",
+      "classification": "editorial_hub_link_verified",
+      "detail": {
+        "id": 9931,
+        "path": "/fonti-bibliografiche/reproductive-toxicity-potentials-of-salvia-fruticosa-labiatae-in-rats/",
+        "occurrences": 1
+      },
+      "action": "retain; no forced structural link or deletion"
+    }
+  ],
+  "unresolved_terms": [
+    {
+      "id": 8710,
+      "title": "Akánthinos — ἀκάνθινος (G174), «di spine»",
+      "lexicon_ref": "https://studybible.info/strongs/G174",
+      "version": "2026-11-28 06:37:22",
+      "decision": "retain explicit lexical URL; candidate new dedicated source after verification",
+      "reserve": "G174/G173 historical dossier distinguishes forms, existing botanical sources do not certify morphology; source URL not found in P02."
+    },
+    {
+      "id": 8716,
+      "title": "Othónion — ὀθόνιον (G3608), i teli nel Vangelo di Giovanni",
+      "lexicon_ref": "https://biblehub.com/greek/3608.htm",
+      "version": "2026-11-28 06:37:28",
+      "decision": "retain explicit lexical URL; candidate new dedicated source after verification",
+      "reserve": "G3608 specific morphology not certified by existing Gv19:39–40 sources; #6377 only documents plural comparison; exact lexical URL not in P02."
+    }
+  ],
+  "BIB_R05": {
+    "state": "planned; only preparatory A8 documentary audit, no formal launch of BIB-R05 or phase B",
+    "plan": "progetto-hub/ROADMAP_HUB_RIPROGETTAZIONE_SITO.md",
+    "principals": [
+      135,
+      136,
+      1554,
+      775,
+      2041,
+      2042,
+      2043,
+      2069
+    ],
+    "pilot_135": "499 rows, 1 orphan, 447 distinct valid published targets snapshot, 254 identifications separately",
+    "pilot_775": "463 rows, 448 distinct valid published targets, 63 identifications separately",
+    "proposal": "Separate work/edition from scoped notes, link direct vs indirect, use distinct published IDs by type, exclude orphans and drafts, keep existing ID/permalink; no implementation or new schema in A8. Decide pilot #135/#775 explicitly later."
+  },
+  "limits": [
+    "Review of all strong candidates and selected known indirect, edition and web cases. Heuristic weak/unmatched rows retained as unresolved; not proof of missing work in content or composite source. BIB-R05 retained. Second-pass rare-word search reviewed: 119 entries, 23 with alternate candidates; four classical work matches retained with edition reserve; related different works not assimilated.",
+    "No new external source/edition verification; no match is not proof of absence; preserve original reservations."
+  ]
+}
