@@ -31,7 +31,7 @@ jobs:
           test "$(git hash-object tests/interface-wordpress.php)" = 000682fa89520d0e60a18bfb5354eb20fc130194
           test "$(git hash-object pdb-atlas-preview.php)" = 8a2925b934d4384efb4b248061a6aee34bf70f23
           test "$(git hash-object preview-template.php)" = 53ed12413669b8e41a2402b9c3f5db979f74124a
-          test "$(git hash-object tests/preview-wordpress.php)" = fdd3cea2d5a5dc8059f996d55ce18b4276b8418b
+          test "$(git hash-object tests/preview-wordpress.php)" = 3cdf33e6998c245f1dd3343a033e283d4ea35080
           printf '%s\n' '47b898e6f3b46ac4805198c0eeacf4096ec47eff92606b0414b1a0169ab4850b  tests/theme-context/header.php' '2a4cdf589759a53650371147f4a4915a13dedc8e91674444627d752d0594e23e  tests/theme-context/footer.php' 'd5f681e4aad08772cda57e268f3afd512755dda0672ddd6d109a7fcbcaed99c4  tests/theme-context/style.css' | sha256sum -c -
           mkdir -p /tmp/pdb-package/pdb-atlas-preview "$GITHUB_WORKSPACE/dist"
           for file in pdb-atlas-preview.php preview-template.php interface.php presentation.php interface.css interface.js search-engine.php wordpress-provider.php relational-filters.php relational-provider.php faceted-search.php faceted-provider.php; do
