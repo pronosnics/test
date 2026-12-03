@@ -1,0 +1,172 @@
+{
+  "phase": "B02-L02",
+  "date": "2026-12-03",
+  "authorization": "User approved L01 closure and isolated development of search candidate. No production deployment or L03 implementation.",
+  "status": "isolated_candidate_tested_pending_approval_with_integration_performance_reserves",
+  "L01_closure": {
+    "commit": "d41b24f51b67c232f6e664a5fbfc4c85eb6862a5",
+    "blob": "db6f7b984768d1cad21080f1fd446497936764b4",
+    "readback_exact": true
+  },
+  "baseline": {
+    "file": "pdb-atlante-0.2.15-catalogo(2).zip",
+    "bytes": 3812164,
+    "sha256": "1a35a157f9abcb0c1b744b4e3f2c9b1fede4ba8b32604c020e0e50713f3445b5",
+    "crc_ok": true,
+    "files_unchanged": 44,
+    "original_archive_retained_locally": true,
+    "manifest": {
+      "commit": "33f8eab395878e9160ba173079a7886d38b6bea3",
+      "blob": "b89961d59b53156f53b3dd75f4cb1457c51556cd",
+      "readback_exact": true
+    },
+    "full_source_bytes_saved_to_github": false,
+    "live_bytes_not_verified": true
+  },
+  "candidate": {
+    "branch": "pdb-b02-l02-search-candidate",
+    "path": "progetto-hub/modulo-pdb-search-candidate",
+    "engine": {
+      "commit": "0d31fcb363cbdbfd074a31842a8084dc4f4e104c",
+      "blob": "9c63f50f29b43fbde247fd36bf037b4ca7b95091"
+    },
+    "provider": {
+      "commit": "287acbef4bdbcf2fac550a856496bba500fc79ee",
+      "blob": "581db98dbfe1eef6987899d0286b01a4f9cd1cf0"
+    },
+    "tests": {
+      "commit": "fd169a3e774b952c28f4d24a9361485be35fe9a5",
+      "blob": "5f70481094a40d4b94803a404d39afa4df70a10c"
+    },
+    "wp_fixture": {
+      "commit": "0541ad92c5b490caa6a62b554614d0d1fcb282b2",
+      "blob": "5a1ec3cf2a4c7ad9d03bf5b9ae1f632eca050036"
+    },
+    "readme": {
+      "commit": "00a8112d960354cb34122601f8c4a088055d56f0",
+      "blob": "2ee18562348c06b659b4ae9d41e3fb56889b5ec0"
+    },
+    "readbacks_exact": true,
+    "features": [
+      "exact field/token rank",
+      "qualified synonym mention only",
+      "Greek/Hebrew fold, Latin transliteration",
+      "Strong standalone whole token title/lexicon only, pertinence unverified",
+      "primary reference intervals including disjoint segments, no alternate equivalence",
+      "stable pagination and explicit caps",
+      "prepared SELECT provider with public/no-password rechecks"
+    ],
+    "not_installable": true,
+    "not_wired_to_shortcode": true,
+    "relation_filters_not_started": true
+  },
+  "tests": {
+    "history": [
+      {
+        "run": 47094777275,
+        "status": "failed fixture loading",
+        "reason": "source snapshot split into four files; fixed fixture"
+      },
+      {
+        "run": 47095222545,
+        "passed_per_php": 54,
+        "failed": 0
+      },
+      {
+        "run": 47095538870,
+        "failed_per_php": 6,
+        "reason": "new fixture simulated body_match true outside Strong query; scoped flag correctly, engine unchanged"
+      }
+    ],
+    "final_php": {
+      "run": 47095820841,
+      "workflow_commit": "739772f46ddbeb65d7290472d1adb67f9ad03862",
+      "workflow_blob": "ac96f71bb6f06831c0fb2dfd0120436b427adea7",
+      "jobs": [
+        {
+          "id": 144216364240,
+          "php": "7.4.33",
+          "passed": 55
+        },
+        {
+          "id": 144216363709,
+          "php": "8.0.30",
+          "passed": 55
+        },
+        {
+          "id": 144216364125,
+          "php": "8.4.28",
+          "passed": 55
+        }
+      ],
+      "failed": 0,
+      "logs_read": true,
+      "network_disabled": true,
+      "fixture_G02_records": 3758,
+      "fixture_password_assumption": "empty because not exported",
+      "actual_database": false
+    },
+    "real_wp": {
+      "run": 47095709205,
+      "job": 144215984935,
+      "workflow_commit": "8fa68101963eb526f6f506150a5b1eaf4e9a2696",
+      "wordpress": "7.1.5",
+      "php": "8.3.37",
+      "mariadb": "10.11.20",
+      "passed": 15,
+      "failed": 0,
+      "query_statements_observed": 61,
+      "all_select": true,
+      "bulk_records": 205,
+      "fixture_seconds": 0.043,
+      "production_benchmark": false,
+      "isolated_internal_network": true,
+      "logs_read": true
+    },
+    "final_aggregate": {
+      "positive": 180,
+      "failed": 0,
+      "distinct_checks": 70,
+      "prior_runs_not_counted": true
+    }
+  },
+  "reserves": [
+    "original archive bytes not uploaded to GitHub; manifest only; preserve exact archive before release",
+    "physical DB indexes, engine/collation live, EXPLAIN and performance not certified",
+    "book aliases and interval parse coverage incomplete; ambiguous primary labels excluded and not silently corrected",
+    "Unicode normalization broad retrieval only, not universal normalization or philological equivalence",
+    "Strong lookup intentionally narrower than body mentions; pertinence unverified",
+    "full scan with LIKE on body, 10000 records max, explicit failure; benchmark and optimization needed",
+    "read-only nontransactional rechecks do not guarantee concurrency after final recheck; future render must revalidate/escape",
+    "no current shortcode/SEO/pagination UI regression or deployment; no live permission/password census",
+    "B01-L03b still pending provider unlock confirmation; no HTTP retest in this lot"
+  ],
+  "constraints": {
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "scientific_data_writes": 0,
+    "production_plugin_changes": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "A1_A8": "closed with reserves",
+    "orphans_blocked": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "separate_relations": [
+      1055,
+      4108
+    ],
+    "drafts": [
+      5599,
+      3415
+    ],
+    "BIB_R05": "not started",
+    "Capua": "excluded",
+    "B02_L03_L05": "not started",
+    "B03_B08": "not started"
+  },
+  "next": "Request approval of B02-L02 candidate and separate authorization B02-L03; preserve exact original ZIP and perform performance/index gates before release. B01 retest G0 only after confirmation."
+}
