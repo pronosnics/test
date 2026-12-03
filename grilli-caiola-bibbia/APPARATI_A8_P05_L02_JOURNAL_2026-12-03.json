@@ -1,7 +1,7 @@
 {
   "phase": "A8-P05-L02",
   "date": "2026-12-03",
-  "status": "applied_verified_pending_approval",
+  "status": "approved_closed_with_reserves",
   "approval_L01_commit": "baee54711c4fca32bbb921b6e1fc3bf593f86a74",
   "manifest": [
     {
@@ -143,5 +143,10 @@
     "native_merge_block": "unchanged",
     "capua": "blocked"
   },
-  "next": "Approval of L02; explicit separate authorization L03; fresh valid backup and schema, 14 approved pairs only, recheck versions/full snapshots, sources and duplicates before each write; no conditional Capua or reconciliation."
+  "next": "Approval of L02; explicit separate authorization L03; fresh valid backup and schema, 14 approved pairs only, recheck versions/full snapshots, sources and duplicates before each write; no conditional Capua or reconciliation.",
+  "approval_L02": {
+    "date": "2026-12-03",
+    "status": "approved",
+    "authorization": "Only L03 fourteen approved links; fresh valid backup; exclude Capua and reconciliation; all reserves retained"
+  }
 }
