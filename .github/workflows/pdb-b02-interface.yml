@@ -1,0 +1,54 @@
+name: PDB B02-L04 interface regressions
+on:
+  push:
+    branches: [pdb-b02-l04-interface-candidate]
+    paths:
+      - '.github/workflows/pdb-b02-interface.yml'
+      - 'progetto-hub/modulo-pdb-search-candidate/**'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4','8.0','8.4']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Pin candidate and regression blobs
+        run: |
+          cd progetto-hub/modulo-pdb-search-candidate
+          test "$(git hash-object search-engine.php)" = 9c63f50f29b43fbde247fd36bf037b4ca7b95091
+          test "$(git hash-object wordpress-provider.php)" = 581db98dbfe1eef6987899d0286b01a4f9cd1cf0
+          test "$(git hash-object relational-filters.php)" = 4b6bead61023ac83961281e335a624f401f68492
+          test "$(git hash-object relational-provider.php)" = 8f9877da3df0623f843bb7662f3eac20a2ee3059
+          test "$(git hash-object tests/relations.php)" = 06a7f686b1d5283a01a7dc62b32514a01826af9e
+          test "$(git hash-object faceted-search.php)" = ed91a18e9378b33c73e8e8d5ce942a8458fc6892
+          test "$(git hash-object faceted-provider.php)" = 42fb8c1cef28b928e72a3d2ec916725d66cb2ef9
+          test "$(git hash-object tests/faceted.php)" = bc06df1439a74c27331232e452334437cafe0fcd
+          test "$(git hash-object interface.php)" = 8bc368109e9a5649e126b4e5bd4f6b5a0c39fc2a
+          test "$(git hash-object interface.css)" = 5612763d441741961c0c5751e9951cf2b5c7f644
+          test "$(git hash-object interface.js)" = e82c90fd92909082999282a18985b5751abbfcd0
+          test "$(git hash-object tests/interface.php)" = 04d72d15f46f04060ac2199edda2cb9e85fb1bac
+      - name: L02, L03, L03b and L04 offline tests
+        run: |
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD:/repo:ro" php:${{ matrix.php }}-cli sh -ec '
+            php -v
+            cd /repo/progetto-hub/modulo-pdb-search-candidate
+            php -l relational-filters.php
+            php -l relational-provider.php
+            php -l tests/relations.php
+            php tests/test.php /repo/grilli-caiola-bibbia
+            php tests/relations.php /repo/grilli-caiola-bibbia
+            php -l faceted-search.php
+            php -l faceted-provider.php
+            php -l tests/faceted.php
+            php tests/faceted.php /repo/grilli-caiola-bibbia
+            php -l interface.php
+            php -l tests/interface.php
+            php tests/interface.php
+          '
