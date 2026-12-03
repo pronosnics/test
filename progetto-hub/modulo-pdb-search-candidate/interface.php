@@ -50,7 +50,7 @@ final class PDB_B02_Interface {
     static function field($key,$label,$state){
         return '<label class="pdb-b02-field"><span>'.self::e($label).'</span><input name="pdb_search['.self::e($key).']" maxlength="160" value="'.self::e(is_string($state[$key]??null)?$state[$key]:'').'"></label>';
     }
-    static function render($path,$state,$result,$resolve,$families=[],$evidence=[],$route=[],$landing=false,$counts=[]){
+    static function render($path,$state,$result,$resolve,$families=[],$evidence=[],$route=[],$landing=false,$counts=[],$paths=[]){
         if(!self::path($path)||!is_array($state)||!is_callable($resolve))return '';
         $req=self::parse($state);$safe=$req===null?[]:$state;
         $hidden='';foreach($route as $k=>$v)$hidden.='<input type="hidden" name="'.self::e($k).'" value="'.self::e($v).'">';
@@ -136,19 +136,39 @@ final class PDB_B02_Interface {
         if(!$cards)$h.='<p class="pdb-b02-empty">'.($result['total']?'Nessun risultato in questa pagina. Torna alla prima pagina.':'Nessuna corrispondenza. Prova a ridurre i filtri o cambiare il testo.').'</p>';
         else $h.='<div class="pdb-b02-cards">'.implode('', $landing?array_slice($cards,0,6):$cards).'</div>';
         $h.=str_replace('aria-label="Pagine dei risultati"','aria-label="Paginazione in fondo ai risultati"',$nav);
+        if($landing&&$paths){
+            $h.='<aside class="pdb-b02-paths"><h2>Percorsi tematici</h2><p>Approfondisci le relazioni fra botanica, storia e Scritture.</p><div>';
+            foreach($paths as $link)if(self::path($link['path']??null)&&is_string($link['title']??null))$h.='<a href="'.self::e($link['path']).'">'.self::e($link['title']).' <span aria-hidden="true">›</span></a>';
+            $h.='</div></aside>';
+        }
         return $h.'</section>';
     }
     // Integration seam only. Caller must supply a trusted local page path, unslashed
     // namespaced GET state, and an approved invocation context; never auto-run.
     static function wordpress($db,$path,$state,$route=[]){
         $landing=$route!==[]&&$state===[];
-        $counts=[];
+        $counts=[];$paths=[];
         if($landing){
             $types=array_keys(self::TYPES);array_shift($types);
             $marks=implode(',',array_fill(0,count($types),'%s'));
             try{foreach(PDB_B02_WordPress_Provider::read($db,"SELECT post_type,COUNT(*) AS n FROM {$db->posts} WHERE post_status='publish' AND post_password='' AND post_type IN ($marks) GROUP BY post_type",$types) as $row){if(in_array($row['post_type'],$types,true))$counts[$row['post_type']]=(int)$row['n'];}}catch(RuntimeException $e){$counts=[];}
         }
         $req=self::parse($landing?['type'=>'pdb_plant']:$state);$result=$req===null?['error'=>'invalid']:PDB_B02_Faceted_Provider::run($db,$req);
+        if($landing&&!isset($result['error'])){
+            // Editorial entry points validated against live public records and existing images.
+            // These do not modify any search ranking or scientific relationship.
+            $featured=[];
+            foreach([129,152,143] as $id){
+                $p=PDB_B02_Presentation::public_post($id,'pdb_plant');
+                if($p&&PDB_B02_Presentation::image($id))$featured[$id]=['id'=>$id,'type'=>'pdb_plant','match'=>'browse','evidence'=>[],'evidence_matches'=>[]];
+            }
+            foreach($result['items'] as $item)if(!isset($featured[$item['id']]))$featured[$item['id']]=$item;
+            $result['items']=array_slice(array_values($featured),0,12);
+            foreach([778,8772,8771,8767] as $id){
+                $p=PDB_B02_Presentation::public_post($id,'page');
+                if($p&&($url=PDB_B02_Presentation::local_url(get_permalink($p),home_url('/')))!==null)$paths[]=['title'=>PDB_B02_Search::clean($p->post_title),'path'=>$url];
+            }
+        }
         $families=[];$terms=get_terms(['taxonomy'=>'pdb_family','hide_empty'=>true,'number'=>500]);
         if(is_array($terms))foreach($terms as $term)if(isset($term->term_id,$term->name)&&is_string($term->name))$families[(int)$term->term_id]=$term->name;
         $evidence=[];$resolved=[];
@@ -170,6 +190,6 @@ final class PDB_B02_Interface {
         }
         return self::render($path,$state,$result,static function($id,$type)use($resolved){
             return $resolved[$id]??null;
-        },$families,$evidence,$route,$landing,$counts);
+        },$families,$evidence,$route,$landing,$counts,$paths);
     }
 }
