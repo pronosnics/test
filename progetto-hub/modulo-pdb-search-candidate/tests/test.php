@@ -71,7 +71,7 @@ $base=$argv[1]??null;
 if(!$base)exit(2);
 $all=[];
 foreach(PDB_B02_Search::TYPES as $t){
-    $parts=$t==='pdb_source'?[$t.'_B01',$t.'_B02']:[$t];
+    $parts=$t==='pdb_source'?[$t.'_B01',$t.'_B02',$t.'_B03',$t.'_B04']:[$t];
     foreach($parts as $part){
         $j=json_decode(file_get_contents($base.'/APPARATI_A8_P06_G02_INV_'.$part.'_2026-12-03.json'),true);
         if(!$j||!isset($j['pages']))exit(2);
