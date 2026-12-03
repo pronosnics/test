@@ -1,0 +1,548 @@
+{
+  "phase": "A8-P05",
+  "date": "2026-12-03",
+  "status": "plan_only_pending_P04_approval_not_started",
+  "manifest": [
+    {
+      "file": "APPARATI_A8_P04_L01_JOURNAL_2026-12-03.json",
+      "blob": "54d76debfb405dd43f7227bcb44e77ad3b0729af"
+    },
+    {
+      "file": "APPARATI_A8_P04_L02_JOURNAL_2026-12-03.json",
+      "blob": "6b4927a5c2f0720ee08b822cbed40378b2ce598c"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_JOURNAL_2026-12-03.json",
+      "blob": "28958350b5dbe01a87b871935209aa1ace9e227c"
+    },
+    {
+      "file": "APPARATI_A8_P04_L04_JOURNAL_2026-12-03.json",
+      "blob": "0dfafab758f2a5e370b1fb9208687b75a44b8ab8"
+    },
+    {
+      "file": "APPARATI_A8_P04_L05_JOURNAL_2026-12-03.json",
+      "blob": "a498b5ce7cff5841eb665df55ac30e2817f229fd"
+    }
+  ],
+  "authorization": "L01–L04 already approved for P05 subject to technical/scientific gates. Approval of L05 and P04 closure and explicit P05 launch still required. No extra edits implied.",
+  "operations": {
+    "orphans": [
+      {
+        "orphan": 1056,
+        "canonical": 1052,
+        "additional": [
+          4105
+        ],
+        "action": "candidate retirement only; preserve canonical rows and archive original; do not reassign",
+        "difference": "Historical exclusion of tamarisks is a nuance, not validated as modern exclusion; canonical body preserves historical controversy and Lamonaca alternative.",
+        "before": {
+          "id": "1056",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1924",
+          "page_start": "121",
+          "page_end": "122",
+          "locator": "Moldenke 1952, voce 120 Juniperus oxycedrus, Geremia 17:6 e 48:6",
+          "claim_summary": "Ipotesi di ar-ar e aro-er come ginepro pungente; Post, tradizioni arabe e esclusione storica delle tamerici da riesaminare.",
+          "checked_at": "2026-11-20 13:43:47"
+        },
+        "canonical_before": {
+          "id": "1052",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1922",
+          "page_start": "121",
+          "page_end": "122",
+          "locator": "Moldenke (1952), voce 120 Juniperus oxycedrus, Geremia 17:6 e 48:6",
+          "claim_summary": "Documenta ipotesi storica ar'ar/ginepro e confronta Post, Smith, Celsius, Tristram, ma non risolve moderno taxon del Levante.",
+          "checked_at": "2026-11-20 13:39:18"
+        }
+      },
+      {
+        "orphan": 1057,
+        "canonical": 1053,
+        "action": "candidate retirement only; preserve canonical rows and archive original; do not reassign",
+        "difference": "J. phoenicea comparison, cade risks and macrocarpa distinct covered in body; no duplicate reattachment.",
+        "before": {
+          "id": "1057",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "1924",
+          "page_start": "226",
+          "page_end": "228",
+          "locator": "Duke 2008 Cade Juniper, Juniperus oxycedrus",
+          "claim_summary": "Ipotesi biblica e nomi, confronto con J. phoenicea, oli di cade e rischi tossicologici; J. macrocarpa oggi taxon distinto.",
+          "checked_at": "2026-11-20 13:43:48"
+        },
+        "canonical_before": {
+          "id": "1053",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "1922",
+          "page_start": "226",
+          "page_end": "228",
+          "locator": "Duke (2008), Cade Juniper Juniperus oxycedrus, pp226-228",
+          "claim_summary": "Nomi etnobotanici, dibattito ar'ar, usi e tossicità del catrame; macrocarpa indicato come sinonimo storico oggi specie distinta.",
+          "checked_at": "2026-11-20 13:39:20"
+        }
+      },
+      {
+        "orphan": 1058,
+        "canonical": 1054,
+        "action": "candidate retirement only; preserve canonical rows and archive original; do not reassign",
+        "difference": "Jer 17:5–6 and Zohary alternative covered in body; no promotion.",
+        "before": {
+          "id": "1058",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "1924",
+          "page_start": "117",
+          "page_end": "117",
+          "locator": "Zohary 1982 Phoenician Juniper, Geremia 17:5-6",
+          "claim_summary": "Zohary privilegia Juniperus phoenicea, non J. oxycedrus, per l'arbusto isolato del deserto: identificazione tuttavia controversa.",
+          "checked_at": "2026-11-20 13:43:50"
+        },
+        "canonical_before": {
+          "id": "1054",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "1922",
+          "page_start": "117",
+          "page_end": "117",
+          "locator": "Zohary (1982) Phoenician Juniper p117",
+          "claim_summary": "Propone J. phoenicea s.l. per Geremia ma sottolinea limiti dell'equazione nome arabo e della diffusione geografica; il ginepro aghiforme di Alta Galilea non è il deserto.",
+          "checked_at": "2026-11-20 13:39:22"
+        }
+      }
+    ],
+    "labels": [
+      {
+        "id": 382,
+        "version": "2026-11-27 03:00:44",
+        "field": "pdb_reference_label",
+        "before": "Isaia 9:10",
+        "after": "Isaia 9:10 (Diodati; 9:9 nella numerazione ebraica)",
+        "evidence": [
+          164,
+          6021
+        ]
+      },
+      {
+        "id": 271,
+        "version": "2026-12-02 10:53:12",
+        "field": "pdb_reference_label",
+        "before": "1 Re 4:33",
+        "after": "1 Re 4:33 (Diodati; 5:13 CEI 2008)",
+        "evidence": [
+          5776,
+          7335,
+          7336
+        ]
+      },
+      {
+        "id": 274,
+        "version": "2026-11-27 03:00:31",
+        "field": "pdb_reference_label",
+        "before": "Salmi 92:12",
+        "after": "Salmi 92:12 (Diodati; 92:13 CEI 2008)",
+        "evidence": [
+          5778
+        ]
+      },
+      {
+        "id": 195,
+        "version": "2026-11-25 17:46:54",
+        "field": "pdb_reference_label",
+        "before": "Numeri 13:24–25 (Diodati storica)",
+        "after": "Numeri 13:24–25 (Diodati storica; il versetto del grappolo è 13:23 CEI 2008)",
+        "evidence": [
+          32,
+          50
+        ],
+        "note": "P03 already verified exact CEI equivalence; full range not newly certified"
+      }
+    ],
+    "repeat_relations": [
+      {
+        "kind": "source_citations",
+        "retain_id": 1864,
+        "retire_candidate_id": 1866,
+        "before": [
+          {
+            "id": "1864",
+            "source_id": "2706",
+            "object_type": "pdb_quote",
+            "object_id": "2718",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Judges8:7 barqanim H1303",
+            "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+            "checked_at": "2026-11-22 09:00:01"
+          },
+          {
+            "id": "1866",
+            "source_id": "2706",
+            "object_type": "pdb_quote",
+            "object_id": "2718",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Judges8:7 barqanim H1303",
+            "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+            "checked_at": "2026-11-22 09:00:11"
+          }
+        ],
+        "after": "one canonical relation #1864 unchanged in scientific fields, original timestamps archived; verify supported native merge gate before any operation"
+      },
+      {
+        "kind": "source_citations",
+        "retain_id": 1865,
+        "retire_candidate_id": 1867,
+        "before": [
+          {
+            "id": "1865",
+            "source_id": "135",
+            "object_type": "pdb_quote",
+            "object_id": "2718",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Moldenke1952 p206-207",
+            "claim_summary": "Palestine bramble one possible source of biblical briers.",
+            "checked_at": "2026-11-22 09:00:02"
+          },
+          {
+            "id": "1867",
+            "source_id": "135",
+            "object_type": "pdb_quote",
+            "object_id": "2718",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Moldenke1952 p206-207",
+            "claim_summary": "Palestine bramble one possible source of biblical briers.",
+            "checked_at": "2026-11-22 09:00:13"
+          }
+        ],
+        "after": "one canonical relation #1865 unchanged in scientific fields, original timestamps archived; verify supported native merge gate before any operation"
+      }
+    ],
+    "links": [
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 6393,
+        "source_id": 1554,
+        "page_start": "54",
+        "page_end": "55",
+        "locator": "Zohary 1982, pp.54–55; cf. identifications #618/#619/#631/#632",
+        "claim_summary": "Distinzione di kérem (vigneto) da géfen (vite) e ʿēnāb (uva), contesto colturale, non cultivar.",
+        "expected_modified_gmt": "2026-11-25 17:13:48",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 6397,
+        "source_id": 135,
+        "page_start": "",
+        "page_end": "",
+        "locator": "Voce Vitis vinifera; 1 Mac 6:34; confronto già documentato in identificazione #620",
+        "claim_summary": "Supporto storico-botanico contestuale alla vite e al prodotto d'uva; non attestazione lessicografica indipendente della forma greca.",
+        "expected_modified_gmt": "2026-11-25 17:14:02",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 7202,
+        "source_id": 5113,
+        "page_start": "88",
+        "page_end": "88",
+        "locator": "Zohary 1982, Mint; Mt23:23 e Lc11:42; #516/#660",
+        "claim_summary": "Menta evangelica, M. longifolia candidata non esclusiva; nessuna determinazione specifica dal fitonimo.",
+        "expected_modified_gmt": "2026-11-26 13:40:14",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 7227,
+        "source_id": 5093,
+        "page_start": "205",
+        "page_end": "205",
+        "locator": "Zohary 1982, Spikenard; Ct1:12,4:13–14; #522/#661/#664",
+        "claim_summary": "Nardo quale prodotto aromatico; N. jatamansi proposta storica, non diagnosi della materia prima.",
+        "expected_modified_gmt": "2026-11-26 13:50:50",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 7229,
+        "source_id": 5093,
+        "page_start": "205",
+        "page_end": "205",
+        "locator": "Zohary 1982, Spikenard; Mc14:3/Gv12:3; #662/#663",
+        "claim_summary": "Nardo come unguento prezioso, identificazione botanica storica non univoca; non prova lessicale della purezza.",
+        "expected_modified_gmt": "2026-11-26 13:50:54",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8138,
+        "source_id": 1554,
+        "page_start": "110",
+        "page_end": "110",
+        "locator": "Zohary 1982 p.110; Gs24:26; #6056/#687",
+        "claim_summary": "L'albero di Gs24:26 discusso fra i terebinti; H427 distinto da H424, specie controversa.",
+        "expected_modified_gmt": "2026-11-27 11:55:55",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8712,
+        "source_id": 775,
+        "page_start": "162",
+        "page_end": "162",
+        "locator": "Cap.10, p.162 (PDF164); #6376",
+        "claim_summary": "Lc16:19 tessuto pregiato, confronto βύσσον e bysso già documentato nell'Atlante; non nuova collazione del greco.",
+        "expected_modified_gmt": "2026-11-28 06:37:24",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8714,
+        "source_id": 775,
+        "page_start": "156",
+        "page_end": "156",
+        "locator": "Cap.10, p.156 (PDF158); #6377",
+        "claim_summary": "Telo della sepoltura e confronto delle forme σινδόνα/σινδόνι documentato nella relazione esistente; nessuna attribuzione di un reperto.",
+        "expected_modified_gmt": "2026-11-28 06:37:26",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8718,
+        "source_id": 8565,
+        "page_start": "",
+        "page_end": "",
+        "locator": "BDB H362; Es15:27; Nm33:9–10",
+        "claim_summary": "Elim è toponimo; etimologia proposta non identifica Zygophyllum o altra specie.",
+        "expected_modified_gmt": "2026-11-28 06:37:30",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8720,
+        "source_id": 775,
+        "page_start": "167",
+        "page_end": "167",
+        "locator": "Cap.10, p.167 (PDF169); #6380",
+        "claim_summary": "Azekà toponimo; somiglianza con nome arabo di Lycium non attestazione botanica.",
+        "expected_modified_gmt": "2026-11-28 06:37:32",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8722,
+        "source_id": 1554,
+        "page_start": "157",
+        "page_end": "157",
+        "locator": "Zohary 1982, Bramble, p.157 (PDF158); #1872",
+        "claim_summary": "Spine figurative in Pr22:5, non prova del genere Rubus; sostegno contestuale non nuova verifica BDB.",
+        "expected_modified_gmt": "2026-11-28 06:37:35",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8724,
+        "source_id": 5150,
+        "page_start": "129",
+        "page_end": "133",
+        "locator": "Moldenke 1952, voce129, pp.129–133; Gs2:6; #696",
+        "claim_summary": "Lino in steli, distinto dai manufatti; supporto storico-botanico, non certificazione autonoma H6593.",
+        "expected_modified_gmt": "2026-11-28 06:37:37",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8726,
+        "source_id": 5150,
+        "page_start": "129",
+        "page_end": "133",
+        "locator": "Moldenke 1952, voce129, pp.129–133; Es9:31–32; #515",
+        "claim_summary": "Lino come coltura colpita dalla grandine; non cultivar né prodotto tessile.",
+        "expected_modified_gmt": "2026-11-28 06:37:39",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      {
+        "kind": "source_citations",
+        "object_type": "pdb_quote",
+        "object_id": 8740,
+        "source_id": 5150,
+        "page_start": "129",
+        "page_end": "133",
+        "locator": "Moldenke 1952, voce129, pp.129–133; Gs2:6; #696",
+        "claim_summary": "Steli di lino raccolti sul tetto di Raab; distinguere steli e tessuti.",
+        "expected_modified_gmt": "2026-11-28 06:37:52",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      }
+    ],
+    "conditional_link": {
+      "kind": "source_citations",
+      "object_type": "pdb_plant",
+      "object_id": 427,
+      "source_id": 8349,
+      "page_start": "",
+      "page_end": "",
+      "locator": "Rebecca Capua (2015), Papyrus Making in Egypt, saggio museale; sezione sulla produzione del supporto",
+      "claim_summary": "Strisce del midollo disposte incrociate nei reperti; distinguere osservazioni materiali e ricostruzioni della tecnica. Verifica precedente accesso e localizzatore prima dell'applicazione.",
+      "expected_modified_gmt": "2026-11-27 17:07:46",
+      "precondition": "conditional on prior original source access evidence, current pair dedup and source version"
+    }
+  },
+  "counts": {
+    "approved_candidates": 23,
+    "conditional_additional": 1,
+    "maximum": 24,
+    "retire": 5,
+    "labels": 4,
+    "links": 14,
+    "conditional_links": 1,
+    "new_records": 0,
+    "new_identifications": 0
+  },
+  "sequence": [
+    {
+      "id": "P05-L01",
+      "scope": "read-only preflight all approved operations; no writes until fresh checkpoint passed",
+      "checks": [
+        "Re-read approved journal blobs and exact before/after; fresh global counts or targeted relation baseline plus coverage; verify source and destination status/version; inspect live schema and available abilities, backup metadata freshness and physical backup/restore separately, no pending reconciliation; preserve snapshots/fingerprints.",
+        "Record backup limitations; if cannot satisfy required gate or exact state drift, stop affected operations, do not infer consent.",
+        "Determine whether actual native merge can retire orphan rows across target IDs. No supported object_id patch advertised, no generic SQL, no source reassignment, no deleting CPT. If unsupported hold #1056–1058 and record blocked. Do not invent fingerprint or merge direction."
+      ]
+    },
+    {
+      "id": "P05-L02",
+      "scope": "4 labels",
+      "checks": [
+        "Reconfirm expected_modified_gmt and before values (4 exact in L05), only meta pdb_reference_label via atlas-update, retain all other fields and statuses. Read full record, audit native local renderer, compare titles, coordinates, slug, body and relations unchanged. No draft or publication required for existing published labels; no unapproved new record."
+      ]
+    },
+    {
+      "id": "P05-L03",
+      "scope": "14 approved links",
+      "checks": [
+        "Use atlas-link only for approved exact target/source/locator/claim; validate pair absence, source and target publish, original evidence boundaries; read each created row and verify no duplicate/other change. Split into manageable blocks, record new IDs, audit affected renderer locally. A linked source is not independent lexical verification."
+      ]
+    },
+    {
+      "id": "P05-L04",
+      "scope": "two exact repeat candidates #1866/#1867",
+      "checks": [
+        "Verify full before rows and exact matching substantive fields with #1864/#1865, preserve canonical claim and locator, archive checked_at. Native reconcile preview only if supported and approved P05; mandatory WP-admin gate, no tool bypass. Verify pending plan and direction before user admin confirmation; read applied status and exact rows after. If native merge cannot preserve canon, hold."
+      ]
+    },
+    {
+      "id": "P05-L05",
+      "scope": "three orphan retirement candidates #1056–1058",
+      "checks": [
+        "Only if native supported retirement without cross-object reassignment or touching #1059/other canonical rows. If impossible, defer with A8-P02-INT open; no manual destructive workaround. Separate admin gate and snapshots."
+      ]
+    },
+    {
+      "id": "P05-L06",
+      "scope": "conditional #8349→#427 and reconciliation",
+      "checks": [
+        "Only if original access evidence and specific locator verified and approved conditional scientific scope satisfied. Otherwise retain reserve; no substitute source. Compare actual counts and coverage versus conditional expected, track blocked and applied individually, local renderers and post-readbacks. P06 final read-only reconciliation and explicit approval before A closure, no B launch."
+      ]
+    }
+  ],
+  "conditional_expected": {
+    "baseline": {
+      "source_citations": 7399,
+      "total_relations": 8649,
+      "orphans": 4,
+      "terms_covered": 236,
+      "quotes_covered": 389,
+      "sources_covered": 2607,
+      "source775": 463
+    },
+    "formula": "7399 - actual retired rows + actual inserted links; labels no relation delta; 8649 analogous",
+    "if_only14links_and_5retire": {
+      "source_citations": 7408,
+      "total_relations": 8658,
+      "source775": 466,
+      "terms_covered": 249,
+      "quotes_covered": 390,
+      "sources_covered": 2607,
+      "orphans": 1
+    },
+    "if_all15links_and_5retire": {
+      "source_citations": 7409,
+      "total_relations": 8659,
+      "source775": 466,
+      "terms_covered": 249,
+      "quotes_covered": 390,
+      "sources_covered": 2608,
+      "orphans": 1
+    },
+    "if_orphan_gate_blocked_and_2repeat_retire_and_14links": {
+      "source_citations": 7411,
+      "total_relations": 8661,
+      "orphans": 4
+    },
+    "notes": "Predictions conditional, not current values. Original 463 #775 rows retained, three new L04 links to #775; do not confuse this authorized delta with prior source 775 audit."
+  },
+  "preserve": {
+    "orphan": 1059,
+    "canonical_orphan_rows": [
+      1052,
+      1053,
+      1054,
+      1055,
+      4104,
+      4105,
+      4106,
+      4107,
+      4108
+    ],
+    "repeat_canon": [
+      1864,
+      1865
+    ],
+    "quote_records": [
+      857,
+      1563,
+      271,
+      2146,
+      2091,
+      2718,
+      2092,
+      2719
+    ],
+    "all_sources": true,
+    "hub_editorial_sources": 19,
+    "same_work_sources": 9,
+    "unresolved_terms": [
+      8710,
+      8716
+    ],
+    "all_prior_reserves": true,
+    "no_new_L05_patches": true
+  },
+  "constraints": {
+    "WP_writes": 0,
+    "WPVibe": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "P05": "not_started",
+    "B": "not_started"
+  }
+}
