@@ -1,0 +1,185 @@
+{
+  "phase": "B01-L01",
+  "date": "2026-12-03",
+  "status": "preliminary_inquiry_documentary_complete_public_checks_blocked_pending_user_approval",
+  "authorization": "Phase B plan and B01-L01 read only; no WordPress changes; B02–B08 not started",
+  "baseline": {
+    "records": 3758,
+    "published": 3756,
+    "drafts": 2,
+    "plants": 261,
+    "quotes": 390,
+    "terms": 251,
+    "medicine_published": 218,
+    "sources_published": 2636,
+    "relations": 8661,
+    "source_citations": 7411,
+    "passage_terms": 500,
+    "identifications": {
+      "total": 750,
+      "consolidated": 118,
+      "probable": 117,
+      "controversial": 515
+    },
+    "source_775_links": 466,
+    "live_census": false
+  },
+  "prior_registers": [
+    {
+      "file": "ROADMAP_REVISIONE_VOLUME_E_HUB_2026-11-25.md",
+      "blob": "d5716df56ea53580cdbaf69ee396a509a22758b6",
+      "retrieved": true
+    },
+    {
+      "file": "ROADMAP_APPARATI_E_AUDIT_GENERALE_2026-11-28.md",
+      "approved_commit": "7b085146b1b26b5931b94360ae52ea5cdf23b0ed",
+      "blob": "d97e5e088fd7a97ae5f50b109bfc9f764bc440b5",
+      "exact": true
+    },
+    {
+      "file": "MATRICE_RISERVE_APPARATI_2026-11-28.md",
+      "approved_commit": "1dead9ad2fc21db8432ad4ddf8f17d6d7cacd520",
+      "blob": "5e0d694398bb7d881853c28cf13109df26b28263",
+      "exact": true,
+      "unchanged": true
+    },
+    {
+      "file": "APPARATI_A8_P06_G04_JOURNAL_2026-12-03.json",
+      "approved_commit": "5990cc9e66d90b89dbeeb08ef74001b478da0209",
+      "blob": "4539f53b389bbdd2878b971828a41f0dded6df69",
+      "exact": true
+    }
+  ],
+  "gate": {
+    "backup_started_site": "2026-12-03T08:42:06+01:00",
+    "age_seconds": 6358,
+    "metadata_valid": true,
+    "manifest_consistent": true,
+    "standard_components": 5,
+    "physical_files_verified": false,
+    "restore_tested": false,
+    "plugin": "pdb-atlante 0.2.15",
+    "schema_exact_G02": true,
+    "health_exact_G02": true,
+    "pending": null,
+    "active_theme": "PDB Erbario Biblico 1.1.2",
+    "active_theme_slug": "pdb-erbario-biblico-1-1-2",
+    "theme_inventory_and_read": "Tema attivo diverso dal tema padre autorizzato."
+  },
+  "pages": {
+    "published": 11,
+    "ids": [
+      8774,
+      778,
+      8770,
+      8767,
+      131,
+      8776,
+      8775,
+      8773,
+      8772,
+      8771,
+      2035
+    ],
+    "all_saved_canonical_empty": true,
+    "all_noindex_false": true,
+    "http_ability_refused": 11,
+    "http_verified": 0,
+    "http_refusal": "Scheda pubblica non disponibile",
+    "source_775_http": {
+      "attempted": true,
+      "verified": false,
+      "error": "cURL error 56: CONNECT tunnel failed, response 403"
+    },
+    "homepage_menu_sitemap": "not verified; no compatible proprietary ability available; theme read blocked; no non-proprietary calls",
+    "static_links": {
+      "total": 310,
+      "historical_cpt_matches": 190,
+      "historical_source_matches": 52,
+      "saved_anchors": 23,
+      "page_paths": 34,
+      "external_not_checked": 10,
+      "archive_not_checked": 1,
+      "unmatched_historical_slug": 0
+    },
+    "inventory_historical_rows": 3758,
+    "inventory_blobs_verified": 8,
+    "shortcodes": {
+      "131": "[pdb_atlante]",
+      "8767": "[pdb_hub_index]"
+    },
+    "historical_http_reports": "two 404 and one 301 for group #8774/#778/#8770, not reproduced or attributed individually",
+    "static_asymmetry": "four links to #778; no direct links to #8774 or #8770 from other saved page bodies; generated links unknown"
+  },
+  "manifest": [
+    {
+      "file": "FASE_B_B01_L01_LINK_B01_2026-12-03.json",
+      "commit": "b5377c4559d5645566ef335d2a7642afbff45bf5",
+      "blob": "1018c3a4ee307a5a359eb58dd289a8e0b3451d26",
+      "readback_exact": true
+    },
+    {
+      "file": "FASE_B_B01_L01_LINK_B02_2026-12-03.json",
+      "commit": "be793f3b623afaea35d09d23b200fd1a695013fd",
+      "blob": "d3fbe9bccfae0135a968b6c885132384edc63a7c",
+      "readback_exact": true
+    },
+    {
+      "file": "FASE_B_B01_L01_CONFRONTO_CPT_2026-12-03.json",
+      "commit": "fce8a5f02e436ae53f64d94c3314a9983f4bc856",
+      "blob": "862550dd87a59694fa268461e31fc9f304a54635",
+      "readback_exact": true
+    },
+    {
+      "file": "FASE_B_B01_L01_CONFRONTO_FONTI_E_HUB_2026-12-03.json",
+      "commit": "1becda7be3e42c30c6fc2ef6ed4afa0f53b3f317",
+      "blob": "6b9e36e0ff3278f95c395b79d948bdbfe919bf03",
+      "readback_exact": true
+    },
+    {
+      "file": "FASE_B_PIANO_OPERATIVO_2026-12-03.md",
+      "commit": "76de4278523042abe98bf9210ccc51c78b9554a2",
+      "blob": "49dbe15d42374feab0f2046aa869d10f5ecce135",
+      "readback_exact": true
+    },
+    {
+      "file": "FASE_B_MATRICE_VERIFICHE_FUNZIONALI_2026-12-03.md",
+      "commit": "fd4b63f9ec6dc38993b86340d6d905c9ad340c35",
+      "blob": "8255cf0ab1c04fa7c2853df48a6e23a89bfc1729",
+      "readback_exact": true
+    }
+  ],
+  "limits": [
+    "One composite call exceeded tool-call limit; split into bounded batches, saved link inventory and all comparisons completed.",
+    "No public HTML, actual status codes, Location chains, menu, sitemap, public canonical, JavaScript or rendering certification. Historical slug comparison is not live permalink verification.",
+    "No physical backup verification or restore test. No repeated scientific census."
+  ],
+  "constraints": {
+    "phase_A_closed": true,
+    "all_reserves_preserved": true,
+    "orphans_blocked": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "separate_relations": [
+      1055,
+      4108
+    ],
+    "drafts_preserved": [
+      5599,
+      3415
+    ],
+    "BIB_R05": "not started",
+    "Capua": "excluded",
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "reconcile_previews": 0,
+    "WPVibe_calls": 0,
+    "images": 0,
+    "software_updates": 0,
+    "B02_B08": "not started"
+  },
+  "next": "Request approval of B01-L01 and authorization B01-L02 read-only diagnostics; no correction or installation; if compatible public HTTP tools unavailable, stop and document prerequisites, request separate permission for any software change."
+}
