@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-03",
+  "phase": "B02-L04",
+  "status": "candidate_developed_and_synthetic_tested_not_deployable",
+  "authorization": "Utente richiede B02-L04 e controllo server-to-server; scelta baseline proposta per L04, nessuna chiusura implicita delle riserve",
+  "branch": "pdb-b02-l04-interface-candidate",
+  "base": "pdb-b02-l03b-faceted-candidate",
+  "alternative_preserved": "pdb-b02-l03b-facets-candidate",
+  "source_blobs": {
+    "engine": "ed91a18e9378b33c73e8e8d5ce942a8458fc6892",
+    "provider": "42fb8c1cef28b928e72a3d2ec916725d66cb2ef9",
+    "php": "8bc368109e9a5649e126b4e5bd4f6b5a0c39fc2a",
+    "css": "5612763d441741961c0c5751e9951cf2b5c7f644",
+    "js": "e82c90fd92909082999282a18985b5751abbfcd0",
+    "php_test": "04d72d15f46f04060ac2199edda2cb9e85fb1bac",
+    "browser_test": "922f2bdb96b97104d7bf7fb7f2f52ed9a536a862"
+  },
+  "documentation_commit": "6684f4379df8ac4c2b32a3cd73c79f74810734c1",
+  "php": {
+    "run": 47104402309,
+    "retest": 47104898681,
+    "versions": [
+      "7.4.33",
+      "8.0.30",
+      "8.4.28"
+    ],
+    "new_distinct_assertions": 46,
+    "new_executions": 138,
+    "conclusion": "success",
+    "old_regressions": "success, do not double count reruns"
+  },
+  "browser": {
+    "first_run": 47104767025,
+    "first_result": "failure: clientWidth includes scrollbar deduction; fixture assertion incorrectly expected equal nominal viewport",
+    "fix_commit": "ecaadde789a93b6ba550c63bee1ce50393bc6975",
+    "run": 47104898312,
+    "job": 144247977359,
+    "chrome": "158.0.8127.36",
+    "conclusion": "success",
+    "assertions": 55,
+    "widths": [
+      320,
+      360,
+      390,
+      768,
+      1280
+    ],
+    "client_widths": [
+      305,
+      345,
+      375,
+      768,
+      1280
+    ],
+    "horizontal_overflow": false,
+    "scope": "synthetic iframe and actual isolated CSS/JS, not full theme, real devices, or live WordPress"
+  },
+  "http": {
+    "diagnostic_version": "0.1.1",
+    "dom": true,
+    "dns": true,
+    "home": "302 Location / redirect_loop",
+    "sitemap_http_audit": "200 twice, XML, identical hash",
+    "sitemap_sha256": "983a2f99375233f9bb8f08692cabb09cb4a2aaa0878622a8c9132bb8cb1aebaa",
+    "sitemap_audit": "302 Location /sitemap_index.xml redirect_loop, not parsed",
+    "robots": "url_not_allowed",
+    "previous_curl56_403": "not observed in these requests",
+    "general_whitelist": "not certified",
+    "b01_l03b": "open"
+  },
+  "design": {
+    "palette": "actual editorial-shell.css theme",
+    "cards": "1/2/3 columns",
+    "forms": "GET native, JS progressive disclosure",
+    "paths": "direct; plants by passage, term, source of identification",
+    "no_global_certainty": true,
+    "no_medical_efficacy_inference": true
+  },
+  "limits": [
+    "no live WP/theme integration, benchmark or full recheck of all evidence endpoints",
+    "no visual screenshot review, physical phone, Safari, keyboard/assistive technology audit",
+    "no browser no-JS test, no SEO policy or URL duplicate handling",
+    "family list limited, exact fields not yet controlled options, no facet counts, images, excerpts or evidence claim/localizer detail",
+    "percent-encoded permalinks rejected, API recheck non-atomic and potential cache",
+    "all prior scientific and technical reservations including ZIP original, blocked orphan relations, drafts, BIB-R05, Capua exclusion"
+  ],
+  "writes": {
+    "wordpress": 0,
+    "core": 0,
+    "theme": 0,
+    "scientific_data": 0,
+    "wpvibe": 0,
+    "images": 0
+  },
+  "next": "B02-L04 integration and refinement gate; no installation or L05/B03–B08 until approved",
+  "phaseA": "A1–A8 closed with reserves"
+}
