@@ -146,3 +146,14 @@ Preparazione documentale in attesa sblocco Altervista, senza avvio operativo B02
 | B02-F05 | atlas-list pubblicati: ulivo [1551,152,143,129]; זַיִת [10519,140]; ἄμπελος [145]; H2132 [140]; Giovanni 15:5 [] | Osservazioni amministrative, non motore pubblico; ranking esatto vs menzione e ricerca intervalli da progettare |
 | B02-F06 | Access path logici candidati per relazioni, tassonomia, CPT/stato e meta; query parametrizzate e filtri stessa relazione | DDL, indici fisici, collation ed EXPLAIN non verificati, nessuna migrazione o query arbitraria |
 Journal 944f49e8de94db94698a19a28b1c490b77933291 blob 9852fb128f7ccf0fda69b54d71a2f053d8f8542e riletto integralmente. B02-L01 aperto, richiede ZIP originale allegato o sorgente esatto accessibile prima di certificare implementazione. B02-L02–L05 non avviati. B01-L03b in attesa sblocco, nessun retest HTTP in questa sessione; B01-L04/L05 e B03–B08 non avviati. Zero modifiche WP/core/tema, WPVibe, immagini; tutte le riserve precedenti preservate.
+
+
+## B02-L01 — sorgente originale verificato (03/12/2026)
+| ID | Esito |
+|---|---|
+| B02-F02 | ZIP allegato 3812164 byte, 44 file, CRC valido, SHA256 ricalcolato 1a35a157f9abcb0c1b744b4e3f2c9b1fede4ba8b32604c020e0e50713f3445b5 identico al build. Sorgente storico verificato, byte installati live non certificati. |
+| B02-F03/F04 | core.php: 68 campi (17/15/8/16/12), pdb_family, meta single; whitelist atlas-schema più stretta. |
+| B02-F05 | Confermato da codice: atlas-list non è motore pubblico; shortcode delega a renderer v2, ricerca SQL parametrizzata 9 meta key e 12 placeholder, rank/dedup, paginazione 12, noindex testuale. B02-R01–R08: intervalli, ranking token, cap/condizione fallback, Unicode, Strong, filtri relazione-specifici, filtri UI, guard password pubblicati potenziale (nessuna fuga accertata). |
+| B02-F06 | DDL dichiarato: passage_terms UNIQUE quote_term + KEY term_id; identifications 5 KEY singole; source_citations object_lookup + source_id; tutte PK id. Indici fisici/EXPLAIN/collation live non accessibili, riserva mantenuta, nessun DDL. |
+| B02-F07 | PHP 8.4.24 lint 16/16, fixture di comportamento sorgente non modificato 16/16 con WP/DB stub, non integrazione reale. |
+Audit FASE_B_B02_L01_AUDIT_SORGENTE_2026-12-03.md commit 07d33eed06d67f95b60bc02ecc6143e341c23670 blob bf3809fe82ad5c1e0a65d9ef39e2470f425e0dbe, journal 42dbe24d137262114b3515e53657c63d8dadb0af blob 2181259147bad7643c02509cd8e61459a7de77ba, riletture integrali identiche. Proposta chiusura documentale L01 con riserve, non ancora approvata; L02 richiede autorizzazione distinta per sviluppo isolato e conservazione sorgenti. Nessuna modifica core/tema/WP/DB, WPVibe, immagini. B01-L03b aperta attesa sblocco, nessun HTTP; L02–L05 e B03–B08 non avviati. Tutte le riserve precedenti preservate.
