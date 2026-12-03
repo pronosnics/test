@@ -1,0 +1,105 @@
+{
+  "phase": "A8-P04",
+  "date": "2026-12-03",
+  "status": "five_lots_documentary_triage_complete_pending_L05_and_final_P04_approval",
+  "manifest": [
+    {
+      "file": "APPARATI_A8_P04_L01_JOURNAL_2026-12-03.json",
+      "blob": "54d76debfb405dd43f7227bcb44e77ad3b0729af"
+    },
+    {
+      "file": "APPARATI_A8_P04_L02_JOURNAL_2026-12-03.json",
+      "blob": "6b4927a5c2f0720ee08b822cbed40378b2ce598c"
+    },
+    {
+      "file": "APPARATI_A8_P04_L03_JOURNAL_2026-12-03.json",
+      "blob": "28958350b5dbe01a87b871935209aa1ace9e227c"
+    },
+    {
+      "file": "APPARATI_A8_P04_L04_JOURNAL_2026-12-03.json",
+      "blob": "0dfafab758f2a5e370b1fb9208687b75a44b8ab8"
+    },
+    {
+      "file": "APPARATI_A8_P04_L05_JOURNAL_2026-12-03.json",
+      "blob": "a498b5ce7cff5841eb665df55ac30e2817f229fd"
+    }
+  ],
+  "plan_P05": {
+    "file": "APPARATI_A8_P05_PIANO_APPLICAZIONE_2026-12-03.json",
+    "commit": "8ed4dc290a098a3dd265e5e4e5e547c2d68e2db4",
+    "blob": "5d3203e88de51fc319a4e7ae0781026bc5686522",
+    "readback_verified": true
+  },
+  "lots": [
+    {
+      "id": "L01",
+      "status": "approved_deferred",
+      "findings": "4 orphans documented; 3 retirement candidates, #1059 retained CIR"
+    },
+    {
+      "id": "L02",
+      "status": "approved_deferred",
+      "findings": "398 index rows; 3 additional existing equivalences, 4 labels, 8 complementary records retained; 138 no direct and 48 partial not omissions certified"
+    },
+    {
+      "id": "L03",
+      "status": "approved_deferred",
+      "findings": "48 metadata groups/98 IDs, 170 bibliographic entries, 188 groups/399 rows; 2 exact repeat retire candidates, all sources kept; BIB-R05 planned only"
+    },
+    {
+      "id": "L04",
+      "status": "approved_deferred",
+      "findings": "45 records,19 editorial sources/24 references,9 same work,13 term +1 quote links approved,1 conditional plant link,2 unresolved terms"
+    },
+    {
+      "id": "L05",
+      "status": "completed_triage_pending_approval",
+      "findings": "463 live rows exact,35 flags/33 targets read,2 specific locator/claim reserves, CIR and philology retained; no additional changes proposed"
+    }
+  ],
+  "counts": {
+    "approved_candidates": 23,
+    "conditional_additional": 1,
+    "maximum": 24,
+    "retire": 5,
+    "labels": 4,
+    "links": 14,
+    "conditional_links": 1,
+    "new_records": 0,
+    "new_identifications": 0
+  },
+  "baseline": "P02 logical snapshot: 3758 CPT records incl 2 drafts, 7399 source citations,500 passage terms,750 identifications,8649 total relations. No global current re-export in P04. Coverage and source775 targeted current rechecks coincide.",
+  "checks": {
+    "L01_L04_explicit_approval": true,
+    "L05_approval": false,
+    "all_journals_read": true,
+    "plan_exact_readback": true,
+    "wordpress_writes": 0,
+    "WPVibe_calls": 0,
+    "images": 0,
+    "physical_backup_restore_certified": false,
+    "full_semantic_recollation": false
+  },
+  "reserves": {
+    "matrix_before_close_blob": "85d1748e0d383f8fe73088b9a83b3bc83346521b",
+    "policy": "All prior entries retained, no suppression; no closing scientific reserves by procedural completion.",
+    "specific": [
+      "A8-P01-FAC/REF/BIB; P02-INT/DUP/SNAP; P03-VERSE/BIB/775; P04-L01-CIR; P04-L02-RANGE; P04-L03-BIB; P04-L04-COVERAGE/LEX/CAPUA; P04-L05-LOC",
+      "BIB-R05 planned, all A1–A7 reserves retained",
+      "CIR #1059, H1303 variation, H5669/H6016/H1061-H1063, Ap15:6, myrtos, facsimile/apices, 28 comparative/unresolved and 4 contextual unpublished",
+      "138 index rows no direct,48 partial,106 bibliographic works no heuristic match,7 weak not confirmed omissions",
+      "R04 technical documentary reserves; no unsupported new scientific assertion; original independent access, HTTP/browser, physical backup/restore not certified"
+    ]
+  },
+  "next": "Approve L05/P04 closure and explicit P05 launch; first read-only preflight, apply only if gates pass, native admin approval separate. P06 final reconciliation then formal approval, B not started.",
+  "constraints": {
+    "A1_A7": "closed",
+    "A8_P04": "pending_final_approval",
+    "P05": "not_started",
+    "P06": "not_started",
+    "B": "not_started",
+    "WP_writes": 0,
+    "WPVibe": 0,
+    "images": 0
+  }
+}
