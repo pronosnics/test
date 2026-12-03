@@ -1,0 +1,1344 @@
+{
+  "prior_blob": "9afe49c4a47b77ad06328e76dea1319730050f9a",
+  "backup": {
+    "status": "recent_success_database_reported",
+    "updraft_runtime_detected": true,
+    "backup_started_utc": "2026-12-03T07:42:06+00:00",
+    "backup_started_site": "2026-12-03T08:42:06+01:00",
+    "age_seconds": 2373,
+    "max_age_hours": 24,
+    "last_success_flag": true,
+    "history_record_present": true,
+    "job_identity_matches": true,
+    "manifest_consistent": true,
+    "history_component_counts": {
+      "db": 1,
+      "plugins": 1,
+      "themes": 1,
+      "uploads": 1,
+      "others": 1,
+      "wpcore": 0
+    },
+    "last_component_counts": {
+      "db": 1,
+      "plugins": 1,
+      "themes": 1,
+      "uploads": 1,
+      "others": 1,
+      "wpcore": 0
+    },
+    "all_standard_components_reported": true,
+    "recorded_messages_count": 0,
+    "physical_files_verified": false,
+    "restore_tested": false,
+    "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+  },
+  "health": {
+    "plugin": "pdb-atlante",
+    "version": "0.2.15",
+    "mcp_opt_in": true,
+    "content_types": [
+      "pdb_plant",
+      "pdb_quote",
+      "pdb_term",
+      "pdb_medicine",
+      "pdb_source"
+    ],
+    "abilities": [
+      "atlas-list",
+      "atlas-get",
+      "atlas-get-text",
+      "atlas-health",
+      "atlas-coverage",
+      "atlas-create-draft",
+      "atlas-update",
+      "atlas-link",
+      "atlas-list-links",
+      "atlas-media-start",
+      "atlas-media-chunk",
+      "atlas-media-finish",
+      "atlas-media-abort",
+      "atlas-media-import-bundled",
+      "atlas-media-import-revised",
+      "atlas-public-audit",
+      "atlas-relations",
+      "atlas-source-duplicates",
+      "atlas-reconcile-preview",
+      "atlas-reconcile-status",
+      "atlas-publish",
+      "atlas-seo-get",
+      "atlas-seo-update",
+      "atlas-media-list",
+      "atlas-media-update",
+      "atlas-media-info",
+      "atlas-media-read",
+      "atlas-media-assign",
+      "atlas-audit-batch",
+      "atlas-family-list",
+      "atlas-family-assign"
+    ],
+    "bundled_plates": {
+      "Olea europaea": true,
+      "Vitis vinifera": true,
+      "Ficus carica": true,
+      "Punica granatum": true,
+      "Phoenix dactylifera": true,
+      "Ficus sycomorus": true,
+      "Cyperus papyrus": true
+    }
+  },
+  "schema": {
+    "post_types": {
+      "pdb_plant": {
+        "exists": true,
+        "fields": {
+          "pdb_editorial_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_scientific_name": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_authorship": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_taxon_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_taxon_authority": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_vernacular_names": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          }
+        }
+      },
+      "pdb_quote": {
+        "exists": true,
+        "fields": {
+          "pdb_editorial_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_bible_book": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_chapter": {
+            "registered": true,
+            "type": "integer",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_verse_start": {
+            "registered": true,
+            "type": "integer",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_verse_end": {
+            "registered": true,
+            "type": "integer",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_reference_label": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_testament": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_translation_name": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          }
+        }
+      },
+      "pdb_term": {
+        "exists": true,
+        "fields": {
+          "pdb_editorial_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_language": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_original_script": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_transliteration": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_gloss": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_lexicon_ref": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          }
+        }
+      },
+      "pdb_medicine": {
+        "exists": true,
+        "fields": {
+          "pdb_editorial_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          }
+        }
+      },
+      "pdb_source": {
+        "exists": true,
+        "fields": {
+          "pdb_editorial_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_authors": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_title_full": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_year": {
+            "registered": true,
+            "type": "integer",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_source_type": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_publisher": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_edition": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_doi": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_isbn": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_url": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          }
+        }
+      }
+    },
+    "observed_values": {
+      "pdb_bible_book": {
+        "values": [
+          {
+            "value": "1 Cronache",
+            "records": "2"
+          },
+          {
+            "value": "1 Re",
+            "records": "2"
+          },
+          {
+            "value": "1CH",
+            "records": "5"
+          },
+          {
+            "value": "1CO",
+            "records": "1"
+          },
+          {
+            "value": "1KI",
+            "records": "16"
+          },
+          {
+            "value": "1MA",
+            "records": "3"
+          },
+          {
+            "value": "1SA",
+            "records": "7"
+          },
+          {
+            "value": "1TI",
+            "records": "1"
+          },
+          {
+            "value": "2 Cronache",
+            "records": "1"
+          },
+          {
+            "value": "2 Esdras (4 Esdra)",
+            "records": "2"
+          },
+          {
+            "value": "2 Maccabei",
+            "records": "1"
+          },
+          {
+            "value": "2 Samuele",
+            "records": "1"
+          },
+          {
+            "value": "2CH",
+            "records": "8"
+          },
+          {
+            "value": "2ES",
+            "records": "1"
+          },
+          {
+            "value": "2JN",
+            "records": "1"
+          },
+          {
+            "value": "2KI",
+            "records": "7"
+          },
+          {
+            "value": "2MA",
+            "records": "1"
+          },
+          {
+            "value": "2SA",
+            "records": "5"
+          },
+          {
+            "value": "3JN",
+            "records": "1"
+          },
+          {
+            "value": "ACT",
+            "records": "1"
+          },
+          {
+            "value": "AMO",
+            "records": "5"
+          },
+          {
+            "value": "Baruc",
+            "records": "1"
+          },
+          {
+            "value": "Cantico dei Cantici",
+            "records": "3"
+          },
+          {
+            "value": "DAN",
+            "records": "1"
+          },
+          {
+            "value": "DEU",
+            "records": "10"
+          },
+          {
+            "value": "Ebrei",
+            "records": "1"
+          },
+          {
+            "value": "ECC",
+            "records": "3"
+          },
+          {
+            "value": "Esodo",
+            "records": "2"
+          },
+          {
+            "value": "EST",
+            "records": "3"
+          },
+          {
+            "value": "EXO",
+            "records": "20"
+          },
+          {
+            "value": "EZE",
+            "records": "1"
+          },
+          {
+            "value": "EZK",
+            "records": "15"
+          },
+          {
+            "value": "EZR",
+            "records": "1"
+          },
+          {
+            "value": "GEN",
+            "records": "30"
+          },
+          {
+            "value": "Genesi",
+            "records": "1"
+          },
+          {
+            "value": "Giosuè",
+            "records": "1"
+          },
+          {
+            "value": "Giovanni",
+            "records": "2"
+          },
+          {
+            "value": "HAB",
+            "records": "1"
+          },
+          {
+            "value": "HAG",
+            "records": "1"
+          },
+          {
+            "value": "HEB",
+            "records": "1"
+          },
+          {
+            "value": "HOS",
+            "records": "7"
+          },
+          {
+            "value": "ISA",
+            "records": "34"
+          },
+          {
+            "value": "JAS",
+            "records": "2"
+          },
+          {
+            "value": "JDG",
+            "records": "11"
+          },
+          {
+            "value": "JDT",
+            "records": "1"
+          },
+          {
+            "value": "JER",
+            "records": "12"
+          },
+          {
+            "value": "JHN",
+            "records": "6"
+          },
+          {
+            "value": "JOB",
+            "records": "10"
+          },
+          {
+            "value": "JOL",
+            "records": "1"
+          },
+          {
+            "value": "JON",
+            "records": "2"
+          },
+          {
+            "value": "JOS",
+            "records": "2"
+          },
+          {
+            "value": "LAM",
+            "records": "1"
+          },
+          {
+            "value": "LEV",
+            "records": "6"
+          },
+          {
+            "value": "Levitico",
+            "records": "1"
+          },
+          {
+            "value": "LUK",
+            "records": "13"
+          },
+          {
+            "value": "MAL",
+            "records": "1"
+          },
+          {
+            "value": "MAT",
+            "records": "13"
+          },
+          {
+            "value": "MIC",
+            "records": "3"
+          },
+          {
+            "value": "MRK",
+            "records": "7"
+          },
+          {
+            "value": "NAM",
+            "records": "1"
+          },
+          {
+            "value": "NEH",
+            "records": "1"
+          },
+          {
+            "value": "NUM",
+            "records": "14"
+          },
+          {
+            "value": "Numeri",
+            "records": "1"
+          },
+          {
+            "value": "OBA",
+            "records": "1"
+          },
+          {
+            "value": "Osea",
+            "records": "1"
+          },
+          {
+            "value": "PRO",
+            "records": "7"
+          },
+          {
+            "value": "PSA",
+            "records": "13"
+          },
+          {
+            "value": "REV",
+            "records": "7"
+          },
+          {
+            "value": "ROM",
+            "records": "1"
+          },
+          {
+            "value": "Rut",
+            "records": "2"
+          },
+          {
+            "value": "Salmi",
+            "records": "1"
+          },
+          {
+            "value": "SIR",
+            "records": "6"
+          },
+          {
+            "value": "Siracide",
+            "records": "2"
+          },
+          {
+            "value": "SNG",
+            "records": "23"
+          },
+          {
+            "value": "TOB",
+            "records": "1"
+          },
+          {
+            "value": "WIS",
+            "records": "1"
+          },
+          {
+            "value": "ZEC",
+            "records": "3"
+          },
+          {
+            "value": "ZEP",
+            "records": "1"
+          }
+        ],
+        "truncated": false
+      },
+      "pdb_language": {
+        "values": [
+          {
+            "value": "arc",
+            "records": "3"
+          },
+          {
+            "value": "ebraico",
+            "records": "7"
+          },
+          {
+            "value": "ebraico biblico",
+            "records": "10"
+          },
+          {
+            "value": "el",
+            "records": "6"
+          },
+          {
+            "value": "grc",
+            "records": "70"
+          },
+          {
+            "value": "greco antico",
+            "records": "1"
+          },
+          {
+            "value": "greco biblico",
+            "records": "1"
+          },
+          {
+            "value": "hbo",
+            "records": "39"
+          },
+          {
+            "value": "he",
+            "records": "108"
+          },
+          {
+            "value": "heb",
+            "records": "4"
+          },
+          {
+            "value": "hebrew",
+            "records": "2"
+          }
+        ],
+        "truncated": false
+      }
+    },
+    "limitations": "Valori osservati non equivalgono a enum ammessi. Meta registrato non certifica validazione privata di atlas-create-draft/atlas-update; nessuna simulazione di scrittura."
+  },
+  "pending": {
+    "pending": null
+  },
+  "preview": {
+    "name": "pdb/atlas-reconcile-preview",
+    "label": "Proponi correzioni relazioni",
+    "description": "Crea proposta non applicata; anteprima prima/dopo. Approvazione esclusivamente nel pannello WordPress. Supporta term_id con verifica del passo e merge_mode=replace_claim. Non elimina fonti o schede.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "operations": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 30,
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "source_citations",
+                  "identifications"
+                ]
+              },
+              "id": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "merge_id": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "merge_mode": {
+                "type": "string",
+                "enum": [
+                  "preserve",
+                  "replace_claim"
+                ]
+              },
+              "expected_fingerprint": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "patch": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "term_id": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "page_start": {
+                    "type": "string"
+                  },
+                  "page_end": {
+                    "type": "string"
+                  },
+                  "locator": {
+                    "type": "string"
+                  },
+                  "claim_summary": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "consolidata",
+                      "probabile",
+                      "controversa",
+                      "non_determinata"
+                    ]
+                  },
+                  "explanation": {
+                    "type": "string"
+                  },
+                  "source_locator": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "kind",
+              "id",
+              "patch"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "operations",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "output_schema": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "meta": {
+      "annotations": {
+        "readonly": false,
+        "destructive": false,
+        "idempotent": false
+      },
+      "show_in_rest": true,
+      "public": true,
+      "mcp": {
+        "public": true
+      }
+    }
+  },
+  "checks": {
+    "schema_registered_exact": true,
+    "observed_exact": true,
+    "preview_schema_exact": true,
+    "plugin_version_exact": true,
+    "counts": {
+      "pdb_plant": {
+        "total": 261,
+        "with_sources": 261,
+        "without_sources": 0
+      },
+      "pdb_quote": {
+        "total": 390,
+        "with_sources": 390,
+        "without_sources": 0
+      },
+      "pdb_term": {
+        "total": 251,
+        "with_sources": 249,
+        "without_sources": 2
+      },
+      "pdb_medicine": {
+        "total": 218,
+        "with_sources": 218,
+        "without_sources": 0
+      },
+      "pdb_source": {
+        "total": 2636,
+        "with_sources": 2607,
+        "without_sources": 29
+      }
+    },
+    "coverage_consistent": true,
+    "uncovered_terms": [
+      {
+        "id": 8716,
+        "title": "Othónion — ὀθόνιον (G3608), i teli nel Vangelo di Giovanni",
+        "source_count": 0
+      },
+      {
+        "id": 8710,
+        "title": "Akánthinos — ἀκάνθινος (G174), «di spine»",
+        "source_count": 0
+      }
+    ],
+    "plant_incomplete": 39
+  },
+  "coverage": [
+    {
+      "counts": {
+        "pdb_plant": {
+          "total": 261,
+          "with_sources": 261,
+          "without_sources": 0
+        },
+        "pdb_quote": {
+          "total": 390,
+          "with_sources": 390,
+          "without_sources": 0
+        },
+        "pdb_term": {
+          "total": 251,
+          "with_sources": 249,
+          "without_sources": 2
+        },
+        "pdb_medicine": {
+          "total": 218,
+          "with_sources": 218,
+          "without_sources": 0
+        },
+        "pdb_source": {
+          "total": 2636,
+          "with_sources": 2607,
+          "without_sources": 29
+        }
+      },
+      "focus_type": "pdb_plant",
+      "incomplete_total": 39,
+      "items": [
+        {
+          "id": 9831,
+          "type": "pdb_plant",
+          "title": "Triticum monococcum L. — Farro monococco, cereali antichi e agricoltura neolitica",
+          "source_count": 8,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-12-01"
+        },
+        {
+          "id": 9757,
+          "type": "pdb_plant",
+          "title": "Quercus infectoria subsp. veneris — Quercia di Boissier e boschi del Levante",
+          "source_count": 9,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-12-01"
+        },
+        {
+          "id": 9574,
+          "type": "pdb_plant",
+          "title": "Boswellia frereana Birdw. — Incenso somalo, resina maydi e confronto biblico",
+          "source_count": 7,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-12-01"
+        },
+        {
+          "id": 5718,
+          "type": "pdb_plant",
+          "title": "Festuca orientalis (Boiss.) B.Fedtsch. — Festuca orientale e le erbe bibliche",
+          "source_count": 3,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-25"
+        },
+        {
+          "id": 5669,
+          "type": "pdb_plant",
+          "title": "Boswellia serrata Roxb. — Incenso indiano e confronto con la Bibbia",
+          "source_count": 10,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 5662,
+          "type": "pdb_plant",
+          "title": "Boswellia papyrifera (Caill.) Hochst. — Incenso africano e Bibbia",
+          "source_count": 10,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 5654,
+          "type": "pdb_plant",
+          "title": "Avena sterilis L. — Avena maggiore e le erbe della Bibbia",
+          "source_count": 5,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 5645,
+          "type": "pdb_plant",
+          "title": "Atriplex tatarica L. — Atriplice tatarica e mallûaḥ di Giobbe 30:4",
+          "source_count": 8,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 5636,
+          "type": "pdb_plant",
+          "title": "Atriplex rosea L. — Atriplice rosea e l&#8217;erba salata di Giobbe 30:4",
+          "source_count": 10,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 5627,
+          "type": "pdb_plant",
+          "title": "Atriplex dimorphostegia Kar. &#038; Kir. — Atriplice a brattee dimorfe e Giobbe 30:4",
+          "source_count": 9,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 4799,
+          "type": "pdb_plant",
+          "title": "Armoracia rusticana G.Gaertn., B.Mey. &#038; Scherb. — Rafano ed erbe amare",
+          "source_count": 12,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 4752,
+          "type": "pdb_plant",
+          "title": "Anthemis cotula L. — Camomilla fetida, fiori del campo e identificazione biblica",
+          "source_count": 11,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 4700,
+          "type": "pdb_plant",
+          "title": "Anabasis articulata (Forssk.) Moq. — Anabasi articolata e Shuni biblico",
+          "source_count": 13,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 4664,
+          "type": "pdb_plant",
+          "title": "Alopecurus utriculatus subsp. anthoxanthoides — Alopecuro del Levante e l’erba biblica",
+          "source_count": 7,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 4605,
+          "type": "pdb_plant",
+          "title": "Allium ascalonicum L. — Specie spontanea, scalogno e Numeri 11:5",
+          "source_count": 11,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 4478,
+          "type": "pdb_plant",
+          "title": "Aegilops peregrina (sin. Aegilops variabilis) — Egilope selvatica e l&#8217;erba biblica",
+          "source_count": 5,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-23"
+        },
+        {
+          "id": 3992,
+          "type": "pdb_plant",
+          "title": "Urtica dioica L. — Ortica maggiore e i nomi biblici delle ortiche",
+          "source_count": 9,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 3988,
+          "type": "pdb_plant",
+          "title": "Urtica membranacea — Ortica membranosa (sin. Urtica caudata Vahl)",
+          "source_count": 8,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 3980,
+          "type": "pdb_plant",
+          "title": "Typha L. — Le tife, il Nilo e le canne bibliche: confronto scientifico",
+          "source_count": 11,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 3970,
+          "type": "pdb_plant",
+          "title": "Typha angustifolia L. — Tifa e canna evangelica (sin. Typha angustata)",
+          "source_count": 9,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 3966,
+          "type": "pdb_plant",
+          "title": "Tulipa L. — I tulipani e i fiori biblici: confronto fra le specie",
+          "source_count": 15,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 3957,
+          "type": "pdb_plant",
+          "title": "Tulipa montana Lindl. — Tulipano montano e i fiori del Cantico",
+          "source_count": 9,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 3940,
+          "type": "pdb_plant",
+          "title": "Thymelaea hirsuta (L.) Endl. — Mitnan, arbusto fibroso del Sinai",
+          "source_count": 11,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 3937,
+          "type": "pdb_plant",
+          "title": "Zygophyllum dumosum Boiss. (sin. Tetraena dumosa) — Arbusto del deserto del Negev",
+          "source_count": 23,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-27"
+        },
+        {
+          "id": 3817,
+          "type": "pdb_plant",
+          "title": "Tamarix senegalensis DC. (sin. Tamarix mannifera) — Tamerice della manna",
+          "source_count": 20,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-23"
+        },
+        {
+          "id": 3695,
+          "type": "pdb_plant",
+          "title": "Suaeda spp. — Alofite delle terre salate e riferimenti biblici",
+          "source_count": 20,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 2567,
+          "type": "pdb_plant",
+          "title": "Quercus lusitanica Lam. — Quercia lusitana e querce bibliche",
+          "source_count": 20,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 2508,
+          "type": "pdb_plant",
+          "title": "Quercus pseudococcifera Desf. — Quercia pseudococcifera e Bibbia",
+          "source_count": 16,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 2363,
+          "type": "pdb_plant",
+          "title": "Polypogon monspeliensis (L.) Desf. — Polipogone di Montpellier",
+          "source_count": 10,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 1986,
+          "type": "pdb_plant",
+          "title": "Plicosepalus acaciae — Vischio dell’acacia e roveto ardente",
+          "source_count": 12,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 1938,
+          "type": "pdb_plant",
+          "title": "Juniperus phoenicea L. — Ginepro fenicio e il nome ʿarʿār",
+          "source_count": 9,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 1922,
+          "type": "pdb_plant",
+          "title": "Juniperus oxycedrus L. — Ginepro pungente e ʿarʿār di Geremia",
+          "source_count": 9,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 1910,
+          "type": "pdb_plant",
+          "title": "Juncus maritimus Lam. — Giunco marittimo e vegetazione biblica",
+          "source_count": 9,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 1906,
+          "type": "pdb_plant",
+          "title": "Juncus effusus L. — Giunco comune e nomi biblici",
+          "source_count": 7,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 1892,
+          "type": "pdb_plant",
+          "title": "Hyoscyamus muticus L. — Giusquiamo egiziano e Shikkeron",
+          "source_count": 13,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 1873,
+          "type": "pdb_plant",
+          "title": "Hyoscyamus aureus L. — Giusquiamo dorato e Shikkeron",
+          "source_count": 11,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 1,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 1738,
+          "type": "pdb_plant",
+          "title": "Eragrostis cilianensis (All.) Vignolo ex Janch. — Graminacea del Levante",
+          "source_count": 5,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 1452,
+          "type": "pdb_plant",
+          "title": "Crocus kotschyanus K.Koch — Croco di Kotschy e Cantico 6:4",
+          "source_count": 4,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        },
+        {
+          "id": 1449,
+          "type": "pdb_plant",
+          "title": "Crocus vitellinus Wahlenb. — Croco siriano e Cantico 6:4",
+          "source_count": 5,
+          "biblical_overview": true,
+          "identifications": 0,
+          "medicinal_pages": 0,
+          "botanical_review_date": "2026-11-24"
+        }
+      ],
+      "note": "Le assenze sono segnali per una revisione. Non tutte le piante possiedono identificazioni o usi medicinali certi. Nessuna relazione viene creata automaticamente."
+    },
+    {
+      "counts": {
+        "pdb_plant": {
+          "total": 261,
+          "with_sources": 261,
+          "without_sources": 0
+        },
+        "pdb_quote": {
+          "total": 390,
+          "with_sources": 390,
+          "without_sources": 0
+        },
+        "pdb_term": {
+          "total": 251,
+          "with_sources": 249,
+          "without_sources": 2
+        },
+        "pdb_medicine": {
+          "total": 218,
+          "with_sources": 218,
+          "without_sources": 0
+        },
+        "pdb_source": {
+          "total": 2636,
+          "with_sources": 2607,
+          "without_sources": 29
+        }
+      },
+      "focus_type": "pdb_term",
+      "incomplete_total": 2,
+      "items": [
+        {
+          "id": 8716,
+          "type": "pdb_term",
+          "title": "Othónion — ὀθόνιον (G3608), i teli nel Vangelo di Giovanni",
+          "source_count": 0
+        },
+        {
+          "id": 8710,
+          "type": "pdb_term",
+          "title": "Akánthinos — ἀκάνθινος (G174), «di spine»",
+          "source_count": 0
+        }
+      ],
+      "note": "Le assenze sono segnali per una revisione. Non tutte le piante possiedono identificazioni o usi medicinali certi. Nessuna relazione viene creata automaticamente."
+    }
+  ]
+}
