@@ -1,0 +1,238 @@
+{
+  "phase": "A8-P05-L04",
+  "date": "2026-12-03",
+  "status": "native_preview_verified_pending_admin_approval",
+  "approval_L03": {
+    "user_approved": true,
+    "relations": "7539–7552",
+    "scope": "L04 preview only"
+  },
+  "backup": {
+    "started_site": "2026-12-03T08:42:06+01:00",
+    "age_at_preflight_seconds": 519,
+    "age_before_retry_seconds": 569,
+    "max_age_hours": 24,
+    "manifest_consistent": true,
+    "standard_components": 5,
+    "last_success": true,
+    "physical_verified": false,
+    "restore_tested": false
+  },
+  "schema_verified": true,
+  "plugin_version": "0.2.15",
+  "prior_pending": null,
+  "snapshot": {
+    "file": "APPARATI_A8_P05_L01_SNAPSHOT_RICONCILIAZIONI_2026-12-03.json",
+    "blob": "45c16da85dbfa9fa1a11105817d376de02a44d63",
+    "exact_live_relations": true,
+    "source_snapshot_blob": "16f7275e9f5153d5c1a234519c14e740986c83b2",
+    "full_record_matches": [
+      {
+        "id": 2718,
+        "modified_gmt": "2026-11-27 19:37:11",
+        "exact": true
+      },
+      {
+        "id": 2706,
+        "modified_gmt": "2026-11-22 07:53:42",
+        "exact": true
+      },
+      {
+        "id": 135,
+        "modified_gmt": "2026-11-27 01:32:00",
+        "exact": true
+      }
+    ]
+  },
+  "fingerprint_method": "SHA256 compact JSON with sorted keys; reproduced historical native example #3609 and all four live native fingerprints matched",
+  "validation_retry": "Initial request rejected: localizzatore consolidato obbligatorio. No pending plan created; checked pending null and valid backup, retried with exact existing locators.",
+  "native_pending": {
+    "id": "a0dacebe-6596-4daa-b559-e17ed2bdc69e",
+    "status": "pending",
+    "created": "2026-12-03 07:51:45",
+    "reason": "A8-P05-L04 autorizzato: esclusivamente due duplicati esatti di Giudici 8:7 #2718; conservare #1864/#1865 senza variazioni scientifiche, ritirare #1866/#1867 solo dopo approvazione amministrativa. Snapshot GitHub 45c16da85dbfa9fa1a11105817d376de02a44d63; nessun intervento Capua o orfani.",
+    "operations": [
+      {
+        "kind": "source_citations",
+        "before": {
+          "id": "1864",
+          "source_id": "2706",
+          "object_type": "pdb_quote",
+          "object_id": "2718",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Judges8:7 barqanim H1303",
+          "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+          "checked_at": "2026-11-22 09:00:01"
+        },
+        "after": {
+          "id": "1864",
+          "source_id": "2706",
+          "object_type": "pdb_quote",
+          "object_id": "2718",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Judges8:7 barqanim H1303",
+          "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+          "checked_at": "2026-11-22 09:00:01"
+        },
+        "merge": {
+          "id": "1866",
+          "source_id": "2706",
+          "object_type": "pdb_quote",
+          "object_id": "2718",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Judges8:7 barqanim H1303",
+          "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+          "checked_at": "2026-11-22 09:00:11"
+        },
+        "merge_mode": "replace_claim",
+        "fingerprint": "70b1801bec22a79855cbb3dd70a7ba5adcedd511f4092b797c64b29b8e63b0a2",
+        "merge_fingerprint": "e0fa542b5dd7943f6be006300cb08b6bb5ff64609e7611c351555840f55a33a1",
+        "passage_term_snapshot": null
+      },
+      {
+        "kind": "source_citations",
+        "before": {
+          "id": "1865",
+          "source_id": "135",
+          "object_type": "pdb_quote",
+          "object_id": "2718",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Moldenke1952 p206-207",
+          "claim_summary": "Palestine bramble one possible source of biblical briers.",
+          "checked_at": "2026-11-22 09:00:02"
+        },
+        "after": {
+          "id": "1865",
+          "source_id": "135",
+          "object_type": "pdb_quote",
+          "object_id": "2718",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Moldenke1952 p206-207",
+          "claim_summary": "Palestine bramble one possible source of biblical briers.",
+          "checked_at": "2026-11-22 09:00:02"
+        },
+        "merge": {
+          "id": "1867",
+          "source_id": "135",
+          "object_type": "pdb_quote",
+          "object_id": "2718",
+          "page_start": "",
+          "page_end": "",
+          "locator": "Moldenke1952 p206-207",
+          "claim_summary": "Palestine bramble one possible source of biblical briers.",
+          "checked_at": "2026-11-22 09:00:13"
+        },
+        "merge_mode": "replace_claim",
+        "fingerprint": "0b84e91e9ab4c8b5e4f5fe700ef339aedf4be1920ddfe6a186d13732c6a1c79f",
+        "merge_fingerprint": "b6772344af84a64c09151f9dfc5cd70a2738b0f294e3ed45a5ee46d1935ec964",
+        "passage_term_snapshot": null
+      }
+    ]
+  },
+  "approval_url": "https://piantedellabibbia.altervista.org/wp-admin/admin.php?page=pdba-reconcile",
+  "live_after_preview": {
+    "kind": "source_citations",
+    "total": 4,
+    "items": [
+      {
+        "id": "1864",
+        "source_id": "2706",
+        "object_type": "pdb_quote",
+        "object_id": "2718",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Judges8:7 barqanim H1303",
+        "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+        "checked_at": "2026-11-22 09:00:01"
+      },
+      {
+        "id": "1865",
+        "source_id": "135",
+        "object_type": "pdb_quote",
+        "object_id": "2718",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Moldenke1952 p206-207",
+        "claim_summary": "Palestine bramble one possible source of biblical briers.",
+        "checked_at": "2026-11-22 09:00:02"
+      },
+      {
+        "id": "1866",
+        "source_id": "2706",
+        "object_type": "pdb_quote",
+        "object_id": "2718",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Judges8:7 barqanim H1303",
+        "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+        "checked_at": "2026-11-22 09:00:11"
+      },
+      {
+        "id": "1867",
+        "source_id": "135",
+        "object_type": "pdb_quote",
+        "object_id": "2718",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Moldenke1952 p206-207",
+        "claim_summary": "Palestine bramble one possible source of biblical briers.",
+        "checked_at": "2026-11-22 09:00:13"
+      }
+    ],
+    "next_after_id": null,
+    "possible_duplicates": [
+      {
+        "source_id": "2706",
+        "object_type": "pdb_quote",
+        "object_id": "2718",
+        "row_count": "2",
+        "first_id": "1864",
+        "last_id": "1866"
+      },
+      {
+        "source_id": "135",
+        "object_type": "pdb_quote",
+        "object_id": "2718",
+        "row_count": "2",
+        "first_id": "1865",
+        "last_id": "1867"
+      }
+    ],
+    "duplicate_group_limit": 100,
+    "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+  },
+  "checks": {
+    "canonical_before_after_exact": 2,
+    "native_fingerprints_match": 4,
+    "duplicate_claims_in_after": 0,
+    "duplicate_locators_in_after": 0,
+    "live_rows": 4,
+    "expected_rows_after_admin": 2,
+    "applied": false
+  },
+  "constraints": {
+    "all_reserves_retained": true,
+    "capua_excluded": true,
+    "orphans_excluded": true,
+    "wordpress_relation_changes": 0,
+    "administrative_preview_created": 1,
+    "WPVibe": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "A8": "open",
+    "B": "not_started",
+    "L05_L06_P06": "not_started"
+  },
+  "limitations": [
+    "Backup metadata only, not physical files or restore test",
+    "Targeted snapshot; no global or transactional audit",
+    "No new independent collation; source #2706 lexical scope reserve retained",
+    "No post-application renderer or readback until actual admin approval"
+  ],
+  "next": "Administrative approval only after reviewing the verified plan; then read status and verify live canonical records and renderer, preserve all reserves."
+}
