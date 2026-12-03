@@ -2,7 +2,7 @@
   "phase": "B02-L03",
   "date": "2026-12-03",
   "authorization": "User Vai after L02 report; approve L02 candidate with reserves and start L03 isolated; no deployment.",
-  "status": "relational_component_passed_facet_and_text_composition_remaining",
+  "status": "relational_component_approved_L03b_candidate_tested_awaiting_overall_closure",
   "L02_closure": {
     "commit": "04af21e211028bf187b5377c9a0f00364b6aa481",
     "blob": "4f7289db6d182022a4d0617716540cee9ff4bef4",
@@ -184,5 +184,10 @@
     "B03_B08": "not started",
     "all_previous_reserves": true
   },
-  "next": "Review and approve relational component; complete L03b facets and text composition before L04. No live install or migration."
+  "next": "Review and approve relational component; complete L03b facets and text composition before L04. No live install or migration.",
+  "approval_L03_component": {
+    "approval": "User Procedi after proposal of L03b",
+    "scope": "Accept preceding relation candidate and complete facets and text composition in isolation; not deployment",
+    "remaining": "L03b journal and separate overall closure approval; L04 not started"
+  }
 }
