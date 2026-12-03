@@ -2,7 +2,7 @@
   "phase": "B01-L03b",
   "date": "2026-12-03",
   "authorization": "User proceeded after candidate 0.1.1 and package report; authorized controlled preflight and installation subject to prerequisites; no other phase or WPVibe.",
-  "status": "preflight_partial_manual_admin_gate_no_install",
+  "status": "manual_install_attempt_failed_verified_inner_zip_supplied",
   "package": {
     "version": "0.1.1",
     "source_blob": "230d2cc1cfeee8eab88f4d9207368e8117f6f915",
@@ -91,5 +91,24 @@
     "all_previous_reserves": "preserved",
     "B01_L04_L05": "not started",
     "B02_B08": "not started"
+  },
+  "installation_attempt_reported": {
+    "reported_by_user": "WordPress: non sono stati trovati plugin validi; installazione fallita",
+    "cause_hypothesis": "Outer GitHub artifact may have been uploaded instead of inner plugin ZIP; exact uploaded bytes unknown.",
+    "outer_sha256": "a7c8e285308b0fb1dd3624af6caa1acf7267537a73e588a9a67f18af8e9bab86",
+    "outer_entries": [
+      "SHA256SUMS.txt",
+      "pdb-diagnostics-0.1.1.zip"
+    ],
+    "inner_sha256": "a62c227792d5813a8d477af2330f9f10f60cf52dc1d77adda6ef5a292ee05824",
+    "inner_bytes": 10921,
+    "inner_crc_ok": true,
+    "plugin_header_verified": true,
+    "source_sha256": "2c51db273b16ef22788ed0941377639d408fe26d0f1c41869b4097037343f5b6",
+    "direct_inner_zip_delivered": true,
+    "source_modified": false,
+    "activation_not_confirmed": true,
+    "wordpress_writes_by_assistant": 0,
+    "next": "Retry manual installation of verified inner ZIP only; do not activate until prior prerequisites satisfied. If same error persists, inspect actual uploaded archive and installer error; do not bypass."
   }
 }
