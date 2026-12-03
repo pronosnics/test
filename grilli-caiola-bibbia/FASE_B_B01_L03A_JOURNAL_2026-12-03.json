@@ -2,7 +2,7 @@
   "phase": "B01-L03a",
   "date": "2026-12-03",
   "approval": "User explicitly approved L02 and authorized exclusively standalone read-only diagnostic module development and local tests, no installation or activation",
-  "status": "candidate_development_and_available_local_tests_complete_release_gate_open_pending_approval",
+  "status": "candidate_approved_residual_checks_partial_release_gate_blocked",
   "gate": {
     "backup_started_site": "2026-12-03T08:42:06+01:00",
     "age_seconds": 7727,
@@ -145,5 +145,70 @@
     "B01_L04_L05": "not started",
     "B02_B08": "not started"
   },
-  "next": "Separate approval for completion of release gates: DOM-enabled PHP compatible environment, fixture tests, review of WP API registration/permissions and security; only after approval and satisfactory checks prepare release package; production installation/activation separately authorized; no link correction before evidence."
+  "next": "Separate approval for completion of release gates: DOM-enabled PHP compatible environment, fixture tests, review of WP API registration/permissions and security; only after approval and satisfactory checks prepare release package; production installation/activation separately authorized; no link correction before evidence.",
+  "residual_collation_2026_12_03": {
+    "approval": "User approved candidate and 87 prior tests; authorized residual B01-L03a only, ZIP conditional on positive prerequisites; installation/activation requires separate approval.",
+    "candidate_unchanged": true,
+    "manifest_readback": {
+      "method": "main and each previously approved immutable commit; full content equality and expected Git blob",
+      "matched": 4,
+      "total": 4
+    },
+    "local_environment": {
+      "php": "8.4.24 CLI",
+      "libxml": true,
+      "dom": false,
+      "dom_shared_object_found": false,
+      "other_php_binary": false,
+      "wordpress_core_abilities_registry_file_found": false,
+      "apt_cache_no_xml_package": true,
+      "wordpress_org_dns_resolution_failed": true
+    },
+    "new_static_checks": {
+      "seven_definitions": true,
+      "permission_manage_options_and_multisite": true,
+      "all_seven_callback_guards": true,
+      "xml_nonet": true,
+      "reject_dtd_entity": true,
+      "no_explicit_entity_expansion_flags": true,
+      "no_explicit_persistent_write_calls_in_heuristic": true,
+      "no_direct_wpdb": true,
+      "http_safe_validation_tls_manual_redirects": true,
+      "http_timeout_body_bound": true,
+      "closed_input_schema": true,
+      "rest_disabled_in_candidate": true
+    },
+    "live_readonly": {
+      "atlas_health_success": true,
+      "atlas_plugin": "pdb-atlante 0.2.15",
+      "candidate_discovered_abilities": 0,
+      "native_atlas_health_meta_show_in_rest": true,
+      "candidate_meta_show_in_rest": false,
+      "registration_and_mcp_exposure_not_certified": true
+    },
+    "historical_tests": {
+      "passed": 87,
+      "failed": 0,
+      "skipped_groups": 2,
+      "rerun_in_this_session": false
+    },
+    "additional_review_points": [
+      "DOM HTML: UTF-8 input validity checked, but loadHTML does not explicitly force UTF-8; test non-ASCII title/link text/anchors with and without charset declaration.",
+      "Sitemap XML: local-name XPath and root name accepted without validating sitemap namespace; distinguish parser success from protocol compliance; add wrong namespace, missing loc, duplicate loc, malformed, UTF-16/NUL and entity fixtures.",
+      "Registration: real registry/category site, schemas, anonymous/non-admin/admin/multisite and adapter discovery/execution must be tested with actual WordPress; candidate show_in_rest=false differs from native atlas-health true; no automatic change.",
+      "HTTP: retain no IP pinning, resolver/filter/cache/GET limits, test actual DNS/TLS/redirect/status/timeout/size on isolated staging and distinguish proxy failure from origin status."
+    ],
+    "gate": "BLOCKED",
+    "zip_created": false,
+    "zip_sha256": null,
+    "plugin_source_changes": 0,
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "installations": 0,
+    "activations": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "other_phases_started": false,
+    "next": "Run exact approved tests on DOM-enabled PHP matching host, complete adversarial fixtures and real WordPress/adapter/HTTP integration in isolated authorized environment; record defects and propose scoped candidate fixes if needed; build ZIP only after all required gates pass. Do not install on live site."
+  }
 }
