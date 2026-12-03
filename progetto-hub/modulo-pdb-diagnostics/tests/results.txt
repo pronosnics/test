@@ -75,9 +75,16 @@ PASS loop blocked
 PASS hop limit
 PASS transport separate from origin
 PASS truncated body excluded
+PASS default window
+PASS bounded window
+PASS oversize window rejected
+PASS negative offset rejected
+PASS noninteger window rejected
+PASS UTF8 clip safe
+PASS body hash and no spurious location
 SKIP DOM HTML canonical/robots/soft404
 SKIP DOM XML DTD and sitemap
 PASS DOM unavailable fails closed
 PASS no explicit persistent writes
 PASS registration hook only
-RESULT 80 checks, 0 failed, 2 skipped
+RESULT 87 checks, 0 failed, 2 skipped
