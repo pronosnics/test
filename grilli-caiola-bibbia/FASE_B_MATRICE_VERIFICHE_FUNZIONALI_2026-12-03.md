@@ -108,3 +108,14 @@ Installazione manuale riuscita riferita dall'utente; attivazione effettiva confe
 | http-audit | BLOCCATO trasporto proxy_connect/http_request_failed, nessuno status HTTP origin, verified=false, HTML non analizzato |
 | sitemap-audit | BLOCCATO stesso trasporto, XML non analizzato, nessuna conclusione sulla sitemap origin |
 Postflight: health/schema identici G02; 3756 pubblicati, fonte #775 466, nessun piano pendente; non censimento integrale. Restano aperti disponibilità fisica backup/restore, prova permessi con utenti anonimi/non admin live, anomalia proxy. Nessun bypass o correzione automatica, zero scritture WordPress da assistente; nessuna modifica tema/core, WPVibe, immagini. Journal 46c7dee37770e54906d9e205a31c005f18ee2051 (blob edfb4bfa63ee8d871b90f9271bfa799b0019b329) riletto integralmente. L03b aperta; non dichiarare collaudo completo. Modulo attivo constatato; decisione amministrativa su mantenimento/rollback da esplicitare. L04/L05 e B02–B08 non avviati.
+
+
+## B01-L03b — approfondimento proxy (03/12/2026)
+| Controllo | Esito |
+|---|---|
+| Core 0.2.15, atlas-public-audit HTTP #129 | cURL 56: CONNECT tunnel failed, response 403, public_http_verified=false; riproduce il blocco indipendentemente da Diagnostics |
+| Core 0.2.15, renderer locale #129 | main locale 62242 byte, DOM positivo, 1 H1, 4 immagini, 0 alt mancanti, 143 link (94 interni); non verifica HTTP/head/browser |
+| Riesame sorgente Diagnostics | blob 230d2cc1cfeee8eab88f4d9207368e8117f6f915; classificazione corretta, gate DNS/URL prima del trasporto, TLS e redirect invariati |
+| Confronto esterno | CI 47086953041 precedente HTTP 200 homepage e sitemap; nuovo fetch web non accessibile, nessuno status deducibile |
+| Ipotesi provider | whitelist server-to-server documentata https://help.altervista.org/it/Connessioni_server-to-server; staff Altervista 20/09/2025 suggerisce sblocco per errore analogo https://forum.it.altervista.org/wordpress/295213-blocco-chiamate-api-custom-plugin-curl-error-56-connect-tunnel-failed-403-a.html; configurazione account non verificata |
+Gate amministrativo: controllare impostazione server-to-server nel pannello; se necessario usare procedura ufficiale autorizzata, altrimenti assistenza provider. Nessuna modifica proxy/TLS, nessun bypass, nessuna nuova scrittura WP/tema/core. Retest limitato dopo conferma. Journal 7db1bce0f335fba41a7af08ca8004e8c6ed0d87f blob 2a2db47dcbc9aeebfcea9c57df0186371709e823 riletto integralmente. L03b aperta, riserve mantenute; L04/L05 e B02–B08 non avviati.
