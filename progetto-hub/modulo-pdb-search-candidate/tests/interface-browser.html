@@ -1,0 +1,28 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><title>B02-L04 viewport tests</title><body data-result="PENDING"><pre id="report"></pre><script>
+(async function(){
+const report=document.getElementById('report');let n=0;
+function check(v,label){if(!v)throw Error(label);n++;report.textContent+='PASS '+label+'\n';}
+try{
+for(const width of [320,360,390,768,1280]){
+  const frame=document.createElement('iframe');frame.style.width=width+'px';frame.style.height='900px';frame.style.border='0';
+  await new Promise((ok,fail)=>{frame.onload=ok;frame.onerror=fail;frame.src='interface-browser.php';document.body.append(frame);});
+  const d=frame.contentDocument,w=frame.contentWindow,form=d.querySelector('form');
+  check(d.documentElement.clientWidth===width,'viewport '+width);
+  check(d.documentElement.scrollWidth<=width,'no overflow '+width);
+  check(w.getComputedStyle(d.querySelector('.pdb-b02-cards')).gridTemplateColumns.split(' ').length===(width>=1024?3:width>=640?2:1),'columns '+width);
+  const get=k=>form.elements.namedItem('pdb_search['+k+']');
+  check(!get('family_id').disabled&&get('book').disabled,'direct plant filters '+width);
+  check(w.getComputedStyle(get('book').closest('label')).display==='none','inactive hidden '+width);
+  check(get('family_id').value==='2','family state '+width);
+  get('mode').value='plants_by_passage';get('mode').dispatchEvent(new w.Event('change'));
+  check(get('type').disabled&&get('type').value==='pdb_plant','related target '+width);
+  check(!get('book').disabled&&!get('status').disabled&&!get('family_id').disabled&&get('historical_use').disabled,'related facets '+width);
+  check(!new w.FormData(form).has('pdb_search[historical_use]'),'inactive omitted '+width);
+  check(d.querySelector('button').getBoundingClientRect().height>=44,'touch size '+width);
+  check(d.querySelector('details').open,'active filter disclosure '+width);
+  frame.remove();
+}
+document.body.dataset.result='PASS';report.textContent+=n+' browser assertions passed';
+}catch(e){document.body.dataset.result='FAIL';report.textContent+=String(e);}
+})();
+</script></body></html>
