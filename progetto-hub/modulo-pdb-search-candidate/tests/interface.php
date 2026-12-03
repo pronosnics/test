@@ -54,4 +54,9 @@ check(strpos($c::render('/atlante/',$state,$result,$bad),'SECRET')===false,'pass
 check(strpos($c::render('/atlante/',$state,['error'=>'x'],$public),'role="alert"')!==false,'provider failure');
 check(strpos($c::render('/atlante/',$state,['total'=>0,'page'=>1,'pages'=>0,'items'=>[]],$public),'Nessuna corrispondenza')!==false,'empty results');
 check($c::render('//evil.test',$state,$result,$public)==='','unsafe form action');
+$dup=static function($id,$type){return ['type'=>$type,'status'=>'publish','password'=>'','title'=>'Ficus carica L. — Fico','path'=>'/piante/ficus/','details'=>[['label'=>'Nome scientifico','value'=>'Ficus carica','italic'=>true]]];};
+$h=$c::render('/atlante/',$state,$result,$dup);
+check(strpos($h,'Ficus carica L. — Fico')!==false&&strpos($h,'Nome scientifico')===false,'duplicate scientific detail omitted, title retained');
+$distinct=static function($id,$type){return ['type'=>$type,'status'=>'publish','password'=>'','title'=>'Ficus caricana fixture','path'=>'/piante/ficus/','details'=>[['label'=>'Nome scientifico','value'=>'Ficus carica','italic'=>true]]];};
+check(strpos($c::render('/atlante/',$state,$result,$distinct),'<i>Ficus carica</i>')!==false,'nonidentical taxon detail retained');
 echo "$n interface checks passed\n";
