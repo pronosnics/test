@@ -15,6 +15,9 @@ final class PDB_B02_Search {
     }
     static function fold($s) {
         $s=self::clean($s);
+        if (preg_match('/\A[\x20-\x7e]*\z/D', $s)) {
+            return trim(preg_replace('/[^a-zA-Z0-9]+/', ' ', $s));
+        }
         // Same deterministic supported Greek folding with or without intl; no script transliteration.
         $groups=['Α'=>'ΆἈἉἊἋἌἍἎἏᾈᾉᾊᾋᾌᾍᾎᾏᾸᾹᾺΆᾼ','Ε'=>'ΈἘἙἚἛἜἝῈΈ','Η'=>'ΉἨἩἪἫἬἭἮἯᾘᾙᾚᾛᾜᾝᾞᾟῊΉῌ','Ι'=>'ΊΪἸἹἺἻἼἽἾἿῘῙῚΊ','Ο'=>'ΌὈὉὊὋὌὍῸΌ','Υ'=>'ΎΫὙὛὝὟῨῩῪΎ','Ω'=>'ΏὨὩὪὫὬὭὮὯᾨᾩᾪᾫᾬᾭᾮᾯῺΏῼ','ι'=>'ΐίϊἰἱἲἳἴἵἶἷὶίῐῑῒΐῖῗ','α'=>'άἀἁἂἃἄἅἆἇὰάᾀᾁᾂᾃᾄᾅᾆᾇᾰᾱᾲᾳᾴᾶᾷ','ε'=>'έἐἑἒἓἔἕὲέ','η'=>'ήἠἡἢἣἤἥἦἧὴήᾐᾑᾒᾓᾔᾕᾖᾗῂῃῄῆῇ','υ'=>'ΰϋύὐὑὒὓὔὕὖὗὺύῠῡῢΰῦῧ','ο'=>'όὀὁὂὃὄὅὸό','ω'=>'ώὠὡὢὣὤὥὦὧὼώᾠᾡᾢᾣᾤᾥᾦᾧῲῳῴῶῷ','ρ'=>'ῤῥ','Ρ'=>'Ῥ'];
         foreach($groups as $base=>$chars)$s=preg_replace('/['.$chars.']/u',$base,$s);
@@ -38,7 +41,20 @@ final class PDB_B02_Search {
     }
     static function book($name){
         $groups=['GEN'=>['Genesi'],'EXO'=>['Esodo'],'LEV'=>['Levitico'],'NUM'=>['Numeri'],'DEU'=>['Deuteronomio'],'JOS'=>['Giosuè'],'JDG'=>['Giudici'],'RUT'=>['Rut'],'1SA'=>['1 Samuele'],'2SA'=>['2 Samuele'],'1KI'=>['1 Re'],'2KI'=>['2 Re'],'1CH'=>['1 Cronache'],'2CH'=>['2 Cronache'],'EZR'=>['Esdra'],'NEH'=>['Neemia'],'EST'=>['Ester'],'JOB'=>['Giobbe'],'PSA'=>['Salmi','Salmo'],'PRO'=>['Proverbi'],'ECC'=>['Ecclesiaste'],'SNG'=>['Cantico dei Cantici','Cantico'],'ISA'=>['Isaia'],'JER'=>['Geremia'],'LAM'=>['Lamentazioni'],'EZK'=>['Ezechiele','EZE'],'DAN'=>['Daniele'],'HOS'=>['Osea'],'JOL'=>['Gioele'],'AMO'=>['Amos'],'OBA'=>['Abdia'],'JON'=>['Giona'],'MIC'=>['Michea'],'NAM'=>['Naum'],'HAB'=>['Abacuc'],'ZEP'=>['Sofonia'],'HAG'=>['Aggeo'],'ZEC'=>['Zaccaria'],'MAL'=>['Malachia'],'TOB'=>['Tobia'],'JDT'=>['Giuditta'],'WIS'=>['Sapienza'],'SIR'=>['Siracide'],'BAR'=>['Baruc'],'1MA'=>['1 Maccabei'],'2MA'=>['2 Maccabei'],'MAT'=>['Matteo'],'MRK'=>['Marco'],'LUK'=>['Luca'],'JHN'=>['Giovanni'],'ACT'=>['Atti'],'ROM'=>['Romani'],'1CO'=>['1 Corinzi'],'1TI'=>['1 Timoteo'],'HEB'=>['Ebrei'],'JAS'=>['Giacomo'],'2JN'=>['2 Giovanni'],'3JN'=>['3 Giovanni'],'REV'=>['Apocalisse']];
-        foreach($groups as $code=>$aliases)foreach(array_merge([$code],$aliases) as $alias)if(self::eq(self::fold($name),self::fold($alias)))return $code;
+        static $aliases_by_name = [];
+        if (!$aliases_by_name) {
+            foreach ($groups as $code => $aliases) {
+                foreach (array_merge([$code], $aliases) as $alias) {
+                    $aliases_by_name[strtolower(self::fold($alias))] = $code;
+                }
+            }
+        }
+        $normalized = strtolower(self::fold($name));
+        if (isset($aliases_by_name[$normalized])) return $aliases_by_name[$normalized];
+        // Non-ASCII case variants still use the original Unicode comparison.
+        foreach ($aliases_by_name as $alias => $code) {
+            if (self::eq($normalized, $alias)) return $code;
+        }
         // Ambiguous Esdras traditions deliberately not mapped.
         return null;
     }

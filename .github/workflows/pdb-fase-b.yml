@@ -16,6 +16,11 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 5ee7d541e172854dd0520b6e7b179da33a5b8df2
+          path: reference
+          persist-credentials: false
       - name: Disposable WordPress and MariaDB on internal network
         run: |
           set -eu
@@ -31,6 +36,9 @@ jobs:
           done
           docker exec pdb-b02-wp test -f /var/www/html/wp-config.php
           docker exec pdb-b02-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdbb02.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; wp_install("PDB B02 isolated","pdb-ci-admin","admin@example.invalid",false,"",bin2hex(random_bytes(24)));'
+          for variant in reference candidate; do
+            docker exec -e WORDPRESS_TABLE_PREFIX=bench_ -e PDB_VARIANT="$variant" pdb-b02-wp php /repo/progetto-hub/fase-b/benchmark.php
+          done
           docker exec pdb-b02-wp php -l /candidate/presentation.php
           docker exec pdb-b02-wp php -l /candidate/interface.php
           docker exec pdb-b02-wp php /candidate/tests/interface.php
@@ -38,6 +46,6 @@ jobs:
           docker exec pdb-b02-wp php /candidate/tests/interface-wordpress.php
           cp -a "$GITHUB_WORKSPACE/progetto-hub/fase-b/tema-originale/pdb-erbario-biblico-1-1-2" /tmp/pdb-verified-theme
           docker cp /tmp/pdb-verified-theme pdb-b02-wp:/var/www/html/wp-content/themes/pdb-erbario-biblico-1-1-2
-          for unit in test relations faceted; do docker exec pdb-b02-wp php "/candidate/tests/$unit.php"; done
+          for unit in test relations faceted; do docker exec pdb-b02-wp php "/candidate/tests/$unit.php" /repo/grilli-caiola-bibbia; done
           node --check interface.js
           find . -maxdepth 1 -name '*.php' -exec php -l {} \;
