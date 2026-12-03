@@ -1,0 +1,77 @@
+name: PDB Diagnostics 0.1.2 install upgrade rollback
+on:
+  push:
+    branches: [pdbdiag-seo-inventory-012]
+    paths: ['.github/workflows/pdbdiag-lifecycle-012.yml']
+permissions:
+  contents: read
+jobs:
+  lifecycle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Build exact old and new plugin archives
+        run: |
+          set -eu
+          git show cf60ff636146b9c2b9e8b0b48fe8f139cc25cb6d:progetto-hub/modulo-pdb-diagnostics/pdb-diagnostics.php > /tmp/old.php
+          test "$(git hash-object /tmp/old.php)" = 230d2cc1cfeee8eab88f4d9207368e8117f6f915
+          test "$(git hash-object progetto-hub/modulo-pdb-diagnostics/pdb-diagnostics.php)" = 959feddde3af2c91d75a5ba79c3432f71234e8e7
+          python3 - <<'PY'
+          import hashlib,pathlib,zipfile
+          for name,src in [('old','/tmp/old.php'),('new','progetto-hub/modulo-pdb-diagnostics/pdb-diagnostics.php')]:
+              with zipfile.ZipFile('/tmp/'+name+'.zip','w',compression=zipfile.ZIP_DEFLATED) as z:
+                  i=zipfile.ZipInfo('pdb-diagnostics/pdb-diagnostics.php',(2026,12,3,0,0,0));i.create_system=3;i.external_attr=0o100644<<16
+                  z.writestr(i,pathlib.Path(src).read_bytes(),compress_type=zipfile.ZIP_DEFLATED)
+              print(name,hashlib.sha256(pathlib.Path('/tmp/'+name+'.zip').read_bytes()).hexdigest())
+          assert hashlib.sha256(pathlib.Path('/tmp/new.zip').read_bytes()).hexdigest()=='34930c834ce8c7497d27cbb3a707f9bd94a87ad9bdb510db36743ba1a8c5e250'
+          PY
+      - name: WordPress plugin upgrader lifecycle
+        run: |
+          set -eu
+          docker network create --internal pdbdiag-ci
+          trap 'docker rm -f -v pdbdiag-wp pdbdiag-db >/dev/null 2>&1 || true; docker network rm pdbdiag-ci >/dev/null 2>&1 || true' EXIT
+          secret="$(openssl rand -hex 24)"
+          docker run -d --name pdbdiag-db --network pdbdiag-ci -e MARIADB_DATABASE=pdbdiag -e MARIADB_USER=pdbdiag -e MARIADB_PASSWORD="$secret" -e MARIADB_ROOT_PASSWORD="$secret" mariadb:10.11
+          docker run -d --name pdbdiag-wp --network pdbdiag-ci -e WORDPRESS_DB_HOST=pdbdiag-db -e WORDPRESS_DB_USER=pdbdiag -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbdiag -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL', true); define('DISABLE_WP_CRON', true); define('WP_AUTO_UPDATE_CORE', false); define('FS_METHOD','direct');" wordpress:php8.3-apache
+          for i in $(seq 1 60); do
+            if docker exec pdbdiag-db mariadb-admin ping --silent >/dev/null 2>&1 && docker exec pdbdiag-wp test -f /var/www/html/wp-config.php; then break; fi
+            sleep 2
+          done
+          docker exec pdbdiag-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdbdiag.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; wp_install("PDB isolated","pdb-ci-admin","admin@example.invalid",false,"",bin2hex(random_bytes(24)));'
+          docker cp /tmp/old.zip pdbdiag-wp:/tmp/old.zip
+          docker cp /tmp/new.zip pdbdiag-wp:/tmp/new.zip
+          cat >/tmp/lifecycle.php <<'PHP'
+          <?php
+          require '/var/www/html/wp-load.php';
+          require_once ABSPATH.'wp-admin/includes/plugin.php';
+          require_once ABSPATH.'wp-admin/includes/file.php';
+          require_once ABSPATH.'wp-admin/includes/misc.php';
+          require_once ABSPATH.'wp-admin/includes/class-wp-upgrader.php';
+          wp_set_current_user(get_user_by('login','pdb-ci-admin')->ID);
+          $p='pdb-diagnostics/pdb-diagnostics.php';
+          $op=$argv[1];
+          function gate($name,$ok){echo ($ok?'PASS ':'FAIL ').$name.PHP_EOL;if(!$ok)exit(1);}
+          if(in_array($op,['install-old','upgrade','rollback'],true)){
+              $old=$op!=='upgrade';$u=new Plugin_Upgrader(new Automatic_Upgrader_Skin());
+              $r=$u->install('/tmp/'.($old?'old':'new').'.zip',['overwrite_package'=>$op!=='install-old']);
+              gate($op.' via Plugin_Upgrader',$r===true);
+              $r=activate_plugin($p);gate($op.' activation',!is_wp_error($r)&&is_plugin_active($p));
+              $d=get_plugin_data(WP_PLUGIN_DIR.'/'.$p,false,false);gate($op.' header version',$d['Version']===($old?'0.1.1':'0.1.2'));
+          }elseif($op==='deactivate'){deactivate_plugins($p);gate('deactivate',!is_plugin_active($p));}
+          elseif($op==='check-disabled'){gate('fresh process disabled',!class_exists('PDB_Diagnostics')&&!wp_get_ability('pdbdiag/seo-inventory'));}
+          else{
+              $new=$op==='check-new';gate('fresh process runtime version',class_exists('PDB_Diagnostics')&&PDB_Diagnostics::VERSION===($new?'0.1.2':'0.1.1'));
+              gate('health registration',!!wp_get_ability('pdbdiag/health'));
+              gate('SEO inventory registration matches version',(bool)wp_get_ability('pdbdiag/seo-inventory')===$new);
+              if($new){$r=wp_get_ability('pdbdiag/seo-inventory')->execute(['kind'=>'pdb_source']);gate('new ability executes',is_array($r)&&$r['complete']&&$r['rows']===[]);}
+          }
+          PHP
+          docker cp /tmp/lifecycle.php pdbdiag-wp:/tmp/lifecycle.php
+          for step in install-old check-old upgrade check-new deactivate check-disabled rollback check-old; do
+            docker exec pdbdiag-wp php /tmp/lifecycle.php "$step"
+          done
+          echo LIFECYCLE SUCCESS
