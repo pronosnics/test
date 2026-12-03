@@ -1,0 +1,87 @@
+[
+  {
+    "op": {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 6393,
+      "source_id": 1554,
+      "page_start": "54",
+      "page_end": "55",
+      "locator": "Zohary 1982, pp.54–55; cf. identifications #618/#619/#631/#632",
+      "claim_summary": "Distinzione di kérem (vigneto) da géfen (vite) e ʿēnāb (uva), contesto colturale, non cultivar.",
+      "expected_modified_gmt": "2026-11-25 17:13:48",
+      "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+    },
+    "backup": {
+      "status": "recent_success_database_reported",
+      "updraft_runtime_detected": true,
+      "backup_started_utc": "2026-12-02T08:56:19+00:00",
+      "backup_started_site": "2026-12-02T09:56:19+01:00",
+      "age_seconds": 80697,
+      "max_age_hours": 24,
+      "last_success_flag": true,
+      "history_record_present": true,
+      "job_identity_matches": true,
+      "manifest_consistent": true,
+      "history_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "last_component_counts": {
+        "db": 1,
+        "plugins": 1,
+        "themes": 1,
+        "uploads": 1,
+        "others": 1,
+        "wpcore": 0
+      },
+      "all_standard_components_reported": true,
+      "recorded_messages_count": 0,
+      "physical_files_verified": false,
+      "restore_tested": false,
+      "limitations": "Solo metadati UpdraftPlus; il timestamp indica inizio job, non fine. Nessun percorso, nonce o log restituito; nessuna verifica fisica o ripristino."
+    },
+    "before_blob": "82298515bcf69f4ba7db1e2bb2a4e46db3c947a7",
+    "payload": {
+      "kind": "source_citations",
+      "object_type": "pdb_term",
+      "object_id": 6393,
+      "source_id": 1554,
+      "page_start": "54",
+      "page_end": "55",
+      "locator": "Zohary 1982, pp.54–55; cf. identifications #618/#619/#631/#632",
+      "claim_summary": "Distinzione di kérem (vigneto) da géfen (vite) e ʿēnāb (uva), contesto colturale, non cultivar."
+    },
+    "write": {
+      "saved": true,
+      "kind": "source_citations",
+      "id": 7539
+    },
+    "after": {
+      "kind": "source_citations",
+      "total": 1,
+      "items": [
+        {
+          "id": "7539",
+          "source_id": "1554",
+          "object_type": "pdb_term",
+          "object_id": "6393",
+          "page_start": "54",
+          "page_end": "55",
+          "locator": "Zohary 1982, pp.54–55; cf. identifications #618/#619/#631/#632",
+          "claim_summary": "Distinzione di kérem (vigneto) da géfen (vite) e ʿēnāb (uva), contesto colturale, non cultivar.",
+          "checked_at": "2026-12-03 08:21:24"
+        }
+      ],
+      "next_after_id": null,
+      "possible_duplicates": [],
+      "duplicate_group_limit": 100,
+      "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+    },
+    "exact": true
+  }
+]
