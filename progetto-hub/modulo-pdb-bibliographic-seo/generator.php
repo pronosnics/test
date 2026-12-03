@@ -50,6 +50,7 @@ final class PDB_Bibliographic_SEO {
         if($manualTitle)$out['reason'][]='manual_title_preserved';
         elseif(self::generic($oldTitle)&&self::useful($title)&&!self::generic($title)&&!preg_match('/(?:…|\.\.\.)$/u',$title)&&self::key($title)!==self::key($oldTitle)){
             $out['title']=$title;$out['title_changed']=true;$out['reason'][]='editorial_title_fallback';
+            if(self::length($title)>70)$out['reason'][]='title_length_review';
         }
         if($manualDesc)$out['reason'][]='manual_description_preserved';
         // Never replace a nonempty rendered description automatically: ellipsis may
