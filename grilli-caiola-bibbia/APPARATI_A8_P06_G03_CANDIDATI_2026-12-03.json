@@ -1,0 +1,759 @@
+{
+  "phase": "A8-P06-G03",
+  "scope": "24 P05 candidates matched against G02 approved inventory/readbacks and L06 documentary evidence",
+  "input": [
+    {
+      "file": "APPARATI_A8_P05_PIANO_APPLICAZIONE_2026-12-03.json",
+      "blob": "5d3203e88de51fc319a4e7ae0781026bc5686522"
+    },
+    {
+      "file": "APPARATI_A8_P05_L06_JOURNAL_2026-12-03.json",
+      "blob": "509c9ff3c02556dfc337f4f6718944ce6d8c39fa"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_JOURNAL_2026-12-03.json",
+      "blob": "2bdfaab841acc7c41fb45dedc1f3ff95ef7ad90e"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_RILETTURA_ETICHETTE_2026-12-03.json",
+      "blob": "6ce5cc54be4328e0e7220e8a22ac24594093e8a4"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_RILETTURA_LINK_B01_2026-12-03.json",
+      "blob": "f3d874e99a593b3ffff1890fa409a3c91b609701"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_RILETTURA_LINK_B02_2026-12-03.json",
+      "blob": "824dbc184f03afd5a00422b7ed989e809a460de5"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_RILETTURA_LINK_B03_2026-12-03.json",
+      "blob": "902f485e1653f7e4e1e2cceaf7a2099821926697"
+    },
+    {
+      "file": "APPARATI_A8_P06_G02_INV_pdb_quote_2026-12-03.json",
+      "blob": "87b7d1e9569b51df2705aedf040235d356ea002a"
+    }
+  ],
+  "valid": true,
+  "counts": {
+    "applied": 20,
+    "suspended": 3,
+    "excluded": 1
+  },
+  "rows": [
+    {
+      "kind": "label",
+      "id": 382,
+      "plan": {
+        "id": 382,
+        "version": "2026-11-27 03:00:44",
+        "field": "pdb_reference_label",
+        "before": "Isaia 9:10",
+        "after": "Isaia 9:10 (Diodati; 9:9 nella numerazione ebraica)",
+        "evidence": [
+          164,
+          6021
+        ]
+      },
+      "observed": "Isaia 9:10 (Diodati; 9:9 nella numerazione ebraica)",
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full record and exported metadata"
+    },
+    {
+      "kind": "label",
+      "id": 271,
+      "plan": {
+        "id": 271,
+        "version": "2026-12-02 10:53:12",
+        "field": "pdb_reference_label",
+        "before": "1 Re 4:33",
+        "after": "1 Re 4:33 (Diodati; 5:13 CEI 2008)",
+        "evidence": [
+          5776,
+          7335,
+          7336
+        ]
+      },
+      "observed": "1 Re 4:33 (Diodati; 5:13 CEI 2008)",
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full record and exported metadata"
+    },
+    {
+      "kind": "label",
+      "id": 274,
+      "plan": {
+        "id": 274,
+        "version": "2026-11-27 03:00:31",
+        "field": "pdb_reference_label",
+        "before": "Salmi 92:12",
+        "after": "Salmi 92:12 (Diodati; 92:13 CEI 2008)",
+        "evidence": [
+          5778
+        ]
+      },
+      "observed": "Salmi 92:12 (Diodati; 92:13 CEI 2008)",
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full record and exported metadata"
+    },
+    {
+      "kind": "label",
+      "id": 195,
+      "plan": {
+        "id": 195,
+        "version": "2026-11-25 17:46:54",
+        "field": "pdb_reference_label",
+        "before": "Numeri 13:24–25 (Diodati storica)",
+        "after": "Numeri 13:24–25 (Diodati storica; il versetto del grappolo è 13:23 CEI 2008)",
+        "evidence": [
+          32,
+          50
+        ],
+        "note": "P03 already verified exact CEI equivalence; full range not newly certified"
+      },
+      "observed": "Numeri 13:24–25 (Diodati storica; il versetto del grappolo è 13:23 CEI 2008)",
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full record and exported metadata"
+    },
+    {
+      "kind": "link",
+      "id": "7539",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 6393,
+        "source_id": 1554,
+        "page_start": "54",
+        "page_end": "55",
+        "locator": "Zohary 1982, pp.54–55; cf. identifications #618/#619/#631/#632",
+        "claim_summary": "Distinzione di kérem (vigneto) da géfen (vite) e ʿēnāb (uva), contesto colturale, non cultivar.",
+        "expected_modified_gmt": "2026-11-25 17:13:48",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7539",
+        "source_id": "1554",
+        "object_type": "pdb_term",
+        "object_id": "6393",
+        "page_start": "54",
+        "page_end": "55",
+        "locator": "Zohary 1982, pp.54–55; cf. identifications #618/#619/#631/#632",
+        "claim_summary": "Distinzione di kérem (vigneto) da géfen (vite) e ʿēnāb (uva), contesto colturale, non cultivar.",
+        "checked_at": "2026-12-03 08:21:24"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7540",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 6397,
+        "source_id": 135,
+        "page_start": "",
+        "page_end": "",
+        "locator": "Voce Vitis vinifera; 1 Mac 6:34; confronto già documentato in identificazione #620",
+        "claim_summary": "Supporto storico-botanico contestuale alla vite e al prodotto d'uva; non attestazione lessicografica indipendente della forma greca.",
+        "expected_modified_gmt": "2026-11-25 17:14:02",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7540",
+        "source_id": "135",
+        "object_type": "pdb_term",
+        "object_id": "6397",
+        "page_start": "",
+        "page_end": "",
+        "locator": "Voce Vitis vinifera; 1 Mac 6:34; confronto già documentato in identificazione #620",
+        "claim_summary": "Supporto storico-botanico contestuale alla vite e al prodotto d'uva; non attestazione lessicografica indipendente della forma greca.",
+        "checked_at": "2026-12-03 08:21:59"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7541",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 7202,
+        "source_id": 5113,
+        "page_start": "88",
+        "page_end": "88",
+        "locator": "Zohary 1982, Mint; Mt23:23 e Lc11:42; #516/#660",
+        "claim_summary": "Menta evangelica, M. longifolia candidata non esclusiva; nessuna determinazione specifica dal fitonimo.",
+        "expected_modified_gmt": "2026-11-26 13:40:14",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7541",
+        "source_id": "5113",
+        "object_type": "pdb_term",
+        "object_id": "7202",
+        "page_start": "88",
+        "page_end": "88",
+        "locator": "Zohary 1982, Mint; Mt23:23 e Lc11:42; #516/#660",
+        "claim_summary": "Menta evangelica, M. longifolia candidata non esclusiva; nessuna determinazione specifica dal fitonimo.",
+        "checked_at": "2026-12-03 08:22:10"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7542",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 7227,
+        "source_id": 5093,
+        "page_start": "205",
+        "page_end": "205",
+        "locator": "Zohary 1982, Spikenard; Ct1:12,4:13–14; #522/#661/#664",
+        "claim_summary": "Nardo quale prodotto aromatico; N. jatamansi proposta storica, non diagnosi della materia prima.",
+        "expected_modified_gmt": "2026-11-26 13:50:50",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7542",
+        "source_id": "5093",
+        "object_type": "pdb_term",
+        "object_id": "7227",
+        "page_start": "205",
+        "page_end": "205",
+        "locator": "Zohary 1982, Spikenard; Ct1:12,4:13–14; #522/#661/#664",
+        "claim_summary": "Nardo quale prodotto aromatico; N. jatamansi proposta storica, non diagnosi della materia prima.",
+        "checked_at": "2026-12-03 08:22:44"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7543",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 7229,
+        "source_id": 5093,
+        "page_start": "205",
+        "page_end": "205",
+        "locator": "Zohary 1982, Spikenard; Mc14:3/Gv12:3; #662/#663",
+        "claim_summary": "Nardo come unguento prezioso, identificazione botanica storica non univoca; non prova lessicale della purezza.",
+        "expected_modified_gmt": "2026-11-26 13:50:54",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7543",
+        "source_id": "5093",
+        "object_type": "pdb_term",
+        "object_id": "7229",
+        "page_start": "205",
+        "page_end": "205",
+        "locator": "Zohary 1982, Spikenard; Mc14:3/Gv12:3; #662/#663",
+        "claim_summary": "Nardo come unguento prezioso, identificazione botanica storica non univoca; non prova lessicale della purezza.",
+        "checked_at": "2026-12-03 08:22:54"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7544",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8138,
+        "source_id": 1554,
+        "page_start": "110",
+        "page_end": "110",
+        "locator": "Zohary 1982 p.110; Gs24:26; #6056/#687",
+        "claim_summary": "L'albero di Gs24:26 discusso fra i terebinti; H427 distinto da H424, specie controversa.",
+        "expected_modified_gmt": "2026-11-27 11:55:55",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7544",
+        "source_id": "1554",
+        "object_type": "pdb_term",
+        "object_id": "8138",
+        "page_start": "110",
+        "page_end": "110",
+        "locator": "Zohary 1982 p.110; Gs24:26; #6056/#687",
+        "claim_summary": "L'albero di Gs24:26 discusso fra i terebinti; H427 distinto da H424, specie controversa.",
+        "checked_at": "2026-12-03 08:23:26"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7545",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8712,
+        "source_id": 775,
+        "page_start": "162",
+        "page_end": "162",
+        "locator": "Cap.10, p.162 (PDF164); #6376",
+        "claim_summary": "Lc16:19 tessuto pregiato, confronto βύσσον e bysso già documentato nell'Atlante; non nuova collazione del greco.",
+        "expected_modified_gmt": "2026-11-28 06:37:24",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7545",
+        "source_id": "775",
+        "object_type": "pdb_term",
+        "object_id": "8712",
+        "page_start": "162",
+        "page_end": "162",
+        "locator": "Cap.10, p.162 (PDF164); #6376",
+        "claim_summary": "Lc16:19 tessuto pregiato, confronto βύσσον e bysso già documentato nell'Atlante; non nuova collazione del greco.",
+        "checked_at": "2026-12-03 08:23:37"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7546",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8714,
+        "source_id": 775,
+        "page_start": "156",
+        "page_end": "156",
+        "locator": "Cap.10, p.156 (PDF158); #6377",
+        "claim_summary": "Telo della sepoltura e confronto delle forme σινδόνα/σινδόνι documentato nella relazione esistente; nessuna attribuzione di un reperto.",
+        "expected_modified_gmt": "2026-11-28 06:37:26",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7546",
+        "source_id": "775",
+        "object_type": "pdb_term",
+        "object_id": "8714",
+        "page_start": "156",
+        "page_end": "156",
+        "locator": "Cap.10, p.156 (PDF158); #6377",
+        "claim_summary": "Telo della sepoltura e confronto delle forme σινδόνα/σινδόνι documentato nella relazione esistente; nessuna attribuzione di un reperto.",
+        "checked_at": "2026-12-03 08:24:17"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7547",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8718,
+        "source_id": 8565,
+        "page_start": "",
+        "page_end": "",
+        "locator": "BDB H362; Es15:27; Nm33:9–10",
+        "claim_summary": "Elim è toponimo; etimologia proposta non identifica Zygophyllum o altra specie.",
+        "expected_modified_gmt": "2026-11-28 06:37:30",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7547",
+        "source_id": "8565",
+        "object_type": "pdb_term",
+        "object_id": "8718",
+        "page_start": "",
+        "page_end": "",
+        "locator": "BDB H362; Es15:27; Nm33:9–10",
+        "claim_summary": "Elim è toponimo; etimologia proposta non identifica Zygophyllum o altra specie.",
+        "checked_at": "2026-12-03 08:24:27"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7548",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8720,
+        "source_id": 775,
+        "page_start": "167",
+        "page_end": "167",
+        "locator": "Cap.10, p.167 (PDF169); #6380",
+        "claim_summary": "Azekà toponimo; somiglianza con nome arabo di Lycium non attestazione botanica.",
+        "expected_modified_gmt": "2026-11-28 06:37:32",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7548",
+        "source_id": "775",
+        "object_type": "pdb_term",
+        "object_id": "8720",
+        "page_start": "167",
+        "page_end": "167",
+        "locator": "Cap.10, p.167 (PDF169); #6380",
+        "claim_summary": "Azekà toponimo; somiglianza con nome arabo di Lycium non attestazione botanica.",
+        "checked_at": "2026-12-03 08:24:59"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7549",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8722,
+        "source_id": 1554,
+        "page_start": "157",
+        "page_end": "157",
+        "locator": "Zohary 1982, Bramble, p.157 (PDF158); #1872",
+        "claim_summary": "Spine figurative in Pr22:5, non prova del genere Rubus; sostegno contestuale non nuova verifica BDB.",
+        "expected_modified_gmt": "2026-11-28 06:37:35",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7549",
+        "source_id": "1554",
+        "object_type": "pdb_term",
+        "object_id": "8722",
+        "page_start": "157",
+        "page_end": "157",
+        "locator": "Zohary 1982, Bramble, p.157 (PDF158); #1872",
+        "claim_summary": "Spine figurative in Pr22:5, non prova del genere Rubus; sostegno contestuale non nuova verifica BDB.",
+        "checked_at": "2026-12-03 08:25:10"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7550",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8724,
+        "source_id": 5150,
+        "page_start": "129",
+        "page_end": "133",
+        "locator": "Moldenke 1952, voce129, pp.129–133; Gs2:6; #696",
+        "claim_summary": "Lino in steli, distinto dai manufatti; supporto storico-botanico, non certificazione autonoma H6593.",
+        "expected_modified_gmt": "2026-11-28 06:37:37",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7550",
+        "source_id": "5150",
+        "object_type": "pdb_term",
+        "object_id": "8724",
+        "page_start": "129",
+        "page_end": "133",
+        "locator": "Moldenke 1952, voce129, pp.129–133; Gs2:6; #696",
+        "claim_summary": "Lino in steli, distinto dai manufatti; supporto storico-botanico, non certificazione autonoma H6593.",
+        "checked_at": "2026-12-03 08:25:45"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7551",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_term",
+        "object_id": 8726,
+        "source_id": 5150,
+        "page_start": "129",
+        "page_end": "133",
+        "locator": "Moldenke 1952, voce129, pp.129–133; Es9:31–32; #515",
+        "claim_summary": "Lino come coltura colpita dalla grandine; non cultivar né prodotto tessile.",
+        "expected_modified_gmt": "2026-11-28 06:37:39",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7551",
+        "source_id": "5150",
+        "object_type": "pdb_term",
+        "object_id": "8726",
+        "page_start": "129",
+        "page_end": "133",
+        "locator": "Moldenke 1952, voce129, pp.129–133; Es9:31–32; #515",
+        "claim_summary": "Lino come coltura colpita dalla grandine; non cultivar né prodotto tessile.",
+        "checked_at": "2026-12-03 08:25:56"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "link",
+      "id": "7552",
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_quote",
+        "object_id": 8740,
+        "source_id": 5150,
+        "page_start": "129",
+        "page_end": "133",
+        "locator": "Moldenke 1952, voce129, pp.129–133; Gs2:6; #696",
+        "claim_summary": "Steli di lino raccolti sul tetto di Raab; distinguere steli e tessuti.",
+        "expected_modified_gmt": "2026-11-28 06:37:52",
+        "precondition": "current no direct source per live coverage; reconfirm targeted relation and source status/version, locator and evidential scope before P05"
+      },
+      "observed": {
+        "id": "7552",
+        "source_id": "5150",
+        "object_type": "pdb_quote",
+        "object_id": "8740",
+        "page_start": "129",
+        "page_end": "133",
+        "locator": "Moldenke 1952, voce129, pp.129–133; Gs2:6; #696",
+        "claim_summary": "Steli di lino raccolti sul tetto di Raab; distinguere steli e tessuti.",
+        "checked_at": "2026-12-03 08:26:29"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 full target and relation readback"
+    },
+    {
+      "kind": "repeat_retirement",
+      "id": 1866,
+      "plan": {
+        "kind": "source_citations",
+        "retain_id": 1864,
+        "retire_candidate_id": 1866,
+        "before": [
+          {
+            "id": "1864",
+            "source_id": "2706",
+            "object_type": "pdb_quote",
+            "object_id": "2718",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Judges8:7 barqanim H1303",
+            "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+            "checked_at": "2026-11-22 09:00:01"
+          },
+          {
+            "id": "1866",
+            "source_id": "2706",
+            "object_type": "pdb_quote",
+            "object_id": "2718",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Judges8:7 barqanim H1303",
+            "claim_summary": "Plant thorns or sharpened threshing instruments lexical ambiguity.",
+            "checked_at": "2026-11-22 09:00:11"
+          }
+        ],
+        "after": "one canonical relation #1864 unchanged in scientific fields, original timestamps archived; verify supported native merge gate before any operation"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 retired absence; L06 native journal and canonical rows exact"
+    },
+    {
+      "kind": "repeat_retirement",
+      "id": 1867,
+      "plan": {
+        "kind": "source_citations",
+        "retain_id": 1865,
+        "retire_candidate_id": 1867,
+        "before": [
+          {
+            "id": "1865",
+            "source_id": "135",
+            "object_type": "pdb_quote",
+            "object_id": "2718",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Moldenke1952 p206-207",
+            "claim_summary": "Palestine bramble one possible source of biblical briers.",
+            "checked_at": "2026-11-22 09:00:02"
+          },
+          {
+            "id": "1867",
+            "source_id": "135",
+            "object_type": "pdb_quote",
+            "object_id": "2718",
+            "page_start": "",
+            "page_end": "",
+            "locator": "Moldenke1952 p206-207",
+            "claim_summary": "Palestine bramble one possible source of biblical briers.",
+            "checked_at": "2026-11-22 09:00:13"
+          }
+        ],
+        "after": "one canonical relation #1865 unchanged in scientific fields, original timestamps archived; verify supported native merge gate before any operation"
+      },
+      "verified": true,
+      "outcome": "applied",
+      "evidence": "G02 retired absence; L06 native journal and canonical rows exact"
+    },
+    {
+      "kind": "orphan_retirement",
+      "id": 1056,
+      "plan": {
+        "orphan": 1056,
+        "canonical": 1052,
+        "additional": [
+          4105
+        ],
+        "action": "candidate retirement only; preserve canonical rows and archive original; do not reassign",
+        "difference": "Historical exclusion of tamarisks is a nuance, not validated as modern exclusion; canonical body preserves historical controversy and Lamonaca alternative.",
+        "before": {
+          "id": "1056",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1924",
+          "page_start": "121",
+          "page_end": "122",
+          "locator": "Moldenke 1952, voce 120 Juniperus oxycedrus, Geremia 17:6 e 48:6",
+          "claim_summary": "Ipotesi di ar-ar e aro-er come ginepro pungente; Post, tradizioni arabe e esclusione storica delle tamerici da riesaminare.",
+          "checked_at": "2026-11-20 13:43:47"
+        },
+        "canonical_before": {
+          "id": "1052",
+          "source_id": "135",
+          "object_type": "pdb_plant",
+          "object_id": "1922",
+          "page_start": "121",
+          "page_end": "122",
+          "locator": "Moldenke (1952), voce 120 Juniperus oxycedrus, Geremia 17:6 e 48:6",
+          "claim_summary": "Documenta ipotesi storica ar'ar/ginepro e confronta Post, Smith, Celsius, Tristram, ma non risolve moderno taxon del Levante.",
+          "checked_at": "2026-11-20 13:39:18"
+        }
+      },
+      "verified": true,
+      "outcome": "suspended",
+      "evidence": "G02/L06 known orphans unchanged; cross-object retirement unsupported"
+    },
+    {
+      "kind": "orphan_retirement",
+      "id": 1057,
+      "plan": {
+        "orphan": 1057,
+        "canonical": 1053,
+        "action": "candidate retirement only; preserve canonical rows and archive original; do not reassign",
+        "difference": "J. phoenicea comparison, cade risks and macrocarpa distinct covered in body; no duplicate reattachment.",
+        "before": {
+          "id": "1057",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "1924",
+          "page_start": "226",
+          "page_end": "228",
+          "locator": "Duke 2008 Cade Juniper, Juniperus oxycedrus",
+          "claim_summary": "Ipotesi biblica e nomi, confronto con J. phoenicea, oli di cade e rischi tossicologici; J. macrocarpa oggi taxon distinto.",
+          "checked_at": "2026-11-20 13:43:48"
+        },
+        "canonical_before": {
+          "id": "1053",
+          "source_id": "136",
+          "object_type": "pdb_plant",
+          "object_id": "1922",
+          "page_start": "226",
+          "page_end": "228",
+          "locator": "Duke (2008), Cade Juniper Juniperus oxycedrus, pp226-228",
+          "claim_summary": "Nomi etnobotanici, dibattito ar'ar, usi e tossicità del catrame; macrocarpa indicato come sinonimo storico oggi specie distinta.",
+          "checked_at": "2026-11-20 13:39:20"
+        }
+      },
+      "verified": true,
+      "outcome": "suspended",
+      "evidence": "G02/L06 known orphans unchanged; cross-object retirement unsupported"
+    },
+    {
+      "kind": "orphan_retirement",
+      "id": 1058,
+      "plan": {
+        "orphan": 1058,
+        "canonical": 1054,
+        "action": "candidate retirement only; preserve canonical rows and archive original; do not reassign",
+        "difference": "Jer 17:5–6 and Zohary alternative covered in body; no promotion.",
+        "before": {
+          "id": "1058",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "1924",
+          "page_start": "117",
+          "page_end": "117",
+          "locator": "Zohary 1982 Phoenician Juniper, Geremia 17:5-6",
+          "claim_summary": "Zohary privilegia Juniperus phoenicea, non J. oxycedrus, per l'arbusto isolato del deserto: identificazione tuttavia controversa.",
+          "checked_at": "2026-11-20 13:43:50"
+        },
+        "canonical_before": {
+          "id": "1054",
+          "source_id": "1554",
+          "object_type": "pdb_plant",
+          "object_id": "1922",
+          "page_start": "117",
+          "page_end": "117",
+          "locator": "Zohary (1982) Phoenician Juniper p117",
+          "claim_summary": "Propone J. phoenicea s.l. per Geremia ma sottolinea limiti dell'equazione nome arabo e della diffusione geografica; il ginepro aghiforme di Alta Galilea non è il deserto.",
+          "checked_at": "2026-11-20 13:39:22"
+        }
+      },
+      "verified": true,
+      "outcome": "suspended",
+      "evidence": "G02/L06 known orphans unchanged; cross-object retirement unsupported"
+    },
+    {
+      "kind": "conditional_link",
+      "id": 8349,
+      "plan": {
+        "kind": "source_citations",
+        "object_type": "pdb_plant",
+        "object_id": 427,
+        "source_id": 8349,
+        "page_start": "",
+        "page_end": "",
+        "locator": "Rebecca Capua (2015), Papyrus Making in Egypt, saggio museale; sezione sulla produzione del supporto",
+        "claim_summary": "Strisce del midollo disposte incrociate nei reperti; distinguere osservazioni materiali e ricostruzioni della tecnica. Verifica precedente accesso e localizzatore prima dell'applicazione.",
+        "expected_modified_gmt": "2026-11-27 17:07:46",
+        "precondition": "conditional on prior original source access evidence, current pair dedup and source version"
+      },
+      "verified": true,
+      "outcome": "excluded",
+      "evidence": "G02/L06 archived absence; no new query on Capua; original access reserve"
+    }
+  ],
+  "orphan_1059": "noncandidate; CIR/Post p748 preserved separately",
+  "constraints": {
+    "wordpress_writes": 0,
+    "previews": 0,
+    "WPVibe": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "A8": "open",
+    "P05": "closed_approved_with_all_reserves",
+    "P06_G01": "approved",
+    "P06_G02": "complete_pending_approval_after_documentary_readbacks",
+    "P06_G03_G04": "not_started",
+    "B": "not_started",
+    "BIB_R05": "planned_not_started"
+  }
+}
