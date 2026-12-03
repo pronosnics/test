@@ -1,0 +1,908 @@
+{
+  "schema": {
+    "post_types": {
+      "pdb_plant": {
+        "exists": true,
+        "fields": {
+          "pdb_editorial_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_scientific_name": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_authorship": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_taxon_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_taxon_authority": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_vernacular_names": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          }
+        }
+      },
+      "pdb_quote": {
+        "exists": true,
+        "fields": {
+          "pdb_editorial_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_bible_book": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_chapter": {
+            "registered": true,
+            "type": "integer",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_verse_start": {
+            "registered": true,
+            "type": "integer",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_verse_end": {
+            "registered": true,
+            "type": "integer",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_reference_label": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_testament": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_translation_name": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          }
+        }
+      },
+      "pdb_term": {
+        "exists": true,
+        "fields": {
+          "pdb_editorial_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_language": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_original_script": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_transliteration": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_gloss": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_lexicon_ref": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          }
+        }
+      },
+      "pdb_medicine": {
+        "exists": true,
+        "fields": {
+          "pdb_editorial_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          }
+        }
+      },
+      "pdb_source": {
+        "exists": true,
+        "fields": {
+          "pdb_editorial_status": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_authors": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_title_full": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_year": {
+            "registered": true,
+            "type": "integer",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_source_type": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_publisher": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_edition": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_doi": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_isbn": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          },
+          "pdb_url": {
+            "registered": true,
+            "type": "string",
+            "single": true,
+            "enum": null,
+            "custom_sanitizer_declared": true
+          }
+        }
+      }
+    },
+    "observed_values": {
+      "pdb_bible_book": {
+        "values": [
+          {
+            "value": "1 Cronache",
+            "records": "2"
+          },
+          {
+            "value": "1 Re",
+            "records": "2"
+          },
+          {
+            "value": "1CH",
+            "records": "5"
+          },
+          {
+            "value": "1CO",
+            "records": "1"
+          },
+          {
+            "value": "1KI",
+            "records": "16"
+          },
+          {
+            "value": "1MA",
+            "records": "3"
+          },
+          {
+            "value": "1SA",
+            "records": "7"
+          },
+          {
+            "value": "1TI",
+            "records": "1"
+          },
+          {
+            "value": "2 Cronache",
+            "records": "1"
+          },
+          {
+            "value": "2 Esdras (4 Esdra)",
+            "records": "2"
+          },
+          {
+            "value": "2 Maccabei",
+            "records": "1"
+          },
+          {
+            "value": "2 Samuele",
+            "records": "1"
+          },
+          {
+            "value": "2CH",
+            "records": "8"
+          },
+          {
+            "value": "2ES",
+            "records": "1"
+          },
+          {
+            "value": "2JN",
+            "records": "1"
+          },
+          {
+            "value": "2KI",
+            "records": "7"
+          },
+          {
+            "value": "2MA",
+            "records": "1"
+          },
+          {
+            "value": "2SA",
+            "records": "5"
+          },
+          {
+            "value": "3JN",
+            "records": "1"
+          },
+          {
+            "value": "ACT",
+            "records": "1"
+          },
+          {
+            "value": "AMO",
+            "records": "5"
+          },
+          {
+            "value": "Baruc",
+            "records": "1"
+          },
+          {
+            "value": "Cantico dei Cantici",
+            "records": "3"
+          },
+          {
+            "value": "DAN",
+            "records": "1"
+          },
+          {
+            "value": "DEU",
+            "records": "10"
+          },
+          {
+            "value": "Ebrei",
+            "records": "1"
+          },
+          {
+            "value": "ECC",
+            "records": "3"
+          },
+          {
+            "value": "Esodo",
+            "records": "2"
+          },
+          {
+            "value": "EST",
+            "records": "3"
+          },
+          {
+            "value": "EXO",
+            "records": "20"
+          },
+          {
+            "value": "EZE",
+            "records": "1"
+          },
+          {
+            "value": "EZK",
+            "records": "15"
+          },
+          {
+            "value": "EZR",
+            "records": "1"
+          },
+          {
+            "value": "GEN",
+            "records": "30"
+          },
+          {
+            "value": "Genesi",
+            "records": "1"
+          },
+          {
+            "value": "Giosuè",
+            "records": "1"
+          },
+          {
+            "value": "Giovanni",
+            "records": "2"
+          },
+          {
+            "value": "HAB",
+            "records": "1"
+          },
+          {
+            "value": "HAG",
+            "records": "1"
+          },
+          {
+            "value": "HEB",
+            "records": "1"
+          },
+          {
+            "value": "HOS",
+            "records": "7"
+          },
+          {
+            "value": "ISA",
+            "records": "34"
+          },
+          {
+            "value": "JAS",
+            "records": "2"
+          },
+          {
+            "value": "JDG",
+            "records": "11"
+          },
+          {
+            "value": "JDT",
+            "records": "1"
+          },
+          {
+            "value": "JER",
+            "records": "12"
+          },
+          {
+            "value": "JHN",
+            "records": "6"
+          },
+          {
+            "value": "JOB",
+            "records": "10"
+          },
+          {
+            "value": "JOL",
+            "records": "1"
+          },
+          {
+            "value": "JON",
+            "records": "2"
+          },
+          {
+            "value": "JOS",
+            "records": "2"
+          },
+          {
+            "value": "LAM",
+            "records": "1"
+          },
+          {
+            "value": "LEV",
+            "records": "6"
+          },
+          {
+            "value": "Levitico",
+            "records": "1"
+          },
+          {
+            "value": "LUK",
+            "records": "13"
+          },
+          {
+            "value": "MAL",
+            "records": "1"
+          },
+          {
+            "value": "MAT",
+            "records": "13"
+          },
+          {
+            "value": "MIC",
+            "records": "3"
+          },
+          {
+            "value": "MRK",
+            "records": "7"
+          },
+          {
+            "value": "NAM",
+            "records": "1"
+          },
+          {
+            "value": "NEH",
+            "records": "1"
+          },
+          {
+            "value": "NUM",
+            "records": "14"
+          },
+          {
+            "value": "Numeri",
+            "records": "1"
+          },
+          {
+            "value": "OBA",
+            "records": "1"
+          },
+          {
+            "value": "Osea",
+            "records": "1"
+          },
+          {
+            "value": "PRO",
+            "records": "7"
+          },
+          {
+            "value": "PSA",
+            "records": "13"
+          },
+          {
+            "value": "REV",
+            "records": "7"
+          },
+          {
+            "value": "ROM",
+            "records": "1"
+          },
+          {
+            "value": "Rut",
+            "records": "2"
+          },
+          {
+            "value": "Salmi",
+            "records": "1"
+          },
+          {
+            "value": "SIR",
+            "records": "6"
+          },
+          {
+            "value": "Siracide",
+            "records": "2"
+          },
+          {
+            "value": "SNG",
+            "records": "23"
+          },
+          {
+            "value": "TOB",
+            "records": "1"
+          },
+          {
+            "value": "WIS",
+            "records": "1"
+          },
+          {
+            "value": "ZEC",
+            "records": "3"
+          },
+          {
+            "value": "ZEP",
+            "records": "1"
+          }
+        ],
+        "truncated": false
+      },
+      "pdb_language": {
+        "values": [
+          {
+            "value": "arc",
+            "records": "3"
+          },
+          {
+            "value": "ebraico",
+            "records": "7"
+          },
+          {
+            "value": "ebraico biblico",
+            "records": "10"
+          },
+          {
+            "value": "el",
+            "records": "6"
+          },
+          {
+            "value": "grc",
+            "records": "70"
+          },
+          {
+            "value": "greco antico",
+            "records": "1"
+          },
+          {
+            "value": "greco biblico",
+            "records": "1"
+          },
+          {
+            "value": "hbo",
+            "records": "39"
+          },
+          {
+            "value": "he",
+            "records": "108"
+          },
+          {
+            "value": "heb",
+            "records": "4"
+          },
+          {
+            "value": "hebrew",
+            "records": "2"
+          }
+        ],
+        "truncated": false
+      }
+    },
+    "limitations": "Valori osservati non equivalgono a enum ammessi. Meta registrato non certifica validazione privata di atlas-create-draft/atlas-update; nessuna simulazione di scrittura."
+  },
+  "pending": {
+    "pending": null
+  },
+  "out": [
+    {
+      "op": {
+        "id": 382,
+        "version": "2026-11-27 03:00:44",
+        "field": "pdb_reference_label",
+        "before": "Isaia 9:10",
+        "after": "Isaia 9:10 (Diodati; 9:9 nella numerazione ebraica)",
+        "evidence": [
+          164,
+          6021
+        ]
+      },
+      "record": {
+        "id": 382,
+        "type": "pdb_quote",
+        "title": "Isaia 9:10 — I sicomori abbattuti e i cedri",
+        "body_text": "Il passo — estratto Diodati 1649«i sicomori sono stati tagliati, ma noi li muteremo in cedri»Isaia 9:10 — Giovanni Diodati, Bibbia storica 1649La funzione dell'immagine profeticaL'oracolo di Isaia mette in bocca ai destinatari un proposito di ricostruzione dopo una perdita: al posto di materiali ordinari si impiegheranno materiali di maggior prestigio. Nel versetto la frase sui sicomori tagliati e sui cedri che li sostituiranno fa parte di questa contrapposizione. Il testo descrive un atteggiamento politico e morale, non un programma di piantagione: il senso dipende dal confronto fra una specie comune e una specie apprezzata come legname nobile.\nDue alberi diversi, due ambienti diversiIl sicomoro Ficus sycomorus L. è una Moraceae da clima caldo, con chioma ampia e siconi sul tronco e sui rami. Il cedro del Libano Cedrus libani è una conifera montana delle Pinaceae, dotata di aghi e coni. Le differenze rendono ancora più efficace la scelta poetica. Non vi è alcun dato che autorizzi a considerare tecnicamente equivalenti le due colture o a identificare i rami dei sicomori con rami di cedro.\nNumerazione e paralleliLa Diodati identifica il versetto come Isaia 9:10, mentre alcune edizioni basate sulla numerazione ebraica lo presentano come 9:9. Il rimando va riportato con la numerazione della traduzione citata, segnalando la variabilità. Altri testi, come 1 Re 10:27 e 2 Cronache 1:15 e 9:27, mettono a confronto le stesse piante per un contesto di abbondanza: il loro genere letterario e la funzione del paragone non sono identici all'oracolo di Isaia.\nIl cedro come risposta orgogliosa alla perditaL'argomentazione di Isaia 9:10 è dominata dal contrasto fra distruzione e ricostruzione dichiarata con orgoglio. I sicomori abbattuti sono contrapposti ai cedri che si promette di mettere al loro posto: il passaggio da un albero comune delle pianure a uno di maggior prestigio rende la risposta volutamente ambiziosa. Non ne segue che il cedro del Libano sarebbe ecologicamente adatto a sostituire un sicomoro in qualsiasi terreno. Le condizioni dei due alberi sono diverse e il versetto non propone un programma forestale.La citazione va letta nel contesto del discorso profetico, non staccata per costruire un elogio tecnico del cedro. Il rimando strutturato dell'Atlante collega Ficus sycomorus L. al Cedro del Libano Cedrus libani A.Rich., così il lettore può riconoscere l'opposizione botanica. Anche la numerazione richiede attenzione: alcune edizioni ebraiche possono usare Isaia 9:9 per la medesima unità. La concordanza è registrata per evitare un falso doppione quando si passa da una Bibbia a un'altra.Il messaggio profetico e la numerazione dei versettiLa formulazione ebraica colloca il verso in una sequenza di dichiarazioni di fiducia orgogliosa dopo una perdita. La sostituzione simbolica dei sicomori con cedri non rende il cedro una specie più resistente, né impone che si trovasse adatta alla stessa pianura: il contrasto è sociale e retorico. Per questo l'identificazione botanica è importante, ma resta subordinata alla lettura profetica. Il sicomoro è una Moraceae dei climi caldi, il cedro una conifera delle aree montane. La loro diversità costituisce lo sfondo materiale dell'immagine. Alcune edizioni presentano il verso come Isaia 9:9 nella numerazione ebraica, mentre la Diodati riporta 9:10. La pagina dell'Atlante conserva come riferimento principale la numerazione della traduzione citata e documenta l'altra, così da rendere verificabili le corrispondenze senza creare una seconda scheda per il medesimo testo.FontiDiodati 1649, Isaia 9:10 (H9-9); BDB H8256; Duke (2008) pp.191–194, Moldenke p.108; Kew POWO per i taxa.",
+        "body_html_base64": "PGgyPklsIHBhc3NvIOKAlCBlc3RyYXR0byBEaW9kYXRpIDE2NDk8L2gyPjxibG9ja3F1b3RlPjxwPsKraSBzaWNvbW9yaSBzb25vIHN0YXRpIHRhZ2xpYXRpLCBtYSBub2kgbGkgbXV0ZXJlbW8gaW4gY2VkcmnCuzwvcD48Y2l0ZT5Jc2FpYSA5OjEwIOKAlCBHaW92YW5uaSBEaW9kYXRpLCBCaWJiaWEgc3RvcmljYSAxNjQ5PC9jaXRlPjwvYmxvY2txdW90ZT48aDI+TGEgZnVuemlvbmUgZGVsbCdpbW1hZ2luZSBwcm9mZXRpY2E8L2gyPjxwPkwnb3JhY29sbyBkaSBJc2FpYSBtZXR0ZSBpbiBib2NjYSBhaSBkZXN0aW5hdGFyaSB1biBwcm9wb3NpdG8gZGkgcmljb3N0cnV6aW9uZSBkb3BvIHVuYSBwZXJkaXRhOiBhbCBwb3N0byBkaSBtYXRlcmlhbGkgb3JkaW5hcmkgc2kgaW1waWVnaGVyYW5ubyBtYXRlcmlhbGkgZGkgbWFnZ2lvciBwcmVzdGlnaW8uIE5lbCB2ZXJzZXR0byBsYSBmcmFzZSBzdWkgc2ljb21vcmkgdGFnbGlhdGkgZSBzdWkgY2VkcmkgY2hlIGxpIHNvc3RpdHVpcmFubm8gZmEgcGFydGUgZGkgcXVlc3RhIGNvbnRyYXBwb3NpemlvbmUuIElsIHRlc3RvIGRlc2NyaXZlIHVuIGF0dGVnZ2lhbWVudG8gcG9saXRpY28gZSBtb3JhbGUsIG5vbiB1biBwcm9ncmFtbWEgZGkgcGlhbnRhZ2lvbmU6IGlsIHNlbnNvIGRpcGVuZGUgZGFsIGNvbmZyb250byBmcmEgdW5hIHNwZWNpZSBjb211bmUgZSB1bmEgc3BlY2llIGFwcHJlenphdGEgY29tZSBsZWduYW1lIG5vYmlsZS48L3A+CjxoMj5EdWUgYWxiZXJpIGRpdmVyc2ksIGR1ZSBhbWJpZW50aSBkaXZlcnNpPC9oMj48cD5JbCBzaWNvbW9ybyA8ZW0+RmljdXMgc3ljb21vcnVzPC9lbT4gTC4gw6ggdW5hIE1vcmFjZWFlIGRhIGNsaW1hIGNhbGRvLCBjb24gY2hpb21hIGFtcGlhIGUgc2ljb25pIHN1bCB0cm9uY28gZSBzdWkgcmFtaS4gSWwgY2Vkcm8gZGVsIExpYmFubyA8ZW0+Q2VkcnVzIGxpYmFuaTwvZW0+IMOoIHVuYSBjb25pZmVyYSBtb250YW5hIGRlbGxlIFBpbmFjZWFlLCBkb3RhdGEgZGkgYWdoaSBlIGNvbmkuIExlIGRpZmZlcmVuemUgcmVuZG9ubyBhbmNvcmEgcGnDuSBlZmZpY2FjZSBsYSBzY2VsdGEgcG9ldGljYS4gTm9uIHZpIMOoIGFsY3VuIGRhdG8gY2hlIGF1dG9yaXp6aSBhIGNvbnNpZGVyYXJlIHRlY25pY2FtZW50ZSBlcXVpdmFsZW50aSBsZSBkdWUgY29sdHVyZSBvIGEgaWRlbnRpZmljYXJlIGkgcmFtaSBkZWkgc2ljb21vcmkgY29uIHJhbWkgZGkgY2Vkcm8uPC9wPgo8aDI+TnVtZXJhemlvbmUgZSBwYXJhbGxlbGk8L2gyPjxwPkxhIERpb2RhdGkgaWRlbnRpZmljYSBpbCB2ZXJzZXR0byBjb21lIElzYWlhIDk6MTAsIG1lbnRyZSBhbGN1bmUgZWRpemlvbmkgYmFzYXRlIHN1bGxhIG51bWVyYXppb25lIGVicmFpY2EgbG8gcHJlc2VudGFubyBjb21lIDk6OS4gSWwgcmltYW5kbyB2YSByaXBvcnRhdG8gY29uIGxhIG51bWVyYXppb25lIGRlbGxhIHRyYWR1emlvbmUgY2l0YXRhLCBzZWduYWxhbmRvIGxhIHZhcmlhYmlsaXTDoC4gQWx0cmkgdGVzdGksIGNvbWUgMSBSZSAxMDoyNyBlIDIgQ3JvbmFjaGUgMToxNSBlIDk6MjcsIG1ldHRvbm8gYSBjb25mcm9udG8gbGUgc3Rlc3NlIHBpYW50ZSBwZXIgdW4gY29udGVzdG8gZGkgYWJib25kYW56YTogaWwgbG9ybyBnZW5lcmUgbGV0dGVyYXJpbyBlIGxhIGZ1bnppb25lIGRlbCBwYXJhZ29uZSBub24gc29ubyBpZGVudGljaSBhbGwnb3JhY29sbyBkaSBJc2FpYS48L3A+CjxoMj5JbCBjZWRybyBjb21lIHJpc3Bvc3RhIG9yZ29nbGlvc2EgYWxsYSBwZXJkaXRhPC9oMj48cD5MJ2FyZ29tZW50YXppb25lIGRpIElzYWlhIDk6MTAgw6ggZG9taW5hdGEgZGFsIGNvbnRyYXN0byBmcmEgZGlzdHJ1emlvbmUgZSByaWNvc3RydXppb25lIGRpY2hpYXJhdGEgY29uIG9yZ29nbGlvLiBJIHNpY29tb3JpIGFiYmF0dHV0aSBzb25vIGNvbnRyYXBwb3N0aSBhaSBjZWRyaSBjaGUgc2kgcHJvbWV0dGUgZGkgbWV0dGVyZSBhbCBsb3JvIHBvc3RvOiBpbCBwYXNzYWdnaW8gZGEgdW4gYWxiZXJvIGNvbXVuZSBkZWxsZSBwaWFudXJlIGEgdW5vIGRpIG1hZ2dpb3IgcHJlc3RpZ2lvIHJlbmRlIGxhIHJpc3Bvc3RhIHZvbHV0YW1lbnRlIGFtYml6aW9zYS4gTm9uIG5lIHNlZ3VlIGNoZSBpbCBjZWRybyBkZWwgTGliYW5vIHNhcmViYmUgZWNvbG9naWNhbWVudGUgYWRhdHRvIGEgc29zdGl0dWlyZSB1biBzaWNvbW9ybyBpbiBxdWFsc2lhc2kgdGVycmVuby4gTGUgY29uZGl6aW9uaSBkZWkgZHVlIGFsYmVyaSBzb25vIGRpdmVyc2UgZSBpbCB2ZXJzZXR0byBub24gcHJvcG9uZSB1biBwcm9ncmFtbWEgZm9yZXN0YWxlLjwvcD48cD5MYSBjaXRhemlvbmUgdmEgbGV0dGEgbmVsIGNvbnRlc3RvIGRlbCBkaXNjb3JzbyBwcm9mZXRpY28sIG5vbiBzdGFjY2F0YSBwZXIgY29zdHJ1aXJlIHVuIGVsb2dpbyB0ZWNuaWNvIGRlbCBjZWRyby4gSWwgcmltYW5kbyBzdHJ1dHR1cmF0byBkZWxsJ0F0bGFudGUgY29sbGVnYSA8ZW0+RmljdXMgc3ljb21vcnVzPC9lbT4gTC4gYWwgQ2Vkcm8gZGVsIExpYmFubyA8ZW0+Q2VkcnVzIGxpYmFuaTwvZW0+IEEuUmljaC4sIGNvc8OsIGlsIGxldHRvcmUgcHXDsiByaWNvbm9zY2VyZSBsJ29wcG9zaXppb25lIGJvdGFuaWNhLiBBbmNoZSBsYSBudW1lcmF6aW9uZSByaWNoaWVkZSBhdHRlbnppb25lOiBhbGN1bmUgZWRpemlvbmkgZWJyYWljaGUgcG9zc29ubyB1c2FyZSBJc2FpYSA5OjkgcGVyIGxhIG1lZGVzaW1hIHVuaXTDoC4gTGEgY29uY29yZGFuemEgw6ggcmVnaXN0cmF0YSBwZXIgZXZpdGFyZSB1biBmYWxzbyBkb3BwaW9uZSBxdWFuZG8gc2kgcGFzc2EgZGEgdW5hIEJpYmJpYSBhIHVuJ2FsdHJhLjwvcD48aDI+SWwgbWVzc2FnZ2lvIHByb2ZldGljbyBlIGxhIG51bWVyYXppb25lIGRlaSB2ZXJzZXR0aTwvaDI+PHA+TGEgZm9ybXVsYXppb25lIGVicmFpY2EgY29sbG9jYSBpbCB2ZXJzbyBpbiB1bmEgc2VxdWVuemEgZGkgZGljaGlhcmF6aW9uaSBkaSBmaWR1Y2lhIG9yZ29nbGlvc2EgZG9wbyB1bmEgcGVyZGl0YS4gTGEgc29zdGl0dXppb25lIHNpbWJvbGljYSBkZWkgc2ljb21vcmkgY29uIGNlZHJpIG5vbiByZW5kZSBpbCBjZWRybyB1bmEgc3BlY2llIHBpw7kgcmVzaXN0ZW50ZSwgbsOpIGltcG9uZSBjaGUgc2kgdHJvdmFzc2UgYWRhdHRhIGFsbGEgc3Rlc3NhIHBpYW51cmE6IGlsIGNvbnRyYXN0byDDqCBzb2NpYWxlIGUgcmV0b3JpY28uIFBlciBxdWVzdG8gbCdpZGVudGlmaWNhemlvbmUgYm90YW5pY2Egw6ggaW1wb3J0YW50ZSwgbWEgcmVzdGEgc3Vib3JkaW5hdGEgYWxsYSBsZXR0dXJhIHByb2ZldGljYS4gSWwgc2ljb21vcm8gw6ggdW5hIE1vcmFjZWFlIGRlaSBjbGltaSBjYWxkaSwgaWwgY2Vkcm8gdW5hIGNvbmlmZXJhIGRlbGxlIGFyZWUgbW9udGFuZS4gTGEgbG9ybyBkaXZlcnNpdMOgIGNvc3RpdHVpc2NlIGxvIHNmb25kbyBtYXRlcmlhbGUgZGVsbCdpbW1hZ2luZS4gQWxjdW5lIGVkaXppb25pIHByZXNlbnRhbm8gaWwgdmVyc28gY29tZSBJc2FpYSA5OjkgbmVsbGEgbnVtZXJhemlvbmUgZWJyYWljYSwgbWVudHJlIGxhIERpb2RhdGkgcmlwb3J0YSA5OjEwLiBMYSBwYWdpbmEgZGVsbCdBdGxhbnRlIGNvbnNlcnZhIGNvbWUgcmlmZXJpbWVudG8gcHJpbmNpcGFsZSBsYSBudW1lcmF6aW9uZSBkZWxsYSB0cmFkdXppb25lIGNpdGF0YSBlIGRvY3VtZW50YSBsJ2FsdHJhLCBjb3PDrCBkYSByZW5kZXJlIHZlcmlmaWNhYmlsaSBsZSBjb3JyaXNwb25kZW56ZSBzZW56YSBjcmVhcmUgdW5hIHNlY29uZGEgc2NoZWRhIHBlciBpbCBtZWRlc2ltbyB0ZXN0by48L3A+PGgyPkZvbnRpPC9oMj48cD5EaW9kYXRpIDE2NDksIDxhIGhyZWY9Imh0dHBzOi8vYmliZWx2ZXJzLm5vL2l0L2Rpb2RhdGkvaXNhaWFoLzkvMTAiPklzYWlhIDk6MTAgKEg5LTkpPC9hPjsgQkRCIEg4MjU2OyBEdWtlICgyMDA4KSBwcC4xOTHigJMxOTQsIE1vbGRlbmtlIHAuMTA4OyBLZXcgUE9XTyBwZXIgaSB0YXhhLjwvcD4=",
+        "excerpt_text": "La sostituzione dei sicomori con cedri è una risposta orgogliosa nell'oracolo profetico, non un'indicazione agronomica.",
+        "status": "publish",
+        "modified_gmt": "2026-11-27 03:00:44",
+        "url": "https://piantedellabibbia.altervista.org/citazioni/isaia-9-10-sicomori-cedri/",
+        "meta": {
+          "pdb_bible_book": "ISA",
+          "pdb_chapter": "9",
+          "pdb_verse_start": "10",
+          "pdb_verse_end": "10",
+          "pdb_testament": "AT",
+          "pdb_reference_label": "Isaia 9:10",
+          "pdb_pericope": "",
+          "pdb_translation_name": "Giovanni Diodati, Bibbia storica 1649",
+          "pdb_translation_rights": "Citazione breve da traduzione storica in pubblico dominio; verificata su trascrizione digitale 17/11/2026.",
+          "pdb_verse_text": "«i sicomori sono stati tagliati, ma noi li muteremo in cedri»",
+          "pdb_public_summary": "La sostituzione dei sicomori con cedri è una risposta orgogliosa nell'oracolo profetico, non un'indicazione agronomica.",
+          "pdb_historical_context": "L'oracolo di Isaia mette in bocca ai destinatari un proposito di ricostruzione dopo una perdita: al posto di materiali ordinari si impiegheranno materiali di maggior prestigio. Nel versetto la frase sui sicomori tagliati e sui cedri che li sostituiranno fa parte di questa contrapposizione. Il testo descrive un atteggiamento politico e morale, non un programma di piantagione: il senso dipende dal confronto fra una specie comune e una specie apprez",
+          "pdb_symbolism": "Il sicomoro Ficus sycomorus L. è una Moraceae da clima caldo, con chioma ampia e siconi sul tronco e sui rami. Il cedro del Libano Cedrus libani è una conifera montana delle Pinaceae, dotata di aghi e coni. Le differenze rendono ancora più efficace la scelta poetica. Non vi è alcun dato che autorizzi a considerare tecnicamente equivalenti le due colture o a identificare i rami dei sicomori con ram",
+          "pdb_notes": "Il confronto fra sicomoro delle pianure e cedro del Libano distingue due specie e ambienti. La funzione narrativa o profetica varia secondo il passo; la ripetizione dei paralleli non equivale a censimenti indipendenti.",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "source_citations": {
+          "kind": "source_citations",
+          "total": 3,
+          "items": [
+            {
+              "id": "164",
+              "source_id": "217",
+              "object_type": "pdb_quote",
+              "object_id": "382",
+              "page_start": "",
+              "page_end": "",
+              "locator": "",
+              "claim_summary": "Diodati 1649, Isaia 9:10, sicomori e cedri; nota H9:9 in ebraico.",
+              "checked_at": "2026-11-17 13:54:37"
+            },
+            {
+              "id": "171",
+              "source_id": "370",
+              "object_type": "pdb_quote",
+              "object_id": "382",
+              "page_start": "",
+              "page_end": "",
+              "locator": "",
+              "claim_summary": "BDB H8256 Isaia 9:10, sicomori sostituiti da cedri.",
+              "checked_at": "2026-11-17 13:54:47"
+            },
+            {
+              "id": "6021",
+              "source_id": "775",
+              "object_type": "pdb_quote",
+              "object_id": "382",
+              "page_start": "",
+              "page_end": "",
+              "locator": "p133,monografiaFicus sycomorus",
+              "claim_summary": "Richiamo biblico del sicomoro; fisiologia moderna e interpretazioni storiche distinte dal testo.",
+              "checked_at": "2026-11-27 12:29:50"
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        },
+        "passage_terms": {
+          "kind": "passage_terms",
+          "total": 1,
+          "items": [
+            {
+              "id": "63",
+              "quote_id": "382",
+              "term_id": "374",
+              "note": "Il passo ebraico usa šiqmāh / šiqmîm (H8256); per 1 Cr 27:28 la Diodati traduce «fichi», ma il termine ebraico resta sicomoro."
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        },
+        "identifications": {
+          "kind": "identifications",
+          "total": 2,
+          "items": [
+            {
+              "id": "74",
+              "quote_id": "382",
+              "term_id": null,
+              "plant_id": "367",
+              "status": "consolidata",
+              "explanation": "Isaia 9:10 (H9:9): sicomori abbattuti, confrontati con i cedri.",
+              "source_id": "370",
+              "source_locator": "BDB H8256; Diodati 1649; Duke Sycamore Fig pp.191–194",
+              "reviewed_at": "2026-11-17 13:52:39"
+            },
+            {
+              "id": "75",
+              "quote_id": "382",
+              "term_id": null,
+              "plant_id": "266",
+              "status": "consolidata",
+              "explanation": "Isaia 9:10: il cedro sostituisce simbolicamente il sicomoro; non sono specie botanicamente equivalenti.",
+              "source_id": "370",
+              "source_locator": "BDB H8256; Diodati 1649; Duke Sycamore Fig pp.191–194",
+              "reviewed_at": "2026-11-17 13:52:40"
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      },
+      "exact": true,
+      "source_rel_exact": true,
+      "complete": true
+    },
+    {
+      "op": {
+        "id": 271,
+        "version": "2026-12-02 10:53:12",
+        "field": "pdb_reference_label",
+        "before": "1 Re 4:33",
+        "after": "1 Re 4:33 (Diodati; 5:13 CEI 2008)",
+        "evidence": [
+          5776,
+          7335,
+          7336
+        ]
+      },
+      "record": {
+        "id": 271,
+        "type": "pdb_quote",
+        "title": "1 Re 4:33 — Dal cedro del Libano all&#8217;isopo del muro",
+        "body_text": "Testo biblico: Diodati storica«Parlò eziandio degli alberi, dal cedro ch’è nel Libano, fino all’isopo che nasce nella parete»1 Re 4:33 — Giovanni Diodati, Bibbia 1649, estratto dal passoÈ riportato un estratto letterale, non l'intero brano: consulta il passo nel suo contesto e nell'edizione indicata.Contesto narrativoIl testo collega la sapienza di Salomone alla conoscenza degli alberi, degli animali e dell'ordine naturale. L'ampiezza del contrasto fra il cedro montano e la pianta di muro è un modo letterario per rappresentare una competenza estesa, non un campionamento botanico moderno.Identificazione e botanicaMoldenke (p.66) registra il passo come centrale per il cedro. Duke (p.84) commenta con ammirazione ma anche con ironia il sapere naturale di Salomone, in contrapposizione al grande prelievo di legname regale. Il termine «isopo» richiede una propria identificazione botanica da approfondire in un'altra voce, non necessariamente Hyssopus officinalis.Precisazioni e rimandiIl cedro è una conifera Pinaceae con chioma tabulare da adulta; una pianta di muro appartiene a un diverso ordine dimensionale.Fonti e metodoH. N. e A. L. Moldenke, Plants of the Bible (1952), voce 55 Cedrus libani, pp.66–70; J. A. Duke, Duke's Handbook of Medicinal Plants of the Bible (2008), «Cedar of Lebanon», pp.84–86 quando pertinente; Diodati storica 1649 per le parole virgolettate. Commento storico-botanico originale, identificazioni discusse segnalate separatamente.\nSimbologia nel contesto della sapienza di SalomoneIl contrasto fra il grande cedro del Libano e il piccolo vegetale che spunta dal muro esprime l'ampiezza del sapere attribuito a Salomone. Grilli Caiola, Guarrera e Travaglini (2013, tab. 11, p. 188) collegano al cedro forza e grandezza e all'issopo umiltà; quest'ultima è una lettura interpretativa, non un attributo esplicito del testo. La CEI 2008 numera il passo 1 Re 5:13, mentre la Diodati lo colloca a 4:33. Naudé e Miller-Naudé (2018, esempio 8) mettono in evidenza il contrasto fra le dimensioni vegetali e confrontano ebraico e greco. Il nome ʾēzōḇ non basta a identificare una specie moderna.",
+        "body_html_base64": "PGgyPlRlc3RvIGJpYmxpY286IERpb2RhdGkgc3RvcmljYTwvaDI+PGJsb2NrcXVvdGU+PHA+wqtQYXJsw7IgZXppYW5kaW8gZGVnbGkgYWxiZXJpLCBkYWwgY2Vkcm8gY2jigJnDqCBuZWwgTGliYW5vLCBmaW5vIGFsbOKAmWlzb3BvIGNoZSBuYXNjZSBuZWxsYSBwYXJldGXCuzwvcD48Y2l0ZT4xIFJlIDQ6MzMg4oCUIEdpb3Zhbm5pIERpb2RhdGksIEJpYmJpYSAxNjQ5LCBlc3RyYXR0byBkYWwgcGFzc288L2NpdGU+PC9ibG9ja3F1b3RlPjxwPsOIIHJpcG9ydGF0byB1biBlc3RyYXR0byBsZXR0ZXJhbGUsIG5vbiBsJ2ludGVybyBicmFubzogPGEgaHJlZj0iaHR0cHM6Ly9iaWJsaWNzLmNvbS9pdC9iaWJiaWEvZ2lvdmFubmktZGlvZGF0aS1iaWJiaWEtMTY0OS9hbnRpY28tdGVzdGFtZW50by8xLXJlLzQvMzMiPmNvbnN1bHRhIGlsIHBhc3NvIG5lbCBzdW8gY29udGVzdG8gZSBuZWxsJ2VkaXppb25lIGluZGljYXRhPC9hPi48L3A+PGgyPkNvbnRlc3RvIG5hcnJhdGl2bzwvaDI+PHA+SWwgdGVzdG8gY29sbGVnYSBsYSBzYXBpZW56YSBkaSBTYWxvbW9uZSBhbGxhIGNvbm9zY2VuemEgZGVnbGkgYWxiZXJpLCBkZWdsaSBhbmltYWxpIGUgZGVsbCdvcmRpbmUgbmF0dXJhbGUuIEwnYW1waWV6emEgZGVsIGNvbnRyYXN0byBmcmEgaWwgY2Vkcm8gbW9udGFubyBlIGxhIHBpYW50YSBkaSBtdXJvIMOoIHVuIG1vZG8gbGV0dGVyYXJpbyBwZXIgcmFwcHJlc2VudGFyZSB1bmEgY29tcGV0ZW56YSBlc3Rlc2EsIG5vbiB1biBjYW1waW9uYW1lbnRvIGJvdGFuaWNvIG1vZGVybm8uPC9wPjxoMj5JZGVudGlmaWNhemlvbmUgZSBib3RhbmljYTwvaDI+PHA+TW9sZGVua2UgKHAuNjYpIHJlZ2lzdHJhIGlsIHBhc3NvIGNvbWUgY2VudHJhbGUgcGVyIGlsIGNlZHJvLiBEdWtlIChwLjg0KSBjb21tZW50YSBjb24gYW1taXJhemlvbmUgbWEgYW5jaGUgY29uIGlyb25pYSBpbCBzYXBlcmUgbmF0dXJhbGUgZGkgU2Fsb21vbmUsIGluIGNvbnRyYXBwb3NpemlvbmUgYWwgZ3JhbmRlIHByZWxpZXZvIGRpIGxlZ25hbWUgcmVnYWxlLiBJbCB0ZXJtaW5lIMKraXNvcG/CuyByaWNoaWVkZSB1bmEgcHJvcHJpYSBpZGVudGlmaWNhemlvbmUgYm90YW5pY2EgZGEgYXBwcm9mb25kaXJlIGluIHVuJ2FsdHJhIHZvY2UsIG5vbiBuZWNlc3NhcmlhbWVudGUgSHlzc29wdXMgb2ZmaWNpbmFsaXMuPC9wPjxoMj5QcmVjaXNhemlvbmkgZSByaW1hbmRpPC9oMj48cD5JbCBjZWRybyDDqCB1bmEgY29uaWZlcmEgUGluYWNlYWUgY29uIGNoaW9tYSB0YWJ1bGFyZSBkYSBhZHVsdGE7IHVuYSBwaWFudGEgZGkgbXVybyBhcHBhcnRpZW5lIGEgdW4gZGl2ZXJzbyBvcmRpbmUgZGltZW5zaW9uYWxlLjwvcD48aDI+Rm9udGkgZSBtZXRvZG88L2gyPjxwPkguIE4uIGUgQS4gTC4gTW9sZGVua2UsIDxlbT5QbGFudHMgb2YgdGhlIEJpYmxlPC9lbT4gKDE5NTIpLCB2b2NlIDU1IENlZHJ1cyBsaWJhbmksIHBwLjY24oCTNzA7IEouIEEuIER1a2UsIDxlbT5EdWtlJ3MgSGFuZGJvb2sgb2YgTWVkaWNpbmFsIFBsYW50cyBvZiB0aGUgQmlibGU8L2VtPiAoMjAwOCksIMKrQ2VkYXIgb2YgTGViYW5vbsK7LCBwcC44NOKAkzg2IHF1YW5kbyBwZXJ0aW5lbnRlOyBEaW9kYXRpIHN0b3JpY2EgMTY0OSBwZXIgbGUgcGFyb2xlIHZpcmdvbGV0dGF0ZS4gQ29tbWVudG8gc3Rvcmljby1ib3RhbmljbyBvcmlnaW5hbGUsIGlkZW50aWZpY2F6aW9uaSBkaXNjdXNzZSBzZWduYWxhdGUgc2VwYXJhdGFtZW50ZS48L3A+CjxoMj5TaW1ib2xvZ2lhIG5lbCBjb250ZXN0byBkZWxsYSBzYXBpZW56YSBkaSBTYWxvbW9uZTwvaDI+PHA+SWwgY29udHJhc3RvIGZyYSBpbCBncmFuZGUgY2Vkcm8gZGVsIExpYmFubyBlIGlsIHBpY2NvbG8gdmVnZXRhbGUgY2hlIHNwdW50YSBkYWwgbXVybyBlc3ByaW1lIGwnYW1waWV6emEgZGVsIHNhcGVyZSBhdHRyaWJ1aXRvIGEgU2Fsb21vbmUuIEdyaWxsaSBDYWlvbGEsIEd1YXJyZXJhIGUgVHJhdmFnbGluaSAoMjAxMywgdGFiLiAxMSwgcC4gMTg4KSBjb2xsZWdhbm8gYWwgY2Vkcm8gZm9yemEgZSBncmFuZGV6emEgZSBhbGwnaXNzb3BvIHVtaWx0w6A7IHF1ZXN0J3VsdGltYSDDqCB1bmEgbGV0dHVyYSBpbnRlcnByZXRhdGl2YSwgbm9uIHVuIGF0dHJpYnV0byBlc3BsaWNpdG8gZGVsIHRlc3RvLiBMYSBDRUkgMjAwOCBudW1lcmEgaWwgcGFzc28gMSBSZSA1OjEzLCBtZW50cmUgbGEgRGlvZGF0aSBsbyBjb2xsb2NhIGEgNDozMy4gTmF1ZMOpIGUgTWlsbGVyLU5hdWTDqSAoMjAxOCwgZXNlbXBpbyA4KSBtZXR0b25vIGluIGV2aWRlbnphIGlsIGNvbnRyYXN0byBmcmEgbGUgZGltZW5zaW9uaSB2ZWdldGFsaSBlIGNvbmZyb250YW5vIGVicmFpY28gZSBncmVjby4gSWwgbm9tZSDKvsSTesWN4biHIG5vbiBiYXN0YSBhIGlkZW50aWZpY2FyZSB1bmEgc3BlY2llIG1vZGVybmEuPC9wPg==",
+        "excerpt_text": "Il testo collega la sapienza di Salomone alla conoscenza degli alberi, degli animali e dell'ordine naturale. L'ampiezza del contrasto fra il cedro montano e la pianta di muro è un modo letterario per rappresentare una competenza estesa, non un campionamento botanico moderno.",
+        "status": "publish",
+        "modified_gmt": "2026-12-02 10:53:12",
+        "url": "https://piantedellabibbia.altervista.org/citazioni/primo-re-4-33-cedro-isopo/",
+        "meta": {
+          "pdb_bible_book": "1KI",
+          "pdb_chapter": "4",
+          "pdb_verse_start": "33",
+          "pdb_verse_end": "33",
+          "pdb_testament": "AT",
+          "pdb_reference_label": "1 Re 4:33",
+          "pdb_pericope": "",
+          "pdb_translation_name": "Giovanni Diodati, Bibbia storica 1649",
+          "pdb_translation_rights": "Traduzione biblica storica di pubblico dominio; estratto breve con edizione e fonte.",
+          "pdb_verse_text": "«Parlò eziandio degli alberi, dal cedro ch’è nel Libano, fino all’isopo che nasce nella parete»",
+          "pdb_public_summary": "Il testo collega la sapienza di Salomone alla conoscenza degli alberi, degli animali e dell'ordine naturale. L'ampiezza del contrasto fra il cedro montano e la pianta di muro è un modo letterario per rappresentare una competenza estesa, non un campionamento botanico moderno.",
+          "pdb_historical_context": "Il testo collega la sapienza di Salomone alla conoscenza degli alberi, degli animali e dell'ordine naturale. L'ampiezza del contrasto fra il cedro montano e la pianta di muro è un modo letterario per rappresentare una competenza estesa, non un campionamento botanico moderno.",
+          "pdb_symbolism": "",
+          "pdb_notes": "Moldenke (p.66) registra il passo come centrale per il cedro. Duke (p.84) commenta con ammirazione ma anche con ironia il sapere naturale di Salomone, in contrapposizione al grande prelievo di legname regale. Il termine «isopo» richiede una propria identificazione botanica da approfondire in un'altra voce, non necessariamente Hyssopus officinalis.",
+          "pdb_editorial_status": "revisionata"
+        }
+      },
+      "relations": {
+        "source_citations": {
+          "kind": "source_citations",
+          "total": 5,
+          "items": [
+            {
+              "id": "85",
+              "source_id": "135",
+              "object_type": "pdb_quote",
+              "object_id": "271",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Moldenke, Plants of the Bible, voce 55 pp.66–70",
+              "claim_summary": "Il passo è compreso nel repertorio Moldenke delle occorrenze del cedro del Libano, con commento e interpretazione.",
+              "checked_at": "2026-11-17 11:32:21"
+            },
+            {
+              "id": "86",
+              "source_id": "217",
+              "object_type": "pdb_quote",
+              "object_id": "271",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Bibbia Diodati storica 1649, versetto nel titolo",
+              "claim_summary": "Estratto letterale della Diodati storica 1649, attribuito all'edizione, con contesto esposto in forma originale.",
+              "checked_at": "2026-11-17 11:32:23"
+            },
+            {
+              "id": "5776",
+              "source_id": "775",
+              "object_type": "pdb_quote",
+              "object_id": "271",
+              "page_start": "118",
+              "page_end": "188",
+              "locator": "p.118 e tabella11 p.188; CEI2008 1Re5:13",
+              "claim_summary": "Il sapere di Salomone: rinvio1Re5:6 incongruente; equivalenza1Re4:33 Diodati e5:13 CEI.",
+              "checked_at": "2026-11-27 04:01:53"
+            },
+            {
+              "id": "7335",
+              "source_id": "10169",
+              "object_type": "pdb_quote",
+              "object_id": "271",
+              "page_start": "",
+              "page_end": "",
+              "locator": "1Re5:9–14, spec. v13",
+              "claim_summary": "Documentazione testuale e contestuale dell'integrazione simbolica.",
+              "checked_at": "2026-12-02 11:54:35"
+            },
+            {
+              "id": "7336",
+              "source_id": "7753",
+              "object_type": "pdb_quote",
+              "object_id": "271",
+              "page_start": "",
+              "page_end": "",
+              "locator": "Esempio 8, 1Re5:13/4:33 LXX",
+              "claim_summary": "Confronto lessicografico e letterario nel passo, senza attribuzione tassonomica automatica.",
+              "checked_at": "2026-12-02 11:54:36"
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        },
+        "passage_terms": {
+          "kind": "passage_terms",
+          "total": 1,
+          "items": [
+            {
+              "id": "34",
+              "quote_id": "271",
+              "term_id": "269",
+              "note": "Nome ebraico ’erez, cedro; identificazione della specie discussa sulla base del contesto e delle fonti Moldenke e Kew."
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        },
+        "identifications": {
+          "kind": "identifications",
+          "total": 1,
+          "items": [
+            {
+              "id": "38",
+              "quote_id": "271",
+              "term_id": "269",
+              "plant_id": "266",
+              "status": "consolidata",
+              "explanation": "1 Re 4:33 contrapppone il cedro del Libano all'isopo del muro; identifica la grande conifera montana.",
+              "source_id": "135",
+              "source_locator": "Moldenke, Plants of the Bible (1952), voce 55 Cedrus libani, pp.66–70",
+              "reviewed_at": "2026-11-17 11:31:07"
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      },
+      "exact": true,
+      "source_rel_exact": true,
+      "complete": true
+    }
+  ]
+}
