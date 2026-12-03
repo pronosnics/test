@@ -1,0 +1,50 @@
+{
+  "phase": "B02-L04d",
+  "date": "2026-12-03",
+  "status": "initial_private_preview_visible_on_user_device_partial",
+  "package": "pdb-atlas-preview 0.1.0",
+  "user_installation": "confirmed; active status independently read via proprietary site adapter",
+  "environment": {
+    "core_atlas": "0.2.15",
+    "theme": "pdb-erbario-biblico-1-1-2",
+    "php": "8.0.30",
+    "wordpress": "7.1.4",
+    "db": "8.0.45",
+    "yoast": "28.9"
+  },
+  "backup": {
+    "start_site": "2026-12-03T12:02:30+01:00",
+    "standard_components": 5,
+    "metadata_valid": true,
+    "physical_verified": false,
+    "restore_tested": false
+  },
+  "public_atlas": {
+    "status": 200,
+    "canonical_count": 1,
+    "robots": "index, follow",
+    "h1_count": 1
+  },
+  "private_http": "diagnostic URL allowlist rejected parameterized URL; no anonymous/cache/header certification",
+  "screenshot": {
+    "filename": "1000120719.webp",
+    "dimensions": [
+      124,
+      2048
+    ],
+    "observed": "admin preview banner, theme shell, search form, vertically stacked results, pagination, footer; displayed 3756 results consistent with G02 published census",
+    "limits": "low-resolution long screenshot; cannot certify typography, accessibility, actual viewport, filter correctness, media, performance, authentication or cache isolation"
+  },
+  "proposed_only": [
+    "botanical-first landing with plates",
+    "five type shortcuts",
+    "progressive filters",
+    "compact cards",
+    "top pagination"
+  ],
+  "live_writes_assistant": 0,
+  "wpvibe_calls": 0,
+  "images_created": 0,
+  "reserves": "all prior reservations preserved; no public replacement; B01-L03b open; L05 and B03-B08 not started",
+  "next": "verify cache exclusions and anonymous denial, targeted authenticated botanical/relational search and pagination before authorizing UI changes or release"
+}
