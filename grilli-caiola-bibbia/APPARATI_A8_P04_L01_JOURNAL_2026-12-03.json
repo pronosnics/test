@@ -239,7 +239,7 @@
     "images": 0,
     "A1_A7": "closed",
     "P03": "approved with reserves",
-    "P04_L01": "proposal pending approval",
+    "P04_L01": "approved, not applied",
     "P04_L02_L05": "not started",
     "P05": "not started",
     "B": "not started"
@@ -260,5 +260,20 @@
     ],
     "decision": "Existing L01 proposal confirmed unchanged; no duplicate proposal; no WordPress writes; pending approval and technical gate.",
     "note": "Rilettura live mirata e confronto esatto con journal precedente, non nuovo inventario globale."
+  },
+  "approval_L01": {
+    "date": "2026-12-03",
+    "status": "approved_deferred_to_P05",
+    "approved_retirement_candidates": [
+      1056,
+      1057,
+      1058
+    ],
+    "retain": [
+      1059
+    ],
+    "reserve": "A8-P04-L01-CIR and all previous",
+    "technical_gate_unchanged": true,
+    "wordpress_writes": 0
   }
 }
