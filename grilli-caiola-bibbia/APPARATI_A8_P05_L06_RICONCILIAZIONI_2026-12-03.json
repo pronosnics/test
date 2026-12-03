@@ -16,12 +16,13 @@
   "checks": {
     "canonical_repeats_exact": true,
     "retired_absent": true,
-    "native_journal_exact": false,
+    "native_journal_exact": true,
     "orphan_exact": true,
     "canonical_orphan_exact": true,
     "quote_2718_exact": true,
     "pending": null,
-    "renderer_positive": 7
+    "renderer_positive": 7,
+    "native_status": "applied"
   },
   "live": {
     "kind": "source_citations",
@@ -504,5 +505,6 @@
       "pdb_notes": "Nessuna determinazione botanica certa a specie.",
       "pdb_editorial_status": "revisionata"
     }
-  }
+  },
+  "comparison_note": "Corrected envelope comparison: atlas-reconcile-status returns data.journal, archived L04 stores inner journal; no live discrepancy."
 }
