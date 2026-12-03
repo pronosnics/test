@@ -119,3 +119,14 @@ Postflight: health/schema identici G02; 3756 pubblicati, fonte #775 466, nessun 
 | Confronto esterno | CI 47086953041 precedente HTTP 200 homepage e sitemap; nuovo fetch web non accessibile, nessuno status deducibile |
 | Ipotesi provider | whitelist server-to-server documentata https://help.altervista.org/it/Connessioni_server-to-server; staff Altervista 20/09/2025 suggerisce sblocco per errore analogo https://forum.it.altervista.org/wordpress/295213-blocco-chiamate-api-custom-plugin-curl-error-56-connect-tunnel-failed-403-a.html; configurazione account non verificata |
 Gate amministrativo: controllare impostazione server-to-server nel pannello; se necessario usare procedura ufficiale autorizzata, altrimenti assistenza provider. Nessuna modifica proxy/TLS, nessun bypass, nessuna nuova scrittura WP/tema/core. Retest limitato dopo conferma. Journal 7db1bce0f335fba41a7af08ca8004e8c6ed0d87f blob 2a2db47dcbc9aeebfcea9c57df0186371709e823 riletto integralmente. L03b aperta, riserve mantenute; L04/L05 e B02–B08 non avviati.
+
+
+## B01-L03b — sblocco provider in attesa, controlli non HTTP (03/12/2026)
+Screenshot: whitelist limitata. Utente conferma identificazione completata e pannello in attesa rimozione whitelist (fino a due ore); sblocco non ancora accertato.
+| Controllo | Esito |
+|---|---|
+| Tema 1.1.2 | 28 file, 86201 byte, tree SHA-256 3347ce0694af48606fc401d0beee7a2588cb098ab2b96042a20a4ebca1f0040f identico alla precedente rilevazione live; build documentale riletta; confronto byte sorgenti GitHub bloccato dallo strumento, non certificato, nessun bypass |
+| Hub | Manifest runtime SHA-256 40c85b2fc940eea365b77deaae8f7b952816db310719a2a50c974c45ea0f5e3d identico; 8/8 conteggi per hub uguali L02, 189/189 membri risolti, 8/8 slug, 3/3 shortcode |
+| Navigation | 11/11 ID uguali L01, 11 candidati pubblici, canonical salvate vuote; primary=3, 7 voci, metodo e fonti figlia di Fonti; permalink /%postname%/; non certifica HTTP |
+| HTTP | Non ripetuto in attesa dello sblocco; precedente blocco proxy aperto |
+Piano retest FASE_B_B01_L03B_PIANO_RETEST_HTTP_2026-12-03.md commit 9d9925763bff2feba46b22123fa52b39dde68e32 blob 6cbc7104ec6af025ab395a16853a2664ba1b3406, rilettura identica. Primo gruppo G0 soltanto homepage + sitemap dopo conferma sblocco e gate; stop su trasporto. G1–G6 candidati non eseguiti. Journal 370a75e4855a91b43065403d55a93641d59cce5b blob 7f30bca79d7bf69fe63457eceb426e7c9ef60771, riletto integralmente. Zero modifiche WP/core/tema, WPVibe, immagini. Riserva backup fisico e permessi live preservata, tutte le riserve precedenti mantenute. L03b aperta; L04/L05 e B02–B08 non avviati.
