@@ -1,0 +1,24 @@
+name: PDB bibliographic SEO fallback offline tests
+on:
+  push:
+    branches: [pdb-bibliographic-seo-candidate]
+permissions:
+  contents: read
+jobs:
+  dry-run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.0', '8.4']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Read-only PHP lint and full dry run
+        env:
+          PHP_VERSION: ${{ matrix.php }}
+        run: |
+          set -eu
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD:/candidate:ro" -w /candidate/progetto-hub/modulo-pdb-bibliographic-seo "php:${PHP_VERSION}-cli" sh -ec 'php -l generator.php; php -l test.php; php test.php'
