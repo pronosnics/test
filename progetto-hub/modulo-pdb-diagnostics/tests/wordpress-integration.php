@@ -48,6 +48,17 @@ if(is_array($seo)){
  gate('metadata unchanged',get_post_meta($first,'_yoast_wpseo_title',true)===$before);
  gate('saved flags and fingerprint',in_array('generic_title_candidate',$seo['rows'][0]['flags'],true)&&strlen($seo['rows'][0]['saved_sha256'])===64&&!$seo['public_http_verified']);
 }
+// Explicit indexable fixture: verifies query compatibility, not the Yoast plugin itself.
+global $wpdb;$t=$wpdb->prefix.'yoast_indexable';
+$wpdb->query("CREATE TABLE $t (id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,object_id BIGINT UNSIGNED,object_type VARCHAR(32),object_sub_type VARCHAR(32),post_status VARCHAR(32),title TEXT,description TEXT,canonical TEXT,permalink TEXT,is_robots_noindex TINYINT,is_robots_nofollow TINYINT)");
+$wpdb->insert($t,['object_id'=>$first,'object_type'=>'post','object_sub_type'=>'pdb_source','post_status'=>'publish','title'=>'Fixture indexed','description'=>'Indexed text','is_robots_noindex'=>1,'is_robots_nofollow'=>0]);
+$writes=[];$watch=function($sql)use(&$writes){if(!preg_match('/^\s*(?:SELECT|SHOW|DESCRIBE|EXPLAIN)\b/i',$sql)){$writes[]=$sql;throw new RuntimeException('Unexpected non-read query during SEO inventory');}return $sql;};
+add_filter('query',$watch,999);
+try{$indexed=$abilities['seo-inventory']->execute(['kind'=>'pdb_source','limit'=>2]);}finally{remove_filter('query',$watch,999);}
+gate('real WP indexable fixture read',is_array($indexed)&&$indexed['indexable_state']==='read'&&$indexed['rows'][0]['indexable']['title']==='Fixture indexed'&&in_array('noindex_candidate',$indexed['rows'][0]['flags'],true));
+gate('no non-read queries during inventory',!$writes);
+$wpdb->query("DROP TABLE $t");
+
 gate('SEO malformed input rejected',is_wp_error($abilities['seo-inventory']->execute(['kind'=>'post'])));
 
 $discover=wp_get_ability('mcp-adapter/discover-abilities');$info=wp_get_ability('mcp-adapter/get-ability-info');$exec=wp_get_ability('mcp-adapter/execute-ability');
