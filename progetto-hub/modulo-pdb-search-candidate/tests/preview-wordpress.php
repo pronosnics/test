@@ -18,6 +18,22 @@ $page=wp_insert_post(['import_id'=>131,'post_type'=>'page','post_status'=>'publi
 if($page!==131)throw new RuntimeException('fixture page');
 $plant=wp_insert_post(['post_type'=>'pdb_plant','post_status'=>'publish','post_title'=>'Fico fixture','post_name'=>'fico-fixture'],true);
 update_post_meta($plant,'pdb_scientific_name','Ficus carica');
+// Disposable pages and image metadata, never real uploads.
+$cover_ids=[];
+foreach([778,8770,8771,8772,8773,8774,8775,8776,8767] as $hub){
+    $id=wp_insert_post(['import_id'=>$hub,'post_type'=>'page','post_status'=>'publish','post_title'=>'Percorso fixture '.$hub,'post_name'=>'percorso-fixture-'.$hub,'post_excerpt'=>'Descrizione fixture '.$hub],true);
+    if($id!==$hub)throw new RuntimeException('fixture hub id');
+    if($hub===8767)continue;
+}
+foreach([778,8770,8771,8772,8773,8774,8775,8776] as $hub){
+    $aid=wp_insert_attachment(['post_title'=>'Cover fixture '.$hub,'post_mime_type'=>'image/png','post_status'=>'inherit','post_parent'=>$hub,'guid'=>home_url('/wp-content/uploads/cover-fixture-'.$hub.'.png')],false,$hub,true);
+    if(is_wp_error($aid))throw new RuntimeException('fixture attachment');
+    update_post_meta($aid,'_wp_attached_file','cover-fixture-'.$hub.'.png');
+    update_post_meta($aid,'_wp_attachment_metadata',['width'=>600,'height'=>480,'file'=>'cover-fixture-'.$hub.'.png','sizes'=>[]]);
+    update_post_meta($aid,'_wp_attachment_image_alt','Illustrazione fixture '.$hub);
+    update_post_meta($hub,'_thumbnail_id',$aid);
+    $cover_ids[$hub]=$aid;
+}
 switch_theme(PDB_B02_Preview::THEME);
 if(function_exists('wp_set_template_globals'))wp_set_template_globals();
 require_once get_stylesheet_directory().'/functions.php';
@@ -78,6 +94,7 @@ gate('actual theme shell and candidate body',strpos($html,'pdb-shell')!==false&&
 gate('public content not rendered inside private preview',strpos($html,'PUBLIC CATALOG FIXTURE')===false);
 gate('actual skip-link id unique',substr_count($html,'id="contenuto"')===1);
 gate('actual one main landmark',preg_match_all('/<main\b/i',$html)===1);
+gate('single primary heading',preg_match_all('/<h1\b/i',$html)===1);
 gate('preview form and reset preserve nonce',strpos($html,'name="pdb_atlas_nonce" value="'.$nonce.'"')!==false&&strpos($html,'pdb_atlas_nonce='.$nonce)!==false);
 gate('actual robots noindex metadata',preg_match('/<meta[^>]+name=["\']robots["\'][^>]+content=["\'][^"\']*noindex/i',$html)===1);
 $nonselect=array_filter($queries,static function($x){return !preg_match('/^\s*SELECT\b/i',$x);});
@@ -102,4 +119,20 @@ gate('landing public count from DB',strpos($landing,'1 scheda')!==false);
 gate('landing no page navigation',strpos($landing,'Pagine dei risultati')===false);
 gate('landing search keeps nonce',strpos($landing,'name="pdb_atlas_nonce" value="'.$nonce.'"')!==false);
 gate('landing native GET',strpos($landing,'type="search"')!==false&&strpos($landing,'method="get"')!==false);
+gate('eight actual thematic cards',substr_count($landing,'class="pdb-b02-path-card has-cover"')===8);
+gate('eight existing cover alt labels',substr_count($landing,'alt="Illustrazione fixture ')===8);
+gate('existing hub descriptions',strpos($landing,'Descrizione fixture 8776')!==false);
+gate('hub index separate link',substr_count($landing,'class="pdb-b02-path-index"')===1);
+gate('one landing heading',preg_match_all('/<h1\\b/i',$landing)===1);
+gate('public page cover allowed',PDB_B02_Presentation::image(778,'page')!==null);
+gate('page not treated as plant',PDB_B02_Presentation::image(778)===null);
+wp_update_post(['ID'=>8770,'post_status'=>'draft']);
+gate('draft hub cover rejected',PDB_B02_Presentation::image(8770,'page')===null);
+wp_update_post(['ID'=>8771,'post_password'=>'fixture']);
+gate('password hub cover rejected',PDB_B02_Presentation::image(8771,'page')===null);
+wp_update_post(['ID'=>$cover_ids[8772],'post_parent'=>8770]);
+gate('nonpublic attachment parent rejected',PDB_B02_Presentation::image(8772,'page')===null);
+$filtered=PDB_B02_Interface::wordpress($wpdb,PDB_B02_Presentation::local_url(get_permalink(131),home_url('/')),[],PDB_B02_Preview::$route);
+gate('draft and protected paths omitted',strpos($filtered,'Descrizione fixture 8770')===false&&strpos($filtered,'Descrizione fixture 8771')===false);
+gate('invalid cover not substituted',strpos($filtered,'Descrizione fixture 8772')!==false&&strpos($filtered,'alt="Illustrazione fixture 8772"')===false);
 echo "PREVIEW WP RESULT $n checks, $fail failed\n";exit($fail?1:0);
