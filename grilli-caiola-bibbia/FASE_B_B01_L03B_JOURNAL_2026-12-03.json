@@ -2,7 +2,7 @@
   "phase": "B01-L03b",
   "date": "2026-12-03",
   "authorization": "User proceeded after candidate 0.1.1 and package report; authorized controlled preflight and installation subject to prerequisites; no other phase or WPVibe.",
-  "status": "installed_and_active_confirmed_partial_live_validation_http_transport_blocked",
+  "status": "active_partial_validation_cross_module_proxy_confirmed_admin_check_required",
   "package": {
     "version": "0.1.1",
     "source_blob": "230d2cc1cfeee8eab88f4d9207368e8117f6f915",
@@ -206,6 +206,75 @@
       "core_changes": 0,
       "wpvibe_calls": 0,
       "images": 0,
+      "other_phases_started": false
+    }
+  },
+  "proxy_investigation_2026_12_03": {
+    "authorization": "User proceeded with investigation; no configuration changes or bypass.",
+    "candidate_source_blob": "230d2cc1cfeee8eab88f4d9207368e8117f6f915",
+    "code_review": {
+      "dns_gate_precedes_transport": true,
+      "wp_safe_remote_get": true,
+      "sslverify": true,
+      "manual_redirect": true,
+      "classification": "CONNECT tunnel error mapped to proxy_connect; no origin response status",
+      "no_change": true
+    },
+    "independent_core_probe": {
+      "ability": "pdb/atlas-public-audit",
+      "id": 129,
+      "mode": "http",
+      "checked_at_gmt": "2026-12-03T10:50:13+00:00",
+      "http_attempted": true,
+      "public_http_verified": false,
+      "dom_parsed": false,
+      "error_code": "http_request_failed",
+      "error_message": "cURL error 56: CONNECT tunnel failed, response 403"
+    },
+    "local_control": {
+      "ability": "pdb/atlas-public-audit",
+      "id": 129,
+      "mode": "local",
+      "checked_at_gmt": "2026-12-03T10:50:16+00:00",
+      "local_main_audit_complete": true,
+      "local_rendered": true,
+      "dom_parsed": true,
+      "local_bytes": 62242,
+      "local_sha256": "6f8706f18eefdce010b68b70dce13d2e8f364ad1106aa89d0aaf6abbdc026219",
+      "main_found": true,
+      "h1_count": 1,
+      "images": 4,
+      "missing_alt": 0,
+      "links": 143,
+      "internal_links": 94,
+      "public_http_verified": false,
+      "limits": "Authenticated local main only, not public response, head or browser."
+    },
+    "external": {
+      "prior_ci_run": 47086953041,
+      "prior_home_status": 200,
+      "prior_sitemap_status": 200,
+      "current_web_fetch": "Homepage and sitemap not accessible via web fetch tool; no status or origin conclusion. Prior CI evidence historical, not repeated.",
+      "sources": [
+        {
+          "url": "https://help.altervista.org/it/Connessioni_server-to-server",
+          "description": "Official wiki documents default whitelist, identity verification for broader access, ports 80/443; page last edited 2015."
+        },
+        {
+          "url": "https://forum.it.altervista.org/wordpress/295213-blocco-chiamate-api-custom-plugin-curl-error-56-connect-tunnel-failed-403-a.html",
+          "description": "Altervista staff response 2025-09-20 suggests enabling server-to-server in Settings for same CONNECT error; analogous case, not account-specific proof."
+        }
+      ]
+    },
+    "finding": "Failure reproduced using unchanged scientific core and diagnostics module; strong evidence shared server HTTP transport/proxy, account-specific cause not confirmed. Successful local main is independent of loopback.",
+    "next": "Administrator inspect Server to Server setting and account restriction; use official provider-supported procedure only if needed and authorized, do not disclose codes. If already enabled contact Altervista with exact sanitized error and request loopback HTTPS diagnosis. Then one bounded homepage and sitemap retest. No downgrade, disable TLS, proxy bypass or blanket automatic configuration change.",
+    "constraints": {
+      "wordpress_writes": 0,
+      "theme_writes": 0,
+      "core_changes": 0,
+      "wpvibe_calls": 0,
+      "images": 0,
+      "previous_reserves_preserved": true,
       "other_phases_started": false
     }
   }
