@@ -70,3 +70,15 @@ Branch pdbdiag-b01-l03a-isolated-ci, sorgente e fixture approvati immutati. Work
 | B01-F15 | Registro WP reale, categoria site, schemi e adapter MCP non testati | Aperto |
 | B01-F02–F08 | DNS/TLS/HTTP reali e proxy non testati; test fixture rete disabilitata | Aperto |
 Journal commit 28187520195b176a86359e566e3c72857d73e56f, blob 56bf44255982a4446d904b39b93f24b96214b6c7, rilettura identica. Evidenze: https://github.com/pronosnics/test/actions/runs/47085500466 e https://github.com/pronosnics/test/actions/runs/47085625196. ZIP bloccata; nessun cambio al sorgente approvato, nessuna installazione/attivazione, nessuna scrittura WP/tema, WPVibe o immagini. L03b/L04/L05 e B02–B08 non avviati.
+
+
+## Addendum B01-L03a — candidato 0.1.1, 03/12/2026
+| ID | Esito | Evidenza / limite |
+|---|---|---|
+| B01-F09–F12 / DIAG-001–003 | CORRETTI nelle fixture | UTF-8 HTML esplicito, namespace sitemap e singolo loc assoluto non vuoto; distinzione XML parsed/struttura valida; non XSD completo. |
+| B01-F09–F15 | PASS CI PHP/DOM | Run 47086365359: 115/115 ciascuno su PHP 7.4.33, 8.0.30 e 8.4.28; 345 asserzioni, zero fail/skip. |
+| B01-F15 | PASS integrazione reale isolata | Run 47086678052 e 47086953041: 56/56; WordPress 7.1.5, PHP 8.3.37, MCP Adapter 0.7.1; sette abilità registrate e discoverable, schemi e permessi reali, invocazione PHP delle meta-ability. Non sessione MCP remota completa né multisite reale. |
+| B01-F02–F08 | PASS HTTP da CI | Run 47086953041, 12/12: homepage e sitemap HTTP 200, hash corpo, nessuna troncatura, sitemap 12 elementi valida; DNS/TLS/allowlist/limiti richieste verificati. Non certifica loopback/proxy dell'hosting; redirect/timeout/troncatura avversi solo fixture. |
+| B01-F01/F11–F14 | Fixture e diagnostica implementate; live aperto | Nessuna scrittura o audit menu/tema live; verificare ambiente hosting, backup, invarianti e permessi solo in L03b autorizzata. |
+| Gate pacchetto | PASS, in attesa di approvazione | Run 47087350513 artifact 15709791202; ZIP interno pdb-diagnostics-0.1.1.zip, 10921 byte, SHA-256 a62c227792d5813a8d477af2330f9f10f60cf52dc1d77adda6ef5a292ee05824. Quattro file esatti verificati; checksum OK, documentazione e rollback inclusi. |
+Candidato 0.1.1 esclusivamente branch pdbdiag-b01-l03a-isolated-ci, sorgente blob 230d2cc1cfeee8eab88f4d9207368e8117f6f915, 0.1.0 su main invariato blob 3ed26e00aecba353059b211428a58e5a386563c8. Totale 413 asserzioni positive (senza ricontare run WP ripetuto), zero fallimenti. [Pacchetto](https://github.com/pronosnics/test/actions/runs/47087350513/artifacts/15709791202) con ZIP interno e SHA256SUMS.txt; scadenza artifact 02/01/2027. Journal commit 57aa8a5bbaacd66fe9cf6b626cdac5e0d5bb0a1f blob 49a5abcee9c8fa7b38508657c1dbf9c87cd03d31, rilettura identica. Nessuna installazione o attivazione sul sito; solo WordPress temporaneo CI. Nessuna modifica tema/core scientifico/WPVibe/immagini. A1–A8 chiuse con riserve; L03b/L04/L05 e B02–B08 non avviati.
