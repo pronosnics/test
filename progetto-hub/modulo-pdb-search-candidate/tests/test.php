@@ -14,7 +14,9 @@ row(129,'pdb_plant','Olea europaea',['pdb_scientific_name'=>'Olea europaea','pdb
 row(143,'pdb_plant','Vite',[],['body_match'=>true]),
 row(140,'pdb_term','Zayit',['pdb_original_script'=>'זַיִת','pdb_transliteration'=>'zayit','pdb_lexicon_ref'=>'BDB/Strong H2132; H8081']),
 row(145,'pdb_term','Ámpelos',['pdb_original_script'=>'ἄμπελος','pdb_transliteration'=>'ámpelos']),
-row(999,'pdb_term','Other',['pdb_lexicon_ref'=>'H21320']),
+row(999,'pdb_term','Other H21320',['pdb_lexicon_ref'=>'H21320'],['body_match'=>true]),
+row(994,'pdb_term','Other lexical mention',[],['body_match'=>true]),
+row(993,'pdb_plant','Other H2132',[]),
 row(998,'pdb_plant','ulivo',['pdb_vernacular_names'=>'ulivo'],['password'=>'secret']),
 row(997,'pdb_plant','ulivo',['pdb_vernacular_names'=>'ulivo'],['status'=>'draft']),
 row(996,'pdb_plant','ulivo',['pdb_vernacular_names'=>'ulivo'],['password'=>null]),
@@ -32,6 +34,7 @@ gate('Greek uppercase unaccented',ids(search($rows,'ΑΜΠΕΛΟΣ','pdb_term'))
 gate('Greek decomposed',ids(search($rows,"α\u{0313}\u{0301}μπελος",'pdb_term'))===[145]);
 gate('Latin transliteration',ids(search($rows,'ampelos','pdb_term'))===[145]);
 gate('Strong whole token not numeric prefix',ids(search($rows,'H2132','pdb_term'))===[140]);
+gate('Strong title prefix and generic body matches excluded',!array_intersect([999,994,993],ids(search($rows,'H2132'))));
 gate('Strong relevance not equivalence',search($rows,'H2132','pdb_term')['items'][0]['match']==='lexicon_reference_pertinence_unverified');
 gate('word boundaries retained',!PDB_B02_Search::eq(PDB_B02_Search::fold('ab cd'),PDB_B02_Search::fold('abcd')));
 gate('invalid type',isset(search($rows,'ulivo','x')['error']));
