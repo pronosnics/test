@@ -9,7 +9,8 @@ for(const width of [320,360,390,768,1280]){
   const d=frame.contentDocument,w=frame.contentWindow,form=d.querySelector('form');
   check(w.innerWidth===width && d.documentElement.clientWidth>0,'viewport '+width+' inner='+w.innerWidth+' client='+d.documentElement.clientWidth);
   check(d.documentElement.scrollWidth<=d.documentElement.clientWidth,'no overflow '+width+' scroll='+d.documentElement.scrollWidth+' client='+d.documentElement.clientWidth);
-  check(w.getComputedStyle(d.querySelector('.pdb-b02-cards')).gridTemplateColumns.split(' ').length===(width>=1024?3:width>=640?2:1),'columns '+width);
+  check(w.getComputedStyle(d.querySelector('.pdb-b02-cards')).gridTemplateColumns.split(' ').length===(width>=640?2:1),'columns '+width);
+  if(width>=1024)check(w.getComputedStyle(d.querySelector('.pdb-b02')).display==='grid'&&form.getBoundingClientRect().right<=d.querySelector('.pdb-b02-results-panel').getBoundingClientRect().left,'desktop sidebar');
   const get=k=>form.elements.namedItem('pdb_search['+k+']');
   check(!get('family_id').disabled&&get('book').disabled,'direct plant filters '+width);
   check(w.getComputedStyle(get('book').closest('label')).display==='none','inactive hidden '+width);
