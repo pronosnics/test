@@ -1,0 +1,715 @@
+{
+  "phase": "A8-P06-G04",
+  "date": "2026-12-03",
+  "status": "documentary_final_audit_complete_closure_proposed_pending_explicit_user_approval",
+  "approval": "User explicitly approved G03, 398 index entries, 170 bibliographic/sitographic elements, 466 #775 relations, 24 candidates and all reserves; authorized G04 only; no formal closure of A8/phase A or B launch.",
+  "gate": {
+    "plugin": "pdb-atlante 0.2.15",
+    "health_exact_G02": true,
+    "schema_exact_G02": true,
+    "backup_started_site": "2026-12-03T08:42:06+01:00",
+    "age_seconds": 5389,
+    "standard_components": 5,
+    "metadata_valid": true,
+    "manifest_consistent": true,
+    "physical_files_verified": false,
+    "restore_tested": false,
+    "pending": null,
+    "coverage_live_exact_G03": true,
+    "orphans_live": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "drafts_live": [
+      5599,
+      3415
+    ]
+  },
+  "manifest": {
+    "verification": "G04 full fetch and JSON parse of G01 (18), G02 (26), G03 (8) manifest references in bounded batches; 51 literal matches/52 references; one historical malformed reference documented below. G01 130 historical checks retained, not recursively repeated. A1–A7 nine dossier/approval files and A8 ten approval-chain files fetched and matched separately. Historical G01 matrix/roadmap blobs superseded by subsequent append-only updates; not considered current expected blobs.",
+    "groups": [
+      {
+        "journal": "APPARATI_A8_P06_G01_JOURNAL_2026-12-03.json",
+        "journal_blob": "a07b73b3ccbb7339816befa6f8361b9df109c73c",
+        "entries": [
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_P02_B01_2026-12-03.json",
+            "expected_blob": "2be6424e493cf9f42264e350cc14da9866fd9c59",
+            "actual_blob": "2be6424e493cf9f42264e350cc14da9866fd9c59",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_P02_B02_2026-12-03.json",
+            "expected_blob": "66a168a77632cfb0108a3496030f7ce7b7ada217",
+            "actual_blob": "66a168a77632cfb0108a3496030f7ce7b7ada217",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_L06_B01_2026-12-03.json",
+            "expected_blob": "103714b2c27c943334e0d011bdcd4b1e273248d9",
+            "actual_blob": "103714b2c27c943334e0d011bdcd4b1e273248d9",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_L06_B02_2026-12-03.json",
+            "expected_blob": "1bb69c3a1d8cfb0bf7d1bf68edbf948de684ccae",
+            "actual_blob": "1bb69c3a1d8cfb0bf7d1bf68edbf948de684ccae",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_GATE_2026-12-03.json",
+            "expected_blob": "e37d63a513c3a0d25811f6cbf6f39185416df442",
+            "actual_blob": "e37d63a513c3a0d25811f6cbf6f39185416df442",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_P03_2026-12-03.json",
+            "expected_blob": "dfb29c3d81a2a700a5d28623e61680deb0d49b15",
+            "actual_blob": "dfb29c3d81a2a700a5d28623e61680deb0d49b15",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_L01_B01_2026-12-03.json",
+            "expected_blob": "692e70c8fec6efff7106f52ffe7eafa74239738c",
+            "actual_blob": "692e70c8fec6efff7106f52ffe7eafa74239738c",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_L01_L02_2026-12-03.json",
+            "expected_blob": "c5e88ae0f4bfcfdc85b56841a602dc10cfe4dcef",
+            "actual_blob": "c5e88ae0f4bfcfdc85b56841a602dc10cfe4dcef",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_L03_2026-12-03.json",
+            "expected_blob": "7d558221a078866f93e95ea382e84348b90d28b7",
+            "actual_blob": "7d558221a078866f93e95ea382e84348b90d28b7",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_P04_2026-12-03.json",
+            "expected_blob": "11bc61ff22209b8648ddf5f63c2fe4c7ae68fca1",
+            "actual_blob": "11bc61ff22209b8648ddf5f63c2fe4c7ae68fca1",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_P04_SUB_B01_2026-12-03.json",
+            "expected_blob": "c5ac40af528a52cbf28bba5bdd16dd97653806e8",
+            "actual_blob": "c5ac40af528a52cbf28bba5bdd16dd97653806e8",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_P04_SUB_B02_2026-12-03.json",
+            "expected_blob": "2c50df98648803175c76d684593d8d1ce5b33927",
+            "actual_blob": "2c50df98648803175c76d684593d8d1ce5b33927",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_L03_SUB_B01_2026-12-03.json",
+            "expected_blob": "771fab8a7a34778a42e0e46ac2abceefc67a9b",
+            "actual_blob": "771fab8a7a34778a42e0e46ac2abcebaefc67a9b",
+            "parsed": true,
+            "exact": false
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_L03_SUB_B02_2026-12-03.json",
+            "expected_blob": "06960287b57a23537123c5a1ef0868b08943c397",
+            "actual_blob": "06960287b57a23537123c5a1ef0868b08943c397",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_P03_ADDENDUM_2026-12-03.json",
+            "expected_blob": "50b4ba01932fc7a44a653b55dcda298723c847bf",
+            "actual_blob": "50b4ba01932fc7a44a653b55dcda298723c847bf",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_MANIFEST_COMPLEMENTARE_2026-12-03.json",
+            "expected_blob": "834593f534066c80c2d45572c96a53ad880443c5",
+            "actual_blob": "834593f534066c80c2d45572c96a53ad880443c5",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_APPROVAZIONI_A1_A7_2026-12-03.json",
+            "expected_blob": "73ad90bd5dd2e67f0f87c275d0f53d9f55080dfa",
+            "actual_blob": "73ad90bd5dd2e67f0f87c275d0f53d9f55080dfa",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G01_APPROVAZIONI_A8_2026-12-03.json",
+            "expected_blob": "d9c9edcdfc0cde106d5f16aa96f66ba233397b1b",
+            "actual_blob": "d9c9edcdfc0cde106d5f16aa96f66ba233397b1b",
+            "parsed": true,
+            "exact": true
+          }
+        ]
+      },
+      {
+        "journal": "APPARATI_A8_P06_G02_JOURNAL_2026-12-03.json",
+        "journal_blob": "2bdfaab841acc7c41fb45dedc1f3ff95ef7ad90e",
+        "entries": [
+          {
+            "file": "APPARATI_A8_P06_G02_GATE_2026-12-03.json",
+            "expected_blob": "1d306ddef21f44d54ff89ecbfadb503f9a9abae4",
+            "actual_blob": "1d306ddef21f44d54ff89ecbfadb503f9a9abae4",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_pdb_plant_2026-12-03.json",
+            "expected_blob": "7cac801fd04422f70e4d09ed1971cda1f95d343e",
+            "actual_blob": "7cac801fd04422f70e4d09ed1971cda1f95d343e",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_pdb_quote_2026-12-03.json",
+            "expected_blob": "87b7d1e9569b51df2705aedf040235d356ea002a",
+            "actual_blob": "87b7d1e9569b51df2705aedf040235d356ea002a",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_pdb_term_2026-12-03.json",
+            "expected_blob": "3c5012d1c1211080dde48090d736d72d2907ec52",
+            "actual_blob": "3c5012d1c1211080dde48090d736d72d2907ec52",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_pdb_medicine_2026-12-03.json",
+            "expected_blob": "6bcb62123cbb5c7ede4f4589fa6dfd67656739b4",
+            "actual_blob": "6bcb62123cbb5c7ede4f4589fa6dfd67656739b4",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_pdb_source_B01_2026-12-03.json",
+            "expected_blob": "69b6d35254f0ac09ba0cf2673c103177bf784c40",
+            "actual_blob": "69b6d35254f0ac09ba0cf2673c103177bf784c40",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_pdb_source_B02_2026-12-03.json",
+            "expected_blob": "22861792c3582dadf1f61d9af3bf388ea0f8a4d4",
+            "actual_blob": "22861792c3582dadf1f61d9af3bf388ea0f8a4d4",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_pdb_source_B03_2026-12-03.json",
+            "expected_blob": "7984ba377a727a4d754e511970c5432801749c68",
+            "actual_blob": "7984ba377a727a4d754e511970c5432801749c68",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_pdb_source_B04_2026-12-03.json",
+            "expected_blob": "41e8b15df24768d99de8e088c8dd075d33d0b789",
+            "actual_blob": "41e8b15df24768d99de8e088c8dd075d33d0b789",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_source_citations_B01_2026-12-03.json",
+            "expected_blob": "a7029e6ecc0b375d93674a34ebba3d599e9286e0",
+            "actual_blob": "a7029e6ecc0b375d93674a34ebba3d599e9286e0",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_source_citations_B02_2026-12-03.json",
+            "expected_blob": "0d2fcc3143e06aef86aaef825cb9c8dfcc1b9cc4",
+            "actual_blob": "0d2fcc3143e06aef86aaef825cb9c8dfcc1b9cc4",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_source_citations_B03_2026-12-03.json",
+            "expected_blob": "5c9c114e296c0d25de097f49b753b7cea19a0978",
+            "actual_blob": "5c9c114e296c0d25de097f49b753b7cea19a0978",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_source_citations_B04_2026-12-03.json",
+            "expected_blob": "99cc0b22f912b00da0319ccf106c0e197f6840d6",
+            "actual_blob": "99cc0b22f912b00da0319ccf106c0e197f6840d6",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_passage_terms_2026-12-03.json",
+            "expected_blob": "0e16b1126a831818b2b8bb9211bfe91b8457e0ca",
+            "actual_blob": "0e16b1126a831818b2b8bb9211bfe91b8457e0ca",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_INV_identifications_2026-12-03.json",
+            "expected_blob": "20ec4e69b545d370d6755111c73238779be0fc0c",
+            "actual_blob": "20ec4e69b545d370d6755111c73238779be0fc0c",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_DELTA_CPT_B01_2026-12-03.json",
+            "expected_blob": "feed75d21ae444a4396d686ca2608e68ac220994",
+            "actual_blob": "feed75d21ae444a4396d686ca2608e68ac220994",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_DELTA_CPT_B02_2026-12-03.json",
+            "expected_blob": "a2228a2c68afbe466fe58164b3621b19986ef95d",
+            "actual_blob": "a2228a2c68afbe466fe58164b3621b19986ef95d",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_DELTA_CITAZIONI_B01_2026-12-03.json",
+            "expected_blob": "07619949a7f629e88d643b1c27f78253ac9dd663",
+            "actual_blob": "07619949a7f629e88d643b1c27f78253ac9dd663",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_DELTA_CITAZIONI_B02_2026-12-03.json",
+            "expected_blob": "8632ab7fd2889c6925744a3d0bf4ca35ca17a6e5",
+            "actual_blob": "8632ab7fd2889c6925744a3d0bf4ca35ca17a6e5",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_DELTA_RELAZIONI_L06_2026-12-03.json",
+            "expected_blob": "e80c7b78cfaa20a99afa5432e7c30bd6380b8190",
+            "actual_blob": "e80c7b78cfaa20a99afa5432e7c30bd6380b8190",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_AUDIT_CPT_2026-12-03.json",
+            "expected_blob": "ef68caaa91f2f7cb6347e5d6c684a5f76c26c9c4",
+            "actual_blob": "ef68caaa91f2f7cb6347e5d6c684a5f76c26c9c4",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_AUDIT_INTEGRITA_2026-12-03.json",
+            "expected_blob": "a78984a8e78acbfb1e5b09540a89f6614371dc14",
+            "actual_blob": "a78984a8e78acbfb1e5b09540a89f6614371dc14",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_RILETTURA_ETICHETTE_2026-12-03.json",
+            "expected_blob": "6ce5cc54be4328e0e7220e8a22ac24594093e8a4",
+            "actual_blob": "6ce5cc54be4328e0e7220e8a22ac24594093e8a4",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_RILETTURA_LINK_B01_2026-12-03.json",
+            "expected_blob": "f3d874e99a593b3ffff1890fa409a3c91b609701",
+            "actual_blob": "f3d874e99a593b3ffff1890fa409a3c91b609701",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_RILETTURA_LINK_B02_2026-12-03.json",
+            "expected_blob": "824dbc184f03afd5a00422b7ed989e809a460de5",
+            "actual_blob": "824dbc184f03afd5a00422b7ed989e809a460de5",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_RILETTURA_LINK_B03_2026-12-03.json",
+            "expected_blob": "902f485e1653f7e4e1e2cceaf7a2099821926697",
+            "actual_blob": "902f485e1653f7e4e1e2cceaf7a2099821926697",
+            "parsed": true,
+            "exact": true
+          }
+        ]
+      },
+      {
+        "journal": "APPARATI_A8_P06_G03_JOURNAL_2026-12-03.json",
+        "journal_blob": "6403c762006f78ec4457fd4051c356d63a81211b",
+        "entries": [
+          {
+            "file": "APPARATI_A8_P06_G03_INDICE_2026-12-03.json",
+            "expected_blob": "36fa68edc5f30c409fcddf315549077cefb57180",
+            "actual_blob": "36fa68edc5f30c409fcddf315549077cefb57180",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G03_BIBLIOGRAFIA_2026-12-03.json",
+            "expected_blob": "607b25707a5c6ac1339caf8a203eec625bdaf80e",
+            "actual_blob": "607b25707a5c6ac1339caf8a203eec625bdaf80e",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G03_FONTE775_2026-12-03.json",
+            "expected_blob": "aca9687ce3e2a9338dcc6898d894037d3841bb57",
+            "actual_blob": "aca9687ce3e2a9338dcc6898d894037d3841bb57",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G03_CANDIDATI_2026-12-03.json",
+            "expected_blob": "c9aaa076cf19ba49217ee8469eef5ee2e84250bc",
+            "actual_blob": "c9aaa076cf19ba49217ee8469eef5ee2e84250bc",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_GATE_2026-12-03.json",
+            "expected_blob": "1d306ddef21f44d54ff89ecbfadb503f9a9abae4",
+            "actual_blob": "1d306ddef21f44d54ff89ecbfadb503f9a9abae4",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_G02_JOURNAL_2026-12-03.json",
+            "expected_blob": "2bdfaab841acc7c41fb45dedc1f3ff95ef7ad90e",
+            "actual_blob": "2bdfaab841acc7c41fb45dedc1f3ff95ef7ad90e",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P06_PIANO_AUDIT_FINALE_2026-12-03.json",
+            "expected_blob": "fcf312934892ee214ea3956ea9799ee92c93c4d4",
+            "actual_blob": "fcf312934892ee214ea3956ea9799ee92c93c4d4",
+            "parsed": true,
+            "exact": true
+          },
+          {
+            "file": "APPARATI_A8_P04_L05_JOURNAL_2026-12-03.json",
+            "expected_blob": "a498b5ce7cff5841eb665df55ac30e2817f229fd",
+            "actual_blob": "a498b5ce7cff5841eb665df55ac30e2817f229fd",
+            "parsed": true,
+            "exact": true
+          }
+        ]
+      }
+    ],
+    "exception": {
+      "file": "APPARATI_A8_P06_G01_MANIFEST_L03_SUB_B01_2026-12-03.json",
+      "recorded": "771fab8a7a34778a42e0e46ac2abceefc67a9b",
+      "actual": "771fab8a7a34778a42e0e46ac2abcebaefc67a9b",
+      "historical_commit": "13d316771b6a761c83e9a2ef41a65f5a3e32a1ab",
+      "historical_content_identical": true,
+      "child_files_verified": 8,
+      "child_blob_matches": 8,
+      "decision": "38-character historical transcription error; correct reference by addendum only, preserve G01 unchanged. No evidence of changed contents."
+    },
+    "execution_note": "One composite 26-entry read exceeded tool-call limit; all entries subsequently reread in bounded batches."
+  },
+  "approvals": {
+    "A1_A3": "cumulative closure confirmed; original standalone approvals not independently recovered",
+    "A4": "later matrix explicit approval, historical report pending preserved",
+    "A5_A6": "approved final journals",
+    "A7": "separate approval",
+    "A8_P01_P05": "approval chain archived and 10/10 documents matched; P05 closed",
+    "G01": "approved by subsequent G02 authorization",
+    "G02": "approved by subsequent G03 authorization",
+    "G03": "explicitly approved in current user instruction",
+    "G04": "awaiting approval",
+    "A8_phase_A": "not formally closed"
+  },
+  "balance": {
+    "A1": "Critical notes on text, anthroponyms, environmental references and canon; do not treat names, imports or frequencies as species evidence. CEI 1Mac7 and facsimile reserve.",
+    "A2": "T2 77 AT, 29 NT; 21 literal intersection, 85 union, 22/84 if lily assimilated, not historical 23/83. T3 27 rows in 7 groups. 36 nominal and 49 contextual/controversial mappings; #170 applied and scientific uncertainty preserved.",
+    "A3": "110 illustrated entries matched by monograph page in T4/T5; R04 historical balance 160 monographs, 196 sources, 463 links; retain all R04 documentary/technical reservations, not a new verification.",
+    "A4": "113/113 index rows; 18 new botanical, 17 medicinal, 22 contextual integrations; 199 new sources, 320 structured relations including 28 identifications; three nomenclatural reserves.",
+    "A5": "250/250 data rows; 1225/1110/1190 historical counts differ, not independent corpus totals; 10 passages, 21 terms, 42 sources, 168 relations.",
+    "A6": "67 reference links, 53 assertions; 17 new passages, 38 sources, 73 bibliographic links, 9 term links, 10 identifications; distinguish symbolism/anthroponymy from direct botanical occurrences.",
+    "A7": "81 rows, 552 forms, 73 individual reviews; 40 lemmas + 1 locution, 77 sources, 131 source citations; 28 unresolved/comparative and 4 contextual unpublished.",
+    "A8": "P01–P05 and G01–G03 approved; 3758 records (3756 published, 2 drafts), 8661 relations (7411 source, 500 passage-term, 750 identifications); 398 index, 170 bibliographic, 466 #775 links; 24 candidates 20 applied, 3 suspended, 1 excluded."
+  },
+  "final_inventory_documentary": {
+    "total": 3758,
+    "published": 3756,
+    "drafts": 2,
+    "unique": 3758,
+    "counts": {
+      "pdb_plant": {
+        "publish": 261
+      },
+      "pdb_quote": {
+        "publish": 390
+      },
+      "pdb_term": {
+        "publish": 251
+      },
+      "pdb_medicine": {
+        "publish": 218,
+        "draft": 1
+      },
+      "pdb_source": {
+        "publish": 2636,
+        "draft": 1
+      }
+    },
+    "draft_ids": [
+      5599,
+      3415
+    ],
+    "id_status_modified_map_exact_P02": true,
+    "added": 0,
+    "removed": 0,
+    "metadata_changes_authorized_quote_ids": [
+      195,
+      271,
+      274,
+      382
+    ],
+    "other_exported_changes": 0
+  },
+  "relations_documentary": {
+    "P02": {
+      "source_citations": 7399,
+      "passage_terms": 500,
+      "identifications": 750,
+      "total": 8649
+    },
+    "L06": {
+      "source_citations": 7411,
+      "passage_terms": 500,
+      "identifications": 750,
+      "total": 8661
+    },
+    "G02": {
+      "source_citations": 7411,
+      "passage_terms": 500,
+      "identifications": 750,
+      "total": 8661
+    },
+    "L06_structural_exact": true,
+    "added_ids": [
+      7539,
+      7540,
+      7541,
+      7542,
+      7543,
+      7544,
+      7545,
+      7546,
+      7547,
+      7548,
+      7549,
+      7550,
+      7551,
+      7552
+    ],
+    "retired_ids": [
+      1866,
+      1867
+    ],
+    "other_structural_changes": 0,
+    "unique_by_table": true,
+    "source775": 466
+  },
+  "integrity_documentary": {
+    "known_orphans": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "new_orphans": 0,
+    "other_missing_non_null_endpoints": 0,
+    "null_term_id": 131,
+    "null_quote_id": 1,
+    "nulls_exact_P02": true,
+    "draft_5599_links": 6,
+    "identification_statuses": {
+      "consolidata": 118,
+      "probabile": 117,
+      "controversa": 515
+    },
+    "duplicate_groups": {
+      "editorial_titles": 0,
+      "slugs": 0,
+      "doi": 5,
+      "isbn_normalized": 2,
+      "url": 25,
+      "full_title": 16,
+      "source_object_P02": 188,
+      "source_object_G02": 186,
+      "passage_terms": 0,
+      "identification_same_entities": 4,
+      "quote_coordinates": 3,
+      "term_lexicon_ref": 1,
+      "term_script_language": 1
+    },
+    "duplicate_note": "ISBN raw grouping differed in members but both counts were 2; applying P02 normalization (spaces/hyphens) restores exact groups. No database change. Repeated source/object groups reduced solely by #1866/#1867. No automatic semantic deduplication.",
+    "unlinked_terms": [
+      8710,
+      8716
+    ],
+    "unlinked_published_sources": 29,
+    "capua_pair_count": 0
+  },
+  "coverage": {
+    "counts": {
+      "pdb_plant": {
+        "total": 261,
+        "with_sources": 261,
+        "without_sources": 0
+      },
+      "pdb_quote": {
+        "total": 390,
+        "with_sources": 390,
+        "without_sources": 0
+      },
+      "pdb_term": {
+        "total": 251,
+        "with_sources": 249,
+        "without_sources": 2
+      },
+      "pdb_medicine": {
+        "total": 218,
+        "with_sources": 218,
+        "without_sources": 0
+      },
+      "pdb_source": {
+        "total": 2636,
+        "with_sources": 2607,
+        "without_sources": 29
+      }
+    },
+    "plant_review_signals": 39,
+    "unlinked_terms": [
+      {
+        "id": 8710,
+        "title": "Akánthinos — ἀκάνθινος (G174), «di spine»",
+        "lexicon_ref": "https://studybible.info/strongs/G174",
+        "version": "2026-11-28 06:37:22",
+        "decision": "retain explicit lexical URL; candidate new dedicated source after verification",
+        "reserve": "G174/G173 historical dossier distinguishes forms, existing botanical sources do not certify morphology; source URL not found in P02."
+      },
+      {
+        "id": 8716,
+        "title": "Othónion — ὀθόνιον (G3608), i teli nel Vangelo di Giovanni",
+        "lexicon_ref": "https://biblehub.com/greek/3608.htm",
+        "version": "2026-11-28 06:37:28",
+        "decision": "retain explicit lexical URL; candidate new dedicated source after verification",
+        "reserve": "G3608 specific morphology not certified by existing Gv19:39–40 sources; #6377 only documents plural comparison; exact lexical URL not in P02."
+      }
+    ],
+    "unlinked_sources": 29,
+    "hub": 19,
+    "same_work": 9,
+    "excluded_conditional": 1,
+    "policy": "No artificial 100% coverage; 39 review signals not established omissions."
+  },
+  "reserves": {
+    "policy": "All earlier matrix and chapter reserves remain authoritative in full, no closure inferred. No artificial coverage. No new independent collation.",
+    "specific": {
+      "all_previous": "Full historical matrix, chapter matrices and G01 authoritative; no deletion/reopening; BIB-R05 planned only.",
+      "orphan_1056_1058": "technical hold",
+      "orphan_1059": "CIR/Post p748 scientific reserve; preserve",
+      "canonical_1055_4108": "do not merge",
+      "Capua": "excluded",
+      "BIB_R05": "planned_not_started",
+      "native_orphan_fingerprints": "not exposed on readonly reads",
+      "other": "facsimiles/apices; H5669/H6016/H1061/H1063; Ap15:6; myrtos; 28 comparative/unresolved and four unpublished contextual forms; RANGE/LOC/LEX/CIR/COVERAGE/NATIVE/BACKUP and all earlier reserves",
+      "known_orphans": [
+        1056,
+        1057,
+        1058,
+        1059
+      ],
+      "drafts": [
+        5599,
+        3415
+      ],
+      "coverage": "unchanged",
+      "philology": {
+        "H1303": {
+          "main": 2094,
+          "complement": 2713,
+          "versions": [
+            "2026-12-02 13:04:27",
+            "2026-12-02 13:04:32"
+          ],
+          "direct_source_counts": [
+            6,
+            2
+          ],
+          "passage_terms": [
+            2,
+            2
+          ],
+          "identifications": [
+            8,
+            4
+          ],
+          "decision": "A7 already inserted mutual cross-reference and clarified single lemma, preserve both, no merge; vocalization reserve"
+        },
+        "H5669": {
+          "id": 10501,
+          "decision": "digital BDB discrepancy explicit; facsimile missing"
+        },
+        "H6016": {
+          "id": 10502,
+          "decision": "covone vs capacity unit distinct, no litre conversion"
+        },
+        "H1061_H1063": {
+          "ids": [
+            10533,
+            10310,
+            10260,
+            10225
+          ],
+          "relation": 7379,
+          "decision": "previous correction verified; concordance index discrepancy remains, no reapplication"
+        },
+        "others": "Ap15:6 textual variants, myrtos unresolved, 28 comparative/unresolved and 4 contextual unpublished preserved; no A1–A7 reopening"
+      },
+      "LOC_CIR": [
+        "A8-P04-L05-LOC: #4629 target Ez4:9 vs claim 2Sam17:28–29, #4833 p72–73 versus live textual references p74/81; no automatic fix; original verification before any new proposal. All 30 signals retained as qualified, not 30 errors.",
+        "A8-P03-775: 458 claims not independently reread against original in P03, no new independent primary access L05; five indirect attributions preserved, 77 historical/context flags not certified new.",
+        "A8-P04-L01-CIR remains unresolved, #1059 retained.",
+        "A8-P04-L04-LEX, COVERAGE, CAPUA remain; no #8349 link until original access and locator corroborated.",
+        "All prior matrix entries incl facsimiles/apices, P01-FAC p198, P02-INT/DUP/SNAP, P03-VERSE/BIB, BIB-R05, R04 technical/documentary reserves; no closure inferred."
+      ]
+    },
+    "technical": "Backup metadata only; no physical file or restore. Logical snapshot not transactional; whitelist not full metadata/HTML. Local renderer not public HTTP/browser. G01 malformed hash addendum only.",
+    "BIB_R05": "planned_not_started",
+    "Capua": "excluded"
+  },
+  "constraints": {
+    "wordpress_writes": 0,
+    "previews": 0,
+    "WPVibe": 0,
+    "images": 0,
+    "A1_A7": "closed",
+    "A8": "open_pending_explicit_approval",
+    "phase_A": "open_pending_explicit_approval",
+    "B": "not_started",
+    "BIB_R05": "planned_not_started"
+  },
+  "next": "Request explicit G04 approval and closure of A8 and phase A with all reserves. Do not start B."
+}
