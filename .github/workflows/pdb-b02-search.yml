@@ -24,7 +24,7 @@ jobs:
           cd progetto-hub/modulo-pdb-search-candidate
           test "$(git hash-object search-engine.php)" = 9c63f50f29b43fbde247fd36bf037b4ca7b95091
           test "$(git hash-object wordpress-provider.php)" = 581db98dbfe1eef6987899d0286b01a4f9cd1cf0
-          test "$(git hash-object tests/test.php)" = 6611d6520df227d71d993398ca85ccf80f994238
+          test "$(git hash-object tests/test.php)" = 5f70481094a40d4b94803a404d39afa4df70a10c
       - name: Offline lint and test against G02 snapshots
         run: |
           docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD:/repo:ro" php:${{ matrix.php }}-cli sh -ec '
