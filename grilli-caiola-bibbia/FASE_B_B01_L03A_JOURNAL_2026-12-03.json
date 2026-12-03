@@ -2,7 +2,7 @@
   "phase": "B01-L03a",
   "date": "2026-12-03",
   "approval": "User explicitly approved L02 and authorized exclusively standalone read-only diagnostic module development and local tests, no installation or activation",
-  "status": "candidate_approved_residual_checks_partial_release_gate_blocked",
+  "status": "candidate_approved_ci_dom_php_passed_residual_parser_failure_release_blocked",
   "gate": {
     "backup_started_site": "2026-12-03T08:42:06+01:00",
     "age_seconds": 7727,
@@ -210,5 +210,111 @@
     "images": 0,
     "other_phases_started": false,
     "next": "Run exact approved tests on DOM-enabled PHP matching host, complete adversarial fixtures and real WordPress/adapter/HTTP integration in isolated authorized environment; record defects and propose scoped candidate fixes if needed; build ZIP only after all required gates pass. Do not install on live site."
+  },
+  "isolated_ci_2026_12_03": {
+    "authorization": "User proceeded with isolated residual test; candidate itself not changed; no install or activation.",
+    "branch": "pdbdiag-b01-l03a-isolated-ci",
+    "base": "551fd0fd452922dcf9e3783c0d64887ca0bd3117",
+    "workflow": {
+      "path": ".github/workflows/pdbdiag-isolated-php.yml",
+      "first_commit": "07d0bf90ec113615b11b1a95b6e33433c47a091f",
+      "final_commit": "026ff312c44cb6b49cdef8a465cd6131440712e3",
+      "final_blob": "b1a3a59452914fa485a6f1f4716c63d0ae2139bd",
+      "permissions": "contents read; checkout persist-credentials false; container --network none, read-only, tmpfs, candidate mount ro",
+      "readback_exact": true,
+      "main_not_modified_by_ci": true
+    },
+    "fixture": {
+      "run": 47085500466,
+      "conclusion": "success",
+      "approved_source_blob": "3ed26e00aecba353059b211428a58e5a386563c8",
+      "approved_test_blob": "eb7989043c8a5dffe50adf425dc53d2a20d99eb1",
+      "checks_distinct": 91,
+      "passed_assertion_executions": 273,
+      "failed": 0,
+      "skipped": 0,
+      "jobs": [
+        {
+          "php": "7.4.33",
+          "id": 144180336344,
+          "image_digest": "sha256:620a6b9f4d4feef2210026172570465e9d0c1de79766418d3affd09190a7fda5"
+        },
+        {
+          "php": "8.0.30",
+          "id": 144180335880,
+          "image_digest": "sha256:0569e384b9064c04dec55dc6e41be41b494a878dfbb6577a7d76bd50cfd5bc00"
+        },
+        {
+          "php": "8.4.28",
+          "id": 144180336276,
+          "image_digest": "sha256:150f2510d8d74a01a9dffa2fcaf1ec59050b9b8d6cf5c29ffa32b668f4fa0f01"
+        }
+      ],
+      "logs_read_all": true,
+      "lint_both": true
+    },
+    "adversarial": {
+      "path": "progetto-hub/modulo-pdb-diagnostics/tests/residual-parser.php",
+      "commit": "4174654f5b51dc77ad5710138c0b389daf6c3082",
+      "blob": "6ed53fba78b91158dbe2e42e0f2402351b4a01c5",
+      "readback_exact": true,
+      "run": 47085625196,
+      "conclusion": "failure",
+      "jobs": [
+        144180767580,
+        144180768108,
+        144180768202
+      ],
+      "per_environment": {
+        "checks": 13,
+        "passed": 12,
+        "failed": 1
+      },
+      "logs_read_all": true,
+      "passes": [
+        "external file entity",
+        "external network entity",
+        "internal entity",
+        "undefined entity",
+        "malformed XML",
+        "NUL",
+        "invalid UTF-8",
+        "non UTF-8 declaration",
+        "UTF-16 BOM",
+        "libxml error mode restoration",
+        "valid sitemap and disallowed destination marked",
+        "HTML UTF-8 with charset"
+      ],
+      "failure": "HTML UTF-8 without charset title/link/anchor on all three PHP versions",
+      "observations": [
+        "wrong sitemap namespace accepted",
+        "missing loc accepted as parsed"
+      ],
+      "limits": "Network-disabled fixture; not proof of actual DNS/TLS/HTTP or WordPress adapter; XML parser success is not schema compliance."
+    },
+    "local_environment_rechecked": {
+      "php": "8.4.24",
+      "dom": false,
+      "libxml": true,
+      "wordpress_download_dns_failed": true,
+      "debian_download_dns_failed": true
+    },
+    "open_gates": [
+      "HTML charset normalization and regression tests",
+      "explicit sitemap protocol validity semantics; distinguish XML parsing from namespace/loc validity",
+      "real WordPress Abilities API/category/schema and MCP adapter permissions/discovery/execution",
+      "actual HTTP DNS/TLS/redirect/timeout/size/proxy checks"
+    ],
+    "proposal": "Authorize scoped correction in isolated branch; preserve approved 0.1.0 blob on main, use distinct candidate revision, enforce UTF-8 consistently and distinguish parsed XML from compliant sitemap, repeat three PHP versions and actual WordPress/HTTP integration; no ZIP until gates pass.",
+    "zip_created": false,
+    "zip_sha256": null,
+    "plugin_source_changes": 0,
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "installations": 0,
+    "activations": 0,
+    "wpvibe_calls": 0,
+    "images": 0,
+    "other_phases_started": false
   }
 }
