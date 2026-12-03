@@ -2,7 +2,7 @@
   "phase": "B01-L03a",
   "date": "2026-12-03",
   "approval": "User explicitly approved L02 and authorized exclusively standalone read-only diagnostic module development and local tests, no installation or activation",
-  "status": "candidate_approved_ci_dom_php_passed_residual_parser_failure_release_blocked",
+  "status": "candidate_0_1_1_preliminary_gates_passed_package_verified_pending_approval_L03b",
   "gate": {
     "backup_started_site": "2026-12-03T08:42:06+01:00",
     "age_seconds": 7727,
@@ -145,7 +145,7 @@
     "B01_L04_L05": "not started",
     "B02_B08": "not started"
   },
-  "next": "Separate approval for completion of release gates: DOM-enabled PHP compatible environment, fixture tests, review of WP API registration/permissions and security; only after approval and satisfactory checks prepare release package; production installation/activation separately authorized; no link correction before evidence.",
+  "next": "Separate approval for B01-L03b; before installation verify backup, actual hosting runtime/dependencies and invariants; no live deployment authorized or done.",
   "residual_collation_2026_12_03": {
     "approval": "User approved candidate and 87 prior tests; authorized residual B01-L03a only, ZIP conditional on positive prerequisites; installation/activation requires separate approval.",
     "candidate_unchanged": true,
@@ -316,5 +316,130 @@
     "wpvibe_calls": 0,
     "images": 0,
     "other_phases_started": false
+  },
+  "corrective_candidate_2026_12_03": {
+    "authorization": "User approved proceeding with scoped corrective candidate and isolated tests; ZIP conditional on successful preliminary tests; no live installation or activation.",
+    "branch": "pdbdiag-b01-l03a-isolated-ci",
+    "main_0_1_0_blob_preserved": "3ed26e00aecba353059b211428a58e5a386563c8",
+    "candidate": {
+      "version": "0.1.1",
+      "source_commit": "5b3a69be24f1f7028b57fd89122ed2422c34d162",
+      "source_blob": "230d2cc1cfeee8eab88f4d9207368e8117f6f915",
+      "readback_exact": true,
+      "changes": [
+        "DIAG-001 explicit UTF-8 HTML parser",
+        "DIAG-002 sitemap root namespace validation and separate XML/structure status",
+        "DIAG-003 single nonempty absolute loc per item; invalid structure returns no entries"
+      ],
+      "limitations": "Not full XSD validation. No HTTP allowlist or scientific core changes."
+    },
+    "php_ci": {
+      "run": 47086365359,
+      "workflow_commit": "3e4911c06c68ced88c8ff44481a32969280babc6",
+      "test_blob": "f914662fec11a8fddb813bcd1efc963777d686a3",
+      "residual_blob": "12ae2efdde581c50eeb2f6dcccae86d43a1caebb",
+      "versions": [
+        "7.4.33",
+        "8.0.30",
+        "8.4.28"
+      ],
+      "per_version": {
+        "original": 91,
+        "residual": 24,
+        "passed": 115,
+        "failed": 0,
+        "skipped": 0
+      },
+      "passed_executions": 345,
+      "logs_read_all": true,
+      "network_disabled": true
+    },
+    "wordpress_ci": {
+      "run": 47086678052,
+      "rerun_with_http": 47086953041,
+      "wordpress": "7.1.5",
+      "php": "8.3.37",
+      "adapter": "0.7.1",
+      "adapter_sha256": "719d81aa1250615acfd8256f0acc8c13f1712f1ae398c3d5883c8b166024fe9b",
+      "test_blob": "ac915b17ffa92262fea47944e65897223c1f1eba",
+      "passed": 56,
+      "failed": 0,
+      "all_seven_registered_and_discoverable": true,
+      "real_adapter_meta_ability_execution": true,
+      "remote_mcp_session_tested": false,
+      "multisite_real_tested": false,
+      "disposable_installation_only": true,
+      "logs_read": true
+    },
+    "http_ci": {
+      "run": 47086953041,
+      "job": 144185466604,
+      "test_blob": "df6a797594a4b60bcfe9080962a8bcc92232e5d9",
+      "passed": 12,
+      "failed": 0,
+      "home": {
+        "status": 200,
+        "sha256": "5b900e23b6252a27b00e7210ff0600183b1e6860fd61dbb4b034f9c8157c3f89",
+        "html_parsed": true
+      },
+      "sitemap": {
+        "status": 200,
+        "sha256": "983a2f99375233f9bb8f08692cabb09cb4a2aaa0878622a8c9132bb8cb1aebaa",
+        "xml_parsed": true,
+        "structure_valid": true,
+        "total": 12
+      },
+      "no_truncation": true,
+      "no_redirects_observed": true,
+      "request_safeguards_passed": true,
+      "hosting_loopback_not_certified": true,
+      "logs_read": true
+    },
+    "aggregate": {
+      "passed_assertion_executions": 413,
+      "failed": 0,
+      "skipped": 0,
+      "excludes_repeated_WP_run": true
+    },
+    "package": {
+      "file": "pdb-diagnostics-0.1.1.zip",
+      "bytes": 10921,
+      "sha256": "a62c227792d5813a8d477af2330f9f10f60cf52dc1d77adda6ef5a292ee05824",
+      "source_sha256": "2c51db273b16ef22788ed0941377639d408fe26d0f1c41869b4097037343f5b6",
+      "files": [
+        "pdb-diagnostics/pdb-diagnostics.php",
+        "pdb-diagnostics/README.md",
+        "pdb-diagnostics/INSTALLAZIONE.md",
+        "pdb-diagnostics/ROLLBACK.md"
+      ],
+      "workflow_commit": "cf60ff636146b9c2b9e8b0b48fe8f139cc25cb6d",
+      "run": 47087350513,
+      "artifact_id": 15709791202,
+      "artifact_url": "https://github.com/pronosnics/test/actions/runs/47087350513/artifacts/15709791202",
+      "artifact_expires": "2027-01-02T10:34:23Z",
+      "outer_artifact_sha256": "a7c8e285308b0fb1dd3624af6caa1acf7267537a73e588a9a67f18af8e9bab86",
+      "zip_integrity_and_exact_contents_verified_in_ci": true,
+      "sha256sum_check_passed": true,
+      "download_inner_zip_from_outer_artifact": true,
+      "production_installation_authorized": false
+    },
+    "remaining_live_gates": [
+      "new backup and invariant checks",
+      "actual hosting PHP/WordPress/DOM/adapter",
+      "real remote MCP and hosting loopback HTTP",
+      "live theme/hub and menu verification",
+      "no certification of real redirects, timeout or truncation beyond fixture tests"
+    ],
+    "constraints": {
+      "live_wordpress_writes": 0,
+      "live_installations": 0,
+      "live_activations": 0,
+      "live_theme_writes": 0,
+      "core_atlas_changes": 0,
+      "wpvibe_calls": 0,
+      "images": 0,
+      "other_phases_started": false,
+      "previous_reserves_preserved": true
+    }
   }
 }
