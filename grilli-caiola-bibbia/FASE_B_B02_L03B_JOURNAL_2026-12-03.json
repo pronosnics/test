@@ -148,5 +148,42 @@
     "B03_B08": "not started",
     "all_previous_reserves": true
   },
-  "next": "Approve L03 overall closure with reserves and authorize L04 isolated UI/URL design and implementation, no production deployment."
+  "next": "Approve L03 overall closure with reserves and authorize L04 isolated UI/URL design and implementation, no production deployment.",
+  "reconciliation_2026_12_03": {
+    "authorization": "User vai after L03 proposal; complete L03b only",
+    "existing_candidates": [
+      "pdb-b02-l03b-faceted-candidate",
+      "pdb-b02-l03b-facets-candidate"
+    ],
+    "reference_proposed": "pdb-b02-l03b-faceted-candidate",
+    "reason": "Already documented, explicit endpoint text scope, raw and grouped labels, distinct evidence matches and serialized budget. No merge or deletion.",
+    "alternative": {
+      "engine": "baec8d4e1f58b1922e5ce44a6ddb551a1ff2de9a",
+      "provider": "49c97abf31f1640312bc8efb6ab525ba7fcc35df",
+      "php_run": 47101062835,
+      "per_version": 138,
+      "wp_run": 47101172773,
+      "wp_checks": 13,
+      "positive": 427,
+      "not_combined_with_reference": true
+    },
+    "reference_reverified": {
+      "php_run": 47100329912,
+      "per_version": 135,
+      "wp_run": 47100370062,
+      "wp_checks": 15,
+      "positive": 420,
+      "new_L03b": 132,
+      "source_hashes_match": true,
+      "logs_reopened": true
+    },
+    "no_new_runs": true,
+    "no_code_changes": true,
+    "document": {
+      "commit": "a24f8b6ecca98d2bbd1a485dadc962d9230b422a",
+      "blob": "da3d3b9aa4a8f68f85e09fb9e911e7f95a9e4028",
+      "readback_exact": true
+    },
+    "approval_gate": "Overall L03 closure and reference selection require user approval; L04 not started."
+  }
 }
