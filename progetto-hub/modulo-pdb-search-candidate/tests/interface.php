@@ -1,0 +1,57 @@
+<?php
+define('ABSPATH',__DIR__);
+require_once dirname(__DIR__).'/interface.php';
+$n=0;
+function check($ok,$label){global $n;if(!$ok){fwrite(STDERR,"FAIL $label\n");exit(1);}++$n;}
+$c='PDB_B02_Interface';
+check($c::parse([])['per']===12,'default page size');
+check($c::parse(['q'=>'זית'])['query']==='זית','Hebrew');
+check($c::parse(['q'=>'ἐλαία'])['query']==='ἐλαία','Greek');
+check($c::parse(['q'=>'Genesi 3:7'])['query']==='Genesi 3:7','verse');
+check($c::parse(['q'=>['x']])===null,'array rejected');
+check($c::parse(['foo'=>'bar'])===null,'unknown key rejected');
+check($c::parse(['page'=>'100001'])===null,'page bound');
+check($c::parse(['page'=>'01'])===null,'canonical page');
+check($c::parse(['q'=>str_repeat('a',481)])===null,'byte bound');
+check($c::parse(['q'=>"a\nb"])===null,'control chars');
+check($c::parse(['family_id'=>'1'])===null,'explicit type required');
+check($c::parse(['type'=>'pdb_plant','family_id'=>'2'])['facets']['target']['family_id']===2,'typed family');
+check($c::parse(['type'=>'pdb_plant','family_id'=>'0'])===null,'family zero');
+check($c::parse(['type'=>'pdb_quote','book_code'=>'GEN','testament_group'=>'AT'])['facets']['target']['book_code']==='GEN','quote facets');
+check($c::parse(['type'=>'pdb_quote','book_code'=>'NotABook'])===null,'unknown book');
+check($c::parse(['type'=>'pdb_quote','testament_group'=>'guess'])===null,'group invalid');
+check($c::parse(['type'=>'pdb_medicine','historical_use'=>'uso'])['facets']['target']['historical_use']==='uso','historic mention');
+check($c::parse(['status'=>'probabile'])===null,'no global certainty');
+$rel=$c::parse(['mode'=>'plants_by_passage','q'=>'Genesi 3:7','status'=>'probabile','family_id'=>'2','book_code'=>'GEN']);
+check($rel['kind']==='identifications'&&$rel['target']==='plant_id'&&$rel['text_scope']==='quote_id','same edge scope');
+check($rel['facets']['target']['family_id']===2&&$rel['facets']['quote_id']['book_code']==='GEN','scoped facets');
+check($rel['filters']['status']==='probabile','relation status');
+check($c::parse(['mode'=>'plants_by_term','type'=>'pdb_source'])===null,'incompatible type');
+check($c::parse(['mode'=>'plants_by_source','historical_use'=>'x'])===null,'unrelated facet');
+check($c::parse(['mode'=>'plants_by_source','source_type'=>'book'])['facets']['source_id']['source_type']==='book','source facet');
+check($c::parse(['mode'=>'plants_by_term','status'=>'invented'])===null,'invalid status');
+foreach(['//example.org','/a/../b','/a%2fb','/a?x=1','https://example.org','/a#x'] as $path)check(!$c::path($path),'reject path '.$path);
+check((bool)$c::path('/atlante/'),'local path');
+$state=['q'=>'Ficus','type'=>'pdb_plant'];
+$url=$c::url('/atlante/',$state,2);parse_str(parse_url($url,PHP_URL_QUERY),$out);
+check($out['pdb_search']===($state+['page'=>'2']),'pagination roundtrip');
+$result=['total'=>13,'pages'=>2,'page'=>1,'items'=>[['id'=>1,'type'=>'pdb_plant','title'=>'Ficus','match'=>'title_exact','evidence'=>[]]]];
+$public=static function($id,$type){return ['type'=>$type,'status'=>'publish','password'=>'','title'=>'<script>alert(1)</script>','path'=>'/piante/ficus/'];};
+$html=$c::render('/atlante/',$state,$result,$public,[2=>'Moraceae']);
+check(strpos($html,'<script>')===false&&strpos($html,'&lt;script&gt;')!==false,'title escaped');
+check(strpos($html,'13 risultati')!==false&&strpos($html,'Successiva')!==false,'count and navigation');
+check(strpos($html,'Moraceae')!==false,'family label');
+check(strpos($html,'<label')!==false&&strpos($html,'method="get"')!==false,'native GET labels');
+check(strpos($html,'<details>')!==false,'collapsed filters');
+check(strpos($c::render('/atlante/',['type'=>'pdb_plant','family_id'=>'2'],$result,$public),'<details open>')!==false,'active filters open');
+foreach(['draft','private','pending'] as $status){
+  $bad=static function($id,$type)use($status){return ['type'=>$type,'status'=>$status,'password'=>'','title'=>'SECRET','path'=>'/secret/'];};
+  $h=$c::render('/atlante/',$state,$result,$bad);
+  check(strpos($h,'SECRET')===false&&strpos($h,'role="alert"')!==false,'private result '.$status);
+}
+$bad=static function($id,$type){return ['type'=>$type,'status'=>'publish','password'=>'protected','title'=>'SECRET','path'=>'/secret/'];};
+check(strpos($c::render('/atlante/',$state,$result,$bad),'SECRET')===false,'password excluded');
+check(strpos($c::render('/atlante/',$state,['error'=>'x'],$public),'role="alert"')!==false,'provider failure');
+check(strpos($c::render('/atlante/',$state,['total'=>0,'page'=>1,'pages'=>0,'items'=>[]],$public),'Nessuna corrispondenza')!==false,'empty results');
+check($c::render('//evil.test',$state,$result,$public)==='','unsafe form action');
+echo "$n interface checks passed\n";
