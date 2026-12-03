@@ -1,0 +1,130 @@
+{
+  "phase": "B01-L02",
+  "date": "2026-12-03",
+  "approval": "User said procedi to B01-L02 read-only prompt; L01 and plan accepted for continuation",
+  "status": "documentary_diagnosis_complete_public_block_open_pending_approval",
+  "gate": {
+    "backup_started_site": "2026-12-03T08:42:06+01:00",
+    "age_seconds": 7362,
+    "metadata_valid": true,
+    "standard_components": 5,
+    "manifest_consistent": true,
+    "physical_files_verified": false,
+    "restore_tested": false,
+    "plugin": "0.2.15",
+    "schema_exact_G02": true,
+    "health_exact_G02": true,
+    "pending": null,
+    "theme": "pdb-erbario-biblico-1-1-2",
+    "L01_journal_blob": "ee8486b91be5b2a3c95ce8ed4ade2ec7abd23482"
+  },
+  "evidence": {
+    "theme_manager": {
+      "path": "progetto-hub/modulo-pdb-theme-manager/pdb-theme-manager.php",
+      "blob": "b54b2d16e49071e22a9190470be419ef87712b05",
+      "constant": "piante-della-bibbia-theme",
+      "root_guard": "get_stylesheet and get_template both must equal BASE",
+      "live_source_bytes_verified": false
+    },
+    "theme_manager_readme": "d899f54e69f77422fcc7affc30ce6e93351ea4cd",
+    "home_candidate": "96db6e797584e74effbc68752145a1929cccef05",
+    "build_112": "2010e2e7c4ed946081a6c729936dc1b899fb1890",
+    "hub_source": "62c3b556c5a1dfec8a8d43f43b6d06f0d7e3f2dd",
+    "hub_manifest": "1f5bed2fc61d7586ed44b8ca6bd92c8eb5b58a42",
+    "historical_report": "581ccedcd23d932f606698e0015d15778a925c8b",
+    "theme_registry": "19153dae4b4c9d31ac73ab5e45b8e6ae8e22f13e",
+    "test_registry": "a00bf2b53dcb97ce18f587beed0b93be96015978"
+  },
+  "hub_comparison": {
+    "pages": 8,
+    "matched_id_slug_publish": 8,
+    "rows": [
+      {
+        "id": 778,
+        "n": 15
+      },
+      {
+        "id": 8770,
+        "n": 15
+      },
+      {
+        "id": 8771,
+        "n": 26
+      },
+      {
+        "id": 8772,
+        "n": 33
+      },
+      {
+        "id": 8773,
+        "n": 25
+      },
+      {
+        "id": 8774,
+        "n": 26
+      },
+      {
+        "id": 8775,
+        "n": 32
+      },
+      {
+        "id": 8776,
+        "n": 17
+      }
+    ],
+    "members": 189,
+    "matched": 189,
+    "distinct": 167,
+    "method": "manifest vs L01 saved href and historical CPT matching; no live backlink or manifest byte certification"
+  },
+  "historical_http": {
+    "date": "2026-11-28",
+    "observations": 20,
+    "status200": 20,
+    "distinct_urls": 11,
+    "home_and_priority_hubs": "200 in both crawls, sitemap and indexable true",
+    "menu_primary": 3,
+    "menu_footer": 0,
+    "menu_items": 7,
+    "live": false
+  },
+  "live_limits": [
+    "Discovery confirms no proprietary public page arbitrary HTTP/menu/sitemap/shortcode diagnostic abilities; L01 public audit limitation persists as unremedied capability gap, not new HTTP test.",
+    "No repeated identical blocked HTTP call; no origin response, redirect chain, public canonical, sitemap or menu live certified.",
+    "No live theme bytes or plugin hub version independently verified; archived source not equivalent to deployed code."
+  ],
+  "proposal": {
+    "file": "FASE_B_B01_L02_PROPOSTA_DIAGNOSTICA_2026-12-03.md",
+    "commit": "244efae17070031aec1b88f37d2a3647fb2f35c9",
+    "blob": "3949cea4f5967e240759a4ade1a2a22742feb11d",
+    "readback_exact": true,
+    "decision": "Prefer separate read-only proprietary diagnostic module; no global BASE replacement, no changes to scientific core, requires distinct approval for development and installation"
+  },
+  "constraints": {
+    "A1_A8": "closed with all reserves",
+    "orphans": [
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "separate": [
+      1055,
+      4108
+    ],
+    "drafts": [
+      5599,
+      3415
+    ],
+    "BIB_R05": "not started",
+    "Capua": "excluded",
+    "wordpress_writes": 0,
+    "theme_writes": 0,
+    "software_installation": 0,
+    "WPVibe_calls": 0,
+    "images": 0,
+    "previews": 0,
+    "B02_B08": "not started"
+  },
+  "next": "Approve L02 and optionally B01-L03a development proposal only, GitHub source and tests after verified full source acquisition; no installation/activation; actual link corrections remain pending HTTP evidence."
+}
