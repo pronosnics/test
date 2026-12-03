@@ -193,7 +193,31 @@
     "source775": 466,
     "capua": 0,
     "baseline_dangling_exact": true,
-    "baseline_nonpub_exact": true
+    "baseline_nonpub_exact": true,
+    "duplicate_delta": {
+      "old_groups": 188,
+      "new_groups": 186,
+      "removed_groups": [
+        {
+          "key": "2706|pdb_quote|2718",
+          "ids": [
+            "1864",
+            "1866"
+          ]
+        },
+        {
+          "key": "135|pdb_quote|2718",
+          "ids": [
+            "1865",
+            "1867"
+          ]
+        }
+      ],
+      "new_groups_list": [],
+      "identifications_same_entities_exact": true,
+      "passage_duplicates": 0,
+      "identification_structural_duplicate_groups": []
+    }
   },
   "nulls": [
     {
