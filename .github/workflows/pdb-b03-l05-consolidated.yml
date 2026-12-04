@@ -1,0 +1,87 @@
+name: PDB B03-L05 consolidated proposals audit
+on:
+  push:
+    branches: [pdb-b02-l05h-public-pilot]
+    paths:
+      - '.github/workflows/pdb-b03-l05-consolidated.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Static invariants and bounded sequential HTTP checks
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, subprocess, time, urllib.parse, urllib.request, urllib.error, ssl
+          from collections import Counter
+          from html.parser import HTMLParser
+          root='https://piantedellabibbia.altervista.org'
+          manifest=json.loads(pathlib.Path('grilli-caiola-bibbia/FASE_B_B03_L05_MANIFEST_2026-12-04.json').read_text())
+          class Scan(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True); self.hrefs=[]; self.ids=[]; self.tags=Counter(); self.toc=0; self.scopes=0
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs); self.tags[tag]+=1
+                  if tag=='a' and 'href' in a:self.hrefs.append(a['href'])
+                  if 'id' in a:self.ids.append(a['id'])
+                  if tag=='nav' and 'pdbhub-toc' in a.get('class','').split():self.toc+=1
+                  if tag=='th' and a.get('scope')=='col':self.scopes+=1
+          def scan(s):
+              x=Scan();x.feed(s);return x
+          def gitblob(path):return subprocess.check_output(['git','hash-object',path],text=True).strip()
+          assert len(manifest['pages'])==10 and len(set(manifest['application_order']))==10
+          local=set(); external=set(); anchors=0; rows=0; scopes=0; total_links=0
+          for p in manifest['pages']:
+              assert gitblob(p['baseline'])==p['baseline_git_blob'],p['baseline']
+              assert gitblob(p['candidate'])==p['candidate_git_blob'],p['candidate']
+              b=json.loads(pathlib.Path(p['baseline']).read_text()); c=pathlib.Path(p['candidate']).read_text()
+              assert b['id']==p['id']; a=scan(b['content']); s=scan(c)
+              assert not (Counter(a.hrefs)-Counter(s.hrefs)),p['id']
+              assert a.tags['table']==s.tags['table'] and a.tags['tr']==s.tags['tr'] and a.tags['h3']==s.tags['h3'],p['id']
+              assert not s.tags['h1'] and not s.tags['script'] and not s.tags['iframe']
+              assert len(set(s.ids))==len(s.ids)
+              assert all(s.ids.count(u[1:])==1 for u in s.hrefs if u.startswith('#'))
+              if p['hub']:
+                  assert s.toc==1 and s.scopes==s.tags['th']
+              if p['id']==8776:assert c.index('<strong>Avvertenza:</strong>')<c.index('<nav class="pdbhub-toc"')
+              if p['id']==8767:assert c.count('[pdb_hub_index]')==1
+              anchors+=sum(u.startswith('#') for u in s.hrefs); rows+=s.tags['tr']-s.tags['thead']; scopes+=s.scopes; total_links+=len(s.hrefs)
+              for u in s.hrefs:
+                  if u.startswith('#'):continue
+                  url=urllib.parse.urljoin(b['permalink'],u)
+                  parts=urllib.parse.urlsplit(url)
+                  if parts.scheme=='https' and parts.netloc==urllib.parse.urlsplit(root).netloc:
+                      path=urllib.parse.quote(urllib.parse.unquote(parts.path),safe='/-._~')
+                      local.add(urllib.parse.urlunsplit(('https',parts.netloc,path,parts.query,'')))
+                  else:external.add(url)
+              print('STATIC PASS',p['id'],len(s.hrefs),'links',s.toc,'toc',s.scopes,'headers',flush=True)
+          print('STATIC RESULT',len(manifest['pages']),'pages',rows,'rows',anchors,'anchors',scopes,'headers',total_links,'links',len(local),'unique local URLs',len(external),'external not fetched',flush=True)
+          assert len(local)<=250, 'Scope cap exceeded'
+          class SameHost(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  if urllib.parse.urlsplit(newurl).netloc!=urllib.parse.urlsplit(root).netloc or not newurl.startswith(root+'/'):
+                      raise urllib.error.HTTPError(req.full_url,code,'External redirect blocked',headers,fp)
+                  return super().redirect_request(req,fp,code,msg,headers,newurl)
+          opener=urllib.request.build_opener(SameHost(),urllib.request.HTTPSHandler(context=ssl.create_default_context()))
+          failed=[]; tested=0; transport_streak=0
+          for url in sorted(local):
+              time.sleep(2)
+              try:
+                  with opener.open(urllib.request.Request(url,headers={'User-Agent':'PDB-Atlante-Collaudo/B03-L05','Accept':'text/html'},method='GET'),timeout=15) as response:
+                      status=response.status; final=response.geturl()
+                      body=response.read(1500001)
+                      valid=status==200 and len(body)<=1500000 and b'<html' in body.lower()
+                      print('HTTP', 'PASS' if valid else 'FAIL',status,url,'final',final,flush=True)
+                      if not valid:failed.append(url)
+                      transport_streak=0
+              except Exception as e:
+                  print('HTTP FAIL',url,str(e)[:200],flush=True);failed.append(url);transport_streak+=1
+              tested+=1
+              if transport_streak>=3:
+                  print('STOP after three consecutive errors; remaining URLs untested',flush=True);break
+          print('HTTP RESULT',tested,'of',len(local),'tested',len(failed),'failed',flush=True)
+          raise SystemExit(bool(failed or tested!=len(local)))
+          PY
