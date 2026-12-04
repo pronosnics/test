@@ -37,7 +37,7 @@ jobs:
           test "$(git hash-object interface.js)" = e82c90fd92909082999282a18985b5751abbfcd0
           test "$(git hash-object tests/editorial-l05e.php)" = 98a159e218d3c054b46c6c4b82b4e3ab493b7c1f
           test "$(git hash-object tests/interface-theme-browser.html)" = 9876acc449be1aba58b979b325e4ee5e454c7042
-          test "$(git hash-object tests/public-wordpress.php)" = d7738572222a6039383bd90f002e1b9022938300
+          test "$(git hash-object tests/public-wordpress.php)" = a13a7416007420508f3395e5026b1ba532403a01
           mkdir -p /tmp/pdb-package/pdb-atlas-preview "$GITHUB_WORKSPACE/dist"
           for file in pdb-atlas-preview.php preview-template.php interface.php presentation.php interface.css interface.js search-engine.php wordpress-provider.php relational-filters.php relational-provider.php faceted-search.php faceted-provider.php; do
             cp "$file" /tmp/pdb-package/pdb-atlas-preview/

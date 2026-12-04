@@ -23,7 +23,20 @@ request_state('pdb_atlas_preview=1');$c::public_gate();ck('public gate never ope
 request_state('');$_SERVER['REQUEST_METHOD']='POST';$c::public_gate();ck('public gate GET HEAD only',!$c::$active);$_SERVER['REQUEST_METHOD']='GET';
 add_filter('wp_die_handler',static function(){return static function($msg,$title,$args){throw new RuntimeException('deny:'.($args['response']??0));};});
 request_state('pdb_search[q]=one&pdb_search[q]=two');$bad=false;try{$c::public_gate();}catch(RuntimeException $e){$bad=$e->getMessage()==='deny:400';}ck('malformed public namespaced request denied',$bad&&!$c::$active);
-request_state('');$c::public_gate();ck('anonymous public root enabled',$c::$active&&$c::$public_mode&&!is_user_logged_in());
+// The disposable WordPress was installed with public=false. Verify that
+// the adapter respects BOTH existing visibility settings, then emulate production.
+request_state('');
+ck('fixture initially private',(string)get_option('blog_public')==='0');
+$privateRobots=apply_filters('wp_robots',[]);
+$c::public_gate();
+ck('private visibility retained',apply_filters('wp_robots',[])===$privateRobots&&!empty($privateRobots['noindex']));
+update_option('blog_public',1);
+request_state('');
+$publicRobots=apply_filters('wp_robots',[]);
+ck('public fixture baseline allows indexing',empty($publicRobots['noindex']));
+$c::public_gate();
+ck('public visibility option unchanged',(string)get_option('blog_public')==='1'&&apply_filters('wp_robots',[])===$publicRobots);
+ck('anonymous public root enabled',$c::$active&&$c::$public_mode&&!is_user_logged_in());
 ck('root canonical retained',apply_filters('wpseo_canonical','https://example.invalid/atlante/')==='https://example.invalid/atlante/');
 ck('root not forced noindex',empty(apply_filters('wp_robots',[])['noindex']));
 ob_start();include $c::template('old.php');$html=ob_get_clean();
