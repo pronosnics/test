@@ -1,0 +1,49 @@
+name: PDB B02-L05f anonymous live verification
+on:
+  push:
+    branches: [pdb-b02-l05e-editorial-polish]
+    paths:
+      - '.github/workflows/pdb-b02-l05f-live-anonymous.yml'
+permissions:
+  contents: read
+jobs:
+  anonymous:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Read-only public and denied-preview GET requests
+        run: |
+          set -eu
+          python3 - <<'PY'
+          import urllib.request, urllib.error, ssl, re
+          from html.parser import HTMLParser
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect(),urllib.request.HTTPSHandler(context=ssl.create_default_context()))
+          url='https://piantedellabibbia.altervista.org/atlante/'
+          def get(label,suffix):
+              req=urllib.request.Request(url+suffix,headers={'User-Agent':'PDB-Atlante-Collaudo/0.1.4','Accept':'text/html','Cache-Control':'no-cache'},method='GET')
+              try: response=opener.open(req,timeout=25)
+              except urllib.error.HTTPError as e: response=e
+              with response:
+                  status=response.code
+                  headers=response.headers
+                  body=response.read(2_000_001)
+              assert len(body)<=2_000_000, 'Body exceeds limit'
+              html=body.decode('utf-8','replace')
+              print(label,'HTTP',status,'cache-control:',headers.get('Cache-Control',''),'robots:',headers.get('X-Robots-Tag',''),'referrer:',headers.get('Referrer-Policy',''))
+              return status,headers,html
+          status,h,html=get('PUBLIC','')
+          assert status==200,'Public route non-200; stop'
+          assert re.search(r'<h1(?:\s[^>]*)?>',html,re.I),'Public H1 absent'
+          assert 'Anteprima non disponibile.' not in html,'Public page shows denial'
+          print('PASS public route')
+          for label,suffix in [('MISSING_NONCE','?pdb_atlas_preview=1'),('INVALID_NONCE','?pdb_atlas_preview=1&pdb_atlas_nonce=invalid000')]:
+              status,h,html=get(label,suffix)
+              assert status==403 and 'Anteprima non disponibile.' in html,'Expected plugin-specific denial not demonstrated'
+              assert 'no-store' in h.get('Cache-Control','').lower() and 'private' in h.get('Cache-Control','').lower(),'Private cache directive missing'
+              assert 'noindex' in h.get('X-Robots-Tag','').lower(),'Noindex missing'
+              assert h.get('Referrer-Policy','').lower()=='no-referrer','Referrer protection missing'
+              print('PASS',label)
+          print('LIVE ANONYMOUS RESULT PASS; no authenticated browser, no real nonce, no mutations')
+          PY
