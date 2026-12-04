@@ -1,0 +1,92 @@
+name: PDB B02-L05h public live acceptance
+on:
+  push:
+    branches: [pdb-b02-l05h-public-pilot]
+    paths:
+      - '.github/workflows/pdb-b02-l05h-live.yml'
+permissions:
+  contents: read
+jobs:
+  public:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Bounded anonymous live GET checks
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.error, urllib.parse, ssl, time, re
+          from html.parser import HTMLParser
+          from collections import Counter
+          class Scan(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True); self.tags=Counter(); self.cards=[]; self.canonical=[]; self.robots=[]; self.links=[]; self.assets=[]; self.counts=[]; self.main_text=[]; self.card=False
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs); self.tags[tag]+=1
+                  if tag=='article' and 'pdb-b02-card' in a.get('class','').split(): self.cards.append(a.get('data-type')); self.card=True
+                  if tag=='link' and a.get('rel')=='canonical': self.canonical.append(a.get('href'))
+                  if tag=='meta' and a.get('name','').lower()=='robots': self.robots.append(a.get('content',''))
+                  if tag=='a': self.links.append(a.get('href',''))
+                  if tag in ('link','script'): self.assets.append(a.get('href',a.get('src','')))
+              def handle_data(self,d): self.main_text.append(d)
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*a,**k): return None
+          root='https://piantedellabibbia.altervista.org/atlante/'
+          op=urllib.request.build_opener(NoRedirect(),urllib.request.HTTPSHandler(context=ssl.create_default_context()))
+          failed=[]
+          def check(label,ok):
+              print(('PASS ' if ok else 'FAIL ')+label,flush=True)
+              if not ok: failed.append(label)
+          def req(label,params=None,raw=None):
+              url=root+(('?' + urllib.parse.urlencode(params)) if params else ('?'+raw if raw else ''))
+              time.sleep(1)
+              start=time.monotonic()
+              try:
+                  try: response=op.open(urllib.request.Request(url,headers={'User-Agent':'PDB-Atlante-Collaudo/0.1.6','Accept':'text/html'},method='GET'),timeout=30)
+                  except urllib.error.HTTPError as e: response=e
+                  with response:
+                      status=response.code; headers=response.headers; body=response.read(2000001)
+                  assert len(body)<=2000000
+                  html=body.decode('utf-8','replace'); s=Scan(); s.feed(html)
+                  print(label,'HTTP',status,'seconds',round(time.monotonic()-start,3),'bytes',len(body),'cards',len(s.cards),'robots',s.robots,'canonical',s.canonical,'cache',headers.get('Cache-Control',''),'xrobots',headers.get('X-Robots-Tag',''),flush=True)
+                  return status,headers,html,s
+              except Exception as e:
+                  print(label,'TRANSPORT/ANALYSIS ERROR',str(e),flush=True); failed.append(label); return None
+          def public(label,params=None,expected=None,terms=(),forbidden=(),types=None,raw=None,landing=False):
+              result=req(label,params,raw)
+              if result is None: return
+              status,h,html,s=result
+              text=' '.join(s.main_text)
+              check(label+' HTTP 200',status==200)
+              check(label+' candidate present','pdb-b02-cards' in html and 'Anteprima riservata agli amministratori' not in text and 'pdb_atlas_nonce' not in html)
+              check(label+' single H1/main',s.tags['h1']==1 and s.tags['main']==1)
+              check(label+' canonical',s.canonical==[root])
+              check(label+' no visible renderer failure','Risultati cambiati. Riprova.' not in text and 'Ricerca non disponibile o filtri incompatibili' not in text and 'Risposta non disponibile.' not in text)
+              check(label+' SEO',('noindex' not in ' '.join(s.robots).lower() and 'noindex' not in h.get('X-Robots-Tag','').lower()) if landing else ('noindex' in ' '.join(s.robots).lower() and 'noindex' in h.get('X-Robots-Tag','').lower() and 'no-store' in h.get('Cache-Control','').lower()))
+              if expected is not None: check(label+' result count',re.search(r'\b'+str(expected)+r'\s+risultat[oi]\b',text) is not None)
+              for term in terms: check(label+' contains '+term,term in text)
+              for term in forbidden: check(label+' excludes '+term,term not in text)
+              if types: check(label+' card types',bool(s.cards) and set(s.cards)==set(types))
+              if landing: check(label+' versioned assets',any('interface.css?ver=0.1.6' in a for a in s.assets) and any('interface.js?ver=0.1.6' in a for a in s.assets))
+              if landing: check(label+' eight paths',html.count('class="pdb-b02-path-card')==8)
+          def q(**kwargs): return {'pdb_search['+k+']':v for k,v in kwargs.items()}
+          public('ROOT',landing=True,terms=('Alla scoperta delle piante della Bibbia','261 schede','390 schede','251 schede','218 schede','2.636 schede'))
+          public('OLIVO',q(q='olivo'),expected=76,terms=('Olea europaea','Pagina 1 di 7'))
+          public('OLIVO_PAGE2',q(q='olivo',page='2'),expected=76,terms=('Pagina 2 di 7',))
+          public('OLEACEAE',q(type='pdb_plant',family_id='69'),expected=2,terms=('Olea europaea','Fraxinus ornus'),forbidden=('Elaeagnus angustifolia',),types=['pdb_plant'])
+          public('VERSE',q(q='Giovanni 15:5',type='pdb_quote'),expected=1,terms=('Giovanni 15:1',),types=['pdb_quote'])
+          public('STRONG',q(q='H2132'),expected=1,terms=('Zayit',))
+          public('HEBREW',q(q='זַיִת'),expected=4)
+          public('HEADER',{'atlas_q':'olivo'},expected=76,terms=('Olea europaea',))
+          public('RELATIONAL',q(q='H7021',mode='plants_by_term',type='pdb_plant'),terms=('Stato delle identificazioni corrispondenti','Identificazioni e fonti'),types=['pdb_plant'])
+          legacy=req('LEGACY',{'atlas_area':'pdb_plant'})
+          if legacy: check('legacy route available',legacy[0]==200)
+          for label,raw in [('PRIVATE_MISSING','pdb_atlas_preview=1'),('PRIVATE_INVALID','pdb_atlas_preview=1&pdb_atlas_nonce=invalid000'),('DUPLICATE','pdb_search%5Bq%5D=olivo&pdb_search%5Bq%5D=fico')]:
+              res=req(label,raw=raw)
+              if res:
+                  status,h,html,s=res
+                  check(label+' rejection',status==(400 if label=='DUPLICATE' else 403))
+                  check(label+' no-store/noindex','no-store' in h.get('Cache-Control','') and 'noindex' in h.get('X-Robots-Tag',''))
+                  check(label+' no candidate body','pdb-b02-cards' not in html)
+          print('LIVE RESULT',len(failed),'failed',failed,flush=True)
+          raise SystemExit(bool(failed))
+          PY
