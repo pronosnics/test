@@ -1,0 +1,978 @@
+{
+  "scope": "Scientific oracle only, not live search-engine results; no writes",
+  "rows": [
+    {
+      "name": "pdb/atlas-get",
+      "parameters": {
+        "id": 129,
+        "mode": "meta"
+      },
+      "result": {
+        "success": true,
+        "data": {
+          "id": 129,
+          "type": "pdb_plant",
+          "title": "Olea europaea L. — Olivo, olio e simboli biblici",
+          "status": "publish",
+          "modified_gmt": "2026-11-26 09:41:53",
+          "url": "https://piantedellabibbia.altervista.org/piante/olivo-olea-europaea-l-botanica-bibbia-e-usi-tradizionali/",
+          "meta": {
+            "pdb_scientific_name": "Olea europaea",
+            "pdb_authorship": "L.",
+            "pdb_taxon_status": "accepted",
+            "pdb_taxon_authority": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610675-1",
+            "pdb_scientific_synonyms": "Per la sottospecie nominale: Olea oleaster Hoffmanns. & Link; Olea europaea subsp. oleaster (Hoffmanns. & Link) Negodi (sinonimi secondo Kew POWO).",
+            "pdb_vernacular_names": "Olivo; ulivo",
+            "pdb_morphology": "Albero o arbusto sempreverde dalle foglie opposte, coriacee, lanceolate, spesso verde-scure sopra e più chiare sotto; fiori piccoli e chiari riuniti in infiorescenze; frutto carnoso a drupa (oliva) con nocciolo.",
+            "pdb_habitat": "Ambienti mediterranei, spesso coltivato in oliveti, su suoli ben drenati e in esposizioni soleggiate.",
+            "pdb_distribution": "Kew POWO: specie a distribuzione afro-eurasiatica; la sottospecie nominale è indicata come cultigeno mediterraneo. Le popolazioni spontanee e inselvatichite richiedono una distinzione ecologica e genetica rispetto alle cultivar.",
+            "pdb_uses_nonmedical": "Olive da mensa conservate, olio alimentare, illuminazione e unzioni storiche, lavorazione del legno; sansa e altri sottoprodotti, secondo destinazione e trattamento.",
+            "pdb_history": "L'olivicoltura nei paesi mediterranei comprende produzione di olio, frutti lavorati, usi rituali e sociali. Nell'Antico Testamento ricorrono albero, uliveto, olio e norme di raccolta.",
+            "pdb_biblical_overview": "Genesi 8:11; Deuteronomio 8:8 e 24:20; Esodo 27:20–21 e 30:22–33; Giudici 9:8–9; Salmo 128:3; Marco 6:13; Giacomo 5:14; Romani 11:17–24. Distinguere zayit, olio generico e ʿēṣ šemen, la cui identificazione è controversa.",
+            "pdb_parts": "Foglie, frutti, olio, legno",
+            "pdb_plate_media_id": "186",
+            "pdb_image_provenance": "Tavola botanica originale digitale, realizzata per Piante della Bibbia nello stile delle cromolitografie botaniche del XIX secolo, non facsimile storico della Flora von Thomé.",
+            "pdb_botanical_reviewed_at": "2026-11-25",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "name": "pdb/atlas-family-list",
+      "parameters": {
+        "post_id": 129,
+        "limit": 10
+      },
+      "result": {
+        "success": true,
+        "data": {
+          "items": [
+            {
+              "id": 6,
+              "name": "Arecaceae",
+              "slug": "arecaceae",
+              "count": 1
+            },
+            {
+              "id": 7,
+              "name": "Moraceae",
+              "slug": "moraceae",
+              "count": 3
+            },
+            {
+              "id": 8,
+              "name": "Cyperaceae",
+              "slug": "cyperaceae",
+              "count": 4
+            },
+            {
+              "id": 9,
+              "name": "Ebenaceae",
+              "slug": "ebenaceae",
+              "count": 2
+            },
+            {
+              "id": 10,
+              "name": "Apocynaceae",
+              "slug": "apocynaceae",
+              "count": 2
+            },
+            {
+              "id": 11,
+              "name": "Ranunculaceae",
+              "slug": "ranunculaceae",
+              "count": 3
+            },
+            {
+              "id": 12,
+              "name": "Asteraceae",
+              "slug": "asteraceae",
+              "count": 22
+            },
+            {
+              "id": 13,
+              "name": "Nymphaeaceae",
+              "slug": "nymphaeaceae",
+              "count": 3
+            },
+            {
+              "id": 14,
+              "name": "Lamiaceae",
+              "slug": "lamiaceae",
+              "count": 5
+            },
+            {
+              "id": 15,
+              "name": "Asparagaceae",
+              "slug": "asparagaceae",
+              "count": 3
+            }
+          ],
+          "next_offset": 10,
+          "assigned_ids": [
+            69
+          ]
+        }
+      }
+    },
+    {
+      "name": "pdb/atlas-relations",
+      "parameters": {
+        "kind": "identifications",
+        "plant_id": 129,
+        "limit": 100
+      },
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "identifications",
+          "total": 35,
+          "items": [
+            {
+              "id": "1",
+              "quote_id": "139",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Identificazione tradizionale ampiamente condivisa del nome biblico dell'olivo con Olea europaea L. Moldenke registra una proposta alternativa relativa a una tamerice e la giudica poco convincente. La classificazione riguarda l'interpretazione testuale e non costituisce una prova botanica dell'evento narrato.",
+              "source_id": "135",
+              "source_locator": "pp. 157–159, voce Olea europaea",
+              "reviewed_at": "2026-11-16 18:04:57"
+            },
+            {
+              "id": "6",
+              "quote_id": "191",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "L'olivo della favola degli alberi è identificato tradizionalmente con Olea europaea; il discorso sul suo olio ha funzione allegorica.",
+              "source_id": "135",
+              "source_locator": "Moldenke (1952), Olea europaea voce 150, da p. 157",
+              "reviewed_at": "2026-11-16 21:10:38"
+            },
+            {
+              "id": "9",
+              "quote_id": "192",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Deuteronomio 24:20 parla delle olive residue durante la raccolta, un contesto agricolo coerente con Olea europaea.",
+              "source_id": "135",
+              "source_locator": "Moldenke, Olea europaea, pp. 157 e seguenti",
+              "reviewed_at": "2026-11-16 21:10:43"
+            },
+            {
+              "id": "10",
+              "quote_id": "193",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Esodo 27:20 parla dell'olio d'oliva per la lampada; il prodotto deriva dalla drupa dell'olivo, non dalle foglie.",
+              "source_id": "135",
+              "source_locator": "Moldenke, Olea europaea, voce 150, da p. 157",
+              "reviewed_at": "2026-11-16 21:10:44"
+            },
+            {
+              "id": "18",
+              "quote_id": "218",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Deuteronomio 8:8 nomina l'olivo da olio, generalmente Olea europaea; la stessa citazione comprende altre piante.",
+              "source_id": "135",
+              "source_locator": "Moldenke e Moldenke, Plants of the Bible (1952), voce 169 Punica granatum pp.189–191 e voci delle altre specie pertinent",
+              "reviewed_at": "2026-11-17 09:06:32"
+            },
+            {
+              "id": "30",
+              "quote_id": "223",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Aggeo 2:19 ricorda l'olivo insieme a vite, fico e melograno.",
+              "source_id": "135",
+              "source_locator": "Moldenke e Moldenke, Plants of the Bible (1952), voce 169 Punica granatum pp.189–191 e voci delle altre specie pertinent",
+              "reviewed_at": "2026-11-17 09:06:53"
+            },
+            {
+              "id": "59",
+              "quote_id": "319",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Neemia 8:15 menziona esplicitamente rami di ulivo, insieme alle fronde di palma e al mirto, per le capanne della festa; si riutilizza la scheda dell'Olivo #129.",
+              "source_id": "217",
+              "source_locator": "Diodati 1649, Neemia 8:15; https://bibelvers.no/it/diodati/nehemiah/8/15",
+              "reviewed_at": "2026-11-17 12:52:31"
+            },
+            {
+              "id": "67",
+              "quote_id": "378",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "1 Cronache 27:28: il testo nomina esplicitamente gli olivi, collegamento con Olea europaea già pubblicato.",
+              "source_id": "370",
+              "source_locator": "BDB H8256; Diodati 1649; Duke Sycamore Fig pp.191–194",
+              "reviewed_at": "2026-11-17 13:52:29"
+            },
+            {
+              "id": "568",
+              "quote_id": "5952",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olivo esplicitamente nominato come referente botanico della similitudine; nessuna cultivar determinabile.",
+              "source_id": "5950",
+              "source_locator": "Tristram pp.373–377",
+              "reviewed_at": "2026-11-25 11:32:01"
+            },
+            {
+              "id": "569",
+              "quote_id": "5954",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olivo esplicitamente nominato come referente botanico della similitudine; nessuna cultivar determinabile.",
+              "source_id": "5950",
+              "source_locator": "Tristram pp.373–377",
+              "reviewed_at": "2026-11-25 11:32:08"
+            },
+            {
+              "id": "570",
+              "quote_id": "5956",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olivo esplicitamente nominato come referente botanico della similitudine; nessuna cultivar determinabile.",
+              "source_id": "5950",
+              "source_locator": "Tristram pp.373–377",
+              "reviewed_at": "2026-11-25 11:32:16"
+            },
+            {
+              "id": "571",
+              "quote_id": "5958",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olio d'oliva plausibile nel contesto storico, non esplicita diagnosi botanica della materia prima.",
+              "source_id": "5950",
+              "source_locator": "p. 377",
+              "reviewed_at": "2026-11-25 11:32:36"
+            },
+            {
+              "id": "572",
+              "quote_id": "5960",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olio d'oliva plausibile nel contesto storico, non esplicita diagnosi botanica della materia prima.",
+              "source_id": "775",
+              "source_locator": "p. 36",
+              "reviewed_at": "2026-11-25 11:32:44"
+            },
+            {
+              "id": "573",
+              "quote_id": "5962",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olio d'oliva plausibile nel contesto storico, non esplicita diagnosi botanica della materia prima.",
+              "source_id": "775",
+              "source_locator": "p. 36",
+              "reviewed_at": "2026-11-25 11:32:52"
+            },
+            {
+              "id": "574",
+              "quote_id": "5964",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olivo come referente botanico dell'immagine; nessuna cultivar determinabile.",
+              "source_id": "5950",
+              "source_locator": "Tristram pp.373–377",
+              "reviewed_at": "2026-11-25 11:33:12"
+            },
+            {
+              "id": "575",
+              "quote_id": "5966",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olivo come referente botanico dell'immagine; nessuna cultivar determinabile.",
+              "source_id": "5950",
+              "source_locator": "Tristram pp.373–377",
+              "reviewed_at": "2026-11-25 11:33:20"
+            },
+            {
+              "id": "576",
+              "quote_id": "5968",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olivo come referente botanico dell'immagine; nessuna cultivar determinabile.",
+              "source_id": "5950",
+              "source_locator": "Tristram pp.373–377",
+              "reviewed_at": "2026-11-25 11:33:28"
+            },
+            {
+              "id": "577",
+              "quote_id": "5988",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "controversa",
+              "explanation": "Identificazione del legno controversa: ʿēṣ šemen non equivale necessariamente a zayit.",
+              "source_id": "2043",
+              "source_locator": "pp. 25–26",
+              "reviewed_at": "2026-11-25 11:53:28"
+            },
+            {
+              "id": "578",
+              "quote_id": "5990",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olivo come referente poetico, non cultivar determinabile.",
+              "source_id": "5950",
+              "source_locator": "pp. 373–374",
+              "reviewed_at": "2026-11-25 11:53:39"
+            },
+            {
+              "id": "579",
+              "quote_id": "5992",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olivo come referente poetico, non cultivar determinabile.",
+              "source_id": "5950",
+              "source_locator": "p. 373",
+              "reviewed_at": "2026-11-25 11:53:46"
+            },
+            {
+              "id": "580",
+              "quote_id": "5994",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Il referente botanico è l'olivo; cultivar non determinabile.",
+              "source_id": "5950",
+              "source_locator": "Tristram p.373",
+              "reviewed_at": "2026-11-25 11:54:10"
+            },
+            {
+              "id": "581",
+              "quote_id": "5996",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Il referente botanico è l'olivo; cultivar non determinabile.",
+              "source_id": "2043",
+              "source_locator": "Balfour p.26",
+              "reviewed_at": "2026-11-25 11:54:18"
+            },
+            {
+              "id": "582",
+              "quote_id": "769",
+              "term_id": null,
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Šemen è olio, plausibilmente d'oliva nel contesto delle offerte; origine botanica non esplicitata.",
+              "source_id": "5950",
+              "source_locator": "Tristram p.377",
+              "reviewed_at": "2026-11-25 11:54:39"
+            },
+            {
+              "id": "612",
+              "quote_id": "6373",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Menzione esplicita dell'olivo/oliveto; non determinabile la cultivar.",
+              "source_id": "135",
+              "source_locator": "p. 157",
+              "reviewed_at": "2026-11-25 18:07:22"
+            },
+            {
+              "id": "613",
+              "quote_id": "6375",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Menzione esplicita dell'olivo/oliveto; non determinabile la cultivar.",
+              "source_id": "135",
+              "source_locator": "p. 157",
+              "reviewed_at": "2026-11-25 18:07:32"
+            },
+            {
+              "id": "614",
+              "quote_id": "6377",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Menzione esplicita dell'olivo/oliveto; non determinabile la cultivar.",
+              "source_id": "135",
+              "source_locator": "p. 157",
+              "reviewed_at": "2026-11-25 18:07:41"
+            },
+            {
+              "id": "615",
+              "quote_id": "6379",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Menzione esplicita dell'olivo, cultivar non determinata.",
+              "source_id": "135",
+              "source_locator": "p. 157",
+              "reviewed_at": "2026-11-25 18:08:42"
+            },
+            {
+              "id": "634",
+              "quote_id": "5966",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Il termine zayit indica l'olivo nella similitudine della caduta dei fiori.",
+              "source_id": "2042",
+              "source_locator": "p. 375",
+              "reviewed_at": "2026-11-25 19:32:36"
+            },
+            {
+              "id": "636",
+              "quote_id": "378",
+              "term_id": "140",
+              "plant_id": "129",
+              "status": "consolidata",
+              "explanation": "Il testo nomina gli olivi distintamente dai sicomori.",
+              "source_id": "2042",
+              "source_locator": "pp. 373–377; 1 Cronache 27:28",
+              "reviewed_at": "2026-11-25 19:32:42"
+            },
+            {
+              "id": "638",
+              "quote_id": "5958",
+              "term_id": "6453",
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Prodotto vegetale nel contesto storico; identificazione agricola probabile, composizione e cultivar non determinate.",
+              "source_id": "136",
+              "source_locator": "Olive Oil, pp. 309–311",
+              "reviewed_at": "2026-11-25 19:33:06"
+            },
+            {
+              "id": "639",
+              "quote_id": "5960",
+              "term_id": "6453",
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Prodotto vegetale nel contesto storico; identificazione agricola probabile, composizione e cultivar non determinate.",
+              "source_id": "136",
+              "source_locator": "Olive Oil, pp. 309–311",
+              "reviewed_at": "2026-11-25 19:33:09"
+            },
+            {
+              "id": "640",
+              "quote_id": "5962",
+              "term_id": "6453",
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Prodotto vegetale nel contesto storico; identificazione agricola probabile, composizione e cultivar non determinate.",
+              "source_id": "136",
+              "source_locator": "Olive Oil, pp. 309–311",
+              "reviewed_at": "2026-11-25 19:33:12"
+            },
+            {
+              "id": "728",
+              "quote_id": "10044",
+              "term_id": "10037",
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olio d'oliva plausibile nel contesto cultuale, origine non esplicitata.",
+              "source_id": "10024",
+              "source_locator": "6:9",
+              "reviewed_at": "2026-12-02 10:07:25"
+            },
+            {
+              "id": "730",
+              "quote_id": "10045",
+              "term_id": "6453",
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olio come prodotto, olivo probabile nel contesto.",
+              "source_id": "10025",
+              "source_locator": "Tob 1:7 / Tob S 1:7",
+              "reviewed_at": "2026-12-02 10:07:28"
+            },
+            {
+              "id": "736",
+              "quote_id": "10106",
+              "term_id": "10101",
+              "plant_id": "129",
+              "status": "probabile",
+              "explanation": "Olio fresco in contesto agricolo levantino, origine olivicola plausibile.",
+              "source_id": "10086",
+              "source_locator": "Deuteronomio 7:13",
+              "reviewed_at": "2026-12-02 10:25:24"
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "name": "pdb/atlas-get",
+      "parameters": {
+        "id": 2641,
+        "mode": "meta"
+      },
+      "result": {
+        "success": true,
+        "data": {
+          "id": 2641,
+          "type": "pdb_term",
+          "title": "Qîqāyôn — קִיקָיוֹן (H7021): la pianta di Giona, ricino o zucca?",
+          "status": "publish",
+          "modified_gmt": "2026-11-22 05:58:43",
+          "url": "https://piantedellabibbia.altervista.org/nomi-biblici/qiqayon-h7021-giona-ricino-zucca/",
+          "meta": {
+            "pdb_language": "he",
+            "pdb_original_script": "קִיקָיוֹן",
+            "pdb_transliteration": "qîqāyôn",
+            "pdb_variants": "",
+            "pdb_gloss": "pianta d'ombra della narrazione di Giona; ricino probabile ma non certo; zucca a bottiglia alternativa",
+            "pdb_lexical_notes": "H7021 soltanto Giona4:6×2,7,9,10; BDB ricino e Lagenaria; LXX kolokynthe, Vulgata hedera; Zohary p193, Tristram pp449–450, Dafni-Böck2019 p11",
+            "pdb_lexicon_ref": "",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "name": "pdb/atlas-relations",
+      "parameters": {
+        "kind": "identifications",
+        "term_id": 2641,
+        "limit": 100
+      },
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "identifications",
+          "total": 2,
+          "items": [
+            {
+              "id": "348",
+              "quote_id": "2642",
+              "term_id": "2641",
+              "plant_id": "2639",
+              "status": "probabile",
+              "explanation": "L'identificazione del qîqāyôn H7021 con Ricinus communis è botanicamente e lessicalmente probabile secondo Zohary p193 e Dafni–Böck2019 p11, ma NON certa; alternativa Lagenaria storicamente motivata da LXX/Tristram. Il racconto del ciclo notturno è narrativo, non descrizione morfologica diagnostica.",
+              "source_id": "2069",
+              "source_locator": "Giona4:6–10, BDB H7021; Zohary1982 p193; Tristram1867 pp449–450; Dafni–Böck2019 p11; Kew Ricinus communis 355498-1",
+              "reviewed_at": "2026-11-22 07:01:08"
+            },
+            {
+              "id": "349",
+              "quote_id": "2642",
+              "term_id": "2641",
+              "plant_id": "1944",
+              "status": "controversa",
+              "explanation": "Lagenaria siceraria alternativa plausibile per la pianta ombreggiante di Giona per via dei tralci, del pergolato e della traduzione LXX kolokynthe; Tristram pp449–450 favorisce la zucca, Dafni-Böck2019 p11 ammette l'alternativa ma preferisce Ricinus. Nessun voucher e nessuna specie certa.",
+              "source_id": "2042",
+              "source_locator": "Giona4:6–10, LXX kolokynthe; Tristram1867 pp449–450, Dafni–Böck2019 p11; scheda Lagenaria WP1944",
+              "reviewed_at": "2026-11-22 07:01:09"
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "name": "pdb/atlas-family-list",
+      "parameters": {
+        "post_id": 152,
+        "limit": 10
+      },
+      "result": {
+        "success": true,
+        "data": {
+          "items": [
+            {
+              "id": 6,
+              "name": "Arecaceae",
+              "slug": "arecaceae",
+              "count": 1
+            },
+            {
+              "id": 7,
+              "name": "Moraceae",
+              "slug": "moraceae",
+              "count": 3
+            },
+            {
+              "id": 8,
+              "name": "Cyperaceae",
+              "slug": "cyperaceae",
+              "count": 4
+            },
+            {
+              "id": 9,
+              "name": "Ebenaceae",
+              "slug": "ebenaceae",
+              "count": 2
+            },
+            {
+              "id": 10,
+              "name": "Apocynaceae",
+              "slug": "apocynaceae",
+              "count": 2
+            },
+            {
+              "id": 11,
+              "name": "Ranunculaceae",
+              "slug": "ranunculaceae",
+              "count": 3
+            },
+            {
+              "id": 12,
+              "name": "Asteraceae",
+              "slug": "asteraceae",
+              "count": 22
+            },
+            {
+              "id": 13,
+              "name": "Nymphaeaceae",
+              "slug": "nymphaeaceae",
+              "count": 3
+            },
+            {
+              "id": 14,
+              "name": "Lamiaceae",
+              "slug": "lamiaceae",
+              "count": 5
+            },
+            {
+              "id": 15,
+              "name": "Asparagaceae",
+              "slug": "asparagaceae",
+              "count": 3
+            }
+          ],
+          "next_offset": 10,
+          "assigned_ids": [
+            7
+          ]
+        }
+      }
+    },
+    {
+      "name": "pdb/atlas-get",
+      "parameters": {
+        "id": 153,
+        "mode": "meta"
+      },
+      "result": {
+        "success": true,
+        "data": {
+          "id": 153,
+          "type": "pdb_quote",
+          "title": "Genesi 3:7 — Le foglie di fico nell&#8217;Eden: versetto e pianta",
+          "status": "publish",
+          "modified_gmt": "2026-11-25 19:06:40",
+          "url": "https://piantedellabibbia.altervista.org/citazioni/genesi-3-7-foglie-fico/",
+          "meta": {
+            "pdb_bible_book": "GEN",
+            "pdb_chapter": "3",
+            "pdb_verse_start": "7",
+            "pdb_verse_end": "7",
+            "pdb_testament": "AT",
+            "pdb_reference_label": "Genesi 3:7",
+            "pdb_pericope": "Le foglie di fico nel racconto dell'Eden",
+            "pdb_translation_name": "Giovanni Diodati, Bibbia riveduta 1821",
+            "pdb_translation_rights": "Traduzione storica di pubblico dominio; estratto letterale attribuito.",
+            "pdb_verse_text": "Genesi 3:7 — Diodati riveduta (1821)\n«Allora gli occhi di amendue loro si apersero, e conobbero ch’erano ignudi; onde cucirono insieme delle foglie di fico, e se ne fecero delle coperte da cignersi attorno.»",
+            "pdb_public_summary": "Genesi 3:7 nomina le foglie del fico come copertura della nudità, senza identificare il frutto proibito.",
+            "pdb_historical_context": "Le foglie sono nominate nel racconto delle origini come copertura della nudità. Ebraico biblico: עֲלֵה תְאֵנָה. Il versetto non identifica il frutto proibito come fico.",
+            "pdb_symbolism": "Nudità e coscienza, vulnerabilità, tentativo di copertura.",
+            "pdb_notes": "Testo integrale di Genesi 3:7 verificato sull'edizione Diodati 1821, Wikisource. Moldenke 1952, voce 104 Ficus carica, da p. 103. Il versetto non identifica il frutto proibito con un fico.",
+            "pdb_editorial_status": "revisionata"
+          }
+        }
+      }
+    },
+    {
+      "name": "pdb/atlas-relations",
+      "parameters": {
+        "kind": "identifications",
+        "plant_id": 152,
+        "limit": 100
+      },
+      "result": {
+        "success": true,
+        "data": {
+          "kind": "identifications",
+          "total": 21,
+          "items": [
+            {
+              "id": "3",
+              "quote_id": "153",
+              "term_id": "155",
+              "plant_id": "152",
+              "status": "probabile",
+              "explanation": "La lettura consueta delle foglie di fico rimanda a Ficus carica L.; Moldenke registra discussioni e ipotesi alternative, perciò nel contesto narrativo la determinazione resta interpretativa e non fisicamente verificabile.",
+              "source_id": "135",
+              "source_locator": "Moldenke, voce Ficus carica, pp. 103 e seguenti",
+              "reviewed_at": "2026-11-16 20:00:06"
+            },
+            {
+              "id": "4",
+              "quote_id": "154",
+              "term_id": "155",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Il passo su Ezechia parla di fichi; l'identificazione tradizionale con Ficus carica L. è consolidata per il nome della pianta, non per la ricostruzione precisa della preparazione né per la sua efficacia.",
+              "source_id": "135",
+              "source_locator": "Moldenke, voce Ficus carica, pp. 103 e seguenti",
+              "reviewed_at": "2026-11-16 20:00:08"
+            },
+            {
+              "id": "7",
+              "quote_id": "191",
+              "term_id": "155",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Il fico descritto nella favola di Iotam è tradizionalmente associato a Ficus carica e alla dolcezza dei suoi siconi; contesto allegorico.",
+              "source_id": "135",
+              "source_locator": "Moldenke (1952), Ficus carica voce 104, da p. 103",
+              "reviewed_at": "2026-11-16 21:10:40"
+            },
+            {
+              "id": "12",
+              "quote_id": "195",
+              "term_id": null,
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Nello stesso episodio si menzionano fichi insieme a uva e melagrane. Il fico va collegato a Ficus carica, senza fonderlo con la vite.",
+              "source_id": "135",
+              "source_locator": "Moldenke, Ficus carica, voce 104, da p. 103",
+              "reviewed_at": "2026-11-16 21:10:47"
+            },
+            {
+              "id": "13",
+              "quote_id": "196",
+              "term_id": "155",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Il fico al centro della parabola di Luca 13:6–9 è interpretato nella tradizione botanica come fico comune; il testo resta una parabola.",
+              "source_id": "135",
+              "source_locator": "Moldenke, Ficus carica, voce 104, pp. 103–105",
+              "reviewed_at": "2026-11-16 21:10:48"
+            },
+            {
+              "id": "15",
+              "quote_id": "197",
+              "term_id": "155",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Il fico in Michea 4:4 compare accanto alla vite come simbolo della vita agricola pacifica; identificazione usuale con Ficus carica.",
+              "source_id": "135",
+              "source_locator": "Moldenke, Ficus carica, voce 104, da p. 103",
+              "reviewed_at": "2026-11-16 21:10:51"
+            },
+            {
+              "id": "20",
+              "quote_id": "218",
+              "term_id": "155",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Deuteronomio 8:8 menziona il fico; identifica il referente botanico usuale Ficus carica.",
+              "source_id": "135",
+              "source_locator": "Moldenke e Moldenke, Plants of the Bible (1952), voce 169 Punica granatum pp.189–191 e voci delle altre specie pertinent",
+              "reviewed_at": "2026-11-17 09:06:35"
+            },
+            {
+              "id": "26",
+              "quote_id": "222",
+              "term_id": "155",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Gioele 1:12 nomina il fico nel quadro del raccolto perduto.",
+              "source_id": "135",
+              "source_locator": "Moldenke e Moldenke, Plants of the Bible (1952), voce 169 Punica granatum pp.189–191 e voci delle altre specie pertinent",
+              "reviewed_at": "2026-11-17 09:06:46"
+            },
+            {
+              "id": "29",
+              "quote_id": "223",
+              "term_id": "155",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Aggeo 2:19 ricorda il fico insieme a vite, melograno e olivo.",
+              "source_id": "135",
+              "source_locator": "Moldenke e Moldenke, Plants of the Bible (1952), voce 169 Punica granatum pp.189–191 e voci delle altre specie pertinent",
+              "reviewed_at": "2026-11-17 09:06:51"
+            },
+            {
+              "id": "35",
+              "quote_id": "243",
+              "term_id": "155",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Numeri 20:5 lamenta la mancanza dei fichi; identità usuale Ficus carica.",
+              "source_id": "135",
+              "source_locator": "Moldenke (1952), Ficus carica voce 104 da p.103",
+              "reviewed_at": "2026-11-17 09:57:13"
+            },
+            {
+              "id": "547",
+              "quote_id": "5847",
+              "term_id": null,
+              "plant_id": "152",
+              "status": "probabile",
+              "explanation": "Il lessico e il contesto sono coerenti con il fico comune, senza identificazione di cultivar.",
+              "source_id": "2069",
+              "source_locator": "Tab. 1, p. 5",
+              "reviewed_at": "2026-11-25 10:53:42"
+            },
+            {
+              "id": "548",
+              "quote_id": "5849",
+              "term_id": null,
+              "plant_id": "152",
+              "status": "probabile",
+              "explanation": "Il lessico e il contesto sono coerenti con il fico comune, senza identificazione di cultivar.",
+              "source_id": "135",
+              "source_locator": "p. 104",
+              "reviewed_at": "2026-11-25 10:53:46"
+            },
+            {
+              "id": "549",
+              "quote_id": "5851",
+              "term_id": null,
+              "plant_id": "152",
+              "status": "probabile",
+              "explanation": "Il lessico e il contesto sono coerenti con il fico comune, senza identificazione di cultivar.",
+              "source_id": "135",
+              "source_locator": "pp. 104–105",
+              "reviewed_at": "2026-11-25 10:53:51"
+            },
+            {
+              "id": "617",
+              "quote_id": "6379",
+              "term_id": "155",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Coltura esplicitamente nominata in Abacuc 3:17; cultivar non determinabile.",
+              "source_id": "135",
+              "source_locator": "voce della specie",
+              "reviewed_at": "2026-11-25 18:09:43"
+            },
+            {
+              "id": "624",
+              "quote_id": "154",
+              "term_id": "6420",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Prodotto o stadio del fico comune esplicitamente indicato dal vocabolo; cultivar non determinabile.",
+              "source_id": "2042",
+              "source_locator": "p. 352",
+              "reviewed_at": "2026-11-25 18:49:33"
+            },
+            {
+              "id": "625",
+              "quote_id": "5847",
+              "term_id": "6420",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Prodotto o stadio del fico comune esplicitamente indicato dal vocabolo; cultivar non determinabile.",
+              "source_id": "2042",
+              "source_locator": "p. 352",
+              "reviewed_at": "2026-11-25 18:49:36"
+            },
+            {
+              "id": "626",
+              "quote_id": "5851",
+              "term_id": "6420",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Prodotto o stadio del fico comune esplicitamente indicato dal vocabolo; cultivar non determinabile.",
+              "source_id": "2042",
+              "source_locator": "p. 352",
+              "reviewed_at": "2026-11-25 18:49:40"
+            },
+            {
+              "id": "627",
+              "quote_id": "5849",
+              "term_id": "6422",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Prodotto o stadio del fico comune esplicitamente indicato dal vocabolo; cultivar non determinabile.",
+              "source_id": "2042",
+              "source_locator": "p. 352",
+              "reviewed_at": "2026-11-25 18:49:49"
+            },
+            {
+              "id": "732",
+              "quote_id": "10045",
+              "term_id": "10040",
+              "plant_id": "152",
+              "status": "consolidata",
+              "explanation": "Fichi come frutti alimentari, Ficus carica nel contesto; cultivar non determinata.",
+              "source_id": "10025",
+              "source_locator": "Tob 1:7 / Tob S 1:7",
+              "reviewed_at": "2026-12-02 10:07:33"
+            },
+            {
+              "id": "748",
+              "quote_id": "10259",
+              "term_id": "10308",
+              "plant_id": "152",
+              "status": "probabile",
+              "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+              "source_id": "775",
+              "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+              "reviewed_at": "2026-12-02 20:54:38"
+            },
+            {
+              "id": "749",
+              "quote_id": "10260",
+              "term_id": "10310",
+              "plant_id": "152",
+              "status": "probabile",
+              "explanation": "Identificazione candidata nel contesto simbolico del passo, non determinazione tassonomica certa.",
+              "source_id": "775",
+              "source_locator": "Tabella 11, pp.188–189; lettura contestuale e confronto testuale nel corpo; non attestazione tassonomica certa",
+              "reviewed_at": "2026-12-02 20:54:38"
+            }
+          ],
+          "next_after_id": null,
+          "possible_duplicates": [],
+          "duplicate_group_limit": 100,
+          "note": "Righe con stessi identificatori possono documentare fonti o localizzatori differenti: nessuna cancellazione automatica."
+        }
+      }
+    },
+    {
+      "name": "pdb/atlas-list",
+      "parameters": {
+        "type": "pdb_quote",
+        "status": "publish",
+        "search": "Genesi 12:6",
+        "limit": 20
+      },
+      "result": {
+        "success": true,
+        "data": {
+          "items": [],
+          "count": 0
+        }
+      }
+    }
+  ]
+}
