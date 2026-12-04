@@ -18,7 +18,7 @@ ck('clean public route parser',$c::public_state('')===[]);
 ck('header search bridge',$c::public_state('atlas_q=Fico')===['q'=>'Fico']);
 ck('public namespaced search',$c::public_state('pdb_search%5Bq%5D=Fico&pdb_search%5Btype%5D=pdb_plant')===['q'=>'Fico','type'=>'pdb_plant']);
 foreach(['pdb_search[q]=one&pdb_search%5Bq%5D=two','pdb_search[q][]=one','pdb_search[x]=one','pdb_search[q]=%ZZ','pdb_search[q]=%00','pdb_search[q]=%FF','pdb_search[q]='.str_repeat('a',481),'atlas_q=Fico&atlas_area=pdb_plant','pdb_atlas_preview=1&pdb_atlas_nonce=invalid000','atlas_q=Fico&pdb_search[type]=pdb_plant','pdb_search=q','pdb.search[q]=q'] as $i=>$bad)ck('public parser rejects unsupported '.$i,$c::public_state($bad)===null);
-request_state('atlas_area=pdb_plant');$c::public_gate();ck('legacy route unchanged',!$c::$active);
+request_state('atlas_area=all');$c::public_gate();ck('unsupported legacy route unchanged',!$c::$active);
 request_state('pdb_atlas_preview=1');$c::public_gate();ck('public gate never opens private flag',!$c::$active);
 request_state('');$_SERVER['REQUEST_METHOD']='POST';$c::public_gate();ck('public gate GET HEAD only',!$c::$active);$_SERVER['REQUEST_METHOD']='GET';
 add_filter('wp_die_handler',static function(){return static function($msg,$title,$args){throw new RuntimeException('deny:'.($args['response']??0));};});
@@ -51,4 +51,29 @@ ck('filtered redirect disabled',apply_filters('redirect_canonical','https://exam
 ob_start();include $c::template('old.php');$html=ob_get_clean();
 ck('public search renders result without nonce',strpos($html,'Fico fixture')!==false&&strpos($html,'pdb_atlas_nonce')===false&&strpos($html,'pdb-b02-landing')===false);
 ck('public reset returns clean URL',strpos($html,'/atlante/">Azzera filtri')!==false);
+// B04-L03: exact legacy aliases only, preserving existing namespace and private guard.
+foreach(['pdb_plant','pdb_quote','pdb_term','pdb_medicine','pdb_source'] as $type){
+    ck('legacy exact type parser '.$type,$c::public_state('atlas_area='.$type)===['type'=>$type]);
+    request_state('atlas_area='.$type);$c::public_gate();
+    ck('legacy exact type gate '.$type,$c::$active&&$c::$public_mode&&$c::$state===['type'=>$type]&&$c::$route===[]);
+}
+foreach(['atlas_q=Fico&atlas_area=all','atlas_area=all&atlas_q=Fico','atlas%5Fq=Fico&atlas%5Farea=all'] as $raw){
+    ck('hero alias parser '.$raw,$c::public_state($raw)===['q'=>'Fico']);
+    request_state($raw);$c::public_gate();ck('hero alias gate '.$raw,$c::$active&&$c::$state===['q'=>'Fico']);
+}
+ck('hero Unicode retained',$c::public_state('atlas_area=all&atlas_q='.rawurlencode('זַיִת'))===['q'=>'זַיִת']);
+ck('hero encoded literal ampersand',$c::public_state('atlas_q=A%26B&atlas_area=all')===['q'=>'A&B']);
+ck('hero max bytes accepted',$c::public_state('atlas_q='.str_repeat('a',480).'&atlas_area=all')===['q'=>str_repeat('a',480)]);
+ck('header empty legacy semantic unchanged',$c::public_state('atlas_q=')===['q'=>'']);
+foreach(['atlas_area=all','atlas_area=','atlas_area=unknown','atlas_area=PDB_PLANT','atlas_area[]=pdb_plant','atlas_area=pdb_plant&atlas_area=pdb_plant','atlas_area=pdb_plant&atlas%5Farea=pdb_quote','atlas_q=a&atlas%5Fq=b&atlas_area=all','atlas_area=pdb_plant&atlas_q=Fico','atlas_q=Fico&atlas_area=all&utm_source=test','atlas_area=pdb_plant&utm_source=test','atlas_q=&atlas_area=all','atlas_q=+&atlas_area=all','atlas_q=%00&atlas_area=all','atlas_q=%FF&atlas_area=all','atlas_q=%ZZ&atlas_area=all','atlas_q='.str_repeat('a',481).'&atlas_area=all','atlas_area=pdb_plant&pdb_search[type]=pdb_plant','atlas_area=all&pdb_search[q]=Fico','atlas_q=Fico&atlas_area=all&pdb_atlas_preview=1','atlas_area=pdb_plant&page=2','atlas_area=pdb_plant&','atlas_area=pdb_plant&atlas_q','atlas.area=pdb_plant'] as $i=>$raw)ck('legacy unsupported '.$i,$c::public_state($raw)===null);
+foreach(['atlas_area=all','atlas_area=pdb_plant&atlas_q=Fico','atlas_area=pdb_plant&utm_source=test','atlas_q=&atlas_area=all','atlas_area=pdb_plant&atlas_area=pdb_quote'] as $i=>$raw){request_state($raw);$c::public_gate();ck('legacy fallback '.$i,!$c::$active);}
+request_state('atlas_q=Fico&atlas_area=all');$c::public_gate();ob_start();include $c::template('old.php');$html=ob_get_clean();
+ck('hero exact alias renders matching result',strpos($html,'Fico fixture')!==false&&strpos($html,'pdb-b02-landing')===false&&strpos($html,'pdb_atlas_nonce')===false);
+ck('hero alias reset clean URL',strpos($html,'/atlante/">Azzera filtri')!==false);
+request_state('atlas_area=pdb_plant');$c::public_gate();ob_start();include $c::template('old.php');$html=ob_get_clean();
+ck('type alias renders plant fixture',strpos($html,'Fico fixture')!==false&&strpos($html,'pdb-b02-landing')===false);
+ck('alias filtered noindex follow',!empty(apply_filters('wp_robots',[])['noindex'])&&!empty(apply_filters('wp_robots',[])['follow']));
+ck('alias filtered canonical root',apply_filters('wpseo_canonical','https://example.invalid/')===get_permalink(131));
+request_state('atlas_area=pdb_plant&pdb_atlas_preview=1');$c::public_gate();ck('legacy alias never bypasses private flag',!$c::$active);
+request_state('atlas_area=pdb_plant');$_SERVER['REQUEST_METHOD']='POST';$c::public_gate();ck('legacy alias never handles POST',!$c::$active);$_SERVER['REQUEST_METHOD']='GET';
 echo "PUBLIC WP RESULT $n checks, $fail failed\n";exit($fail?1:0);

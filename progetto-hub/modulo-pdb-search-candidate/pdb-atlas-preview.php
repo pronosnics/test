@@ -2,7 +2,7 @@
 /**
  * Plugin Name: PDB Atlante — Anteprima B02
  * Description: Nuovo Atlante pubblico in collaudo; anteprima amministrativa separata.
- * Version: 0.1.6
+ * Version: 0.1.7
  * Requires at least: 6.4
  * Requires PHP: 8.0
  * License: GPL-2.0-or-later
@@ -76,19 +76,22 @@ final class PDB_B02_Preview {
     static function public_state($raw){
         if(!is_string($raw)||strlen($raw)>8192)return null;
         if($raw==='')return [];
-        $out=[];$legacy=false;
+        $out=[];$legacy=[];$seen=[];
         foreach(explode('&',$raw) as $pair){
             if($pair===''||strpos($pair,'=')===false||preg_match('/%(?![0-9a-f]{2})/i',$pair))return null;
             [$key,$value]=array_map('urldecode',explode('=',$pair,2));
-            if(!preg_match('//u',$value)||preg_match('/[\x00-\x1f\x7f]/',$value)||strlen($value)>480)return null;
-            if($key==='atlas_q'){$field='q';$legacy=true;}
-            elseif(preg_match('/\Apdb_search\[([a-z_]+)\]\z/',$key,$m)&&in_array($m[1],self::FIELDS,true))$field=$m[1];
+            if(isset($seen[$key])||!preg_match('//u',$value)||preg_match('/[\x00-\x1f\x7f]/',$value)||strlen($value)>480)return null;
+            $seen[$key]=true;
+            if($key==='atlas_q'||$key==='atlas_area'){$legacy[$key]=$value;continue;}
+            if(preg_match('/\Apdb_search\[([a-z_]+)\]\z/',$key,$m)&&in_array($m[1],self::FIELDS,true))$out[$m[1]]=$value;
             else return null;
-            if(array_key_exists($field,$out))return null;
-            $out[$field]=$value;
         }
-        if($legacy&&count(explode('&',$raw))!==1)return null;
-        return $out;
+        if(!$legacy)return $out;
+        if($out)return null;
+        if(count($legacy)===1&&array_key_exists('atlas_q',$legacy))return ['q'=>$legacy['atlas_q']];
+        if(count($legacy)===1&&isset($legacy['atlas_area'])&&in_array($legacy['atlas_area'],['pdb_plant','pdb_quote','pdb_term','pdb_medicine','pdb_source'],true))return ['type'=>$legacy['atlas_area']];
+        if(count($legacy)===2&&isset($legacy['atlas_q'],$legacy['atlas_area'])&&$legacy['atlas_area']==='all'&&trim($legacy['atlas_q'])!=='')return ['q'=>$legacy['atlas_q']];
+        return null;
     }
     static function public_gate(){
         if(self::requested()||self::$active||!in_array($_SERVER['REQUEST_METHOD']??'',['GET','HEAD'],true))return;
@@ -123,8 +126,8 @@ final class PDB_B02_Preview {
     static function template($template){return self::$active?__DIR__.'/preview-template.php':$template;}
     static function assets(){
         if(!self::$active)return;
-        wp_enqueue_style('pdb-b02-preview',plugins_url('interface.css',__FILE__),[], '0.1.6');
-        wp_enqueue_script('pdb-b02-preview',plugins_url('interface.js',__FILE__),[], '0.1.6',true);
+        wp_enqueue_style('pdb-b02-preview',plugins_url('interface.css',__FILE__),[], '0.1.7');
+        wp_enqueue_script('pdb-b02-preview',plugins_url('interface.js',__FILE__),[], '0.1.7',true);
     }
     static function admin_bar($bar){
         if(is_admin()||!is_page(self::PAGE)||!current_user_can('manage_options')||!self::compatible())return;

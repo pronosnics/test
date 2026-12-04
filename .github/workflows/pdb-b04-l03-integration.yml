@@ -1,0 +1,114 @@
+name: PDB B04-L03 navigation candidate 0.1.7 package
+on:
+  push:
+    branches: [pdb-b04-l03-navigation]
+    paths:
+      - '.github/workflows/pdb-b04-l03-integration.yml'
+      - 'progetto-hub/modulo-pdb-search-candidate/**'
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Disposable WordPress and MariaDB on internal network
+        run: |
+          set -eu
+          cd progetto-hub/modulo-pdb-search-candidate
+          test "$(git hash-object search-engine.php)" = 9c63f50f29b43fbde247fd36bf037b4ca7b95091
+          test "$(git hash-object wordpress-provider.php)" = 581db98dbfe1eef6987899d0286b01a4f9cd1cf0
+          test "$(git hash-object tests/faceted-wordpress.php)" = 710cc7d298f0beb3b686c786bc10a6f7567f6306
+          test "$(git hash-object relational-filters.php)" = 4b6bead61023ac83961281e335a624f401f68492
+          test "$(git hash-object relational-provider.php)" = 8f9877da3df0623f843bb7662f3eac20a2ee3059
+          test "$(git hash-object faceted-search.php)" = ed91a18e9378b33c73e8e8d5ce942a8458fc6892
+          test "$(git hash-object faceted-provider.php)" = 5076745209571c2c88554efe716e3da2c4b55826
+          test "$(git hash-object interface.php)" = 53bb0ff1fcbeecd582af22ddcb038aa6dde69a4e
+          test "$(git hash-object presentation.php)" = 9febc8aaa84696f888df6a6f07df1b0ab1c9045b
+          test "$(git hash-object tests/interface-wordpress.php)" = 5738172deeb5718c4e9f4ff5d7e9995d62a4c161
+          test "$(git hash-object pdb-atlas-preview.php)" = 876069c9c0bdaadc1300341dba9e286300952518
+          test "$(git hash-object preview-template.php)" = 791274c8f36a4f8644d0013cc5efcc64b31093a0
+          test "$(git hash-object tests/preview-wordpress.php)" = 61ea1a0f78292f5409b224fede06ae39b92aa5dd
+          printf '%s\n' '47b898e6f3b46ac4805198c0eeacf4096ec47eff92606b0414b1a0169ab4850b  tests/theme-context/header.php' '2a4cdf589759a53650371147f4a4915a13dedc8e91674444627d752d0594e23e  tests/theme-context/footer.php' 'd5f681e4aad08772cda57e268f3afd512755dda0672ddd6d109a7fcbcaed99c4  tests/theme-context/style.css' | sha256sum -c -
+          test "$(git hash-object interface.css)" = dd5d9e5df5a78306ab55802ea3c8b2dbd7ce7730
+          test "$(git hash-object interface.js)" = e82c90fd92909082999282a18985b5751abbfcd0
+          test "$(git hash-object tests/editorial-l05e.php)" = 98a159e218d3c054b46c6c4b82b4e3ab493b7c1f
+          test "$(git hash-object tests/interface-theme-browser.html)" = 9876acc449be1aba58b979b325e4ee5e454c7042
+          test "$(git hash-object tests/public-wordpress.php)" = 20ce0c3665b7230c95ddd22bdc8118d685968951
+          mkdir -p /tmp/pdb-package/pdb-atlas-preview "$GITHUB_WORKSPACE/dist"
+          for file in pdb-atlas-preview.php preview-template.php interface.php presentation.php interface.css interface.js search-engine.php wordpress-provider.php relational-filters.php relational-provider.php faceted-search.php faceted-provider.php; do
+            cp "$file" /tmp/pdb-package/pdb-atlas-preview/
+          done
+          # Deterministic ZIP, exact 12-file allowlist; no tests or data.
+          python3 - <<'PY'
+          import zipfile,pathlib,os,hashlib
+          src=pathlib.Path('/tmp/pdb-package/pdb-atlas-preview')
+          files=sorted(src.iterdir())
+          assert len(files)==12 and all(p.is_file() for p in files)
+          dest=pathlib.Path(os.environ['GITHUB_WORKSPACE'])/'dist/pdb-atlas-preview-0.1.7.zip'
+          with zipfile.ZipFile(dest,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+              for p in files:
+                  i=zipfile.ZipInfo('pdb-atlas-preview/'+p.name,(2026,12,4,0,0,0))
+                  i.create_system=3
+                  i.external_attr=0o100644<<16
+                  z.writestr(i,p.read_bytes(),compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
+          with zipfile.ZipFile(dest) as z:
+              assert z.testzip() is None
+              assert z.namelist()==['pdb-atlas-preview/'+p.name for p in files]
+              for p in files:
+                  assert z.read('pdb-atlas-preview/'+p.name)==p.read_bytes()
+                  print('FILE',p.name,hashlib.sha256(p.read_bytes()).hexdigest())
+          print('PACKAGE',dest.stat().st_size,hashlib.sha256(dest.read_bytes()).hexdigest())
+          PY
+          grep -Fq ' * Version: 0.1.7' pdb-atlas-preview.php
+          for p in /tmp/pdb-package/pdb-atlas-preview/*.php; do php -l "$p"; done
+          node --check interface.js
+          unzip -t "$GITHUB_WORKSPACE/dist/pdb-atlas-preview-0.1.7.zip"
+          (cd "$GITHUB_WORKSPACE/dist" && sha256sum pdb-atlas-preview-0.1.7.zip > SHA256SUMS.txt && cat SHA256SUMS.txt)
+          docker network create --internal pdb-b02-ci
+          trap 'docker rm -f -v pdb-b02-wp pdb-b02-db >/dev/null 2>&1 || true; docker network rm pdb-b02-ci >/dev/null 2>&1 || true' EXIT
+          secret="$(openssl rand -hex 24)"
+          docker run -d --name pdb-b02-db --network pdb-b02-ci -e MARIADB_DATABASE=pdbb02 -e MARIADB_USER=pdbb02 -e MARIADB_PASSWORD="$secret" -e MARIADB_ROOT_PASSWORD="$secret" mariadb:10.11
+          docker run -d --name pdb-b02-wp --network pdb-b02-ci -e WORDPRESS_DB_HOST=pdb-b02-db -e WORDPRESS_DB_USER=pdbb02 -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbb02 -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL', true); define('DISABLE_WP_CRON', true); define('WP_AUTO_UPDATE_CORE', false);" -e PDB_B02_CI=1 -v "$PWD:/candidate:ro" wordpress:php8.3-apache
+          for i in $(seq 1 60); do
+            if docker exec pdb-b02-db mariadb-admin ping --silent >/dev/null 2>&1 && docker exec pdb-b02-wp test -f /var/www/html/wp-config.php; then break; fi
+            sleep 2
+          done
+          docker exec pdb-b02-wp test -f /var/www/html/wp-config.php
+          docker exec pdb-b02-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdbb02.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; wp_install("PDB B02 isolated","pdb-ci-admin","admin@example.invalid",false,"",bin2hex(random_bytes(24)));'
+          docker exec pdb-b02-wp php -l /candidate/presentation.php
+          docker exec pdb-b02-wp php -l /candidate/interface.php
+          docker exec pdb-b02-wp php /candidate/tests/editorial-l05e.php
+          docker exec pdb-b02-wp php /candidate/tests/interface.php
+          docker exec pdb-b02-wp php /candidate/tests/preview.php
+          docker exec pdb-b02-wp php /candidate/tests/interface-wordpress.php
+          # Actual package files extracted from the tested ZIP; fixture only.
+          mkdir -p /tmp/pdb-extracted
+          unzip -q "$GITHUB_WORKSPACE/dist/pdb-atlas-preview-0.1.7.zip" -d /tmp/pdb-extracted
+          docker cp /tmp/pdb-extracted/pdb-atlas-preview pdb-b02-wp:/var/www/html/wp-content/plugins/
+          theme=/tmp/pdb-fixture-theme/pdb-erbario-biblico-1-1-2
+          mkdir -p "$theme/assets"
+          cp tests/theme-context/{header.php,footer.php,style.css} "$theme/"
+          cp tests/theme-context/functions-fixture.php "$theme/functions.php"
+          cp tests/theme-context/*.css "$theme/assets/"
+          printf '%s\n' '<?php get_header(); the_content(); get_footer();' > "$theme/index.php"
+          docker cp "$theme" pdb-b02-wp:/var/www/html/wp-content/themes/
+          docker exec pdb-b02-wp php /candidate/tests/preview-wordpress.php
+          docker exec pdb-b02-wp php /candidate/tests/public-wordpress.php
+          docker exec pdb-b02-wp php -r 'require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/plugin.php"; $p="pdb-atlas-preview/pdb-atlas-preview.php"; $d=get_plugin_data(WP_PLUGIN_DIR."/".$p); if($d["Version"]!=="0.1.7"||!is_plugin_active($p))exit(1); echo "PACKAGE ACTIVE 0.1.7".PHP_EOL;'
+          # Encode exact verified ZIP for transfer via authenticated CI log.
+          echo "ZIP_BASE64_BEGIN"
+          base64 -w0 "$GITHUB_WORKSPACE/dist/pdb-atlas-preview-0.1.7.zip"
+          echo
+          echo "ZIP_BASE64_END"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pdb-atlas-preview-0.1.7-tested
+          path: |
+            dist/pdb-atlas-preview-0.1.7.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 30
