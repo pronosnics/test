@@ -1,0 +1,41 @@
+<?php
+if(PHP_SAPI!=='cli'||getenv('PDB_B02_CI')!=='1')exit(2);
+require '/var/www/html/wp-load.php';
+require_once WP_PLUGIN_DIR.'/pdb-atlas-preview/pdb-atlas-preview.php';
+require_once WP_PLUGIN_DIR.'/pdb-atlas-preview/interface.php';
+global $wpdb,$wp_query,$wp_rewrite;
+$n=0;$fail=0;function ck($name,$ok){global $n,$fail;++$n;if(!$ok)++$fail;echo ($ok?'PASS ':'FAIL ').$name.PHP_EOL;}
+foreach(PDB_B02_Search::TYPES as $t)register_post_type($t,['public'=>true,'show_ui'=>false,'rewrite'=>['slug'=>$t]]);
+register_taxonomy('pdb_family','pdb_plant',['public'=>true]);
+$wp_rewrite->set_permalink_structure('/%postname%/');
+require_once get_stylesheet_directory().'/functions.php';
+$wp_query=new WP_Query(['page_id'=>131]);$GLOBALS['wp_the_query']=$wp_query;$wp_query->the_post();
+wp_set_current_user(0);
+$c='PDB_B02_Preview';
+$_SERVER['HTTP_HOST']='pdbb02.test';$_SERVER['SERVER_NAME']='pdbb02.test';$_SERVER['REQUEST_METHOD']='GET';
+function request_state($raw){global $_GET;$_SERVER['QUERY_STRING']=$raw;$_SERVER['REQUEST_URI']='/atlante/'.($raw!==''?'?'.$raw:'');parse_str($raw,$_GET);PDB_B02_Preview::$active=false;PDB_B02_Preview::$public_mode=false;PDB_B02_Preview::$state=[];PDB_B02_Preview::$route=[];}
+ck('clean public route parser',$c::public_state('')===[]);
+ck('header search bridge',$c::public_state('atlas_q=Fico')===['q'=>'Fico']);
+ck('public namespaced search',$c::public_state('pdb_search%5Bq%5D=Fico&pdb_search%5Btype%5D=pdb_plant')===['q'=>'Fico','type'=>'pdb_plant']);
+foreach(['pdb_search[q]=one&pdb_search%5Bq%5D=two','pdb_search[q][]=one','pdb_search[x]=one','pdb_search[q]=%ZZ','pdb_search[q]=%00','pdb_search[q]=%FF','pdb_search[q]='.str_repeat('a',481),'atlas_q=Fico&atlas_area=pdb_plant','pdb_atlas_preview=1&pdb_atlas_nonce=invalid000','atlas_q=Fico&pdb_search[type]=pdb_plant','pdb_search=q','pdb.search[q]=q'] as $i=>$bad)ck('public parser rejects unsupported '.$i,$c::public_state($bad)===null);
+request_state('atlas_area=pdb_plant');$c::public_gate();ck('legacy route unchanged',!$c::$active);
+request_state('pdb_atlas_preview=1');$c::public_gate();ck('public gate never opens private flag',!$c::$active);
+request_state('');$_SERVER['REQUEST_METHOD']='POST';$c::public_gate();ck('public gate GET HEAD only',!$c::$active);$_SERVER['REQUEST_METHOD']='GET';
+add_filter('wp_die_handler',static function(){return static function($msg,$title,$args){throw new RuntimeException('deny:'.($args['response']??0));};});
+request_state('pdb_search[q]=one&pdb_search[q]=two');$bad=false;try{$c::public_gate();}catch(RuntimeException $e){$bad=$e->getMessage()==='deny:400';}ck('malformed public namespaced request denied',$bad&&!$c::$active);
+request_state('');$c::public_gate();ck('anonymous public root enabled',$c::$active&&$c::$public_mode&&!is_user_logged_in());
+ck('root canonical retained',apply_filters('wpseo_canonical','https://example.invalid/atlante/')==='https://example.invalid/atlante/');
+ck('root not forced noindex',empty(apply_filters('wp_robots',[])['noindex']));
+ob_start();include $c::template('old.php');$html=ob_get_clean();
+ck('anonymous root rendered',strpos($html,'pdb-b02-landing')!==false&&strpos($html,'Fico fixture')!==false&&strpos($html,'PUBLIC CATALOG FIXTURE')===false);
+ck('public root has no preview secrets or banner',strpos($html,'pdb_atlas_nonce')===false&&strpos($html,'Anteprima riservata agli amministratori')===false);
+ck('public root five sections',substr_count($html,'class="pdb-b02-section-link"')===5);
+ck('public root one H1 and main',preg_match_all('/<h1\b/i',$html)===1&&preg_match_all('/<main\b/i',$html)===1);
+request_state('atlas_q=Fico');$c::public_gate();ck('header search public enabled',$c::$active&&$c::$state['q']==='Fico'&&$c::$route===[]);
+ck('filtered canonical root',apply_filters('wpseo_canonical','https://example.invalid/')===get_permalink(131));
+ck('filtered noindex follow',!empty(apply_filters('wp_robots',[])['noindex'])&&!empty(apply_filters('wp_robots',[])['follow']));
+ck('filtered redirect disabled',apply_filters('redirect_canonical','https://example.invalid/')===false);
+ob_start();include $c::template('old.php');$html=ob_get_clean();
+ck('public search renders result without nonce',strpos($html,'Fico fixture')!==false&&strpos($html,'pdb_atlas_nonce')===false&&strpos($html,'pdb-b02-landing')===false);
+ck('public reset returns clean URL',strpos($html,'/atlante/">Azzera filtri')!==false);
+echo "PUBLIC WP RESULT $n checks, $fail failed\n";exit($fail?1:0);

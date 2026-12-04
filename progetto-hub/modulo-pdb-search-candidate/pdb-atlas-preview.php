@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: PDB Atlante — Anteprima B02
- * Description: Anteprima amministrativa isolata del nuovo Atlante. Non sostituisce il catalogo pubblico.
- * Version: 0.1.5
+ * Description: Nuovo Atlante pubblico in collaudo; anteprima amministrativa separata.
+ * Version: 0.1.6
  * Requires at least: 6.4
  * Requires PHP: 8.0
  * License: GPL-2.0-or-later
@@ -16,6 +16,7 @@ final class PDB_B02_Preview {
     const THEME='pdb-erbario-biblico-1-1-2';
     const FIELDS=['q','type','mode','status','page','family_id','nonmedical_use','book','book_code','testament','testament_group','source_type','historical_use','evidence_level','medicine_part'];
     static $active=false;
+    static $public_mode=false;
     static $route=[];
     static $state=[];
     static function compatible(){
@@ -71,11 +72,59 @@ final class PDB_B02_Preview {
         add_filter('template_include',[__CLASS__,'template'],PHP_INT_MAX);
         add_action('wp_enqueue_scripts',[__CLASS__,'assets']);
     }
+    // Only the canonical published atlas page; preserve legacy URLs not explicitly supported.
+    static function public_state($raw){
+        if(!is_string($raw)||strlen($raw)>8192)return null;
+        if($raw==='')return [];
+        $out=[];$legacy=false;
+        foreach(explode('&',$raw) as $pair){
+            if($pair===''||strpos($pair,'=')===false||preg_match('/%(?![0-9a-f]{2})/i',$pair))return null;
+            [$key,$value]=array_map('urldecode',explode('=',$pair,2));
+            if(!preg_match('//u',$value)||preg_match('/[\x00-\x1f\x7f]/',$value)||strlen($value)>480)return null;
+            if($key==='atlas_q'){$field='q';$legacy=true;}
+            elseif(preg_match('/\Apdb_search\[([a-z_]+)\]\z/',$key,$m)&&in_array($m[1],self::FIELDS,true))$field=$m[1];
+            else return null;
+            if(array_key_exists($field,$out))return null;
+            $out[$field]=$value;
+        }
+        if($legacy&&count(explode('&',$raw))!==1)return null;
+        return $out;
+    }
+    static function public_gate(){
+        if(self::requested()||self::$active||!in_array($_SERVER['REQUEST_METHOD']??'',['GET','HEAD'],true))return;
+        if(!is_page(self::PAGE)||get_post_field('post_name',self::PAGE)!=='atlante'||get_post_status(self::PAGE)!=='publish'||get_post_field('post_password',self::PAGE)!==''||!self::compatible()||is_preview()||is_feed()||is_embed())return;
+        $raw=$_SERVER['QUERY_STRING']??'';
+        $state=self::public_state($raw);
+        // Existing legacy filtered URLs and tracking parameters remain handled by the old catalog.
+        if($state===null){
+            if(array_key_exists('pdb_search',$_GET)){
+                self::headers();
+                wp_die('Parametri di ricerca non validi.','Atlante',['response'=>400,'back_link'=>false]);
+            }
+            return;
+        }
+        self::$public_mode=true;self::$active=true;self::$state=$state;self::$route=[];
+        if(!defined('DONOTCACHEPAGE'))define('DONOTCACHEPAGE',true);
+        if($raw!==''){
+            nocache_headers();
+            if(!headers_sent()){
+                header('Cache-Control: no-store, max-age=0, must-revalidate',true);
+                header('X-Robots-Tag: noindex, follow',true);
+            }
+            add_filter('redirect_canonical','__return_false',PHP_INT_MAX);
+            add_filter('wpseo_canonical',static function(){return get_permalink(self::PAGE);},PHP_INT_MAX);
+            add_filter('wpseo_robots',static function(){return 'noindex, follow';},PHP_INT_MAX);
+            add_filter('wpseo_robots_array',static function($robots){return ['index'=>'noindex','follow'=>'follow'];},PHP_INT_MAX);
+            add_filter('wp_robots',static function($robots){unset($robots['index'],$robots['nofollow']);$robots['noindex']=true;$robots['follow']=true;return $robots;},PHP_INT_MAX);
+        }
+        add_filter('template_include',[__CLASS__,'template'],PHP_INT_MAX);
+        add_action('wp_enqueue_scripts',[__CLASS__,'assets']);
+    }
     static function template($template){return self::$active?__DIR__.'/preview-template.php':$template;}
     static function assets(){
         if(!self::$active)return;
-        wp_enqueue_style('pdb-b02-preview',plugins_url('interface.css',__FILE__),[], '0.1.5');
-        wp_enqueue_script('pdb-b02-preview',plugins_url('interface.js',__FILE__),[], '0.1.5',true);
+        wp_enqueue_style('pdb-b02-preview',plugins_url('interface.css',__FILE__),[], '0.1.6');
+        wp_enqueue_script('pdb-b02-preview',plugins_url('interface.js',__FILE__),[], '0.1.6',true);
     }
     static function admin_bar($bar){
         if(is_admin()||!is_page(self::PAGE)||!current_user_can('manage_options')||!self::compatible())return;
@@ -84,4 +133,5 @@ final class PDB_B02_Preview {
     }
 }
 add_action('template_redirect',['PDB_B02_Preview','gate'],0);
+add_action('template_redirect',['PDB_B02_Preview','public_gate'],1);
 add_action('admin_bar_menu',['PDB_B02_Preview','admin_bar'],90);

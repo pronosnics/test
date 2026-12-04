@@ -1,0 +1,38 @@
+name: PDB B02-L05h browser regression
+on:
+  push:
+    branches: [pdb-b02-l05h-public-pilot]
+    paths:
+      - '.github/workflows/pdb-b02-l05h-browser.yml'
+      - 'progetto-hub/modulo-pdb-search-candidate/interface.*'
+      - 'progetto-hub/modulo-pdb-search-candidate/pdb-atlas-preview.php'
+      - 'progetto-hub/modulo-pdb-search-candidate/tests/interface-theme-browser.*'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Synthetic viewport and progressive form tests
+        working-directory: progetto-hub/modulo-pdb-search-candidate
+        run: |
+          set -eu
+          printf '%s\n' '43cd4509aa6df1386fb3c0b3a2b68772049dc3234b48cacdb4d0516d4383f7f8  tests/theme-context/editorial-shell.css' 'a5c0b0b3eddf0c5751b440c0eafa3cb37aeeceff389682561054175b6482acc0  tests/theme-context/home-atlas.css' '655ac4f5082d27d1210278984969b3302b90fad4228711b99cc94e8349a971ca  tests/theme-context/hub-editorial.css' | sha256sum -c -
+          node --check interface.js
+          php -l tests/interface-theme-browser.php
+          google-chrome --version
+          php -S 127.0.0.1:8765 > /tmp/pdb-l04-server.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" || true' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8765/tests/interface-theme-browser.php > /dev/null; then break; fi
+            sleep 0.3
+          done
+          google-chrome --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --virtual-time-budget=15000 --dump-dom http://127.0.0.1:8765/tests/interface-theme-browser.html > /tmp/pdb-l04-dom.html
+          cat /tmp/pdb-l04-dom.html
+          grep -q 'data-result="PASS"' /tmp/pdb-l04-dom.html
+          grep -q '170 browser assertions passed' /tmp/pdb-l04-dom.html

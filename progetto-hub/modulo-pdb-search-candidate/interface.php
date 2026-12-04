@@ -174,8 +174,8 @@ final class PDB_B02_Interface {
     }
     // Integration seam only. Caller must supply a trusted local page path, unslashed
     // namespaced GET state, and an approved invocation context; never auto-run.
-    static function wordpress($db,$path,$state,$route=[]){
-        $landing=$route!==[]&&$state===[];
+    static function wordpress($db,$path,$state,$route=[],$public_landing=false){
+        $landing=($route!==[]||$public_landing===true)&&$state===[];
         $counts=[];$paths=[];
         if($landing){
             $types=array_keys(self::TYPES);array_shift($types);
