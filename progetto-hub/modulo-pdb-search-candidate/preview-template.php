@@ -9,7 +9,7 @@ get_header();
 ?>
 <?php echo $owns ? '<main class="pdb-b02-preview-shell">' : '<section class="pdb-b02-preview-shell">'; ?>
   <div class="pdb-b02-preview-banner">
-    <strong>Anteprima riservata agli amministratori — Professional UI 0.1.2</strong>
+    <strong>Anteprima riservata agli amministratori</strong>
     <a href="<?php echo esc_url(get_permalink(PDB_B02_Preview::PAGE)); ?>">Torna all’Atlante pubblico</a>
   </div>
   <?php echo PDB_B02_Interface::wordpress($wpdb,$path,PDB_B02_Preview::$state,PDB_B02_Preview::$route); ?>
