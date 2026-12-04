@@ -63,7 +63,8 @@ final class PDB_B02_Faceted_Provider {
         }
         return [array_values($posts),$relations];
     }
-    static function run($db,$request){
+    static function run($db,$request,&$fingerprint=null){
+        $fingerprint=null;
         $r=PDB_B02_Faceted::validate($request);
         if($r===null)return ['error'=>'invalid_faceted_request'];
         try{
@@ -74,7 +75,17 @@ final class PDB_B02_Faceted_Provider {
             if(isset($result['error']))return $result;
             $second=self::snapshot($db,$r);
             if(!hash_equals($hash,hash('sha256',serialize($second))))return ['error'=>'faceted_scope_changed'];
+            $fingerprint=$hash;
             return $result;
         }catch(RuntimeException $e){return ['error'=>'faceted_provider_read_failed'];}
+    }
+    // Request-local fingerprint only. Re-read the complete bounded scope after hydration.
+    // The initial two snapshots still have to agree. No persistent cache, no transaction claim.
+    static function unchanged($db,$request,$fingerprint){
+        $r=PDB_B02_Faceted::validate($request);
+        if($r===null||!is_string($fingerprint)||!preg_match('/\A[a-f0-9]{64}\z/',$fingerprint))return false;
+        try{
+            return hash_equals($fingerprint,hash('sha256',serialize(self::snapshot($db,$r))));
+        }catch(RuntimeException $e){return false;}
     }
 }
