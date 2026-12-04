@@ -34,6 +34,8 @@ function query_id($id){
  $GLOBALS['wp_query']=$GLOBALS['wp_the_query']=$q;
  $GLOBALS['post']=$q->post;
 }
+// Explicit Yoast title template: the production fallback is triggered by overlength templates.
+$options=get_option('wpseo_titles',[]);$options['title-pdb_source']='%%title%% %%sep%% %%sitename%%';update_option('wpseo_titles',$options);
 $long='Kew — Olea europaea L., nome accettato e distribuzione';
 $id=make_post('pdb_source',$long);
 update_post_meta($id,'pdb_title_full','Plants of the World Online: Olea europaea L.');
@@ -79,4 +81,5 @@ $rendered=$presentation->title;
 echo 'SURFACE OBSERVATION '.json_encode(['title'=>$rendered,'expected'=>$long,'matches'=>html_entity_decode(strip_tags((string)$rendered),ENT_QUOTES|ENT_HTML5,'UTF-8')===$long],JSON_UNESCAPED_UNICODE).PHP_EOL;
 // Surface and frontend can differ. The real anonymous HTTP gate is mandatory.
 file_put_contents('/tmp/pdbseo-fixture-id',(string)$id);
+echo 'FIXTURE URL '.get_permalink($id).PHP_EOL;
 echo "RESULT $n integration checks, 0 failed\n";
