@@ -114,7 +114,7 @@ gate('actual translation label',strpos($h,'Traduzione fixture')!==false);
 $h=display_atlas(['type'=>'pdb_source','q'=>'Fonte A']);
 gate('actual bibliographic labels',strpos($h,'Autore fixture')!==false&&strpos($h,'2001')!==false);
 $h=display_atlas(['type'=>'pdb_medicine','q'=>'Uso storico']);
-gate('actual medicine evidence label no clinical inference',strpos($h,'Livello di evidenza registrato')!==false&&strpos($h,'traditional')!==false);
+gate('actual medicine evidence label no clinical inference',strpos($h,'Livello di evidenza registrato')!==false&&strpos($h,'Tradizionale (traditional)')!==false);
 $encoded=rtrim(home_url('/'),'/').'/%D7%96%D7%99%D7%AA/';
 $local=PDB_B02_Presentation::local_url($encoded,home_url('/'));
 gate('same origin percent encoded permalink',is_string($local)&&rawurldecode($local)===rtrim(parse_url(home_url('/'),PHP_URL_PATH)??'','/').'/זית/');

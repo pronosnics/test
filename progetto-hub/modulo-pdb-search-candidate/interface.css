@@ -73,3 +73,7 @@
 .pdb-b02-status-summary{font-size:.9rem;line-height:1.5;color:var(--ink)}
 .pdb-b02-path-body p{font-size:.95rem;line-height:1.5}
 @media(min-width:1024px){.pdb-b02-path-cover{min-height:180px}.pdb-b02-path-cover img{max-height:220px}}
+
+/* L05g: reduce vertical gaps without rearranging relevance order or cropping plates. */
+@media(min-width:640px){.pdb-b02:not(.pdb-b02-landing) .pdb-b02-plate{height:190px}}
+@media(min-width:1280px){.pdb-b02:not(.pdb-b02-landing) .pdb-b02-card:has(.pdb-b02-plate){display:grid;grid-template-columns:minmax(0,34%) minmax(0,1fr);align-items:stretch}.pdb-b02:not(.pdb-b02-landing) .pdb-b02-plate{height:auto;min-height:180px;padding:8px}.pdb-b02:not(.pdb-b02-landing) .pdb-b02-plate img{height:100%;max-height:220px;object-fit:contain;align-self:center}}

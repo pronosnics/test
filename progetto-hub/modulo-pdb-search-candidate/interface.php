@@ -53,6 +53,7 @@ final class PDB_B02_Interface {
     static function match_label($match){
         $labels=['browse'=>'Consultazione','primary_reference_overlap'=>'Riferimento biblico corrispondente','body_mention'=>'Menzione nel testo','excerpt_mention'=>'Menzione nel sommario','title_exact'=>'Titolo corrispondente','title_folded'=>'Titolo corrispondente (ricerca normalizzata)','title_mention'=>'Menzione nel titolo'];
         if(isset($labels[$match]))return $labels[$match];
+        if(in_array($match,['lexicon_reference_pertinence_unverified','lexicon_title_pertinence_unverified'],true))return 'Codice lessicale corrispondente; pertinenza da verificare';
         if(strpos($match,'lexicon_')===0)return 'Pertinenza lessicale da verificare';
         $fields=['pdb_scientific_name'=>'Nome scientifico','pdb_vernacular_names'=>'Nome comune','pdb_original_script'=>'Grafia originale','pdb_transliteration'=>'Traslitterazione','pdb_reference_label'=>'Riferimento biblico','pdb_title_full'=>'Titolo bibliografico','pdb_doi'=>'DOI','pdb_isbn'=>'ISBN','pdb_scientific_synonyms'=>'Sinonimi documentati','pdb_variants'=>'Varianti documentate','pdb_gloss'=>'Glossa','pdb_authors'=>'Autori'];
         foreach($fields as $key=>$label){
@@ -71,14 +72,14 @@ final class PDB_B02_Interface {
         $h.='<header class="pdb-b02-hero"><p class="pdb-b02-kicker">Botanica · Filologia · Storia</p><h1>'.($landing?'Alla scoperta delle piante della Bibbia':'Esplora l’Atlante').'</h1><p>Specie botaniche, Sacre Scritture, lingue antiche e fonti scientifiche.</p></header>';
         $h.='<form class="pdb-b02-form" method="get" action="'.self::e($path).'">'.$hidden.'<label class="pdb-b02-field pdb-b02-search"><span>Cerca nell’Atlante</span><input type="search" name="pdb_search[q]" maxlength="160" placeholder="Pianta, versetto, nome antico o fonte…" value="'.self::e($safe['q']??'').'" dir="auto"></label>';
         $h.='<details class="pdb-b02-options"'.(!$landing?' open':'').'><summary>Ambito e percorso di ricerca</summary><div class="pdb-b02-grid">'.self::select('type','Tipo di scheda',self::TYPES,$safe+['type'=>'all']).self::select('mode','Percorso di ricerca',self::MODES,$safe+['mode'=>'direct']).'</div></details>';
-        $h.='<details'.(count(array_intersect_key(array_filter($safe,static function($v){return $v!=='';}),self::LABELS+['status'=>'']))>0?' open':'').'><summary>Filtri avanzati</summary><p>Per i filtri di una scheda scegli il tipo corrispondente; nei percorsi collegati il testo cerca nel passo, nome o fonte scelti. Lascia vuoti i filtri non pertinenti. Cambiando percorso o tipo, i filtri non applicabili vengono esclusi (con JavaScript attivo).</p><div class="pdb-b02-grid">';
+        $h.='<details'.(count(array_intersect_key(array_filter($safe,static function($v){return $v!=='';}),self::LABELS+['status'=>'']))>0?' open':'').'><summary>Filtri avanzati</summary><p>Per i filtri di una scheda scegli il tipo corrispondente; nei percorsi collegati il testo cerca nel passo, nome o fonte scelti. Per cercare solo le piante di una famiglia, scegli Piante e seleziona Famiglia botanica; la ricerca libera include anche le menzioni. Lascia vuoti i filtri non pertinenti. Cambiando percorso o tipo, i filtri non applicabili vengono esclusi (con JavaScript attivo).</p><div class="pdb-b02-grid">';
         $h.=self::select('status','Stato della singola identificazione',[''=>'Qualsiasi']+self::STATUS,$safe);
         foreach(self::LABELS as $k=>$label){
             if($k==='testament_group')$h.=self::select($k,$label,[''=>'Qualsiasi']+self::GROUPS,$safe);
             elseif($k==='family_id'&&is_array($families)&&$families&&(($safe[$k]??'')===''||isset($families[$safe[$k]])))$h.=self::select($k,'Famiglia botanica',[''=>'Qualsiasi']+$families,$safe);
             else $h.=self::field($k,$label,$safe);
         }
-        $h.='</div><p>Le menzioni storiche non attestano efficacia clinica; le etichette bibliche non ridefiniscono il canone.</p></details><div class="pdb-b02-actions"><button type="submit">Cerca</button><a href="'.self::e($reset).'">Azzera filtri</a></div></form>';
+        $h.='</div><p>I livelli di evidenza sono classificazioni registrate, non attestazioni automatiche di efficacia clinica. Le menzioni storiche non attestano efficacia clinica; le etichette bibliche non ridefiniscono il canone.</p></details><div class="pdb-b02-actions"><button type="submit">Cerca</button><a href="'.self::e($reset).'">Azzera filtri</a></div></form>';
         if($landing){
             $sections=['pdb_plant'=>['Piante','Specie e famiglie','✿'],'pdb_quote'=>['Bibbia','Passi delle Scritture','▤'],'pdb_term'=>['Nomi antichi','Ebraico, greco e altre lingue','א'],'pdb_medicine'=>['Medicina storica','Usi documentati, non terapie','♧'],'pdb_source'=>['Bibliografia','Fonti e studi scientifici','▥']];
             $h.='<nav class="pdb-b02-sections" aria-label="Sezioni dell’Atlante">';

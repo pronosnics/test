@@ -21,7 +21,7 @@ for(const width of [320,360,390,768,1280]){
   check(!new w.FormData(form).has('pdb_search[historical_use]'),'inactive omitted '+width);
   check(d.querySelector('button').getBoundingClientRect().height>=44,'touch size '+width);
   check(d.querySelector('details').open,'active filter disclosure '+width);
-  check(d.querySelectorAll('.pdb-b02-plate img').length===6,'plate markup '+width);
+  check(d.querySelectorAll('.pdb-b02-plate img').length===6&&w.getComputedStyle(d.querySelector('.pdb-b02-plate img')).objectFit==='contain'&&(width<1280||w.getComputedStyle(d.querySelector('.pdb-b02-card:has(.pdb-b02-plate)')).display==='grid'),'plate markup '+width);
   check(d.querySelector('.pdb-b02-data i').textContent==='Ficus carica','scientific name '+width);
   const evidence=d.querySelector('.pdb-b02-evidence');
   evidence.open=true;
