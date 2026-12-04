@@ -1,0 +1,64 @@
+name: PDB B02-L05b controlled A-B benchmark
+on:
+  push:
+    branches: [pdb-b02-l05b-performance-20261204]
+    paths:
+      - '.github/workflows/pdb-b02-l05b-compare.yml'
+      - 'progetto-hub/lotto-b02-l05b/**'
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 9eed6ce8e98b9df2ec5eeb91f1ee9318ac6df55f
+          path: .baseline
+          persist-credentials: false
+      - name: Disposable WordPress and MariaDB on internal network
+        run: |
+          set -eu
+          cd progetto-hub/modulo-pdb-search-candidate
+          test "$(git hash-object search-engine.php)" = 9c63f50f29b43fbde247fd36bf037b4ca7b95091
+          test "$(git hash-object wordpress-provider.php)" = 581db98dbfe1eef6987899d0286b01a4f9cd1cf0
+          test "$(git hash-object tests/faceted-wordpress.php)" = 710cc7d298f0beb3b686c786bc10a6f7567f6306
+          test "$(git hash-object relational-filters.php)" = 4b6bead61023ac83961281e335a624f401f68492
+          test "$(git hash-object relational-provider.php)" = 8f9877da3df0623f843bb7662f3eac20a2ee3059
+          test "$(git hash-object faceted-search.php)" = ed91a18e9378b33c73e8e8d5ce942a8458fc6892
+          docker network create --internal pdb-b02-ci
+          trap 'docker rm -f -v pdb-b02-wp pdb-b02-db >/dev/null 2>&1 || true; docker network rm pdb-b02-ci >/dev/null 2>&1 || true' EXIT
+          secret="$(openssl rand -hex 24)"
+          docker run -d --name pdb-b02-db --network pdb-b02-ci -e MARIADB_DATABASE=pdbb02 -e MARIADB_USER=pdbb02 -e MARIADB_PASSWORD="$secret" -e MARIADB_ROOT_PASSWORD="$secret" mariadb:10.11
+          docker run -d --name pdb-b02-wp --network pdb-b02-ci -e WORDPRESS_DB_HOST=pdb-b02-db -e WORDPRESS_DB_USER=pdbb02 -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbb02 -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL', true); define('DISABLE_WP_CRON', true); define('WP_AUTO_UPDATE_CORE', false);" -e PDB_B02_CI=1 -v "$GITHUB_WORKSPACE:/repo:ro" -v "$GITHUB_WORKSPACE/.baseline:/baseline:ro" wordpress:php8.3-apache
+          for i in $(seq 1 60); do
+            if docker exec pdb-b02-db mariadb-admin ping --silent >/dev/null 2>&1 && docker exec pdb-b02-wp test -f /var/www/html/wp-config.php; then break; fi
+            sleep 2
+          done
+          docker exec pdb-b02-wp test -f /var/www/html/wp-config.php
+          docker exec pdb-b02-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdbb02.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; wp_install("PDB B02 isolated","pdb-ci-admin","admin@example.invalid",false,"",bin2hex(random_bytes(24)));'
+          set -o pipefail
+          docker exec pdb-b02-wp php /repo/progetto-hub/lotto-b02-l05b/benchmark-compare.php baseline | tee /tmp/baseline.log
+          docker exec pdb-b02-wp php /repo/progetto-hub/lotto-b02-l05b/benchmark-compare.php candidate | tee /tmp/candidate.log
+          python3 - <<'PY'
+          import json, statistics
+          def read(path):
+              return [json.loads(x[6:]) for x in open(path) if x.startswith("BENCH ")]
+          a,b=read("/tmp/baseline.log"),read("/tmp/candidate.log")
+          assert len(a)==len(b)==15
+          assert all(x["pass"] and x["nonselect"]==0 for x in a+b)
+          for x,y in zip(a,b):
+              assert (x["case"],x["round"],x["html_sha256"])==(y["case"],y["round"],y["html_sha256"]), (x,y)
+              assert y["sql"]<=x["sql"], (x,y)
+          for case in sorted({x["case"] for x in a}):
+              aa=[x for x in a if x["case"]==case];bb=[x for x in b if x["case"]==case]
+              print("COMPARE",json.dumps({"case":case,"baseline_sql":[x["sql"] for x in aa],"candidate_sql":[x["sql"] for x in bb],"baseline_ms":statistics.median(x["ms"] for x in aa),"candidate_ms":statistics.median(x["ms"] for x in bb),"baseline_peak":max(x["peak_bytes"] for x in aa),"candidate_peak":max(x["peak_bytes"] for x in bb),"html_equal":True}))
+              if case=="quote_relation":
+                  assert all(y["sql"]<=0.80*x["sql"] for x,y in zip(aa,bb)), "relation query reduction below 20%"
+          print("COMPARE RESULT 15/15 exact HTML pairs, no SQL regressions")
+          PY
+
