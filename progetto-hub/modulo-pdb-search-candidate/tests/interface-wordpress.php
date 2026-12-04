@@ -104,7 +104,7 @@ $state=['mode'=>'plants_by_passage','q'=>'Genesi 3:7','status'=>'probabile','fam
 $h=display_atlas($state);
 gate('actual identification details',strpos($h,'Identificazioni e fonti')!==false&&strpos($h,'Probabile</strong>')!==false&&strpos($h,'Fonte A')!==false&&strpos($h,'Genesi 3:7')!==false&&strpos($h,'Teena')!==false);
 gate('actual only matching locator and no hidden endpoint',strpos($h,'Localizzatore nella fonte: p. 7 unsafe')!==false&&strpos($h,'<script>')===false&&strpos($h,'Fonte protetta')===false&&strpos($h,'Genesi 3:21')===false&&strpos($h,'Fonte B')===false);
-gate('actual no false certainty',strpos($h,'non indicano certezza globale')!==false);
+gate('actual no false certainty',strpos($h,'1 identificazione documentata corrispondente; non indica certezza globale.')!==false&&strpos($h,'Stato delle identificazioni corrispondenti:</strong> Probabile</p>')!==false);
 $state['status']='consolidata';
 gate('actual across-row false match absent',strpos(display_atlas($state),'Nessuna corrispondenza')!==false);
 $h=display_atlas(['type'=>'pdb_term','q'=>'Teena']);
