@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-04",
+  "authorization": "Utente: vai, dopo proposta esplicita L05 lotto B",
+  "backup": {
+    "started": "2026-12-04T08:38:50Z",
+    "age_seconds_at_preflight": 589,
+    "reported_components": 5,
+    "manifest_consistent": true,
+    "physical_verified": false,
+    "restore_tested": false
+  },
+  "pending_reconcile": null,
+  "rows": [
+    {
+      "id": 6244,
+      "pass": true,
+      "before_sha256": "1cd30344f3bfcd4d0f3e5f623e38152237ae5b57f961c4ed624f969c32179a88",
+      "after_sha256": "0d2bcae15e36ce1c555449f6ea2eb3c80f4fd31880b108021adb2c7f6b94538e",
+      "old_title": "Miglio: domesticazione e diffusione (2023)",
+      "new_title": "Chen et al. (2023) — Pangenoma e domesticazione del miglio",
+      "fields_changed": [
+        "title"
+      ],
+      "doi": "10.1038/s41588-023-01571-z",
+      "http": 200,
+      "links": 6,
+      "checks": {
+        "stored": true,
+        "head": true,
+        "http": true,
+        "canonical": true,
+        "robots": true,
+        "main": true,
+        "links": true,
+        "h1": true,
+        "scientific": true,
+        "jsonld_count": true
+      }
+    },
+    {
+      "id": 6246,
+      "pass": true,
+      "before_sha256": "ec36832f5b810428a0e83ad83684e8c0b8edf44299811d8da5d57d07a7e33ecb",
+      "after_sha256": "cb8e5a973db78397660e39ae31dd017f1b12f4347b8591f026476e8ef243447c",
+      "old_title": "Miglio: domesticazione e diffusione (2023)",
+      "new_title": "Huang et al. (2023) — Riso e miglio nell’Iran settentrionale",
+      "fields_changed": [
+        "title"
+      ],
+      "doi": "10.15184/aqy.2023.42",
+      "http": 200,
+      "links": 6,
+      "checks": {
+        "stored": true,
+        "head": true,
+        "http": true,
+        "canonical": true,
+        "robots": true,
+        "main": true,
+        "links": true,
+        "h1": true,
+        "scientific": true,
+        "jsonld_count": true
+      }
+    }
+  ],
+  "totals": {
+    "records": 2,
+    "passed": 2,
+    "fields": 2,
+    "links_preserved": 12
+  },
+  "regression_A": [
+    {
+      "id": 3063,
+      "http": 200,
+      "pass": true
+    },
+    {
+      "id": 3429,
+      "http": 200,
+      "pass": true
+    },
+    {
+      "id": 4334,
+      "http": 200,
+      "pass": true
+    },
+    {
+      "id": 6203,
+      "http": 200,
+      "pass": true
+    },
+    {
+      "id": 7488,
+      "http": 200,
+      "pass": true
+    },
+    {
+      "id": 9113,
+      "http": 200,
+      "pass": true
+    },
+    {
+      "id": 4079,
+      "http": 200,
+      "pass": true
+    },
+    {
+      "id": 9927,
+      "http": 200,
+      "pass": true
+    },
+    {
+      "id": 3090,
+      "http": 200,
+      "pass": true
+    },
+    {
+      "id": 4233,
+      "http": 200,
+      "pass": true
+    }
+  ],
+  "reserve": {
+    "id": 8995,
+    "sha": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+    "pass": true
+  },
+  "evidence": [
+    {
+      "name": "SNAPSHOT_B",
+      "path": "grilli-caiola-bibbia/FASE_B_SEO_BIBLIOGRAFIA_L05_SNAPSHOT_B_2026-12-04.json",
+      "sha": "83de3cd7a3128516436e037565ffe0b34e45cada"
+    },
+    {
+      "name": "RESULT_6244",
+      "path": "grilli-caiola-bibbia/FASE_B_SEO_BIBLIOGRAFIA_L05_RESULT_6244_2026-12-04.json",
+      "sha": "9f5ae2e50e683672e1ae6ac5a2cd397e0e09ba80"
+    },
+    {
+      "name": "RESULT_6246",
+      "path": "grilli-caiola-bibbia/FASE_B_SEO_BIBLIOGRAFIA_L05_RESULT_6246_2026-12-04.json",
+      "sha": "b6dc9f2ca4449c6c291ea5d6dd27d6c371eeacd9"
+    },
+    {
+      "name": "REGRESSIONE_A1",
+      "path": "grilli-caiola-bibbia/FASE_B_SEO_BIBLIOGRAFIA_L05_REGRESSIONE_A1_2026-12-04.json",
+      "sha": "482584f8e67c03190596aabdfe68d6a3d51cc2d3"
+    },
+    {
+      "name": "REGRESSIONE_A2",
+      "path": "grilli-caiola-bibbia/FASE_B_SEO_BIBLIOGRAFIA_L05_REGRESSIONE_A2_2026-12-04.json",
+      "sha": "5debe7f45be4ca3b7bb527be5afa152dd79d0abd"
+    }
+  ],
+  "limitations": [
+    "Public HTML via anonymous server GET, not independent browser or Google indexing",
+    "JSON-LD count only; full schema/social and CDN not certified",
+    "Backup metadata only; no physical verification or restore",
+    "No complete global public inventory audit"
+  ]
+}
