@@ -1,0 +1,18 @@
+# B06-L04b — manifest del laboratorio privato, solo impronte
+Archivio B06-L04b-laboratorio-privato.tar.gz, 7646890 byte, SHA256 d82a4d09544af4922a6208a5af561f2e66a491f62fccf7fefd74626a5686efd4.
+```
+1a35a157f9abcb0c1b744b4e3f2c9b1fede4ba8b32604c020e0e50713f3445b5  core-original.zip
+3a49095c946a92bdf051c5b4633f3fcae30287479340eb161239520d6a8065aa  core-candidate.zip
+cbc242703f959f1eb877598e805df63c1e4e55ce43d80995371a1c070b5cbf3b  seo-candidate.zip
+98a0da6f2d8ec637b7a49d13a988ff18a6c826a8106bd77bde07a06fd32bd5f2  test.php
+ca6a716c309c05982eedacb8fb266d4a2cd54ccfa18c01551df35c80f268f4b2  http-check.php
+2f013f68cecdc46b04e916dfe32dab90c81b64cbf79ae63f55c7fbd1dd0ad687  run.sh
+0d71dad8701438d39f969c16ce1395fe437a721da371fe4f4ab6aa32e6c7ec3a  original-files.sha256
+16d1e360ed124755b00151402437e060298e776ff58fd6b0850526d35ff039cb  candidate-files.sha256
+179286ccbe2f1171d19f7eda3340f65d22c6def15b5e366f697a06e07896b730  seo-files.sha256
+3e66c1a468146220560ae699abddb7211ee4d720aa7c82512ab1750aa8aab9bf  LEGGIMI.txt
+5d5e4a4213928e84802e7ad853883e49d143be1fbb6114fc98ad843bc905d300  rest-privacy.php
+266de9816645c764ef1b8e17758aa866b3f2a678d5fd1910c66c8266877e9d5b  test-rest-privacy.php
+5308b7efc1dbc4fd3e3023c13f7c85ae9105dcbb351fd7789aaafc86a981806a  rest-test.log
+```
+13 checksum in SHA256SUMS + file manifest =14 file. Tutti byte verificati. Non pubblicare archive o ZIP interni. Eseguire soltanto bash run.sh --isolated su host Docker separato; integrazione runtime full-core non eseguita.
