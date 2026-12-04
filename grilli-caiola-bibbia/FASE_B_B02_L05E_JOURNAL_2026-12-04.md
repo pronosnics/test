@@ -154,3 +154,7 @@ Utente «approvo!» autorizza esclusivamente cinque corpi HTML manifest L04, app
 
 ### B05-L05 — pilota #775 applicato e verificato (04/12/2026)
 Writer pdb/atlas-update con soli id/expected_modified_gmt/content; preflight esatto nei due lettori e SEO, backup valido, snapshot 466 righe G03. Success=true, modified_gmt 2026-12-04 13:56:11. Doppia rilettura corpo esatto, tutti gli altri campi esposti e SEO fingerprint invariati, 466 relazioni identiche campo per campo pre/post. HTTP200 H1 unico/canonical/index-follow; 511 link, 4 nuovi accessi e 4 etichette dinamiche 171/130/83/67; TOC 8 voci con guida capitoli. Blob postflight iniziale non creato per limite chiamate; verbale ricostruito dai controlli restituiti, nessuna ripetizione scrittura. Altre quattro fonti da applicare dopo snapshot completi. Riserve browser/mobile, destinazioni singole, restore mantenute.
+
+
+### B05-L05 — snapshot relazionali quattro fonti residue (04/12/2026)
+Acquisite integralmente relazioni source_citations paginando fino a fine: #135 499 righe/449 target distinti, #136 368/356, #1554 268/255, #2069 156/154, ID unici e source_id coerente. Nei primi tre casi target registrati +1 rispetto ai gruppi pubblici osservati L04 (448/355/254); causa non ancora accertata, non correggere relazioni, mantenere distinzione e verificare invarianti pre/post. Snapshot completi REL_PRE per ogni ID, prima di ogni scrittura confronto corpo/metadata/SEO e backup, arresto su drift. #775 già pubblicata e verificata. Nessuna altra scrittura WP in questo passaggio.
