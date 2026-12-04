@@ -1,7 +1,14 @@
 <?php
 if(PHP_SAPI!=='cli')exit(2);
-define('ABSPATH',__DIR__);
-function remove_accents($s){return strtr($s,['é'=>'e','è'=>'e','à'=>'a','ò'=>'o','ì'=>'i','ù'=>'u','Á'=>'A','á'=>'a','É'=>'E']);}
+if(getenv('PDB_B02_L05_REAL_WP')==='1'){
+    // The disposable WordPress integration job loads the real remove_accents().
+    require '/var/www/html/wp-load.php';
+    if(!function_exists('remove_accents'))exit(2);
+}else{
+    define('ABSPATH',__DIR__);
+    // Limited CLI fixture: cover the actual Latin characters in the acceptance cases.
+    function remove_accents($s){return strtr($s,['é'=>'e','è'=>'e','à'=>'a','ò'=>'o','ì'=>'i','ù'=>'u','Á'=>'A','á'=>'a','É'=>'E','î'=>'i','Î'=>'I','ô'=>'o','Ô'=>'O','ā'=>'a','Ā'=>'A']);}
+}
 require dirname(__DIR__).'/interface.php';
 $n=0;$fail=0;
 function gate($name,$ok){global $n,$fail;++$n;if(!$ok)++$fail;echo ($ok?'PASS ':'FAIL ').$name.PHP_EOL;}
@@ -12,6 +19,7 @@ $I=load_rows($base,'identifications');
 function ids($r){return array_column($r['items']??[],'id');}
 function query($state){global $P,$I;$r=PDB_B02_Interface::parse($state);return $r===null?['error'=>'invalid_ui']:PDB_B02_Faceted::search($P,$I,$r);}
 gate('frozen catalog size 3758',count($P)===3758);
+gate('accent removal precondition',PDB_B02_Search::eq(PDB_B02_Search::fold('qîqāyôn'),'qiqayon'));
 foreach(['olivo','ulivo','Olea europaea'] as $q){$r=query(['q'=>$q,'type'=>'pdb_plant']);gate('olive direct '.$q,(ids($r)[0]??null)===129);}
 $r=query(['q'=>'H7021','type'=>'pdb_term']);gate('Strong H7021 lemma',in_array(2641,ids($r),true));
 $r=query(['q'=>'H7021','mode'=>'plants_by_term']);$ids=ids($r);sort($ids);gate('Jonah two plants preserved',$ids===[1944,2639]);
