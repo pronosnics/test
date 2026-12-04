@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-04",
+  "scope": "B02-L05 isolated tests; production private preview not certified",
+  "candidate_branch": "pdb-b02-l04f-illustrated-pathways",
+  "candidate_head": "5ee7d541e172854dd0520b6e7b179da33a5b8df2",
+  "test_branch": "pdb-b02-l05-acceptance-20261204",
+  "test_head": "9eed6ce8e98b9df2ec5eeb91f1ee9318ac6df55f",
+  "diff": "Only four new workflows and one acceptance test; runtime unchanged",
+  "runs": [
+    {
+      "id": 47303993609,
+      "job": 144942264517,
+      "conclusion": "failure",
+      "results": {
+        "search": 55,
+        "facets": 39,
+        "interface": 48,
+        "preview": 25,
+        "acceptance_pass": 22,
+        "acceptance_total": 23
+      },
+      "finding": "qiqayon failed because CLI remove_accents stub lacked circumflex mapping; no production defect established"
+    },
+    {
+      "id": 47304221299,
+      "conclusion": "success",
+      "note": "intermediate corrected fixture; not counted separately"
+    },
+    {
+      "id": 47304270097,
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 144943183884,
+          "environment": "PHP 8.0.30",
+          "search": 55,
+          "facets": 39,
+          "interface": 48,
+          "preview": 25,
+          "acceptance": 24,
+          "total": 191
+        },
+        {
+          "id": 144943184425,
+          "environment": "WP 7.1.5 PHP 8.3.37",
+          "accent": "qiqayon",
+          "acceptance": 24
+        }
+      ]
+    },
+    {
+      "id": 47304516376,
+      "job": 144944017451,
+      "conclusion": "success",
+      "environment": "WP 7.1.5 PHP 8.3.37 MariaDB 10.11.20",
+      "interface": 48,
+      "preview": 25,
+      "interface_wp": 24,
+      "preview_wp": 40,
+      "total": 137,
+      "direct_queries": 9,
+      "direct_ms": 3.64,
+      "shell_ms": 20.88,
+      "shell_select": 18,
+      "shell_nonselect": 2,
+      "note": "Known WP core cache inserts; not scientific writes. Shared assertions not additive."
+    },
+    {
+      "id": 47304525432,
+      "job": 144944048410,
+      "conclusion": "success",
+      "environment": "Chrome 158.0.8127.88",
+      "assertions": 170,
+      "viewports": [
+        320,
+        360,
+        390,
+        768,
+        1280
+      ],
+      "scope": "synthetic browser, theme CSS fixture"
+    },
+    {
+      "id": 47304534304,
+      "job": 144944078535,
+      "conclusion": "success",
+      "requests": 15,
+      "failures": 0,
+      "fixture": "3758 CPT synthetic, 750 identifications",
+      "benchmark": [
+        {
+          "case": "browse_all",
+          "ms": [
+            260.5,
+            254.12,
+            260.83
+          ],
+          "median": 260.5,
+          "select": 118
+        },
+        {
+          "case": "plant_text",
+          "ms": [
+            18.71,
+            18.04,
+            18.05
+          ],
+          "median": 18.05,
+          "select": 16
+        },
+        {
+          "case": "quote_relation",
+          "ms": [
+            313.59,
+            323.03,
+            309.97
+          ],
+          "median": 313.59,
+          "select": 242
+        },
+        {
+          "case": "source_text",
+          "ms": [
+            247.6,
+            264.32,
+            251.96
+          ],
+          "median": 251.96,
+          "select": 88
+        },
+        {
+          "case": "no_match",
+          "ms": [
+            182.64,
+            182.41,
+            179.05
+          ],
+          "median": 182.41,
+          "select": 115
+        }
+      ],
+      "nonselect": 0,
+      "peak_bytes": 61341696
+    }
+  ],
+  "live": {
+    "scientific_oracle": "FASE_B_B02_L05_RIFERIMENTI_LIVE_2026-12-04.json",
+    "public_sample_ids": [
+      2641,
+      2642,
+      2639,
+      1944,
+      152,
+      153,
+      140,
+      145
+    ],
+    "public_http_200": 8,
+    "private_authenticated": "not accessible",
+    "independent_web": "unavailable"
+  },
+  "limitations": [
+    "frozen metadata does not include passwords, assumed empty in fixture; no full public search results",
+    "No browser authenticated production, CDN cache/header certification, concurrent load or live performance",
+    "No production writes, no release, no WPVibe, no images"
+  ]
+}
