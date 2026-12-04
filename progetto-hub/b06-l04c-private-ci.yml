@@ -1,0 +1,47 @@
+name: PDB B06-L04c full core private lab
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'B06-L04c-laboratorio-privato.tar.gz'
+      - '.github/workflows/pdb-private-lab.yml'
+permissions:
+  contents: read
+concurrency:
+  group: pdb-private-lab
+  cancel-in-progress: false
+jobs:
+  full-core:
+    if: ${{ github.event.repository.private == true }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify private lab input and unpack
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          printf '%s\n' 'dd0101a20b32cba2ba1c31d4a5b2bad0d52288b6c8cb7a7fe8a6897cb78edfcc  B06-L04c-laboratorio-privato.tar.gz' | sha256sum -c -
+          mkdir -m 700 "$RUNNER_TEMP/pdb-lab"
+          tar -xzf B06-L04c-laboratorio-privato.tar.gz -C "$RUNNER_TEMP/pdb-lab"
+          cd "$RUNNER_TEMP/pdb-lab"
+          sha256sum -c SHA256SUMS
+      - name: Full core integration and rollback on synthetic database
+        shell: bash
+        working-directory: ${{ runner.temp }}/pdb-lab
+        run: bash run.sh --isolated
+      - name: Upload synthetic evidence only
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pdb-l04c-synthetic-reports
+          path: |
+            ${{ runner.temp }}/pdb-lab/results-*/run.log
+            ${{ runner.temp }}/pdb-lab/results-*/images.txt
+            ${{ runner.temp }}/pdb-lab/results-*/snapshot.json
+            ${{ runner.temp }}/pdb-lab/results-*/fixture-ids.json
+            ${{ runner.temp }}/pdb-lab/results-*/baseline-meta.json
+          if-no-files-found: warn
+          retention-days: 7
