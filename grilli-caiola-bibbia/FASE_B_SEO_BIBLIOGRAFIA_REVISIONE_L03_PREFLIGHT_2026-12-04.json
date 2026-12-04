@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-04",
+  "scope": "L03 preflight only; no WordPress writes",
+  "source_checkpoint_sha": "fb13f27dfa784e51069ca268d99c096b62aa6ced",
+  "backup": {
+    "started": "2026-12-03T11:02:30Z",
+    "reported_components": 5,
+    "age_seconds": 77452,
+    "physical_verified": false,
+    "new_backup_required": true
+  },
+  "collision_check": {
+    "snapshot_records": 3756,
+    "available_keys": 1692,
+    "missing_keys": 2064,
+    "source_editorial_titles": 2636,
+    "candidate_titles": 11,
+    "exact_normalized_matches_excluding_self": 0,
+    "scope": "frozen inventory 03/12; SHA256 normalized candidate keys tested against known hash and abc test vector; not full public HTML"
+  },
+  "records": [
+    {
+      "id": 3063,
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "proposal": {
+        "title": "Kew POWO 2026 — Salix mucronata Thunb.: sinonimi e areale",
+        "description": "Kew POWO: Salix mucronata Thunb., nome accettato e 55 sinonimi. Areale nativo comprendente Libano-Siria e Sinai; Palestina non elencata da Kew."
+      },
+      "source": "https://powo.science.kew.org/taxon/778226-1",
+      "qualification": "POWO nome accettato, elenco nativo e 55 sinonimi; assenza dall'elenco non prova assenza storica",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 57,
+        "description": 143
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "A_no_saved_override"
+    },
+    {
+      "id": 3429,
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "proposal": {
+        "title": "EFSA 2018 — Derivati idrossiantracenici negli alimenti: sicurezza"
+      },
+      "source": "https://doi.org/10.2903/j.efsa.2018.5090",
+      "qualification": "Parere EFSA su alimenti, non inferenza su tutti i medicinali a base di senna",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 65
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "A_no_saved_override"
+    },
+    {
+      "id": 4334,
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "proposal": {
+        "title": "Lawrence 2004 — Bĕrôš: traduzioni discordanti, pp. 102–107",
+        "description": "Lawrence (2004), pp. 102–107: diverse traduzioni di Bĕrôš e ipotesi di un termine generico per conifere o sempreverdi, non di una specie certa."
+      },
+      "source": "https://translation.bible/wp-content/uploads/2024/06/lawrence-2004-beros-a-study-in-translational-inconsistency.pdf",
+      "qualification": "PDF p.102 e 107 verificati visivamente; ipotesi lessicale, non identificazione certa. Dati bibliografici completi mancanti nella scheda: proposta distinta",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 58,
+        "description": 143
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "A_no_saved_override"
+    },
+    {
+      "id": 6203,
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "proposal": {
+        "title": "Jayakodi et al. (2023) — Genoma diploide della fava"
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36890232/",
+      "qualification": "Metadati e testo indicizzato Nature/PubMed, non collazione integrale",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 51
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "A_no_saved_override"
+    },
+    {
+      "id": 6244,
+      "saved": {
+        "title": "Miglio: domesticazione e diffusione (2023)",
+        "description": "516 genomi e 32 assemblaggi de novo: evidenze genomiche per la domesticazione cinese e caratteri agronomici selezionati.",
+        "focus_keyword": "domesticazione miglio"
+      },
+      "expected_sha256": "1cd30344f3bfcd4d0f3e5f623e38152237ae5b57f961c4ed624f969c32179a88",
+      "proposal": {
+        "title": "Chen et al. (2023) — Pangenoma e domesticazione del miglio"
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38036791/",
+      "qualification": "Record Nature/PubMed confermato; accesso diretto Nature non riuscito al successivo tentativo; quantità e risultati non ricollazionati",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": true,
+      "lengths": {
+        "title": 58
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "B_manual_override"
+    },
+    {
+      "id": 6246,
+      "saved": {
+        "title": "Miglio: domesticazione e diffusione (2023)",
+        "description": "Datazioni dirette di resti di miglio nell'Iran settentrionale, presenza in Asia occidentale entro circa 2050 a.C.",
+        "focus_keyword": "domesticazione miglio"
+      },
+      "expected_sha256": "ec36832f5b810428a0e83ad83684e8c0b8edf44299811d8da5d57d07a7e33ecb",
+      "proposal": {
+        "title": "Huang et al. (2023) — Riso e miglio nell’Iran settentrionale"
+      },
+      "source": "https://doi.org/10.15184/aqy.2023.42",
+      "qualification": "Abstract editore conferma riso e miglio in Iran; testo integrale non ricollazionato",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": true,
+      "lengths": {
+        "title": 60
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "B_manual_override"
+    },
+    {
+      "id": 7488,
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "proposal": {
+        "title": "Haidari et al. (2020) — Aneto: studio randomizzato nel diabete tipo 2"
+      },
+      "source": "https://link.springer.com/article/10.1186/s13063-020-04401-3",
+      "qualification": "Metodi Springer: 48 randomizzati; 42 analizzati secondo abstract e scheda; studio breve, non prova di cura",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 69
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "A_no_saved_override"
+    },
+    {
+      "id": 8995,
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "proposal": {
+        "title": "Kabasser 2021 — Pru du 6: possibile marcatore di allergia alle mandorle"
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33020913/",
+      "qualification": "Abstract PubMed e record editore: marcatore potenziale, non test universale; cognome primo autore abbreviato per soglia; titolo proposto mantiene il carattere potenziale del marcatore.",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 71
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "reserve"
+    },
+    {
+      "id": 9113,
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "proposal": {
+        "title": "Thippeswamy et al. (2011) — Nymphaea alba: ansia e motricità nei topi"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062121/",
+      "qualification": "PMC metodi e risultati rota rod; identità botanica del materiale resta riservata; nessuna efficacia umana",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 69
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "A_no_saved_override"
+    },
+    {
+      "id": 4079,
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "proposal": {
+        "description": "Kew POWO: Chrysopogon zizanioides (L.) Roberty, vetiver; nome accettato, sinonimi e areale nativo dall’India nord-orientale all’Indocina."
+      },
+      "source": "https://powo.science.kew.org/taxon/396213-1",
+      "qualification": "POWO nome accettato e areale; non collazione delle flore accessorie; campi bibliografici assenti, non modificati",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "description": 137
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "A_no_saved_override"
+    },
+    {
+      "id": 9927,
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "proposal": {
+        "description": "Kew POWO: Salvia fruticosa Mill., nome accettato, nativa del Mediterraneo centrale e orientale, inclusa la Palestina; sinonimo Salvia triloba L.f."
+      },
+      "source": "https://powo.science.kew.org/taxon/456249-1",
+      "qualification": "POWO nome accettato, Palestina in lista e sinonimo eterotipico",
+      "status": "not_authorized",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "description": 146
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "A_no_saved_override"
+    },
+    {
+      "id": 3090,
+      "proposal": {
+        "title": "Kew POWO 2026 — Caroxylon inerme: sinonimi e areale",
+        "description": "Kew POWO: Caroxylon inerme, nome accettato; Salsola inermis sinonimo omotipico, Bassia pulverulenta eterotipico. Areale nativo anche in Palestina."
+      },
+      "source": "https://powo.science.kew.org/taxon/77089155-1",
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 51,
+        "description": 146
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "A_no_saved_override",
+      "status": "not_authorized"
+    },
+    {
+      "id": 4233,
+      "proposal": {
+        "title": "BrassiBase — Zilla spinosa: nomi storici e taxa infraspecifici",
+        "description": "BrassiBase: Zilla spinosa e taxa infraspecifici, con confronto della nomenclatura storica. Le sinonimie richiedono verifica del rango tassonomico."
+      },
+      "source": "https://brassibase.cos.uni-heidelberg.de/bb2/names/get/id/bb-gen-121",
+      "corroborating_sources": [
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77225778-1",
+        "https://www.worldfloraonline.org/taxon/wfo-0001037297"
+      ],
+      "saved": {
+        "title": "",
+        "description": "",
+        "focus_keyword": ""
+      },
+      "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 62,
+        "description": 146
+      },
+      "preflight": {
+        "fingerprint_matches": true,
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow",
+        "canonical_own": true,
+        "jsonld_count": 1
+      },
+      "lane": "A_no_saved_override",
+      "status": "not_authorized"
+    }
+  ],
+  "authorization": {
+    "A": "10 IDs, 14 fields; 8 titles and 6 descriptions",
+    "B": "2 IDs, 2 manually set titles; explicit separate approval",
+    "reserve": "8995; 71 chars",
+    "required_before_write": [
+      "new backup and metadata recheck",
+      "explicit authorization per lane",
+      "re-read fingerprint and pre-change public HTML",
+      "only supplied fields, keep focus, URL, canonical, robots, relations",
+      "after each write readback and HTTP audit; stop on discrepancy; no automatic rollback without approval"
+    ]
+  },
+  "limitations": [
+    "no actual preview with real WordPress rendering",
+    "CDN/browser cache and complete public inventory not certified",
+    "module activation/version not independently enumerated in current session",
+    "no physical backup/restore test"
+  ]
+}
