@@ -2,7 +2,7 @@
 /**
  * Plugin Name: PDB Atlante — Anteprima B02
  * Description: Anteprima amministrativa isolata del nuovo Atlante. Non sostituisce il catalogo pubblico.
- * Version: 0.1.3
+ * Version: 0.1.4
  * Requires at least: 6.4
  * Requires PHP: 8.0
  * License: GPL-2.0-or-later
@@ -74,8 +74,8 @@ final class PDB_B02_Preview {
     static function template($template){return self::$active?__DIR__.'/preview-template.php':$template;}
     static function assets(){
         if(!self::$active)return;
-        wp_enqueue_style('pdb-b02-preview',plugins_url('interface.css',__FILE__),[], '0.1.3');
-        wp_enqueue_script('pdb-b02-preview',plugins_url('interface.js',__FILE__),[], '0.1.3',true);
+        wp_enqueue_style('pdb-b02-preview',plugins_url('interface.css',__FILE__),[], '0.1.4');
+        wp_enqueue_script('pdb-b02-preview',plugins_url('interface.js',__FILE__),[], '0.1.4',true);
     }
     static function admin_bar($bar){
         if(is_admin()||!is_page(self::PAGE)||!current_user_can('manage_options')||!self::compatible())return;

@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/pdb-b02-l05e-browser.yml'
       - 'progetto-hub/modulo-pdb-search-candidate/interface.*'
+      - 'progetto-hub/modulo-pdb-search-candidate/pdb-atlas-preview.php'
       - 'progetto-hub/modulo-pdb-search-candidate/tests/interface-theme-browser.*'
 permissions:
   contents: read

@@ -1,4 +1,4 @@
-name: PDB B02-L05e real WordPress regression
+name: PDB B02-L05e private preview 0.1.4 package
 on:
   push:
     branches: [pdb-b02-l05e-editorial-polish]
@@ -29,17 +29,43 @@ jobs:
           test "$(git hash-object interface.php)" = aba2a2ab40d7b7b3746d1348fa8870fc95f6b465
           test "$(git hash-object presentation.php)" = d9d80ef0d86b00d4dd22b8181f3eb84799b2bbcc
           test "$(git hash-object tests/interface-wordpress.php)" = 7987176efb5567b1027fb96ba464cdfc649d39c3
-          test "$(git hash-object pdb-atlas-preview.php)" = 7e0d2feaa13af488e83994105b5ff4495d0c92e3
+          test "$(git hash-object pdb-atlas-preview.php)" = 1fd66f48834d5bc27b600366b9fda176a93b182c
           test "$(git hash-object preview-template.php)" = f995d24dff5f9e0eeb1a2863a493e68a065d0692
           test "$(git hash-object tests/preview-wordpress.php)" = 61ea1a0f78292f5409b224fede06ae39b92aa5dd
           printf '%s\n' '47b898e6f3b46ac4805198c0eeacf4096ec47eff92606b0414b1a0169ab4850b  tests/theme-context/header.php' '2a4cdf589759a53650371147f4a4915a13dedc8e91674444627d752d0594e23e  tests/theme-context/footer.php' 'd5f681e4aad08772cda57e268f3afd512755dda0672ddd6d109a7fcbcaed99c4  tests/theme-context/style.css' | sha256sum -c -
+          test "$(git hash-object interface.css)" = d8875d2e59f1c4902179e154be07de89d37a6c5e
+          test "$(git hash-object interface.js)" = e82c90fd92909082999282a18985b5751abbfcd0
+          test "$(git hash-object tests/editorial-l05e.php)" = da3fdf6c1d08013b39bf581592caad1bc975e153
           mkdir -p /tmp/pdb-package/pdb-atlas-preview "$GITHUB_WORKSPACE/dist"
           for file in pdb-atlas-preview.php preview-template.php interface.php presentation.php interface.css interface.js search-engine.php wordpress-provider.php relational-filters.php relational-provider.php faceted-search.php faceted-provider.php; do
             cp "$file" /tmp/pdb-package/pdb-atlas-preview/
           done
-          (cd /tmp/pdb-package && zip -q -r "$GITHUB_WORKSPACE/dist/candidate-test.zip" pdb-atlas-preview)
-          unzip -t "$GITHUB_WORKSPACE/dist/candidate-test.zip"
-          (cd "$GITHUB_WORKSPACE/dist" && sha256sum candidate-test.zip > SHA256SUMS.txt && cat SHA256SUMS.txt)
+          # Deterministic ZIP, exact 12-file allowlist; no tests or data.
+          python3 - <<'PY'
+          import zipfile,pathlib,os,hashlib
+          src=pathlib.Path('/tmp/pdb-package/pdb-atlas-preview')
+          files=sorted(src.iterdir())
+          assert len(files)==12 and all(p.is_file() for p in files)
+          dest=pathlib.Path(os.environ['GITHUB_WORKSPACE'])/'dist/pdb-atlas-preview-0.1.4.zip'
+          with zipfile.ZipFile(dest,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+              for p in files:
+                  i=zipfile.ZipInfo('pdb-atlas-preview/'+p.name,(2026,12,4,0,0,0))
+                  i.create_system=3
+                  i.external_attr=0o100644<<16
+                  z.writestr(i,p.read_bytes(),compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
+          with zipfile.ZipFile(dest) as z:
+              assert z.testzip() is None
+              assert z.namelist()==['pdb-atlas-preview/'+p.name for p in files]
+              for p in files:
+                  assert z.read('pdb-atlas-preview/'+p.name)==p.read_bytes()
+                  print('FILE',p.name,hashlib.sha256(p.read_bytes()).hexdigest())
+          print('PACKAGE',dest.stat().st_size,hashlib.sha256(dest.read_bytes()).hexdigest())
+          PY
+          grep -Fq ' * Version: 0.1.4' pdb-atlas-preview.php
+          for p in /tmp/pdb-package/pdb-atlas-preview/*.php; do php -l "$p"; done
+          node --check interface.js
+          unzip -t "$GITHUB_WORKSPACE/dist/pdb-atlas-preview-0.1.4.zip"
+          (cd "$GITHUB_WORKSPACE/dist" && sha256sum pdb-atlas-preview-0.1.4.zip > SHA256SUMS.txt && cat SHA256SUMS.txt)
           docker network create --internal pdb-b02-ci
           trap 'docker rm -f -v pdb-b02-wp pdb-b02-db >/dev/null 2>&1 || true; docker network rm pdb-b02-ci >/dev/null 2>&1 || true' EXIT
           secret="$(openssl rand -hex 24)"
@@ -59,7 +85,7 @@ jobs:
           docker exec pdb-b02-wp php /candidate/tests/interface-wordpress.php
           # Actual package files extracted from the tested ZIP; fixture only.
           mkdir -p /tmp/pdb-extracted
-          unzip -q "$GITHUB_WORKSPACE/dist/candidate-test.zip" -d /tmp/pdb-extracted
+          unzip -q "$GITHUB_WORKSPACE/dist/pdb-atlas-preview-0.1.4.zip" -d /tmp/pdb-extracted
           docker cp /tmp/pdb-extracted/pdb-atlas-preview pdb-b02-wp:/var/www/html/wp-content/plugins/
           theme=/tmp/pdb-fixture-theme/pdb-erbario-biblico-1-1-2
           mkdir -p "$theme/assets"
@@ -69,3 +95,17 @@ jobs:
           printf '%s\n' '<?php get_header(); the_content(); get_footer();' > "$theme/index.php"
           docker cp "$theme" pdb-b02-wp:/var/www/html/wp-content/themes/
           docker exec pdb-b02-wp php /candidate/tests/preview-wordpress.php
+          docker exec pdb-b02-wp php -r 'require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/plugin.php"; $p="pdb-atlas-preview/pdb-atlas-preview.php"; $d=get_plugin_data(WP_PLUGIN_DIR."/".$p); if($d["Version"]!=="0.1.4"||!is_plugin_active($p))exit(1); echo "PACKAGE ACTIVE 0.1.4".PHP_EOL;'
+          # Encode exact verified ZIP for transfer via authenticated CI log.
+          echo "ZIP_BASE64_BEGIN"
+          base64 -w0 "$GITHUB_WORKSPACE/dist/pdb-atlas-preview-0.1.4.zip"
+          echo
+          echo "ZIP_BASE64_END"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pdb-atlas-preview-0.1.4-tested
+          path: |
+            dist/pdb-atlas-preview-0.1.4.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 30
