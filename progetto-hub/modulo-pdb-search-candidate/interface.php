@@ -5,7 +5,7 @@ require_once __DIR__.'/faceted-provider.php';
 require_once __DIR__.'/presentation.php';
 final class PDB_B02_Interface {
     const TYPES=['all'=>'Tutto l’Atlante','pdb_plant'=>'Piante','pdb_quote'=>'Passi biblici','pdb_term'=>'Nomi biblici','pdb_medicine'=>'Usi medicinali','pdb_source'=>'Fonti'];
-    const MODES=['direct'=>'Ricerca nelle schede','plants_by_passage'=>'Piante nei passi biblici','plants_by_term'=>'Piante associate ai nomi biblici','plants_by_source'=>'Piante nelle fonti delle identificazioni'];
+    const MODES=['direct'=>'Ricerca nelle schede','plants_by_passage'=>'Piante per passo biblico','plants_by_term'=>'Piante per nome biblico','plants_by_source'=>'Piante per fonte'];
     const LABELS=['family_id'=>'Famiglia botanica (ID)','nonmedical_use'=>'Menzione di uso non medicinale','book'=>'Libro biblico (etichetta esatta)','book_code'=>'Codice libro','testament'=>'Testamento (etichetta esatta)','testament_group'=>'Gruppo di etichette bibliche','source_type'=>'Tipologia della fonte (esatta)','historical_use'=>'Menzione storica','evidence_level'=>'Livello di evidenza (esatto)','medicine_part'=>'Parte vegetale (esatta)'];
     const GROUPS=['AT'=>'Antico Testamento (etichette AT/OT)','NT'=>'Nuovo Testamento','deuterocanonical'=>'Etichette deuterocanoniche','apocryphal'=>'Tradizione apocrifa'];
     const STATUS=['consolidata'=>'Consolidata','probabile'=>'Probabile','controversa'=>'Controversa'];
@@ -50,6 +50,18 @@ final class PDB_B02_Interface {
     static function field($key,$label,$state){
         return '<label class="pdb-b02-field"><span>'.self::e($label).'</span><input name="pdb_search['.self::e($key).']" maxlength="160" value="'.self::e(is_string($state[$key]??null)?$state[$key]:'').'"></label>';
     }
+    static function match_label($match){
+        $labels=['browse'=>'Consultazione','primary_reference_overlap'=>'Riferimento biblico corrispondente','body_mention'=>'Menzione nel testo','excerpt_mention'=>'Menzione nel sommario','title_exact'=>'Titolo corrispondente','title_folded'=>'Titolo corrispondente (ricerca normalizzata)','title_mention'=>'Menzione nel titolo'];
+        if(isset($labels[$match]))return $labels[$match];
+        if(strpos($match,'lexicon_')===0)return 'Pertinenza lessicale da verificare';
+        $fields=['pdb_scientific_name'=>'Nome scientifico','pdb_vernacular_names'=>'Nome comune','pdb_original_script'=>'Grafia originale','pdb_transliteration'=>'Traslitterazione','pdb_reference_label'=>'Riferimento biblico','pdb_title_full'=>'Titolo bibliografico','pdb_doi'=>'DOI','pdb_isbn'=>'ISBN','pdb_scientific_synonyms'=>'Sinonimi documentati','pdb_variants'=>'Varianti documentate','pdb_gloss'=>'Glossa','pdb_authors'=>'Autori'];
+        foreach($fields as $key=>$label){
+            if($match===$key.'_exact')return $label.': corrispondenza';
+            if($match===$key.'_folded')return $label.': ricerca normalizzata';
+            if(in_array($match,[$key.'_mention',$key.'_documented_mention'],true))return $label.': menzione';
+        }
+        return 'Corrispondenza nella ricerca';
+    }
     static function render($path,$state,$result,$resolve,$families=[],$evidence=[],$route=[],$landing=false,$counts=[],$paths=[]){
         if(!self::path($path)||!is_array($state)||!is_callable($resolve))return '';
         $req=self::parse($state);$safe=$req===null?[]:$state;
@@ -86,7 +98,7 @@ final class PDB_B02_Interface {
             if(!is_int($id)||$id<1||!is_string($type)||!isset(self::TYPES[$type])||$type==='all')return $h.'<p role="alert">Risultati cambiati. Riprova.</p></section>';
             $row=$resolve($id,$type);
             if(!is_array($row)||($row['type']??null)!==$type||($row['status']??null)!=='publish'||($row['password']??null)!==''||!is_string($row['title']??null)||!self::path($row['path']??null))return $h.'<p role="alert">Risultati cambiati. Riprova.</p></section>';
-            $match=$item['match']??'';$why=$match==='browse'?'Consultazione':($match==='primary_reference_overlap'?'Riferimento biblico corrispondente':(strpos((string)$match,'lexicon_')===0?'Pertinenza lessicale da verificare':($match==='body_mention'?'Menzione nel testo':'Corrispondenza nella ricerca')));
+            $match=$item['match']??'';$why=self::match_label((string)$match);
             $image='';
             $img=$row['image']??null;
             if($type==='pdb_plant'&&is_array($img)&&self::path($img['path']??null)&&is_int($img['width']??null)&&is_int($img['height']??null)&&$img['width']>0&&$img['height']>0){
@@ -103,9 +115,13 @@ final class PDB_B02_Interface {
             }
             $documentary='';
             if(!empty($item['evidence'])){
-                $documentary='<p class="pdb-b02-evidence-note">'.count($item['evidence']).' identificazioni documentate corrispondenti; non indicano certezza globale.</p>';
+                $n=count($item['evidence']);
+                $documentary='<p class="pdb-b02-evidence-note">'.$n.($n===1?' identificazione documentata corrispondente; non indica certezza globale.':' identificazioni documentate corrispondenti; non indicano certezza globale.').'</p>';
                 if(isset($evidence[$id])){
                     if(count($evidence[$id])!==count($item['evidence']))return $h.'<p role="alert">Evidenze cambiate. Riprova.</p></section>';
+                    $statuses=[];foreach($evidence[$id] as $entry){if(!isset(self::STATUS[$entry['status']??'']))return $h.'<p role="alert">Evidenze cambiate. Riprova.</p></section>';$statuses[$entry['status']]=true;}
+                    $labels=[];foreach(self::STATUS as $status=>$label)if(isset($statuses[$status]))$labels[]=$label;
+                    $documentary.='<p class="pdb-b02-status-summary"><strong>Stato delle identificazioni corrispondenti:</strong> '.self::e(implode(' · ',$labels)).'</p>';
                     $documentary.='<details class="pdb-b02-evidence"><summary>Identificazioni e fonti</summary><ol>';
                     foreach($evidence[$id] as $entry){
                         $documentary.='<li><strong>'.self::e(self::STATUS[$entry['status']]??'').'</strong>';
@@ -131,7 +147,7 @@ final class PDB_B02_Interface {
             if($result['page']<$result['pages'])$nav.='<a href="'.self::e(self::url($path,$safe,$result['page']+1,$route)).'">Successiva</a>';
             $nav.='</nav>';
         }
-        $h.='<div class="pdb-b02-results-panel"><div class="pdb-b02-results-head"><h2 class="pdb-b02-results">'.($landing?'Esplora le specie':self::e($result['total']).' risultati').'</h2>';
+        $h.='<div class="pdb-b02-results-panel"><div class="pdb-b02-results-head"><h2 class="pdb-b02-results">'.($landing?'Esplora le specie':self::e($result['total']).($result['total']===1?' risultato':' risultati')).'</h2>';
         if($landing)$h.='<a href="'.self::e(self::url($path,['type'=>'pdb_plant'],1,$route)).'">Tutte le piante ›</a>';
         $h.='</div>'.$nav;
         if(!$cards)$h.='<p class="pdb-b02-empty">'.($result['total']?'Nessun risultato in questa pagina. Torna alla prima pagina.':'Nessuna corrispondenza. Prova a ridurre i filtri o cambiare il testo.').'</p>';
