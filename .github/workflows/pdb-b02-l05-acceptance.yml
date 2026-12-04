@@ -1,0 +1,30 @@
+name: PDB B02-L05 acceptance (frozen inventory)
+on:
+  push:
+    branches: [pdb-b02-l05-acceptance-20261204]
+    paths:
+      - '.github/workflows/pdb-b02-l05-acceptance.yml'
+      - 'progetto-hub/modulo-pdb-search-candidate/tests/acceptance-l05.php'
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Isolated PHP acceptance and regression
+        run: |
+          set -eu
+          docker pull php:8.0-cli
+          docker run --rm --network none -v "$PWD:/repo:ro" -w /repo php:8.0-cli sh -ec '
+            cd progetto-hub/modulo-pdb-search-candidate
+            php -v
+            php tests/test.php /repo/grilli-caiola-bibbia
+            php tests/faceted.php /repo/grilli-caiola-bibbia
+            php tests/interface.php
+            php tests/preview.php
+            php tests/acceptance-l05.php /repo/grilli-caiola-bibbia
+          '
