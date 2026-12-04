@@ -1,0 +1,221 @@
+{
+  "lot": "B05-L04",
+  "date": "2026-12-04",
+  "state": "proposal_only",
+  "base_commit": "288ec6d1a2ebea3309c3a056170d4a18b6f0f6b6",
+  "baseline_l01_blob": "602ae48fccb61a1bb07756322cb23558047fd899",
+  "source_of_content": "Archived L01 exact HTML and metadata, compared to fresh live reads in this turn; no new primary-source collation.",
+  "pages": [
+    {
+      "id": 775,
+      "baseline": "grilli-caiola-bibbia/FASE_B_B05_L02_BASELINE_775_2026-12-04.json",
+      "baseline_git_blob": "d4c9fcc5fad9deb1e4b49a210194592abb73e61a",
+      "candidate": "grilli-caiola-bibbia/FASE_B_B05_L03_PROPOSTA_775_2026-12-04.html",
+      "candidate_git_blob": "b71d7f3b48d839fc1e8dabb508a4e32263c4d55b",
+      "allowed_field": "post_content",
+      "observed_dynamic_counts": [
+        171,
+        130,
+        83,
+        67,
+        0
+      ],
+      "anchors": [
+        "schede-piante",
+        "schede-passi",
+        "schede-nomi",
+        "schede-medicina"
+      ],
+      "prior_audit": "B05-L02/L03; not freshly rechecked this turn"
+    },
+    {
+      "id": 135,
+      "title": "Moldenke — Plants of the Bible (1952): atlas e identificazioni botaniche",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/moldenke-plants-of-the-bible/",
+      "modified_gmt": "2026-11-27 01:32:00",
+      "baseline": "grilli-caiola-bibbia/FASE_B_B05_L04_BASELINE_135_2026-12-04.json",
+      "baseline_git_blob": "4d4864cb0d0aaf17f11de1ba17313af3808e6652",
+      "candidate": "grilli-caiola-bibbia/FASE_B_B05_L04_PROPOSTA_135_2026-12-04.html",
+      "candidate_git_blob": "576392b78762e229e4d0d360354bcf80f8a89d38",
+      "original_chars": 5509,
+      "candidate_chars": 6228,
+      "insert_before": "<h2>Come utilizziamo le voci di Moldenke</h2>",
+      "inserted_html": "<p><strong>Consulta le schede collegate:</strong> <a href=\"#schede-piante\">piante</a> · <a href=\"#schede-passi\">passi biblici</a> · <a href=\"#schede-nomi\">nomi biblici</a> · <a href=\"#schede-medicina\">usi medicinali</a> · <a href=\"#schede-altre-fonti\">altre fonti</a>. Le sezioni sono generate dalle relazioni bibliografiche dell’Atlante; una scheda può avere più riferimenti alla stessa opera.</p>\n<p>Per orientarsi nelle citazioni, distinguere il numero della voce dal numero di pagina. I confronti nomenclaturali e le ipotesi riferite dagli autori non sono necessariamente osservazioni originali dei Moldenke. La presenza di più riferimenti a uno stesso nome antico non risolve da sola le alternative botaniche.</p>\n",
+      "anchors": [
+        "schede-piante",
+        "schede-passi",
+        "schede-nomi",
+        "schede-medicina",
+        "schede-altre-fonti"
+      ],
+      "observed_dynamic_counts": [
+        163,
+        193,
+        53,
+        34,
+        5
+      ],
+      "observed_dom_links": 511,
+      "toc": "not observed first diagnostic window",
+      "role": "Repertorio storico-botanico; numero di voce, pagine e attribuzioni riportate.",
+      "live_matches_l01": true,
+      "source_http": 200,
+      "local_sections_present": true,
+      "allowed_field": "post_content"
+    },
+    {
+      "id": 136,
+      "title": "James A. Duke — Handbook of Medicinal Plants of the Bible (2008)",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/duke-piante-medicinali-bibbia/",
+      "modified_gmt": "2026-11-16 19:18:52",
+      "baseline": "grilli-caiola-bibbia/FASE_B_B05_L04_BASELINE_136_2026-12-04.json",
+      "baseline_git_blob": "b1b6e0a7fb2ebcf19db0183fe060d4b02973db3e",
+      "candidate": "grilli-caiola-bibbia/FASE_B_B05_L04_PROPOSTA_136_2026-12-04.html",
+      "candidate_git_blob": "f5bef54c7d355de3e3c12abffd49bb286025cce9",
+      "original_chars": 1579,
+      "candidate_chars": 2282,
+      "insert_before": "<h2>Voci citate nel progetto</h2>",
+      "inserted_html": "<p><strong>Consulta le schede collegate:</strong> <a href=\"#schede-piante\">piante</a> · <a href=\"#schede-passi\">passi biblici</a> · <a href=\"#schede-nomi\">nomi biblici</a> · <a href=\"#schede-medicina\">usi medicinali</a> · <a href=\"#schede-altre-fonti\">altre fonti</a>. Le sezioni sono generate dalle relazioni bibliografiche dell’Atlante; una scheda può avere più riferimenti alla stessa opera.</p>\n<p>Per leggere una citazione di questo repertorio, controllare la voce, la parte della pianta e il tipo di evidenza descritto. Una segnalazione etnobotanica o un risultato sperimentale non equivale a efficacia clinica; il riferimento storico va distinto dalla valutazione contemporanea di sicurezza.</p>\n",
+      "anchors": [
+        "schede-piante",
+        "schede-passi",
+        "schede-nomi",
+        "schede-medicina",
+        "schede-altre-fonti"
+      ],
+      "observed_dynamic_counts": [
+        157,
+        48,
+        15,
+        131,
+        4
+      ],
+      "observed_dom_links": 401,
+      "toc": "not observed first diagnostic window",
+      "role": "Repertorio etnobotanico e medicinale; distinguere indicazione storica, sperimentazione e clinica.",
+      "live_matches_l01": true,
+      "source_http": 200,
+      "local_sections_present": true,
+      "allowed_field": "post_content"
+    },
+    {
+      "id": 1554,
+      "title": "Michael Zohary — Plants of the Bible (1982): fonte botanica e identificazioni",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/michael-zohary-plants-of-the-bible-1982-fonte-botanica-e-identificazioni/",
+      "modified_gmt": "2026-11-27 03:06:33",
+      "baseline": "grilli-caiola-bibbia/FASE_B_B05_L04_BASELINE_1554_2026-12-04.json",
+      "baseline_git_blob": "1f8025b300142e9687c25f3a323901bda69315db",
+      "candidate": "grilli-caiola-bibbia/FASE_B_B05_L04_PROPOSTA_1554_2026-12-04.html",
+      "candidate_git_blob": "6644fc998c3a64911da2ba282d430ab133c674b0",
+      "original_chars": 5608,
+      "candidate_chars": 6319,
+      "insert_before": "<h2>Metodo di utilizzo nell'Atlante</h2>",
+      "inserted_html": "<p><strong>Consulta le schede collegate:</strong> <a href=\"#schede-piante\">piante</a> · <a href=\"#schede-passi\">passi biblici</a> · <a href=\"#schede-nomi\">nomi biblici</a> · <a href=\"#schede-medicina\">usi medicinali</a> · <a href=\"#schede-altre-fonti\">altre fonti</a>. Le sezioni sono generate dalle relazioni bibliografiche dell’Atlante; una scheda può avere più riferimenti alla stessa opera.</p>\n<p>Nella lettura dei riferimenti occorre distinguere le descrizioni botaniche e ambientali dalle proposte di corrispondenza con i fitonimi antichi. Un confronto fra taxa nello stesso capitolo non significa che tutti siano attestati nello stesso passo; indicare le pagine e conservare l'alternativa proposta.</p>\n",
+      "anchors": [
+        "schede-piante",
+        "schede-passi",
+        "schede-nomi",
+        "schede-medicina",
+        "schede-altre-fonti"
+      ],
+      "observed_dynamic_counts": [
+        125,
+        62,
+        39,
+        25,
+        3
+      ],
+      "observed_dom_links": 309,
+      "toc": "observed",
+      "role": "Confronto botanico-geografico e lessicale; alternative contestuali.",
+      "live_matches_l01": true,
+      "source_http": 200,
+      "local_sections_present": true,
+      "allowed_field": "post_content"
+    },
+    {
+      "id": 2069,
+      "title": "Dafni e Böck — Medicinal plants of the Bible—revisited (2019)",
+      "url": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/dafni-e-bock-medicinal-plants-of-the-bible-revisited-2019/",
+      "modified_gmt": "2026-11-29 09:56:34",
+      "baseline": "grilli-caiola-bibbia/FASE_B_B05_L04_BASELINE_2069_2026-12-04.json",
+      "baseline_git_blob": "bcdae38893e8f3a6970080cfe72f6d7d840fd38d",
+      "candidate": "grilli-caiola-bibbia/FASE_B_B05_L04_PROPOSTA_2069_2026-12-04.html",
+      "candidate_git_blob": "e60a386e402e0d3f660b0dc821a1025eb06131f6",
+      "original_chars": 2612,
+      "candidate_chars": 3383,
+      "insert_before": "<h2>Metodo e limiti</h2>",
+      "inserted_html": "<p><strong>Consulta le schede collegate:</strong> <a href=\"#schede-piante\">piante</a> · <a href=\"#schede-passi\">passi biblici</a> · <a href=\"#schede-nomi\">nomi biblici</a> · <a href=\"#schede-medicina\">usi medicinali</a>. Le sezioni sono generate dalle relazioni bibliografiche dell’Atlante; una scheda può avere più riferimenti alla stessa opera.</p>\n<p>Per ogni riferimento alle tabelle, verificare la riga, la colonna e il tipo di attestazione discusso. Un uso medicinale documentato fuori dal testo biblico non va trasformato in una prescrizione biblica. Quando l'articolo riporta la proposta di un altro studioso, distinguere l'attribuzione riportata da una conclusione propria degli autori. L'articolo originale è raggiungibile attraverso il DOI indicato sopra.</p>\n",
+      "anchors": [
+        "schede-piante",
+        "schede-passi",
+        "schede-nomi",
+        "schede-medicina"
+      ],
+      "observed_dynamic_counts": [
+        91,
+        4,
+        5,
+        54,
+        0
+      ],
+      "observed_dom_links": 209,
+      "toc": "observed",
+      "role": "Articolo critico; evidenze bibliche ed extrabibliche, attribuzioni indirette e tabelle.",
+      "live_matches_l01": true,
+      "source_http": 200,
+      "local_sections_present": true,
+      "allowed_field": "post_content"
+    }
+  ],
+  "comparative_only": [
+    {
+      "id": 2041,
+      "name": "Post (1896)",
+      "counts": [
+        96,
+        2,
+        0,
+        5,
+        0
+      ],
+      "http": 200,
+      "live_matches_l01": true,
+      "role": "Flora storica: descrizione, località e rango tassonomico, non identificazione biblica automatica."
+    },
+    {
+      "id": 2042,
+      "name": "Tristram (1867)",
+      "counts": [
+        99,
+        19,
+        8,
+        8,
+        0
+      ],
+      "http": 200,
+      "live_matches_l01": true,
+      "role": "Storia naturale: osservazioni e tradizioni da distinguere dalle congetture sui testi."
+    },
+    {
+      "id": 2043,
+      "name": "Balfour (1857)",
+      "counts": [
+        45,
+        7,
+        4,
+        1,
+        0
+      ],
+      "http": 200,
+      "live_matches_l01": true,
+      "role": "Storia delle interpretazioni, attribuzioni riportate; mantenere distinta edizione 1857 dalla 1885."
+    }
+  ],
+  "limits": [
+    "Counts are observed group labels not a fresh row-level relational census for the seven sources.",
+    "Public anchor links observed; four principal sources' target IDs confirmed in local authenticated main, not all individual public anchor IDs freshly checked.",
+    "HTTP diagnostic initial request for three secondary sources failed on absent links field; sequential retry returned 200 and exact baseline for all three.",
+    "No original-volume recollation, individual target GET or browser/mobile test. No CPT writer validated."
+  ]
+}
