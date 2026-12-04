@@ -7,6 +7,7 @@ function head($file){
  }return $out;
 }
 $a=head($argv[1]);$b=head($argv[2]);$n=0;
+echo 'HTTP OBSERVATION '.json_encode(['candidate'=>array_diff_key($a,['schema'=>true]),'rollback'=>array_diff_key($b,['schema'=>true]),'schema_equal'=>$a['schema']===$b['schema']],JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES).PHP_EOL;
 function gate($s,$v){global $n;$n++;echo ($v?'PASS ':'FAIL ').$s.PHP_EOL;if(!$v)exit(1);}
 gate('candidate HTTP unique title',count($a['title'])===1&&$a['title'][0]==='Kew — Olea europaea L., nome accettato e distribuzione');
 gate('rollback HTTP original title',count($b['title'])===1&&$b['title'][0]==='Kew | Bibliografia biblica');
