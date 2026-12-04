@@ -1,0 +1,20 @@
+# B03-L01 — Modello editoriale per gli otto percorsi tematici
+Data 04/12/2026. Solo istruttoria e proposta. Baseline B02 2dffe983e5771336185615377111510df2d940e3.
+
+## Stato del percorso pilota #8773
+- Alberi da frutto: pubblicato, modificato 2026-11-28 21:32:29; snapshot pagina pubblica blob 62043ccb97ef216c28234d9f75fcebfc6918d3bf; nessuna modifica WordPress. H2 9, tabelle 3, righe dati 15, link nel corpo 0. Conteggi del solo post_content; non DOM finale.
+- HTTP 200, canonical unica, index/follow, H1 unico, 71 link inclusi menu/footer; SHA256 risposta c3ff2034cd06b7705a3c89de830b5f7e1b5a70307d854a365ae7edcd0f883391. Indice percorsi HTTP 200 e backlink presente. Manifest runtime #8773 25/25 risolti (non numero delle sole specie). Copertina esistente conservata.
+- Tre tabelle, 5+6+4 taxa. Introduzione delimitazione (liana vite e palma incluse); separa prodotto, specie, occorrenza. Sezioni su Dt 8:8/miele, Gen 43:11, H992/H93, H8598, sicomoro/sicamino, G2769, Sukkot, archeobotanica. Mantiene cautele su Gen 3, 1Sam 14:2, coltura vs reperto e cronologia. Non ricertificati i localizzatori o le identificazioni scientifiche. Hansen: scheda pubblica HTTP 200; non verifica studio primario.
+- Tema live hub-editorial.css SHA256 655ac4f5082d27d1210278984969b3302b90fad4228711b99cc94e8349a971ca; hub-tables.js f3dce175c3582ef0c12e87b007a57206a95817c2c0e22541ff55ec550a1e8b76; hub.php 7a8218d52b304d01c74526f065720d97b5b866ec2e9856149197a39a8cf4212b. CSS/JS già prevedono enhancement di tabelle semplici 2–4 colonne su <=720px, etichette da header, ruoli espliciti, fallback tabella scorrevole senza JS. Le tre tabelle rispettano forma strutturale da sorgente; non verificato browser reale, non riscrivere il tema senza evidenza di difetto.
+
+## Modello proposto (non applicato)
+1. Titolo H1 dal tema, sommario breve, copertina esistente non ritagliata; introduzione critica definisce perimetro e distinzione specie/prodotto/nome.
+2. Indice interno compatibile con tema esistente (verificare eventuale TOC automatico prima di aggiungerne uno), H2 coerenti e ancore stabili; niente H1 duplicati.
+3. Tabelle tematiche semplici 2–4 colonne, con thead/tbody, scope col, region con etichetta e fallback. Preferire righe brevi con nome italiano, taxon con link, passo/lemma e nota documentale; evitare colonne inutili. Non imporre certezza globale a specie, riportare stato solo se relazione puntuale verificata, con fonte/localizzatore. Non alterare categorie o metadati per uniformità grafica.
+4. Approfondimenti narrativi: versetti e nomi originali con lingua e traslitterazione, traduzioni e alternative; distinguere botanica, testimonianze, archeobotanica, tradizione religiosa. Non trasformare citazione indiretta in prova primaria; no efficacia clinica implicita.
+5. Fonti: mantenere titoli, localizzatori e riferimenti esistenti; collegare solo schede realmente corrispondenti e pubbliche. Il lookup Duke pp. 355–356 non ha restituito candidato univoco: nessun link arbitrario. La citazione #775 conservata; BIB-R05 non aperta.
+6. Collegamenti reciproci utili: #8770 Sukkot in relazione a etrog, #8774 controversie in relazione a tappûaḥ, #8775 lessico per boṭnîm/ʾegōz/sykáminos; #778 già presente. Link alle pagine esistenti, non nuove relazioni DB. Aggiungere solo dopo verifica degli URL, significato e autorizzazione al lotto applicativo.
+7. Concludere con bibliografia selezionata e rimando a metodologia/indice/Atlante; non ripetere navigazione generata dal template.
+
+## Gate successivo
+Prima di applicare: autorizzazione specifica, backup recente, fingerprint pagina e sorgenti, snapshot metadati, diff puntuale. Verificare singolarmente riferimenti candidati a fonti/lemmi/passi, validazione HTML, esattezza link, assenza di modifiche scientifiche, renderer HTTP, H1/canonical, 320/390/720/1024/1440 px, no overflow con JS, fallback e tastiera. Confrontare prima/dopo, conservare snapshot per rollback puntuale. Niente WPVibe, nuove immagini, scrittura WordPress o tema in L01. Riserve A e B01/B02 conservate. B03-L02 #778/#8770 solo dopo approvazione modello.
