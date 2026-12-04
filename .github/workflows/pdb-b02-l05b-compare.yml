@@ -47,7 +47,7 @@ jobs:
           python3 - <<'PY'
           import json, statistics
           def read(path):
-              return [json.loads(x[6:]) for x in open(path) if x.startswith("BENCH ")]
+              return [json.loads(x[6:]) for x in open(path) if x.startswith("BENCH {")]
           a,b=read("/tmp/baseline.log"),read("/tmp/candidate.log")
           assert len(a)==len(b)==15
           assert all(x["pass"] and x["nonselect"]==0 for x in a+b)
