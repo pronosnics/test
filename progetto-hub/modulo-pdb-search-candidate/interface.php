@@ -165,7 +165,8 @@ final class PDB_B02_Interface {
             $marks=implode(',',array_fill(0,count($types),'%s'));
             try{foreach(PDB_B02_WordPress_Provider::read($db,"SELECT post_type,COUNT(*) AS n FROM {$db->posts} WHERE post_status='publish' AND post_password='' AND post_type IN ($marks) GROUP BY post_type",$types) as $row){if(in_array($row['post_type'],$types,true))$counts[$row['post_type']]=(int)$row['n'];}}catch(RuntimeException $e){$counts=[];}
         }
-        $req=self::parse($landing?['type'=>'pdb_plant']:$state);$result=$req===null?['error'=>'invalid']:PDB_B02_Faceted_Provider::run($db,$req);
+        $fingerprint=null;
+        $req=self::parse($landing?['type'=>'pdb_plant']:$state);$result=$req===null?['error'=>'invalid']:PDB_B02_Faceted_Provider::run($db,$req,$fingerprint);
         if($landing&&!isset($result['error'])){
             // Editorial entry points validated against live public records and existing images.
             // These do not modify any search ranking or scientific relationship.
@@ -198,8 +199,9 @@ final class PDB_B02_Interface {
                     if($url===null)throw new RuntimeException('permalink_invalid');
                     $resolved[$id]=['type'=>$type,'status'=>$p->post_status,'password'=>$p->post_password,'title'=>PDB_B02_Search::clean($p->post_title),'path'=>$url,'details'=>PDB_B02_Presentation::details($id,$type),'image'=>$type==='pdb_plant'?PDB_B02_Presentation::image($id):null];
                 }
-                // Compare the entire returned page after hydration; no guarantee of atomicity.
-                if(($req['kind']??null)!==null&&PDB_B02_Faceted_Provider::run($db,$req)!==$result)throw new RuntimeException('result_changed');
+                // Re-read the entire original scope after hydration, not just the returned page.
+                // The initial double snapshot was already verified by run(); no atomicity guarantee.
+                if(($req['kind']??null)!==null&&!PDB_B02_Faceted_Provider::unchanged($db,$req,$fingerprint))throw new RuntimeException('result_changed');
             }catch(RuntimeException $e){$result=['error'=>'presentation_changed'];$resolved=[];$evidence=[];}
         }
         return self::render($path,$state,$result,static function($id,$type)use($resolved){
