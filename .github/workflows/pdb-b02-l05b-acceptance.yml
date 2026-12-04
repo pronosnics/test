@@ -1,0 +1,53 @@
+name: PDB B02-L05b acceptance (frozen inventory)
+on:
+  push:
+    branches: [pdb-b02-l05b-performance-20261204]
+    paths:
+      - '.github/workflows/pdb-b02-l05b-acceptance.yml'
+      - 'progetto-hub/modulo-pdb-search-candidate/tests/acceptance-l05.php'
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Isolated PHP acceptance and regression
+        run: |
+          set -eu
+          docker pull php:8.0-cli
+          docker run --rm --network none -v "$PWD:/repo:ro" -w /repo php:8.0-cli sh -ec '
+            cd progetto-hub/modulo-pdb-search-candidate
+            php -v
+            php tests/test.php /repo/grilli-caiola-bibbia
+            php tests/faceted.php /repo/grilli-caiola-bibbia
+            php tests/interface.php
+            php tests/preview.php
+            php tests/acceptance-l05.php /repo/grilli-caiola-bibbia
+          '
+  real-wordpress:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Real WordPress accent handling on disposable installation
+        run: |
+          set -eu
+          docker network create --internal pdb-l05-ci
+          trap 'docker rm -f -v pdb-l05-wp pdb-l05-db >/dev/null 2>&1 || true; docker network rm pdb-l05-ci >/dev/null 2>&1 || true' EXIT
+          secret="$(openssl rand -hex 24)"
+          docker run -d --name pdb-l05-db --network pdb-l05-ci -e MARIADB_DATABASE=pdbb02 -e MARIADB_USER=pdbb02 -e MARIADB_PASSWORD="$secret" -e MARIADB_ROOT_PASSWORD="$secret" mariadb:10.11
+          docker run -d --name pdb-l05-wp --network pdb-l05-ci -e WORDPRESS_DB_HOST=pdb-l05-db -e WORDPRESS_DB_USER=pdbb02 -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbb02 -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL', true); define('DISABLE_WP_CRON', true); define('WP_AUTO_UPDATE_CORE', false);" -v "$PWD:/repo:ro" wordpress:php8.3-apache
+          for i in $(seq 1 60); do
+            if docker exec pdb-l05-db mariadb-admin ping --silent >/dev/null 2>&1 && docker exec pdb-l05-wp test -f /var/www/html/wp-config.php; then break; fi
+            sleep 2
+          done
+          docker exec pdb-l05-wp test -f /var/www/html/wp-config.php
+          docker exec pdb-l05-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdbb02.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; wp_install("PDB L05 isolated","pdb-ci-admin","admin@example.invalid",false,"",bin2hex(random_bytes(24)));'
+          docker exec pdb-l05-wp php -r 'require "/var/www/html/wp-load.php"; echo "WP ".get_bloginfo("version")." PHP ".PHP_VERSION." accent ".remove_accents("qîqāyôn").PHP_EOL;'
+          docker exec -e PDB_B02_L05_REAL_WP=1 pdb-l05-wp php /repo/progetto-hub/modulo-pdb-search-candidate/tests/acceptance-l05.php /repo/grilli-caiola-bibbia
