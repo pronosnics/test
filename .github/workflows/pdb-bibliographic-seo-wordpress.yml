@@ -1,0 +1,69 @@
+name: PDB bibliographic SEO WordPress Yoast 28.9
+on:
+  push:
+    branches: [pdb-bibliographic-seo-candidate]
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build exact candidate ZIP and retrieve Yoast 28.9
+        run: |
+          set -eu
+          curl --fail --location --max-time 120 --silent --show-error https://downloads.wordpress.org/plugin/wordpress-seo.28.9.zip -o /tmp/yoast.zip
+          unzip -q /tmp/yoast.zip -d /tmp/yoast
+          mkdir -p "$RUNNER_TEMP/package"
+          cd progetto-hub/modulo-pdb-bibliographic-seo
+          python3 - <<'PY'
+          import hashlib, os, pathlib, zipfile
+          out=pathlib.Path(os.environ['RUNNER_TEMP'])/'package'
+          p=out/'pdb-bibliographic-seo-0.1.0.zip'
+          with zipfile.ZipFile(p,'w',compression=zipfile.ZIP_DEFLATED) as z:
+              for f in ['pdb-bibliographic-seo.php','generator.php']:
+                  i=zipfile.ZipInfo('pdb-bibliographic-seo/'+f,(2026,12,4,0,0,0));i.create_system=3;i.external_attr=0o100644<<16
+                  z.writestr(i,pathlib.Path(f).read_bytes(),compress_type=zipfile.ZIP_DEFLATED)
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              assert z.namelist()==['pdb-bibliographic-seo/pdb-bibliographic-seo.php','pdb-bibliographic-seo/generator.php']
+          h=hashlib.sha256(p.read_bytes()).hexdigest()
+          (out/'SHA256SUMS.txt').write_text(h+'  '+p.name+'\n')
+          print('PACKAGE SHA256',h)
+          PY
+      - name: Isolated WordPress installation and actual Yoast regression
+        run: |
+          set -eu
+          cd progetto-hub/modulo-pdb-bibliographic-seo
+          docker network create --internal pdbseo-ci
+          trap 'docker rm -f -v pdbseo-wp pdbseo-db >/dev/null 2>&1 || true; docker network rm pdbseo-ci >/dev/null 2>&1 || true' EXIT
+          secret="$(openssl rand -hex 24)"
+          docker run -d --name pdbseo-db --network pdbseo-ci -e MARIADB_DATABASE=pdbseo -e MARIADB_USER=pdbseo -e MARIADB_PASSWORD="$secret" -e MARIADB_ROOT_PASSWORD="$secret" mariadb:10.11
+          docker run -d --name pdbseo-wp --network pdbseo-ci -e WORDPRESS_DB_HOST=pdbseo-db -e WORDPRESS_DB_USER=pdbseo -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbseo -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL',true); define('DISABLE_WP_CRON',true); define('WP_AUTO_UPDATE_CORE',false); define('FS_METHOD','direct');" -e PDBSEO_CI=1 -v "$PWD:/candidate:ro" wordpress:php8.3-apache
+          for i in $(seq 1 60); do
+            if docker exec pdbseo-db mariadb-admin ping --silent >/dev/null 2>&1 && docker exec pdbseo-wp test -f /var/www/html/wp-config.php; then break; fi
+            sleep 2
+          done
+          docker exec pdbseo-wp test -f /var/www/html/wp-config.php
+          docker exec pdbseo-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdbseo.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; wp_install("Piante della Bibbia — Atlante integrato","pdb-ci-admin","admin@example.invalid",false,"",bin2hex(random_bytes(24))); update_option("blog_public",1); update_option("home","http://pdbseo.test"); update_option("siteurl","http://pdbseo.test"); update_option("permalink_structure","");'
+          docker cp /tmp/yoast/wordpress-seo pdbseo-wp:/var/www/html/wp-content/plugins/wordpress-seo
+          docker exec pdbseo-wp mkdir -p /var/www/html/wp-content/mu-plugins
+          docker exec pdbseo-wp cp /candidate/tests/core-seo-fixture.php /var/www/html/wp-content/mu-plugins/core-seo-fixture.php
+          docker exec pdbseo-wp php -r 'require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/plugin.php"; $r=activate_plugin("wordpress-seo/wp-seo.php"); if(is_wp_error($r)){echo $r->get_error_message();exit(1);}'
+          docker cp "$RUNNER_TEMP/package/pdb-bibliographic-seo-0.1.0.zip" pdbseo-wp:/tmp/candidate.zip
+          docker exec pdbseo-wp php /candidate/tests/wordpress-yoast.php install
+          docker exec pdbseo-wp php /candidate/tests/wordpress-yoast.php run
+          id="$(docker exec pdbseo-wp cat /tmp/pdbseo-fixture-id)"
+          docker exec pdbseo-wp curl -fsSL --max-time 30 --resolve pdbseo.test:80:127.0.0.1 "http://pdbseo.test/?post_type=pdb_source&p=$id" -o /tmp/candidate.html
+          docker exec pdbseo-wp php /candidate/tests/wordpress-yoast.php deactivate
+          docker exec pdbseo-wp curl -fsSL --max-time 30 --resolve pdbseo.test:80:127.0.0.1 "http://pdbseo.test/?post_type=pdb_source&p=$id" -o /tmp/rollback.html
+          docker exec pdbseo-wp php /candidate/tests/http-compare.php /tmp/candidate.html /tmp/rollback.html
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pdb-bibliographic-seo-010-tested
+          path: ${{ runner.temp }}/package/
+          if-no-files-found: error
+          retention-days: 30
