@@ -1,0 +1,80 @@
+name: PDB B04 navigation baseline
+on:
+  push:
+    branches: [pdb-b02-l05h-public-pilot]
+    paths:
+      - '.github/workflows/pdb-b04-l02-baseline.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Bounded anonymous navigation observations
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, ssl, time
+          from html.parser import HTMLParser
+          from collections import Counter
+          root='https://piantedellabibbia.altervista.org/'
+          atlas=root+'atlante/'
+          class Scan(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True); self.h1=0; self.forms=[]; self.form=None; self.cards=[]; self.canon=[]; self.robots=[]
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='h1':self.h1+=1
+                  if tag=='form':self.form={'class':a.get('class',''),'fields':[]};self.forms.append(self.form)
+                  if tag in ('input','select') and self.form is not None:self.form['fields'].append((a.get('name',''),a.get('value','')))
+                  if tag=='article' and 'pdb-b02-card' in a.get('class','').split():self.cards.append(a.get('data-type'))
+                  if tag=='link' and a.get('rel')=='canonical':self.canon.append(a.get('href'))
+                  if tag=='meta' and a.get('name','').lower()=='robots':self.robots.append(a.get('content',''))
+              def handle_endtag(self,tag):
+                  if tag=='form':self.form=None
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*a,**k):return None
+          op=urllib.request.build_opener(NoRedirect(),urllib.request.HTTPSHandler(context=ssl.create_default_context()))
+          failed=[]
+          def check(n,b):
+              print(('PASS ' if b else 'FAIL ')+n,flush=True)
+              if not b:failed.append(n)
+          def req(n,url):
+              time.sleep(1)
+              try:
+                  start=time.monotonic()
+                  with op.open(urllib.request.Request(url,headers={'User-Agent':'PDB-Atlante-Collaudo/B04-L02','Accept':'text/html'}),timeout=30) as f:
+                      body=f.read(2000001);status=f.status;h=f.headers
+                  assert len(body)<=2000000
+                  html=body.decode('utf-8','replace');s=Scan();s.feed(html);new='pdb-b02-cards' in html
+                  print(n,'HTTP',status,'seconds',round(time.monotonic()-start,3),'new',new,'cards',len(s.cards),'robots',s.robots,'canonical',s.canon,'cache',h.get('Cache-Control',''),'xrobots',h.get('X-Robots-Tag',''),flush=True)
+                  check(n+' status',status==200 and s.h1==1)
+                  return html,s,h,new
+              except Exception as e:
+                  print('ERROR',n,str(e)[:200],flush=True);failed.append(n);return None
+          def url(p):return atlas+'?'+urllib.parse.urlencode(p)
+          res=req('HOME',root)
+          if res:
+              html,s,h,new=res
+              check('home canonical',s.canon==[root])
+              hero=[f for f in s.forms if 'pdbh-form' in f['class'].split()]
+              header=[f for f in s.forms if 'pdb-shell-search' in f['class'].split()]
+              check('hero legacy combined fields',len(hero)==1 and ('atlas_q','') in hero[0]['fields'] and ('atlas_area','all') in hero[0]['fields'])
+              check('header single field',len(header)==1 and header[0]['fields']==[('atlas_q','')])
+          for typ in ['pdb_plant','pdb_quote','pdb_term','pdb_medicine','pdb_source']:
+              res=req('TYPE_'+typ,url({'pdb_search[type]':typ}))
+              if res:
+                  html,s,h,new=res
+                  check(typ+' new renderer and matching cards',new and bool(s.cards) and set(s.cards)=={typ})
+                  check(typ+' filtered SEO','noindex' in h.get('X-Robots-Tag','') and 'no-store' in h.get('Cache-Control',''))
+              res=req('LEGACY_'+typ,url({'atlas_area':typ}))
+              if res:check(typ+' legacy available and distinct',not res[3])
+          for n,p,new_expected in [('HEADER',{'atlas_q':'olivo'},True),('HERO',{'atlas_q':'olivo','atlas_area':'all'},False),('FAMILY',{'pdb_search[type]':'pdb_plant','pdb_search[family_id]':'69'},True)]:
+              res=req(n,url(p))
+              if res:
+                  html,s,h,new=res
+                  check(n+' expected renderer',new==new_expected)
+                  if n=='FAMILY':check('family Oleaceae',len(s.cards)==2 and set(s.cards)=={'pdb_plant'} and 'Fraxinus ornus' in html and 'Olea europaea' in html)
+          print('NAVIGATION RESULT',len(failed),'failed',failed,flush=True)
+          raise SystemExit(bool(failed))
+          PY
