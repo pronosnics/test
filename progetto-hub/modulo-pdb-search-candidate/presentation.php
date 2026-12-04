@@ -35,6 +35,15 @@ final class PDB_B02_Presentation {
         $path=self::local_url($img[0],home_url('/'));if($path===null)return null;
         return ['path'=>$path,'width'=>(int)$img[1],'height'=>(int)$img[2],'alt'=>self::meta($aid,'_wp_attachment_image_alt')];
     }
+    // Presentation only; retain unknown values and all stored metadata.
+    static function display_value($key,$v){
+        if($key==='pdb_year'&&$v==='0')return '';
+        $maps=[
+          'pdb_language'=>['he'=>'Ebraico','heb'=>'Ebraico','hebrew'=>'Ebraico','hbo'=>'Ebraico biblico','grc'=>'Greco antico','el'=>'Greco','arc'=>'Aramaico'],
+          'pdb_source_type'=>['book'=>'Libro','books'=>'Libri','database'=>'Banca dati','website'=>'Risorsa web','web'=>'Risorsa web','sito_web'=>'Sito web','article'=>'Articolo','journal_article'=>'Articolo di rivista','research_article'=>'Articolo di ricerca','journal'=>'Rivista','institutional_monograph'=>'Monografia istituzionale','biblical_translation'=>'Traduzione biblica','government_guidance'=>'Indicazioni governative','lexicon'=>'Lessico','scientific_review'=>'Rassegna scientifica','review'=>'Rassegna','botanical_reference'=>'Riferimento botanico','biblical_text'=>'Testo biblico','scientific_opinion'=>'Parere scientifico','regulatory_information'=>'Informazioni regolatorie','lexical_study'=>'Studio lessicale','reference'=>'Riferimento','official'=>'Fonte ufficiale','flora'=>'Flora','institutional'=>'Fonte istituzionale','report'=>'Rapporto','monograph'=>'Monografia','guideline'=>'Linea guida','scientific_reference'=>'Riferimento scientifico','regulatory'=>'Fonte regolatoria','pharmacopoeia'=>'Farmacopea','ancient_text'=>'Testo antico','scientific'=>'Fonte scientifica','historical'=>'Fonte storica','chapter'=>'Capitolo','primary_source'=>'Fonte primaria','scheda_tecnica'=>'Scheda tecnica']
+        ];
+        return $maps[$key][$v]??$v;
+    }
     static function details($id,$type){
         $fields=[
           'pdb_plant'=>['pdb_scientific_name'=>'Nome scientifico'],
@@ -43,7 +52,7 @@ final class PDB_B02_Presentation {
           'pdb_medicine'=>['pdb_part'=>'Parte vegetale','pdb_evidence_level'=>'Livello di evidenza registrato'],
           'pdb_source'=>['pdb_authors'=>'Autori','pdb_year'=>'Anno','pdb_source_type'=>'Tipo di fonte']
         ];
-        $out=[];foreach($fields[$type]??[] as $key=>$label){$v=self::meta($id,$key);if($v!=='')$out[]=['label'=>$label,'value'=>$v,'italic'=>$key==='pdb_scientific_name','bidi'=>$key==='pdb_original_script'];}
+        $out=[];foreach($fields[$type]??[] as $key=>$label){$v=self::display_value($key,self::meta($id,$key));if($v!=='')$out[]=['label'=>$label,'value'=>$v,'italic'=>$key==='pdb_scientific_name','bidi'=>$key==='pdb_original_script'];}
         return $out;
     }
     // Read only exact eligible relation IDs from the result page. Do not invent
