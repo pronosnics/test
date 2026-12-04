@@ -150,3 +150,7 @@ Manifest L04 140c7a37da6e5f7f9ed9ef5d84ac03ed22540b2e; 5/5 coppie blob verificat
 
 ### B05-L05 — autorizzazione e snapshot pilota (04/12/2026)
 Utente «approvo!» autorizza esclusivamente cinque corpi HTML manifest L04, applicazione sequenziale e rollback puntuale. Backup inizio 12:38:28 CET, age 8153s, metadati validi, restore non provato. Prima di scrivere #775 salvate 466 relazioni source_citations complete, uniche, identiche campo per campo a G03: FASE_B_B05_L05_REL_PRE_775_2026-12-04.json. Nessuna scrittura WP ancora; gate immediati e postflight come dossier L05. Riserve mantenute.
+
+
+### B05-L05 — pilota #775 applicato e verificato (04/12/2026)
+Writer pdb/atlas-update con soli id/expected_modified_gmt/content; preflight esatto nei due lettori e SEO, backup valido, snapshot 466 righe G03. Success=true, modified_gmt 2026-12-04 13:56:11. Doppia rilettura corpo esatto, tutti gli altri campi esposti e SEO fingerprint invariati, 466 relazioni identiche campo per campo pre/post. HTTP200 H1 unico/canonical/index-follow; 511 link, 4 nuovi accessi e 4 etichette dinamiche 171/130/83/67; TOC 8 voci con guida capitoli. Blob postflight iniziale non creato per limite chiamate; verbale ricostruito dai controlli restituiti, nessuna ripetizione scrittura. Altre quattro fonti da applicare dopo snapshot completi. Riserve browser/mobile, destinazioni singole, restore mantenute.
