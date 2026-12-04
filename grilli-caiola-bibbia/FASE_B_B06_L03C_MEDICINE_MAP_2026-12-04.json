@@ -1,0 +1,2220 @@
+{
+  "scope": "218 published medicine posts read with atlas-get mode meta; scalar first meta value only, not duplicate/password verification; inventory match uses G02 plant and medicine lists previously verified L03a, not atomic; field presence not content evaluation",
+  "source_commit": "b7abea6c12a4559ff868877827d9ed3208cd784f",
+  "stats": {
+    "rows": 218,
+    "unique_medicine": 218,
+    "expected": 218,
+    "missing": [],
+    "extra": [],
+    "invalid": [],
+    "distinct_plants": 217,
+    "multiple": [
+      [
+        807,
+        [
+          812,
+          4986
+        ]
+      ]
+    ],
+    "plants_without_public_medicine": 44,
+    "empty_historical_claim": 69,
+    "nonempty_historical_claim": 149,
+    "reserved_target": [
+      {
+        "id": 1068,
+        "plant_id": 1057,
+        "target_in_published_inventory": true,
+        "historical_claim_nonempty": true,
+        "evidence_summary_nonempty": true,
+        "side_effects_nonempty": true,
+        "contraindications_nonempty": true,
+        "interactions_nonempty": true
+      }
+    ],
+    "max_per_plant": 2
+  },
+  "rows": [
+    {
+      "id": 141,
+      "plant_id": 129,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 146,
+      "plant_id": 143,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 156,
+      "plant_id": 152,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 213,
+      "plant_id": 212,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 268,
+      "plant_id": 266,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 309,
+      "plant_id": 308,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 368,
+      "plant_id": 367,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 432,
+      "plant_id": 427,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 469,
+      "plant_id": 467,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 530,
+      "plant_id": 525,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 564,
+      "plant_id": 557,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 604,
+      "plant_id": 597,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 639,
+      "plant_id": 627,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 640,
+      "plant_id": 628,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 670,
+      "plant_id": 666,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 671,
+      "plant_id": 667,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 710,
+      "plant_id": 699,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 711,
+      "plant_id": 700,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 740,
+      "plant_id": 737,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 750,
+      "plant_id": 747,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 767,
+      "plant_id": 760,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 812,
+      "plant_id": 807,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 836,
+      "plant_id": 831,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 855,
+      "plant_id": 849,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 856,
+      "plant_id": 850,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 878,
+      "plant_id": 874,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 895,
+      "plant_id": 889,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 911,
+      "plant_id": 905,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 928,
+      "plant_id": 922,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 946,
+      "plant_id": 942,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 998,
+      "plant_id": 992,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1020,
+      "plant_id": 1014,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1040,
+      "plant_id": 1031,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1068,
+      "plant_id": 1057,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1091,
+      "plant_id": 1084,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1116,
+      "plant_id": 1104,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1147,
+      "plant_id": 1133,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1177,
+      "plant_id": 1167,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1208,
+      "plant_id": 1198,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1241,
+      "plant_id": 1227,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1264,
+      "plant_id": 1257,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1279,
+      "plant_id": 1271,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1296,
+      "plant_id": 1287,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1313,
+      "plant_id": 1307,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1338,
+      "plant_id": 1326,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1369,
+      "plant_id": 1358,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1391,
+      "plant_id": 1383,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1409,
+      "plant_id": 1401,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1425,
+      "plant_id": 1420,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1439,
+      "plant_id": 1432,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1472,
+      "plant_id": 1469,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1480,
+      "plant_id": 1477,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1493,
+      "plant_id": 1485,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1555,
+      "plant_id": 1551,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1578,
+      "plant_id": 1575,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1589,
+      "plant_id": 1583,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1604,
+      "plant_id": 1598,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1709,
+      "plant_id": 1704,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1719,
+      "plant_id": 1716,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1728,
+      "plant_id": 1723,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1748,
+      "plant_id": 1745,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1759,
+      "plant_id": 1756,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1778,
+      "plant_id": 1771,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1795,
+      "plant_id": 1791,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1810,
+      "plant_id": 1807,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1823,
+      "plant_id": 1819,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1840,
+      "plant_id": 1834,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1860,
+      "plant_id": 1855,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 1877,
+      "plant_id": 1873,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2055,
+      "plant_id": 2038,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2067,
+      "plant_id": 2063,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2095,
+      "plant_id": 2080,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2125,
+      "plant_id": 2114,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2152,
+      "plant_id": 2140,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2171,
+      "plant_id": 2159,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2194,
+      "plant_id": 2187,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2220,
+      "plant_id": 2206,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2240,
+      "plant_id": 2224,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2251,
+      "plant_id": 2243,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2265,
+      "plant_id": 2260,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2278,
+      "plant_id": 2271,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2279,
+      "plant_id": 2272,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2301,
+      "plant_id": 2291,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2327,
+      "plant_id": 2312,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2357,
+      "plant_id": 2336,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2384,
+      "plant_id": 2363,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2396,
+      "plant_id": 2391,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2415,
+      "plant_id": 2402,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2429,
+      "plant_id": 2420,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2450,
+      "plant_id": 2441,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2459,
+      "plant_id": 2455,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2476,
+      "plant_id": 2464,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2511,
+      "plant_id": 2508,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2529,
+      "plant_id": 2525,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2548,
+      "plant_id": 2540,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2569,
+      "plant_id": 2567,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2587,
+      "plant_id": 2585,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2612,
+      "plant_id": 2610,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2620,
+      "plant_id": 2619,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2640,
+      "plant_id": 2639,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2665,
+      "plant_id": 2664,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2678,
+      "plant_id": 2677,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2690,
+      "plant_id": 2689,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2709,
+      "plant_id": 2708,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2733,
+      "plant_id": 2732,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2744,
+      "plant_id": 2743,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2761,
+      "plant_id": 2760,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2768,
+      "plant_id": 2766,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2798,
+      "plant_id": 2797,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2815,
+      "plant_id": 2814,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2877,
+      "plant_id": 2876,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2890,
+      "plant_id": 2889,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2947,
+      "plant_id": 2946,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 2977,
+      "plant_id": 2976,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3017,
+      "plant_id": 3016,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3029,
+      "plant_id": 3028,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3051,
+      "plant_id": 3050,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3074,
+      "plant_id": 3073,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3100,
+      "plant_id": 3099,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3125,
+      "plant_id": 3124,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3153,
+      "plant_id": 3152,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3180,
+      "plant_id": 3179,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3213,
+      "plant_id": 3212,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3253,
+      "plant_id": 3252,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3294,
+      "plant_id": 3293,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3330,
+      "plant_id": 3329,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3353,
+      "plant_id": 3352,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3376,
+      "plant_id": 3375,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3409,
+      "plant_id": 3408,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3419,
+      "plant_id": 2104,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3448,
+      "plant_id": 3447,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3483,
+      "plant_id": 3482,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3524,
+      "plant_id": 3523,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3537,
+      "plant_id": 3535,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3563,
+      "plant_id": 3561,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3598,
+      "plant_id": 3597,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3631,
+      "plant_id": 3630,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3671,
+      "plant_id": 3670,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3696,
+      "plant_id": 3695,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3750,
+      "plant_id": 3749,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3799,
+      "plant_id": 3798,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3818,
+      "plant_id": 3817,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3857,
+      "plant_id": 3856,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3876,
+      "plant_id": 3875,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 3906,
+      "plant_id": 3905,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4078,
+      "plant_id": 4076,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4095,
+      "plant_id": 4094,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4118,
+      "plant_id": 4117,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4145,
+      "plant_id": 4144,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4180,
+      "plant_id": 4178,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4219,
+      "plant_id": 4218,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4244,
+      "plant_id": 4243,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4271,
+      "plant_id": 4269,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4298,
+      "plant_id": 4296,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4329,
+      "plant_id": 4328,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4354,
+      "plant_id": 4353,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4382,
+      "plant_id": 4381,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4418,
+      "plant_id": 4409,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4437,
+      "plant_id": 4436,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4484,
+      "plant_id": 4478,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4503,
+      "plant_id": 4502,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4538,
+      "plant_id": 4537,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4569,
+      "plant_id": 4568,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4606,
+      "plant_id": 4605,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4633,
+      "plant_id": 4632,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4702,
+      "plant_id": 4700,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4728,
+      "plant_id": 4727,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4753,
+      "plant_id": 4752,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4775,
+      "plant_id": 4774,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4800,
+      "plant_id": 4799,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4837,
+      "plant_id": 4836,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4857,
+      "plant_id": 4856,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4881,
+      "plant_id": 4880,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4916,
+      "plant_id": 4914,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4941,
+      "plant_id": 4940,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 4986,
+      "plant_id": 807,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 6365,
+      "plant_id": 1901,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 6562,
+      "plant_id": 6551,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 6583,
+      "plant_id": 1966,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 6600,
+      "plant_id": 6599,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 6642,
+      "plant_id": 2016,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 6659,
+      "plant_id": 3996,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 6661,
+      "plant_id": 4000,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 7002,
+      "plant_id": 6979,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 7188,
+      "plant_id": 2000,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 7199,
+      "plant_id": 2006,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 7225,
+      "plant_id": 2022,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 7293,
+      "plant_id": 5690,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 7680,
+      "plant_id": 1949,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 7808,
+      "plant_id": 1955,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 7984,
+      "plant_id": 3984,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 8332,
+      "plant_id": 8330,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 8338,
+      "plant_id": 2134,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 8342,
+      "plant_id": 2129,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 8583,
+      "plant_id": 3937,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 8670,
+      "plant_id": 1976,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 8679,
+      "plant_id": 8677,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 8701,
+      "plant_id": 1990,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9487,
+      "plant_id": 2011,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9506,
+      "plant_id": 1961,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9507,
+      "plant_id": 3953,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": true,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9545,
+      "plant_id": 9544,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9575,
+      "plant_id": 9574,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9601,
+      "plant_id": 9600,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9623,
+      "plant_id": 9622,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9645,
+      "plant_id": 9644,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9667,
+      "plant_id": 9666,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9679,
+      "plant_id": 9678,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9701,
+      "plant_id": 9700,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9722,
+      "plant_id": 9721,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9740,
+      "plant_id": 9739,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9758,
+      "plant_id": 9757,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9775,
+      "plant_id": 9774,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9792,
+      "plant_id": 9791,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9810,
+      "plant_id": 9809,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9832,
+      "plant_id": 9831,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9852,
+      "plant_id": 9851,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    },
+    {
+      "id": 9871,
+      "plant_id": 9870,
+      "target_in_published_inventory": true,
+      "historical_claim_nonempty": false,
+      "evidence_summary_nonempty": true,
+      "side_effects_nonempty": true,
+      "contraindications_nonempty": true,
+      "interactions_nonempty": true
+    }
+  ]
+}
