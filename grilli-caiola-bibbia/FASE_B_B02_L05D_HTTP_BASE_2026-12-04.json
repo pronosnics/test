@@ -1,0 +1,2053 @@
+{
+  "scope": "post-install read-only; anonymous server HTTP, not independent browser",
+  "plugins": [
+    {
+      "slug": "enable-abilities-for-mcp",
+      "name": "Enable Abilities for MCP",
+      "version": "2.17.1",
+      "capabilities": []
+    },
+    {
+      "slug": "google-site-kit",
+      "name": "Site Kit by Google",
+      "version": "1.193.0",
+      "capabilities": []
+    },
+    {
+      "slug": "mcp-adapter",
+      "name": "MCP Adapter",
+      "version": "0.7.2",
+      "capabilities": []
+    },
+    {
+      "slug": "pdb-atlante-autonomia",
+      "name": "PDB Atlante — Autonomia diagnostica",
+      "version": "0.1.1",
+      "capabilities": []
+    },
+    {
+      "slug": "pdb-atlante",
+      "name": "Piante della Bibbia — Atlante integrato",
+      "version": "0.2.15",
+      "capabilities": []
+    },
+    {
+      "slug": "pdb-atlas-preview",
+      "name": "PDB Atlante — Anteprima B02",
+      "version": "0.1.3",
+      "capabilities": []
+    },
+    {
+      "slug": "pdb-bibliographic-seo",
+      "name": "PDB Bibliographic SEO",
+      "version": "0.1.0",
+      "capabilities": []
+    },
+    {
+      "slug": "pdb-diagnostics",
+      "name": "PDB Diagnostics",
+      "version": "0.1.2",
+      "capabilities": []
+    },
+    {
+      "slug": "pdb-hub-media",
+      "name": "PDB Hub Media",
+      "version": "0.1.2",
+      "capabilities": []
+    },
+    {
+      "slug": "pdb-hub",
+      "name": "PDB Atlante — Percorsi tematici",
+      "version": "0.2.0",
+      "capabilities": []
+    },
+    {
+      "slug": "pdb-theme-manager",
+      "name": "PDB Theme Manager",
+      "version": "0.1.0",
+      "capabilities": []
+    },
+    {
+      "slug": "piante-della-bibbia-manager",
+      "name": "Piante della Bibbia – Studio Manager",
+      "version": "1.0.1",
+      "capabilities": []
+    },
+    {
+      "slug": "updraftplus",
+      "name": "UpdraftPlus - Backup/Restore",
+      "version": "1.26.16",
+      "capabilities": []
+    },
+    {
+      "slug": "vibe-ai",
+      "name": "Vibe AI – MCP Server for WordPress, works with Claude, ChatGPT & other AI MCP agents",
+      "version": "1.24.3",
+      "capabilities": []
+    },
+    {
+      "slug": "wordpress-seo",
+      "name": "Yoast SEO",
+      "version": "28.9",
+      "capabilities": []
+    }
+  ],
+  "environment": {
+    "environment": "production",
+    "php_version": "8.0.30",
+    "db_server_info": "8.0.45",
+    "wp_version": "7.1.4"
+  },
+  "rows": [
+    {
+      "path": "/",
+      "result": {
+        "success": true,
+        "data": {
+          "verified": true,
+          "final_url": "https://piantedellabibbia.altervista.org/",
+          "status": 200,
+          "chain": [
+            {
+              "url": "https://piantedellabibbia.altervista.org/",
+              "status": 200,
+              "location": null
+            }
+          ],
+          "truncated": false,
+          "content_type": "text/html; charset=UTF-8",
+          "body_sha256": "eff2924d3a7bf7555318b42c8798798f4475c36defca3233bad857cf98b7c1ac",
+          "html": {
+            "parsed": true,
+            "canonical": [
+              "https://piantedellabibbia.altervista.org/"
+            ],
+            "canonical_total": 1,
+            "robots": [
+              "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+            ],
+            "robots_total": 1,
+            "title": "Piante della Bibbia",
+            "h1_count": 1,
+            "h1": [
+              "Le piante della Bibbia"
+            ],
+            "soft_404_candidate": false,
+            "links_total": 174,
+            "offset": 0,
+            "next_offset": 100,
+            "links": [
+              {
+                "href": "#contenuto",
+                "href_oversize": false,
+                "text": "Vai al contenuto"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "❦"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "Piante della Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Atlante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo e fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Atlante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo e fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo scientifico"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Esplora l’Atlante"
+              },
+              {
+                "href": "#percorsi",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Il metodo scientifico"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/olivo-olea-europaea-l-botanica-bibbia-e-usi-tradizionali/",
+                "href_oversize": false,
+                "text": "Olivo"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/vite-vitis-vinifera/",
+                "href_oversize": false,
+                "text": "Vite"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/fico-ficus-carica/",
+                "href_oversize": false,
+                "text": "Fico"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "261 ↗"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "390 ↗"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "251 ↗"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "218 ↗"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "2.636 ↗"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/#famiglie",
+                "href_oversize": false,
+                "text": "71 ↗"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Atlante botanicoSpecie, nomi scientifici e caratteristiche botaniche.Esplora →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "BibbiaPassi, versetti e interpretazioni botaniche.Esplora →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Lingue anticheNomi originali, traslitterazioni e identificazioni.Esplora →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina storicaUsi documentati, limiti delle prove e sicurezza.Esplora →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "BibliografiaOpere storiche, ricerche moderne e fonti.Esplora →"
+              },
+              {
+                "href": "#percorsi",
+                "href_oversize": false,
+                "text": "Percorsi tematiciApprofondimenti botanici, storici e culturali.Esplora →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+                "href_oversize": false,
+                "text": "Sette specie della Terra PromessaLe colture di Deuteronomio 8 e la tradizione delle sette specie.Leggi il percorso →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+                "href_oversize": false,
+                "text": "Le quattro specie di SukkotLe piante della festa delle Capanne fra testo e tradizione rituale.Leggi il percorso →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/",
+                "href_oversize": false,
+                "text": "Cereali e legumiColture, alimentazione e lessico dei frumenti e dei legumi.Leggi il percorso →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/spezie-aromi-resine-bibbia/",
+                "href_oversize": false,
+                "text": "Spezie, aromi e resineProfumi, merci, culto e identificazioni botaniche.Leggi il percorso →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/alberi-da-frutto-bibbia/",
+                "href_oversize": false,
+                "text": "Alberi da fruttoFrutteti, colture e interpretazioni dei nomi antichi.Leggi il percorso →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/",
+                "href_oversize": false,
+                "text": "Identificazioni controverseCome valutare le ipotesi e le incertezze.Leggi il percorso →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/nomi-lingue-antiche-piante-bibbia/",
+                "href_oversize": false,
+                "text": "Nomi e lingue anticheForme originali, traslitterazioni e significati.Leggi il percorso →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/medicina-storica-piante-bibbia/",
+                "href_oversize": false,
+                "text": "Medicina storicaTestimonianze, evidenze e sicurezza.Leggi il percorso →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Tutti i percorsi tematici →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Fonti e metodologia →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/acanthaceae/",
+                "href_oversize": false,
+                "text": "Acanthaceae1 schede"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/acoraceae/",
+                "href_oversize": false,
+                "text": "Acoraceae1 schede"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/altingiaceae/",
+                "href_oversize": false,
+                "text": "Altingiaceae1 schede"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/amaranthaceae/",
+                "href_oversize": false,
+                "text": "Amaranthaceae10 schede"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/amaryllidaceae/",
+                "href_oversize": false,
+                "text": "Amaryllidaceae6 schede"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/anacardiaceae/",
+                "href_oversize": false,
+                "text": "Anacardiaceae4 schede"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/apiaceae/",
+                "href_oversize": false,
+                "text": "Apiaceae6 schede"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/apocynaceae/",
+                "href_oversize": false,
+                "text": "Apocynaceae2 schede"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/araliaceae/",
+                "href_oversize": false,
+                "text": "Araliaceae1 schede"
+              },
+              {
+                "href": "#pdbh-family-A",
+                "href_oversize": false,
+                "text": "A"
+              },
+              {
+                "href": "#pdbh-family-B",
+                "href_oversize": false,
+                "text": "B"
+              },
+              {
+                "href": "#pdbh-family-C",
+                "href_oversize": false,
+                "text": "C"
+              },
+              {
+                "href": "#pdbh-family-E",
+                "href_oversize": false,
+                "text": "E"
+              },
+              {
+                "href": "#pdbh-family-F",
+                "href_oversize": false,
+                "text": "F"
+              },
+              {
+                "href": "#pdbh-family-I",
+                "href_oversize": false,
+                "text": "I"
+              },
+              {
+                "href": "#pdbh-family-J",
+                "href_oversize": false,
+                "text": "J"
+              },
+              {
+                "href": "#pdbh-family-L",
+                "href_oversize": false,
+                "text": "L"
+              },
+              {
+                "href": "#pdbh-family-M",
+                "href_oversize": false,
+                "text": "M"
+              },
+              {
+                "href": "#pdbh-family-N",
+                "href_oversize": false,
+                "text": "N"
+              },
+              {
+                "href": "#pdbh-family-O",
+                "href_oversize": false,
+                "text": "O"
+              },
+              {
+                "href": "#pdbh-family-P",
+                "href_oversize": false,
+                "text": "P"
+              },
+              {
+                "href": "#pdbh-family-R",
+                "href_oversize": false,
+                "text": "R"
+              },
+              {
+                "href": "#pdbh-family-S",
+                "href_oversize": false,
+                "text": "S"
+              },
+              {
+                "href": "#pdbh-family-T",
+                "href_oversize": false,
+                "text": "T"
+              },
+              {
+                "href": "#pdbh-family-U",
+                "href_oversize": false,
+                "text": "U"
+              },
+              {
+                "href": "#pdbh-family-V",
+                "href_oversize": false,
+                "text": "V"
+              },
+              {
+                "href": "#pdbh-family-Z",
+                "href_oversize": false,
+                "text": "Z"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/acanthaceae/",
+                "href_oversize": false,
+                "text": "Acanthaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/acoraceae/",
+                "href_oversize": false,
+                "text": "Acoraceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/altingiaceae/",
+                "href_oversize": false,
+                "text": "Altingiaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/amaranthaceae/",
+                "href_oversize": false,
+                "text": "Amaranthaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/amaryllidaceae/",
+                "href_oversize": false,
+                "text": "Amaryllidaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/anacardiaceae/",
+                "href_oversize": false,
+                "text": "Anacardiaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/apiaceae/",
+                "href_oversize": false,
+                "text": "Apiaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/apocynaceae/",
+                "href_oversize": false,
+                "text": "Apocynaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/araliaceae/",
+                "href_oversize": false,
+                "text": "Araliaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/arecaceae/",
+                "href_oversize": false,
+                "text": "Arecaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/asparagaceae/",
+                "href_oversize": false,
+                "text": "Asparagaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/asphodelaceae/",
+                "href_oversize": false,
+                "text": "Asphodelaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/asteraceae/",
+                "href_oversize": false,
+                "text": "Asteraceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/brassicaceae/",
+                "href_oversize": false,
+                "text": "Brassicaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/burseraceae/",
+                "href_oversize": false,
+                "text": "Burseraceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/butomaceae/",
+                "href_oversize": false,
+                "text": "Butomaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/buxaceae/",
+                "href_oversize": false,
+                "text": "Buxaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/capparaceae/",
+                "href_oversize": false,
+                "text": "Capparaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/caprifoliaceae/",
+                "href_oversize": false,
+                "text": "Caprifoliaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/caryophyllaceae/",
+                "href_oversize": false,
+                "text": "Caryophyllaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/cistaceae/",
+                "href_oversize": false,
+                "text": "Cistaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/cucurbitaceae/",
+                "href_oversize": false,
+                "text": "Cucurbitaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/cupressaceae/",
+                "href_oversize": false,
+                "text": "Cupressaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/cynomoriaceae/",
+                "href_oversize": false,
+                "text": "Cynomoriaceae"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/famiglia-botanica/cyperaceae/",
+                "href_oversize": false,
+                "text": "Cyperaceae"
+              }
+            ],
+            "anchor": null,
+            "anchor_present": null
+          },
+          "browser_verified": false
+        }
+      }
+    },
+    {
+      "path": "/atlante/",
+      "result": {
+        "success": true,
+        "data": {
+          "verified": true,
+          "final_url": "https://piantedellabibbia.altervista.org/atlante/",
+          "status": 200,
+          "chain": [
+            {
+              "url": "https://piantedellabibbia.altervista.org/atlante/",
+              "status": 200,
+              "location": null
+            }
+          ],
+          "truncated": false,
+          "content_type": "text/html; charset=UTF-8",
+          "body_sha256": "5cc4a0cfaabbd828f1717664c661659833cecbd60f25c945d1c14ed5877243ba",
+          "html": {
+            "parsed": true,
+            "canonical": [
+              "https://piantedellabibbia.altervista.org/atlante/"
+            ],
+            "canonical_total": 1,
+            "robots": [
+              "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+            ],
+            "robots_total": 1,
+            "title": "Atlante delle piante della Bibbia: botanica e citazioni",
+            "h1_count": 1,
+            "h1": [
+              "Atlante delle piante della Bibbia"
+            ],
+            "soft_404_candidate": false,
+            "links_total": 63,
+            "offset": 0,
+            "next_offset": null,
+            "links": [
+              {
+                "href": "#contenuto",
+                "href_oversize": false,
+                "text": "Vai al contenuto"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "❦"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "Piante della Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Atlante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo e fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Atlante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo e fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo scientifico"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "Home"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "✿ Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "▤ Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "♧ Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Fonti e metodologia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Tutte le piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/abies-cilicica-abete-di-cilicia-berosh-bibbia/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/abies-cilicica-abete-di-cilicia-berosh-bibbia/",
+                "href_oversize": false,
+                "text": "Abies cilicica (Antoine & Kotschy) Carrière"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/acanthus-hirsutus-subsp-syriacus-acanto-siriano-giobbe-sofonia/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/acanthus-hirsutus-subsp-syriacus-acanto-siriano-giobbe-sofonia/",
+                "href_oversize": false,
+                "text": "Acanthus hirsutus subsp. syriacus (sin. Acanthus syriacus)"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/acorus-calamus-calamo-aromatico/",
+                "href_oversize": false,
+                "text": "Acorus calamus L."
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/aegilops-peregrina-egilope-selvatica-erba-bibbia/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/aegilops-peregrina-egilope-selvatica-erba-bibbia/",
+                "href_oversize": false,
+                "text": "Aegilops peregrina (sin. Aegilops variabilis)"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/aglio-allium-sativum/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/aglio-allium-sativum/",
+                "href_oversize": false,
+                "text": "Aglio"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/agrostemma-githago-gittaione-giobbe-31-40/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/agrostemma-githago-gittaione-giobbe-31-40/",
+                "href_oversize": false,
+                "text": "Agrostemma githago L."
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Mostra altre specie botaniche"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Tutti i passi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/citazioni/salmo-1-3-l-albero-presso-i-corsi-d-acqua-e-il-giusto/",
+                "href_oversize": false,
+                "text": "L’albero presso i corsi d’acqua e il giusto"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/citazioni/apocalisse-22-2-l-albero-della-vita-e-la-guarigione-delle-nazioni/",
+                "href_oversize": false,
+                "text": "L’albero della vita e la guarigione delle nazioni"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/citazioni/proverbi-11-30-il-frutto-del-giusto-come-albero-di-vita/",
+                "href_oversize": false,
+                "text": "Il frutto del giusto come albero di vita"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/citazioni/genesi-3-24-la-via-custodita-all-albero-della-vita/",
+                "href_oversize": false,
+                "text": "La via custodita all’albero della vita"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Usi medicinali"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Bibliografia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Ricerca generale"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante e famiglie"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Citazioni bibliche"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina storica"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Bibliografia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Tutti i percorsi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+                "href_oversize": false,
+                "text": "Sette specie della Terra Promessa"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/#approfondimenti",
+                "href_oversize": false,
+                "text": "Piante in evidenza"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Fonti e metodologia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/#il-progetto",
+                "href_oversize": false,
+                "text": "Presentazione dell’Atlante"
+              },
+              {
+                "href": "https://it.altervista.org/",
+                "href_oversize": false,
+                "text": "Apri un sito e guadagna con Altervista"
+              },
+              {
+                "href": "https://it.altervista.org/disclaimer.php",
+                "href_oversize": false,
+                "text": "Disclaimer"
+              },
+              {
+                "href": "https://it.altervista.org/contatti.php#abuse",
+                "href_oversize": false,
+                "text": "Segnala abuso"
+              },
+              {
+                "href": "https://www.iubenda.com/privacy-policy/65564856",
+                "href_oversize": false,
+                "text": "Privacy Policy"
+              },
+              {
+                "href": "#",
+                "href_oversize": false,
+                "text": "Gestisci preferenze di tracciamento"
+              }
+            ],
+            "anchor": null,
+            "anchor_present": null
+          },
+          "browser_verified": false
+        }
+      }
+    },
+    {
+      "path": "/atlante/?atlas_area=pdb_plant",
+      "result": {
+        "success": true,
+        "data": {
+          "verified": true,
+          "final_url": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+          "status": 200,
+          "chain": [
+            {
+              "url": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+              "status": 200,
+              "location": null
+            }
+          ],
+          "truncated": false,
+          "content_type": "text/html; charset=UTF-8",
+          "body_sha256": "79fbe972ce243e15a2d1929d523437b9e10f55092afae8fc944ad160467d4348",
+          "html": {
+            "parsed": true,
+            "canonical": [
+              "https://piantedellabibbia.altervista.org/atlante/"
+            ],
+            "canonical_total": 1,
+            "robots": [
+              "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+            ],
+            "robots_total": 1,
+            "title": "Atlante delle piante della Bibbia: botanica e citazioni",
+            "h1_count": 1,
+            "h1": [
+              "Atlante delle piante della Bibbia"
+            ],
+            "soft_404_candidate": false,
+            "links_total": 69,
+            "offset": 0,
+            "next_offset": null,
+            "links": [
+              {
+                "href": "#contenuto",
+                "href_oversize": false,
+                "text": "Vai al contenuto"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "❦"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "Piante della Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Atlante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo e fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Atlante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo e fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo scientifico"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "Home"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "✿ Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "▤ Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "♧ Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Fonti e metodologia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/abies-cilicica-abete-di-cilicia-berosh-bibbia/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/abies-cilicica-abete-di-cilicia-berosh-bibbia/",
+                "href_oversize": false,
+                "text": "Abies cilicica (Antoine & Kotschy) Carrière"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/acanthus-hirsutus-subsp-syriacus-acanto-siriano-giobbe-sofonia/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/acanthus-hirsutus-subsp-syriacus-acanto-siriano-giobbe-sofonia/",
+                "href_oversize": false,
+                "text": "Acanthus hirsutus subsp. syriacus (sin. Acanthus syriacus)"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/acorus-calamus-calamo-aromatico/",
+                "href_oversize": false,
+                "text": "Acorus calamus L."
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/aegilops-peregrina-egilope-selvatica-erba-bibbia/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/aegilops-peregrina-egilope-selvatica-erba-bibbia/",
+                "href_oversize": false,
+                "text": "Aegilops peregrina (sin. Aegilops variabilis)"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/aglio-allium-sativum/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/aglio-allium-sativum/",
+                "href_oversize": false,
+                "text": "Aglio"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/agrostemma-githago-gittaione-giobbe-31-40/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/agrostemma-githago-gittaione-giobbe-31-40/",
+                "href_oversize": false,
+                "text": "Agrostemma githago L."
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/albicocco-prunus-armeniaca-l-il-tappua%e1%b8%a5-biblico-tra-tradizione-e-archeobotanica/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/albicocco-prunus-armeniaca-l-il-tappua%e1%b8%a5-biblico-tra-tradizione-e-archeobotanica/",
+                "href_oversize": false,
+                "text": "Albicocco"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/alcea-rosea-malvarosa-botanica-giobbe-6-6/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/alcea-rosea-malvarosa-botanica-giobbe-6-6/",
+                "href_oversize": false,
+                "text": "Alcea rosea L."
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/alhagi-maurorum-spina-di-cammello-manna-bibbia/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/alhagi-maurorum-spina-di-cammello-manna-bibbia/",
+                "href_oversize": false,
+                "text": "Alhagi maurorum Medik."
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/allium-ascalonicum-specie-spontanea-scalogno-numeri-11-5/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/allium-ascalonicum-specie-spontanea-scalogno-numeri-11-5/",
+                "href_oversize": false,
+                "text": "Allium ascalonicum L."
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/allium-porrum-porro-hasir-numeri-11-5/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/allium-porrum-porro-hasir-numeri-11-5/",
+                "href_oversize": false,
+                "text": "Allium porrum L."
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/aloe-succotrina-weston-aloe-del-capo-bibbia-e-storia/",
+                "href_oversize": false,
+                "text": ""
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/piante/aloe-succotrina-weston-aloe-del-capo-bibbia-e-storia/",
+                "href_oversize": false,
+                "text": "Aloe succotrina Weston"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant&atlas_page=2",
+                "href_oversize": false,
+                "text": "2"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant&atlas_page=3",
+                "href_oversize": false,
+                "text": "3"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant&atlas_page=22",
+                "href_oversize": false,
+                "text": "22"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant&atlas_page=2",
+                "href_oversize": false,
+                "text": "Successiva"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Ricerca generale"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante e famiglie"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Citazioni bibliche"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina storica"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Bibliografia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Tutti i percorsi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+                "href_oversize": false,
+                "text": "Sette specie della Terra Promessa"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/#approfondimenti",
+                "href_oversize": false,
+                "text": "Piante in evidenza"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Fonti e metodologia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/#il-progetto",
+                "href_oversize": false,
+                "text": "Presentazione dell’Atlante"
+              },
+              {
+                "href": "https://it.altervista.org/",
+                "href_oversize": false,
+                "text": "Apri un sito e guadagna con Altervista"
+              },
+              {
+                "href": "https://it.altervista.org/disclaimer.php",
+                "href_oversize": false,
+                "text": "Disclaimer"
+              },
+              {
+                "href": "https://it.altervista.org/contatti.php#abuse",
+                "href_oversize": false,
+                "text": "Segnala abuso"
+              },
+              {
+                "href": "https://www.iubenda.com/privacy-policy/65564856",
+                "href_oversize": false,
+                "text": "Privacy Policy"
+              },
+              {
+                "href": "#",
+                "href_oversize": false,
+                "text": "Gestisci preferenze di tracciamento"
+              }
+            ],
+            "anchor": null,
+            "anchor_present": null
+          },
+          "browser_verified": false
+        }
+      }
+    },
+    {
+      "path": "/atlante/?atlas_area=pdb_source&atlas_q=Olea",
+      "result": {
+        "success": true,
+        "data": {
+          "verified": true,
+          "final_url": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source&atlas_q=Olea",
+          "status": 200,
+          "chain": [
+            {
+              "url": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source&atlas_q=Olea",
+              "status": 200,
+              "location": null
+            }
+          ],
+          "truncated": false,
+          "content_type": "text/html; charset=UTF-8",
+          "body_sha256": "2eec166cd33eae2211be2431361db17f2e13f794b63d13a3eb65db846d82d4c1",
+          "html": {
+            "parsed": true,
+            "canonical": [],
+            "canonical_total": 0,
+            "robots": [
+              "noindex, follow"
+            ],
+            "robots_total": 1,
+            "title": "Atlante delle piante della Bibbia: botanica e citazioni",
+            "h1_count": 1,
+            "h1": [
+              "Atlante delle piante della Bibbia"
+            ],
+            "soft_404_candidate": false,
+            "links_total": 57,
+            "offset": 0,
+            "next_offset": null,
+            "links": [
+              {
+                "href": "#contenuto",
+                "href_oversize": false,
+                "text": "Vai al contenuto"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "❦"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "Piante della Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Atlante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo e fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Atlante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo e fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo scientifico"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "Home"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "✿ Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "▤ Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "♧ Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Fonti e metodologia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/a-new-oleanene-triterpene-from-gladiolus-segetum-ker-gawl/",
+                "href_oversize": false,
+                "text": "A new oleanene triterpene from Gladiolus segetum Ker-Gawl."
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/bandara-2010-nerium-oleander-tossicologia/",
+                "href_oversize": false,
+                "text": "Bandara et al. (2010) — Tossicologia clinica dell’oleandro comune e dell’oleandro giallo"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/ema-oleae-folium/",
+                "href_oversize": false,
+                "text": "EMA — Oleae folium: monografia sulle foglie di olivo"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/eody-2026-tossicita-oleandro/",
+                "href_oversize": false,
+                "text": "EODY (2026) — Tossicità dell’oleandro e rischio cardiaco"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/ferrer-gallego-wajer-e-ferrer-gallego-2026-tipificazione-dei-nomi-di-olea/",
+                "href_oversize": false,
+                "text": "Ferrer-Gallego, Wajer e Ferrer-Gallego (2026) — Tipificazione dei nomi di Olea"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/kew-olea-europaea/",
+                "href_oversize": false,
+                "text": "Kew / POWO — Fonte tassonomica: Olea europaea L."
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/kew-powo-fraxinus-ornus-oleaceae-areale/",
+                "href_oversize": false,
+                "text": "Kew POWO — Fraxinus ornus, Oleaceae e areale levantino settentrionale"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/kew-powo-nerium-oleander-l-tassonomia-e-distribuzione/",
+                "href_oversize": false,
+                "text": "Kew POWO — Nerium oleander L., tassonomia e distribuzione"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/legendre-2026-nerium-oleander-esposizioni-pediatriche/",
+                "href_oversize": false,
+                "text": "Legendre et al. (2026) — Esposizioni accidentali pediatriche a Nerium oleander"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/mantelli-2023-oleandro-scambiato-per-alloro/",
+                "href_oversize": false,
+                "text": "Mantelli et al. (2023) — Intossicazione da oleandro scambiato per alloro"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/sacco-2025-oleandro-rassegna-clinico-forense/",
+                "href_oversize": false,
+                "text": "Sacco et al. (2025) — Rassegna clinico-forense delle intossicazioni da oleandro"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-bibliografiche/torrents-2024-confusioni-alimentari-nerium-oleander/",
+                "href_oversize": false,
+                "text": "Torrents et al. (2024) — Confusioni alimentari e intossicazioni da oleandro"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source&atlas_q=Olea&atlas_page=2",
+                "href_oversize": false,
+                "text": "2"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source&atlas_q=Olea&atlas_page=3",
+                "href_oversize": false,
+                "text": "3"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source&atlas_q=Olea&atlas_page=2",
+                "href_oversize": false,
+                "text": "Successiva"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Ricerca generale"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante e famiglie"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Citazioni bibliche"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina storica"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Bibliografia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Tutti i percorsi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+                "href_oversize": false,
+                "text": "Sette specie della Terra Promessa"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/#approfondimenti",
+                "href_oversize": false,
+                "text": "Piante in evidenza"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Fonti e metodologia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/#il-progetto",
+                "href_oversize": false,
+                "text": "Presentazione dell’Atlante"
+              },
+              {
+                "href": "https://it.altervista.org/",
+                "href_oversize": false,
+                "text": "Apri un sito e guadagna con Altervista"
+              },
+              {
+                "href": "https://it.altervista.org/disclaimer.php",
+                "href_oversize": false,
+                "text": "Disclaimer"
+              },
+              {
+                "href": "https://it.altervista.org/contatti.php#abuse",
+                "href_oversize": false,
+                "text": "Segnala abuso"
+              },
+              {
+                "href": "https://www.iubenda.com/privacy-policy/65564856",
+                "href_oversize": false,
+                "text": "Privacy Policy"
+              },
+              {
+                "href": "#",
+                "href_oversize": false,
+                "text": "Gestisci preferenze di tracciamento"
+              }
+            ],
+            "anchor": null,
+            "anchor_present": null
+          },
+          "browser_verified": false
+        }
+      }
+    },
+    {
+      "path": "/percorsi-tematici/",
+      "result": {
+        "success": true,
+        "data": {
+          "verified": true,
+          "final_url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+          "status": 200,
+          "chain": [
+            {
+              "url": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+              "status": 200,
+              "location": null
+            }
+          ],
+          "truncated": false,
+          "content_type": "text/html; charset=UTF-8",
+          "body_sha256": "4734919abe957813e4437fd56b692d40a91c98d066cf3d3bcf6801ef7aaacd9a",
+          "html": {
+            "parsed": true,
+            "canonical": [
+              "https://piantedellabibbia.altervista.org/percorsi-tematici/"
+            ],
+            "canonical_total": 1,
+            "robots": [
+              "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+            ],
+            "robots_total": 1,
+            "title": "Percorsi tematici delle piante della Bibbia | Atlante",
+            "h1_count": 1,
+            "h1": [
+              "Percorsi tematici delle piante della Bibbia"
+            ],
+            "soft_404_candidate": false,
+            "links_total": 52,
+            "offset": 0,
+            "next_offset": null,
+            "links": [
+              {
+                "href": "#contenuto",
+                "href_oversize": false,
+                "text": "Vai al contenuto"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "❦"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "Piante della Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Atlante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo e fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Atlante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Bibbia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo e fonti"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Percorsi tematici"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Metodo scientifico"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/",
+                "href_oversize": false,
+                "text": "Home"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+                "href_oversize": false,
+                "text": "Sette specie della Terra Promessa"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/quattro-specie-sukkot-piante-festa-capanne/",
+                "href_oversize": false,
+                "text": "Le quattro specie di Sukkot"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/cereali-legumi-bibbia/",
+                "href_oversize": false,
+                "text": "Cereali e legumi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/spezie-aromi-resine-bibbia/",
+                "href_oversize": false,
+                "text": "Spezie, aromi e resine"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/alberi-da-frutto-bibbia/",
+                "href_oversize": false,
+                "text": "Alberi da frutto"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/identificazioni-botaniche-controverse-bibbia/",
+                "href_oversize": false,
+                "text": "Identificazioni controverse"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/nomi-lingue-antiche-piante-bibbia/",
+                "href_oversize": false,
+                "text": "Nomi e lingue antiche"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/medicina-storica-piante-bibbia/",
+                "href_oversize": false,
+                "text": "Medicina storica"
+              },
+              {
+                "href": "/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Scopri le fonti e la metodologia dell’Atlante →"
+              },
+              {
+                "href": "/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "schede botaniche"
+              },
+              {
+                "href": "/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "citazioni bibliche"
+              },
+              {
+                "href": "/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "nomi antichi"
+              },
+              {
+                "href": "/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "fonti bibliografiche"
+              },
+              {
+                "href": "/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "schede medicinali"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Esplora l’Atlante →"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/",
+                "href_oversize": false,
+                "text": "Ricerca generale"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_plant",
+                "href_oversize": false,
+                "text": "Piante e famiglie"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_quote",
+                "href_oversize": false,
+                "text": "Citazioni bibliche"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_term",
+                "href_oversize": false,
+                "text": "Nomi antichi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_medicine",
+                "href_oversize": false,
+                "text": "Medicina storica"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/atlante/?atlas_area=pdb_source",
+                "href_oversize": false,
+                "text": "Bibliografia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/percorsi-tematici/",
+                "href_oversize": false,
+                "text": "Tutti i percorsi"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/sette-piante-terra-promessa-bibbia/",
+                "href_oversize": false,
+                "text": "Sette specie della Terra Promessa"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/#approfondimenti",
+                "href_oversize": false,
+                "text": "Piante in evidenza"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/fonti-e-metodologia-dellatlante-delle-piante-della-bibbia/",
+                "href_oversize": false,
+                "text": "Fonti e metodologia"
+              },
+              {
+                "href": "https://piantedellabibbia.altervista.org/#il-progetto",
+                "href_oversize": false,
+                "text": "Presentazione dell’Atlante"
+              },
+              {
+                "href": "https://it.altervista.org/",
+                "href_oversize": false,
+                "text": "Apri un sito e guadagna con Altervista"
+              },
+              {
+                "href": "https://it.altervista.org/disclaimer.php",
+                "href_oversize": false,
+                "text": "Disclaimer"
+              },
+              {
+                "href": "https://it.altervista.org/contatti.php#abuse",
+                "href_oversize": false,
+                "text": "Segnala abuso"
+              },
+              {
+                "href": "https://www.iubenda.com/privacy-policy/65564856",
+                "href_oversize": false,
+                "text": "Privacy Policy"
+              },
+              {
+                "href": "#",
+                "href_oversize": false,
+                "text": "Gestisci preferenze di tracciamento"
+              }
+            ],
+            "anchor": null,
+            "anchor_present": null
+          },
+          "browser_verified": false
+        }
+      }
+    },
+    {
+      "path": "/atlante/?pdb_atlas_preview=1",
+      "result": {
+        "success": true,
+        "data": {
+          "verified": false,
+          "error": "url_not_allowed",
+          "chain": [],
+          "html": {
+            "parsed": false
+          },
+          "browser_verified": false
+        }
+      }
+    }
+  ],
+  "external_web": "Both public and preview-flag URLs inaccessible from independent web tool; no status inferred",
+  "private_check": "diagnostics URL allowlist rejected preview flag before HTTP; no bypass"
+}
