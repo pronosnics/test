@@ -52,15 +52,20 @@ jobs:
           set -eu
           cd progetto-hub/b06-l02-candidate/l02b/seo
           docker network create --internal pdbseo-ci
-          trap 'docker rm -f -v pdbseo-wp pdbseo-db >/dev/null 2>&1 || true; docker network rm pdbseo-ci >/dev/null 2>&1 || true' EXIT
+          cleanup() { rc=$?; if [ "$rc" -ne 0 ]; then docker inspect -f '{{.State.Status}} {{.State.ExitCode}}' pdbseo-wp || true; docker logs --tail 60 pdbseo-wp || true; docker logs --tail 30 pdbseo-db || true; fi; docker rm -f -v pdbseo-wp pdbseo-db >/dev/null 2>&1 || true; docker network rm pdbseo-ci >/dev/null 2>&1 || true; }
+          trap cleanup EXIT
           secret="$(openssl rand -hex 24)"
           docker run -d --name pdbseo-db --network pdbseo-ci -e MARIADB_DATABASE=pdbseo -e MARIADB_USER=pdbseo -e MARIADB_PASSWORD="$secret" -e MARIADB_ROOT_PASSWORD="$secret" mariadb:10.11
-          docker run -d --name pdbseo-wp --network pdbseo-ci -e WORDPRESS_DB_HOST=pdbseo-db -e WORDPRESS_DB_USER=pdbseo -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbseo -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL',true); define('DISABLE_WP_CRON',true); define('WP_AUTO_UPDATE_CORE',false); define('FS_METHOD','direct');" -e PDBSEO_CI=1 -e PDBSEO_CORE_VERSION='${{ matrix.core }}' -v "$PWD:/candidate:ro" -v /tmp/pdbseo-wp-version/wordpress:/usr/src/wordpress:ro wordpress:php${{ matrix.php }}-apache
+          docker run -d --name pdbseo-wp --network pdbseo-ci -e WORDPRESS_DB_HOST=pdbseo-db -e WORDPRESS_DB_USER=pdbseo -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbseo -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL',true); define('DISABLE_WP_CRON',true); define('WP_AUTO_UPDATE_CORE',false); define('FS_METHOD','direct');" -e PDBSEO_CI=1 -e PDBSEO_CORE_VERSION='${{ matrix.core }}' -v "$PWD:/candidate:ro" wordpress:php${{ matrix.php }}-apache
           for i in $(seq 1 60); do
             if docker exec pdbseo-db mariadb-admin ping --silent >/dev/null 2>&1 && docker exec pdbseo-wp test -f /var/www/html/wp-config.php; then break; fi
             sleep 2
           done
           docker exec pdbseo-wp test -f /var/www/html/wp-config.php
+          # Disposable container only: replace bundled WP after its normal entrypoint.
+          docker exec pdbseo-wp sh -c 'find /var/www/html -mindepth 1 -maxdepth 1 ! -name wp-config.php -exec rm -rf -- {} +'
+          docker cp /tmp/pdbseo-wp-version/wordpress/. pdbseo-wp:/var/www/html/
+          docker exec pdbseo-wp chown -R www-data:www-data /var/www/html
           docker exec pdbseo-wp php -r 'require "/var/www/html/wp-includes/version.php"; echo "ENV WP=".$wp_version." PHP=".PHP_VERSION.PHP_EOL; if($wp_version!=="7.1.4"||strpos(PHP_VERSION,"${{ matrix.php }}.")!==0)exit(1); if("${{ matrix.php }}"==="8.0"&&PHP_VERSION!=="8.0.30")exit(1);'
           docker exec pdbseo-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdbseo.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; wp_install("Piante della Bibbia — Atlante integrato","pdb-ci-admin","admin@example.invalid",false,"",bin2hex(random_bytes(24))); update_option("blog_public",1); update_option("home","http://pdbseo.test"); update_option("siteurl","http://pdbseo.test"); update_option("permalink_structure","");'
           docker cp /tmp/yoast/wordpress-seo pdbseo-wp:/var/www/html/wp-content/plugins/wordpress-seo
