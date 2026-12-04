@@ -1,0 +1,40 @@
+name: PDB B02-L05 scale benchmark
+on:
+  push:
+    branches: [pdb-b02-l05-acceptance-20261204]
+    paths:
+      - '.github/workflows/pdb-b02-l05-benchmark.yml'
+      - 'progetto-hub/lotto-b02-l04c/benchmark.php'
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Disposable WordPress and MariaDB on internal network
+        run: |
+          set -eu
+          cd progetto-hub/modulo-pdb-search-candidate
+          test "$(git hash-object search-engine.php)" = 9c63f50f29b43fbde247fd36bf037b4ca7b95091
+          test "$(git hash-object wordpress-provider.php)" = 581db98dbfe1eef6987899d0286b01a4f9cd1cf0
+          test "$(git hash-object tests/faceted-wordpress.php)" = 710cc7d298f0beb3b686c786bc10a6f7567f6306
+          test "$(git hash-object relational-filters.php)" = 4b6bead61023ac83961281e335a624f401f68492
+          test "$(git hash-object relational-provider.php)" = 8f9877da3df0623f843bb7662f3eac20a2ee3059
+          test "$(git hash-object faceted-search.php)" = ed91a18e9378b33c73e8e8d5ce942a8458fc6892
+          test "$(git hash-object faceted-provider.php)" = 42fb8c1cef28b928e72a3d2ec916725d66cb2ef9
+          docker network create --internal pdb-b02-ci
+          trap 'docker rm -f -v pdb-b02-wp pdb-b02-db >/dev/null 2>&1 || true; docker network rm pdb-b02-ci >/dev/null 2>&1 || true' EXIT
+          secret="$(openssl rand -hex 24)"
+          docker run -d --name pdb-b02-db --network pdb-b02-ci -e MARIADB_DATABASE=pdbb02 -e MARIADB_USER=pdbb02 -e MARIADB_PASSWORD="$secret" -e MARIADB_ROOT_PASSWORD="$secret" mariadb:10.11
+          docker run -d --name pdb-b02-wp --network pdb-b02-ci -e WORDPRESS_DB_HOST=pdb-b02-db -e WORDPRESS_DB_USER=pdbb02 -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbb02 -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL', true); define('DISABLE_WP_CRON', true); define('WP_AUTO_UPDATE_CORE', false);" -e PDB_B02_CI=1 -v "$GITHUB_WORKSPACE:/repo:ro" wordpress:php8.3-apache
+          for i in $(seq 1 60); do
+            if docker exec pdb-b02-db mariadb-admin ping --silent >/dev/null 2>&1 && docker exec pdb-b02-wp test -f /var/www/html/wp-config.php; then break; fi
+            sleep 2
+          done
+          docker exec pdb-b02-wp test -f /var/www/html/wp-config.php
+          docker exec pdb-b02-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdbb02.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; wp_install("PDB B02 isolated","pdb-ci-admin","admin@example.invalid",false,"",bin2hex(random_bytes(24)));'
+          docker exec pdb-b02-wp php /repo/progetto-hub/lotto-b02-l04c/benchmark.php
