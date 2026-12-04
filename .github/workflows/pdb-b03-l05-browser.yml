@@ -1,0 +1,20 @@
+name: PDB B03-L05 candidate table and TOC browser fixture
+on:
+  push:
+    branches: [pdb-b02-l05h-public-pilot]
+    paths:
+      - '.github/workflows/pdb-b03-l05-browser.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: node progetto-hub/b03-browser-fixture/check.cjs
