@@ -1,0 +1,847 @@
+{
+  "date": "2026-12-04",
+  "scope": "L05b isolated candidate only; no production modification",
+  "baseline": "9eed6ce8e98b9df2ec5eeb91f1ee9318ac6df55f",
+  "candidate": "cab1064539b0bb6a606a1acb83816db2d7435059",
+  "runtime_blobs": {
+    "faceted-provider.php": "5076745209571c2c88554efe716e3da2c4b55826",
+    "interface.php": "3008fccfaad10e2d18fcdef9218082a8869c0e7d"
+  },
+  "design": {
+    "before_scope_reads": 4,
+    "after_scope_reads": 3,
+    "initial_double_check_preserved": true,
+    "post_hydration_full_scope_sha256": true,
+    "cache": "request-local hash only",
+    "tradeoff": "Stricter on observed changes not affecting returned page; fewer temporal samples; no atomicity guarantee. No persistent cache."
+  },
+  "runs": [
+    {
+      "id": 47305558652,
+      "job": 144947532612,
+      "conclusion": "failure",
+      "cause": "summary parser matched non-JSON BENCH RESULT line; benchmark and mutation checks themselves succeeded; independent log reconciliation",
+      "pairs_equal": true,
+      "rows": [
+        {
+          "variant": "baseline",
+          "case": "browse_all",
+          "round": 1,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 480.27,
+          "peak_bytes": 61341696,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "browse_all",
+          "round": 2,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 473.77,
+          "peak_bytes": 61341696,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "browse_all",
+          "round": 3,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 486.87,
+          "peak_bytes": 61341696,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "plant_text",
+          "round": 1,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 37.74,
+          "peak_bytes": 59244544,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "plant_text",
+          "round": 2,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 37.03,
+          "peak_bytes": 59244544,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "plant_text",
+          "round": 3,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 36.88,
+          "peak_bytes": 59244544,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "quote_relation",
+          "round": 1,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 630.08,
+          "peak_bytes": 61341696,
+          "sql": 242,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "quote_relation",
+          "round": 2,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 629.11,
+          "peak_bytes": 61341696,
+          "sql": 242,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "quote_relation",
+          "round": 3,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 626.52,
+          "peak_bytes": 61341696,
+          "sql": 242,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "source_text",
+          "round": 1,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 484.95,
+          "peak_bytes": 61341696,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "source_text",
+          "round": 2,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 473.41,
+          "peak_bytes": 61341696,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "source_text",
+          "round": 3,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 463.06,
+          "peak_bytes": 61341696,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "no_match",
+          "round": 1,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 344.52,
+          "peak_bytes": 61341696,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "no_match",
+          "round": 2,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 367.23,
+          "peak_bytes": 61341696,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "no_match",
+          "round": 3,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 359.5,
+          "peak_bytes": 61341696,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "browse_all",
+          "round": 1,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 481.48,
+          "peak_bytes": 57147392,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "browse_all",
+          "round": 2,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 486.06,
+          "peak_bytes": 57147392,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "browse_all",
+          "round": 3,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 474.75,
+          "peak_bytes": 57147392,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "plant_text",
+          "round": 1,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 34.69,
+          "peak_bytes": 55050240,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "plant_text",
+          "round": 2,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 35.66,
+          "peak_bytes": 55050240,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "plant_text",
+          "round": 3,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 35.77,
+          "peak_bytes": 55050240,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "quote_relation",
+          "round": 1,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 456.17,
+          "peak_bytes": 57147392,
+          "sql": 183,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "quote_relation",
+          "round": 2,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 486.62,
+          "peak_bytes": 57147392,
+          "sql": 183,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "quote_relation",
+          "round": 3,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 492.14,
+          "peak_bytes": 57147392,
+          "sql": 183,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "source_text",
+          "round": 1,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 458.7,
+          "peak_bytes": 57147392,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "source_text",
+          "round": 2,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 460.14,
+          "peak_bytes": 57147392,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "source_text",
+          "round": 3,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 455.12,
+          "peak_bytes": 57147392,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "no_match",
+          "round": 1,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 348.7,
+          "peak_bytes": 57147392,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "no_match",
+          "round": 2,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 351.05,
+          "peak_bytes": 57147392,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "no_match",
+          "round": 3,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 363.4,
+          "peak_bytes": 57147392,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        }
+      ],
+      "drift": [
+        "2026-12-04T09:20:50.0380021Z PASS initial fingerprint valid",
+        "2026-12-04T09:20:50.1949310Z PASS unchanged scope accepted",
+        "2026-12-04T09:20:50.1952799Z PASS invalid fingerprint rejected",
+        "2026-12-04T09:20:50.1953141Z PASS invalid request clears stale fingerprint",
+        "2026-12-04T09:20:50.6764273Z PASS changed certainty rejected",
+        "2026-12-04T09:20:50.8321716Z PASS restored fixture accepted",
+        "2026-12-04T09:20:51.3432062Z PASS mutation after hydration fails closed",
+        "2026-12-04T09:20:51.8354781Z PASS changed nonreturned metadata scope rejected",
+        "2026-12-04T09:20:51.8369019Z DRIFT RESULT 8 checks, 0 total failures"
+      ]
+    },
+    {
+      "id": 47305751942,
+      "job": 144948185859,
+      "conclusion": "success",
+      "pairs_equal": true,
+      "rows": [
+        {
+          "variant": "baseline",
+          "case": "browse_all",
+          "round": 1,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 324.61,
+          "peak_bytes": 61341696,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "browse_all",
+          "round": 2,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 317.55,
+          "peak_bytes": 61341696,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "browse_all",
+          "round": 3,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 324.13,
+          "peak_bytes": 61341696,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "plant_text",
+          "round": 1,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 23.29,
+          "peak_bytes": 59244544,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "plant_text",
+          "round": 2,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 23.57,
+          "peak_bytes": 59244544,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "plant_text",
+          "round": 3,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 22.67,
+          "peak_bytes": 59244544,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "quote_relation",
+          "round": 1,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 436.56,
+          "peak_bytes": 61341696,
+          "sql": 242,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "quote_relation",
+          "round": 2,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 428.58,
+          "peak_bytes": 61341696,
+          "sql": 242,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "quote_relation",
+          "round": 3,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 443.73,
+          "peak_bytes": 61341696,
+          "sql": 242,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "source_text",
+          "round": 1,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 316.96,
+          "peak_bytes": 61341696,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "source_text",
+          "round": 2,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 315.48,
+          "peak_bytes": 61341696,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "source_text",
+          "round": 3,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 315.23,
+          "peak_bytes": 61341696,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "no_match",
+          "round": 1,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 235.7,
+          "peak_bytes": 61341696,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "no_match",
+          "round": 2,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 235.45,
+          "peak_bytes": 61341696,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "baseline",
+          "case": "no_match",
+          "round": 3,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 242.16,
+          "peak_bytes": 61341696,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "browse_all",
+          "round": 1,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 326.38,
+          "peak_bytes": 57147392,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "browse_all",
+          "round": 2,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 328.13,
+          "peak_bytes": 57147392,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "browse_all",
+          "round": 3,
+          "html_sha256": "b36c79d2013300958b028e3f33995da7e983314b68b2758524ab64a249ff2f6d",
+          "ms": 328.43,
+          "peak_bytes": 57147392,
+          "sql": 118,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "plant_text",
+          "round": 1,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 23.93,
+          "peak_bytes": 55050240,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "plant_text",
+          "round": 2,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 23.58,
+          "peak_bytes": 55050240,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "plant_text",
+          "round": 3,
+          "html_sha256": "0070a42fa2475990b9d577d04b0a37526c7c0bbb6d3ede82e8fdfa2a7fc46026",
+          "ms": 26,
+          "peak_bytes": 55050240,
+          "sql": 16,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "quote_relation",
+          "round": 1,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 318.22,
+          "peak_bytes": 57147392,
+          "sql": 183,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "quote_relation",
+          "round": 2,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 321.28,
+          "peak_bytes": 57147392,
+          "sql": 183,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "quote_relation",
+          "round": 3,
+          "html_sha256": "f000ddbe96e845fceeddce6c22ca4914f8a0cc58b35cbc5c155b3b5e85ed5918",
+          "ms": 316.48,
+          "peak_bytes": 57147392,
+          "sql": 183,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "source_text",
+          "round": 1,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 312.94,
+          "peak_bytes": 57147392,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "source_text",
+          "round": 2,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 307.75,
+          "peak_bytes": 57147392,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "source_text",
+          "round": 3,
+          "html_sha256": "b16342b56a4ba4ed772e67ea9d101af6370e05adf86cc8fd9f03614dc86937fd",
+          "ms": 311.51,
+          "peak_bytes": 57147392,
+          "sql": 88,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "no_match",
+          "round": 1,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 240.25,
+          "peak_bytes": 57147392,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "no_match",
+          "round": 2,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 240.15,
+          "peak_bytes": 57147392,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        },
+        {
+          "variant": "candidate",
+          "case": "no_match",
+          "round": 3,
+          "html_sha256": "a05a40f99f4057e9480adce695be554a59040c468a9e8f9ddc654e2cd73644bf",
+          "ms": 236.87,
+          "peak_bytes": 57147392,
+          "sql": 115,
+          "nonselect": 0,
+          "pass": true
+        }
+      ],
+      "summary": [
+        {
+          "case": "browse_all",
+          "baseline_sql": [
+            118,
+            118,
+            118
+          ],
+          "candidate_sql": [
+            118,
+            118,
+            118
+          ],
+          "baseline_ms": 324.13,
+          "candidate_ms": 328.13,
+          "baseline_peak": 61341696,
+          "candidate_peak": 57147392,
+          "html_equal": true
+        },
+        {
+          "case": "no_match",
+          "baseline_sql": [
+            115,
+            115,
+            115
+          ],
+          "candidate_sql": [
+            115,
+            115,
+            115
+          ],
+          "baseline_ms": 235.7,
+          "candidate_ms": 240.15,
+          "baseline_peak": 61341696,
+          "candidate_peak": 57147392,
+          "html_equal": true
+        },
+        {
+          "case": "plant_text",
+          "baseline_sql": [
+            16,
+            16,
+            16
+          ],
+          "candidate_sql": [
+            16,
+            16,
+            16
+          ],
+          "baseline_ms": 23.29,
+          "candidate_ms": 23.93,
+          "baseline_peak": 59244544,
+          "candidate_peak": 55050240,
+          "html_equal": true
+        },
+        {
+          "case": "quote_relation",
+          "baseline_sql": [
+            242,
+            242,
+            242
+          ],
+          "candidate_sql": [
+            183,
+            183,
+            183
+          ],
+          "baseline_ms": 436.56,
+          "candidate_ms": 318.22,
+          "baseline_peak": 61341696,
+          "candidate_peak": 57147392,
+          "html_equal": true
+        },
+        {
+          "case": "source_text",
+          "baseline_sql": [
+            88,
+            88,
+            88
+          ],
+          "candidate_sql": [
+            88,
+            88,
+            88
+          ],
+          "baseline_ms": 315.48,
+          "candidate_ms": 311.51,
+          "baseline_peak": 61341696,
+          "candidate_peak": 57147392,
+          "html_equal": true
+        }
+      ],
+      "drift": [
+        "2026-12-04T09:22:06.1279989Z PASS initial fingerprint valid",
+        "2026-12-04T09:22:06.2278202Z PASS unchanged scope accepted",
+        "2026-12-04T09:22:06.2278580Z PASS invalid fingerprint rejected",
+        "2026-12-04T09:22:06.2279083Z PASS invalid request clears stale fingerprint",
+        "2026-12-04T09:22:06.5506295Z PASS changed certainty rejected",
+        "2026-12-04T09:22:06.6568465Z PASS restored fixture accepted",
+        "2026-12-04T09:22:06.9798052Z PASS mutation after hydration fails closed",
+        "2026-12-04T09:22:07.2899268Z PASS changed nonreturned metadata scope rejected",
+        "2026-12-04T09:22:07.2904017Z DRIFT RESULT 8 checks, 0 total failures"
+      ]
+    },
+    {
+      "id": 47305595827,
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 144947658440,
+          "php": "8.0.30",
+          "checks": 191
+        },
+        {
+          "id": 144947657943,
+          "wp": "7.1.5",
+          "php": "8.3.37",
+          "checks": 24
+        }
+      ]
+    },
+    {
+      "id": 47305605122,
+      "job": 144947688858,
+      "conclusion": "success",
+      "checks": 137,
+      "shell_nonselect": 2,
+      "note": "Known core cache inserts; not scientific writes"
+    },
+    {
+      "id": 47305614494,
+      "job": 144947721396,
+      "conclusion": "success",
+      "assertions": 170
+    }
+  ],
+  "limits": [
+    "Synthetic 3758 CPT (3756 published), 750 identifications, 6825 meta rows, 2240-byte synthetic bodies; no live performance, concurrency, CDN/cache/authenticated browser.",
+    "A then B sequential on same database, not randomized; memory difference may reflect order and fixture seeding; not an isolated attributable saving.",
+    "HTML equality only for 15 pairs; not global equivalence proof; scientific acceptance frozen corpus. No production deploy or package authorized."
+  ]
+}
