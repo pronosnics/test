@@ -1,0 +1,71 @@
+name: PDB B02-L05e real WordPress regression
+on:
+  push:
+    branches: [pdb-b02-l05e-editorial-polish]
+    paths:
+      - '.github/workflows/pdb-b02-l05e-integration.yml'
+      - 'progetto-hub/modulo-pdb-search-candidate/**'
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Disposable WordPress and MariaDB on internal network
+        run: |
+          set -eu
+          cd progetto-hub/modulo-pdb-search-candidate
+          test "$(git hash-object search-engine.php)" = 9c63f50f29b43fbde247fd36bf037b4ca7b95091
+          test "$(git hash-object wordpress-provider.php)" = 581db98dbfe1eef6987899d0286b01a4f9cd1cf0
+          test "$(git hash-object tests/faceted-wordpress.php)" = 710cc7d298f0beb3b686c786bc10a6f7567f6306
+          test "$(git hash-object relational-filters.php)" = 4b6bead61023ac83961281e335a624f401f68492
+          test "$(git hash-object relational-provider.php)" = 8f9877da3df0623f843bb7662f3eac20a2ee3059
+          test "$(git hash-object faceted-search.php)" = ed91a18e9378b33c73e8e8d5ce942a8458fc6892
+          test "$(git hash-object faceted-provider.php)" = 5076745209571c2c88554efe716e3da2c4b55826
+          test "$(git hash-object interface.php)" = aba2a2ab40d7b7b3746d1348fa8870fc95f6b465
+          test "$(git hash-object presentation.php)" = d9d80ef0d86b00d4dd22b8181f3eb84799b2bbcc
+          test "$(git hash-object tests/interface-wordpress.php)" = 000682fa89520d0e60a18bfb5354eb20fc130194
+          test "$(git hash-object pdb-atlas-preview.php)" = 7e0d2feaa13af488e83994105b5ff4495d0c92e3
+          test "$(git hash-object preview-template.php)" = f995d24dff5f9e0eeb1a2863a493e68a065d0692
+          test "$(git hash-object tests/preview-wordpress.php)" = 61ea1a0f78292f5409b224fede06ae39b92aa5dd
+          printf '%s\n' '47b898e6f3b46ac4805198c0eeacf4096ec47eff92606b0414b1a0169ab4850b  tests/theme-context/header.php' '2a4cdf589759a53650371147f4a4915a13dedc8e91674444627d752d0594e23e  tests/theme-context/footer.php' 'd5f681e4aad08772cda57e268f3afd512755dda0672ddd6d109a7fcbcaed99c4  tests/theme-context/style.css' | sha256sum -c -
+          mkdir -p /tmp/pdb-package/pdb-atlas-preview "$GITHUB_WORKSPACE/dist"
+          for file in pdb-atlas-preview.php preview-template.php interface.php presentation.php interface.css interface.js search-engine.php wordpress-provider.php relational-filters.php relational-provider.php faceted-search.php faceted-provider.php; do
+            cp "$file" /tmp/pdb-package/pdb-atlas-preview/
+          done
+          (cd /tmp/pdb-package && zip -q -r "$GITHUB_WORKSPACE/dist/candidate-test.zip" pdb-atlas-preview)
+          unzip -t "$GITHUB_WORKSPACE/dist/candidate-test.zip"
+          (cd "$GITHUB_WORKSPACE/dist" && sha256sum candidate-test.zip > SHA256SUMS.txt && cat SHA256SUMS.txt)
+          docker network create --internal pdb-b02-ci
+          trap 'docker rm -f -v pdb-b02-wp pdb-b02-db >/dev/null 2>&1 || true; docker network rm pdb-b02-ci >/dev/null 2>&1 || true' EXIT
+          secret="$(openssl rand -hex 24)"
+          docker run -d --name pdb-b02-db --network pdb-b02-ci -e MARIADB_DATABASE=pdbb02 -e MARIADB_USER=pdbb02 -e MARIADB_PASSWORD="$secret" -e MARIADB_ROOT_PASSWORD="$secret" mariadb:10.11
+          docker run -d --name pdb-b02-wp --network pdb-b02-ci -e WORDPRESS_DB_HOST=pdb-b02-db -e WORDPRESS_DB_USER=pdbb02 -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbb02 -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL', true); define('DISABLE_WP_CRON', true); define('WP_AUTO_UPDATE_CORE', false);" -e PDB_B02_CI=1 -v "$PWD:/candidate:ro" wordpress:php8.3-apache
+          for i in $(seq 1 60); do
+            if docker exec pdb-b02-db mariadb-admin ping --silent >/dev/null 2>&1 && docker exec pdb-b02-wp test -f /var/www/html/wp-config.php; then break; fi
+            sleep 2
+          done
+          docker exec pdb-b02-wp test -f /var/www/html/wp-config.php
+          docker exec pdb-b02-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdbb02.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; wp_install("PDB B02 isolated","pdb-ci-admin","admin@example.invalid",false,"",bin2hex(random_bytes(24)));'
+          docker exec pdb-b02-wp php -l /candidate/presentation.php
+          docker exec pdb-b02-wp php -l /candidate/interface.php
+          docker exec pdb-b02-wp php /candidate/tests/editorial-l05e.php
+          docker exec pdb-b02-wp php /candidate/tests/interface.php
+          docker exec pdb-b02-wp php /candidate/tests/preview.php
+          docker exec pdb-b02-wp php /candidate/tests/interface-wordpress.php
+          # Actual package files extracted from the tested ZIP; fixture only.
+          mkdir -p /tmp/pdb-extracted
+          unzip -q "$GITHUB_WORKSPACE/dist/candidate-test.zip" -d /tmp/pdb-extracted
+          docker cp /tmp/pdb-extracted/pdb-atlas-preview pdb-b02-wp:/var/www/html/wp-content/plugins/
+          theme=/tmp/pdb-fixture-theme/pdb-erbario-biblico-1-1-2
+          mkdir -p "$theme/assets"
+          cp tests/theme-context/{header.php,footer.php,style.css} "$theme/"
+          cp tests/theme-context/functions-fixture.php "$theme/functions.php"
+          cp tests/theme-context/*.css "$theme/assets/"
+          printf '%s\n' '<?php get_header(); the_content(); get_footer();' > "$theme/index.php"
+          docker cp "$theme" pdb-b02-wp:/var/www/html/wp-content/themes/
+          docker exec pdb-b02-wp php /candidate/tests/preview-wordpress.php
