@@ -16,6 +16,10 @@ if($op==='install'){
  $a=activate_plugin($slug);gate('activation',!is_wp_error($a)&&is_plugin_active($slug));
  exit;
 }
+if($op==='deactivate'){
+ wp_set_current_user(get_user_by('login','pdb-ci-admin')->ID);deactivate_plugins($slug);
+ gate('deactivation succeeds',!is_plugin_active($slug));exit;
+}
 gate('Yoast exact version',defined('WPSEO_VERSION')&&WPSEO_VERSION==='28.9');
 gate('core fixture 0.2.15',PDBA_VERSION==='0.2.15');
 gate('adapter compatible',PDB_Bibliographic_SEO_Adapter::compatible());
@@ -68,16 +72,10 @@ query_id($id);
 remove_filter('wpseo_title','pdba_seo_title_fallback',35);
 gate('wrong hook order fails closed',PDB_Bibliographic_SEO_Adapter::title('Kew | Bibliografia biblica')==='Kew | Bibliografia biblica');
 add_filter('wpseo_title','pdba_seo_title_fallback',35);
-// Actual Yoast presenter with complete registered WP query and indexables.
+// Public Surfaces API of real Yoast. Full HTTP comparison is a separate gate.
 $presentation=YoastSEO()->meta->for_post($id);
 gate('actual Yoast presentation available',is_object($presentation));
-$presenter=new \Yoast\WP\SEO\Presenters\Title_Presenter();
-$presenter->presentation=$presentation;
-$presenter->replace_vars=YoastSEO()->classes->get(\Yoast\WP\SEO\Helpers\Replace_Vars_Helper::class);
-$presenter->helpers=YoastSEO()->helpers;
-$rendered=$presenter->present();
-gate('actual Yoast title presenter includes full bibliographic title',strpos(html_entity_decode(strip_tags($rendered),ENT_QUOTES|ENT_HTML5,'UTF-8'),$long)!==false);
-wp_set_current_user(get_user_by('login','pdb-ci-admin')->ID);
-deactivate_plugins($slug);
-gate('deactivation succeeds',!is_plugin_active($slug));
+$rendered=$presentation->title;
+gate('actual Yoast surface has bibliographic title',html_entity_decode(strip_tags($rendered),ENT_QUOTES|ENT_HTML5,'UTF-8')===$long);
+file_put_contents('/tmp/pdbseo-fixture-id',(string)$id);
 echo "RESULT $n integration checks, 0 failed\n";
