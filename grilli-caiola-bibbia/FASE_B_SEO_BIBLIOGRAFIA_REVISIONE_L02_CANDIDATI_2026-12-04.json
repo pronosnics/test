@@ -17,7 +17,11 @@
       "source": "https://powo.science.kew.org/taxon/778226-1",
       "qualification": "POWO nome accettato, elenco nativo e 55 sinonimi; assenza dall'elenco non prova assenza storica",
       "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": false
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 57,
+        "description": 143
+      }
     },
     {
       "id": 3429,
@@ -33,7 +37,10 @@
       "source": "https://doi.org/10.2903/j.efsa.2018.5090",
       "qualification": "Parere EFSA su alimenti, non inferenza su tutti i medicinali a base di senna",
       "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": false
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 65
+      }
     },
     {
       "id": 4334,
@@ -50,7 +57,11 @@
       "source": "https://translation.bible/wp-content/uploads/2024/06/lawrence-2004-beros-a-study-in-translational-inconsistency.pdf",
       "qualification": "PDF p.102 e 107 verificati visivamente; ipotesi lessicale, non identificazione certa. Dati bibliografici completi mancanti nella scheda: proposta distinta",
       "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": false
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 58,
+        "description": 143
+      }
     },
     {
       "id": 6203,
@@ -66,7 +77,10 @@
       "source": "https://pubmed.ncbi.nlm.nih.gov/36890232/",
       "qualification": "Metadati e testo indicizzato Nature/PubMed, non collazione integrale",
       "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": false
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 51
+      }
     },
     {
       "id": 6244,
@@ -82,7 +96,10 @@
       "source": "https://pubmed.ncbi.nlm.nih.gov/38036791/",
       "qualification": "Record Nature/PubMed confermato; accesso diretto Nature non riuscito al successivo tentativo; quantità e risultati non ricollazionati",
       "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": true
+      "requires_manual_title_override_approval": true,
+      "lengths": {
+        "title": 58
+      }
     },
     {
       "id": 6246,
@@ -98,7 +115,10 @@
       "source": "https://doi.org/10.15184/aqy.2023.42",
       "qualification": "Abstract editore conferma riso e miglio in Iran; testo integrale non ricollazionato",
       "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": true
+      "requires_manual_title_override_approval": true,
+      "lengths": {
+        "title": 60
+      }
     },
     {
       "id": 7488,
@@ -114,7 +134,10 @@
       "source": "https://link.springer.com/article/10.1186/s13063-020-04401-3",
       "qualification": "Metodi Springer: 48 randomizzati; 42 analizzati secondo abstract e scheda; studio breve, non prova di cura",
       "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": false
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 69
+      }
     },
     {
       "id": 8995,
@@ -125,12 +148,15 @@
       },
       "expected_sha256": "10cf77c6586ab7d0f5b993ba9bd578802466ea7406a4b61bee42fa8ac80ce0de",
       "proposal": {
-        "title": "Kabasser 2021 — Pru du 6, possibile marcatore di allergia alla mandorla"
+        "title": "Kabasser 2021 — Pru du 6: possibile marcatore di allergia alle mandorle"
       },
       "source": "https://pubmed.ncbi.nlm.nih.gov/33020913/",
-      "qualification": "Abstract PubMed e record editore: marcatore potenziale, non test universale; cognome primo autore abbreviato per soglia",
-      "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": false
+      "qualification": "Abstract PubMed e record editore: marcatore potenziale, non test universale; cognome primo autore abbreviato per soglia; titolo proposto mantiene il carattere potenziale del marcatore.",
+      "status": "candidate_length_reserve",
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 71
+      }
     },
     {
       "id": 9113,
@@ -146,7 +172,10 @@
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062121/",
       "qualification": "PMC metodi e risultati rota rod; identità botanica del materiale resta riservata; nessuna efficacia umana",
       "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": false
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "title": 69
+      }
     },
     {
       "id": 4079,
@@ -162,7 +191,10 @@
       "source": "https://powo.science.kew.org/taxon/396213-1",
       "qualification": "POWO nome accettato e areale; non collazione delle flore accessorie; campi bibliografici assenti, non modificati",
       "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": false
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "description": 137
+      }
     },
     {
       "id": 9927,
@@ -178,7 +210,10 @@
       "source": "https://powo.science.kew.org/taxon/456249-1",
       "qualification": "POWO nome accettato, Palestina in lista e sinonimo eterotipico",
       "status": "candidate_not_approved",
-      "requires_manual_title_override_approval": false
+      "requires_manual_title_override_approval": false,
+      "lengths": {
+        "description": 146
+      }
     }
   ],
   "reserves": [
