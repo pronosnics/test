@@ -28,7 +28,7 @@ jobs:
           test "$(git hash-object faceted-provider.php)" = 5076745209571c2c88554efe716e3da2c4b55826
           test "$(git hash-object interface.php)" = aba2a2ab40d7b7b3746d1348fa8870fc95f6b465
           test "$(git hash-object presentation.php)" = d9d80ef0d86b00d4dd22b8181f3eb84799b2bbcc
-          test "$(git hash-object tests/interface-wordpress.php)" = 000682fa89520d0e60a18bfb5354eb20fc130194
+          test "$(git hash-object tests/interface-wordpress.php)" = 7987176efb5567b1027fb96ba464cdfc649d39c3
           test "$(git hash-object pdb-atlas-preview.php)" = 7e0d2feaa13af488e83994105b5ff4495d0c92e3
           test "$(git hash-object preview-template.php)" = f995d24dff5f9e0eeb1a2863a493e68a065d0692
           test "$(git hash-object tests/preview-wordpress.php)" = 61ea1a0f78292f5409b224fede06ae39b92aa5dd
