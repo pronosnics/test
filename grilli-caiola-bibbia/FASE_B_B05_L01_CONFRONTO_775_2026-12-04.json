@@ -1,0 +1,52 @@
+{
+  "lot": "B05-L01",
+  "source_id": 775,
+  "baseline_blob": "aca9687ce3e2a9338dcc6898d894037d3841bb57",
+  "pages": [
+    {
+      "after": 0,
+      "count": 100,
+      "next": 4659,
+      "total": 466
+    },
+    {
+      "after": 4659,
+      "count": 100,
+      "next": 5336,
+      "total": 466
+    },
+    {
+      "after": 5336,
+      "count": 100,
+      "next": 6140,
+      "total": 466
+    },
+    {
+      "after": 6140,
+      "count": 100,
+      "next": 7338,
+      "total": 466
+    },
+    {
+      "after": 7338,
+      "count": 66,
+      "next": null,
+      "total": 466
+    }
+  ],
+  "count": 466,
+  "unique": 466,
+  "byType": {
+    "pdb_plant": 184,
+    "pdb_quote": 132,
+    "pdb_term": 83,
+    "pdb_medicine": 67
+  },
+  "distinct_targets": 451,
+  "delta": [],
+  "missing": [],
+  "missing_locator": 0,
+  "missing_claim": 0,
+  "exact": true,
+  "limits": "Logical row comparison to A8 G03, not primary-source recollation or transactional snapshot."
+}
