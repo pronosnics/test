@@ -1,0 +1,40 @@
+--- a/includes/frontend-layout.php
++++ b/includes/frontend-layout.php
+@@ -257,7 +257,7 @@
+     $out='<div class="pdba-v2-plant-grid">';
+     foreach($plants as $group) {
+         $p=$group[0]['plant_id']; $scientific=pdba_post_meta($p,'pdb_scientific_name');
+-        $out.='<article class="pdba-v2-plant-card">'.pdba_card_image($p).'<div class="pdba-v2-plant-card-body"><h3>'.pdba_v3_link($p,pdba_v2_title_parts($p)[0]).'</h3>';
++        $out.='<article class="pdba-v2-plant-card pdba-b06-plant-card">'.pdba_card_image($p).'<div class="pdba-v2-plant-card-body"><h3>'.pdba_v3_link($p,pdba_v2_title_parts($p)[0]).'</h3>';
+         if($scientific) $out.='<p class="pdba-v2-italic">'.esc_html($scientific).'</p>';
+         $out.=pdba_b06_group_rows($group,array($field)).'</div></article>';
+     }
+--- a/assets/atlante.css
++++ b/assets/atlante.css
+@@ -363,3 +363,7 @@
+ .pdba-b06-terms{margin:0 0 1rem;min-width:0;overflow-wrap:anywhere}
+ .pdba-b06-terms a,.pdba-b06-relations a{overflow-wrap:anywhere}
+ .pdba-v2-plant-card-body{min-width:0}
++
++/* B06: relation detail takes the full card width, with or without a plate. */
++.pdba-v2-plant-card.pdba-b06-plant-card{display:block;min-height:0}
++.pdba-b06-plant-card .pdba-card-media{max-width:132px;margin:0 0 12px}
+--- a/pdb-atlante.php
++++ b/pdb-atlante.php
+@@ -2,14 +2,14 @@
+ /**
+  * Plugin Name: Piante della Bibbia — Atlante integrato
+  * Description: Modelli e relazioni per Bibbia, botanica, medicina storica e fonti; estensione non distruttiva di Studio Manager.
+- * Version: 0.2.15
++ * Version: 0.2.16
+  * Requires at least: 6.2
+  * Requires PHP: 7.4
+  * Author: Piante della Bibbia
+  * Text Domain: pdb-atlante
+  */
+ if (!defined('ABSPATH')) { exit; }
+-define('PDBA_VERSION','0.2.15');
++define('PDBA_VERSION','0.2.16');
+ define('PDBA_DIR',plugin_dir_path(__FILE__));
+ define('PDBA_URL',plugin_dir_url(__FILE__));
+ require_once PDBA_DIR.'includes/core.php';
