@@ -59,7 +59,8 @@ jobs:
               check(label+' HTTP 200',status==200)
               check(label+' candidate present','pdb-b02-cards' in html and 'Anteprima riservata agli amministratori' not in text and 'pdb_atlas_nonce' not in html)
               check(label+' single H1/main',s.tags['h1']==1 and s.tags['main']==1)
-              check(label+' canonical',s.canonical==[root])
+              # Yoast intentionally omits canonical for noindex pages.
+              check(label+' canonical policy',s.canonical==[root] if landing else s.canonical==[])
               check(label+' no visible renderer failure','Risultati cambiati. Riprova.' not in text and 'Ricerca non disponibile o filtri incompatibili' not in text and 'Risposta non disponibile.' not in text)
               check(label+' SEO',('noindex' not in ' '.join(s.robots).lower() and 'noindex' not in h.get('X-Robots-Tag','').lower()) if landing else ('noindex' in ' '.join(s.robots).lower() and 'noindex' in h.get('X-Robots-Tag','').lower() and 'no-store' in h.get('Cache-Control','').lower()))
               if expected is not None: check(label+' result count',re.search(r'\b'+str(expected)+r'\s+risultat[oi]\b',text) is not None)
