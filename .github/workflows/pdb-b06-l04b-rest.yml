@@ -1,0 +1,54 @@
+name: B06-L04b real WordPress REST privacy fixture
+on:
+  push:
+    branches: [pdb-b06-l02-relational-candidate]
+    paths:
+      - 'progetto-hub/b06-l02-candidate/l04b/**'
+      - '.github/workflows/pdb-b06-l04b-rest.yml'
+permissions:
+  contents: read
+jobs:
+  rest-fixture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Fetch and verify exact WordPress and Yoast archives
+        run: |
+          set -eu
+          curl --fail --location --max-time 120 --silent --show-error https://downloads.wordpress.org/plugin/wordpress-seo.28.9.zip -o /tmp/yoast.zip
+          unzip -q /tmp/yoast.zip -d /tmp/yoast
+          curl --fail --location --max-time 120 --silent --show-error https://wordpress.org/wordpress-7.1.4.tar.gz -o /tmp/wordpress-7.1.4.tar.gz
+          sha256sum /tmp/wordpress-7.1.4.tar.gz /tmp/yoast.zip
+          mkdir -p /tmp/pdbseo-wp-version
+          tar -xzf /tmp/wordpress-7.1.4.tar.gz -C /tmp/pdbseo-wp-version
+          test -f /tmp/pdbseo-wp-version/wordpress/wp-includes/version.php
+          printf '%s\n' '881e53a4681ff2cd911651b11cccdede5ae477ddf0765af5d6a1a8b219a1d835  /tmp/wordpress-7.1.4.tar.gz' '1f1af9d3dff70288b37e6edc04e27cff4979b258f62960c0b91c092614bf2301  /tmp/yoast.zip' | sha256sum -c -
+      - name: Test real REST API with synthetic CPT metadata
+        run: |
+          set -eu
+          cd progetto-hub/b06-l02-candidate/l04b
+          docker network create --internal pdb-rest-ci
+          cleanup() { rc=$?; if [ "$rc" -ne 0 ]; then docker logs --tail 60 pdbrest-wp || true; docker logs --tail 30 pdbrest-db || true; fi; docker rm -f -v pdbrest-wp pdbrest-db >/dev/null 2>&1 || true; docker network rm pdb-rest-ci >/dev/null 2>&1 || true; }
+          trap cleanup EXIT
+          secret="$(openssl rand -hex 24)"
+          docker run -d --name pdbrest-db --network pdb-rest-ci -e MYSQL_DATABASE=pdb_rest_lab -e MYSQL_USER=pdb_rest_lab -e MYSQL_PASSWORD="$secret" -e MYSQL_ROOT_PASSWORD="$secret" mysql:8.0.45
+          docker run -d --name pdbrest-wp --network pdb-rest-ci -e WORDPRESS_DB_HOST=pdbrest-db -e WORDPRESS_DB_USER=pdb_rest_lab -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdb_rest_lab -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL',true); define('DISABLE_WP_CRON',true); define('WP_AUTO_UPDATE_CORE',false);" -e PDB_REST_LAB=1 -v "$PWD:/candidate:ro" wordpress:php8.0-apache
+          for i in $(seq 1 60); do
+            if docker exec pdbrest-db sh -c 'mysql -uroot -p"$MYSQL_ROOT_PASSWORD" -Nse "SELECT 1"' >/dev/null 2>&1 && docker exec pdbrest-wp test -f /var/www/html/wp-config.php; then break; fi
+            sleep 2
+          done
+          dbversion="$(docker exec pdbrest-db sh -c 'exec mysql -uroot -p"$MYSQL_ROOT_PASSWORD" -Nse "SELECT VERSION()"' 2>/dev/null)"
+          echo "ENV MySQL=$dbversion"
+          case "$dbversion" in 8.0.45|8.0.45-*) ;; *) exit 3;; esac
+          docker exec pdbrest-wp test -f /var/www/html/wp-config.php
+          docker exec pdbrest-wp sh -c 'find /var/www/html -mindepth 1 -maxdepth 1 ! -name wp-config.php -exec rm -rf -- {} +'
+          docker cp /tmp/pdbseo-wp-version/wordpress/. pdbrest-wp:/var/www/html/
+          docker exec pdbrest-wp chown -R www-data:www-data /var/www/html
+          docker exec pdbrest-wp php -r 'require "/var/www/html/wp-includes/version.php"; echo "ENV WP=".$wp_version." PHP=".PHP_VERSION.PHP_EOL; if($wp_version!=="7.1.4"||PHP_VERSION!=="8.0.30")exit(1);'
+          docker exec pdbrest-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdb-rest.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; if(DB_NAME!=="pdb_rest_lab")exit(90); wp_install("PDB REST fixture","lab-admin","lab@example.invalid",false,"",bin2hex(random_bytes(24))); update_option("home","http://pdb-rest.test"); update_option("siteurl","http://pdb-rest.test");'
+          docker cp /tmp/yoast/wordpress-seo pdbrest-wp:/var/www/html/wp-content/plugins/wordpress-seo
+          docker exec pdbrest-wp php -r 'require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/plugin.php"; $r=activate_plugin("wordpress-seo/wp-seo.php"); if(is_wp_error($r)){echo $r->get_error_message();exit(1);}'
+          docker exec pdbrest-wp php /candidate/wordpress-rest-test.php
