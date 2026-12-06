@@ -194,3 +194,7 @@ Run 47190109674, job 144552945206: success; log verificato. ZIP 0.1.2 ricostruit
 
 ### 06/12/2026 — REV-01-L34g
 - [Verbale L34g](FASE_B_REV01_L34g_2026-12-06.md), commit a0300db2a6d0854acfeba55c730843a0c259a730. Screening 1497 fonti dopo #4868, tipologie eterogenee; 7 DOI applicati #4926 #4928 #4953 #4979 #5038 #5039 #5040, 14/14 riletture esatte, 14/14 relazioni conservate, 7/7 HTTP 200 e DOI pubblico. Backup recente metadati, non verifica fisica. Riserve #4929 anno e #4951 duplicazione. Avanzamento provvisorio 47/60, riconciliare storico. L34h: screening ampliato #3743–#4868, poi candidati da #5334. Riserve precedenti mantenute.
+
+
+### 06/12/2026 — REV-01-L34h
+- [Verbale L34h](FASE_B_REV01_L34h_2026-12-06.md), commit ea75d4fd6f6f57e721bd607150d50b00fcd71aa5. 8 DOI applicati #4580 #4847 #5793 #5795 #5797 #5815 #5817 #5819, 16/16 riletture esatte, 12/12 relazioni conservate, 8/8 HTTP 200 e DOI pubblico. Backup recente metadati, non verifica fisica. Riserve #4227 DOI non verificato, #4739 anno discordante, #4814 riferimento ripetuto. Avanzamento provvisorio 55/60, riconciliare storico. L34i: #4226, #4815, #5334/#5491 e candidati dopo #5819. Riserve precedenti mantenute.
