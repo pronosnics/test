@@ -45,3 +45,7 @@ Matrice scientifica intatta, tutti i capitoli 1–10/R04 e riserve G04 conservat
 
 ### 06/12/2026 — REV-01-L34x (applicazione)
 - [Verbale L34x](FASE_B_REV01_L34x_2026-12-06.md), commit 1d0abc9116ebad8876d46a929769027519da69c0. Sei fonti aggiornate (#3026 #3144 #3145 #3148 #3149 #3150), 24 campi, sei DOI univoci su 2637 fonti, relazioni identiche 12/12, doppia rilettura e impronte Yoast 6/6, HTTP 200 e DOI/canonical coerenti 6/6. Snapshot privati prima/dopo; backup da metadati, nessun ripristino. Grafia #3145 confermata nell'edizione originale (testo PDF; screenshot non disponibile). Interruzione limite chiamate recuperata con rilettura, nessuna duplicazione scritture. Totale atteso DOI 1027, non censimento globale. Integrazione conclusa; L34y dopo #3150, riserve pregresse mantenute.
+
+
+### 06/12/2026 — REV-01-L34y (verifica)
+- [Verbale L34y](FASE_B_REV01_L34y_2026-12-06.md), commit 6148d4a3f72a7c1550a8e9bfd3adf2238e2118f5. 70 record acquisiti dopo #3150 fino a #3360, 12 fonti selezionate fino a #3288; nove DOI riscontrati in PubMed, DOI storico #3288 in riserva, due fonti senza DOI individuato (#3172/#3206). Ricerca esatta su 2637 fonti, 12 URL univoci; nessun DOI candidato presente. #3209 errata 2025 sulle strutture stereochimiche, conclusioni dichiarate invariate; #3206 correggere Corey Levenson e rilevare conflitto di interessi; #3288 anno 1981. Autori residui da completare. Nessuna scrittura WP. Totale atteso DOI invariato 1027. Prossimo preflight backup/snapshot e applicazione autorizzata dei metadati confermati; poi dopo #3288. Riserve mantenute.
