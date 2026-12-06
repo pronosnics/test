@@ -466,3 +466,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34r
 - [Verbale L34r](FASE_B_REV01_L34r_2026-12-06.md), commit d632a09927160aad088a95310d80cb2b0cdf0ae8. Cinque record #314 #638 #1064 #1111 #2860 aggiornati, +5 DOI univoci (ricerca finale 2637 fonti), 19 campi, 11/11 relazioni identiche, doppia rilettura e impronte Yoast 5/5, HTTP 200 5/5. Snapshot prima/dopo verificati; totale atteso 980 DOI compilati, non nuovo censimento globale. Cistus #1175/#1206 invariati, riserve pregresse mantenute; L34s nuovi candidati P1/P2 o preflight Cistus conservativo.
+
+
+### 06/12/2026 — REV-01-L34s
+- [Verbale L34s](FASE_B_REV01_L34s_2026-12-06.md), commit 5b23740774bc7a8f9a8cea4e344908dfc97cdb56. Otto candidati esaminati, cinque #1141 #1204 #1205 #1310 #1311 aggiornati, +5 DOI univoci su 2637 fonti, 17 campi, 9/9 relazioni identiche, doppia rilettura e impronte Yoast 5/5, HTTP 200 5/5. Snapshot prima/dopo e riserve verificati. #1234/#1278 dossier multipli, #1312/#8314 duplicato con tre relazioni: invariati. Totale atteso 985 DOI compilati, non nuovo censimento globale. L34t successivi P1 dopo #1312. Riserve mantenute.
