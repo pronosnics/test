@@ -2058,3 +2058,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34j
 - [Verbale L34j](FASE_B_REV01_L34j_2026-12-06.md), commit b849af9af22163e51502a827cc3cfee4143a37ec. 17 fonti lette, #7205 DOI integrato con doppia rilettura esatta, 1/1 relazione, HTTP 200. #9653 DOI SICI alterato da sanitizzazione, rollback completo verificato due volte e URL originale conservato; non conteggiato. #8605 DOI riferito a contributi collettivi, riserva. Audit duplicati: 6 gruppi, 14 record, nessun merge. Backup recente metadati, non verifica fisica. Totale storico provvisorio 61, 22 integrazioni L34f–j. L34k: residui, analisi duplicati in sola lettura e riserva SICI. Riserve precedenti mantenute.
+
+
+### 06/12/2026 — REV-01-L34j supplemento di riconciliazione
+- [Supplemento L34j](FASE_B_REV01_L34j_SUPPLEMENTO_2026-12-06.md), commit f52ac6a5df260331ed87989b336b2d5d895e85cd. Conservato il verbale precedente. #4929 DOI inserito, 2/2 riletture e relazioni, HTTP 200, DOI pubblico, backup recente metadati. #7205 già registrato; #9653 stato discordante dal rollback documentato, riserva tecnica e riconciliazione obbligatorie. Sei gruppi di duplicati esatti, nessun merge. Totale storico provvisorio 62 (23 nei lotti L34f–j comprendendo #7205); non certificato cumulativamente. L34k: diagnosi SICI e residui, poi analisi duplicati in sola lettura. Riserve mantenute.
