@@ -226,3 +226,7 @@ Run 47190109674, job 144552945206: success; log verificato. ZIP 0.1.2 ricostruit
 
 ### 06/12/2026 — REV-01-L34n
 - [Verbale L34n](FASE_B_REV01_L34n_2026-12-06.md), commit 13f08cdb15981ab950bc9c9369fa096e390cb214. Correzione bibliografia QPS n.23 #2814/#2815; #3413 fonte primaria Scolymus normalizzata (7 autori, titolo, rivista, solventi), 3/3 scritture, 6/6 riletture, 27/27 relazioni preservate, HTTP 200 3/3. #2009 locator ancora n.24: non modificabile con ability disponibili, nessun duplicato creato. #3415 bozza invariata. DOI storico provvisorio 64 invariato. L34o verifica #2104/#3419, ripetizioni bibliografia lievito e riconciliazione storica. Riserve SICI e sorgente 0.2.16 mantenute.
+
+
+### 06/12/2026 — REV-01-L34n supplemento
+- [Supplemento L34n](FASE_B_REV01_L34n_SUPPLEMENTO_2026-12-06.md), commit 18e81a1b26a95b7b7431ef5a55270f4b1086286a. Conservato verbale precedente; guardia ha rilevato correzioni già applicate. Due ripetizioni bibliografiche rimosse #2814/#2815, 4/4 riletture, 25/25 relazioni, 3/3 HTTP 200 incluso #3413. #2009 riserva invariata. L34o: #2104/#3419, storico e inventario residuo. DOI storico 64 provvisorio; riserve SICI mantenute.
