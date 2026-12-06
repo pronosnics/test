@@ -25,3 +25,7 @@ Matrice scientifica intatta, tutti i capitoli 1–10/R04 e riserve G04 conservat
 
 ### 06/12/2026 — REV-01-L34v (verifica)
 - [Verbale L34v](FASE_B_REV01_L34v_2026-12-06.md), commit faa7024af2a853451e3914df214c3dfc28206f8a. 60 record acquisiti dopo #2823 fino a #3023, 20 candidati isolati; otto esaminati, sette DOI assenti e URL univoci su tutte le 2637 fonti, controllo titolo originale esatto. Riserva Hansen #2424/#2870/#4035 (15+2+0 relazioni) mantenuta senza modifiche. Nessuna scrittura WP. Autori residui, preflight backup/snapshot e applicazione autorizzata dei sette candidati; poi altri 12 candidati dopo #2899. Riserve pregresse mantenute.
+
+
+### 06/12/2026 — REV-01-L34v (applicazione)
+- [Verbale L34v](FASE_B_REV01_L34v_2026-12-06.md), commit 09570173a06860c3fdc339e672f2e121876a9942. 7 fonti aggiornate (#2861 #2862 #2873 #2874 #2875 #2898 #2899), 25 campi meta, 7 DOI univoci su 2637 fonti, relazioni identiche 11/11, doppia rilettura e impronte Yoast 7/7, HTTP 200 e DOI/canonical coerenti 7/7. Snapshot privati prima/dopo; backup da metadati, nessun ripristino. Autori residui #2861 #2874 #2898 #2899; Hansen #2424/#2870/#4035 (17 relazioni) invariato. Totale atteso DOI 1009, non censimento globale. Integrazione conclusa con riserve; prossimi 12 candidati dopo #2899, riserve pregresse mantenute.
