@@ -2066,3 +2066,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34k
 - [Audit duplicati/SICI](FASE_B_REV01_L34k_AUDIT_DUPLICATI_SICI_2026-12-06.md), commit 7d53593c705f8c414c400b74f7d96ecc5e66b136. Inventario 2637 fonti, 973 DOI compilati, 5 solo URL. Sei gruppi estesi: 16 schede, 199 relazioni lette, 5 schede senza relazioni; nessun merge. #2825 QPS 23/volume 24, #3415 DOI confermato, candidati. #9653 DOI vuoto e URL conservato HTTP 200; PHP isolato 4/4 test, troncatura riprodotta, sorgente attivo non acquisito. Nessuna scrittura WordPress. Totale storico provvisorio 62 invariato. L34l: riferimenti HTML/SEO, piano non distruttivo, candidati e acquisizione sorgente esatto prima della patch. Riserve mantenute.
+
+
+### 06/12/2026 — REV-01-L34l
+- [Verbale L34l](FASE_B_REV01_L34l_2026-12-06.md), commit ce1cc4d531de9fbe209ba80b594030188d034c73. 9/9 HTTP 200 e canonical autoreferenziali; due link HTML verso #4711 da #4727/#4728, 25 ricerche nei CPT, post/page e backlink non coperti. Nessun consolidamento applicato. DOI #2825 (pubblico HTTP 200) e #3415 (bozza preservata), 4/4 riletture esatte, 2/2 relazioni conservate. Backup recente metadati. Versione Atlante attiva 0.2.16; sorgente esatto non disponibile, nessuna patch SICI. Totale storico provvisorio 64, inclusa bozza. L34m normalizzazione bibliografica, audit inbound esteso e riconciliazione, riserve mantenute.
