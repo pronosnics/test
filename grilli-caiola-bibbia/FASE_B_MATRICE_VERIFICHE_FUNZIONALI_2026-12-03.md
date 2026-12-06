@@ -490,3 +490,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34w (verifica)
 - [Verbale L34w](FASE_B_REV01_L34w_2026-12-06.md), commit 65475c873a5691d09ac19836eceda2e310d74e28. 70 record acquisiti dopo #2899, 12 fonti esaminate fino a #3004, 12 DOI mancanti e URL univoci su 2637 fonti, controllo titoli originali esatti. #2983 DOI verificato presso editore; #3004 anno corretto 2014, distinta versione Spine. Autori #2958/#3003 da riconciliare prima di scrivere. Nessuna scrittura WP. Riserve mantenute; prossimo preflight e applicazione autorizzata, poi dopo #3004.
+
+
+### 06/12/2026 — REV-01-L34w (applicazione)
+- [Verbale L34w](FASE_B_REV01_L34w_2026-12-06.md), commit 1c040255d77a067ba8d842b2720714c76f8c93d7. 12 fonti aggiornate (#2900 #2901 #2931 #2932 #2933 #2934 #2958 #2959 #2982 #2983 #3003 #3004), 48 campi, 13 scritture, 12 DOI univoci su 2637 fonti, relazioni identiche 37/37, doppia rilettura e impronte Yoast 12/12, HTTP 200 e DOI/canonical coerenti 12/12. Snapshot privati prima/dopo; backup da metadati, nessun ripristino. Autori completati e verificati; anno bibliografico #3004 2014, titolo editoriale preesistente conservato. Totale atteso DOI 1021, non censimento globale. Integrazione conclusa; L34x dopo #3004, riserve pregresse mantenute.
