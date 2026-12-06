@@ -474,3 +474,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34t
 - [Verbale L34t](FASE_B_REV01_L34t_2026-12-06.md), commit 488e458223853ac5ba6ab61413be81c2c723a9c4. Otto candidati esaminati, sei #2228 #2661 #2703 #2704 #2730 #2742 aggiornati, +6 DOI univoci su 2637 fonti, 22 campi, 11/11 relazioni identiche, doppia rilettura e impronte Yoast 6/6, HTTP 200 6/6. Snapshot prima/dopo registrati e riletti. #1337 e gruppo Dafni-Böck (sette record, 168 righe di relazione), #1438 dossier due review, invariati. Totale atteso 991 DOI compilati, non nuovo censimento globale. L34u successivi P1 dopo #2742. Riserve mantenute.
+
+
+### 06/12/2026 — REV-01-L34u
+- [Verbale L34u](FASE_B_REV01_L34u_2026-12-06.md), commit 2a8611721d0848aad2eee547fbdc8f4c1a734b93. Applicazione autorizzata: 11 record #2753 #2754 #2755 #2773 #2801 #2802 #2803 #2820 #2821 #2822 #2823 aggiornati, +11 DOI univoci su 2637 fonti, 43 metadati e due titoli editoriali corretti, relazioni identiche 20/20, doppia rilettura e impronte Yoast 11/11, HTTP anonimo 200 e DOI/canonical coerenti 11/11. Snapshot privati prima/dopo, repository con punto finale. Backup recente secondo metadati, file fisici/ripristino non verificati. Totale atteso 1002 DOI compilati, non nuovo censimento globale. Riserve SICI, #2009, documentazione storica e gruppi di duplicati mantenute. L34u chiuso con riserve pregresse, L34v dopo #2823 previa riconciliazione inventario.
