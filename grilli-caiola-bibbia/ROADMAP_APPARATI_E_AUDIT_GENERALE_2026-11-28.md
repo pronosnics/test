@@ -2062,3 +2062,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34j supplemento di riconciliazione
 - [Supplemento L34j](FASE_B_REV01_L34j_SUPPLEMENTO_2026-12-06.md), commit f52ac6a5df260331ed87989b336b2d5d895e85cd. Conservato il verbale precedente. #4929 DOI inserito, 2/2 riletture e relazioni, HTTP 200, DOI pubblico, backup recente metadati. #7205 già registrato; #9653 stato discordante dal rollback documentato, riserva tecnica e riconciliazione obbligatorie. Sei gruppi di duplicati esatti, nessun merge. Totale storico provvisorio 62 (23 nei lotti L34f–j comprendendo #7205); non certificato cumulativamente. L34k: diagnosi SICI e residui, poi analisi duplicati in sola lettura. Riserve mantenute.
+
+
+### 06/12/2026 — REV-01-L34k
+- [Audit duplicati/SICI](FASE_B_REV01_L34k_AUDIT_DUPLICATI_SICI_2026-12-06.md), commit 7d53593c705f8c414c400b74f7d96ecc5e66b136. Inventario 2637 fonti, 973 DOI compilati, 5 solo URL. Sei gruppi estesi: 16 schede, 199 relazioni lette, 5 schede senza relazioni; nessun merge. #2825 QPS 23/volume 24, #3415 DOI confermato, candidati. #9653 DOI vuoto e URL conservato HTTP 200; PHP isolato 4/4 test, troncatura riprodotta, sorgente attivo non acquisito. Nessuna scrittura WordPress. Totale storico provvisorio 62 invariato. L34l: riferimenti HTML/SEO, piano non distruttivo, candidati e acquisizione sorgente esatto prima della patch. Riserve mantenute.
