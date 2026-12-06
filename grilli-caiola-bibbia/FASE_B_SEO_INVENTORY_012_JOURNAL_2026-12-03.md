@@ -278,3 +278,7 @@ Run 47190109674, job 144552945206: success; log verificato. ZIP 0.1.2 ricostruit
 
 ### 06/12/2026 — REV-01-L34x (verifica)
 - [Verbale L34x](FASE_B_REV01_L34x_2026-12-06.md), commit d2ae7e059834e5c7a174ed1fe312dc5317c5f63f. 60 record acquisiti dopo #3004 fino a #3169, sei fonti esaminate (#3026 #3144 #3145 #3148 #3149 #3150). Sei DOI assenti e URL univoci su tutte le 2637 fonti, controllo titoli originali esatti. #3148 attribuzione corretta a Journal of Herbal Medicine; #3144 metanalisi multispecie; #3145 grafia di un autore da riconciliare. Accessi diretti parzialmente limitati, riscontri indicizzati/editoriali e istituzionali. Nessuna scrittura WP. Riserve mantenute; prossimo preflight e applicazione autorizzata, poi L34y dopo #3150. Totale atteso DOI invariato 1021.
+
+
+### 06/12/2026 — REV-01-L34x (applicazione)
+- [Verbale L34x](FASE_B_REV01_L34x_2026-12-06.md), commit 1d0abc9116ebad8876d46a929769027519da69c0. Sei fonti aggiornate (#3026 #3144 #3145 #3148 #3149 #3150), 24 campi, sei DOI univoci su 2637 fonti, relazioni identiche 12/12, doppia rilettura e impronte Yoast 6/6, HTTP 200 e DOI/canonical coerenti 6/6. Snapshot privati prima/dopo; backup da metadati, nessun ripristino. Grafia #3145 confermata nell'edizione originale (testo PDF; screenshot non disponibile). Interruzione limite chiamate recuperata con rilettura, nessuna duplicazione scritture. Totale atteso DOI 1027, non censimento globale. Integrazione conclusa; L34y dopo #3150, riserve pregresse mantenute.
