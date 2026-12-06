@@ -2082,3 +2082,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34n supplemento
 - [Supplemento L34n](FASE_B_REV01_L34n_SUPPLEMENTO_2026-12-06.md), commit 18e81a1b26a95b7b7431ef5a55270f4b1086286a. Conservato verbale precedente; guardia ha rilevato correzioni già applicate. Due ripetizioni bibliografiche rimosse #2814/#2815, 4/4 riletture, 25/25 relazioni, 3/3 HTTP 200 incluso #3413. #2009 riserva invariata. L34o: #2104/#3419, storico e inventario residuo. DOI storico 64 provvisorio; riserve SICI mantenute.
+
+
+### 06/12/2026 — REV-01-L34o
+- [Verbale L34o](FASE_B_REV01_L34o_2026-12-06.md), commit aac2cb70318e7571300a227e078b488bbee28f34. Revisionati #2104/#3419/#3413 (usi alimentari specifici, solventi e parti, riserva tassonomica), 3/3 salvataggi, 6/6 riletture esatte, 16 relazioni distinte conservate, 3/3 HTTP 200. #3415 bozza invariata. Ricognizione alberi main dei due repo: verbali nominali L18–L34e non trovati, totale storico 64 provvisorio. L34p inventario residuo per tipo/stato, ricerca storico, riserve SICI/#2009 mantenute.
