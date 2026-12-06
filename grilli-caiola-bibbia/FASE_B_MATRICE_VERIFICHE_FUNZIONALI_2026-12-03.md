@@ -478,3 +478,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34u
 - [Verbale L34u](FASE_B_REV01_L34u_2026-12-06.md), commit 2a8611721d0848aad2eee547fbdc8f4c1a734b93. Applicazione autorizzata: 11 record #2753 #2754 #2755 #2773 #2801 #2802 #2803 #2820 #2821 #2822 #2823 aggiornati, +11 DOI univoci su 2637 fonti, 43 metadati e due titoli editoriali corretti, relazioni identiche 20/20, doppia rilettura e impronte Yoast 11/11, HTTP anonimo 200 e DOI/canonical coerenti 11/11. Snapshot privati prima/dopo, repository con punto finale. Backup recente secondo metadati, file fisici/ripristino non verificati. Totale atteso 1002 DOI compilati, non nuovo censimento globale. Riserve SICI, #2009, documentazione storica e gruppi di duplicati mantenute. L34u chiuso con riserve pregresse, L34v dopo #2823 previa riconciliazione inventario.
+
+
+### 06/12/2026 — REV-01-L34v (verifica)
+- [Verbale L34v](FASE_B_REV01_L34v_2026-12-06.md), commit faa7024af2a853451e3914df214c3dfc28206f8a. 60 record acquisiti dopo #2823 fino a #3023, 20 candidati isolati; otto esaminati, sette DOI assenti e URL univoci su tutte le 2637 fonti, controllo titolo originale esatto. Riserva Hansen #2424/#2870/#4035 (15+2+0 relazioni) mantenuta senza modifiche. Nessuna scrittura WP. Autori residui, preflight backup/snapshot e applicazione autorizzata dei sette candidati; poi altri 12 candidati dopo #2899. Riserve pregresse mantenute.
