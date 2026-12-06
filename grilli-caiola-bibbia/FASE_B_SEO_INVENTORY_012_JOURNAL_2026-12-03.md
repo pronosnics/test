@@ -202,3 +202,7 @@ Run 47190109674, job 144552945206: success; log verificato. ZIP 0.1.2 ricostruit
 
 ### 06/12/2026 — REV-01-L34i
 - [Verbale L34i](FASE_B_REV01_L34i_2026-12-06.md), commit b12d6e62360353b259e022b5e08a42f4b7ddc48e. 5 DOI applicati #5491 #5888 #6797 #6882 #7049, 10/10 riletture esatte, 11/11 relazioni conservate, 5/5 HTTP 200 e DOI pubblico. Backup recente metadati, non verifica fisica. #5859 duplicato DOI #6182, escluso; altre riserve nel verbale. Avanzamento provvisorio 60/60, riconciliare storico. L34j: ricognizione residua oltre #7049 e riserve; traguardo numerico non equivale a completezza. Riserve precedenti mantenute.
+
+
+### 06/12/2026 — REV-01-L34j
+- [Verbale L34j](FASE_B_REV01_L34j_2026-12-06.md), commit b849af9af22163e51502a827cc3cfee4143a37ec. 17 fonti lette, #7205 DOI integrato con doppia rilettura esatta, 1/1 relazione, HTTP 200. #9653 DOI SICI alterato da sanitizzazione, rollback completo verificato due volte e URL originale conservato; non conteggiato. #8605 DOI riferito a contributi collettivi, riserva. Audit duplicati: 6 gruppi, 14 record, nessun merge. Backup recente metadati, non verifica fisica. Totale storico provvisorio 61, 22 integrazioni L34f–j. L34k: residui, analisi duplicati in sola lettura e riserva SICI. Riserve precedenti mantenute.
