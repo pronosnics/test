@@ -2094,3 +2094,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34q
 - [Verbale L34q](FASE_B_REV01_L34q_2026-12-06.md), commit f2b2263f21dfd20ffb2f21d65f8aa5bb4a96b5d9. Verificati 7 record, 6 DOI distinti, ricerca esatta su 2637 fonti senza DOI preesistenti per tali valori, 15 relazioni lette. #1175/#1206 stessa opera, 4 relazioni distinte: consolidamento non distruttivo separato. Nessuna scrittura WordPress. L34r: preflight e integrazione controllata dei cinque singoli, verifica titoli/URL alternativi; riserve pregresse mantenute. Restano 141 candidati non esaminati.
+
+
+### 06/12/2026 — REV-01-L34r
+- [Verbale L34r](FASE_B_REV01_L34r_2026-12-06.md), commit d632a09927160aad088a95310d80cb2b0cdf0ae8. Cinque record #314 #638 #1064 #1111 #2860 aggiornati, +5 DOI univoci (ricerca finale 2637 fonti), 19 campi, 11/11 relazioni identiche, doppia rilettura e impronte Yoast 5/5, HTTP 200 5/5. Snapshot prima/dopo verificati; totale atteso 980 DOI compilati, non nuovo censimento globale. Cistus #1175/#1206 invariati, riserve pregresse mantenute; L34s nuovi candidati P1/P2 o preflight Cistus conservativo.
