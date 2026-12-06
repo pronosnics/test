@@ -238,3 +238,7 @@ Run 47190109674, job 144552945206: success; log verificato. ZIP 0.1.2 ricostruit
 
 ### 06/12/2026 — REV-01-L34p
 - [Verbale L34p](FASE_B_REV01_L34p_2026-12-06.md), commit 4dc9070fa4002a62d38a9956f32bd488a1d4981d. 2637 fonti, 975 DOI compilati, 1662 assenti, 148 candidati P0–P3, 16 gruppi titoli ripetuti. Riconciliazione dei 64 ID (39 recuperati da riepiloghi conversazioni, 25 documentati) con DOI attualmente presenti 64/64, 63 pubblicati e una bozza; non certificazione delle scritture storiche o validità DOI. Due registri privati riletti. Nessuna scrittura WordPress. L34q verifica individuale P1/P2, riserve #2009/SICI e storico mantenute.
+
+
+### 06/12/2026 — REV-01-L34q
+- [Verbale L34q](FASE_B_REV01_L34q_2026-12-06.md), commit f2b2263f21dfd20ffb2f21d65f8aa5bb4a96b5d9. Verificati 7 record, 6 DOI distinti, ricerca esatta su 2637 fonti senza DOI preesistenti per tali valori, 15 relazioni lette. #1175/#1206 stessa opera, 4 relazioni distinte: consolidamento non distruttivo separato. Nessuna scrittura WordPress. L34r: preflight e integrazione controllata dei cinque singoli, verifica titoli/URL alternativi; riserve pregresse mantenute. Restano 141 candidati non esaminati.
