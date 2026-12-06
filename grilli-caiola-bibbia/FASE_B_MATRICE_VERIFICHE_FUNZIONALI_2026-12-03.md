@@ -418,3 +418,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34h
 - [Verbale L34h](FASE_B_REV01_L34h_2026-12-06.md), commit ea75d4fd6f6f57e721bd607150d50b00fcd71aa5. 8 DOI applicati #4580 #4847 #5793 #5795 #5797 #5815 #5817 #5819, 16/16 riletture esatte, 12/12 relazioni conservate, 8/8 HTTP 200 e DOI pubblico. Backup recente metadati, non verifica fisica. Riserve #4227 DOI non verificato, #4739 anno discordante, #4814 riferimento ripetuto. Avanzamento provvisorio 55/60, riconciliare storico. L34i: #4226, #4815, #5334/#5491 e candidati dopo #5819. Riserve precedenti mantenute.
+
+
+### 06/12/2026 — REV-01-L34i
+- [Verbale L34i](FASE_B_REV01_L34i_2026-12-06.md), commit b12d6e62360353b259e022b5e08a42f4b7ddc48e. 5 DOI applicati #5491 #5888 #6797 #6882 #7049, 10/10 riletture esatte, 11/11 relazioni conservate, 5/5 HTTP 200 e DOI pubblico. Backup recente metadati, non verifica fisica. #5859 duplicato DOI #6182, escluso; altre riserve nel verbale. Avanzamento provvisorio 60/60, riconciliare storico. L34j: ricognizione residua oltre #7049 e riserve; traguardo numerico non equivale a completezza. Riserve precedenti mantenute.
