@@ -442,3 +442,7 @@ Versione 0.1.2 attiva, core 0.2.15 invariato; homepage e Atlante pubblico HTTP 2
 
 ### 06/12/2026 — REV-01-L34m
 - [Verbale L34m](FASE_B_REV01_L34m_2026-12-06.md), commit 0184884970e0d5c47f7cc74ab08418063fcbd917. Normalizzazione #2825 (QPS n.23, volume 24) e #3415 (sette autori, italiano, riserva tab.2 Scolymus grandiflorus vs maculatus rif.94), 11 campi, 4/4 riletture, 2/2 relazioni conservate; #2825 HTTP 200 e titolo corretto, #3415 bozza. Locator #2009 ancora QPS 24, riserva. DOI storico provvisorio 64 invariato. Backup recente metadati. L34n: verificare #2814/#2815, locator #2009, fonte primaria Scolymus 2019, riconciliazione e consolidamento. Riserve SICI e sorgente 0.2.16 mantenute.
+
+
+### 06/12/2026 — REV-01-L34n
+- [Verbale L34n](FASE_B_REV01_L34n_2026-12-06.md), commit 13f08cdb15981ab950bc9c9369fa096e390cb214. Correzione bibliografia QPS n.23 #2814/#2815; #3413 fonte primaria Scolymus normalizzata (7 autori, titolo, rivista, solventi), 3/3 scritture, 6/6 riletture, 27/27 relazioni preservate, HTTP 200 3/3. #2009 locator ancora n.24: non modificabile con ability disponibili, nessun duplicato creato. #3415 bozza invariata. DOI storico provvisorio 64 invariato. L34o verifica #2104/#3419, ripetizioni bibliografia lievito e riconciliazione storica. Riserve SICI e sorgente 0.2.16 mantenute.
