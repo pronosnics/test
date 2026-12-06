@@ -190,3 +190,7 @@ Run 47190109674, job 144552945206: success; log verificato. ZIP 0.1.2 ricostruit
 
 ### 06/12/2026 — REV-01-L34f (parziale)
 - [Verbale L34f](FASE_B_REV01_L34f_2026-12-06.md), commit a73c80806db95ad987a89a4dc50cc1add98809d4. Screening 400 record dopo #3743 fino a #4868; #3743 già corretto. #3887 solo DOI integrato, duplicati esatti assenti su 2637 fonti, doppia rilettura esatta, 2/2 relazioni conservate, SEO/media/corpo invariati, HTTP 200 e DOI visibile. Backup recente secondo metadati, non verifica fisica. Avanzamento storico riferito 39/60 + 1 = 40/60 provvisorio; riconciliare i lotti intermedi L18–L34e non registrati qui. Riprendere dopo #4868. Riserve pregresse mantenute.
+
+
+### 06/12/2026 — REV-01-L34g
+- [Verbale L34g](FASE_B_REV01_L34g_2026-12-06.md), commit a0300db2a6d0854acfeba55c730843a0c259a730. Screening 1497 fonti dopo #4868, tipologie eterogenee; 7 DOI applicati #4926 #4928 #4953 #4979 #5038 #5039 #5040, 14/14 riletture esatte, 14/14 relazioni conservate, 7/7 HTTP 200 e DOI pubblico. Backup recente metadati, non verifica fisica. Riserve #4929 anno e #4951 duplicazione. Avanzamento provvisorio 47/60, riconciliare storico. L34h: screening ampliato #3743–#4868, poi candidati da #5334. Riserve precedenti mantenute.
