@@ -266,3 +266,7 @@ Run 47190109674, job 144552945206: success; log verificato. ZIP 0.1.2 ricostruit
 
 ### 06/12/2026 — REV-01-L34v (applicazione)
 - [Verbale L34v](FASE_B_REV01_L34v_2026-12-06.md), commit 09570173a06860c3fdc339e672f2e121876a9942. 7 fonti aggiornate (#2861 #2862 #2873 #2874 #2875 #2898 #2899), 25 campi meta, 7 DOI univoci su 2637 fonti, relazioni identiche 11/11, doppia rilettura e impronte Yoast 7/7, HTTP 200 e DOI/canonical coerenti 7/7. Snapshot privati prima/dopo; backup da metadati, nessun ripristino. Autori residui #2861 #2874 #2898 #2899; Hansen #2424/#2870/#4035 (17 relazioni) invariato. Totale atteso DOI 1009, non censimento globale. Integrazione conclusa con riserve; prossimi 12 candidati dopo #2899, riserve pregresse mantenute.
+
+
+### 06/12/2026 — REV-01-L34w (verifica)
+- [Verbale L34w](FASE_B_REV01_L34w_2026-12-06.md), commit 65475c873a5691d09ac19836eceda2e310d74e28. 70 record acquisiti dopo #2899, 12 fonti esaminate fino a #3004, 12 DOI mancanti e URL univoci su 2637 fonti, controllo titoli originali esatti. #2983 DOI verificato presso editore; #3004 anno corretto 2014, distinta versione Spine. Autori #2958/#3003 da riconciliare prima di scrivere. Nessuna scrittura WP. Riserve mantenute; prossimo preflight e applicazione autorizzata, poi dopo #3004.
