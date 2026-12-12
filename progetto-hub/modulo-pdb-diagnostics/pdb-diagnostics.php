@@ -2,12 +2,12 @@
 /**
  * Plugin Name: PDB Diagnostics
  * Description: Diagnostica proprietaria in sola lettura per Piante della Bibbia.
- * Version: 0.1.2
+ * Version: 0.1.3
  * Requires PHP: 7.4
  */
 if (!defined('ABSPATH')) exit;
 final class PDB_Diagnostics {
-    const VERSION='0.1.2';
+    const VERSION='0.1.3';
     const HOST='piantedellabibbia.altervista.org';
     const THEME='pdb-erbario-biblico-1-1-2';
     const PATHS=['front-page.php','header.php','footer.php','page-templates/hub.php','page-percorsi-tematici.php','assets/home-atlas.css','assets/hub-editorial.css','assets/editorial-shell.css','assets/hub-tables.js','style.css'];
@@ -16,7 +16,7 @@ final class PDB_Diagnostics {
     static function error($code){return new WP_Error('pdbdiag_'.$code,$code);}
     static function permission($a=null){return is_user_logged_in() && current_user_can('manage_options') && (!is_multisite() || is_super_admin());}
     static function guard(){return self::permission()?null:self::error('forbidden');}
-    static function health($a=[]){if($e=self::guard())return $e;return ['version'=>self::VERSION,'theme'=>get_stylesheet(),'template'=>get_template(),'dom'=>class_exists('DOMDocument'),'dns'=>function_exists('dns_get_record'),'read_only_abilities'=>8,'http_origin_verified'=>false,'http_scope'=>'server HTTP response; not independent browser'];}
+    static function health($a=[]){if($e=self::guard())return $e;return ['version'=>self::VERSION,'theme'=>get_stylesheet(),'template'=>get_template(),'dom'=>class_exists('DOMDocument'),'dns'=>function_exists('dns_get_record'),'read_only_abilities'=>9,'http_origin_verified'=>false,'http_scope'=>'server HTTP response; not independent browser'];}
     static function root(){
         if(get_stylesheet()!==self::THEME || get_template()!==self::THEME)return self::error('theme_not_allowed');
         $raw=get_stylesheet_directory();$root=realpath($raw);$parent=realpath(get_theme_root(self::THEME));
@@ -265,7 +265,65 @@ final class PDB_Diagnostics {
         return $result;
     }
 
-    static function register(){if(!function_exists('wp_register_ability'))return;$url=['type'=>'string','maxLength'=>2048];$window=['offset'=>['type'=>'integer','minimum'=>0,'maximum'=>100000],'limit'=>['type'=>'integer','minimum'=>1,'maximum'=>100]];$defs=['seo-inventory'=>['seo_inventory',['kind'=>['type'=>'string','enum'=>self::SEO_TYPES],'after_id'=>['type'=>'integer','minimum'=>0],'upper_id'=>['type'=>'integer','minimum'=>0],'limit'=>['type'=>'integer','minimum'=>1,'maximum'=>200]],['kind']],'health'=>['health',[],[]],'theme-inventory'=>['theme_inventory',[],[]],'theme-read'=>['theme_read',['path'=>['type'=>'string','enum'=>self::PATHS]],['path']],'navigation'=>['navigation',[],[]],'hub-audit'=>['hub_audit',[],[]],'http-audit'=>['http_audit',array_merge(['url'=>$url,'anchor'=>['type'=>'string','maxLength'=>256]],$window),['url']],'sitemap-audit'=>['sitemap_audit',array_merge(['url'=>$url],$window),[]]];
+
+    const LINK_TYPES=['pdb_plant','pdb_quote','pdb_term','pdb_medicine','pdb_source','page','post'];
+    static function link_inventory($a=[]){
+        if($e=self::guard())return $e;
+        if(!class_exists('WP_HTML_Tag_Processor'))return self::error('link_parser_missing');
+        if(!is_array($a)||array_diff(array_keys($a),['type','after_id','limit','max_id']))return self::error('link_input_invalid');
+        $type=$a['type']??null;$after=$a['after_id']??0;$limit=$a['limit']??10;$ceiling=$a['max_id']??null;
+        if(!in_array($type,self::LINK_TYPES,true)||!is_int($after)||$after<0||!is_int($limit)||$limit<1||$limit>20||($ceiling!==null&&(!is_int($ceiling)||$ceiling<$after)))return self::error('link_input_invalid');
+        global $wpdb;
+        if(!preg_match('/^[A-Za-z0-9_]+$/D',$wpdb->posts))return self::error('link_table_invalid');
+        $where="post_type=%s AND post_status='publish' AND post_password=''";
+        if($ceiling===null){
+            $max=self::seo_query($wpdb->prepare("SELECT COALESCE(MAX(ID),0) AS max_id FROM $wpdb->posts WHERE $where",$type));
+            if(is_wp_error($max))return $max;
+            $ceiling=max($after,(int)($max[0]['max_id']??0));
+        }
+        $ids=self::seo_query($wpdb->prepare("SELECT ID FROM $wpdb->posts WHERE $where AND ID>%d AND ID<=%d ORDER BY ID ASC LIMIT %d",$type,$after,$ceiling,$limit+1));
+        if(is_wp_error($ids))return $ids;
+        $out=['type'=>$type,'after_id'=>$after,'max_id'=>$ceiling,'rows'=>[],'next_after_id'=>$after,'complete'=>false,'blocked'=>null,'scope'=>'Stored post_content A/AREA href; no renderer, shortcode execution or HTTP'];
+        foreach(array_slice($ids,0,$limit) as $entry){
+            $id=(int)$entry['ID'];
+            $p=self::seo_query($wpdb->prepare("SELECT ID,post_modified_gmt,post_name,OCTET_LENGTH(post_content) AS body_bytes,CASE WHEN OCTET_LENGTH(post_content)<=2097152 THEN post_content ELSE NULL END AS body FROM $wpdb->posts WHERE ID=%d AND $where",$id,$type));
+            if(is_wp_error($p))return $p;
+            if(count($p)!==1){$out['blocked']=['id'=>$id,'reason'=>'record_changed'];break;}
+            $p=$p[0];
+            if($p['body']===null){$out['blocked']=['id'=>$id,'reason'=>'body_over_2MiB'];break;}
+            $body=(string)$p['body'];
+            $parser=new WP_HTML_Tag_Processor($body);$links=[];$count=0;
+            while($parser->next_tag()){
+                $tag=$parser->get_tag();
+                if($tag!=='A'&&$tag!=='AREA')continue;
+                $href=$parser->get_attribute('href');
+                if($href===null)continue;
+                if(++$count>2000)break;
+                if(!is_string($href))$links[]=['tag'=>$tag,'href'=>null,'issue'=>'non_string'];
+                elseif(strlen($href)>2048)$links[]=['tag'=>$tag,'href'=>null,'issue'=>'oversize','bytes'=>strlen($href),'sha256'=>hash('sha256',$href)];
+                else $links[]=['tag'=>$tag,'href'=>$href];
+            }
+            if($count>2000||(method_exists($parser,'paused_at_incomplete_token')&&$parser->paused_at_incomplete_token())){
+                $out['blocked']=['id'=>$id,'reason'=>$count>2000?'too_many_links':'incomplete_html_token'];break;
+            }
+            $post=get_post($id);
+            if(!self::public_post($post)||$post->post_type!==$type||$post->post_modified_gmt!==$p['post_modified_gmt']||$post->post_name!==$p['post_name']||hash('sha256',(string)$post->post_content)!==hash('sha256',$body)){
+                $out['blocked']=['id'=>$id,'reason'=>'record_changed'];break;
+            }
+            $row=['id'=>$id,'modified_gmt'=>$p['post_modified_gmt'],'url'=>get_permalink($post),'body_sha256'=>hash('sha256',$body),'body_bytes'=>(int)$p['body_bytes'],'hrefs'=>$links];
+            $trial=$out;$trial['rows'][]=$row;$trial['next_after_id']=$id;
+            $json=wp_json_encode($trial,JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE);
+            if(!is_string($json)||strlen($json)>47000){
+                if(!$out['rows'])$out['blocked']=['id'=>$id,'reason'=>'response_budget'];
+                break;
+            }
+            $out=$trial;
+        }
+        $out['complete']=!$out['blocked']&&count($out['rows'])===count($ids);
+        return $out;
+    }
+
+    static function register(){if(!function_exists('wp_register_ability'))return;$url=['type'=>'string','maxLength'=>2048];$window=['offset'=>['type'=>'integer','minimum'=>0,'maximum'=>100000],'limit'=>['type'=>'integer','minimum'=>1,'maximum'=>100]];$defs=['link-inventory'=>['link_inventory',['type'=>['type'=>'string','enum'=>self::LINK_TYPES],'after_id'=>['type'=>'integer','minimum'=>0],'max_id'=>['type'=>'integer','minimum'=>0],'limit'=>['type'=>'integer','minimum'=>1,'maximum'=>20]],['type']],'seo-inventory'=>['seo_inventory',['kind'=>['type'=>'string','enum'=>self::SEO_TYPES],'after_id'=>['type'=>'integer','minimum'=>0],'upper_id'=>['type'=>'integer','minimum'=>0],'limit'=>['type'=>'integer','minimum'=>1,'maximum'=>200]],['kind']],'health'=>['health',[],[]],'theme-inventory'=>['theme_inventory',[],[]],'theme-read'=>['theme_read',['path'=>['type'=>'string','enum'=>self::PATHS]],['path']],'navigation'=>['navigation',[],[]],'hub-audit'=>['hub_audit',[],[]],'http-audit'=>['http_audit',array_merge(['url'=>$url,'anchor'=>['type'=>'string','maxLength'=>256]],$window),['url']],'sitemap-audit'=>['sitemap_audit',array_merge(['url'=>$url],$window),[]]];
         foreach($defs as $name=>$d)wp_register_ability('pdbdiag/'.$name,['label'=>'PDB Diagnostics '.$name,'description'=>'Diagnostica amministrativa in sola lettura; nessuna modifica WordPress.','category'=>'site','input_schema'=>['type'=>'object','properties'=>$d[1],'required'=>$d[2],'additionalProperties'=>false],'output_schema'=>['type'=>'object','additionalProperties'=>true],'permission_callback'=>[self::class,'permission'],'execute_callback'=>[self::class,$d[0]],'meta'=>['public'=>true,'show_in_rest'=>false,'mcp'=>['public'=>true],'annotations'=>['readonly'=>true,'destructive'=>false,'idempotent'=>true]]]);
     }
 }
