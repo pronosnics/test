@@ -1,0 +1,94 @@
+name: PDB Diagnostics link inventory 0.1.3
+on:
+  push:
+    branches: [pdbdiag-link-inventory-013]
+permissions:
+  contents: read
+jobs:
+  fixtures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.0', '8.4']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: PHP lint and offline fixtures
+        env:
+          PHP_VERSION: ${{ matrix.php }}
+        run: |
+          set -eu
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,nodev -v "$PWD/progetto-hub/modulo-pdb-diagnostics:/candidate:ro" -w /candidate "php:${PHP_VERSION}-cli" sh -ec 'php -l pdb-diagnostics.php; php -l tests/seo-inventory.php; php -l tests/link-inventory-wordpress.php; php tests/test.php; php tests/residual-parser.php; php tests/seo-inventory.php'
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Retrieve pinned public MCP adapter
+        run: |
+          set -eu
+          curl --fail --location --max-time 60 --silent --show-error https://downloads.wordpress.org/plugin/mcp-adapter.0.7.1.zip -o /tmp/pdb-mcp.zip
+          unzip -q /tmp/pdb-mcp.zip -d /tmp/pdb-mcp
+      - name: Disposable real WordPress SQL and permissions
+        run: |
+          set -eu
+          cd progetto-hub/modulo-pdb-diagnostics
+          docker network create --internal pdbdiag-ci
+          trap 'docker rm -f -v pdbdiag-wp pdbdiag-db >/dev/null 2>&1 || true; docker network rm pdbdiag-ci >/dev/null 2>&1 || true' EXIT
+          secret="$(openssl rand -hex 24)"
+          docker run -d --name pdbdiag-db --network pdbdiag-ci -e MARIADB_DATABASE=pdbdiag -e MARIADB_USER=pdbdiag -e MARIADB_PASSWORD="$secret" -e MARIADB_ROOT_PASSWORD="$secret" mariadb:10.11
+          docker run -d --name pdbdiag-wp --network pdbdiag-ci -e WORDPRESS_DB_HOST=pdbdiag-db -e WORDPRESS_DB_USER=pdbdiag -e WORDPRESS_DB_PASSWORD="$secret" -e WORDPRESS_DB_NAME=pdbdiag -e WORDPRESS_CONFIG_EXTRA="define('WP_HTTP_BLOCK_EXTERNAL', true); define('DISABLE_WP_CRON', true); define('WP_AUTO_UPDATE_CORE', false);" -e PDBDIAG_CI=1 -v "$PWD:/candidate:ro" wordpress:php8.3-apache
+          for i in $(seq 1 60); do
+            if docker exec pdbdiag-db mariadb-admin ping --silent >/dev/null 2>&1 && docker exec pdbdiag-wp test -f /var/www/html/wp-config.php; then break; fi
+            sleep 2
+          done
+          docker exec pdbdiag-wp test -f /var/www/html/wp-config.php
+          docker exec pdbdiag-wp php -r 'define("WP_INSTALLING",true); $_SERVER["HTTP_HOST"]="pdbdiag.test"; require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/upgrade.php"; wp_install("PDB isolated","pdb-ci-admin","admin@example.invalid",false,"",bin2hex(random_bytes(24))); wp_insert_user(["user_login"=>"pdb-ci-subscriber","user_pass"=>bin2hex(random_bytes(24)),"user_email"=>"subscriber@example.invalid","role"=>"subscriber"]);'
+          docker cp /tmp/pdb-mcp/mcp-adapter pdbdiag-wp:/var/www/html/wp-content/plugins/mcp-adapter
+          docker exec pdbdiag-wp mkdir -p /var/www/html/wp-content/mu-plugins
+          docker exec pdbdiag-wp cp /candidate/pdb-diagnostics.php /var/www/html/wp-content/mu-plugins/pdb-diagnostics.php
+          docker exec pdbdiag-wp php -r 'require "/var/www/html/wp-load.php"; require_once ABSPATH."wp-admin/includes/plugin.php"; $r=activate_plugin("mcp-adapter/mcp-adapter.php"); if(is_wp_error($r)){echo $r->get_error_message();exit(1);}'
+          docker exec pdbdiag-wp php /candidate/tests/wordpress-integration.php
+          docker exec pdbdiag-wp php /candidate/tests/link-inventory-wordpress.php
+  package:
+    needs: [fixtures, integration]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Create single-directory installable candidate
+        run: |
+          cd progetto-hub/modulo-pdb-diagnostics
+          mkdir -p "$RUNNER_TEMP/package"
+          python3 - <<'PY'
+          import hashlib, os, pathlib, zipfile
+          out=pathlib.Path(os.environ['RUNNER_TEMP'])/'package'
+          src=pathlib.Path('pdb-diagnostics.php').read_bytes()
+          assert b'Version: 0.1.3' in src
+          p=out/'pdb-diagnostics-0.1.3.zip'
+          with zipfile.ZipFile(p,'w',compression=zipfile.ZIP_DEFLATED) as z:
+              i=zipfile.ZipInfo('pdb-diagnostics/pdb-diagnostics.php',(2026,12,3,0,0,0))
+              i.create_system=3
+              i.external_attr=0o100644<<16
+              z.writestr(i,src,compress_type=zipfile.ZIP_DEFLATED)
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              assert z.namelist()==['pdb-diagnostics/pdb-diagnostics.php']
+              assert z.read(z.namelist()[0])==src
+          digest=hashlib.sha256(p.read_bytes()).hexdigest()
+          (out/'SHA256SUMS.txt').write_text(digest+'  '+p.name+'\n')
+          print('PACKAGE SHA256',digest)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pdb-diagnostics-0.1.3-candidate
+          path: ${{ runner.temp }}/package/
+          if-no-files-found: error
+          retention-days: 30
