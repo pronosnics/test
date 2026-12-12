@@ -7,13 +7,13 @@ function gate($label,$ok){global $n,$fail;++$n;if(!$ok)++$fail;echo ($ok?'PASS '
 $admin=get_user_by('login','pdb-ci-admin');$subscriber=get_user_by('login','pdb-ci-subscriber');
 if(!$admin||!$subscriber||!function_exists('wp_get_ability'))exit(2);
 echo 'WORDPRESS '.get_bloginfo('version').' PHP '.PHP_VERSION.PHP_EOL;
-$names=['health','theme-inventory','theme-read','navigation','hub-audit','http-audit','sitemap-audit','seo-inventory'];
-$inputs=['health'=>[], 'theme-inventory'=>[], 'theme-read'=>['path'=>'header.php'], 'navigation'=>[], 'hub-audit'=>[], 'http-audit'=>['url'=>'https://'.PDB_Diagnostics::HOST.'/'], 'sitemap-audit'=>[],'seo-inventory'=>['kind'=>'pdb_source']];
+$names=['health','theme-inventory','theme-read','navigation','hub-audit','http-audit','sitemap-audit','seo-inventory','link-inventory'];
+$inputs=['health'=>[], 'theme-inventory'=>[], 'theme-read'=>['path'=>'header.php'], 'navigation'=>[], 'hub-audit'=>[], 'http-audit'=>['url'=>'https://'.PDB_Diagnostics::HOST.'/'], 'sitemap-audit'=>[],'seo-inventory'=>['kind'=>'pdb_source'],'link-inventory'=>['type'=>'pdb_source']];
 $abilities=[];
 wp_set_current_user($admin->ID);
 gate('core category site exists',wp_has_ability_category('site'));
 foreach($names as $name){$ability=wp_get_ability('pdbdiag/'.$name);gate('registered '.$name,$ability instanceof WP_Ability);if($ability)$abilities[$name]=$ability;}
-if(count($abilities)!==8)exit(1);
+if(count($abilities)!==9)exit(1);
 foreach([0,$subscriber->ID,$admin->ID] as $uid){
     wp_set_current_user($uid);
     foreach($abilities as $name=>$ability){
@@ -24,7 +24,7 @@ foreach([0,$subscriber->ID,$admin->ID] as $uid){
 }
 wp_set_current_user($admin->ID);
 $health=$abilities['health']->execute([]);
-gate('core health execution',is_array($health)&&($health['version']??'')==='0.1.2'&&($health['dom']??false)===true);
+gate('core health execution',is_array($health)&&($health['version']??'')==='0.1.3'&&($health['dom']??false)===true);
 gate('closed input schema',is_wp_error($abilities['health']->execute(['unexpected'=>'value'])));
 gate('required path validation',is_wp_error($abilities['theme-read']->execute([])));
 gate('path enum validation',is_wp_error($abilities['theme-read']->execute(['path'=>'../wp-config.php'])));
@@ -66,11 +66,11 @@ gate('adapter meta abilities registered',!!$discover&&!!$info&&!!$exec);
 if($discover&&$info&&$exec){
     $d=$discover->execute();$found=[];
     if(is_array($d))foreach(($d['abilities']??[]) as $item)if(isset($item['name'])&&strpos($item['name'],'pdbdiag/')===0)$found[]=$item['name'];
-    gate('MCP discovers eight candidate abilities',count(array_unique($found))===8);
+    gate('MCP discovers nine candidate abilities',count(array_unique($found))===9);
     $i=$info->execute(['ability_name'=>'pdbdiag/health']);
     gate('MCP gets health schema',is_array($i)&&($i['name']??'')==='pdbdiag/health'&&isset($i['input_schema']));
     $result=$exec->execute(['ability_name'=>'pdbdiag/health','parameters'=>[]]);
-    gate('MCP admin health execution',is_array($result)&&($result['success']??false)&&($result['data']['version']??'')==='0.1.2');
+    gate('MCP admin health execution',is_array($result)&&($result['success']??false)&&($result['data']['version']??'')==='0.1.3');
     wp_set_current_user($subscriber->ID);
     $result=$exec->execute(['ability_name'=>'pdbdiag/health','parameters'=>[]]);
     gate('MCP subscriber denied',is_wp_error($result)||(is_array($result)&&($result['success']??true)===false));
